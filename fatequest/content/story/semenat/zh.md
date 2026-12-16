@@ -2,7 +2,7 @@
 unit: semenat
 lang: zh
 source: en
-source_rev: 4e5ceb3ff2fd
+source_rev: cfb729aa981d
 status: translated
 translator: 人工校译
 notes: >
@@ -12,24 +12,24 @@ notes: >
 
 stamps:
   city.semenat.name: b71b8f95f52a
-  ev.semenat.entry.body: ce6ba9367cfd
-  ev.semenat.entry.choice.look: 224cb5a8d014
-  ev.semenat.entry.choice.pass: 91966e421e13
-  ev.semenat.entry.title: 5627a8a0da64
-  ev.ev_semenat_entry.choice_1_result: daf4a24e6898
-  ev.ev_semenat_entry.choice_2_result: a3c543fa6d79
-  ev.semenat.site_gap.title: b61c6f132f3b
-  ev.semenat.site_gap.body: 5f023226fc82
-  ev.semenat.site_gap.choice.route: fecb82d2d8b3
-  ev.ev_semenat_site_gap.choice_1_result: d9f065ccd054
-  ev.semenat.site_gap.choice.interact: 4dc111c7a9e4
-  ev.ev_semenat_site_gap.choice_2_result: fc8de234bedf
-  ev.semenat.lamps.title: f6b4cfc2ad14
-  ev.semenat.lamps.body: b380c2e4faa2
-  ev.semenat.lamps.choice.shelf: 5ba895947014
-  ev.semenat.lamps.result.shelf: 03f367ee3d36
-  ev.semenat.lamps.choice.stay: 8da7e529295e
-  ev.semenat.lamps.result.stay: 55aacf46d875
+  ev.semenat.entry.choice.look: f6e38bc06be0
+  ev.semenat.entry.choice.pass: a7934eacd79f
+  ev.semenat.entry.body: 760b6b84e700
+  ev.semenat.entry.title: 7adf1d32baf6
+  ev.ev_semenat_entry.choice_1_result: 514075602378
+  ev.ev_semenat_entry.choice_2_result: 67208a5529fe
+  ev.semenat.site_gap.title: f1524955160a
+  ev.semenat.site_gap.body: 7e14d4c42356
+  ev.semenat.site_gap.choice.route: 09550b85913f
+  ev.ev_semenat_site_gap.choice_1_result: a4fad41734f8
+  ev.semenat.site_gap.choice.interact: 67e714904107
+  ev.ev_semenat_site_gap.choice_2_result: 77af4623a328
+  ev.semenat.lamps.title: 8308640da803
+  ev.semenat.lamps.body: b2b996948e40
+  ev.semenat.lamps.choice.shelf: 8eb3bbb68b10
+  ev.semenat.lamps.result.shelf: 951ffc35217a
+  ev.semenat.lamps.choice.stay: 6a16cb3bd95b
+  ev.semenat.lamps.result.stay: 95ad08a901ed
 ---
 
 ## city.semenat.name
@@ -38,72 +38,72 @@ stamps:
 
 ## ev.semenat.entry.choice.look
 
-在集市走上一天
+听香客和水手指路
 
 ## ev.semenat.entry.choice.pass
 
-问清穿城的路，继续走
+挤过海边长街
 
 ## ev.semenat.entry.body
 
-苏门纳的集市里，卖花的姑娘帮父亲把竹篮挪开，给从码头搬货的船员留出路。父亲指着最小的一只：“这该放在神庙。你姑母没见到，会来问。”姑娘说：“姑母昨天借它装晚饭去了。”父亲问你有没有见过提黄花篮的妇人。你没见到，隔壁编篮人却见过：她往神庙那条巷子去了，说篮子腾空就送回。姑娘笑道：“那多半花早没了，晚饭还在里面。”一名水手来问哪条船接下来往塔纳航行。编篮人认识码头上一位船长，听说他船上还收乘客。父亲叫女儿看好花摊，自己去找妹妹；姑娘说若你肯留一天，她可以带你认识集市。她把摊上的布帘系高些，好让船员搬货时不踩到花篮。
+苏门纳海边，香客和水手同挤一条街。生客问路，花贩会拿花环比画拐弯。
 
 ## ev.semenat.entry.title
 
-借走的花篮
+苏门纳（索姆纳特）初见
 
 ## ev.ev_semenat_entry.choice_1_result
 
-编篮人指给你看穿过苏门纳集市去码头的路，沿岸航行的船长会在那里报开船日子。卖花姑娘还在后面喊父亲，别忘了把篮子带回来。你认清码头所在，继续走。
+人群一散，你的鞋上多了一只湿脚印。
 
 ## ev.ev_semenat_entry.choice_2_result
 
-你在集市又待了一天。午饭后，姑母把篮子送回，还向侄女说了昨天用它装的东西。卖花姑娘带你认了附近几家摊，也领你去看往塔纳的船在哪里接乘客。离开时，集市和码头你都熟些了。
+走了半天才发现，香客说的塔后，正是水手说的船前。
 
 ## ev.semenat.site_gap.title
 
-椰叶编成的篮子
+能浮的篮子
 
 ## ev.semenat.site_gap.body
 
-集市棚下，编篮人正教女儿把一根新椰叶反折，穿过篮沿。篮底编得结实，可她总把一边拉得太紧。“像条船。”她说。父亲笑着答：“可这条船一提就漏果子。”你问叶子要晾多久才能装货。他从梁上取下一只旧篮，让你摸摸挺实的边。姑娘重新来过，这回一面编一面转篮子，不只盯着一处使劲。等着装水果篮的甲板工问，他们赶不赶得上去塔纳的船。“先告诉她你们沿岸会停在哪里。”父亲说。甲板工报出一处能补水的避风港，姑娘坚持要他等她收好最后一根叶梗，再讲一遍。甲板工放下绳圈，看她怎样用两只手试篮子的分量。
+小贩把椰叶篮放进水盆。
 
 ## ev.semenat.site_gap.choice.route
 
-问搬货人去塔纳的路
+问篮里装什么
 
 ## ev.ev_semenat_site_gap.choice_1_result
 
-甲板工说清往塔纳的船在哪儿接人，沿岸哪处可以补水。姑娘拎起编好的篮子，把地名也重复一遍。篮子提着端正，路她也记对了。
+他指着往塔那去的果船。
 
 ## ev.semenat.site_gap.choice.interact
 
-帮姑娘收好篮口
+学编篮底
 
 ## ev.ev_semenat_site_gap.choice_2_result
 
-你扶住篮身，她把叶梗一根根反折进篮沿。父亲让她提起两边的把手，装几只水果试试。篮子没有歪。他指给你看，叶梗这样分着受力，就不会扯坏单独一边。
+叶片交叠，水珠滚了出去。
 
 ## ev.semenat.lamps.title
 
-神庙门口的油灯
+灯油成河
 
 ## ev.semenat.lamps.body
 
-一处小神庙里，管事正检查来访者到前要点的灯。外甥女已经把灯擦净、排好，其中一盏的灯芯却比别的短。“你从这里剪了一段去补厨房的灯？”他问。姑娘点头，拿出留着的备用灯芯。他请她装上，又发现灯下的木架朝门口倾斜。隔壁木匠说，替客人修完箱子就来调架子。姑娘想赶在天黑前先做：人快要来了。“那就去问问他能借什么工具。”舅舅说。她借来一枚木楔，问你能否替她扶住架子。管事站在门口看着，想让进出的人不碰到灯火。姑娘先在空架子下试木楔，等木头不再晃，舅舅才把灯一盏盏交给她。
+庙前一排油灯全往一边淌。
 
 ## ev.semenat.lamps.choice.shelf
 
-帮她扶稳灯架
+垫平灯架
 
 ## ev.semenat.lamps.result.shelf
 
-你扶着木架，姑娘把木楔敲到下面。木匠来检查过，管事便点起几盏灯。进来的人不用擦着灯走，他当着大家的面谢你帮忙照看门口。
+最后一盏也亮了。
 
 ## ev.semenat.lamps.choice.stay
 
-留下参加傍晚的聚会
+留下赴宴
 
 ## ev.semenat.lamps.result.stay
 
-你在这里待了一天。姑娘学会把灯芯调到相近的高度，舅舅请她在傍晚点起第一盏。来访者散去后，他们邀你吃饭。睡过一夜，你才回到集市。
+灯下的热饭分到你手里。

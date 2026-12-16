@@ -6,6 +6,7 @@ status: translated
 translator: 人工校译
 notes: >
   只记录场景中亲眼所见或人物所说的旅行经验；不把场景道具写成史料结论。
+
 stamps:
   codex.cx-axuma.name: 1d6ccb2f9551
   codex.cx-axuma.body: f86473b41eb7
@@ -55,7 +56,7 @@ stamps:
 
 ## codex.cx-mecha.body
 
-制陶人让你比较泉边的水罐：厚罐耐磕却沉，薄罐轻却要小心放在车上。他把罐子放在阴处，提醒你别直接搁到火上。
+制陶人把两只水罐摆在泉边：厚罐耐磕却沉，薄罐轻，装车时得多垫些草。他把罐子放在阴处，提醒来买水的人别直接搁到火上。
 
 ## codex.cx-medina.name
 

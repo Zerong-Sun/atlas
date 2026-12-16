@@ -2,7 +2,7 @@
 unit: ormus
 lang: zh
 source: en
-source_rev: 4723599ee3a1
+source_rev: bdb686fb2cc7
 status: translated
 translator: 人工校译
 notes: >
@@ -11,105 +11,105 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.ormus.netweight.result.learn: ab70343d0dbd
-  ev.ormus.netweight.choice.learn: e8fae5b50041
-  ev.ormus.netweight.result.finish: f2be218c96c9
-  ev.ormus.netweight.choice.finish: aa7d1e80d3a0
-  ev.ormus.netweight.body: fc730b27b018
-  ev.ormus.netweight.title: 6b26993631a3
   city.ormus.name: da208e561cff
-  ev.ormus.a.choice.pearl_diver: aaf6d7609045
-  ev.ormus.a.choice.toll: da4533519c9d
-  ev.ormus.a.choice.watch_ships: fbe8f52df2c5
-  ev.ormus.b.choice.ginger: 237fec23b5ef
-  ev.ormus.b.choice.pepper: 24334a219b8a
-  ev.ormus.b.choice.trade_routes: a7989d72f512
-  ev.ormus.c.choice.guide: e1a6e78d41a8
-  ev.ormus.c.choice.observe: 05c707e3ff1c
-  ev.ormus.c.choice.wait: 8d21cf8f1971
-  ev.ormus.entry.choice.customs: de643c65af4f
-  ev.ormus.entry.choice.lore: d5320f384782
-  ev.ormus.entry.choice.market: ae78201d0a2e
-  ev.ormus.a.body: c08dc0a689f3
-  ev.ormus.a.title: d902005f02b0
-  ev.ormus.b.body: e5d4a4455e40
-  ev.ormus.b.title: be3062406560
-  ev.ormus.c.body: 01f6fc4b5d63
-  ev.ormus.c.title: a7dd675b006c
-  ev.ormus.entry.body: 04d3755dfc51
-  ev.ormus.entry.title: d002d7895804
-  ev.ev_ormus_entry.choice_1_result: 774774a46426
-  ev.ev_ormus_entry.choice_2_result: 2656ee398288
-  ev.ev_ormus_entry.choice_3_result: 01d7c25a63af
-  ev.ev_ormus_mentor_astrodice.choice_1_result: e78218a27574
-  ev.ev_ormus_mentor_astrodice.choice_2_result: 61701b951378
-  ev.ev_ormus_astrodice_tide.choice_1_result: 5e1a551cee49
-  ev.ev_ormus_astrodice_tide.choice_2_result: 05770885b095
-  ev.ev_ormus_a.choice_1_result: 8ffe22bda49b
-  ev.ev_ormus_a.choice_2_result: 878be8a0cfb7
-  ev.ev_ormus_a.choice_3_result: 491b3c06eb3e
-  ev.ev_ormus_b.choice_1_result: 78d844eed501
-  ev.ev_ormus_b.choice_2_result: 37fec1b7f686
-  ev.ev_ormus_b.choice_3_result: 3e7bd9c1459c
-  ev.ev_ormus_c.choice_1_result: 136712ac5827
-  ev.ev_ormus_c.choice_2_result: 7749e7367f3e
-  ev.ev_ormus_c.choice_3_result: 106c65497da1
-  ev.ev_ormus_consequence_a.title: c76215b62d29
-  ev.ev_ormus_consequence_a.body: 98cc6e95b358
-  ev.ev_ormus_consequence_a.choice_1: 50fe2c378a36
-  ev.ev_ormus_consequence_a.choice_1_result: 10e282f89472
-  ev.ev_ormus_consequence_a.choice_2: 2afb12169a90
-  ev.ev_ormus_consequence_a.choice_2_result: 7cc754e89467
-  ev.ev_ormus_consequence_a_resolution.title: e27c9268abb5
-  ev.ev_ormus_consequence_a_resolution.body: a795d228c964
-  ev.ev_ormus_consequence_a_resolution.choice_1: 3854561829d3
-  ev.ev_ormus_consequence_a_resolution.choice_1_result: e1e28c3888fa
-  ev.ev_ormus_consequence_b.title: f69ed0da826a
-  ev.ev_ormus_consequence_b.body: ca0d65047ff9
-  ev.ev_ormus_consequence_b.choice_1: 5354e9a17b87
-  ev.ev_ormus_consequence_b.choice_1_result: 82dd2e7a89ae
-  ev.ev_ormus_consequence_b.choice_2: bd190bde6af0
-  ev.ev_ormus_consequence_b.choice_2_result: 1c1efc50e981
-  ev.ev_ormus_consequence_b_resolution.title: d53912aa6167
-  ev.ev_ormus_consequence_b_resolution.body: 88880a124293
-  ev.ev_ormus_consequence_b_resolution.choice_1: 273b25bcf934
-  ev.ev_ormus_consequence_b_resolution.choice_1_result: 4d8ca8ecf221
-  ev.ev_ormus_a_followup.title: 8d046079a72a
-  ev.ev_ormus_a_followup.body: 627ab4079dd8
-  ev.ev_ormus_a_followup.choice_1: 5c21091e71de
-  ev.ev_ormus_a_followup.choice_1_result: af3c495b647f
-  ev.ev_ormus_a_followup.choice_2: 839f67a627ac
-  ev.ev_ormus_a_followup.choice_2_result: a0e553dd1164
-  ev.ev_ormus_a_followup.choice_3: b0a66550c1ff
-  ev.ev_ormus_a_followup.choice_3_result: f9a05c8120a0
-  ev.ev_ormus_b_followup.title: b4750e60caa9
-  ev.ev_ormus_b_followup.body: 97c407c28e4c
-  ev.ev_ormus_b_followup.choice_1: 1de1029127e8
-  ev.ev_ormus_b_followup.choice_1_result: 017ce1e4d072
-  ev.ev_ormus_b_followup.choice_2: 9487c98daddd
-  ev.ev_ormus_b_followup.choice_2_result: 27cc1ee0da47
-  ev.ev_ormus_b_followup.choice_3: 5fcc91097177
-  ev.ev_ormus_b_followup.choice_3_result: 915c08bcc1de
-  ev.ev_ormus_c_followup.title: 897af1747544
-  ev.ev_ormus_c_followup.body: 00c4dda8b3ad
-  ev.ev_ormus_c_followup.choice_1: d089f84f5d50
-  ev.ev_ormus_c_followup.choice_1_result: ec049aae0bc8
-  ev.ev_ormus_c_followup.choice_2: 9d12351a9841
-  ev.ev_ormus_c_followup.choice_2_result: 787aea6c09dd
-  ev.ev_ormus_c_followup.choice_3: a587cd47c26f
-  ev.ev_ormus_c_followup.choice_3_result: 067782f5d4d3
-  ev.ev_ormus_mentor_followup.title: 7e91d7ffdd73
-  ev.ev_ormus_mentor_followup.body: 5d109d4a2708
-  ev.ev_ormus_mentor_followup.choice_1: fc0e23c88a1d
-  ev.ev_ormus_mentor_followup.choice_1_result: 77c944042762
-  ev.ev_ormus_mentor_followup.choice_2: 82eea51f55f1
-  ev.ev_ormus_mentor_followup.choice_2_result: 394efd0d341b
-  ev.ev_ormus_mentor_followup.choice_3: c21ae4e75bae
-  ev.ev_ormus_mentor_followup.choice_3_result: 2569d6947c92
-  ev.ev_ormus_consequence_a_resolution.choice_2: 93e764c70981
-  ev.ev_ormus_consequence_a_resolution.choice_2_result: 43f0dd2a50df
-  ev.ev_ormus_consequence_b_resolution.choice_2: e79083ce7854
-  ev.ev_ormus_consequence_b_resolution.choice_2_result: 6752c2b4ffcf
+  ev.ormus.a.choice.pearl_diver: 0c3d8edec96a
+  ev.ormus.a.choice.toll: 5dad09520ddf
+  ev.ormus.a.choice.watch_ships: 55169bb92c9d
+  ev.ormus.b.choice.ginger: b7900880fdc8
+  ev.ormus.b.choice.pepper: a5fb9f2aaf7d
+  ev.ormus.b.choice.trade_routes: a99be2fa82ea
+  ev.ormus.c.choice.guide: 7403c9147797
+  ev.ormus.c.choice.observe: 9dc26fc77b1f
+  ev.ormus.c.choice.wait: e862669fd899
+  ev.ormus.entry.choice.customs: 54abc9a0bfad
+  ev.ormus.entry.choice.lore: 342f3e88c5ed
+  ev.ormus.entry.choice.market: 7ae74c8088c7
+  ev.ormus.a.body: b6db07d80d4c
+  ev.ormus.a.title: 44df9302393b
+  ev.ormus.b.body: 7d41c8506143
+  ev.ormus.b.title: 61729d5b0a63
+  ev.ormus.c.body: 8bb9f7697b18
+  ev.ormus.c.title: 397a3d17f5cb
+  ev.ormus.entry.body: 95585b046bd0
+  ev.ormus.entry.title: 7b544c0fc876
+  ev.ev_ormus_entry.choice_1_result: 3bcf48d5b225
+  ev.ev_ormus_entry.choice_2_result: 8bda7ef83d03
+  ev.ev_ormus_entry.choice_3_result: 9438dd061181
+  ev.ev_ormus_mentor_astrodice.choice_1_result: 0329ea04d7e2
+  ev.ev_ormus_mentor_astrodice.choice_2_result: 6f239e07fc09
+  ev.ev_ormus_astrodice_tide.choice_1_result: 005cc901e811
+  ev.ev_ormus_astrodice_tide.choice_2_result: 02483e681304
+  ev.ev_ormus_a.choice_1_result: daca8f050d57
+  ev.ev_ormus_a.choice_2_result: 2a45e0e0d132
+  ev.ev_ormus_a.choice_3_result: 704acc3d3635
+  ev.ev_ormus_b.choice_1_result: 3123b5b5fe82
+  ev.ev_ormus_b.choice_2_result: afdac1387f9e
+  ev.ev_ormus_b.choice_3_result: 8c37223ae1a4
+  ev.ev_ormus_c.choice_1_result: 04cb6995869a
+  ev.ev_ormus_c.choice_2_result: 46d6f9c913c8
+  ev.ev_ormus_c.choice_3_result: 69bf7824395e
+  ev.ev_ormus_consequence_a.title: ef03f21d1198
+  ev.ev_ormus_consequence_a.body: db8eb788e477
+  ev.ev_ormus_consequence_a.choice_1: 1a7d6c55bbb4
+  ev.ev_ormus_consequence_a.choice_1_result: 48acc715b898
+  ev.ev_ormus_consequence_a.choice_2: 8d8b84ab37f5
+  ev.ev_ormus_consequence_a.choice_2_result: 8826635b3da1
+  ev.ev_ormus_consequence_a_resolution.title: c1b9ffbb36ad
+  ev.ev_ormus_consequence_a_resolution.body: a9926046f12e
+  ev.ev_ormus_consequence_a_resolution.choice_1: 676f8419dfd9
+  ev.ev_ormus_consequence_a_resolution.choice_1_result: fd8a6a90c19a
+  ev.ev_ormus_consequence_b.title: 8258c034e6fe
+  ev.ev_ormus_consequence_b.body: 026f299dbc0e
+  ev.ev_ormus_consequence_b.choice_1: b02cb6682fc9
+  ev.ev_ormus_consequence_b.choice_1_result: fae3d00faef9
+  ev.ev_ormus_consequence_b.choice_2: 9cf692ad97c1
+  ev.ev_ormus_consequence_b.choice_2_result: a73ae8df0168
+  ev.ev_ormus_consequence_b_resolution.title: a895fd5166bf
+  ev.ev_ormus_consequence_b_resolution.body: 67b7daa0693c
+  ev.ev_ormus_consequence_b_resolution.choice_1: 87f7ffffe6c1
+  ev.ev_ormus_consequence_b_resolution.choice_1_result: fff1dca20497
+  ev.ev_ormus_a_followup.title: baf621e7b0fa
+  ev.ev_ormus_a_followup.body: a19e1d3d2f76
+  ev.ev_ormus_a_followup.choice_1: bdf845f4763d
+  ev.ev_ormus_a_followup.choice_1_result: ffdbf1481b1f
+  ev.ev_ormus_a_followup.choice_2: 43655bd07d5f
+  ev.ev_ormus_a_followup.choice_2_result: 1d1944fe4b8e
+  ev.ev_ormus_a_followup.choice_3: 763f412b297b
+  ev.ev_ormus_a_followup.choice_3_result: b8cdbaf9897f
+  ev.ev_ormus_b_followup.title: ed7fbf602805
+  ev.ev_ormus_b_followup.body: 9d39b84e26e6
+  ev.ev_ormus_b_followup.choice_1: 597326d5e431
+  ev.ev_ormus_b_followup.choice_1_result: b6ca3415b558
+  ev.ev_ormus_b_followup.choice_2: bbfe22091142
+  ev.ev_ormus_b_followup.choice_2_result: e42558c75bc1
+  ev.ev_ormus_b_followup.choice_3: bf6b08f8a016
+  ev.ev_ormus_b_followup.choice_3_result: 88838cb1bd21
+  ev.ev_ormus_c_followup.title: f9c128085600
+  ev.ev_ormus_c_followup.body: 309630a20a80
+  ev.ev_ormus_c_followup.choice_1: 956a2c0eb549
+  ev.ev_ormus_c_followup.choice_1_result: f1671d72f648
+  ev.ev_ormus_c_followup.choice_2: 45d76339333a
+  ev.ev_ormus_c_followup.choice_2_result: 9b3a6cd34e2c
+  ev.ev_ormus_c_followup.choice_3: 708752d04bf5
+  ev.ev_ormus_c_followup.choice_3_result: 21fd237fcddf
+  ev.ev_ormus_mentor_followup.title: 27260e3e591c
+  ev.ev_ormus_mentor_followup.body: e4c1a03183b2
+  ev.ev_ormus_mentor_followup.choice_1: 846c3587f52b
+  ev.ev_ormus_mentor_followup.choice_1_result: 33e90df92525
+  ev.ev_ormus_mentor_followup.choice_2: 857170edfa97
+  ev.ev_ormus_mentor_followup.choice_2_result: c9523e0e241a
+  ev.ev_ormus_mentor_followup.choice_3: 9ac8a8720f6c
+  ev.ev_ormus_mentor_followup.choice_3_result: a0a1e3d10c88
+  ev.ev_ormus_consequence_a_resolution.choice_2: 2e1107537087
+  ev.ev_ormus_consequence_a_resolution.choice_2_result: ea8e3591140c
+  ev.ev_ormus_consequence_b_resolution.choice_2: a7e0857fb64a
+  ev.ev_ormus_consequence_b_resolution.choice_2_result: aea2a0d7cc10
+  ev.ormus.netweight.title: f4508473b3ca
+  ev.ormus.netweight.body: 5ce7cfae4594
+  ev.ormus.netweight.choice.finish: 331a805a3962
+  ev.ormus.netweight.result.finish: 0a1041b356d5
+  ev.ormus.netweight.choice.learn: 139192edc4bf
+  ev.ormus.netweight.result.learn: f85f8f53c1b1
 ---
 
 ## city.ormus.name
@@ -118,444 +118,438 @@ stamps:
 
 ## ev.ormus.a.choice.pearl_diver
 
-问分拣珍珠的人去哈剌图怎么走
+向她打听哈剌图的位置
 
 ## ev.ormus.a.choice.toll
 
-付 3 银，给珍珠贝壳单独入账
+替她付 3 银，把壳另算
 
 ## ev.ormus.a.choice.watch_ships
 
-在守望墙上看船一天
+上守望墙看一天船
 
 ## ev.ormus.b.choice.ginger
 
-花 3 银买小份干姜吃
+只花 3 银买点干姜嚼
 
 ## ev.ormus.b.choice.pepper
 
-花 150 银买下整件胡椒
+自己尝一粒，付 150 银买下整袋
 
 ## ev.ormus.b.choice.trade_routes
 
-问哈剌图与科比南的货路
+请脚夫指出哈剌图和科比南
 
 ## ev.ormus.c.choice.guide
 
-花 1.5 银请向导教两天看风
+付 1.5 银，跟向导学两天辨风
 
 ## ev.ormus.c.choice.observe
 
-看看邻居怎样收拾避风
+跟着邻居，看他们去哪儿
 
 ## ev.ormus.c.choice.wait
 
-在屋里等三天风过
+躲进凉屋等三天
 
 ## ev.ormus.entry.choice.customs
 
-花两天在税署办清货单
+先去税署报货
 
 ## ev.ormus.entry.choice.lore
 
-留一天听领航人讲港口
+跟领航人上船
 
 ## ev.ormus.entry.choice.market
 
-花 146 银买整批大马士革钢材
+接手那批大马士革钢
 
 ## ev.ormus.a.body
 
-港口税秤旁，书记正称一包封好的货。分拣珍珠的妇人提着浅篮等候，儿子把贝壳数量写在纸角，纸却被水罐洇湿了。“贝壳又不会自己少。”他嘟囔。母亲还是让他重数一遍。
+税吏把手伸进船上卸下的贝壳，捞出一颗珍珠。
 
-你问这些贝壳从哪儿来。妇人指向海峡另一边，说她认识哈剌图一带办船和采珠的人。书记说这篮珍珠贝壳进作业院还要单独入账，收 3 银。妇人问你这篮货办过没有，办好才好进去；男孩翻了下眼睛，还是把篮子搬回阴凉处重数。
+“这一篮得按珠子收税。”
 
-墙上的守望人高声报下一艘船的名字，书记又去看新货。男孩数完贝壳，母亲递给他一块干木板：“这回写在上面，别靠水罐放。”
+拣珠妇人摊开双手。“你再捞一颗，我把整篮都送给你。要不，空壳另算。”
+
+“另开一笔，三银。谁出？”
 
 ## ev.ormus.a.title
 
-税秤旁的珍珠篮
+一篮珠光
 
 ## ev.ormus.b.body
 
-香料仓里，一位来自印度的商人正查看儿子系在麻袋上的木牌。孩子把船名写到了买主名字的位置。“两个名字都要有。”父亲说，递给他一块干净牌子。老脚夫把刚抬到门口的麻袋搬回来，免得送错驮队。
+印度来的香料商刚解开一袋胡椒，帘后就响起一串喷嚏。
 
-商人整件胡椒货开价 150 银。旁边摊上，他的妻子卖一小份干姜，3 银；她把一片放在火旁稍稍烘热，递来让你闻。你问货物怎样往前走，脚夫讲了去哈剌图的船，也说了往科比南走的内陆商队。
+“您听听，多冲！”
 
-儿子把船名和买主分别写好。母亲在摊前喊他，问给旅人的姜准备好了没有。他看看你，又看看父亲，等着给下一只货袋系牌。
+老脚夫低声说：“叫他把帘子揭开。上回他儿子在后头，足足打了半个时辰。”
 
 ## ev.ormus.b.title
 
-香料仓的木牌
+胡椒在打喷嚏
 
 ## ev.ormus.c.body
 
-一阵热风吹进港边巷子，卖椰枣的人正扎紧摊上的遮阳布。姐姐把水罐往屋里搬，小儿子说自己能抱一只。她挑了最小的给孩子，又请你搭手搬那两只沉的。摊主看见屋顶外扬起沙，喊住熟悉风向的向导。
+卖枣人忽然收了摊。你伸手去拿最后一把枣，他连筐都塞给你。“拿去，别挡路！”
 
-“晚饭前会停吗？”男孩问。向导说得再看一会儿天，不能光凭眼下这一阵判断。你问大家关门后在哪里避热，姐姐领你看下层的凉屋，水罐都放在那里。邻居也坐在屋里，正缝一块被风扯坏的布。
-
-向导愿意收 1.5 银，陪你花两天辨认天气；若风不退，这家人也能让你在屋里等上几天。卖枣人拉紧最后一个结，问姐姐水罐是否都搬进来了。
+花园里，几家人已经坐进水渠，只露着脑袋。向导从凉屋里探出头。“刚来？连风的味道都没闻出来？”
 
 ## ev.ormus.c.title
 
-热风吹进巷子时
+热风过境
 
 ## ev.ormus.entry.body
 
-忽鲁谟斯的埠头，一位商人的女儿正在查一批从船上转到驮队的钢材。父亲把数量写在木牌上，她却发现有一包没挂牌。“这样往内陆送，回头有人会把它算两次。”父亲叫脚夫先把那包搬回干地，等她核清。
+有人在给船穿针引线。
 
-不远处，领航人正给一个年轻水手讲潮水。水手急着开船，母亲还没带饭过来。“她比你更熟这个埠头。”领航人说。母亲端着盖好的碗出现，先问船上有没有备足水。你帮脚夫把钢材挡离水花，等商人父女商量好木牌该怎么写。
+你蹲下去看。两块船板之间，椰壳纤维搓成的绳子绷得笔直。船工吐掉嘴里的线头。“怎么，你那边的船少了颗钉子，也有人围着看？”
 
-商人整批大马士革钢材开价 146 银。其他货去税署办清要两天，领航人稍后也愿意说说这港口的事。女孩扎牢木牌，又伸手扯了扯绳结，才让脚夫把货抬走。
+岸上一个商人急着脱手整批大马士革钢材。领航人却朝你招手。“上来。让你看看这条船怎么运马。”
 
 ## ev.ormus.entry.title
 
-忽鲁谟斯的埠头
+一艘缝起来的船
 
 ## ev.ev_ormus_entry.choice_1_result
 
-你在税署待了两天，帮书记把木牌和货包逐一对上。商人的女儿指给你看哪些货要往内陆走；你把忽鲁谟斯记进地图。一位分拣珍珠的妇人来问，这批货办好了没有。
+两天里，你把税署到各个泊位的路摸了个遍。领到盖印的文书时，一个抱着贝壳篮子的孩子正踮脚往窗里看。
 
 ## ev.ev_ormus_entry.choice_2_result
 
-你留一天听领航人和水手讲看潮、备水，把他们说的事记下来。水手母亲又端来一碗饭；你快记完时，领航人的副手带着风向消息找来了。
+船工把兽皮铺在货堆上，马匹踩着皮子站稳了。天黑时你才敢松开栏杆。领航人笑道：“你倒比马难伺候。”
 
 ## ev.ev_ormus_entry.choice_3_result
 
-你花一天查清整批钢材，付了 146 银。商人的女儿给你写好明细，让脚夫把货搬到干燥的地方。你把这笔买卖和埠头见闻记进笔记。
+你验过最后一包钢，船工还在缝船。见你盯着他手里的线轴，他笑了。“你这批货要出海，照样得靠我这根线。”
 
 ## ev.ev_ormus_mentor_astrodice.choice_1_result
 
-你付了 70 银，跟领航人学了七天三枚星骰的名字和读法。侄女每天晚上让你按次序收好骰子，父亲每次练习前都先问当天的潮水。结课时，他约你在埠头再见一次。
+七天，70 银。你学会了认三枚骰子的记号。最后一课，领航人把杯子收了回去。“掷完一次，手离桌。”
 
 ## ev.ev_ormus_mentor_astrodice.choice_2_result
 
-领航人把骰子递给你看，侄女念出每一面的记号。他讲了自己怎样先把问题问清，又转身去核船上的水和当下的风。你把这套说法记下来。
+“他要的答案。”领航人把六次的骰面排给你看。“你猜他为什么还想掷第七次？”
 
 ## ev.ev_ormus_astrodice_tide.choice_1_result
 
-你在领航人旁掷下三枚骰子。侄女读出图形，又问出船前你还要核哪几件事。你说出自己的打算，和他们一起把这一卦解完。
+骰子停稳。船长听完你的解读，朝候在岸边的船工打了个手势。
 
 ## ev.ev_ormus_astrodice_tide.choice_2_result
 
-你改向船长问潮水。船长看了水痕，叫水手把货扎紧，说做完这一步就能离岸。你把这次出船记在笔记里。
+船长把骰子往兜里一揣。舵手早已招呼人来搬货了。
 
 ## ev.ev_ormus_a.choice_1_result
 
-你付了 3 银，书记将这篮珍珠贝壳与先前的货单分开登记。分拣珍珠的儿子领你走作业院干燥的一边，母亲又介绍了几位做事的人。你记下港口见闻；书记说晚些还可给你看这本账。
+你放下 3 银。妇人把篮子整个倒扣过来。满地的空壳响过一阵，最后滚出来的，是税吏刚才掉进去的一枚铜钱。
 
 ## ev.ev_ormus_a.choice_2_result
 
-分拣珍珠的妇人讲了哪些船横渡去哈剌图，也说了谁熟悉采珠人下水的海面。你将哈剌图记进地图，记下她说的走法。
+她捡了两片壳，一片当忽鲁谟斯，一片当哈剌图。你照样把两处画进图里。
 
 ## ev.ev_ormus_a.choice_3_result
 
-你在守望墙上待了一天，听守望人讲不同潮水里哪些船能进港。下方，男孩终于数完了贝壳。你记下港口工人的说法，留住登墙看船的见闻。
+一艘卸完珍珠的船吃水依旧很深。守望人说，底下还压着整舱香料。
 
 ## ev.ev_ormus_b.choice_1_result
 
-你付了 150 银买下整件胡椒。商人和脚夫核过木牌上的船名、买主名字，再把货搬到分给你的仓位。商人请你稍后看看仓库里间。
+你付了 150 银，正想说声成交，先打了个响亮的喷嚏。帘后传来一声喝彩。
 
 ## ev.ev_ormus_b.choice_2_result
 
-你付了 3 银，把烘热的小份干姜吃下。商人妻子倒水给你，儿子把改好的木牌拿来给她看。你有了精神继续走，也记住了这家香料摊。
+一小片干姜下肚，胃里暖和起来。你又精神了些，商人却望着那 3 银叹了口气。
 
 ## ev.ev_ormus_b.choice_3_result
 
-脚夫讲了去哈剌图的船，以及往科比南的驮队在哪座院子集合。你把两处地方记进地图，也记下胡椒在仓库里怎样换手。
+他在图上圈出两地。“去哈剌图找船，去科比南找骆驼。买胡椒嘛，别找他儿子。”
 
 ## ev.ev_ormus_c.choice_1_result
 
-你付了 1.5 银，跟向导看了两天天气。他让你把天色和埠头水面一起看，开窗前还问卖枣人的姐姐她观察到什么。你记下这些经验，约好再去请教。
+两天里，向导只收了你 1.5 银，却吃掉半筐枣。到第二天傍晚，你先闻到了那股烘热的沙味。
 
 ## ev.ev_ormus_c.choice_2_result
 
-你在这家人屋里等了三天。男孩每天早晨把小罐搬下去，风停后，母亲又让他抱回楼上。你歇过这阵，准备好走下一段路。
+第三天清早，门一开，凉气扑到脸上。卖枣人来收筐，往你手里又塞了一把枣。
 
 ## ev.ev_ormus_c.choice_3_result
 
-你看邻居们扎布、关窗、搬水。卖枣人指给你看第一阵风从遮阳布哪里钻进来；你记下他们的做法，也记住港边巷子忽然安静的那一天。
+一条小渠绕过城外的枣园。坐在水里的老人高声招呼你：“这边还有空！”
 
 ## ev.ev_ormus_consequence_a.title
 
-分拣珍珠的人记得的船名
+空壳也要船位
 
 ## ev.ev_ormus_consequence_a.body
 
-港税办清后，分拣珍珠的妇人来找你。儿子抱着数过的贝壳，接连问领航人的下一艘船有没有位置。妇人说，这篮子属于她的一位表亲，赶在下次开市前得送到对岸。“我认得一个领航人，或许肯带。”她说，“但船有没有空，还得问他。”
+“去对岸的船，还剩一个人的位置。”船主说。
 
-你问为什么要请你。她说书记见你帮忙核木牌，想找个能把船名抄清楚的人。儿子从潮湿的纸片上念名字，第一个字母洇开了。母亲让他凭记忆说，他倒背得出来，却担心领航人那边写法不同。
+抱篮子的男孩急得直跺脚。“我不坐！我娘要送的是这篮空壳。”
 
-妇人在新纸上写下两位认得那艘船的领航人，递给你。男孩盯着纸，等你答复。母亲叫他先把贝壳放到阴凉处，有了确定的船位再搬。
+“那更不成。空壳给得起船钱吗？”
 
 ## ev.ev_ormus_consequence_a.choice_1
 
-收下两位领航人的名字，去问船位
+问问还有谁肯载这篮货
 
 ## ev.ev_ormus_consequence_a.choice_1_result
 
-你拿着纸到领航人歇脚的地方问。一人认出船名，但答应前想先看那篮贝壳。妇人的儿子跑回去取，你跟着他走向阴凉处。
+男孩一把拉住你，直奔最小的那条船。
 
 ## ev.ev_ormus_consequence_a.choice_2
 
-谢过妇人，让他们自己去问
+让男孩回去请母亲来谈
 
 ## ev.ev_ormus_consequence_a.choice_2_result
 
-你谢过她，把纸还回去。妇人将它折好塞进儿子手里，说两人一起去找领航人。男孩小心提起篮子，走着还在练习那个船名。
+母亲听完，掀起袖子就来了。船主连忙给她让座。
 
 ## ev.ev_ormus_consequence_a_resolution.title
 
-贝壳篮子的船位
+船夫的扣子
 
 ## ev.ev_ormus_consequence_a_resolution.body
 
-领航人看过贝壳篮子，叫男孩指出上面的记号。男孩凭记忆念出船名，又把母亲重写的牌子给他看。“这回清楚。”领航人说，“对岸谁来接？”妇人报了表亲的兄弟和他摆摊的位置。
+小船的主人也嫌空壳占地方。男孩却指着他领口那颗泛着彩光的扣子。“我舅舅磨的。您去年还欠他两颗的钱。”
 
-脚夫喊了一声，船尾已经放着两只水罐。领航人看了看中间的空处，说篮子系牢就能放在那里。你问能否写张凭据，免得对岸认错货。他答应了，又请人去取税署的抄件。男孩立刻跑过去。
-
-母亲一直提着篮子，等那张纸回来才肯松手。她说你若有空，也欢迎留一天看他们怎样分贝壳、记数量；领航人此刻就能把船位定下来。
+船夫摸了摸领口。“他还在对岸做活？”
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1
 
-现在把篮子的船位定下来
+“正好。捎这一篮过去抵账。”
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1_result
 
-你和领航人核好牌子、凭据，把篮子系在两只水罐之间。男孩告诉母亲，自己记得它放在哪儿。你也收下一份写清船位的纸。
+船夫让出脚边的位置。男孩替他把松了的扣子按回扣眼里。
 
 ## ev.ev_ormus_consequence_b.title
 
-副手认得的暗礁
+同一片海，两块礁
 
 ## ev.ev_ormus_consequence_b.body
 
-领航人的副手拿着一块潮湿的帆布到埠头。他和姐姐都在上面画过同一处暗礁，偏偏各自看的是不同潮位。“两条线都留着，新水手会以为有两块礁。”姐姐说。副手解释，外面那条是退潮时他看见的边。
+副手在帆布上画了一条弧。他姐姐夺过炭笔，又画了一条。“你照这条线走，第一趟就得叫人来捞。”
 
-你问现在的船该认哪一道。姐姐叫来早上刚过海峡的老舵手。他指着水深的一边，讲了船被急流推向哪里。副手重画，姐姐按住布不让它卷起来。他问你能不能誊到干纸上，帆布的边已经洇花。
-
-入城时那个年轻水手把空饭碗拿回来了，母亲问他们的船今天会不会经过那处礁。副手先看了一眼风向，才把新图摊到你面前，请你替他看清。
+两人都说画的是港外那块黑礁。
 
 ## ev.ev_ormus_consequence_b.choice_1
 
-帮他们誊清礁石和潮水记号
+“你们各是什么时候看见它的？”
 
 ## ev.ev_ormus_consequence_b.choice_1_result
 
-你把水深的航道和礁石露出的潮位誊到纸上。姐姐拿老舵手的说法核了一遍，副手请你先保管，等他们再抄一份。
+“日出。”“正午。”他们对望了一眼，一齐去找旧潮表。
 
 ## ev.ev_ormus_consequence_b.choice_2
 
-谢过他们，临出船前再问
+“等上船再问掌舵的。”
 
 ## ev.ev_ormus_consequence_b.choice_2_result
 
-你谢过他们，把帆布留在领航人的桌边。副手说，等船长定了出发时辰再来问；姐姐把干纸收好，免得贴着湿布。
+你走出老远，两个人还在争那一小截弧线。
 
 ## ev.ev_ormus_consequence_b_resolution.title
 
-海峡航道的干纸抄件
+露出水面的那一截
 
 ## ev.ev_ormus_consequence_b_resolution.body
 
-副手的姐姐抄好两张干净的航道图，一张留给领航人，一张请年轻水手送给船长。水手在暗礁记号前停住。姐姐问是不是昨天路过的地方，他说是，却记不得当时潮水多高。
+姐姐把炭笔横过来，将两条弧之间涂成浅灰。
 
-老舵手带着行船记录来了，报出昨天的时辰。你把它添在图边。副手问起风后有没有人再看过那块礁，老舵手说清晨一只小渔船刚过，可以去打听。水手的母亲来取碗，催儿子先吃饭再跑去送图。
+“退潮时你看到这么大。涨潮，只剩这点黑。”
 
-副手愿意让你把警告带给等船的人。姐姐则要留一天，等下一艘船回来比对记号；若你愿意，她给你在桌边留个位置。她把两张图压在碗下，免得风又把纸吹跑。
+一个新水手探头看了看。“可我昨天过来，哪儿都没见黑的呀。”
 
 ## ev.ev_ormus_consequence_b_resolution.choice_1
 
-把航道提醒带给等船的人
+提醒候船的人，礁会整个没入水下
 
 ## ev.ev_ormus_consequence_b_resolution.choice_1_result
 
-你把写明潮位的图带给等船的人。一位船长对照自己的记号，谢你把时辰也说清；年轻水手终于坐下来吃饭。你留一份抄件，供下一次过海峡时看。
+副手追上你，手里举着那块帆布。最里头那条线旁，如今画着一圈白浪。
 
 ## ev.ev_ormus_a_followup.title
 
-税吏晾干的账本
+谁敢作证
 
 ## ev.ev_ormus_a_followup.body
 
-税吏把账本从水花边挪到了干桌上。分拣珍珠人的儿子帮他誊贝壳数量，每写一个数都先念出来。母亲在守望墙下核篮子，听见他漏了一行，便抬头喊他重看。税吏把账本转给你，指着货记号和船名怎样写在同一页。
-
-你问是不是每个旅人都记进去。“写得清，明天还能认出来，就记。”他说。男孩笑了，自己头一张纸还被水洇花着。母亲走上台阶，问去哈剌图的那艘船有没有入账；她认得领航人，也熟悉港外哪片水面常有采珠人。
-
-墙上守望人又报出一艘新船。税吏把笔交给男孩，让他先写完贝壳那一行。男孩盯着账页，嘴里又开始从头数，生怕漏掉母亲刚才提醒的那只篮子。
+税吏拈起那枚铜钱，脸上有点挂不住。“空壳归空壳。明天要是有人说我放走了一篮珠子，谁肯在账上留个名？”
 
 ## ev.ev_ormus_a_followup.choice_1
 
-请税吏把你的名字写进港口账
+“写我的名字。”
 
 ## ev.ev_ormus_a_followup.choice_1_result
 
-税吏把你的名字写在货记号旁，叫男孩念一遍。分拣珍珠的妇人从作业院认出你；港口的人也知道这批货该找谁问。你留住这段埠头见闻。
+妇人把笔递到你手里。你刚签完，身后几个排队的货主就为你让出一条路。
 
 ## ev.ev_ormus_a_followup.choice_2
 
-请分拣珍珠的人讲哈剌图在哪里
+“问问那位哈剌图来的船长。”
 
 ## ev.ev_ormus_a_followup.choice_2_result
 
-她隔着水面指向哈剌图，又说了哪位领航人近来去过。你把那个港口记进地图，也记下采珠人告诉你的事。
+船长点头作证，还在你的图上指了指自家的港口。“哪天来哈剌图，找我喝茶。”
 
 ## ev.ev_ormus_a_followup.choice_3
 
-在守望墙上陪守望人待一天
+花一天陪守望人查这船卸过什么
 
 ## ev.ev_ormus_a_followup.choice_3_result
 
-你在守望墙上待了一天，把进港船只和干账本上的记录一一对照。墙下，男孩渐渐能不靠税吏提醒就写好数量。你把港口见闻记下。
+守望人从日出数到日落。数得最清楚的，是那枚铜钱落地时税吏脸上变过几种颜色。
 
 ## ev.ev_ormus_b_followup.title
 
-第二批胡椒袋
+帘子后头
 
 ## ev.ev_ormus_b_followup.body
 
-商人的儿子把内仓的木牌重写了一遍。父亲叫他念新胡椒袋上的买主名字，他念对了，又发现船名没写。脚夫带来船上的记录，等孩子把那一栏补上。“现在知道这袋从哪儿来、送给谁了。”男孩说。
+帘子一掀，一个小伙子揉着鼻子走出来，脚边还有一袋。
 
-商人妻子在另一边查第二批货。这整件胡椒按 108 银卖，她要每只袋子的缝口都看过，才肯交给新买主。你问为什么和先前那批价不同。她摊开一页账，指给你看这艘船何时到港、仓里又存了多久；这只是眼前这批货的价，不是明天也照卖的保证。
+“这一袋归我，108 银。”
 
-脚夫还认得往科比南走的内陆驮队。男孩把木牌一律朝外摆，方便逐袋对数。他给你在桌边腾了个位置，若想留一天，可以看他们怎样核账、存货。
+他父亲气得换了种话骂他。老脚夫替你翻译：“他爹说，少了 42 银。”
 
 ## ev.ev_ormus_b_followup.choice_1
 
-花 108 银买下第二批整件胡椒
+再出 108 银，买下第二袋胡椒
 
 ## ev.ev_ormus_b_followup.choice_1_result
 
-你付了 108 银买下第二批整件胡椒。商人妻子最后检查袋口，儿子把新木牌念给你听。你带走货，也记住了这间香料仓。
+小伙子收好 108 银，亲自替你把第二袋扛出去。经过父亲身边，他才敢打下一个喷嚏。
 
 ## ev.ev_ormus_b_followup.choice_2
 
-请脚夫讲去科比南的驮队路
+请脚夫引见去科比南的驮队
 
 ## ev.ev_ormus_b_followup.choice_2_result
 
-脚夫带你去往科比南的驮队院，逐处说他常用的补水点。你摸清了这条内陆路，把走法和仓库见闻一起记下。
+脚夫掀起另一道帘子。去科比南的领队就坐在后面喝茶，一句话也没漏听。
 
 ## ev.ev_ormus_b_followup.choice_3
 
-留一天看他们怎样管仓
+留一天看父子俩怎么做买卖
 
 ## ev.ev_ormus_b_followup.choice_3_result
 
-你留一天，陪一家人核木牌、袋口和仓位。到傍晚，男孩把每个船名都写对了位置，母亲让他亲手合上账本。你留住这趟见闻。
+到了傍晚，两人换了位置。父亲躲在帘后，只需轻轻咳嗽一声，儿子就知道该开多少价。
 
 ## ev.ev_ormus_c_followup.title
 
-向导写下的风况
+门闩上的手
 
 ## ev.ev_ormus_c_followup.body
 
-跟向导看了两天风后，你又见他对着新起的一线云核昨天的记录。卖枣人的姐姐从凉屋里提上水罐，问现在能不能开窗。向导没急着答，先看屋顶那块布，问她松着的一角还动不动。
+“没风了。”卖枣人伸手去拨门闩。
 
-“还有一点。”她说。儿子想跑出去玩，她便把水罐交给他扶着，自己探头看巷子。你问像今天这种天，向导先看什么。他指向低处悬着的尘，又往内陆的起儿漫路上指。卖枣人听说那边有驮队在走，便问什么时候出发。
+向导看着你。“你也这么想？”
 
-向导把风况记录放在你和一家人中间。他正要给男孩讲今天哪些迹象还没消失，男孩先扶稳水罐，仰起头盯住屋顶的布角。
+门缝底下，一线细沙还在慢慢往里爬。
 
 ## ev.ev_ormus_c_followup.choice_1
 
-请向导讲热风来前的迹象
+指给他看门下的沙
 
 ## ev.ev_ormus_c_followup.choice_1_result
 
-向导指给你看低处的尘线，又让你留意大风来前屋顶布角怎样动。卖枣人的儿子跟着复述一遍；你记下这次讲解，也记住这阵风。
+向导点头。“再看梁上那根线。”细线贴着墙，正朝屋里轻轻飘。
 
 ## ev.ev_ormus_c_followup.choice_2
 
-问向导去起儿漫的内陆路
+“风过以后，去起儿漫怎么走？”
 
 ## ev.ev_ormus_c_followup.choice_2_result
 
-向导领你到驮队院，指明去起儿漫的内陆路，也说了哪里能补水。你已摸清这条路，记下他的走法。
+向导移开枣筐，在沙上画出一条通往起儿漫的山路。卖枣人替你补上了头一处歇脚地。
 
 ## ev.ev_ormus_c_followup.choice_3
 
-在凉屋里再等一天
+把门闩按回去，再等一天
 
 ## ev.ev_ormus_c_followup.choice_3_result
 
-你在凉屋里又和一家人待了一天。男孩自己把小水罐搬下去，风缓了又抱上来。你歇过这阵，对下一段路更有把握。
+第二天开门，门外堆起了齐膝高的沙。卖枣人一声不吭，把筐里最后一颗枣给了你。
 
 ## ev.ev_ormus_mentor_followup.title
 
-领航人的三枚骰子
+第七回
 
 ## ev.ev_ormus_mentor_followup.body
 
-埠头上，领航人把三枚星骰装进皮杯。侄女正誊你学课那七天的潮水记录，翻到第三天，问为什么没有风向记号。父亲想起来，那天船绳磨开了，他们根本没出港，便让她在空处写上缘由。
+七天过去，船长的船还在原处。
 
-你问是不是骰子叫他们等的。“是绳子。”领航人把旧绳头给你看。侄女请他临走前再给你掷一次，他说先数清船上的水罐。海峡另一边来的水手刚到，带着哈剌图的消息，愿意讲这一趟怎样走。
+“他怕海？”你问。
 
-领航人把皮杯放在桌上，去跟水手核水。侄女给你腾出座位，想请你留一天，陪她把星骰的说法和那几天实际记下的风潮逐页对照。
+“怕回家。他把女儿托我照看了八年。上次见面，她管他叫客人。”
+
+领航人把杯子扣在桌上。“今天他总算换了个问法。”
 
 ## ev.ev_ormus_mentor_followup.choice_1
 
-请领航人再陪你掷一次
+请领航人示范这最后一掷
 
 ## ev.ev_ormus_mentor_followup.choice_1_result
 
-水罐数完后，领航人陪你掷了一次。侄女把图形和你问的事抄在一起，送你一张作临别礼物。你记下在忽鲁谟斯学到的事。
+“他说，‘见了她，我头一句该说什么？’”领航人摊开手，把那只旧皮杯留给你。
 
 ## ev.ev_ormus_mentor_followup.choice_2
 
-请水手讲去哈剌图的海路
+向水手打听去哈剌图的航线
 
 ## ev.ev_ormus_mentor_followup.choice_2_result
 
-水手沿埠头带你走了一段，讲了去哈剌图的过海路，又指给你看哪位领航人正要带船过去。你已摸清这条海路，把走法记在潮水笔记旁。
+水手摊开海图，沿岸指到哈剌图。“这条路，他闭着眼也能走回来。”
 
 ## ev.ev_ormus_mentor_followup.choice_3
 
-留一天对照星骰和潮水记录
+等一天，看看他还来不来
 
 ## ev.ev_ormus_mentor_followup.choice_3_result
 
-你留一天陪侄女逐页对照，把每次问的事与船工实际见到的风潮写在一起。领航人回来又补了水罐数量，她也记进去。你对下一段航行准备得更有把握。
+隔天，船长和个小姑娘牵着手经过。两个人一步一停，忙着踢同一颗小石子。
 
 ## ev.ev_ormus_consequence_a_resolution.choice_2
 
-留一天看他们怎样分拣贝壳
+多留一天，看看哪些贝壳能磨扣子
 
 ## ev.ev_ormus_consequence_a_resolution.choice_2_result
 
-你在阴凉的桌边待了一天。男孩教你认每篮的记号，母亲又让他在晚饭前复核最后一遍。船名和收货人此时都写清了。
+男孩挑出一片毫不起眼的灰壳，翻过来一照，夕阳在上面变成了七种颜色。
 
 ## ev.ev_ormus_consequence_b_resolution.choice_2
 
-留一天等下一艘船来核对
+等一天，听下一班船怎么说
 
 ## ev.ev_ormus_consequence_b_resolution.choice_2_result
 
-你在领航人的桌边待了一天。小渔船的人说清早上礁石露在哪里，副手的姐姐改好两张图上的一笔，才让人带走。
+新来的船长摊开手。“黑礁？我们管它叫白沫滩。”姐姐咬着炭笔笑了。
 
 ## ev.ormus.netweight.title
 
-渔网缺的那块坠子
+网里的一只鞋
 
 ## ev.ormus.netweight.body
 
-渔船旁，一个女人在补网，弟弟翻篮子找缺的坠子。旧坠子是父亲用小块烧过的泥做的，最后一块昨天挂住石头裂了。弟弟说少一块也能出船，她把网一抖，给他看没有坠子的那角怎样浮起来。
+渔网破了个洞，鱼跑得一条不剩，倒兜上来一只绣花鞋。
 
-你问船今天是不是非走不可。“潮合适就走，”她说，“先把这角压住。”隔壁船的男孩借来一块坠子，却太沉。弟弟从篮中挑出一块小些的泥坠，请你扶着网眼，他把绳系上。女人在浅水里试了试，又叫弟弟把系绳缩短一点。
+补网的姑娘拎起来一看，冲远处大喊：“娘！你说掉进井里的那只鞋，在这儿呢！”
 
-她说，你若留一天陪他们补完网，可以付你 0.5 银；若时间紧，她也愿意当场教你坠子怎样排列。弟弟把松着的网角递到你手边，等你帮他扶住。
+岸上有人匆匆放下了帘子。
 
 ## ev.ormus.netweight.choice.finish
 
-留一天陪他们补好渔网
+帮她补一天网，挣半银
 
 ## ev.ormus.netweight.result.finish
 
-你留一天陪他们把坠子逐个系好。浅水里试过，网面终于沉得均匀；潮水变前，姐弟俩把网搬上船。女人付你 0.5 银，父亲做的旧坠子也还能接着用。
+傍晚，她给你 0.5 银。那只鞋已经洗干净了，旁边端端正正摆着另一只。
 
 ## ev.ormus.netweight.choice.learn
 
-问她坠子怎样排在网边
+“网边为什么少一颗坠子？”
 
 ## ev.ormus.netweight.result.learn
 
-她让你看少坠子的网角为什么浮起，又说每块坠子间隔多远。弟弟调最后一根系绳时，你把做法记下；隔壁男孩拿回了那块太沉的备用坠子。
+姑娘拿鞋跟往缺口一比，正合适。“您帮个忙，今天捞到什么，千万别跟我爹说。”

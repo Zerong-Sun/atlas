@@ -2,7 +2,7 @@
 unit: cotan
 lang: zh
 source: en
-source_rev: 3d860b7a1cd7
+source_rev: c5bc50827aa2
 status: translated
 translator: 人工校译
 notes: >
@@ -11,109 +11,109 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.cotan.twoscripts.result.learn: e7457a8a9412
-  ev.cotan.twoscripts.choice.learn: 59431a69473b
-  ev.cotan.twoscripts.result.work: 7e756ae0fbc9
-  ev.cotan.twoscripts.choice.work: a5ba4d16e08c
-  ev.cotan.twoscripts.body: f83d64faa6d3
-  ev.cotan.twoscripts.title: 84e43761265c
   city.cotan.name: 453bcf60be62
-  ev.cotan.a.choice.jade: 2a719ac450df
-  ev.cotan.a.choice.wade: 08052ae88369
-  ev.cotan.a.choice.watch: 72d8c0ccfbcb
-  ev.cotan.b.choice.dyes: f89918c6f88f
-  ev.cotan.b.choice.silk: e1111176081c
-  ev.cotan.b.choice.weave: 20145014adf4
-  ev.cotan.c.choice.explore: e0d89c7c6f39
-  ev.cotan.c.choice.fragment: 9b41b6d6538b
-  ev.cotan.c.choice.listen_elder: baf8460c8a62
-  ev.cotan.entry.choice.customs: c9b3649e4958
-  ev.cotan.entry.choice.lore: e932908e789f
-  ev.cotan.entry.choice.market: dfc489c4b742
-  ev.cotan.a.body: 33eda1fd686b
-  ev.cotan.a.title: a0dfaf30a556
-  ev.cotan.b.body: 2dc61f57dde9
-  ev.cotan.b.title: 66b4fc9a32f7
-  ev.cotan.c.body: 51e86a4d1e7a
-  ev.cotan.c.title: 562530a06726
-  ev.cotan.entry.body: abd5b2bf3094
-  ev.cotan.entry.title: 9d2a14b647d8
-  ev.ev_cotan_entry.choice_1_result: 64b5d96a317f
-  ev.ev_cotan_entry.choice_2_result: 5e8e1b9dc0ad
-  ev.ev_cotan_entry.choice_3_result: 00b812af7342
-  ev.ev_cotan_a.choice_1_result: 9eab3b1abc14
-  ev.ev_cotan_a.choice_2_result: 0ae697bc2e4f
-  ev.ev_cotan_a.choice_3_result: b890d9717881
-  ev.ev_cotan_b.choice_1_result: 102040db2943
-  ev.ev_cotan_b.choice_2_result: b8da3c42a6d9
-  ev.ev_cotan_b.choice_3_result: 4d97517c4ab1
-  ev.ev_cotan_c.choice_1_result: 91d46a87906e
-  ev.ev_cotan_c.choice_2_result: a2daf414c8b2
-  ev.ev_cotan_c.choice_3_result: 45985028bcd3
-  ev.ev_cotan_consequence_a.title: ce9bb7a665da
-  ev.ev_cotan_consequence_a.body: ba33b22beffd
-  ev.ev_cotan_consequence_a.choice_1: 2e805b603677
-  ev.ev_cotan_consequence_a.choice_1_result: 340a89995a88
-  ev.ev_cotan_consequence_a.choice_2: bda6d425317e
-  ev.ev_cotan_consequence_a.choice_2_result: 53d5a10b424f
-  ev.ev_cotan_consequence_a_resolution.title: ecd30a3f0b3a
-  ev.ev_cotan_consequence_a_resolution.body: 6548938753e4
-  ev.ev_cotan_consequence_a_resolution.choice_1: 0f8c85f0528b
-  ev.ev_cotan_consequence_a_resolution.choice_1_result: 2238889b7c6e
-  ev.ev_cotan_consequence_a_resolution.choice_2: 948c3dff43a7
-  ev.ev_cotan_consequence_a_resolution.choice_2_result: fe5c4a4b747a
-  ev.ev_cotan_consequence_b.title: e354aee0ad56
-  ev.ev_cotan_consequence_b.body: 8c2b9f45aeb4
-  ev.ev_cotan_consequence_b.choice_1: 6c770c6c7d73
-  ev.ev_cotan_consequence_b.choice_1_result: 7cce9deef5b2
-  ev.ev_cotan_consequence_b.choice_2: aeed32cbefbf
-  ev.ev_cotan_consequence_b.choice_2_result: 90162b6d7c41
-  ev.ev_cotan_consequence_b_resolution.title: bd2495e3bcc1
-  ev.ev_cotan_consequence_b_resolution.body: ad29d3f02d15
-  ev.ev_cotan_consequence_b_resolution.choice_1: 43d3c0dcf262
-  ev.ev_cotan_consequence_b_resolution.choice_1_result: 3f88e2602019
-  ev.ev_cotan_consequence_b_resolution.choice_2: 702953726f65
-  ev.ev_cotan_consequence_b_resolution.choice_2_result: a9c4b5b3454b
-  ev.cotan.mentor_closure.title: 83c63c0ba14e
-  ev.cotan.mentor_closure.body: 27643a7b72dc
-  ev.cotan.mentor_closure.choice_1: e910046d5dbd
-  ev.cotan.mentor_closure.choice_1_result: 298d75b6defd
-  ev.cotan.mentor_closure.choice_2: c308f3ce7b85
-  ev.cotan.mentor_closure.choice_2_result: fb8fbde7973d
-  ev.cotan.mentor_closure.choice_3: 8e18851e8bb8
-  ev.cotan.mentor_closure.choice_3_result: 768b25c721ac
-  ev.ev_cotan_a_followup.title: abe45c10d53c
-  ev.ev_cotan_a_followup.body: 212be1e4c717
-  ev.ev_cotan_a_followup.choice_1: 013e31a3fac1
-  ev.ev_cotan_a_followup.choice_1_result: 2b8866f49158
-  ev.ev_cotan_a_followup.choice_2: 9d003616545a
-  ev.ev_cotan_a_followup.choice_2_result: 827f9cecf904
-  ev.ev_cotan_a_followup.choice_3: 5c222aaca55c
-  ev.ev_cotan_a_followup.choice_3_result: 6814b38cc8c3
-  ev.ev_cotan_b_followup.title: abf82c6b0483
-  ev.ev_cotan_b_followup.body: 3a6b64ca2112
-  ev.ev_cotan_b_followup.choice_1: 1574cb754af6
-  ev.ev_cotan_b_followup.choice_1_result: 3e8b9ccaedb8
-  ev.ev_cotan_b_followup.choice_2: a0e77d4a1a85
-  ev.ev_cotan_b_followup.choice_2_result: 15e4863973d8
-  ev.ev_cotan_b_followup.choice_3: c324c9fac7dc
-  ev.ev_cotan_b_followup.choice_3_result: 44eeb1ddf036
-  ev.ev_cotan_c_followup.title: a5369ff5b470
-  ev.ev_cotan_c_followup.body: 0b57a7999d20
-  ev.ev_cotan_c_followup.choice_1: 3b1aaf859dba
-  ev.ev_cotan_c_followup.choice_1_result: 0993b51f8f8e
-  ev.ev_cotan_c_followup.choice_2: 32942bf51e64
-  ev.ev_cotan_c_followup.choice_2_result: 69fb2562f61c
-  ev.ev_cotan_c_followup.choice_3: d4139c80ea30
-  ev.ev_cotan_c_followup.choice_3_result: 2dd230497a8e
-  ev.ev_cotan_mentor_followup.title: 33f416d7f208
-  ev.ev_cotan_mentor_followup.body: dd14dc1aa732
-  ev.ev_cotan_mentor_followup.choice_1: e8eacefd450c
-  ev.ev_cotan_mentor_followup.choice_1_result: 010c67bd7395
-  ev.ev_cotan_mentor_followup.choice_2: f4521c1d69a1
-  ev.ev_cotan_mentor_followup.choice_2_result: 335614b715a4
-  ev.ev_cotan_mentor_followup.choice_3: 7ba5be056572
-  ev.ev_cotan_mentor_followup.choice_3_result: 537df29fee1b
+  ev.cotan.a.choice.jade: ba8e545a1265
+  ev.cotan.a.choice.wade: e1c031953821
+  ev.cotan.a.choice.watch: 99554dc5d434
+  ev.cotan.b.choice.dyes: dffdb2c5a0d2
+  ev.cotan.b.choice.silk: 9c1d3fef932e
+  ev.cotan.b.choice.weave: e90cc30c5f57
+  ev.cotan.c.choice.explore: bf4e3c5cef6b
+  ev.cotan.c.choice.fragment: 8ed49752ce88
+  ev.cotan.c.choice.listen_elder: dd506e2f0f54
+  ev.cotan.entry.choice.customs: 175c463234f3
+  ev.cotan.entry.choice.lore: 802c51224544
+  ev.cotan.entry.choice.market: 0ab585966e9b
+  ev.cotan.a.body: 3d376a7bcd2c
+  ev.cotan.a.title: 16201c909cca
+  ev.cotan.b.body: e8098e6a903c
+  ev.cotan.b.title: 2df23782aed2
+  ev.cotan.c.body: e21f882be3e9
+  ev.cotan.c.title: ba9911ba350a
+  ev.cotan.entry.body: 2c7101af7c12
+  ev.cotan.entry.title: b98e12f30189
+  ev.ev_cotan_entry.choice_1_result: 057244dd4027
+  ev.ev_cotan_entry.choice_2_result: 860b266f439f
+  ev.ev_cotan_entry.choice_3_result: 77033a6fcdc5
+  ev.ev_cotan_a.choice_1_result: 3cf1aaf09ab9
+  ev.ev_cotan_a.choice_2_result: a10599c4e0fe
+  ev.ev_cotan_a.choice_3_result: bf41c2b28bc9
+  ev.ev_cotan_b.choice_1_result: f62d3d4a5c3b
+  ev.ev_cotan_b.choice_2_result: ac1c98298f04
+  ev.ev_cotan_b.choice_3_result: ae3c455a9450
+  ev.ev_cotan_c.choice_1_result: 2761b0c832de
+  ev.ev_cotan_c.choice_2_result: 0b939d848af9
+  ev.ev_cotan_c.choice_3_result: d07e059504d6
+  ev.ev_cotan_consequence_a.title: 4beec016637b
+  ev.ev_cotan_consequence_a.body: 91a09ecd7517
+  ev.ev_cotan_consequence_a.choice_1: f5e7c407d690
+  ev.ev_cotan_consequence_a.choice_1_result: 1a8daec5ea81
+  ev.ev_cotan_consequence_a.choice_2: da04c443a440
+  ev.ev_cotan_consequence_a.choice_2_result: 50dc3ee82409
+  ev.ev_cotan_consequence_a_resolution.title: 79327b6f6ee9
+  ev.ev_cotan_consequence_a_resolution.body: a320631ffc56
+  ev.ev_cotan_consequence_a_resolution.choice_1: b4faf83409d0
+  ev.ev_cotan_consequence_a_resolution.choice_1_result: 8dacfe74be22
+  ev.ev_cotan_consequence_a_resolution.choice_2: 9655a2900df6
+  ev.ev_cotan_consequence_a_resolution.choice_2_result: 77d7b8357616
+  ev.ev_cotan_consequence_b.title: ebdd8ff4686c
+  ev.ev_cotan_consequence_b.body: 748f3d43d7b0
+  ev.ev_cotan_consequence_b.choice_1: edb02683cb4b
+  ev.ev_cotan_consequence_b.choice_1_result: b3fac47c5161
+  ev.ev_cotan_consequence_b.choice_2: c3f283a0642e
+  ev.ev_cotan_consequence_b.choice_2_result: 49771479acf0
+  ev.ev_cotan_consequence_b_resolution.title: 5aa38fb9fee6
+  ev.ev_cotan_consequence_b_resolution.body: 495ad10d69d5
+  ev.ev_cotan_consequence_b_resolution.choice_1: 25e77e33d8d4
+  ev.ev_cotan_consequence_b_resolution.choice_1_result: 0fbfa681e526
+  ev.ev_cotan_consequence_b_resolution.choice_2: 73d5ae825b89
+  ev.ev_cotan_consequence_b_resolution.choice_2_result: 8665e4b516c0
+  ev.cotan.mentor_closure.title: cebcb8ba7931
+  ev.cotan.mentor_closure.body: 34cfc776e7ae
+  ev.cotan.mentor_closure.choice_1: 91b8a63d3ff1
+  ev.cotan.mentor_closure.choice_1_result: 98841fdfdb9c
+  ev.cotan.mentor_closure.choice_2: f8f881605567
+  ev.cotan.mentor_closure.choice_2_result: 23dd48c40287
+  ev.cotan.mentor_closure.choice_3: ebdf8cc00bc4
+  ev.cotan.mentor_closure.choice_3_result: fb51af73986b
+  ev.ev_cotan_a_followup.title: 22edef300b91
+  ev.ev_cotan_a_followup.body: d6e95dacdcd4
+  ev.ev_cotan_a_followup.choice_1: f4d10b65a392
+  ev.ev_cotan_a_followup.choice_1_result: 945cc7dfa48b
+  ev.ev_cotan_a_followup.choice_2: 2e5e7346e872
+  ev.ev_cotan_a_followup.choice_2_result: 58995edfd975
+  ev.ev_cotan_a_followup.choice_3: 8159b11a92fa
+  ev.ev_cotan_a_followup.choice_3_result: 7b6d3ad8cd12
+  ev.ev_cotan_b_followup.title: 3ce59899cc2a
+  ev.ev_cotan_b_followup.body: e5fbe03c1a4e
+  ev.ev_cotan_b_followup.choice_1: 898e8146b81f
+  ev.ev_cotan_b_followup.choice_1_result: f1fbd030f0aa
+  ev.ev_cotan_b_followup.choice_2: 5724fba3b073
+  ev.ev_cotan_b_followup.choice_2_result: ce369004ec28
+  ev.ev_cotan_b_followup.choice_3: 1566a24ac212
+  ev.ev_cotan_b_followup.choice_3_result: 7d9265a73308
+  ev.ev_cotan_c_followup.title: e78c80227016
+  ev.ev_cotan_c_followup.body: 4a9df287fed6
+  ev.ev_cotan_c_followup.choice_1: eedfbfbe99ef
+  ev.ev_cotan_c_followup.choice_1_result: 28bc619566b5
+  ev.ev_cotan_c_followup.choice_2: 2fae9ceed1f0
+  ev.ev_cotan_c_followup.choice_2_result: 167aea5cd4c2
+  ev.ev_cotan_c_followup.choice_3: 18c478f6721d
+  ev.ev_cotan_c_followup.choice_3_result: 47596a0923b8
+  ev.ev_cotan_mentor_followup.title: 5c6821739a74
+  ev.ev_cotan_mentor_followup.body: d61740c43bc3
+  ev.ev_cotan_mentor_followup.choice_1: 55b99bd26e17
+  ev.ev_cotan_mentor_followup.choice_1_result: 5602d1438904
+  ev.ev_cotan_mentor_followup.choice_2: 6ba71362b152
+  ev.ev_cotan_mentor_followup.choice_2_result: 6cd1cddadd97
+  ev.ev_cotan_mentor_followup.choice_3: 395ccd32b209
+  ev.ev_cotan_mentor_followup.choice_3_result: 380160200332
+  ev.cotan.twoscripts.title: a8135aa4348a
+  ev.cotan.twoscripts.body: 5a88cb559af2
+  ev.cotan.twoscripts.choice.work: f9607f8e3040
+  ev.cotan.twoscripts.result.work: de6664e34cfa
+  ev.cotan.twoscripts.choice.learn: 54198c12676a
+  ev.cotan.twoscripts.result.learn: 7ef473fec95a
 ---
 
 ## city.cotan.name
@@ -122,466 +122,410 @@ stamps:
 
 ## ev.cotan.a.choice.jade
 
-花一百三十五银买优素福封好的玉货
+买羊脂玉
 
 ## ev.cotan.a.choice.wade
 
-留一天学着看这段浅河
+赤脚下河摸
 
 ## ev.cotan.a.choice.watch
 
-在岸上听年长洗石人讲
+问玉从哪儿来
 
 ## ev.cotan.b.choice.dyes
 
-花一点二银买染色样料
+买染样
 
 ## ev.cotan.b.choice.silk
 
-花一百银买织好的整匹丝绸
+买一匹绸
 
 ## ev.cotan.b.choice.weave
 
-留一天看姐妹俩怎样织
+跟她哼唱
 
 ## ev.cotan.c.choice.explore
 
-留三天修渠边旧墙
+沿墙挖
 
 ## ev.cotan.c.choice.fragment
 
-收下家人留下的彩陶小片
+拾起彩片
 
 ## ev.cotan.c.choice.listen_elder
 
-听拉赫曼母亲讲田边旧事
+请老人辨认
 
 ## ev.cotan.entry.choice.customs
 
-留两天学着核河道货单
+替搬玉的姑娘记数
 
 ## ev.cotan.entry.choice.lore
 
-花一天看萨米拉家收的河石
+去丝坊帮忙洗丝
 
 ## ev.cotan.entry.choice.market
 
-花一百三十五银买整包玉货
+向贩玉人买一包籽玉
 
 ## ev.cotan.a.body
 
-于阗附近的浅河湾，洗石人优素福把一盘河卵石倒在日光下。女儿阿米娜按表面记号分石，把一块有裂纹的放进光滑那堆。“再转过来看看。”父亲说。她淋了点水，才看见那道细缝。岸边等货的商人问还有没有整件玉货，优素福说封好的一包要一百三十五银。
-
-你问他们在哪里找石。优素福指着变动的水流，又问阿米娜今天那盘是从哪一处捞的。她记得沙洲，不记得确切位置。父亲带她走到高一点的岸上，先看明白水怎样绕过石堆，再决定要不要下去。另一位年长洗石人说，你若留到光线变了，他还能指给你看手上怎么认石。
-
-阿米娜拿来干布。优素福等商人核完封口，年长的洗石人则在你身边放下一只空木盘。
+洗石人拿一块玉同午饭里的羊脂比颜色。
 
 ## ev.cotan.a.title
 
-洗石人的木盘
+白得像什么
 
 ## ev.cotan.b.body
 
-于阗一间织坊里，法拉和祖莱卡姐妹正赶一段要送市场的丝。法拉伸手找镶边的蓝线，摸到的却是空线轴。祖莱卡说早饭后绕过一轴，姑母把它挪到阴处，免得颜色晒淡。“我说过的。”姑母道。法拉答：“听见了，数经线时又忘了。”
-
-你问有没有已经织好能卖的货。姑母指向另一整匹商货丝绸，价一百银，和姐妹手上这段分开放。她还有一小包染色样料，卖一点二银，靛蓝、茜草、红花、核桃壳都标了名。祖莱卡问样料要不要再包一层。姑母说先防潮，再怕晒。
-
-法拉找回蓝线轴，问你有空要不要坐一天，看她们怎样分着织完这道边。祖莱卡把凳子挪开，给你留了位置。
+织娘一停歌，梭子也停。
 
 ## ev.cotan.b.title
 
-找不到的蓝线
+少唱一句
 
 ## ev.cotan.c.body
 
-于阗城外一块浇过水的田边，农夫拉赫曼正清走压在低墙上的沙。这道墙护着水渠。母亲拿来上一场风后在自家田里捡到的彩陶片：“给孩子留着看看颜色。”拉赫曼想在下一轮水来前给墙加支撑。母亲提醒他，别把重石压在已经松动的旧砖上。
-
-你问这片地从前是什么。母亲听邻居讲过绿洲里更早的宗教建筑，自己只认得家人在田里找到的零碎东西。小孩指着陶片上的弯线问是不是一只手。她说也许是，碎片太小，看不准。拉赫曼请你帮忙量一处结实的地基，好安新的支撑。
-
-拉赫曼把量绳贴到结实的地面上。母亲递给孩子们一只陶杯，叫他们取水时绕开还湿着的墙根。
+第一锄下去，泥土里露出一双彩鞋。
 
 ## ev.cotan.c.title
 
-田边露出的旧墙
+田里长出一堵墙
 
 ## ev.cotan.entry.body
 
-于阗的入城院里，书记萨米拉正压着一册被水洇湿的货单。弟弟把它抱进屋，洗玉石的人却跟了进来，掌心还有两块河卵石。“你把我的名字写到商人的货包下面了。”他对萨米拉说。她核过记号：整包玉货归商人，河边搬运时洗石人搭过手。她请两人都在改正的那一行签名。
+于阗河滩，搬玉的姑娘拍了拍麻袋，掌心沾的河泥在袋上留下五道印子。“认准了。一袋算一趟，少算我就白跑了。”
 
-你问旅人在哪里歇脚。萨米拉指向水渠旁的人家，说今天去哪里打水最好，洗石人也能带你看。商人掀开包角，整件玉货要一百三十五银。弟弟问这些石头是否都出自同一条河。“收石的人不止一个，”商人说，“所以名字得记清。”
-
-萨米拉请你留两天看她核货单。弟弟想明天带你看母亲收着的旧河石。洗石人举起一罐刚打来的清水。萨米拉弟弟尝了一口，接着问去水渠该走哪边。
+岸上有人喊你去过秤，隔壁丝坊也缺双手。贩玉人看了一眼你的行囊。“还是来买玉的？”
 
 ## ev.cotan.entry.title
 
-于阗的河道登记册
+谁的手值钱
 
 ## ev.ev_cotan_entry.choice_1_result
 
-你留两天跟萨米拉核驮包姓名。弟弟学会把搬运人和货主的记号分开写。你把于阗记进地图和旅途笔记。后来那位洗石人又来找你，手上还有个记号想问。
+两天里你认熟了河滩每一处秤台。最后一车过秤，姑娘走到发钱的桌前，又退了回来。
 
 ## ev.ev_cotan_entry.choice_2_result
 
-萨米拉的弟弟带你看母亲架上收的河石。母亲记得每块是谁带来的，还让你摸水磨平的面和粗糙的背面。你花一天听一家人讲这些石头，记下于阗。后来，一位认得同一条水渠的织工也来问你问题。
+你端水，织工拧丝。快收工了，他把刚洗好的两绞白丝捧到日头底下，眉头越皱越紧。
 
 ## ev.ev_cotan_entry.choice_3_result
 
-你验过封好的玉货，付一百三十五银，又花一天安排装运。萨米拉把商人与你的名字分行写好，整包玉货才装进你的行囊。洗石人的搬运记号也仍留在册上。
+你泡了一天的手，才把石头上的河沙洗干净。贩玉人笑着给你包好。“今夜做梦还要挑呢。”
 
 ## ev.ev_cotan_a.choice_1_result
 
-你付一百三十五银买下整包商货。阿米娜又垫好包角，优素福签上交接记号，等候的商人才让开。玉货随你上路；那块有裂的卵石仍留在盘里，给女儿再练眼力。
+玉凉，手上还留着热油。
 
 ## ev.ev_cotan_a.choice_2_result
 
-你留一天陪优素福和阿米娜看浅滩。他们让你看水流一变，砂石怎样重新堆起；阿米娜还在另一块石头上找到相似的细纹。你脚暖过来时，已把河边的活计记进笔记。
+脚趾碰到一片凉滑的石床。
 
 ## ev.ev_cotan_a.choice_3_result
 
-年长的洗石人坐在你旁边，逐块把样石转向日光。他等优素福验完那包货，才谈石头怎样分；先把这段河湾看石的办法讲给你。过一阵，他又请你回来，帮他看另一只木盘。
+她指向上游那道白水。
 
 ## ev.ev_cotan_b.choice_1_result
 
-你付一百银买下织好的整匹丝绸。姑母验过布卷，系上写有你名字的小牌。法拉继续织未完的边，祖莱卡帮你把买下的货装好。
+量到末尾，她才唱完。
 
 ## ev.ev_cotan_b.choice_2_result
 
-你在姐妹俩身边待了一天。法拉给你看镶边花纹，祖莱卡叫你数梭子走过的次数，数到后来你也看出蓝线该落在哪里。姑母说你若再来，可以带你看染布院。
+每次换气都该换梭。
 
 ## ev.ev_cotan_b.choice_3_result
 
-你付一点二银买下标好的小样。姑母把靛蓝单独包好，交给你前还让你逐个念一遍名字。法拉笑说，自己那些线轴若也标得这么清，就不会找上半天。
+一束彩丝附着染方。
 
 ## ev.ev_cotan_c.choice_1_result
 
-你留三天帮拉赫曼在旧砖旁安好支撑。母亲带孩子们绕开新修的渠边。水终于平稳流过时，你把这家人的田和露出的旧墙写进笔记。
+沙下的寺院露出门槛。
 
 ## ev.ev_cotan_c.choice_2_result
 
-孩子们先照着画了小图，拉赫曼母亲才把自家篮里的彩陶片交给你。她说那道弯线也许是手，也许是叶。你小心包好，墙上结实的砖仍留在原处。
+一只画上去的脚正要跨步。
 
 ## ev.ev_cotan_c.choice_3_result
 
-拉赫曼母亲讲这道旧墙如何在她这些年里被沙埋住、又露出来。最小的孩子拿来另一块请她比一比。你记下她亲眼见过的事；她说改天还可以陪你沿高处田埂走一段。
+他记得墙上曾走过一队僧人。
 
 ## ev.ev_cotan_consequence_a.title
 
-洗石人的搬运记号
+石袋上的手掌
 
 ## ev.ev_cotan_consequence_a.body
 
-你在萨米拉的货单旁待了两天后，先前那位洗石人叫住你。他叫哈伦，是优素福的表亲，发现雨后两批搬运货都沾上相同的粉笔记号。“一批是我们抬的，另一批归渠对岸的人家，”他说，“若丢了箱子，别叫人找错门。”
-
-你问两批货还能不能分开。哈伦拿出一条系在箱把上的窄布。萨米拉弟弟记得车刚到时见过这布条。另一家女儿也来了，带着自家收据，指向纸上一处小裂口。哈伦说车轮当时擦过墙，这口子便留下了。几人的记忆对得上，萨米拉仍请他们把两张收据留着，等下一站也改好名字。
-
-哈伦愿意写封信给前头接货的搬运人。那家女儿问你能不能帮她把母亲名字清楚写在信外。
+搬玉的姑娘发现自己的掌印被盖了别人的名字。
 
 ## ev.ev_cotan_consequence_a.choice_1
 
-核好姓名，带上哈伦的信
+替她讨个说法
 
 ## ev.ev_cotan_consequence_a.choice_1_result
 
-你拿布条对过两张收据，又问哈伦下一处河道院由谁接信。他说出两位搬运人的名字，那家女儿把母亲姓名也写在旁边。萨米拉说，你出发前她会把誊清的一份送来。
+管事拿出工钱簿。
 
 ## ev.ev_cotan_consequence_a.choice_2
 
-让萨米拉收好两张收据
+悄悄教她留印
 
 ## ev.ev_cotan_consequence_a.choice_2_result
 
-你把更正留给萨米拉。哈伦和那家女儿等她把两种记号分行抄好。墨干后，两家各拿回自己的收据；你接着赶路。
+下次她会往绳结里塞根彩线。
 
 ## ev.ev_cotan_consequence_a_resolution.title
 
-河道信上的姓名
+错了手的工钱
 
 ## ev.ev_cotan_consequence_a_resolution.body
 
-萨米拉把写好的信送到河道院。哈伦在搬运记号下签了名，那家女儿补上母亲全名。“我差点写了大家平日叫她的小名。”女孩说。萨米拉答：“下一站也许有另一个人叫这个。”弟弟念信外的字，发现折痕遮住一个字母。哈伦打开信，又补写一次。
-
-你问前头的搬运人能否自己验箱。哈伦把窄布条重新系在对的把手上，还在信里画了另一家收据的裂口。女孩说，这样两批货都能对上，不必靠猜。母亲也来了，看过名字，谢大家在出发前把事理清。
-
-萨米拉请你带信先走。你若要花一天把记号抄进自己的本里，弟弟已经摆好一张干桌。
+领钱人按的是右手。姑娘举起左手，小指上缠着一圈线。“我搬的每袋玉都有这圈线的印。”
 
 ## ev.ev_cotan_consequence_a_resolution.choice_1
 
-带上萨米拉改好的信
+翻过麻袋，找小指上的线痕
 
 ## ev.ev_cotan_consequence_a_resolution.choice_1_result
 
-你收下改好的信。哈伦指给你看窄布条系在哪个把手上，女孩又让你认了一遍收据的裂口。到了下一站，你能把两家姓名和货物都交代清楚。
+第五道泥印里果然有一圈细白。管事把钱点给她，她这才扯掉线头。
 
 ## ev.ev_cotan_consequence_a_resolution.choice_2
 
-花一天誊下两批货的记号
+等搬夫们下工
 
 ## ev.ev_cotan_consequence_a_resolution.choice_2_result
 
-你花一天誊两张收据和信上的姓名。萨米拉弟弟拿原件核你的字，哈伦则把窄布条系回该系的箱把。改好的记录也留在你的本里。
+三个同伴回来替她签了名。
 
 ## ev.ev_cotan_consequence_b.title
 
-织工来问水渠
+哪股水洗丝
 
 ## ev.ev_cotan_consequence_b.body
 
-你看过萨米拉家收的河石后，织工法拉来问，你见没见过她们屋旁的水渠。姑母听人说浅水处容易卷进砂，怕漂丝时留痕。“洗石人说昨天还挺清，”法拉举起一段新织白布，“这道淡线却在这里。”妹妹祖莱卡猜也许是旧染缸留下的。
-
-你问能不能先试水，再洗下一段布。法拉从水渠打一罐，祖莱卡从院里的井打一罐，各放进一根素线。萨米拉过来帮她们看罐上的字；她自己刚把两批货的记号分清，不愿姐妹俩又把样水认反。丝线晾着，姑母叫她们把时辰写在每只罐旁，明天再取水，还能照着核一遍。
-
-法拉问你想不想带走她们的试水记录。祖莱卡说，先记清时辰和罐子来自哪里，往后别的织工也能对着看。
+“我把一整天的工夫洗黄了。”织工把两绞丝放下。“今早换了渠里的水，井水还剩半桶。”
 
 ## ev.ev_cotan_consequence_b.choice_1
 
-带走姐妹俩核过的试水记录
+各取一股水试洗
 
 ## ev.ev_cotan_consequence_b.choice_1_result
 
-你请姐妹俩先给两只罐写明来处，再誊试水记录。法拉记水渠取水时辰，祖莱卡记井水时辰，萨米拉核过名字。姑母说丝线干透后，会把最后结果送来。
+两绞挂到檐下，等干了便见分晓。
 
 ## ev.ev_cotan_consequence_b.choice_2
 
-把试水记录留在法拉织坊
+先别惊动渠主
 
 ## ev.ev_cotan_consequence_b.choice_2_result
 
-你把纸留给法拉。姑母把两根丝线挂在写好名字的罐旁，明早姐妹俩能在同一处光里再比。萨米拉回去记货单，知道她们不会认反水源了。
+织工点头，把黄丝染成金色。
 
 ## ev.ev_cotan_consequence_b_resolution.title
 
-晾干的两根丝线
+白得晃眼
 
 ## ev.ev_cotan_consequence_b_resolution.body
 
-法拉的姑母带来晾干的两根丝线。放进旧染缸的丝线留下淡线；用渠水洗的那根干了之后很干净。祖莱卡笑自己猜对了；法拉叫她先帮着刷缸，晚点再得意。萨米拉念出两只罐的标签，姐妹俩把结果写进织坊的本子。
-
-你问带线的布是不是得丢掉。姑母说布还结实，可以做衣服内衬；给客人的另有干净的一匹。法拉决定把缘由讲给买主听，不悄悄换过去。祖莱卡已经把旧缸抬到院外去刷。
-
-姑母给你一份试水记录。祖莱卡把干净丝线放在旧线旁，问法拉要不要赶在买主到来前再试一次刷过的染缸。
-
-法拉把另一段丝举向日光，让祖莱卡拿洗净的罐来，别再拿旧的。姑母点点头；姐妹俩下回做活，已经知道先查哪一步。
+井水洗的那绞比渠水洗的亮。
 
 ## ev.ev_cotan_consequence_b_resolution.choice_1
 
-把姐妹俩的试水办法带给别人
+带走两根作样
 
 ## ev.ev_cotan_consequence_b_resolution.choice_1_result
 
-你收下写清来处的记录。法拉在末尾写上织坊名字，往后有人不明白还能来问。祖莱卡举着干净的那根丝线，让你再看一眼；你把纸折好带上路。
+织工特意把井丝打了结。
 
 ## ev.ev_cotan_consequence_b_resolution.choice_2
 
-花一天再查一段丝
+留下换水
 
 ## ev.ev_cotan_consequence_b_resolution.choice_2_result
 
-你留一天陪姐妹俩洗、晾另一段丝。刷过的旧缸这回没留下淡线。祖莱卡记下结果，法拉把两段布都拿给买主看，才定好交货。
+你提了整天井水。最后一绞丝晾起来，织工盯了半晌，总算敢把它和昨天的白样挂到一起。
 
 ## ev.cotan.mentor_closure.title
 
-看井人的小桌
+一瓢学费
 
 ## ev.cotan.mentor_closure.body
 
-于阗河道旁的一口井边，看井人马哈茂德摆出三只陶杯。女儿说，旅人老把洗手的杯和喝水的认反。“那就在杯把上做记号。”他说。女儿指着杯子：“它们哪有把？”他笑起来，叫她找根有颜色的绳。洗石人抱罐来打水，站在一旁等他们分好。
-
-你问洗石人打过水后井里还剩多少。马哈茂德指着井壁上的水位记号，说每天早晨由谁先来看。女儿说昨天阴影里看不清，便在旁边放了一盏小灯。父亲请她挪远点，别让打水绳碰进井里。洗石人找来一块石头，把灯压稳。
-
-马哈茂德说你若留一天，可以看看几户人家怎样轮着用井。女儿已拿蓝绳系好喝水的杯，正问你这记号是不是够显眼。
+井边老人摆了三把空瓢。
 
 ## ev.cotan.mentor_closure.choice_1
 
-问马哈茂德下一处怎样备水
+问候老人
 
 ## ev.cotan.mentor_closure.choice_1_result
 
-马哈茂德先问你同行几人、带几头牲口，再指出走到下一段干路前该在哪里添水。女儿递来系蓝绳的杯子。你听明白了，也认得以后回来该问谁。
+他腾出一把凳子。
 
 ## ev.cotan.mentor_closure.choice_2
 
-花一天记各户用井时辰
+学听水声
 
 ## ev.cotan.mentor_closure.choice_2_result
 
-你留一天，记下洗石人、附近住户和路过商队各在何时用井。傍晚女儿查看水位，灯移过之后，记号倒更容易看清。马哈茂德说你若愿意，明早还可以来看第一次读数。
+三把瓢敲出三种深浅。他约你再来看井壁。
 
 ## ev.cotan.mentor_closure.choice_3
 
-谢过看井人，继续赶路
+谢过离开
 
 ## ev.cotan.mentor_closure.choice_3_result
 
-你谢过马哈茂德，继续上路。女儿先把系蓝绳的杯子递给洗石人，自己又反应过来，换成洗手用的那只。“还好记号看得见。”她说。父亲笑了。
+老人挥瓢送行。
 
 ## ev.ev_cotan_a_followup.title
 
-阿米娜的第二只木盘
+水退了一尺
 
 ## ev.ev_cotan_a_followup.body
 
-年长的洗石人把你叫回河边，阿米娜正抱来第二只木盘。每块石头旁她都放了小芦苇条，记着从哪段水里捡来。父亲优素福说芦苇干后会卷，让她先把地点抄下。“我记得住。”她说，手停在一块浅色石头上，才承认这块不确定是哪个河湾的。老人递给她一块干净木板。
-
-你问分完石头以后怎么办。优素福说商人会验石，若合订单，就买封好的整包商货。另一位河工要把货往西送，认得去叶尔羌路上几处换手的地方。阿米娜问车上能不能替她带封信给姨妈。河工说能，只要她把地址写清。
-
-阿米娜一边抄芦苇条上的记号，老人一边在你身旁坐下。他愿意等下一轮水位变化后，花一天教你看浅滩；河工则等着讲西行路。
+新露的石窝盛着一汪清水。
 
 ## ev.ev_cotan_a_followup.choice_1
 
-花一百三十五银买另一整包玉货
+整包收下
 
 ## ev.ev_cotan_a_followup.choice_1_result
 
-商人打开另一包封好的玉货，阿米娜照芦苇记号念出货签。你验过石头，付一百三十五银买下整包商货。优素福签好交接，河工帮你装稳，再带着阿米娜给姨妈的信往西走。
+洗石人把这趟收获包给你。
 
 ## ev.ev_cotan_a_followup.choice_2
 
-问河工去叶尔羌的路
+问西去玉路
 
 ## ev.ev_cotan_a_followup.choice_2_result
 
-河工讲去叶尔羌时，河边货物在哪些地方换手。阿米娜把姨妈地址写好，交父亲核过，再塞进他的信捆。车走前，你把叶尔羌记进地图。
+她朝驮玉的骡队一指。
 
 ## ev.ev_cotan_a_followup.choice_3
 
-留一天学洗石人怎样记浅滩
+学看水色
 
 ## ev.ev_cotan_a_followup.choice_3_result
 
-你留一天陪老人和阿米娜拿芦苇记号对着变化的河岸看。她终于在木板上改正那块浅色石头的来处。优素福谢你陪着学，河边一家人也记住了你。
+急流转暗的地方藏着深坑。
 
 ## ev.ev_cotan_b_followup.title
 
-姑母的染色架
+晒架下的尺
 
 ## ev.ev_cotan_b_followup.body
 
-法拉和祖莱卡的姑母邀你再进染布院，新织的第一道蓝边刚从架上取下。她把四块染色布头放在架上。祖莱卡说红花染出的红，挨着靛蓝显得太淡。姑母请她挪到远离窗子的地方再看：“现在呢？”祖莱卡承认，阳光透过薄布，刚才看错了。法拉还坐在织架前，喊她们比明白再决定下一根线。
-
-你问染料从哪儿来。来自喀什噶尔的商人送来核桃壳，收了钱就北行。他对法拉说，上次那匹布一路完好，只是外面的捆布松了。姑母说这回结得宽些。她还留一包标了名字的染色小样，若你想自己试，可以带走。
-
-祖莱卡请你把四块布一同举着，她去在包布上写商人名字。法拉说你若再留一天，她可以教你听织这道边时的节奏。
+姑母把一条绸挂得老高，怕孩子拿去做风筝。
 
 ## ev.ev_cotan_b_followup.choice_1
 
-收下标好名字的染色小样
+收好染样和绸料
 
 ## ev.ev_cotan_b_followup.choice_1_result
 
-姑母把小包染色样料给你，靛蓝仍单独包着。祖莱卡逐个念过标签，才放进你的行囊。法拉叫她也给织坊的架子写同样清楚的名字。
+她量足尺寸才剪。
 
 ## ev.ev_cotan_b_followup.choice_2
 
-问商人去喀什噶尔的路
+问北边卖给谁
 
 ## ev.ev_cotan_b_followup.choice_2_result
 
-商人讲去喀什噶尔的北行路，还指出上次货包在哪一站重新扎过。法拉把地名写下，下回好提前包紧。你也将喀什噶尔记进地图，祖莱卡随后写好了新标签。
+她指明北去的绸路。
 
 ## ev.ev_cotan_b_followup.choice_3
 
-留一天练织架上的节奏
+学织歌
 
 ## ev.ev_cotan_b_followup.choice_3_result
 
-你在织架旁待了一天。法拉放慢速度数边角花纹，祖莱卡送梭子时，你照着她的节奏念。姑母拿染色小样核过完工的蓝边，你把姐妹俩的做法写进笔记。
+孩子替你唱完最后一句。
 
 ## ev.ev_cotan_c_followup.title
 
-拉赫曼家的高田埂
+画里人往哪走
 
 ## ev.ev_cotan_c_followup.body
 
-拉赫曼母亲带你走上先前提到的高田埂。小路旁露出一截旧墙。孙子抱着一块彩陶片跑在前面，说昨天刮风后找到的。她叫孩子先放到自己掌心，免得绊在灌渠边上。孩子问上面的弯线是否和家里那块一样。“像，得把两块都画下来。”她说。
-
-你问旧路通向哪里。她记得父亲讲过往东去且末的人，只是自那时起田墙挪过几回。拉赫曼拿铲来清一段堵住的水渠，说可以指给你看哪条田埂现在还引水。墙根的土还湿，他不许大家在露出的旧砖旁乱挖。母亲也把孩子领回干燥处。
-
-她家篮里有一片松出来的彩陶，可以等画过图再交给你。拉赫曼愿意讲东行路；你若留一天，母亲还能说说这些年田埂怎样变。
+老人顺着田埂走，步子跟壁画里的人一样大。
 
 ## ev.ev_cotan_c_followup.choice_1
 
-收下家里画过图的彩陶片
+收下行列残片
 
 ## ev.ev_cotan_c_followup.choice_1_result
 
-孩子们先画下弯线，拉赫曼母亲才把那片松出来的彩陶交给你。她把新图和先前的图放在一起。你小心包好碎片，墙上结实的石砖没有动。
+僧衣一角留在你手上。
 
 ## ev.ev_cotan_c_followup.choice_2
 
-问拉赫曼去且末的路
+问东行香道
 
 ## ev.ev_cotan_c_followup.choice_2_result
 
-拉赫曼讲自家听东行旅人说过去且末的转弯处。母亲补充哪条旧田路如今让新水渠盖住了。你把且末记进地图，随后扶孩子稳稳跨过田埂。
+他指给你看朝客走过的土路。
 
 ## ev.ev_cotan_c_followup.choice_3
 
-留一天听高田埂的旧事
+记下寺名
 
 ## ev.ev_cotan_c_followup.choice_3_result
 
-你留了一天。拉赫曼清渠，母亲讲这些年高田埂怎样变，孩子们坐在她旁边比两张图。水重新通时，你把一家人讲的田边旧事记进笔记。
+每过一道埂，他就报一个名字。
 
 ## ev.ev_cotan_mentor_followup.title
 
-清早井壁的记号
+井壁的绿线
 
 ## ev.ev_cotan_mentor_followup.body
 
-你在第一支商队到来前回到马哈茂德的井边。女儿把小坠子系在绳上，慢慢探水位；今天坠子比昨天早碰到水。“上游下雨了吗？”她问。马哈茂德说有可能，但还想再看一天，才告诉大家水会更多。洗石人来了，说昨天高处的一道渠清得晚，水流也许因此变了。
-
-你问他们会不会把两种说法都记下。女儿先写自己量到的水位，再把洗石人见到的写在下面。父亲说，等下次降雨再对照。洗石人拿来一块光滑河石，压住被风吹起的纸角。
-
-马哈茂德愿意给你一块备用的做过记号的石子，也能细讲往东去培因的路。你若留到傍晚，女儿还会带你再量一次，看看井水一天怎样变。
+老人指着苔痕说水落了半尺。
 
 ## ev.ev_cotan_mentor_followup.choice_1
 
-收下马哈茂德做记号的河石
+接过临别礼
 
 ## ev.ev_cotan_mentor_followup.choice_1_result
 
-女儿把石上的记号抄进本子，马哈茂德才将备用河石交给你。你带着它，记得这家人先量井水，再决定明天该怎样告诉来客。
+他把包袱系紧，塞进你手里。
 
 ## ev.ev_cotan_mentor_followup.choice_2
 
-问马哈茂德去培因的路
+问玉从哪来
 
 ## ev.ev_cotan_mentor_followup.choice_2_result
 
-马哈茂德讲去培因的路，也指出离开河谷前哪里能添水。女儿把地名写在井账边。你将培因记进地图，洗石人也检查了自己的空罐。
+他在苔边画出东来的玉路。
 
 ## ev.ev_cotan_mentor_followup.choice_3
 
-留一天比早晚水位
+听河水的旧事
 
 ## ev.ev_cotan_mentor_followup.choice_3_result
 
-你留到傍晚，和马哈茂德女儿一起再量水位。变化不大，她把数字写在清早那行旁边。父亲谢你陪她核过，下一支商队来问时，他们说得更稳妥。
+讲到河改道，老人脚下的沙都画满了。
 
 ## ev.cotan.twoscripts.title
 
-木箱上的两个名字
+同货异名
 
 ## ev.cotan.twoscripts.body
 
-集市旁的小院里，迪拉拉婆婆正在教孙子抄棉布箱上的姓名。卖货人用家里惯用的字写了一行，又用下一站搬运人看得懂的字写了一行。孙子以为是两个货主。“看驮包号。”迪拉拉说。他找到两行下面相同的记号，又问名字为何长得这么不一样。
-
-你问第二种字是谁教她的。迪拉拉说，从前邻居常往东送信，教她怎样把地址写得让别人认得。孙子想给搬走的姨妈写纸条，嫌自己的字歪。迪拉拉递他一张空标签，叫他先写姨妈姓名。取布的搬运人来了，说可以等孩子练完这一行。
-
-迪拉拉说你若留一天替她核别的货签，付你零点八银。孙子也邀你坐一会儿，看他怎样把姨妈名字写清。
+迪拉拉的木箱贴了两种文字。
 
 ## ev.cotan.twoscripts.choice.work
 
-留一天核院里的货签
+逐箱核对
 
 ## ev.cotan.twoscripts.result.work
 
-你留一天跟迪拉拉核姓名和驮包号。每只箱子由孙子念清标签，搬运人才接走。迪拉拉付你零点八银，孩子也把写给姨妈的纸条放进了对的那捆信。
+查出一张倒签，她付了工钱。
 
 ## ev.cotan.twoscripts.choice.learn
 
-坐下看祖孙俩怎样对两种字
+学写两种货记
 
 ## ev.cotan.twoscripts.result.learn
 
-迪拉拉指给你看两种写法怎样靠同一个驮包号对起来。孩子又抄一遍姨妈的名字，问你哪行更容易读。你记下他们的办法；搬运人等他写完，才接过改好的箱子。
+两行字挤上同一张签。

@@ -2,31 +2,32 @@
 unit: ispahan
 lang: zh
 source: en
-source_rev: 1e5139ac19e4
+source_rev: 2853f6e69c45
 status: draft
 translator: 人工校译
 notes: >
   使用自然现代中文；人物因具体事情开口，选项与实际效果对应。
+
 stamps:
   city.ispahan.name: 8664c2594c1f
-  ev.ispahan.entry.title: dde61bdf79d2
-  ev.ispahan.entry.body: 7763187b4693
-  ev.ispahan.entry.choice.pass: 486872c00cc9
-  ev.ispahan.entry.choice.rest: 8bb786748534
-  ev.ev_ispahan_entry.choice_1_result: 29158cdfae31
-  ev.ev_ispahan_entry.choice_2_result: 3d84979bc972
-  ev.gap.ispahan.scene.title: 00ce62764cf6
-  ev.gap.ispahan.scene.body: eb1ca22c936e
-  ev.gap.ispahan.scene.choice.talk: 0c584f6f5c64
-  ev.gap.ispahan.scene.choice.route: e6c863cceab5
-  ev.gap.ispahan.scene.result.talk: c6909c5c840b
-  ev.gap.ispahan.scene.result.route: 3865cfdb5988
-  ev.ispahan.clothnote.title: b149e4639b68
-  ev.ispahan.clothnote.body: 07edcac14466
-  ev.ispahan.clothnote.choice.carry: 20cf04fe99ee
-  ev.ispahan.clothnote.choice.stitch: f88e4e5dfa44
-  ev.ispahan.clothnote.result.carry: 5fa09ea45933
-  ev.ispahan.clothnote.result.stitch: f8992487e04f
+  ev.ispahan.entry.title: 40d835af3b79
+  ev.ispahan.entry.body: 58f82854ad2e
+  ev.ispahan.entry.choice.pass: cd0a58622d01
+  ev.ispahan.entry.choice.rest: a8de6ee871d7
+  ev.ev_ispahan_entry.choice_1_result: 4c768c5292c9
+  ev.ev_ispahan_entry.choice_2_result: 800fb3bf9df6
+  ev.gap.ispahan.scene.title: ff1fb6eb8f6c
+  ev.gap.ispahan.scene.body: 02934d37c312
+  ev.gap.ispahan.scene.choice.talk: 4ba7a75c05fd
+  ev.gap.ispahan.scene.choice.route: 43f1e2d36180
+  ev.gap.ispahan.scene.result.talk: a76163bb82d1
+  ev.gap.ispahan.scene.result.route: 1426d486b8b2
+  ev.ispahan.clothnote.title: ff3136a72b71
+  ev.ispahan.clothnote.body: 8ec873291cf4
+  ev.ispahan.clothnote.choice.carry: 42d21d112990
+  ev.ispahan.clothnote.choice.stitch: 356de76f9e8d
+  ev.ispahan.clothnote.result.carry: 66b092af74ed
+  ev.ispahan.clothnote.result.stitch: e28dfa1d20e8
 ---
 
 ## city.ispahan.name
@@ -35,86 +36,72 @@ stamps:
 
 ## ev.ispahan.entry.title
 
-聚礼清真寺旁的街
+伊斯法罕初见
 
 ## ev.ispahan.entry.body
 
-伊斯法罕聚礼清真寺周围的街巷都在忙着做工。染工帕尔文抱着叠好的布走进阴凉处，外甥拿着她落下的木夹追来。屋舍外，扎扬德河的水流向花园和作坊。
-
-“他记得每个客人的名字，就是老忘了夹子。”帕尔文说。男孩追上来，把夹子递给她：“今天没忘呀。”帕尔文数了数，点点头，又指给你看歇脚的地方和去市集的路。
-
-你问布是不是附近人家订的。“我姐姐住在城外，”帕尔文说，“先送来婚礼用布的尺寸，后来新娘又想改蓝色。”外甥问是不是得重新染。帕尔文展开一角，让他看已经染深的边。他凑近看了，承认刚才只顾着看中间。水渠旁的邻居喊她，问自家亚麻布什么时候能漂。帕尔文说等这一匹先晾上，又请外甥把木夹放在自己伸手够得着的地方。男孩这回没有把夹子塞回腰带。
+伊斯法罕的果园轮流用水。过客尽管掬一捧喝，想让骡子下渠，得先问问下游那户。
 
 ## ev.ispahan.entry.choice.pass
 
-继续往市集走
+掬一捧渠水
 
 ## ev.ispahan.entry.choice.rest
 
-在附近休息一天
+借果园的吊床歇脚
 
 ## ev.ev_ispahan_entry.choice_1_result
 
-你照帕尔文指的方向穿过街巷，在地图上记下伊斯法罕。
+你刚喝完，园丁就把水引过了墙。
 
 ## ev.ev_ispahan_entry.choice_2_result
 
-你在阴凉处待了一天。帕尔文的外甥跑完最后一趟差事，给你带来一杯水。离开时，你歇回了力气，也把伊斯法罕记进地图。
+水声停了又响。你睡过了两家果园的水时。
 
 ## ev.gap.ispahan.scene.title
 
-帕尔文的蓝布
+桥下染坊
 
 ## ev.gap.ispahan.scene.body
 
-帕尔文从水桶里提起一匹蓝布。姐姐订了这匹布，准备送去别的镇子办婚事；车队出发前，布还得晾干。外甥从水渠提来一桶清水，这回把木夹好好别在腰带上。
-
-“手指上还会沾颜色。”帕尔文说，“再洗一遍就能晾了。”外甥想独自提起布的另一头，帕尔文叫他等人搭手，别把湿布拖到地上。去巴士拉的商队领队就在附近院子，她今早还同他说过话。
-
-你问深蓝的边是不是新娘自己挑的。帕尔文说姐姐请女孩看过两块样布，她挑了这块，还在订单背面写了名字。外甥想把那张纸找出来，再对一次颜色。帕尔文叫他先擦干手，别把订单弄湿。水渠旁那位邻居抱着亚麻布来了，说蓝布晾起时可以帮忙扶绳。帕尔文谢过她，又用手指试了一次漂洗的水。
+上游洗红布，下游人以为晚霞来早了。
 
 ## ev.gap.ispahan.scene.choice.talk
 
-帮她洗净并晾起布
+去看染缸
 
 ## ev.gap.ispahan.scene.choice.route
 
-问去巴士拉的商队
+打听去巴索拉（巴士拉）的路
 
 ## ev.gap.ispahan.scene.result.talk
 
-你和外甥各提住布的一头。帕尔文看了看水，终于说洗净了。她把一端夹在晾绳上，另一端交给外甥，看着他夹牢。你把伊斯法罕这间染坊的位置记进地图。
+染工两只胳膊红过了肘。
 
 ## ev.gap.ispahan.scene.result.route
 
-帕尔文告诉你商队领队住在哪个院子，出城后在哪里往西转向巴士拉。你记下路和城，外甥又把院子的名字重复了一遍，免得你找错。
-
-你问商队院子时，帕尔文和外甥也完成了最后一遍漂洗，把蓝布夹上晾绳。邻居替他们扶稳绳子。后来接货的人到来前，布已经可以慢慢晾干。
+你把通往巴索拉（巴士拉）的转弯处记了下来。
 
 ## ev.ispahan.clothnote.title
 
-缝在布边的信
+藏在布里的字
 
 ## ev.ispahan.clothnote.body
 
-蓝布做好了，可帕尔文姐姐写给新娘的信没赶上第一趟送货。外甥提议把信缝进布边，交给下一支商队。帕尔文担心新娘想不到要拆开看。
-
-男孩翻出一轴红线，问缝上一针能不能让新娘看见信在哪儿。帕尔文拿起信，念了一遍新娘名字，又对着订单核过，才动针。
-
-你问第一趟送货的人是不是已经走了。“天刚亮就走，”帕尔文说，“姐姐的信在他扎好行囊后才到。”外甥说自己晚饭前能跑去商队院子，帕尔文却问，那她包布时谁来看着这匹货。先前帮忙扶晾绳的邻居路过门口，说能替她守一会儿。男孩看看你，又看看信：“若单独送，得告诉带信的人交到谁手里。姑母字写得清，可他装着许多家的信呢。”帕尔文把纸折了一道，让地址朝外。
+帕尔温怕收信人一剪刀剪断家书。
 
 ## ev.ispahan.clothnote.choice.carry
 
-把信单独送到去巴士拉的商队
+亲手交给商队
 
 ## ev.ispahan.clothnote.choice.stitch
 
-帮她在布边缝上红线
+在布边绣箭头
 
 ## ev.ispahan.clothnote.result.carry
 
-商队领队把信单独放进皮袋，告诉你他们何时动身去巴士拉。你记下路线和目的地。帕尔文的外甥跑回去报信，说信已经交妥了。
+去巴士拉的领队把信拆下收好。
 
 ## ev.ispahan.clothnote.result.stitch
 
-你替帕尔文扶住布边，她在藏信处缝了一针红线。外甥又在包布上写下新娘的名字。帕尔文向你道谢，家里人也把你帮忙的事讲给邻居听。
+剪刀在箭头前停下，整封信保住了。

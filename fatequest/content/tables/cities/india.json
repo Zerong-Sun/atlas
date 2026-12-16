@@ -20,14 +20,27 @@
       "entryEvent": "ev-aden-entry",
       "sites": [
         "ev-aden-a",
+        "ev-voyage-south4-2a",
+        "ev-voyage-south4-2b",
+        "ev-thread-aden-return",
+        "ev-thread-aden",
+        "ev-thread-aden-view",
         "ev-aden-b",
-        "ev-aden-letter"
+        "ev-aden-letter",
+        "ev-leaf-02-24136",
+        "ev-leaf-03-925",
+        "ev-voyage-coast7-1",
+        "ev-voyage-coast12-2a",
+        "ev-voyage-coast12-2b"
       ],
       "exits": [
         "rt-aden-axuma",
         "rt-aden-cambaet",
         "rt-aden-dufar",
-        "rt-esher-aden"
+        "rt-esher-aden",
+        "rt-jeddah-aden",
+        "rt-aden-zeila",
+        "rt-socotra-aden"
       ],
       "lore": {
         "placeId": "aden",
@@ -95,6 +108,12 @@
       "entryEvent": "ev-axuma-entry",
       "sites": [
         "ev-axuma-site-gap",
+        "ev-voyage-south5-2a",
+        "ev-voyage-south5-2b",
+        "ev-thread-axuma-return",
+        "ev-thread-axuma",
+        "ev-thread-axuma-view",
+        "ev-thread-p0-069",
         "ev-axuma-parchment"
       ],
       "exits": [
@@ -130,6 +149,12 @@
       "entryEvent": "ev-cail-entry",
       "sites": [
         "ev-cail-a",
+        "ev-voyage-south2-2a",
+        "ev-voyage-south2-2b",
+        "ev-thread-cail-return",
+        "ev-thread-cail",
+        "ev-thread-cail-view",
+        "ev-thread-p1-013",
         "ev-cail-b",
         "ev-cail-battuta-a",
         "ev-cail-drum"
@@ -190,12 +215,21 @@
       "entryEvent": "ev-calatu-entry",
       "sites": [
         "ev-calatu-a",
+        "ev-voyage-south4-5ac",
+        "ev-voyage-south4-5ad",
+        "ev-voyage-south4-5bc",
+        "ev-voyage-south4-5bd",
+        "ev-thread-calatu-return",
+        "ev-thread-calatu",
+        "ev-thread-calatu-view",
         "ev-calatu-b",
-        "ev-calatu-shoemaker"
+        "ev-calatu-shoemaker",
+        "ev-leaf-02-24750"
       ],
       "exits": [
         "rt-calatu-dufar",
-        "rt-ormus-calatu"
+        "rt-ormus-calatu",
+        "rt-muscat-calatu"
       ],
       "lore": {
         "placeId": "gulf-of-calatu",
@@ -247,13 +281,22 @@
       "entryEvent": "ev-cambaet-entry",
       "sites": [
         "ev-cambaet-site-gap",
+        "ev-voyage-south3-5ac",
+        "ev-voyage-south3-5ad",
+        "ev-voyage-south3-5bc",
+        "ev-voyage-south3-5bd",
+        "ev-voyage-south4-1",
+        "ev-thread-cambaet-return",
+        "ev-thread-cambaet",
+        "ev-thread-cambaet-view",
         "ev-cambaet-tidemark"
       ],
       "exits": [
         "rt-aden-cambaet",
         "rt-cambaet-semenat",
         "rt-cambaet-tana",
-        "rt-delli-cambaet"
+        "rt-delli-cambaet",
+        "rt-bharuch-cambaet"
       ],
       "lore": {
         "placeId": "kingdom-of-cambaet",
@@ -299,12 +342,24 @@
       "entryEvent": "ev-coilum-entry",
       "sites": [
         "ev-coilum-site-gap",
-        "ev-coilum-baker"
+        "ev-voyage-south3-1",
+        "ev-thread-coilum-return",
+        "ev-thread-coilum",
+        "ev-thread-coilum-view",
+        "ev-thread-p0-065",
+        "ev-coilum-baker",
+        "ev-leaf-02-20646",
+        "ev-voyage-coast11-5aa",
+        "ev-voyage-coast11-5ab",
+        "ev-voyage-coast11-5ba",
+        "ev-voyage-coast11-5bb"
       ],
       "exits": [
         "rt-cail-coilum",
         "rt-coilum-maabar",
-        "rt-coilum-melibar"
+        "rt-coilum-melibar",
+        "rt-cranganore-coilum",
+        "rt-colombo-coilum"
       ],
       "lore": {
         "placeId": "coilum",
@@ -357,6 +412,11 @@
       "entryEvent": "ev-dongola-entry",
       "sites": [
         "ev-dongola-site-gap",
+        "ev-voyage-south5-1",
+        "ev-thread-dongola-return",
+        "ev-thread-dongola",
+        "ev-thread-dongola-view",
+        "ev-thread-p1-017",
         "ev-dongola-garden"
       ],
       "exits": [
@@ -390,7 +450,13 @@
       "entryEvent": "ev-dufar-entry",
       "sites": [
         "ev-dufar-site-gap",
-        "ev-dufar-sail"
+        "ev-voyage-south4-4a",
+        "ev-voyage-south4-4b",
+        "ev-thread-dufar-return",
+        "ev-thread-dufar",
+        "ev-thread-dufar-view",
+        "ev-dufar-sail",
+        "ev-leaf-02-24493"
       ],
       "exits": [
         "rt-aden-dufar",
@@ -448,8 +514,14 @@
       "entryEvent": "ev-esher-entry",
       "sites": [
         "ev-esher-a",
+        "ev-voyage-south4-3a",
+        "ev-voyage-south4-3b",
+        "ev-thread-esher-return",
+        "ev-thread-esher",
+        "ev-thread-esher-view",
         "ev-esher-b",
-        "ev-esher-cat"
+        "ev-esher-cat",
+        "ev-leaf-02-24392"
       ],
       "exits": [
         "rt-dufar-esher",
@@ -506,12 +578,22 @@
       "entryEvent": "ev-maabar-entry",
       "sites": [
         "ev-maabar-site-gap",
+        "ev-voyage-south2-5ac",
+        "ev-voyage-south2-5ad",
+        "ev-voyage-south2-5bc",
+        "ev-voyage-south2-5bd",
+        "ev-thread-maabar-return",
+        "ev-thread-maabar",
+        "ev-thread-maabar-view",
+        "ev-thread-p0-066",
+        "ev-thread-p0-067",
         "ev-maabar-courtyard"
       ],
       "exits": [
         "rt-coilum-maabar",
         "rt-maabar-cail",
-        "rt-melibar-maabar"
+        "rt-melibar-maabar",
+        "rt-galle-maabar"
       ],
       "lore": {
         "placeId": "great-province-of-maabar",
@@ -564,11 +646,22 @@
       "entryEvent": "ev-mecha-entry",
       "sites": [
         "ev-mecha-site-gap",
-        "ev-mecha-cloak"
+        "ev-voyage-south5-3a",
+        "ev-voyage-south5-3b",
+        "ev-thread-mecha-return",
+        "ev-thread-mecha",
+        "ev-thread-mecha-view",
+        "ev-thread-p3-003",
+        "ev-thread-p3-004",
+        "ev-mecha-cloak",
+        "ev-leaf-05-869",
+        "ev-leaf-05-999",
+        "ev-leaf-05-1042"
       ],
       "exits": [
         "rt-axuma-mecha",
-        "rt-mecha-medina"
+        "rt-mecha-medina",
+        "rt-jeddah-mecha"
       ],
       "lore": {
         "placeId": "ibn-jubayr:jubayr-m006",
@@ -621,12 +714,21 @@
       "entryEvent": "ev-medina-entry",
       "sites": [
         "ev-medina-site-gap",
-        "ev-medina-lantern"
+        "ev-voyage-south5-4a",
+        "ev-voyage-south5-4b",
+        "ev-thread-medina-return",
+        "ev-thread-medina",
+        "ev-thread-medina-view",
+        "ev-thread-p3-005",
+        "ev-medina-lantern",
+        "ev-leaf-05-1272",
+        "ev-leaf-05-1375"
       ],
       "exits": [
         "rt-mecha-medina",
         "rt-medina-bethleem",
-        "rt-medina-petra"
+        "rt-medina-petra",
+        "rt-jeddah-medina"
       ],
       "lore": {
         "placeId": "ibn-jubayr:jubayr-m014",
@@ -658,15 +760,29 @@
       "entryEvent": "ev-melibar-entry",
       "sites": [
         "ev-melibar-a",
+        "ev-voyage-south2-4a",
+        "ev-voyage-south2-4b",
+        "ev-voyage-south3-2a",
+        "ev-voyage-south3-2b",
+        "ev-thread-melibar-return",
+        "ev-thread-melibar",
+        "ev-thread-melibar-view",
+        "ev-thread-p1-011",
         "ev-melibar-b",
         "ev-melibar-battuta-a",
-        "ev-melibar-seedlings"
+        "ev-melibar-seedlings",
+        "ev-leaf-03-1928",
+        "ev-leaf-03-1934"
       ],
       "exits": [
         "rt-cail-melibar",
         "rt-coilum-melibar",
         "rt-melibar-maabar",
-        "rt-tana-melibar"
+        "rt-tana-melibar",
+        "rt-kannur-melibar",
+        "rt-melibar-cranganore",
+        "rt-melibar-colombo",
+        "rt-socotra-melibar"
       ],
       "lore": {
         "placeId": "kingdom-of-melibar",
@@ -730,6 +846,11 @@
       "entryEvent": "ev-semenat-entry",
       "sites": [
         "ev-semenat-site-gap",
+        "ev-voyage-south3-4a",
+        "ev-voyage-south3-4b",
+        "ev-thread-semenat-return",
+        "ev-thread-semenat",
+        "ev-thread-semenat-view",
         "ev-semenat-lamps"
       ],
       "exits": [
@@ -781,12 +902,20 @@
       "entryEvent": "ev-tana-entry",
       "sites": [
         "ev-tana-site-gap",
+        "ev-voyage-south3-3a",
+        "ev-voyage-south3-3b",
+        "ev-thread-tana-return",
+        "ev-thread-tana",
+        "ev-thread-tana-view",
         "ev-tana-receipt"
       ],
       "exits": [
         "rt-cambaet-tana",
         "rt-semenat-tana",
-        "rt-tana-melibar"
+        "rt-tana-melibar",
+        "rt-tana-goa",
+        "rt-mangalore-tana",
+        "rt-bharuch-tana"
       ],
       "lore": {
         "placeId": "kingdom-of-tana",
@@ -830,11 +959,20 @@
       "entryEvent": "ev-maldive-entry",
       "sites": [
         "ev-maldive-battuta-a",
+        "ev-voyage-south2-3a",
+        "ev-voyage-south2-3b",
+        "ev-thread-maldive-return",
+        "ev-thread-maldive",
+        "ev-thread-maldive-view",
+        "ev-thread-p0-068",
+        "ev-thread-p1-012",
         "ev-maldive-mat"
       ],
       "exits": [
         "rt-cail-maldive",
-        "rt-maldive-melibar"
+        "rt-maldive-melibar",
+        "rt-galle-maldive",
+        "rt-zanzibar-maldive"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c019",

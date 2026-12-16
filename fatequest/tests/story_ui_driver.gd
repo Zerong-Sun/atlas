@@ -12,7 +12,7 @@ static func press(root: Node, label: String) -> bool:
 	return false
 
 static func choice(main: Node, index: int) -> bool:
-	if not main._dialog_layer.visible or main._dialog._title.text == I18n.t("ui.choice_result_title"):
+	if not main._dialog_layer.visible or main._dialog.is_result_page():
 		return false
 	var choices: Array = main._current_event.get("choices", [])
 	if index < 0 or index >= choices.size():
@@ -21,7 +21,7 @@ static func choice(main: Node, index: int) -> bool:
 
 static func continue_result(main: Node) -> bool:
 	return main._dialog_layer.visible \
-		and main._dialog._title.text == I18n.t("ui.choice_result_title") \
+		and main._dialog.is_result_page() \
 		and press(main._dialog._choices, I18n.t("ui.continue_pending"))
 
 static func finish_lesson(main: Node, method: String) -> bool:

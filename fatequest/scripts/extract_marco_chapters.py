@@ -25,7 +25,7 @@ WINDOWS = {
 }
 
 CHAPTER_RE = re.compile(
-    r"^[ \t]*CHAPTER[ \t]+([IVXLCDM]+)(?:\.[ \t]*AND LAST)?\.[ \t]*$",
+    r"^[ \t]*CHAPTER[ \t]+([IVXLCDM]+)\.(?:[ \t]*AND LAST\.?)?[ \t]*$",
     re.MULTILINE,
 )
 BOOK_RE = re.compile(
@@ -242,6 +242,10 @@ def parse_volume(volume: int, text: str) -> list[dict]:
             body_lines = body_lines[i:]
             break
         body_raw = "\n".join(body_lines)
+        if volume == 2 and chap_num == 34 and "AND LAST" in m.group(0):
+            # Vol. II, 26947 ff. The bracketed footnote belongs to the editor.
+            title = title.split("[1]")[0].rstrip(".")
+            body_raw = re.split(r"(?m)^-{10,}$", body_raw, maxsplit=1)[0]
         body_raw = cut_notes(body_raw)
         # Stop before APPENDICES / INDEX bleed
         for stop in ("\nAPPENDICES", "\n                              APPENDICES",

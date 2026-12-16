@@ -562,3 +562,12 @@ func _kill_tweens() -> void:
 		if tw and tw.is_valid():
 			tw.kill()
 	_tweens.clear()
+
+
+## Leave ambience, SFX, master mute and the user's music volume untouched.
+func set_port_performance(active: bool) -> void:
+	if _song_timer != null:
+		_song_timer.paused = active
+	for player: AudioStreamPlayer in _stem_players.values():
+		if player.playing or player.stream_paused:
+			player.stream_paused = active

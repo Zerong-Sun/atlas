@@ -2,7 +2,7 @@
 unit: badashan
 lang: zh
 source: en
-source_rev: cfe3489fcbcc
+source_rev: e243dc9d5cbf
 status: translated
 translator: 人工校译
 notes: >
@@ -11,53 +11,53 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.badashan.bluepigment.result.learn: 725f50335e1e
-  ev.badashan.bluepigment.choice.learn: 8962f6d312fb
-  ev.badashan.bluepigment.result.finish: e284c8bb9b44
-  ev.badashan.bluepigment.choice.finish: 61923c345137
-  ev.badashan.bluepigment.body: 51490c52a80e
-  ev.badashan.bluepigment.title: 914cbc70837e
   city.badashan.name: ab0b7f091c0b
-  ev.badashan.entry.choice.market: b73562156cd3
-  ev.badashan.entry.choice.pass: af4e3fa5863a
-  ev.badashan.entry.choice.shrine: bbdb5d7ce2e0
-  ev.badashan.entry.body: 2a95c84a59c6
-  ev.badashan.entry.title: 29f24fbadb3c
-  ev.badashan.a.title: f76f6bf3690c
-  ev.badashan.a.body: 59f7d907e1f3
-  ev.badashan.a.choice.walk: a84ba54f9cc5
-  ev.badashan.a.choice.buy-lapis: 41f75e713e1f
-  ev.badashan.a.choice.ask-mines: 8db321ca8040
-  ev.badashan.b.title: 3f411ce07111
-  ev.badashan.b.body: af932309164e
-  ev.badashan.b.choice.listen: 063a268576e5
-  ev.badashan.b.choice.learn-tongue: c04c9766b0cb
-  ev.badashan.b.choice.buy-ruby: 5856bf5db2bb
-  ev.ev_badashan_entry.choice_1_result: ff80bd30aeb3
-  ev.ev_badashan_entry.choice_2_result: 810c76bc5213
-  ev.ev_badashan_entry.choice_3_result: bcf61d7d4d29
-  ev.ev_badashan_a.choice_1_result: 727b185341de
-  ev.ev_badashan_a.choice_2_result: c87c037728f2
-  ev.ev_badashan_a.choice_3_result: 4e3e948fa86a
-  ev.ev_badashan_b.choice_1_result: fe5357f0e7c9
-  ev.ev_badashan_b.choice_2_result: a9b624846823
-  ev.ev_badashan_b.choice_3_result: 118b28cc4c2b
-  ev.ev_badashan_a_followup.title: fe6b3bf89876
-  ev.ev_badashan_a_followup.body: f3dee14c59a3
-  ev.ev_badashan_a_followup.choice_1: 322f362ea09d
-  ev.ev_badashan_a_followup.choice_1_result: 53d52f7f81ab
-  ev.ev_badashan_a_followup.choice_2: 89f5b524d821
-  ev.ev_badashan_a_followup.choice_2_result: fffa4840d15c
-  ev.ev_badashan_a_followup.choice_3: 56e7bc53455a
-  ev.ev_badashan_a_followup.choice_3_result: 479d61b71f1b
-  ev.ev_badashan_b_followup.title: 80a294b88c5b
-  ev.ev_badashan_b_followup.body: 8aa1f657a105
-  ev.ev_badashan_b_followup.choice_1: 5915ee39d126
-  ev.ev_badashan_b_followup.choice_1_result: 3d0024efa302
-  ev.ev_badashan_b_followup.choice_2: a28d7d1d1351
-  ev.ev_badashan_b_followup.choice_2_result: 8db40f629761
-  ev.ev_badashan_b_followup.choice_3: 5856bf5db2bb
-  ev.ev_badashan_b_followup.choice_3_result: 83d058fef0e1
+  ev.badashan.entry.choice.market: f8b355bfabf5
+  ev.badashan.entry.choice.pass: a7cf27ae173a
+  ev.badashan.entry.choice.shrine: c2dcfe553174
+  ev.badashan.entry.body: a1d2e41bb81e
+  ev.badashan.entry.title: 4deaaf474a3d
+  ev.badashan.a.title: f0154b190503
+  ev.badashan.a.body: 9f7622c60499
+  ev.badashan.a.choice.walk: 20df19059005
+  ev.badashan.a.choice.buy-lapis: cba9872cdfe5
+  ev.badashan.a.choice.ask-mines: ee497811449c
+  ev.badashan.b.title: 5a7f298e1785
+  ev.badashan.b.body: d1cb896905eb
+  ev.badashan.b.choice.listen: 0ab68bb3794d
+  ev.badashan.b.choice.learn-tongue: 274fc58bbb48
+  ev.badashan.b.choice.buy-ruby: 8d3bffbeb32b
+  ev.ev_badashan_entry.choice_1_result: 0711626b7027
+  ev.ev_badashan_entry.choice_2_result: 71ad358d8720
+  ev.ev_badashan_entry.choice_3_result: 52e29ab979e1
+  ev.ev_badashan_a.choice_1_result: 84a908a36f3c
+  ev.ev_badashan_a.choice_2_result: 9284aa575e30
+  ev.ev_badashan_a.choice_3_result: 7aca2e4b8294
+  ev.ev_badashan_b.choice_1_result: 5aa8f182bd60
+  ev.ev_badashan_b.choice_2_result: a4a0791bf4fa
+  ev.ev_badashan_b.choice_3_result: eb9216371dcd
+  ev.ev_badashan_a_followup.title: c60f33bd8bb8
+  ev.ev_badashan_a_followup.body: 3f8ea081c146
+  ev.ev_badashan_a_followup.choice_1: 9e8118fe5fa4
+  ev.ev_badashan_a_followup.choice_1_result: 915389016544
+  ev.ev_badashan_a_followup.choice_2: d228751ca8c3
+  ev.ev_badashan_a_followup.choice_2_result: f94fd5d9e664
+  ev.ev_badashan_a_followup.choice_3: 5ce7ffea1027
+  ev.ev_badashan_a_followup.choice_3_result: 1b6e7d597b80
+  ev.ev_badashan_b_followup.title: 48806202397d
+  ev.ev_badashan_b_followup.body: 50b0be053bbe
+  ev.ev_badashan_b_followup.choice_1: 7bc96faaaae5
+  ev.ev_badashan_b_followup.choice_1_result: 6cbc8f69abe1
+  ev.ev_badashan_b_followup.choice_2: 43a75129694a
+  ev.ev_badashan_b_followup.choice_2_result: e3d4820c87e5
+  ev.ev_badashan_b_followup.choice_3: 6c6207858e35
+  ev.ev_badashan_b_followup.choice_3_result: c35a086ecab6
+  ev.badashan.bluepigment.title: 8f3566151a90
+  ev.badashan.bluepigment.body: fdecc9956918
+  ev.badashan.bluepigment.choice.finish: e5ffc85fe3b7
+  ev.badashan.bluepigment.result.finish: 7c6ecbf354c7
+  ev.badashan.bluepigment.choice.learn: e66b243bc57b
+  ev.badashan.bluepigment.result.learn: 092f751ea8d7
 ---
 
 ## city.badashan.name
@@ -66,208 +66,184 @@ stamps:
 
 ## ev.badashan.entry.choice.market
 
-在石市留一天
+听山民讨价
 
 ## ev.badashan.entry.choice.pass
 
-记下巴达哈伤，继续赶路
+坐到向导身边
 
 ## ev.badashan.entry.choice.shrine
 
-去附近的礼拜处看看
+替向导留个位子
 
 ## ev.badashan.entry.body
 
-巴达哈伤的石市里，石商让儿子在毡毯上数几包货。孩子把蓝色的青金石放到红石盒旁，父亲又挪开：“这两样要分账记。”一位外地买主问为什么，石商翻开本子，说蓝石从高谷运下来，红石是另一拨人带的，货主和运费都不同。
-
-儿子问能不能先写买主名字。“等她讲定价钱再写。”父亲说。买主拿起一块石头，想去门口的日光下看。你替他们按住毡毯边，免得风把账页掀走。石商问你从哪里来，听了路名，便说那条路来的旅人多在附近一户人家借宿。
-
-孩子回来读账，念到一行时卡住了，父亲让他自己找出写错的数字。你可以记下巴达哈伤后赶路，也能留一天听石商谈买卖，或去附近的礼拜处认识照料它的人。
+巴达哈伤宝石商请外客同席，山民先问带路的脚钱。
 
 ## ev.badashan.entry.title
 
-石商摊前的账
+巴达哈伤初见
 
 ## ev.badashan.a.title
 
-青金石的账页
+蓝指甲
 
 ## ev.badashan.a.body
 
-高地石市上，经纪人法里德正和姐姐商量一包青金石。姐姐说包角磨破了，货到手之前得重新检查；法里德说石头本身没伤。你问能不能打开看，他们把布摊到有日光的地方，露出蓝石的一角。
-
-熟悉科克恰河上游道路的母亲带着脚夫的清单来了：“你漏算了一头驮货的骡子。”法里德低头核了核，承认母亲说得对。姐姐指着石里的黄点问你认不认得；法里德说那是青金石天然夹着的矿物，又叫脚夫搬包时别互相磕碰。
-
-这一整件青金石商货要 135 银。你可以留一天看他们怎样验货记账，也能买下这批货，听运石的人往巴里黑怎么走；若只想问山路，母亲愿意讲去塔伊坎和克什米尔方向的山口。
+石市上，摊主连指甲缝都是蓝的。
 
 ## ev.badashan.a.choice.walk
 
-留一天看他们验石记账
+逛完石市
 
 ## ev.badashan.a.choice.buy-lapis
 
-花 135 银买下整件青金石商货
+买青金原石
 
 ## ev.badashan.a.choice.ask-mines
 
-问去塔伊坎和克什米尔方向的山路
+找矿路
 
 ## ev.badashan.b.title
 
-书记笔下的几个名字
+祖宗排座
 
 ## ev.badashan.b.body
 
-书记在院里登记来客，侄女指着两本账问，为什么同一条山谷有两种写法。他拿出一本旧册子，说报地名的旅人讲的是不同语言。旁边的信使等着一份抄件，催他先把明天要带走的信写好。
-
-书记念给你听当地一支王族的家谱：他们自称出自亚历山大与大流士之女。侄女问，写在册上的每个名字都能查到吗。“这是他们讲自己家世的方式。”书记答。信使把空白纸递过来，说旧事待会儿再聊也不迟。你按住卷起的纸角，让书记抄完最后一行。
-
-侄女想学几句山里人买卖石料时常说的话。书记愿意收 2 银教你，也认识有凭据的经纪人，手里有一颗未经打磨的巴剌思红宝石，卖 135 银。你可以留一天听他们讲家谱，付钱学话，或买下那颗石头。
+书记给两位先王只留了一张椅子。
 
 ## ev.badashan.b.choice.listen
 
-留一天听他们讲家谱
+问族谱
 
 ## ev.badashan.b.choice.learn-tongue
 
-花 2 银学几句当地话
+付钱学山话
 
 ## ev.badashan.b.choice.buy-ruby
 
-花 135 银买下那颗巴剌思红宝石
+买红宝石
 
 ## ev.ev_badashan_entry.choice_1_result
 
-你离开时，孩子举起账本向你挥了挥。你把巴达哈伤记进地图，沿石市外的路继续走。
+宝石盘子还没传到你手里，山口的雇价已经谈妥。
 
 ## ev.ev_badashan_entry.choice_2_result
 
-你在石市待了一天，听商人比较石料、来路和运费。到傍晚，孩子已经能独自读出改好的账。你记下见闻，也把巴达哈伤标进地图。
+商人按里数算，领路的按雪深算。直到天黑，两边才肯按天算。
 
 ## ev.ev_badashan_entry.choice_3_result
 
-你到礼拜处拜访，和在那里聚会的人聊了一会儿。他们领你回石市，记住了你有礼貌地来过，还送你一件小纪念物。你把巴达哈伤记进地图。
+你挤开两只软垫。向导头一回坐着领了脚钱。
 
 ## ev.ev_badashan_a.choice_1_result
 
-你在毡毯旁待了一天。法里德的姐姐教你检查包角，母亲帮他把脚夫的账补正。你记下这门买卖的细节；他们说下一本账打开时，欢迎你再来看看。
+红宝石最贵，青金石磨得最勤。
 
 ## ev.ev_badashan_a.choice_2_result
 
-你付了 135 银，和法里德姐弟一起点清整件青金石。母亲说了运货的人往巴里黑的走法，你把那座城记进地图，将收据夹在货包里。
+掌心也染了蓝。
 
 ## ev.ev_badashan_a.choice_3_result
 
-法里德的母亲讲了塔伊坎与克什米尔方向的山口，也说了哪条谷地一下雨就难走。你把两处地方记下，准备上路前再问当天路况。
+东岭那条路上都是蓝脚印。
 
 ## ev.ev_badashan_b.choice_1_result
 
-你听书记对照旧册子讲了一天，侄女把自己记住的部分复述给你。你将王族的说法作为家族传述记下，也记下不同的山谷名字。他们说以后有旅人带来新写法，你可以再来听。
+亚历山大和大流士都排在王家先祖里。
 
 ## ev.ev_badashan_b.choice_2_result
 
-你付了 2 银，跟书记学问候语和询问石料来处的说法。侄女让你在信使离开前对着他说一遍；后来在石市上，人们听见你认真学当地话，回答得也更热络。
+你终于会说“请坐”。
 
 ## ev.ev_badashan_b.choice_3_result
 
-你付了 135 银，从有凭据的经纪人手里买下那颗未经打磨的巴剌思红宝石。经纪人和书记一起核过凭据，再替你把石头包好。你记下石料的来处，收好单据。
+石面映出两个小小的王冠。
 
 ## ev.ev_badashan_a_followup.title
 
-法里德的第二本账
+墨未干
 
 ## ev.ev_badashan_a_followup.body
 
-脚夫从山下回来，法里德打开第二本账。姐姐发现同一包石料写了两个买主：前一个临时反悔，后一个才刚出价。“这样留着，回头两个人都会来要货。”她说。法里德划去旧名字，又请母亲核一遍运货的路。
-
-母亲发现页边漏了一处补水的地方。你问这会不会影响货价。“会影响驮货的人。”她答。脚夫拿出粗画的路图，指着巴里黑方向，讲到哪处得买牲口饲料。法里德说还有另一件青金石商货，按 135 银卖，只是先得把账订正。
-
-姐姐等墨迹干了，才合上那一页。你可以买下整件商货，也可以请他们把去巴里黑的路说清；若想看这家人怎样处理一笔有争议的账，就留一天等法里德把报告写完。
+牙人用手遮住刚写的价。
 
 ## ev.ev_badashan_a_followup.choice_1
 
-花 135 银买下整件青金石
+照账买青金
 
 ## ev.ev_badashan_a_followup.choice_1_result
 
-法里德改好账后，你付了 135 银买下整件青金石。姐姐最后点了一遍数，你把买卖和这本账教你的事一起记下来。
+他挪手收钱，没来得及改。
 
 ## ev.ev_badashan_a_followup.choice_2
 
-请他们画去巴里黑的路
+让他画巴里黑道
 
 ## ev.ev_badashan_a_followup.choice_2_result
 
-脚夫讲了通往巴里黑的山下路，也说了给牲口补饲料的地方。法里德的母亲替你核对，你把巴里黑和沿路费用记进地图。
+关卡旁各添一个钱数。
 
 ## ev.ev_badashan_a_followup.choice_3
 
-留一天等账目报告写完
+等他结账
 
 ## ev.ev_badashan_a_followup.choice_3_result
 
-你留了一天，看他们把每包货和买主对上。法里德给你看写完的报告，旧报价已经划去，脚夫的费用也补进去了。你以后再遇石料买卖，心里更有数。
+你看懂了蓝石分等的细字。
 
 ## ev.ev_badashan_b_followup.title
 
-书记教的山里话
+王子开口
 
 ## ev.ev_badashan_b_followup.body
 
-书记的侄女拿来一张纸，上面记着她从运石人那里听来的三个词。她按声音写了一遍，又给叔叔留出改正的空白。隔壁山谷来的信使正在等信，可以在走前把这几个词念给你们听。
-
-第一个词是山口的名字。书记问信使，指的是去塔伊坎的入口，还是往克什米尔的那条路。信使在纸角画了两道线，说商队在草场后才分开。你跟着念了一遍，他听出你学得认真，笑着放慢声音。侄女也凑过来，叫他再说一次。
-
-书记愿意收 2 银，教你几句在石市里能用的话；你也可以请信使把两处山口画清楚。院里那位经纪人还没走，若要买一颗未经打磨的巴剌思红宝石，他开价 135 银。
+小王子等着你回礼，书记在旁摊手。
 
 ## ev.ev_badashan_b_followup.choice_1
 
-花 2 银学几句当地话
+付学费跟读
 
 ## ev.ev_badashan_b_followup.choice_1_result
 
-你付了 2 银，跟书记和信使练了几遍。到石市后，你试着和运石人说上几句；他记得你肯学，又把你介绍给另一位商人。
+王子听懂了，免你重说。
 
 ## ev.ev_badashan_b_followup.choice_2
 
-请信使画清两处山口
+问克什米尔山口
 
 ## ev.ev_badashan_b_followup.choice_2_result
 
-信使画出通往塔伊坎和克什米尔的两条路，指出商队在哪片草场分行。你把两处地方记在地图上，也写下当地人的叫法。
+书记用袖口比出两座山。
 
 ## ev.ev_badashan_b_followup.choice_3
 
-花 135 银买下那颗巴剌思红宝石
+照宫价买红宝石
 
 ## ev.ev_badashan_b_followup.choice_3_result
 
-你付了 135 银买下那颗未经打磨的巴剌思红宝石。经纪人和书记核对凭据，侄女替你誊写一张清楚的收据。你记下这笔买卖，把石头包好带上路。
+王子亲自替你挑了一粒。
 
 ## ev.badashan.bluepigment.title
 
-碗里的蓝色
+最后一片天
 
 ## ev.badashan.bluepigment.body
 
-小作坊里，画匠正磨一点蓝色颜料，女儿端着水碗等他。她想给祖母画一块木板，可这一碗颜色淡了些。父亲问那包深蓝粉末放哪儿了。“我拿来画边框了。”女孩把板翻给他看，边上一排蓝线画得很仔细。
-
-邻居来借磨盘，见他们发愁，愿意匀出一点颜料。画匠谢了她，问女儿是想把整块板加深，还是留着自己调出的颜色。女孩又看了一眼边框：“祖母能认出这是我画的。”你问蓝粉怎么运到这里。邻居说石商从高谷带下来；画匠则把几只装不同颜色的碗摆开，让你看他怎样分批调色。
-
-你可以留一天陪女孩把板画完，送去祖母家；也可以听画匠演示磨粉与兑水的方法，再继续赶路。
+祖母的画板上还空着一角。
 
 ## ev.badashan.bluepigment.choice.finish
 
-留一天陪女孩画完木板
+补完送去
 
 ## ev.badashan.bluepigment.result.finish
 
-你陪女孩把木板画完，和她一起送到祖母家。老人把板拿到光下，一眼认出边框是孙女画的，谢你陪她来。后来一家人都记着你的好意。
+蓝天一直铺到她窗前。
 
 ## ev.badashan.bluepigment.choice.learn
 
-看画匠怎样调蓝色颜料
+学调石青
 
 ## ev.badashan.bluepigment.result.learn
 
-画匠让你摸粗粉和细粉的差别，又给你看颜料要兑多少水。你把方法记下时，女孩已经回到桌边，接着画她的木板。
+碗底沉下最深的一层蓝。

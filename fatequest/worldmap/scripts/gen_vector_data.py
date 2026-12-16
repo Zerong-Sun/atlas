@@ -36,7 +36,7 @@ os.makedirs(DATA, exist_ok=True)
 # The mappa mundi CONCEIT is unchanged: still east-up, still Jerusalem-centred,
 # still an encircling Ocean. Medieval maps did draw Serica/Cathay at the far
 # east — reaching Zayton is faithful to the genre, not a departure from it.
-BBOX = {"west": -20.0, "south": -8.0, "east": 122.0, "north": 66.0}
+BBOX = {"west": -20.0, "south": -23.0, "east": 122.0, "north": 66.0}
 
 # ---------------------------------------------------------------------------
 # CITIES  (medieval name, modern name, lat, lon, part[Asia/Europa/Africa],
@@ -398,6 +398,43 @@ def write_json(name, obj):
     with open(p, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
     print("wrote", name, os.path.getsize(p), "bytes")
+
+CITIES.extend([
+    ('Maldive', 'Maldives', 4.18, 73.52, 'Asia', 3, 'The coconut isles of the sea road'),
+    ('Messina', 'Messina', 38.193, 15.555, 'Europa', 2, 'Journey port or market'),
+    ('Ragusa', 'Ragusa', 42.641, 18.109, 'Europa', 2, 'Journey port or market'),
+    ('Valencia', 'Valencia', 39.47, -0.376, 'Europa', 2, 'Journey port or market'),
+    ('Zeila', 'Zeila', 11.354, 43.477, 'Africa', 2, 'Journey port or market'),
+    ('Berbera', 'Berbera', 10.438, 45.015, 'Africa', 2, 'Journey port or market'),
+    ('Mogadishu', 'Mogadishu', 2.035, 45.341, 'Africa', 2, 'Journey port or market'),
+    ('Malindi', 'Malindi', -3.219, 40.119, 'Africa', 2, 'Journey port or market'),
+    ('Mombasa', 'Mombasa', -4.062, 39.668, 'Africa', 2, 'Journey port or market'),
+    ('Zanzibar', 'Zanzibar Island', -6.165, 39.187, 'Africa', 2, 'Journey port or market'),
+    ('Kilwa', 'Kilwa Kisiwani', -8.958, 39.521, 'Africa', 2, 'Journey port or market'),
+    ('Sofala', 'Sofala', -20.17, 34.73, 'Africa', 2, 'Journey port or market'),
+    ('Fez', 'Fez', 34.063, -4.976, 'Africa', 2, 'Journey port or market'),
+    ('Sijilmasa', 'Sijilmasa', 31.275, -4.275, 'Africa', 2, 'Journey port or market'),
+    ('Tlemcen', 'Tlemcen', 34.883, -1.315, 'Africa', 2, 'Journey port or market'),
+    ('Algiers', 'Algiers', 36.786, 3.061, 'Africa', 2, 'Journey port or market'),
+    ('Tunis', 'Tunis', 36.8, 10.17, 'Africa', 2, 'Journey port or market'),
+    ('Bejaia', 'Béjaïa', 36.753, 5.084, 'Africa', 2, 'Journey port or market'),
+    ('Kannur', 'Kannur', 11.87, 75.37, 'Asia', 2, 'Journey port or market'),
+    ('Cranganore', 'Kodungallur', 10.226, 76.198, 'Asia', 2, 'Journey port or market'),
+    ('Goa', 'Goa', 15.444, 73.901, 'Asia', 2, 'Journey port or market'),
+    ('Mangalore', 'Mangalore', 12.863, 74.837, 'Asia', 2, 'Journey port or market'),
+    ('Honnavar', 'Honnavar', 14.28, 74.444, 'Asia', 2, 'Journey port or market'),
+    ('Bharuch', 'Bharuch', 21.704, 72.996, 'Asia', 2, 'Journey port or market'),
+    ('Multan', 'Multan', 30.198, 71.475, 'Asia', 2, 'Journey port or market'),
+    ('Lahore', 'Lahore', 31.583, 74.315, 'Asia', 2, 'Journey port or market'),
+    ('Varanasi', 'Varanasi', 25.309, 83.01, 'Asia', 2, 'Journey port or market'),
+    ('Satgaon', 'Satgaon', 22.98, 88.387, 'Asia', 2, 'Journey port or market'),
+    ('Chittagong', 'Chittagong', 22.32, 91.835, 'Asia', 2, 'Journey port or market'),
+    ('Colombo', 'Colombo', 6.937, 79.845, 'Asia', 2, 'Journey port or market'),
+    ('Galle', 'Galle', 6.032, 80.22, 'Asia', 2, 'Journey port or market'),
+    ('Muscat', 'Muscat', 23.617, 58.594, 'Asia', 2, 'Journey port or market'),
+    ('Jeddah', 'Jeddah', 21.484, 39.186, 'Asia', 2, 'Journey port or market'),
+    ('Socotra', 'Socotra', 12.655, 54.016, 'Asia', 2, 'Journey port or market'),
+])
 
 # cities
 feats = []

@@ -27,6 +27,7 @@ var cargo_slots: int = 4
 var revealed: Dictionary = {}         ## city_id/route_id -> 0..3 intel level
 var unlocked_routes: Array[String] = []
 var learned_divinations: Array[String] = []
+var memory_days: Dictionary = {}       ## encounter id -> first day of meeting
 var flags: Dictionary = {}            ## flag_id -> true
 var city_reputation: Dictionary = {}
 var band_reputation: Dictionary = {}
@@ -98,6 +99,7 @@ func duplicate_state() -> WorldState:
 	s.revealed = revealed.duplicate(true)
 	s.unlocked_routes = unlocked_routes.duplicate()
 	s.learned_divinations = learned_divinations.duplicate()
+	s.memory_days = memory_days.duplicate()
 	s.flags = flags.duplicate(true)
 	s.city_reputation = city_reputation.duplicate(true)
 	s.band_reputation = band_reputation.duplicate(true)

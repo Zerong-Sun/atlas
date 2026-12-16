@@ -96,6 +96,10 @@ const CURRENCY_ART := {
 
 ## Ending sticker id (st-*) → art stem when a dedicated sticker exists.
 const STICKER_ART := {
+	"st-coast-europe": "sticker-market",
+	"st-coast-maghreb": "sticker-silk",
+	"st-coast-eastafrica": "sticker-battuta",
+	"st-coast-ocean": "sticker-map",
 	"st-returned": "sticker-polo",
 	"st-stayed": "sticker-stop",
 	"st-witness": "sticker-translate",
@@ -178,6 +182,8 @@ static func has_city_icon(tier: String) -> bool:
 
 static func city_scene(city: Dictionary) -> Texture2D:
 	var cid := _art_text(city.get("id", ""))
+	if cid == "zayton":
+		return load("res://assets/zayton/quay.png")
 	var art_id := art_city_id(cid)
 
 	# Named painted scenes first.
@@ -236,6 +242,8 @@ static func event_scene(ev: Dictionary, city: Dictionary) -> Texture2D:
 
 
 static func city_entry(city_id: String) -> Texture2D:
+	if city_id == "zayton":
+		return load("res://assets/zayton/quay.png")
 	return tex("city-%s-entry" % art_city_id(city_id))
 
 

@@ -1,0 +1,70 @@
+extends RefCounted
+
+## Read-only preflight. Availability and costs always come from the same quote
+## that departure uses. The summary counts roads, not the modes on each road.
+const Stay = preload("res://core/city/city_life.gd")
+const Health = preload("res://core/life/mortality.gd")
+
+static func condition(state: WorldState) -> String:
+	return I18n.t("ui.road_advice.condition") % [
+		int(state.life.vitality), I18n.t("life.stage." + String(state.life.stage))]
+
+
+static func summary(state: WorldState, travel: Travel, routes: Array, care_cost: int) -> String:
+	var count := 0
+	var care: bool = state.life.stage != Health.STABLE and not state.life.deceased
+	var show_job: bool = care and state.coins < care_cost
+	var month := WorldClock.new(state.jdn).month()
+	for route in routes:
+		var can_go := false
+		for mode in route.modes:
+			var quote := travel.availability(route, state, month, mode)
+			can_go = can_go or quote.ok
+			if "travel.closed_season" in quote.reasons or state.coins < int(quote.cost) + (care_cost if care else 0):
+				show_job = true
+		if can_go:
+			count += 1
+	var lines := [I18n.t("ui.road_advice.funds") % Panels.money(state.coins),
+		I18n.t("ui.road_advice.passable") % count]
+	if care:
+		lines.append(condition(state))
+		if state.coins < care_cost:
+			lines.append(I18n.t("ui.road_advice.care_short") % Panels.money(care_cost - state.coins))
+	if show_job:
+		var job: Dictionary = Stay.jobs(state)[0]
+		var offer := Stay.work_quote(state, job.id, 1)
+		if offer.ok:
+			lines.append(I18n.t("ui.road_advice.work") % [
+				I18n.t("ui.stay.job." + job.id), Panels.money(offer.income)])
+	return "  ·  ".join(lines)
+
+
+static func explain(reason: String, state: WorldState, next_month: int) -> String:
+	if reason.begins_with("travel.cannot_afford:"):
+		var gap := int(reason.get_slice(":", 1)) - state.coins
+		return I18n.t("ui.road_advice.short") % Panels.money(gap)
+	if reason == "travel.closed_season" and next_month > 0:
+		var clock := WorldClock.new(state.jdn)
+		var year := clock.year() + int(next_month < clock.month())
+		var days := GameDate.from_gregorian(year, next_month, 1).jdn - state.jdn
+		return I18n.t("ui.road_advice.opens") % [next_month, days]
+	return Panels.explain_reason(reason)
+
+
+static func confirmation(state: WorldState, quote: Dictionary, care_cost: int) -> String:
+	var left := state.coins - int(quote.cost)
+	var summary_text := I18n.t("ui.road_advice.after") % Panels.money(left) if left >= 0 else (
+		I18n.t("ui.road_advice.short") % Panels.money(-left))
+	if state.life.stage == Health.STABLE:
+		return summary_text
+	var lines := [summary_text, condition(state)]
+	if left < care_cost and care_cost > 0:
+		lines.append(I18n.t("ui.road_advice.care_and_fare") % Panels.money(care_cost - left))
+	# Mirror the two existing risk gates without rolling RNG or touching state.
+	if state.life.stage == Health.DYING:
+		var since := int(state.life.stage_since_jdn)
+		if since >= 0 and state.jdn + int(quote.days) - since >= Health.CRISIS_GRACE_DAYS:
+			lines.append(I18n.t("ui.road_advice.fatal"))
+		elif quote.risk >= 2:
+			lines.append(I18n.t("ui.road_advice.critical"))
+	return "  ·  ".join(lines)

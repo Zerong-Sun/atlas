@@ -6,89 +6,77 @@ voice: authored
 
 ## ev.alexandria.welcome.entry
 
-Ask where a traveller might find a welcome
+Ask the porter where you might get a meal
 
 ## ev.alexandria.welcome.gate.title
 
-Samir Shows You a Door
+Empty Hands
 
 ## ev.alexandria.welcome.gate.body
 
-By the city gate, a porter sets a crate against the wall and shakes out his aching hands. You recognise him from the quay. He says his name is Samir and recognises you too. "We meet again. Did you find where you're going?"
+Samir the porter sets down his crate outside a low door. You smell onions frying.
 
-You ask where to find the road to Cairo. Samir thinks for a moment. "I know a house where travellers often get a meal. The host has been to Cairo. Ask him; he'll know more than I do. I'll take you after I deliver this crate."
+“Hungry? Just walk in. Whatever you do, don’t tell them I sent you.”
 
-Someone is breaking bread inside the house. Its warm smell comes through the door. Samir slows down and knocks twice. While they wait, he points back towards the quay. "Hasan finally found the tag for that pepper sack," he says. "The clerk sent everyone home before the light went." A woman passing with bread recognises Samir and asks if he is bringing another hungry traveller. "One who needs the Cairo road," he answers. She smiles and goes inside through the courtyard gate. "Who is it?" the host calls. Samir steps aside so that you can answer for yourself.
+A woman calls from the courtyard. “Samir! Where’s that pot you borrowed?”
 
 ## ev.alexandria.welcome.gate.faith
 
-"Could you tell me the way to Cairo? I'd welcome a place at the table too."
+“Could I have a bowl and directions to Cairo?”
 
 ## ev.alexandria.welcome.gate.tears
 
-"My purse is running low. May I ask you about the road first?"
+“I can’t pay. Could I tend your fire?”
 
 ## ev.alexandria.welcome.gate.leave
 
-"Thank you both. I'd like to look around the market first."
+Give Samir a push through the door and slip away
 
 ## ev.alexandria.welcome.gate.faith_result
 
-The host opens the door and asks for another bowl. "Come in. Samir, wash your hands and eat with us." Samir says he has waited all the way here to hear that, then runs to the courtyard for water.
-
-The bread is still hot when you break it. The host asks how you plan to reach Cairo. You have not decided, so he takes an old sheet of paper and draws the gate and the waterway. "Ask about boats heading inland tomorrow morning. If none leaves soon, grain caravans also go by land. Find out which gate they use and how much water they carry."
-
-A trader holds the paper down with his cup. On his first journey to Cairo, he says, he asked when the boat would leave but forgot to ask how many stops it made. He spent two extra days aboard. He points out the quays where his boat stopped. Samir returns from washing his hands and sits down. "Save me some bread. I have a thing or two to say about the road as well." You stay at the house that night and leave with the paper in the morning.
+You spend the day in the courtyard. Your hostess sets out three bowls for the wells on the way to Cairo. As she looks for a fourth, a pot slips through the doorway in Samir’s hands.
 
 ## ev.alexandria.welcome.gate.tears_result
 
-The host opens the door. "Come in and eat. We can talk about the cost of the road afterwards." Samir leaves your bag against the wall and goes to wash his hands.
-
-After the meal, the host draws the port and the water seller's shelter outside the land gate. "You can ask about boats heading inland. If the sailing doesn't suit you, look for a grain caravan at the shelter." He sees your hand around your purse and waits until the trader goes for more water. "I have twelve silver for this part of your journey. When you get to Cairo, find yourself a meal first."
-
-Samir returns, spots the shelter on the page, and laughs. "That water seller talks a lot. He'll tell you a dozen stories, but his directions are good." He folds the page and hands it to you. You stay at the house that night and leave with the paper and the fare in the morning.
+You tend the fire all day. She presses 12 silver into your hand and points out the road to Cairo. “If you pass a potseller, find out what he charges.”
 
 ## ev.alexandria.welcome.gate.leave_result
 
-Samir points down the lane with his chin. "Go left, then turn right at the red awning. Those stalls stay open late." The host calls for the crate. Samir waves, lifts it, and carries it into the house.
-
-Back on the main street, the scales at the quay have been put away and the market lamps are coming on.
+A cry rings down the alley. “Auntie! You’ll have it back tomorrow!”
 
 ## ev.alexandria.welcome.meal.title
 
-The Host's Table
+A Purse Under the Table
 
 ## ev.alexandria.welcome.meal.body
 
-Samir sets an empty bowl beside the table and the host brings out bread. When you sit down, a trader moves his cup to make room for your bag.
+A hand brushes your knee beneath the table. Your host holds out a small purse.
 
-The host has travelled to Cairo. He draws the port and the water seller's shelter beyond the land gate. "Ask about boats tomorrow morning. If you travel by land, look for the grain caravans at the shelter." The trader rubs a peppercorn between his fingers. "Ask the boatman how many times he'll unload on the way. If the boat waits, you wait with it."
-
-Seeing your purse, the host offers twelve silver for the next part of your journey. He turns the paper towards you and waits for your answer.
+“You won’t get all the way to Cairo on water alone.”
 
 ## ev.alexandria.welcome.meal.aid
 
-"I'm short of money. I'll accept your help with the fare."
+Take the purse under the table
 
 ## ev.alexandria.welcome.meal.food
 
-"The meal is plenty. Please keep the money and tell me more about the road."
+“Half a loaf will do me nicely.”
 
 ## ev.alexandria.welcome.meal.decline
 
-"Thank you for the meal. I'd like to see the market and the boats."
+“Thank you. Someone’s waiting at the gate.”
 
 ## ev.alexandria.welcome.meal.aid_result
 
-The host places twelve silver at the corner of the paper and rests a finger on the road out of the city. "Ask about boats first. If the sailing is late, find the caravan. Keep your money close; the quay is crowded." Samir folds the paper into quarters. The trader moves his cup aside so you can put it away.
+You spend the day sharing a meal and learning the road to Cairo. That night you count 12 silver in the purse.
 
 ## ev.alexandria.welcome.meal.food_result
 
-The host puts the money away and marks two places on the paper. "Ask about boats at the quay and caravans at the water seller's shelter. See what's leaving tomorrow, then choose." The trader leans over and draws a crooked little boat beside the port. Samir laughs.
+The meal lasts till dark. You help welcome late arrivals. Your host sings your praises and sends you off with a sketch of the road to Cairo.
 
 ## ev.alexandria.welcome.meal.decline_result
 
-The host walks you to the door with a drying cloth in his hand. Samir is returning to the quay and goes with you as far as the end of the lane. He points right. "See the red awning? The market is just beyond it."
+Your host pockets the purse and steps aside.
 
 ## good.glass-bead.name
 
@@ -96,42 +84,34 @@ Glass bead
 
 ## ev.alexandria.water_seller.title
 
-The Leaking Waterskin
+A Fussy Donkey
 
 ## ev.alexandria.water_seller.body
 
-Several camels crowd the water seller's shelter beyond the gate, stretching their noses towards the trough. Ali holds up a leather waterskin. Water drips from its mouth, and his apprentice catches it in a bowl, growing flustered.
+The water seller hauls on the reins. The donkey plants all four feet. Two full skins hang across its back, its nose pressed to the empty bucket beside you.
 
-"Did you tie this?" Ali asks. The boy nods, holding the wet end of the rope. "It was tight last night. It came loose when we filled it."
-
-Ali turns the skin over and shows you two strips of leather stitched around the mouth. "The rope goes through these. Wrap it round the outside and a jolt of the cart will empty it." A camel driver calls that he is ready to leave. Ali asks him to wait and reaches for dry rope. The apprentice offers the strip he has been using, but Ali squeezes it and water runs down his wrist. "Put that one in the sun. Is there another in the box?" The boy looks and finds two short pieces. The driver climbs down to see whether they can be joined. Ali asks him to leave the waterskin by the trough until the knot is sound; the animals are still drinking anyway.
+“The Cairo caravan needs its water by dawn. What’s she after now?”
 
 ## ev.alexandria.water_seller.choice.help
 
-"I'll hold the mouth. Show him how to tie it again."
+Pour a little water into the bucket
 
 ## ev.alexandria.water_seller.choice.cairo
 
-"I can see you're busy. Which caravans go to Cairo?"
+“Point me towards the Cairo caravan. I’ll fetch help.”
 
 ## ev.alexandria.water_seller.choice.jerusalem
 
-"Do the caravans for Jerusalem leave from here too?"
+“Do the Jerusalem caravans stop here too?”
 
 ## ev.alexandria.water_seller.result.help
 
-You hold the mouth of the skin while Ali threads the rope through the leather. Then he lets the boy pull it tight himself. Once the skin is full, the three of you watch it hang for a while. No new dark patch appears on the ground.
-
-The camel driver shoulders the skin and asks whether Ali will have water tomorrow. "Yes. Come a little later, so my apprentice gets some sleep." The boy laughs and empties his bowl back into the trough. Ali wipes his hands, tells you which gate the Cairo caravan uses, and calls a passing driver over to show you the wagons you can travel with.
+She drains half the bucket. “Water for half the city and I forgot her!” The seller praises your eye and leads you to the Cairo camp.
 
 ## ev.alexandria.water_seller.result.cairo
 
-Ali looks for rope and points beyond the wall at the same time. "The Cairo caravans line up over there. The grain carts take longer. Ask the leader whether he's taking passengers today."
-
-The boy finds a dry length of rope, threads it through the leather, and lifts the skin for Ali to test. This time the water stays in it. The camel driver pats the boy's shoulder and carries the skin out of the gate.
+He points east to the campfires. You follow the road to the Cairo caravan. Two drovers take over.
 
 ## ev.alexandria.water_seller.result.jerusalem
 
-"Look for the people taking the coast road to Jerusalem." Ali points from the shelter with a wet hand. "They were choosing waterskins this morning. You can still catch them to ask."
-
-The apprentice threads the new rope and holds up the skin, waiting for Ali's verdict. Ali makes him wait a moment, then nods. "That one can go on the cart." The boy hurries towards the caravan with it. You walk to the other line of travellers Ali has shown you.
+“See the row of white tents? They’re bound for Jerusalem. Follow the wheel ruts.”

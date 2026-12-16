@@ -1,12 +1,34 @@
 class_name JourneyGuide
 extends RefCounted
 
+const VoyageLog = preload("res://core/world/voyage_log.gd")
+
 ## A small, optional objective derived from the world the player has already
 ## changed. It needs no separate quest state, so loading a save cannot leave a
 ## stale instruction on screen.
 static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 		conditions: ConditionEvaluator, travel: Travel, ctx: Dictionary,
 		month: int) -> Dictionary:
+	var active := VoyageLog.entries(state, db)
+	for scene in active:
+		if conditions.evaluate(scene.when, state, ctx):
+			return {"kind": "explore", "site": scene.id}
+	if not active.is_empty():
+		var prepare := ""
+		for route in travel.routes_from(state.city):
+			var to := travel.other_end(route, state.city)
+			if not travel.is_route_known(route, state):
+				continue
+			for scene in active:
+				if to not in scene.when.cities:
+					continue
+				prepare = to
+				for mode in route.modes:
+					if travel.availability(route, state, month, String(mode)).get("ok", false):
+						return {"kind": "depart", "destination": to}
+		if not prepare.is_empty():
+			return {"kind": "prepare", "destination": prepare}
+
 	var sites: Array = (city.get("sites", []) as Array).duplicate()
 	if city.has("mentorEvent"):
 		sites.append(city["mentorEvent"])
@@ -54,7 +76,7 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 				break
 	if not best_ready.is_empty():
 		if current_distance < 9999 and best_ready_score >= current_distance * 2 \
-				and best_prepare_score < current_distance * 2:
+				and best_prepare_score <= current_distance * 2 and best_prepare_score < best_ready_score:
 			return {"kind": "prepare", "destination": best_prepare}
 		return {"kind": "depart", "destination": best_ready}
 	if not best_prepare.is_empty():
@@ -64,7 +86,7 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 
 static func _goal_distances(db: ContentDb, state: WorldState) -> Dictionary:
 	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
-	var goal: Dictionary = archetype.get("goal", {})
+	var goal: Dictionary = state.character.get("goal", archetype.get("goal", {}))
 	var target := String(goal.get("target", ""))
 	if target.is_empty() or (String(goal.get("type", "")) == "reach"
 			and target in state.visited):

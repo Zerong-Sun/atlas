@@ -2,7 +2,7 @@
 unit: cacanfu
 lang: zh
 source: en
-source_rev: 51d190224f1b
+source_rev: ee88ffc8f9bd
 status: translated
 translator: 人工校译
 notes: >
@@ -12,24 +12,24 @@ notes: >
 
 stamps:
   city.cacanfu.name: 351ce8fcfe5a
-  ev.cacanfu.entry.body: 18d528ea7f27
-  ev.cacanfu.entry.choice.look: a63afb496b9c
-  ev.cacanfu.entry.choice.pass: ebc3f2233cc1
-  ev.cacanfu.entry.title: e4b87dad9ae0
-  ev.ev_cacanfu_entry.choice_1_result: cacfb9828708
-  ev.ev_cacanfu_entry.choice_2_result: 48fff1e4d224
-  ev.ev_gap_cacanfu.title: 5a4649839b49
-  ev.ev_gap_cacanfu.body: e668dbc403ac
-  ev.ev_gap_cacanfu.choice.route: b5969645e177
-  ev.ev_gap_cacanfu.choice.route_result: 5f1ef16e2978
-  ev.ev_gap_cacanfu.choice.scene: fd579bc77a60
-  ev.ev_gap_cacanfu.choice.scene_result: ad6a38506365
-  ev.cacanfu.noodle.title: 99f6528a1448
-  ev.cacanfu.noodle.body: f20b961caf05
-  ev.cacanfu.noodle.choice.serve: 3ca811cf7b8f
-  ev.cacanfu.noodle.result.serve: 69e6b892f6af
-  ev.cacanfu.noodle.choice.rest: dce31c5f1a38
-  ev.cacanfu.noodle.result.rest: fe5ca218dcc9
+  ev.cacanfu.entry.choice.look: 95f327b3904c
+  ev.cacanfu.entry.choice.pass: 0c0d842d995d
+  ev.cacanfu.entry.body: d1311d76f101
+  ev.cacanfu.entry.title: b4de8ec29d43
+  ev.ev_cacanfu_entry.choice_1_result: 1821bcc051f5
+  ev.ev_cacanfu_entry.choice_2_result: 3b0e98e1b43e
+  ev.ev_gap_cacanfu.title: 449cc658b28f
+  ev.ev_gap_cacanfu.body: 84c10e8fb0ea
+  ev.ev_gap_cacanfu.choice.route: 7b93fc093807
+  ev.ev_gap_cacanfu.choice.route_result: 1426d486b8b2
+  ev.ev_gap_cacanfu.choice.scene: d1dea755517b
+  ev.ev_gap_cacanfu.choice.scene_result: 7fd5a2009288
+  ev.cacanfu.noodle.title: 7600812f1331
+  ev.cacanfu.noodle.body: 1b1b137d79ee
+  ev.cacanfu.noodle.choice.serve: a3d962a8488d
+  ev.cacanfu.noodle.result.serve: 94660d0d8570
+  ev.cacanfu.noodle.choice.rest: 1d0928b1c651
+  ev.cacanfu.noodle.result.rest: 5fd16efb9cd2
 ---
 
 ## city.cacanfu.name
@@ -38,72 +38,72 @@ stamps:
 
 ## ev.cacanfu.entry.choice.look
 
-留一天认识埠头和集市
+绕到作坊后街
 
 ## ev.cacanfu.entry.choice.pass
 
-今天穿城继续走
+到窗下看金线
 
 ## ev.cacanfu.entry.body
 
-一艘船靠岸后，丝卷和淋湿的粮袋堆得太近。船主叫女儿在傍晚返潮前把丝卷搬上高架。她想独自抱起一卷，绸边却挂住木板上的钉子。“先别拉。”父亲找块布盖住钉头，教她从下面托住重量。你扶着丝卷，父女一起把它挪开。埠头的经纪人正在找粮袋的主人，他认得袋上的记号，却看不懂船主写的姓。女儿念出记号，指给他看那家人的铺子在哪条街。“北行的船也走这条水道吗？”你问。船主拿木板画出转弯：“从这里进支渠，到了大河边还得再问接船。”女儿指了指干货架：“也问问丝卷呀。明天我带你逛集市。”她想带你看商家怎样放干货；父亲也说，若你今天要走，沿码头外的街就能穿过城。经纪人照女儿指的路去找人，临走还回头谢了她。
+河间府的金线在窗下才卖得出价。织户爱听外客报各地的花色，牙人却怕他们绕过自己进作坊。
 
 ## ev.cacanfu.entry.title
 
-运河船上的干货架
+河间府初见
 
 ## ev.ev_cacanfu_entry.choice_1_result
 
-女儿把丝卷搬上高架，父亲让经纪人去找粮袋主人。她指给你看码头外的街，你沿着那条路穿过城，也记住了回来找运河埠头的转弯。
+你往左挪半步，满幅金叶就从布底浮了出来。
 
 ## ev.ev_cacanfu_entry.choice_2_result
 
-你又留了一天。女儿带你走遍集市，请两位卖家说说怎样让丝绸远离湿粮袋，还从另一条小巷领你回埠头。临走前，船主把运河支线画在自己的航路板上给你看。
+你一路走到日落。最后一扇窗里，金线和黄丝已经分不清了。
 
 ## ev.ev_gap_cacanfu.title
 
-秤上的豆袋
+织金巷
 
 ## ev.ev_gap_cacanfu.body
 
-运河埠头上，秤手正在替一袋豆子定重量。卖家用了旧厚麻袋，买家只想按豆子付钱。“薄袋子一提就破，我才换了这个。”卖家说。秤手请他们倒出一袋豆，单独称空袋。卖家的儿子怕豆子撒在木板缝里，你找来一只干净的浅盘，买家也帮忙扶住盘边。他们慢慢倒出豆子，空袋竟比几人猜的都重。秤手把袋重另写一行，让孩子照着念出数字。男孩先前一直看车从陆路进镇，又问去陵州的车该在哪儿转弯。买家常从陵州走陆路来这里，趁秤手重新装豆时在地上画出转弯：“过最后一户农家，车辙就往那边去了。”男孩把重量和转弯都复述给父亲听，还请父亲下回卖货时，把袋重也写在单子上。
+屋里响着织机声。织娘用脚替你打着拍子。
 
 ## ev.ev_gap_cacanfu.choice.route
 
-问买家去陵州的陆路
+打听去陵州的路
 
 ## ev.ev_gap_cacanfu.choice.route_result
 
-买家把去陵州的路线画在你的木板上，也标出刚才教男孩的那道弯。秤手核对豆袋重新扎好，买家才把它搬上车。你带着清楚的路线离开，他们也顺利结完这笔买卖。
+你把通往陵州的转弯处记了下来。
 
 ## ev.ev_gap_cacanfu.choice.scene
 
-帮他们称空麻袋
+学她踏板
 
 ## ev.ev_gap_cacanfu.choice.scene_result
 
-你扶着浅盘，卖家与买家把空袋放上秤。秤手写下袋重，儿子稳稳读出数字。他们按豆子的重量结账，再一起把麻袋搬上买家的车。
+梭子从经线间钻了过去。
 
 ## ev.cacanfu.noodle.title
 
-运河饭摊的一只碗
+面条够长
 
 ## ev.cacanfu.noodle.body
 
-运河边的饭摊一下来了许多卸船的脚夫，面煮好了，桌上却放不下那么多碗。摊主的儿子边收空碗边洗，手总慢一步。一名脚夫放下饭钱，请摊主给还在码头点货的妹妹留一碗热面。摊主盖好碗，儿子却顺手把它放到待洗的那堆里。“这碗也要洗吗？”他问。“这碗人还没吃呢。”她提醒他。“那我给它做个记号。”他找来红线。儿子把碗挪到灶边，又在碗把上系了根红线。你问有无空位，摊主让你坐到一位老船夫旁边。老人等自己的女儿收工，说她从前也常赶不上热汤。点货的姑娘终于来了，看到红线，笑问儿子是不是想出了新办法。儿子说往后谁来得晚就这样标记。摊主一边盛面，一边问你能否帮忙端几碗，等忙完再坐下来吃。
+脚夫已坐满三桌，锅边只有一个人。
 
 ## ev.cacanfu.noodle.choice.serve
 
-帮摊主给晚来的脚夫端面
+帮她分面
 
 ## ev.cacanfu.noodle.result.serve
 
-你把盖好的面送到脚夫妹妹手里，又替男孩收回空碗。红线留给下一个来晚的人。摊主当着常客的面向你道谢，叫你下次来还坐这个位置。
+你挑起一筷，隔桌有人喊烫。
 
 ## ev.cacanfu.noodle.choice.rest
 
-留一天和这家人吃顿饭
+等收摊吃一碗
 
 ## ev.cacanfu.noodle.result.rest
 
-你又留了一天，早上的忙劲过去后，帮男孩洗净剩下的碗。午间摊主请你吃热饭，老船夫的女儿收工后也来同桌。你歇足了，离开时已熟悉这家饭摊每天怎样照顾码头工人。
+一家人挤挤凳子，给你盛了锅底的肉。

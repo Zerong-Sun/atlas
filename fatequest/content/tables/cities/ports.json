@@ -1,0 +1,2812 @@
+{
+  "contentVersion": 1,
+  "table": "cities",
+  "records": [
+    {
+      "id": "venice",
+      "name": "city.venice.name",
+      "coord": [
+        12.336,
+        45.438
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-venice-entry",
+      "sites": [
+        "ev-voyage-coast1-1",
+        "ev-thread-venice",
+        "ev-thread-venice-return",
+        "ev-order-venice",
+        "ev-voyage-coast2-5aa",
+        "ev-voyage-coast2-5ab",
+        "ev-voyage-coast2-5ba",
+        "ev-voyage-coast2-5bb"
+      ],
+      "exits": [
+        "rt-venice-milan",
+        "rt-venice-florence",
+        "rt-venice-ragusa",
+        "rt-venice-messina"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "murano-glass",
+          "glass-bead",
+          "pepper",
+          "silk",
+          "salt"
+        ],
+        "currency": "ducat",
+        "spread": 0.16,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "venetia"
+    },
+    {
+      "id": "genoa",
+      "name": "city.genoa.name",
+      "coord": [
+        8.933,
+        44.406
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-genoa-entry",
+      "sites": [
+        "ev-thread-genoa",
+        "ev-thread-genoa-return",
+        "ev-order-genoa",
+        "ev-voyage-coast1-3a",
+        "ev-voyage-coast1-3b"
+      ],
+      "exits": [
+        "rt-milan-genoa",
+        "rt-genoa-pisa",
+        "rt-marseille-genoa",
+        "rt-genoa-barcelona"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "coral",
+          "olive-oil",
+          "pepper",
+          "woolen-cloth",
+          "silverware"
+        ],
+        "currency": "ducat",
+        "spread": 0.17
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "ianua"
+    },
+    {
+      "id": "rome",
+      "name": "city.rome.name",
+      "coord": [
+        12.496,
+        41.902
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-region-chr",
+      "entryEvent": "ev-rome-entry",
+      "sites": [
+        "ev-thread-rome",
+        "ev-thread-rome-return",
+        "ev-order-rome",
+        "ev-voyage-coast4-4a",
+        "ev-voyage-coast4-4b"
+      ],
+      "exits": [
+        "rt-florence-rome",
+        "rt-rome-naples",
+        "rt-rome-marseille"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "leather",
+          "frankincense",
+          "olive-oil",
+          "woolen-cloth",
+          "paper"
+        ],
+        "currency": "ducat",
+        "spread": 0.18,
+        "supply": [
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "roma"
+    },
+    {
+      "id": "florence",
+      "name": "city.florence.name",
+      "coord": [
+        11.256,
+        43.769
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-region-chr",
+      "entryEvent": "ev-florence-entry",
+      "sites": [
+        "ev-thread-florence",
+        "ev-thread-florence-return",
+        "ev-order-florence",
+        "ev-voyage-coast1-5aa",
+        "ev-voyage-coast1-5ab",
+        "ev-voyage-coast1-5ba",
+        "ev-voyage-coast1-5bb"
+      ],
+      "exits": [
+        "rt-pisa-florence",
+        "rt-florence-rome",
+        "rt-milan-florence",
+        "rt-venice-florence"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "woolen-cloth",
+          "indigo",
+          "paper",
+          "silverware",
+          "silk",
+          "salt"
+        ],
+        "currency": "ducat",
+        "spread": 0.19,
+        "supply": [
+          "salt",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "florentia"
+    },
+    {
+      "id": "milan",
+      "name": "city.milan.name",
+      "coord": [
+        9.19,
+        45.464
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-region-chr",
+      "entryEvent": "ev-milan-entry",
+      "sites": [
+        "ev-thread-milan",
+        "ev-thread-milan-return",
+        "ev-order-milan",
+        "ev-voyage-coast1-2a",
+        "ev-voyage-coast1-2b",
+        "ev-voyage-coast2-4a",
+        "ev-voyage-coast2-4b"
+      ],
+      "exits": [
+        "rt-venice-milan",
+        "rt-milan-genoa",
+        "rt-milan-florence",
+        "rt-milan-paris"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "leather",
+          "woolen-cloth",
+          "silverware",
+          "salt",
+          "cotton-cloth"
+        ],
+        "currency": "ducat",
+        "spread": 0.2,
+        "supply": [
+          "salt",
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "mediolanum"
+    },
+    {
+      "id": "pisa",
+      "name": "city.pisa.name",
+      "coord": [
+        10.401,
+        43.716
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-pisa-entry",
+      "sites": [
+        "ev-thread-pisa",
+        "ev-thread-pisa-return",
+        "ev-order-pisa",
+        "ev-voyage-coast1-4a",
+        "ev-voyage-coast1-4b"
+      ],
+      "exits": [
+        "rt-genoa-pisa",
+        "rt-pisa-florence"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "olive-oil",
+          "woolen-cloth",
+          "leather",
+          "coral"
+        ],
+        "currency": "ducat",
+        "spread": 0.16,
+        "supply": [
+          "salt",
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "messina",
+      "name": "city.messina.name",
+      "coord": [
+        15.555,
+        38.193
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-messina-entry",
+      "sites": [
+        "ev-thread-messina",
+        "ev-thread-messina-return",
+        "ev-order-messina",
+        "ev-voyage-coast4-2a",
+        "ev-voyage-coast4-2b"
+      ],
+      "exits": [
+        "rt-ragusa-messina",
+        "rt-messina-naples",
+        "rt-messina-tunis",
+        "rt-messina-alexandria",
+        "rt-venice-messina"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "olive-oil",
+          "sugar",
+          "coral",
+          "pepper"
+        ],
+        "currency": "ducat",
+        "spread": 0.17,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "ragusa",
+      "name": "city.ragusa.name",
+      "coord": [
+        18.109,
+        42.641
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-ragusa-entry",
+      "sites": [
+        "ev-voyage-coast4-1",
+        "ev-thread-ragusa",
+        "ev-thread-ragusa-return",
+        "ev-order-ragusa"
+      ],
+      "exits": [
+        "rt-venice-ragusa",
+        "rt-ragusa-messina",
+        "rt-ragusa-constantinopolis"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "leather",
+          "silverware",
+          "woolen-cloth",
+          "olive-oil"
+        ],
+        "currency": "ducat",
+        "spread": 0.18,
+        "supply": [
+          "salt",
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "naples",
+      "name": "city.naples.name",
+      "coord": [
+        14.268,
+        40.851
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-naples-entry",
+      "sites": [
+        "ev-thread-naples",
+        "ev-thread-naples-return",
+        "ev-order-naples",
+        "ev-voyage-coast4-3a",
+        "ev-voyage-coast4-3b"
+      ],
+      "exits": [
+        "rt-rome-naples",
+        "rt-messina-naples",
+        "rt-naples-tunis"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "salt",
+          "sugar",
+          "woolen-cloth",
+          "glass-lamps"
+        ],
+        "currency": "ducat",
+        "spread": 0.19,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "neapolis"
+    },
+    {
+      "id": "barcelona",
+      "name": "city.barcelona.name",
+      "coord": [
+        2.173,
+        41.385
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-barcelona-entry",
+      "sites": [
+        "ev-thread-barcelona",
+        "ev-thread-barcelona-return",
+        "ev-order-barcelona",
+        "ev-voyage-coast3-5aa",
+        "ev-voyage-coast3-5ab",
+        "ev-voyage-coast3-5ba",
+        "ev-voyage-coast3-5bb"
+      ],
+      "exits": [
+        "rt-valencia-barcelona",
+        "rt-barcelona-marseille",
+        "rt-barcelona-bejaia",
+        "rt-genoa-barcelona"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "coral",
+          "woolen-cloth",
+          "olive-oil",
+          "pepper",
+          "leather"
+        ],
+        "currency": "ducat",
+        "spread": 0.2,
+        "supply": [
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "barcino"
+    },
+    {
+      "id": "valencia",
+      "name": "city.valencia.name",
+      "coord": [
+        -0.376,
+        39.47
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-valencia-entry",
+      "sites": [
+        "ev-thread-valencia",
+        "ev-thread-valencia-return",
+        "ev-order-valencia",
+        "ev-voyage-coast3-4a",
+        "ev-voyage-coast3-4b"
+      ],
+      "exits": [
+        "rt-granada-valencia",
+        "rt-valencia-barcelona",
+        "rt-valencia-algiers"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "paper",
+          "salt",
+          "olive-oil",
+          "silk",
+          "leather"
+        ],
+        "currency": "ducat",
+        "spread": 0.16,
+        "supply": [
+          "salt",
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "seville",
+      "name": "city.seville.name",
+      "coord": [
+        -5.994,
+        37.389
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-region-chr",
+      "entryEvent": "ev-seville-entry",
+      "sites": [
+        "ev-thread-seville",
+        "ev-thread-seville-return",
+        "ev-order-seville",
+        "ev-voyage-coast3-2a",
+        "ev-voyage-coast3-2b"
+      ],
+      "exits": [
+        "rt-lisbon-seville",
+        "rt-seville-granada",
+        "rt-seville-tangier"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "leather",
+          "salt",
+          "woolen-cloth",
+          "paper"
+        ],
+        "currency": "ducat",
+        "spread": 0.17,
+        "supply": [
+          "salt",
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "hispalis"
+    },
+    {
+      "id": "granada",
+      "name": "city.granada.name",
+      "coord": [
+        -3.598,
+        37.177
+      ],
+      "band": "europe",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-mosque",
+      "entryEvent": "ev-granada-entry",
+      "sites": [
+        "ev-thread-granada",
+        "ev-thread-granada-return",
+        "ev-order-granada",
+        "ev-voyage-coast3-3a",
+        "ev-voyage-coast3-3b"
+      ],
+      "exits": [
+        "rt-seville-granada",
+        "rt-granada-valencia"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "silk",
+          "rosewater",
+          "leather",
+          "sugar",
+          "paper"
+        ],
+        "currency": "ducat",
+        "spread": 0.18,
+        "supply": [
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "granata"
+    },
+    {
+      "id": "lisbon",
+      "name": "city.lisbon.name",
+      "coord": [
+        -9.139,
+        38.722
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-lisbon-entry",
+      "sites": [
+        "ev-voyage-coast3-1",
+        "ev-thread-lisbon",
+        "ev-thread-lisbon-return",
+        "ev-order-lisbon"
+      ],
+      "exits": [
+        "rt-lisbon-seville",
+        "rt-lisbon-tangier"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "olive-oil",
+          "leather",
+          "woolen-cloth",
+          "tin"
+        ],
+        "currency": "ducat",
+        "spread": 0.19,
+        "supply": [
+          "salt",
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "olisipo"
+    },
+    {
+      "id": "paris",
+      "name": "city.paris.name",
+      "coord": [
+        2.352,
+        48.857
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-region-chr",
+      "entryEvent": "ev-paris-entry",
+      "sites": [
+        "ev-thread-paris",
+        "ev-thread-paris-return",
+        "ev-order-paris",
+        "ev-voyage-coast2-3a",
+        "ev-voyage-coast2-3b"
+      ],
+      "exits": [
+        "rt-milan-paris",
+        "rt-paris-bruges",
+        "rt-paris-marseille"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "paper",
+          "woolen-cloth",
+          "leather",
+          "silverware",
+          "pepper"
+        ],
+        "currency": "ducat",
+        "spread": 0.2,
+        "supply": [
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "parisius"
+    },
+    {
+      "id": "london",
+      "name": "city.london.name",
+      "coord": [
+        -0.128,
+        51.507
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-london-entry",
+      "sites": [
+        "ev-voyage-coast2-1",
+        "ev-thread-london",
+        "ev-thread-london-return",
+        "ev-order-london"
+      ],
+      "exits": [
+        "rt-london-bruges"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "woolen-cloth",
+          "tin",
+          "leather",
+          "salt",
+          "pepper"
+        ],
+        "currency": "ducat",
+        "spread": 0.16,
+        "supply": [
+          "salt",
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "londinium"
+    },
+    {
+      "id": "bruges",
+      "name": "city.bruges.name",
+      "coord": [
+        3.224,
+        51.209
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-bruges-entry",
+      "sites": [
+        "ev-thread-bruges",
+        "ev-thread-bruges-return",
+        "ev-order-bruges",
+        "ev-voyage-coast2-2a",
+        "ev-voyage-coast2-2b"
+      ],
+      "exits": [
+        "rt-paris-bruges",
+        "rt-london-bruges"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "woolen-cloth",
+          "indigo",
+          "furs",
+          "leather",
+          "silverware"
+        ],
+        "currency": "ducat",
+        "spread": 0.17,
+        "supply": [
+          "leather"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "brugae"
+    },
+    {
+      "id": "marseille",
+      "name": "city.marseille.name",
+      "coord": [
+        5.37,
+        43.296
+      ],
+      "band": "europe",
+      "culture": "latin",
+      "faiths": [
+        "latin"
+      ],
+      "tier": "city",
+      "scene": "scene-band-europe-stoneport",
+      "entryEvent": "ev-marseille-entry",
+      "sites": [
+        "ev-thread-marseille",
+        "ev-thread-marseille-return",
+        "ev-order-marseille",
+        "ev-voyage-coast4-5aa",
+        "ev-voyage-coast4-5ab",
+        "ev-voyage-coast4-5ba",
+        "ev-voyage-coast4-5bb"
+      ],
+      "exits": [
+        "rt-paris-marseille",
+        "rt-marseille-genoa",
+        "rt-barcelona-marseille",
+        "rt-rome-marseille",
+        "rt-marseille-tunis"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "coral",
+          "salt",
+          "woolen-cloth",
+          "pepper"
+        ],
+        "currency": "ducat",
+        "spread": 0.18,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "latin",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "massilia"
+    },
+    {
+      "id": "zeila",
+      "name": "city.zeila.name",
+      "coord": [
+        43.477,
+        11.354
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-zeila-entry",
+      "sites": [
+        "ev-thread-zeila",
+        "ev-thread-zeila-return",
+        "ev-order-zeila",
+        "ev-voyage-coast7-2a",
+        "ev-voyage-coast7-2b"
+      ],
+      "exits": [
+        "rt-zeila-berbera",
+        "rt-aden-zeila",
+        "rt-jeddah-zeila"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "leather",
+          "frankincense",
+          "myrrh",
+          "cotton-cloth",
+          "dates"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "salt",
+          "leather",
+          "cotton-cloth",
+          "frankincense",
+          "myrrh"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "berbera",
+      "name": "city.berbera.name",
+      "coord": [
+        45.015,
+        10.438
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-berbera-entry",
+      "sites": [
+        "ev-thread-berbera",
+        "ev-thread-berbera-return",
+        "ev-order-berbera",
+        "ev-voyage-coast7-3a",
+        "ev-voyage-coast7-3b"
+      ],
+      "exits": [
+        "rt-zeila-berbera",
+        "rt-berbera-mogadishu",
+        "rt-socotra-berbera"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "frankincense",
+          "myrrh",
+          "leather",
+          "salt",
+          "glass-bead",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "salt",
+          "leather",
+          "cotton-cloth",
+          "frankincense",
+          "myrrh"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "mogadishu",
+      "name": "city.mogadishu.name",
+      "coord": [
+        45.341,
+        2.035
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-mogadishu-entry",
+      "sites": [
+        "ev-thread-mogadishu",
+        "ev-thread-mogadishu-return",
+        "ev-order-mogadishu",
+        "ev-voyage-coast7-4a",
+        "ev-voyage-coast7-4b"
+      ],
+      "exits": [
+        "rt-berbera-mogadishu",
+        "rt-mogadishu-malindi",
+        "rt-mogadishu-socotra"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "cotton-cloth",
+          "muslin",
+          "pepper",
+          "ginger",
+          "porcelain",
+          "glass-bead"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "cotton-cloth"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "malindi",
+      "name": "city.malindi.name",
+      "coord": [
+        40.119,
+        -3.219
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-malindi-entry",
+      "sites": [
+        "ev-voyage-coast8-1",
+        "ev-thread-malindi",
+        "ev-thread-malindi-return",
+        "ev-order-malindi",
+        "ev-voyage-coast7-5aa",
+        "ev-voyage-coast7-5ab",
+        "ev-voyage-coast7-5ba",
+        "ev-voyage-coast7-5bb"
+      ],
+      "exits": [
+        "rt-malindi-mombasa",
+        "rt-mogadishu-malindi",
+        "rt-malindi-kannur"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "glass-bead",
+          "tortoiseshell",
+          "cotton-cloth",
+          "salt",
+          "porcelain",
+          "dates"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "salt",
+          "cotton-cloth",
+          "tortoiseshell"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "mombasa",
+      "name": "city.mombasa.name",
+      "coord": [
+        39.668,
+        -4.062
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-mombasa-entry",
+      "sites": [
+        "ev-thread-mombasa",
+        "ev-thread-mombasa-return",
+        "ev-order-mombasa",
+        "ev-voyage-coast8-2a",
+        "ev-voyage-coast8-2b"
+      ],
+      "exits": [
+        "rt-malindi-mombasa",
+        "rt-mombasa-zanzibar",
+        "rt-mombasa-kilwa"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "sugar",
+          "glass-bead",
+          "cotton-cloth",
+          "pepper",
+          "porcelain"
+        ],
+        "currency": "dinar",
+        "spread": 0.2,
+        "supply": [
+          "salt",
+          "cotton-cloth"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "zanzibar",
+      "name": "city.zanzibar.name",
+      "coord": [
+        39.187,
+        -6.165
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-zanzibar-entry",
+      "sites": [
+        "ev-thread-zanzibar",
+        "ev-thread-zanzibar-return",
+        "ev-order-zanzibar",
+        "ev-voyage-coast8-3a",
+        "ev-voyage-coast8-3b"
+      ],
+      "exits": [
+        "rt-mombasa-zanzibar",
+        "rt-zanzibar-kilwa",
+        "rt-zanzibar-maldive"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "glass-bead",
+          "tortoiseshell",
+          "muslin",
+          "porcelain",
+          "ebony",
+          "salt"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "salt",
+          "tortoiseshell",
+          "ebony"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "kilwa",
+      "name": "city.kilwa.name",
+      "coord": [
+        39.521,
+        -8.958
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-kilwa-entry",
+      "sites": [
+        "ev-thread-kilwa",
+        "ev-thread-kilwa-return",
+        "ev-order-kilwa",
+        "ev-voyage-coast8-4a",
+        "ev-voyage-coast8-4b"
+      ],
+      "exits": [
+        "rt-zanzibar-kilwa",
+        "rt-kilwa-sofala",
+        "rt-mombasa-kilwa"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "porcelain",
+          "glass-bead",
+          "silverware",
+          "pearls",
+          "rosewater",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "glass-bead"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "sofala",
+      "name": "city.sofala.name",
+      "coord": [
+        34.73,
+        -20.17
+      ],
+      "band": "swahili",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "folk"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-sofala-entry",
+      "sites": [
+        "ev-thread-sofala",
+        "ev-thread-sofala-return",
+        "ev-order-sofala",
+        "ev-voyage-coast8-5aa",
+        "ev-voyage-coast8-5ab",
+        "ev-voyage-coast8-5ba",
+        "ev-voyage-coast8-5bb"
+      ],
+      "exits": [
+        "rt-kilwa-sofala"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "glass-bead",
+          "cotton-cloth",
+          "salt",
+          "ebony",
+          "porcelain",
+          "leather"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "salt",
+          "leather",
+          "cotton-cloth",
+          "ebony"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "tangier",
+      "name": "city.tangier.name",
+      "coord": [
+        -5.813,
+        35.783
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-riverport",
+      "entryEvent": "ev-tangier-entry",
+      "sites": [
+        "ev-voyage-coast5-1",
+        "ev-thread-tangier",
+        "ev-thread-tangier-return",
+        "ev-order-tangier"
+      ],
+      "exits": [
+        "rt-tangier-fez",
+        "rt-tangier-marrakesh",
+        "rt-seville-tangier",
+        "rt-lisbon-tangier"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "leather",
+          "olive-oil",
+          "woolen-cloth",
+          "coral",
+          "dates",
+          "paper"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "leather",
+          "dates",
+          "olive-oil",
+          "paper",
+          "coral"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "tingis"
+    },
+    {
+      "id": "fez",
+      "name": "city.fez.name",
+      "coord": [
+        -4.976,
+        34.063
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-mosque",
+      "entryEvent": "ev-fez-entry",
+      "sites": [
+        "ev-thread-fez",
+        "ev-thread-fez-return",
+        "ev-order-fez",
+        "ev-voyage-coast5-2a",
+        "ev-voyage-coast5-2b"
+      ],
+      "exits": [
+        "rt-tangier-fez",
+        "rt-fez-marrakesh",
+        "rt-fez-tlemcen",
+        "rt-sijilmasa-fez"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "paper",
+          "leather",
+          "indigo",
+          "rosewater",
+          "woolen-cloth",
+          "sugar"
+        ],
+        "currency": "dinar",
+        "spread": 0.2,
+        "supply": [
+          "leather",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "marrakesh",
+      "name": "city.marrakesh.name",
+      "coord": [
+        -7.981,
+        31.63
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-caravan",
+      "entryEvent": "ev-marrakesh-entry",
+      "sites": [
+        "ev-thread-marrakesh",
+        "ev-thread-marrakesh-return",
+        "ev-order-marrakesh",
+        "ev-voyage-coast5-3a",
+        "ev-voyage-coast5-3b"
+      ],
+      "exits": [
+        "rt-fez-marrakesh",
+        "rt-marrakesh-sijilmasa",
+        "rt-tangier-marrakesh"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "dates",
+          "leather",
+          "sugar",
+          "olive-oil",
+          "camel-felt",
+          "indigo"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "leather",
+          "dates",
+          "olive-oil"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "marrochium"
+    },
+    {
+      "id": "sijilmasa",
+      "name": "city.sijilmasa.name",
+      "coord": [
+        -4.275,
+        31.275
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-central-caravanserai",
+      "entryEvent": "ev-sijilmasa-entry",
+      "sites": [
+        "ev-thread-sijilmasa",
+        "ev-thread-sijilmasa-return",
+        "ev-order-sijilmasa",
+        "ev-voyage-coast5-4a",
+        "ev-voyage-coast5-4b"
+      ],
+      "exits": [
+        "rt-marrakesh-sijilmasa",
+        "rt-sijilmasa-tlemcen",
+        "rt-sijilmasa-fez"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "dates",
+          "salt",
+          "camel-felt",
+          "leather",
+          "glass-bead",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "leather",
+          "dates",
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "tlemcen",
+      "name": "city.tlemcen.name",
+      "coord": [
+        -1.315,
+        34.883
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-caravan",
+      "entryEvent": "ev-tlemcen-entry",
+      "sites": [
+        "ev-thread-tlemcen",
+        "ev-thread-tlemcen-return",
+        "ev-order-tlemcen",
+        "ev-voyage-coast5-5aa",
+        "ev-voyage-coast5-5ab",
+        "ev-voyage-coast5-5ba",
+        "ev-voyage-coast5-5bb"
+      ],
+      "exits": [
+        "rt-sijilmasa-tlemcen",
+        "rt-tlemcen-algiers",
+        "rt-fez-tlemcen"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "leather",
+          "woolen-cloth",
+          "camlet",
+          "salt",
+          "dates",
+          "coral"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "leather",
+          "dates",
+          "salt",
+          "coral"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "algiers",
+      "name": "city.algiers.name",
+      "coord": [
+        3.061,
+        36.786
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-riverport",
+      "entryEvent": "ev-algiers-entry",
+      "sites": [
+        "ev-voyage-coast6-1",
+        "ev-thread-algiers",
+        "ev-thread-algiers-return",
+        "ev-order-algiers"
+      ],
+      "exits": [
+        "rt-tlemcen-algiers",
+        "rt-algiers-bejaia",
+        "rt-valencia-algiers"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "coral",
+          "leather",
+          "dates",
+          "woolen-cloth",
+          "salt"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "leather",
+          "dates",
+          "salt",
+          "olive-oil",
+          "coral"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "tunis",
+      "name": "city.tunis.name",
+      "coord": [
+        10.17,
+        36.8
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-riverport",
+      "entryEvent": "ev-tunis-entry",
+      "sites": [
+        "ev-thread-tunis",
+        "ev-thread-tunis-return",
+        "ev-order-tunis",
+        "ev-voyage-coast6-3a",
+        "ev-voyage-coast6-3b"
+      ],
+      "exits": [
+        "rt-bejaia-tunis",
+        "rt-tunis-kairouan",
+        "rt-tunis-tripoli-libya",
+        "rt-messina-tunis",
+        "rt-naples-tunis",
+        "rt-marseille-tunis"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "paper",
+          "coral",
+          "woolen-cloth",
+          "glass-lamps",
+          "dates"
+        ],
+        "currency": "dinar",
+        "spread": 0.2,
+        "supply": [
+          "dates",
+          "olive-oil",
+          "paper",
+          "coral"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "kairouan",
+      "name": "city.kairouan.name",
+      "coord": [
+        10.1,
+        35.681
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-mosque",
+      "entryEvent": "ev-kairouan-entry",
+      "sites": [
+        "ev-thread-kairouan",
+        "ev-thread-kairouan-return",
+        "ev-order-kairouan",
+        "ev-voyage-coast6-4a",
+        "ev-voyage-coast6-4b"
+      ],
+      "exits": [
+        "rt-tunis-kairouan",
+        "rt-kairouan-tripoli-libya"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "woolen-cloth",
+          "paper",
+          "dates",
+          "leather",
+          "glass-lamps"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "leather",
+          "dates",
+          "olive-oil",
+          "paper"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "cairoan"
+    },
+    {
+      "id": "tripoli-libya",
+      "name": "city.tripoli-libya.name",
+      "coord": [
+        13.191,
+        32.887
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-riverport",
+      "entryEvent": "ev-tripoli-libya-entry",
+      "sites": [
+        "ev-thread-tripoli-libya",
+        "ev-thread-tripoli-libya-return",
+        "ev-order-tripoli-libya",
+        "ev-voyage-coast6-5aa",
+        "ev-voyage-coast6-5ab",
+        "ev-voyage-coast6-5ba",
+        "ev-voyage-coast6-5bb"
+      ],
+      "exits": [
+        "rt-kairouan-tripoli-libya",
+        "rt-tripoli-libya-alexandria",
+        "rt-tunis-tripoli-libya"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "dates",
+          "leather",
+          "salt",
+          "olive-oil",
+          "cotton-cloth",
+          "glass-bead"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "leather",
+          "dates",
+          "salt",
+          "olive-oil"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      },
+      "atlasId": "tripolis-barbariae"
+    },
+    {
+      "id": "bejaia",
+      "name": "city.bejaia.name",
+      "coord": [
+        5.084,
+        36.753
+      ],
+      "band": "maghreb",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-band-west-riverport",
+      "entryEvent": "ev-bejaia-entry",
+      "sites": [
+        "ev-thread-bejaia",
+        "ev-thread-bejaia-return",
+        "ev-order-bejaia",
+        "ev-voyage-coast6-2a",
+        "ev-voyage-coast6-2b"
+      ],
+      "exits": [
+        "rt-algiers-bejaia",
+        "rt-bejaia-tunis",
+        "rt-barcelona-bejaia"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "olive-oil",
+          "coral",
+          "leather",
+          "paper",
+          "woolen-cloth",
+          "glass-bead"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "leather",
+          "olive-oil",
+          "paper",
+          "coral"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "kannur",
+      "name": "city.kannur.name",
+      "coord": [
+        75.37,
+        11.87
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-kannur-entry",
+      "sites": [
+        "ev-thread-kannur",
+        "ev-thread-kannur-return",
+        "ev-order-kannur",
+        "ev-voyage-coast9-4a",
+        "ev-voyage-coast9-4b"
+      ],
+      "exits": [
+        "rt-mangalore-kannur",
+        "rt-kannur-melibar",
+        "rt-kannur-cranganore",
+        "rt-malindi-kannur"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "pepper",
+          "ginger",
+          "cotton-cloth",
+          "turmeric",
+          "salt"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "cotton-cloth",
+          "ginger",
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "cranganore",
+      "name": "city.cranganore.name",
+      "coord": [
+        76.198,
+        10.226
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-cranganore-entry",
+      "sites": [
+        "ev-thread-cranganore",
+        "ev-thread-cranganore-return",
+        "ev-order-cranganore",
+        "ev-voyage-coast9-5aa",
+        "ev-voyage-coast9-5ab",
+        "ev-voyage-coast9-5ba",
+        "ev-voyage-coast9-5bb"
+      ],
+      "exits": [
+        "rt-melibar-cranganore",
+        "rt-cranganore-coilum",
+        "rt-kannur-cranganore"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "pepper",
+          "ginger",
+          "sandalwood",
+          "cotton-cloth",
+          "porcelain"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "cotton-cloth",
+          "ginger"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "goa",
+      "name": "city.goa.name",
+      "coord": [
+        73.901,
+        15.444
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-goa-entry",
+      "sites": [
+        "ev-voyage-coast9-1",
+        "ev-thread-goa",
+        "ev-thread-goa-return",
+        "ev-order-goa"
+      ],
+      "exits": [
+        "rt-goa-honnavar",
+        "rt-tana-goa",
+        "rt-muscat-goa"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "cotton-cloth",
+          "pepper",
+          "ginger",
+          "arabian-horse"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "cotton-cloth",
+          "ginger",
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "mangalore",
+      "name": "city.mangalore.name",
+      "coord": [
+        74.837,
+        12.863
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-mangalore-entry",
+      "sites": [
+        "ev-thread-mangalore",
+        "ev-thread-mangalore-return",
+        "ev-order-mangalore",
+        "ev-voyage-coast9-3a",
+        "ev-voyage-coast9-3b"
+      ],
+      "exits": [
+        "rt-honnavar-mangalore",
+        "rt-mangalore-kannur",
+        "rt-mangalore-tana"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "ginger",
+          "pepper",
+          "sandalwood",
+          "turmeric",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "cotton-cloth",
+          "ginger"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "honnavar",
+      "name": "city.honnavar.name",
+      "coord": [
+        74.444,
+        14.28
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-honnavar-entry",
+      "sites": [
+        "ev-thread-honnavar",
+        "ev-thread-honnavar-return",
+        "ev-order-honnavar",
+        "ev-voyage-coast9-2a",
+        "ev-voyage-coast9-2b"
+      ],
+      "exits": [
+        "rt-goa-honnavar",
+        "rt-honnavar-mangalore"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "pepper",
+          "sandalwood",
+          "cotton-cloth",
+          "salt",
+          "dates"
+        ],
+        "currency": "dinar",
+        "spread": 0.2,
+        "supply": [
+          "cotton-cloth",
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "bharuch",
+      "name": "city.bharuch.name",
+      "coord": [
+        72.996,
+        21.704
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-bharuch-entry",
+      "sites": [
+        "ev-voyage-coast10-1",
+        "ev-thread-bharuch",
+        "ev-thread-bharuch-return",
+        "ev-order-bharuch"
+      ],
+      "exits": [
+        "rt-bharuch-cambaet",
+        "rt-bharuch-multan",
+        "rt-bharuch-tana",
+        "rt-muscat-bharuch"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "cotton-cloth",
+          "indigo",
+          "muslin",
+          "sugar",
+          "salt"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "cotton-cloth",
+          "sugar",
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "multan",
+      "name": "city.multan.name",
+      "coord": [
+        71.475,
+        30.198
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-multan-entry",
+      "sites": [
+        "ev-thread-multan",
+        "ev-thread-multan-return",
+        "ev-order-multan",
+        "ev-voyage-coast10-2a",
+        "ev-voyage-coast10-2b"
+      ],
+      "exits": [
+        "rt-bharuch-multan",
+        "rt-multan-lahore",
+        "rt-multan-cabul"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "cotton-cloth",
+          "indigo",
+          "leather",
+          "dates",
+          "lapis"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "cotton-cloth"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "lahore",
+      "name": "city.lahore.name",
+      "coord": [
+        74.315,
+        31.583
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-lahore-entry",
+      "sites": [
+        "ev-thread-lahore",
+        "ev-thread-lahore-return",
+        "ev-order-lahore",
+        "ev-voyage-coast10-3a",
+        "ev-voyage-coast10-3b"
+      ],
+      "exits": [
+        "rt-multan-lahore",
+        "rt-lahore-delli",
+        "rt-lahore-cabul"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "leather",
+          "cotton-cloth",
+          "paper",
+          "indigo",
+          "woolen-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "cotton-cloth"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "varanasi",
+      "name": "city.varanasi.name",
+      "coord": [
+        83.01,
+        25.309
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-varanasi-entry",
+      "sites": [
+        "ev-thread-varanasi",
+        "ev-thread-varanasi-return",
+        "ev-order-varanasi",
+        "ev-voyage-coast10-5aa",
+        "ev-voyage-coast10-5ab",
+        "ev-voyage-coast10-5ba",
+        "ev-voyage-coast10-5bb"
+      ],
+      "exits": [
+        "rt-delli-varanasi",
+        "rt-varanasi-satgaon"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "cotton-cloth",
+          "silk",
+          "sugar",
+          "rosewater",
+          "paper"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "cotton-cloth",
+          "sugar"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "satgaon",
+      "name": "city.satgaon.name",
+      "coord": [
+        88.387,
+        22.98
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-india-bazaar",
+      "entryEvent": "ev-satgaon-entry",
+      "sites": [
+        "ev-voyage-coast11-1",
+        "ev-thread-satgaon",
+        "ev-thread-satgaon-return",
+        "ev-order-satgaon"
+      ],
+      "exits": [
+        "rt-varanasi-satgaon",
+        "rt-satgaon-chittagong"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "muslin",
+          "sugar",
+          "ginger",
+          "cotton-cloth",
+          "indigo"
+        ],
+        "currency": "dinar",
+        "spread": 0.2,
+        "supply": [
+          "cotton-cloth",
+          "ginger",
+          "sugar"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "chittagong",
+      "name": "city.chittagong.name",
+      "coord": [
+        91.835,
+        22.32
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-chittagong-entry",
+      "sites": [
+        "ev-thread-chittagong",
+        "ev-thread-chittagong-return",
+        "ev-order-chittagong",
+        "ev-voyage-coast11-2a",
+        "ev-voyage-coast11-2b"
+      ],
+      "exits": [
+        "rt-satgaon-chittagong",
+        "rt-galle-chittagong",
+        "rt-chittagong-samara"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "muslin",
+          "ginger",
+          "sugar",
+          "turmeric",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "cotton-cloth",
+          "ginger",
+          "sugar"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "colombo",
+      "name": "city.colombo.name",
+      "coord": [
+        79.845,
+        6.937
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu",
+        "buddhism"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-colombo-entry",
+      "sites": [
+        "ev-thread-colombo",
+        "ev-thread-colombo-return",
+        "ev-order-colombo",
+        "ev-voyage-coast11-4a",
+        "ev-voyage-coast11-4b"
+      ],
+      "exits": [
+        "rt-galle-colombo",
+        "rt-colombo-coilum",
+        "rt-melibar-colombo"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "pearls",
+          "ebony",
+          "pepper",
+          "cotton-cloth",
+          "porcelain"
+        ],
+        "currency": "dinar",
+        "spread": 0.17,
+        "supply": [
+          "cotton-cloth",
+          "ebony"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "galle",
+      "name": "city.galle.name",
+      "coord": [
+        80.22,
+        6.032
+      ],
+      "band": "india",
+      "culture": "indian_ocean",
+      "faiths": [
+        "islam",
+        "hindu",
+        "buddhism"
+      ],
+      "tier": "city",
+      "scene": "scene-band-maritime-shipyard",
+      "entryEvent": "ev-galle-entry",
+      "sites": [
+        "ev-thread-galle",
+        "ev-thread-galle-return",
+        "ev-order-galle",
+        "ev-voyage-coast11-3a",
+        "ev-voyage-coast11-3b"
+      ],
+      "exits": [
+        "rt-galle-colombo",
+        "rt-galle-maabar",
+        "rt-galle-chittagong",
+        "rt-galle-maldive",
+        "rt-galle-samara"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "ebony",
+          "pearls",
+          "salt",
+          "cotton-cloth",
+          "glass-bead"
+        ],
+        "currency": "dinar",
+        "spread": 0.18,
+        "supply": [
+          "cotton-cloth",
+          "salt",
+          "ebony"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "muscat",
+      "name": "city.muscat.name",
+      "coord": [
+        58.594,
+        23.617
+      ],
+      "band": "west_asia",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-muscat-entry",
+      "sites": [
+        "ev-thread-muscat",
+        "ev-thread-muscat-return",
+        "ev-order-muscat",
+        "ev-voyage-coast12-4a",
+        "ev-voyage-coast12-4b"
+      ],
+      "exits": [
+        "rt-muscat-calatu",
+        "rt-muscat-ormus",
+        "rt-socotra-muscat",
+        "rt-muscat-bharuch",
+        "rt-muscat-goa"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "dates",
+          "frankincense",
+          "salt",
+          "rosewater",
+          "cotton-cloth"
+        ],
+        "currency": "dinar",
+        "spread": 0.19,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "jeddah",
+      "name": "city.jeddah.name",
+      "coord": [
+        39.186,
+        21.484
+      ],
+      "band": "west_asia",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-jeddah-entry",
+      "sites": [
+        "ev-voyage-coast12-1",
+        "ev-thread-jeddah",
+        "ev-thread-jeddah-return",
+        "ev-order-jeddah"
+      ],
+      "exits": [
+        "rt-jeddah-mecha",
+        "rt-jeddah-medina",
+        "rt-jeddah-aden",
+        "rt-jeddah-zeila"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "dates",
+          "cotton-cloth",
+          "frankincense",
+          "rosewater",
+          "pepper"
+        ],
+        "currency": "dinar",
+        "spread": 0.2
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    },
+    {
+      "id": "socotra",
+      "name": "city.socotra.name",
+      "coord": [
+        54.016,
+        12.655
+      ],
+      "band": "west_asia",
+      "culture": "islamic",
+      "faiths": [
+        "islam"
+      ],
+      "tier": "city",
+      "scene": "scene-hormuz-port",
+      "entryEvent": "ev-socotra-entry",
+      "sites": [
+        "ev-thread-socotra",
+        "ev-thread-socotra-return",
+        "ev-order-socotra",
+        "ev-voyage-coast12-3a",
+        "ev-voyage-coast12-3b"
+      ],
+      "exits": [
+        "rt-socotra-aden",
+        "rt-socotra-muscat",
+        "rt-mogadishu-socotra",
+        "rt-socotra-melibar",
+        "rt-socotra-berbera"
+      ],
+      "lore": {
+        "origin": "authored"
+      },
+      "market": {
+        "goods": [
+          "salt",
+          "cotton-cloth",
+          "frankincense",
+          "dates",
+          "glass-bead"
+        ],
+        "currency": "dinar",
+        "spread": 0.16,
+        "supply": [
+          "salt"
+        ]
+      },
+      "shrine": {
+        "faith": "islam",
+        "services": [
+          "bless"
+        ]
+      }
+    }
+  ]
+}

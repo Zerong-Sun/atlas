@@ -84,6 +84,8 @@ static func exposure_effects(state: WorldState, days: int, risk: int,
 	if age >= 55:
 		burden += 1 + int((age - 55) / 10.0)
 	var loss := clampi(risk * 3 + burden - int(state.fate.get("travel", 15) / 10.0), 0, 24)
+	if state.flags.has("trade.skill.healer"):
+		loss = maxi(0, loss - 2)
 	var incident_chance := clampf(float(risk) * 0.10 + float(maxi(0, days - 14)) * 0.005,
 		0.0, 0.65)
 	var incident := rng.fork("incident:%s:%d" % [reason, state.jdn]).next() < incident_chance

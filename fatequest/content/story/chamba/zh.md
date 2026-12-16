@@ -2,7 +2,7 @@
 unit: chamba
 lang: zh
 source: en
-source_rev: 63aa2111599d
+source_rev: 318e89b2b58a
 status: translated
 translator: 人工校译
 notes: >
@@ -12,52 +12,52 @@ notes: >
 
 stamps:
   city.chamba.name: 8332a4c9f42f
-  ev.chamba.entry.body: 2df7183f17d9
-  ev.chamba.entry.choice.market: 880db5879b67
-  ev.chamba.entry.choice.pass: 380801a894fd
-  ev.chamba.entry.choice.shrine: 2122e5a1a8d8
-  ev.chamba.entry.title: 7ef6484d61cf
-  ev.chamba.a.title: 993ae8a992a7
-  ev.chamba.a.body: cad1423c6bbb
-  ev.chamba.a.choice.hear_tribute: 5fb27018c85c
-  ev.chamba.a.choice.watch_harbour: fe602aeedda7
-  ev.chamba.a.choice.buy_sandalwood: 79bd8be73d3a
-  ev.chamba.b.title: eb0e06b0d7a5
-  ev.chamba.b.body: e3e5ed48467d
-  ev.chamba.b.choice.visit_court: b337ef897c40
-  ev.chamba.b.choice.buy_pepper: 7b8e0f08b966
-  ev.chamba.b.choice.ask_sea_road: d634e9940307
-  ev.ev_chamba_entry.choice_1_result: a2c311dd3af0
-  ev.ev_chamba_entry.choice_2_result: d445b9f242c1
-  ev.ev_chamba_entry.choice_3_result: 96133bc2bc7f
-  ev.ev_chamba_a.choice_1_result: c2fd674e9d62
-  ev.ev_chamba_a.choice_2_result: ef023c742a11
-  ev.ev_chamba_a.choice_3_result: 88d861b59dfa
-  ev.ev_chamba_b.choice_1_result: da9043a85657
-  ev.ev_chamba_b.choice_2_result: 26b6e0164b61
-  ev.ev_chamba_b.choice_3_result: 6b4f33f0a960
-  ev.ev_chamba_a_followup.title: 6bf31d1810c8
-  ev.ev_chamba_a_followup.body: 8afa767b5446
-  ev.ev_chamba_a_followup.choice_1: b8f39cc57114
-  ev.ev_chamba_a_followup.choice_1_result: 8e28b30ec392
-  ev.ev_chamba_a_followup.choice_2: 43f85fcf9d6e
-  ev.ev_chamba_a_followup.choice_2_result: 5decf048662b
-  ev.ev_chamba_a_followup.choice_3: 7843985b08de
-  ev.ev_chamba_a_followup.choice_3_result: 7eaa0b31b332
-  ev.ev_chamba_b_followup.title: d36fe834624f
-  ev.ev_chamba_b_followup.body: 8a710e7b272a
-  ev.ev_chamba_b_followup.choice_1: ec7b9e749c0e
-  ev.ev_chamba_b_followup.choice_1_result: ea0f44f2cc87
-  ev.ev_chamba_b_followup.choice_2: f62abebfe5ad
-  ev.ev_chamba_b_followup.choice_2_result: 5f2f741199be
-  ev.ev_chamba_b_followup.choice_3: 87dc948abd9b
-  ev.ev_chamba_b_followup.choice_3_result: be3a337eb392
-  ev.chamba.net.title: aef65d603b12
-  ev.chamba.net.body: 0d80b5c8b77a
-  ev.chamba.net.choice.mend: 517abfcd2c93
-  ev.chamba.net.result.mend: 0aaa8677c329
-  ev.chamba.net.choice.listen: 4314d58732ea
-  ev.chamba.net.result.listen: 8ce63f4f88fa
+  ev.chamba.entry.choice.market: 72fdbc7ff9e8
+  ev.chamba.entry.choice.pass: b304d9d55ba4
+  ev.chamba.entry.choice.shrine: d30db4d20994
+  ev.chamba.entry.body: f8bb2f9e2e8f
+  ev.chamba.entry.title: e4591020e594
+  ev.chamba.a.title: 92b99a9f7fe5
+  ev.chamba.a.body: ad2522f3bc7b
+  ev.chamba.a.choice.hear_tribute: 97bb203e5e3b
+  ev.chamba.a.choice.watch_harbour: c1e2b3814a9f
+  ev.chamba.a.choice.buy_sandalwood: f2290197a667
+  ev.chamba.b.title: e37003004482
+  ev.chamba.b.body: 412d84f52c71
+  ev.chamba.b.choice.visit_court: 10b8875f80fd
+  ev.chamba.b.choice.buy_pepper: 17b343b8df1c
+  ev.chamba.b.choice.ask_sea_road: 63cec1d2a831
+  ev.ev_chamba_entry.choice_1_result: f8e81a6ece13
+  ev.ev_chamba_entry.choice_2_result: 6cb63e5819f1
+  ev.ev_chamba_entry.choice_3_result: 9966de513e78
+  ev.ev_chamba_a.choice_1_result: 3a9565bf85b2
+  ev.ev_chamba_a.choice_2_result: ec23c975175c
+  ev.ev_chamba_a.choice_3_result: a568b73b00d2
+  ev.ev_chamba_b.choice_1_result: c7aaae7fc614
+  ev.ev_chamba_b.choice_2_result: da012e868a73
+  ev.ev_chamba_a_followup.title: 4117d5e314ad
+  ev.ev_chamba_a_followup.body: 4fc572fcd6b7
+  ev.ev_chamba_a_followup.choice_1: f8bc0634fa2c
+  ev.ev_chamba_a_followup.choice_1_result: caca834d14e8
+  ev.ev_chamba_a_followup.choice_2: 9b369000e248
+  ev.ev_chamba_a_followup.choice_2_result: 8dc851d9a39b
+  ev.ev_chamba_a_followup.choice_3: a0ee26c2f6a6
+  ev.ev_chamba_a_followup.choice_3_result: 7190fad67c1f
+  ev.ev_chamba_b_followup.title: 46342e9d915c
+  ev.ev_chamba_b_followup.body: 26e9ede3a205
+  ev.ev_chamba_b_followup.choice_1: 99dff05f2e3c
+  ev.ev_chamba_b_followup.choice_1_result: 54ca5e882905
+  ev.ev_chamba_b_followup.choice_2: 6497dd7bbe3f
+  ev.ev_chamba_b_followup.choice_2_result: 7a3209226128
+  ev.ev_chamba_b_followup.choice_3: 16d59c24e91d
+  ev.ev_chamba_b_followup.choice_3_result: e02472c35268
+  ev.ev_chamba_b.choice_3_result: 1d4348568f6c
+  ev.chamba.net.title: f3e7cbe3f30f
+  ev.chamba.net.body: 7baed8e562d9
+  ev.chamba.net.choice.mend: c1cc46725dbe
+  ev.chamba.net.result.mend: b7646c910d35
+  ev.chamba.net.choice.listen: 03b1cdd0d93f
+  ev.chamba.net.result.listen: caf3f30b6d29
 ---
 
 ## city.chamba.name
@@ -66,184 +66,184 @@ stamps:
 
 ## ev.chamba.entry.choice.market
 
-在港口集市逛一天
+问孩子怎么分辨象群
 
 ## ev.chamba.entry.choice.pass
 
-穿过城里的街道
+在树下看象
 
 ## ev.chamba.entry.choice.shrine
 
-去码头上方的清真寺
+帮象夫清出过道
 
 ## ev.chamba.entry.body
 
-港边一个少年正想把一捆象草从湿沙上搬开。他抬起这头，另一头又滑向水边。守摊的姑母叫你帮忙扶一会儿，自己去找绳子。你问：“哪头象要吃这么多？”她说象在仓房后面的院子里，早上一直不肯碰旧草。少年接话：“我给它一个梨，它倒吃了，还用鼻子把干草推开。”姑母笑起来：“那就快把鲜草送去，别让它扯院门。”一名等着卸货的水手过来问哪里能吃饭。姑母指向集市那头，告诉他哪个饭摊午前还有热米饭。街上又有几个人往清真寺走。她分出一小捆草交给少年，等他抱稳，才把去集市、寺院和城门的路逐一指给你。少年走出几步又回头问：“姑母，象要是还不吃呢？”“先让它闻闻鲜草，”她说，“回来再告诉我。”
+占城岸边的象夫请外客远看，孩子却敢坐在象脚边剥甘蔗。
 
 ## ev.chamba.entry.title
 
-码头上的象草
+占城初见
 
 ## ev.chamba.a.title
 
-书吏与象的草料
+谁吃了一船草
 
 ## ev.chamba.a.body
 
-港口书吏面前摊着两张单子，一张记仓房后面那头象的草料，一张记船上的木材和檀香。年轻助手把一捆鲜草写进了船货里。“再不改，搬运的人就会把它装船。”她有些着急。书吏让她先找到送草的脚夫，问清象养在哪里。你跟着她去了院子，象夫说那头象刚到不久，连着两顿没好好吃，想在天热之前拿到鲜草。助手回到桌前，把写错的一行划掉，又问书吏为什么旧账本里记着运出海的象。书吏把旧账翻给她看：“那是往年的事。今天先把这一头喂好。”旁边的引水员正在收缆绳，听见你问船路，说北行的船和去宾坦的船都在此装货。助手忙着重写单子，请你若再见到象夫，就替她问问还缺不缺草。
+占城仓簿上，一名客人的口粮占去半页。
 
 ## ev.chamba.a.choice.hear_tribute
 
-问书吏旧账里的象去了哪里
+查运象旧账
 
 ## ev.chamba.a.choice.watch_harbour
 
-留下帮忙清点一天港口货物
+核一天船簿
 
 ## ev.chamba.a.choice.buy_sandalwood
 
-买一整件包好的檀香
+买一批檀木
 
 ## ev.chamba.b.title
 
-胡椒商的封包
+喷嚏作证
 
 ## ev.chamba.b.body
 
-胡椒商在港棚下给袋口封蜡，侄女扶着袋子，却总把靠近缝线的一小块水印转到背面。“昨天这袋淋了雨。”她终于告诉叔父。商人叫她拆开，先看看里面潮没潮，不急着装船。镇上办事处的经纪人带着清单来了，见袋口开着，便站在旁边等他们重新点数。你问北去的船是否还收货。经纪人说，往刺桐的那艘若风稳就能多带几包；去福州的船员还得看过货，才能报出港日子。侄女问：“买主都等着了，船为什么还不开？”经纪人带她走到码头，指给她看正在补帆等风的两班船员。她回来后把潮袋单独摆开，叔父取一小撮干胡椒请你闻，又问你是要买货，还是找水手问路。
+经纪人不肯拆包，书吏却连打三个喷嚏。
 
 ## ev.chamba.b.choice.visit_court
 
-花两天跟着镇上书吏与经纪人
+帮两天验货
 
 ## ev.chamba.b.choice.buy_pepper
 
-买一整件封好的胡椒
+买一批胡椒
 
 ## ev.chamba.b.choice.ask_sea_road
 
-问船员刺桐与福州的航路
+问海员销路
 
 ## ev.ev_chamba_entry.choice_1_result
 
-少年赶在象扯坏院门前把草送到。姑母指了指米饭摊，你沿着她说的街道穿过城里，走过仓房、集市，最后找到通往内陆的城门。
+一条长鼻子伸过来，卷走了你头顶的嫩叶。
 
 ## ev.ev_chamba_entry.choice_2_result
 
-你留到第二天的集市。姑母把你介绍给补帆匠，补帆匠的母亲在清真寺旁卖米饭。他带你走了几条小巷，傍晚时你已能自己找到沿水的仓房和城门。
+你记了一下午的耳朵形状。孩子们闭上眼，凭脚步也能认。
 
 ## ev.ev_chamba_entry.choice_3_result
 
-清真寺的看守正把水罐搬到门前，你帮他把罐子挪开台阶才进门问候长者。其中一人把认路的侄子介绍给你。离开时，他记住你的名字，邀你改天再来。
+最后一头象走过，象夫还在高处朝你挥手。
 
 ## ev.ev_chamba_a.choice_1_result
 
-书吏把旧账搬到阴凉处，请助手念出几年的去向。她发现目的港年年不尽相同，他便把附在账页后的船工记录给她看。你从旧账知道这座港曾运出什么，也从北行水手口中听到刺桐的名字。引水员见你们还在聊，便走了过来。
+那位客人长着鼻子，要去泉州。
 
 ## ev.ev_chamba_a.choice_2_result
 
-你又留了一天，站在助手旁边，脚夫每抬一捆你们就核一行。象夫拿到了草料，引水员也告诉你哪艘南行船会靠近宾坦。书吏合上清单时，请那位引水员再与你谈谈海路。
+领港人在宾坦一栏补了两笔。
 
 ## ev.ev_chamba_a.choice_3_result
 
-木商拆开一角，让你看清檀香再重新封包。你付了整件货款，书吏把你的名字写在负责送货的脚夫旁边。木商等你确认外包没有受潮，才回去照看别的货。
+满仓草味淡了下去。
 
 ## ev.ev_chamba_b.choice_1_result
 
-你跟经纪人在码头与镇上办事处之间走了两天。侄女送去每一袋改过的编号，书吏告诉她为什么岸上也要留一份清单。第二天她已经能自己核对。临走前，经纪人又带来一位熟悉北行航路的引水员。
+第三天你也能闻出哪包漏了。
 
 ## ev.ev_chamba_b.choice_2_result
 
-你付了整件胡椒的货款。侄女按你的意思拆开最上面一袋，让你闻过颗粒，再当面重新封好。叔父把你的名字写进货单。经纪人请你稍等，他还有一张开船告示要送来。
+封口缝了两遍。
 
 ## ev.ev_chamba_a_followup.title
 
-清完货后的引水员
+象走之后
 
 ## ev.ev_chamba_a_followup.body
 
-书吏收起港口清单时，引水员带着一块画了航路的板子来到仓房。肩上还搭着刚收下的缆绳。“助手说你问过我们的船往哪里去。”他把板子放平，指给你看北面的刺桐和南面的宾坦。一个脚夫跑来问，新封的檀香该记在你的货单里，还是下一艘船的单里。引水员让他稍等，书吏核清名字后才答复。“我自己也留一份。”引水员说，“出了海，总不能为一件漏记的货跑回仓房。”他手下的年轻水手问，去宾坦能不能一路让同一个人引船。引水员摇头，说到了浅水处，应让熟悉那片水的人接手。年轻人点点头，把港口名字写在板边，想请你帮他核一遍。
+卸完象的船空出好大一块地方。
 
 ## ev.ev_chamba_a_followup.choice_1
 
-再买一整件封好的檀香
+买檀木装舱
 
 ## ev.ev_chamba_a_followup.choice_1_result
 
-木商搬出包好的檀香，拆开一角给你验货。你付清货款，看书吏把你的名字移到正确的货单里。引水员叫年轻水手把有记号的货搬到干燥的棚下。
+木料正好填满空位。
 
 ## ev.ev_chamba_a_followup.choice_2
 
-请引水员标出前往刺桐的海路
+请画泉州航路
 
 ## ev.ev_chamba_a_followup.choice_2_result
 
-引水员在你的图上标出刺桐和沿途补水处，又让年轻水手当面复述一遍。年轻人改正木板角落一处挤在一起的标记。你带走了可用的航路，也听懂了旧账中的象为何曾从这里出海。
+引水员在舱板上划到泉州。
 
 ## ev.ev_chamba_a_followup.choice_3
 
-再留一天看船队准备出港
+看装船
 
 ## ev.ev_chamba_a_followup.choice_3_result
 
-你次日回来时，年轻水手正在核缆绳与水罐。他指给你看哪只船会靠近宾坦，又请你按已装的货核他的清单。找到漏算的一罐水后，引水员让他自己报出最后的数目。
+去宾坦的货最后才上。
 
 ## ev.ev_chamba_b_followup.title
 
-经纪人的开船告示
+末班船
 
 ## ev.ev_chamba_b_followup.body
 
-经纪人把新写的开船告示带到胡椒商的摊前。侄女先找自家干胡椒那一栏。“在这里，”经纪人说，“只是船员要先补好淡水，才肯再收一件货。”叔父让她带两罐水给卖水人，你替她按住告示，好让她核对袋上的编号。她发现同一编号抄了两次，立刻把纸交回经纪人。经纪人当着叔父的面划掉重写。一名北行船上的水手来问胡椒备好了没有，侄女说：“你先把水搬上船，我们就把袋子交给你。”水手笑着接过一罐。经纪人这才腾出空，把航路纸上的福州指给你看。他问你要不要再买一件货，或把船员常停靠补水的港口抄下来。
+船期刚贴上墙，经纪人就来撕。
 
 ## ev.ev_chamba_b_followup.choice_1
 
-另外买一整件胡椒
+抢买余下胡椒
 
 ## ev.ev_chamba_b_followup.choice_1_result
 
-胡椒商又卖你一整件封好的货。侄女先把编号和改好的告示对上，才让水手搬走。你付清货款，拿到自己那一份收货记录。
+最后一批赶在开船前成交。
 
 ## ev.ev_chamba_b_followup.choice_2
 
-请经纪人标明去福州的航路
+打听福州季风
 
 ## ev.ev_chamba_b_followup.choice_2_result
 
-经纪人在航路纸上标出福州，让水手说出沿途能补水的港口。侄女把告示举到水罐溅不到的地方，你抄好港名，她才把干净的一份交给水手。
+他在纸背标出顺风的月份。
 
 ## ev.ev_chamba_b_followup.choice_3
 
-在港口办事处再待一天
+留下帮忙
 
 ## ev.ev_chamba_b_followup.choice_3_result
 
-你又留了一天，帮侄女把改好的编号往返送给商人和书吏。书吏在仓房逐包核对，也因此记住了你的名字。傍晚，侄女在船员拿走告示前，自己发现了一处新抄错的编号。
+你抄完了改期的新告示。
 
 ## ev.ev_chamba_b.choice_3_result
 
-两名水手把木板搭在系船柱上，与你核对下一程的港口。一人说出刺桐，另一人讲了往福州接船以及补水的地方。侄女在一旁听着，随后赶在傍晚落雨前把干袋搬进棚里。
+泉州和福州都收。
 
 ## ev.chamba.net.title
 
-少了一块坠石的渔网
+网里的月亮
 
 ## ev.chamba.net.body
 
-渔妇和女儿在码头旁的干地上摊开渔网，有一边总被风掀起来。“这里原该系着一块坠石。”母亲提起空了的绳圈。女儿翻遍篮子，只找到一截断绳：“上一回收网时，我还打过结。”母亲让她找出打结的位置。那里蹭着尖贝壳，石头大概在回家路上掉了。你问能不能换一块。渔妇说可以，但新石头得够光滑，免得再割破网。女儿跑到沙滩捡回两块，一块重却粗糙，另一块小些，刚好能穿过绳圈。邻居过来问她们什么时候出船，渔妇看了看码头墙上的水痕，说还够时间补另一处破口。女儿递给你一截备用绳，又问母亲为什么总等水涨到那道痕迹才开船。母亲叫她这次自己守着看潮水上来。
+月光从网眼漏下来，有一处格外亮。
 
 ## ev.chamba.net.choice.mend
 
-帮她们在出船前补好渔网
+替渔家补洞
 
 ## ev.chamba.net.result.mend
 
-你替女儿绷住网边，她把光滑的石头绑回绳圈。母亲拖着网在沙上试了试，那一边终于贴平了。邻居来帮忙把网抬上船，母女下水推船前都向你道了谢。
+月亮碎成一片小光点。
 
 ## ev.chamba.net.choice.listen
 
-留一天和她们看潮水涨落
+等潮学下网
 
 ## ev.chamba.net.result.listen
 
-第二天你和女儿守在码头墙边，水比她预想的晚些才涨到那道痕迹。母亲告诉她，出船前还得看风往哪边吹。女儿自己选了叫邻居来的时刻，你也弄明白这里的渔人怎样定开船时间。
+水刚没过石尖，渔人就撒手。

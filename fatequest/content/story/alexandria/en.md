@@ -14,48 +14,30 @@ Alexandria
 
 ## ev.alexandria.entry.body
 
-A peppercorn rolls from a sack and lodges in the stonework by your foot. The
-sack still hangs from a scale. Its escort holds the mouth shut while a clerk
-holds the ledger open. Both are waiting for a merchant named Hasan.
+A sack on the scales has sprung a leak. Peppercorns rattle onto the quay. Children scramble on their knees to pick them out of the cracks.
 
-"Where is his wooden tally?" the clerk asks. The escort searches his belt
-and comes up with dust. Someone farther down the quay calls for the clerk,
-but he stays by the scale. "Bring Hasan here. I can't enter the cargo without
-his tally."
+“Hassan!” bellows the clerk.
 
-The wind smells of wet rope. A porter edges past you with
-a crate on his shoulder. Seeing you linger, he nods towards the city gate:
-"That way in. This pepper will be hanging here a while."
+Three men turn round.
 
-A young porter offers to run to Hasan's storehouse. The clerk tells him to check the name on the door before calling anyone back. "I know the door," the boy says, "but his nephew works beside it. Which one do you want?" The clerk finally looks up from the account sheet and gives him Hasan's full name. The boy repeats it, then darts between two stacks of baskets. The cargo handler keeps one hand on the sack while he waits.
+A porter leans close. “See the one in blue? His carts go to Bethlehem. At this rate he won’t be leaving today.”
 
 ## ev.alexandria.entry.choice.look
 
-Stay at the quay and find out why the sack is held up
+Help the merchant in blue pack up and ask the way to Bethlehem
 
 ## ev.alexandria.entry.choice.pass
 
-Ask the porter how to leave by land today
+Slip past the scales and find the city gate
 
 ## ev.alexandria.entry.title
 
-Arriving at Alexandria
+Whose Pepper?
 
 ## ev.ev_alexandria_entry.choice_1_result
 
-You ask the porter how to leave the city. He shifts the crate to his other
-shoulder. "Follow the wall to the water seller's shelter. He watches the
-caravans pass every day; ask him there." He steadies the swaying crate and
-heads back towards the quay.
+You follow the porter’s directions from the quay to the gate. Behind you comes another cry of “Hassan!” This time nobody answers.
 
 ## ev.ev_alexandria_entry.choice_2_result
 
-Hasan arrives at last. He scolds his escort for leaving the tally behind,
-then apologises to the clerk. The clerk checks tally against ledger and
-finally lowers the sack onto the scale.
-
-The porter points towards the merchants waiting under the arcade. "If you
-carry someone else's goods, bring the tally. Otherwise the pepper may hang
-there until dark." You spend a day at the quay and talk with merchants about
-the roads out of town. One is leaving for Bethlehem in the morning. He draws
-the caravan's gate on a sheet of paper and tells you where to find them.
+By sundown the three Hassans have sorted out whose goods are whose. The man in blue shows you the way out of town and marks the camps on the road to Bethlehem on your map.

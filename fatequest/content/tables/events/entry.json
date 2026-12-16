@@ -56,6 +56,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.accon",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "accon",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-008",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -121,11 +136,25 @@
               "id": "aden",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "aden",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.aden",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "aden",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-aden",
+              "reason": "local-contact"
             }
           ]
         }
@@ -199,6 +228,21 @@
               "reason": "looked-for-a-welcome"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.alexandria",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "alexandria",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-000",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -259,6 +303,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.antiochia",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "antiochia",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p2-016",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -310,6 +369,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.axuma",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "axuma",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-069",
+              "reason": "local-contact"
             }
           ]
         }
@@ -370,6 +444,21 @@
               "value": "rt-babylonia-cairus-petra",
               "level": 1,
               "reason": "locals-described-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.babylonia_cairus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "babylonia-cairus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p3-002",
+              "reason": "local-contact"
             }
           ]
         }
@@ -437,11 +526,25 @@
               "id": "badashan",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "badashan",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.badashan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "badashan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-badashan",
+              "reason": "local-contact"
             }
           ]
         }
@@ -502,7 +605,6 @@
               "value": "cx-balc",
               "reason": "learned-the-citys-story"
             },
-
             {
               "op": "days",
               "value": 1,
@@ -546,6 +648,21 @@
               "min": 13500
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.balc",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "balc",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-073",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -604,7 +721,6 @@
               "value": "cx-baldacum",
               "reason": "learned-the-citys-story"
             },
-
             {
               "op": "days",
               "value": 1,
@@ -648,11 +764,31 @@
               "min": 14600
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.baldacum",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "baldacum",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-018",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
+        "origin": "hybrid",
         "placeId": "baudas",
-        "origin": "authored"
+        "ref": {
+          "book": "marco-polo",
+          "chapterId": "v1-b1-c006"
+        },
+        "reviewed": true
       }
     },
     {
@@ -700,6 +836,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.basora",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "basora",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p2-015",
+              "reason": "local-contact"
             }
           ]
         }
@@ -762,6 +913,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.berrhoea",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "berrhoea",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-berrhoea",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -813,6 +979,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.bethleem",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "bethleem",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-bethleem",
+              "reason": "local-contact"
             }
           ]
         }
@@ -868,6 +1049,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.bochara",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "bochara",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-002",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -921,6 +1117,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.cabul",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cabul",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-cabul",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -967,6 +1178,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.cacanfu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cacanfu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-045",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1016,6 +1242,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.cachanfu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cachanfu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-053",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1072,6 +1313,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.caffa",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "caffa",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-001",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -1118,6 +1374,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.caiju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "caiju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-caiju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1186,7 +1457,6 @@
               "id": "cail",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "cail",
@@ -1202,6 +1472,21 @@
               "op": "queue_event",
               "value": "ev-cail-battuta-a",
               "reason": "heard-of-adams-peak"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.cail",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cail",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-013",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1270,11 +1555,25 @@
               "id": "calatu",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "calatu",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.calatu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "calatu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-calatu",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1343,11 +1642,25 @@
               "id": "camadi",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "camadi",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.camadi",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "camadi",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-camadi",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1402,6 +1715,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.cambaet",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cambaet",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-cambaet",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1520,11 +1848,31 @@
               "min": 14580
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.cambaluc",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cambaluc",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-014",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
+        "origin": "hybrid",
         "placeId": "cambaluc-2",
-        "origin": "authored"
+        "ref": {
+          "book": "marco-polo",
+          "chapterId": "v1-b2-c022"
+        },
+        "reviewed": true
       }
     },
     {
@@ -1586,11 +1934,25 @@
               "id": "campichu",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "campichu",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.campichu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "campichu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-campichu",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1659,11 +2021,25 @@
               "id": "camul",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "camul",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.camul",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "camul",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-camul",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1718,6 +2094,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.caracoron",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "caracoron",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-025",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1778,7 +2169,6 @@
               "value": "cx-cascar",
               "reason": "learned-the-citys-story"
             },
-
             {
               "op": "days",
               "value": 1,
@@ -1822,6 +2212,21 @@
               "min": 13500
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.cascar",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cascar",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-cascar",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -1888,11 +2293,25 @@
               "id": "chamba",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "chamba",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.chamba",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "chamba",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-058",
+              "reason": "local-contact"
             }
           ]
         }
@@ -1981,6 +2400,21 @@
               "min": 14600
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.chandu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "chandu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-004",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2033,6 +2467,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.charchan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "charchan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-charchan",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2101,11 +2550,25 @@
               "id": "chinangli",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "chinangli",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.chinangli",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "chinangli",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-chinangli",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2162,6 +2625,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.chinghianfu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "chinghianfu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-chinghianfu",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2209,6 +2687,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.chinginju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "chinginju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-chinginju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2265,6 +2758,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.cobinan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cobinan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-cobinan",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2319,6 +2827,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.coigangiu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "coigangiu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-coigangiu",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2365,6 +2888,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.coiganju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "coiganju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-coiganju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2419,6 +2957,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.coilum",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "coilum",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-065",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2482,6 +3035,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.constantinopolis",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "constantinopolis",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-000",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2539,7 +3107,6 @@
               "value": "cx-cotan",
               "reason": "learned-the-citys-story"
             },
-
             {
               "op": "days",
               "value": 1,
@@ -2583,6 +3150,21 @@
               "min": 13500
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.cotan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "cotan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-cotan",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2635,6 +3217,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.ctesiphon",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "ctesiphon",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p3-006",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2697,6 +3294,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.damascus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "damascus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-002",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2757,6 +3369,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.delli",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "delli",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-005",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2810,6 +3437,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.dongola",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "dongola",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-017",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2861,6 +3503,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.dufar",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "dufar",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-dufar",
+              "reason": "local-contact"
             }
           ]
         }
@@ -2917,6 +3574,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.edessa",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "edessa",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-edessa",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -2968,6 +3640,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.egrigaia",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "egrigaia",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-egrigaia",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3022,6 +3709,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.ephesus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "ephesus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-ephesus",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3089,11 +3791,25 @@
               "id": "esher",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "esher",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.esher",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "esher",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-esher",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3150,6 +3866,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.etzina",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "etzina",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-etzina",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -3202,6 +3933,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.fuju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "fuju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-fuju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3265,6 +4011,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.hierusalem",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "hierusalem",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-hierusalem",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -3316,6 +4077,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.ispahan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "ispahan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-075",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3376,6 +4152,21 @@
               "value": "rt-java-major-chamba",
               "level": 1,
               "reason": "locals-described-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.java_major",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "java-major",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-java-major",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3443,11 +4234,25 @@
               "id": "kenjanfu",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "kenjanfu",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.kenjanfu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "kenjanfu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-kenjanfu",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3516,11 +4321,25 @@
               "id": "kerman",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "kerman",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.kerman",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "kerman",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-086",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3589,11 +4408,25 @@
               "id": "keshimur",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "keshimur",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.keshimur",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "keshimur",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-keshimur",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3708,6 +4541,21 @@
               "reason": "heard-of-the-homeward-voyage"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.kinsay",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "kinsay",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-059",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -3769,6 +4617,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.kiovia",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "kiovia",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-093",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -3815,6 +4678,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.linju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "linju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-linju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -3890,6 +4768,21 @@
               "reason": "lop-entry-consequence-b"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.lop",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "lop",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-lop",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -3897,8 +4790,9 @@
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
-        }
+          "chapterId": "v1-b1-c039"
+        },
+        "reviewed": true
       }
     },
     {
@@ -3946,6 +4840,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.maabar",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "maabar",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-066",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4009,6 +4918,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.mecha",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "mecha",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p3-003",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4060,6 +4984,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.medina",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "medina",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p3-005",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4127,7 +5066,6 @@
               "id": "melibar",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "melibar",
@@ -4143,6 +5081,21 @@
               "op": "queue_event",
               "value": "ev-melibar-battuta-a",
               "reason": "heard-about-the-harbour-guesthouse"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.melibar",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "melibar",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-011",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4199,6 +5152,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.merva",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "merva",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p2-002",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4250,6 +5218,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.mien",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "mien",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-056",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4306,6 +5289,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.moscovia",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "moscovia",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p2-028",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4357,6 +5355,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.nanghin",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "nanghin",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-nanghin",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4413,6 +5426,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.nicaea",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "nicaea",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-nicaea",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4466,6 +5494,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.ninive",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "ninive",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-ninive",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4517,6 +5560,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.novogardia",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "novogardia",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p2-003",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4576,7 +5634,6 @@
               "value": "cx-ormus",
               "reason": "learned-the-citys-story"
             },
-
             {
               "op": "days",
               "value": 1,
@@ -4620,11 +5677,31 @@
               "min": 14600
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.ormus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "ormus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-017",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
+        "origin": "hybrid",
         "placeId": "descent-to-the-city-of-hormos",
-        "origin": "authored"
+        "ref": {
+          "book": "marco-polo",
+          "chapterId": "v1-b1-c019"
+        },
+        "reviewed": true
       }
     },
     {
@@ -4672,6 +5749,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.paukin",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "paukin",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-paukin",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4728,6 +5820,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.pein",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "pein",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-pein",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4780,6 +5887,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.pentam",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "pentam",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-014",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4836,6 +5958,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.petra",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "petra",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-petra",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -4862,11 +5999,25 @@
           "label": "ev.sachiu.entry.choice.arrive",
           "resultText": "ev.ev_sachiu_entry.choice_1_result",
           "effects": [
-
             {
               "op": "codex",
               "value": "cx-tangut-rites",
               "reason": "witnessed-the-burial-rites"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.sachiu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "sachiu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-sachiu",
+              "reason": "local-contact"
             }
           ]
         }
@@ -4939,11 +6090,25 @@
               "id": "saianfu",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "saianfu",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.saianfu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "saianfu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-saianfu",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5000,6 +6165,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.samara",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "samara",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-064",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -5052,8 +6232,6 @@
           "label": "ev.samarcanda.entry.choice.lore",
           "resultText": "ev.ev_samarcanda_entry.choice_2_result",
           "effects": [
-
-
             {
               "op": "days",
               "value": 1,
@@ -5097,11 +6275,31 @@
               "min": 13500
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.samarcanda",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "samarcanda",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-071",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
+        "origin": "hybrid",
         "placeId": "samarcan",
-        "origin": "authored"
+        "ref": {
+          "book": "marco-polo",
+          "chapterId": "v1-b1-c034"
+        },
+        "reviewed": true
       }
     },
     {
@@ -5149,6 +6347,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.sapurgan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "sapurgan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-sapurgan",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5203,6 +6416,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.semenat",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "semenat",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-semenat",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5271,11 +6499,25 @@
               "id": "siju",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "siju",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.siju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "siju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-048",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5330,6 +6572,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.sindafu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "sindafu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-055",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5398,11 +6655,25 @@
               "id": "sinju",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "sinju",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.sinju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "sinju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-sinju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5459,6 +6730,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.sinjumatu",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "sinjumatu",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-sinjumatu",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -5511,6 +6797,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.smyrna",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "smyrna",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-smyrna",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5578,11 +6879,25 @@
               "id": "suju",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "suju",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.suju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "suju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-suju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5651,11 +6966,25 @@
               "id": "taican",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "taican",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.taican",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "taican",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-taican",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5712,6 +7041,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.tana_azov",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tana-azov",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-090",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -5763,6 +7107,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.tana",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tana",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tana",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5831,11 +7190,25 @@
               "id": "tanpiju",
               "reason": "paid-respect-at-the-shrine"
             },
-
             {
               "op": "reveal_map",
               "value": "tanpiju",
               "reason": "found-the-way"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.tanpiju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tanpiju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tanpiju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5890,6 +7263,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.tarsus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tarsus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tarsus",
+              "reason": "local-contact"
             }
           ]
         }
@@ -5992,10 +7380,24 @@
               "min": 14580
             }
           }
+        },
+        {
+          "label": "ev.thread.arrival.tauris",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tauris",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-023",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
-        "placeId": "tauris",
         "origin": "authored"
       }
     },
@@ -6059,6 +7461,21 @@
               "reason": "found-the-way"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.tenduc",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tenduc",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-026",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -6111,6 +7528,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.tiju",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tiju",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tiju",
+              "reason": "local-contact"
             }
           ]
         }
@@ -6174,6 +7606,21 @@
               "reason": "locals-described-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.trapezus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "trapezus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-trapezus",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -6225,6 +7672,21 @@
               "op": "vitality",
               "value": 10,
               "reason": "rested-after-the-road"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.tripolis",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tripolis",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tripolis",
+              "reason": "local-contact"
             }
           ]
         }
@@ -6280,6 +7742,21 @@
               "reason": "rested-after-the-road"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.tyrus",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "tyrus",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-tyrus",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -6331,6 +7808,21 @@
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-looking-about"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.yarcan",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "yarcan",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-yarcan",
+              "reason": "local-contact"
             }
           ]
         }
@@ -6387,6 +7879,21 @@
               "reason": "spent-a-day-looking-about"
             }
           ]
+        },
+        {
+          "label": "ev.thread.arrival.yasdi",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "yasdi",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-022",
+              "reason": "local-contact"
+            }
+          ]
         }
       ],
       "lore": {
@@ -6420,6 +7927,21 @@
               "scope": "city",
               "id": "maldive",
               "reason": "greeted-the-island-rope-makers"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.maldive",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "maldive",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p0-068",
+              "reason": "local-contact"
             }
           ]
         }

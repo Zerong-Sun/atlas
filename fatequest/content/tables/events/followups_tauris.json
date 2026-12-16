@@ -71,14 +71,7 @@
           ]
         }
       ],
-      "lore": {
-        "placeId": "tauris",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c011"
-        }
-      }
+      "lore": { "origin": "authored" }
     },
     {
       "id": "ev-tauris-c-followup",
@@ -152,14 +145,7 @@
           ]
         }
       ],
-      "lore": {
-        "placeId": "tauris",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c011"
-        }
-      }
+      "lore": { "origin": "authored" }
     },
     {
       "id": "ev-tauris-mentor-followup",

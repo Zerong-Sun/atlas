@@ -137,6 +137,8 @@ func cargo_capacity(state: WorldState, transport: Dictionary, route: Dictionary)
 			movement_kind = "sea"
 		elif "land" in kinds:
 			movement_kind = "land"
+	if movement_kind == "land" and state.flags.has("trade.skill.steppe"):
+		capacity += 2
 	for member in state.retainers:
 		if not bool(member.get("present", true)):
 			continue
@@ -245,6 +247,10 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 	# came and nowhere else. Knowing a place means knowing which roads lead out
 	# of it; the far towns stay fogged until you walk or hear of them.
 	for out_route in routes_from(dest):
+		if state.flags.has("trade.skill.cartographer"):
+			var neighbor := other_end(out_route, dest)
+			if not neighbor.is_empty():
+				effects.append({"op": "reveal_city", "value": neighbor, "level": 1, "reason": "survey-next-stop"})
 		var out_id := String(out_route.get("id", ""))
 		if out_id != "" and out_id != String(route.get("id", "")):
 			effects.append({"op": "reveal_map", "value": out_id, "reason": "arrived-sees-the-roads"})

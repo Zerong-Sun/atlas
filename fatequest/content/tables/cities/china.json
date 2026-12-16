@@ -21,8 +21,17 @@
       "entryEvent": "ev-cacanfu-entry",
       "sites": [
         "ev-gap-cacanfu",
+        "ev-voyage-east1-3a",
+        "ev-voyage-east1-3b",
+        "ev-thread-cacanfu-return",
+        "ev-thread-cacanfu",
+        "ev-thread-cacanfu-view",
+        "ev-thread-p0-045",
+        "ev-thread-p0-046",
+        "ev-thread-p0-047",
         "ev-unique-cacanfu",
-        "ev-cacanfu-noodle"
+        "ev-cacanfu-noodle",
+        "ev-leaf-02-7842"
       ],
       "exits": [
         "rt-cacanfu-cambaluc",
@@ -80,6 +89,12 @@
       "entryEvent": "ev-cachanfu-entry",
       "sites": [
         "ev-gap-cachanfu",
+        "ev-voyage-east3-1",
+        "ev-thread-cachanfu-return",
+        "ev-thread-cachanfu",
+        "ev-thread-cachanfu-view",
+        "ev-thread-p0-053",
+        "ev-thread-p0-054",
         "ev-unique-cachanfu",
         "ev-cachanfu-rope"
       ],
@@ -138,8 +153,13 @@
       "entryEvent": "ev-caiju-entry",
       "sites": [
         "ev-gap-caiju",
+        "ev-voyage-east5-1",
+        "ev-thread-caiju-return",
+        "ev-thread-caiju",
+        "ev-thread-caiju-view",
         "ev-unique-caiju",
-        "ev-caiju-umbrella"
+        "ev-caiju-umbrella",
+        "ev-leaf-02-10030"
       ],
       "exits": [
         "rt-caiju-chinghianfu",
@@ -197,9 +217,41 @@
       "entryEvent": "ev-cambaluc-entry",
       "sites": [
         "ev-cambaluc-a",
+        "ev-voyage-east1-2a",
+        "ev-voyage-east1-2b",
+        "ev-voyage-east2-5ac",
+        "ev-voyage-east2-5ad",
+        "ev-voyage-east2-5bc",
+        "ev-voyage-east2-5bd",
+        "ev-voyage-inner7-5ac",
+        "ev-voyage-inner7-5ad",
+        "ev-voyage-inner7-5bc",
+        "ev-voyage-inner7-5bd",
+        "ev-thread-cambaluc-return",
+        "ev-thread-cambaluc",
+        "ev-thread-cambaluc-view",
+        "ev-thread-p0-014",
+        "ev-thread-p0-015",
+        "ev-thread-p0-033",
+        "ev-thread-p0-034",
+        "ev-thread-p0-035",
+        "ev-thread-p0-036",
+        "ev-thread-p0-037",
+        "ev-thread-p0-038",
+        "ev-thread-p0-042",
+        "ev-thread-p0-043",
+        "ev-thread-p0-044",
+        "ev-thread-p0-049",
+        "ev-thread-p0-050",
+        "ev-thread-p0-051",
+        "ev-thread-p0-052",
+        "ev-thread-p2-011",
         "ev-cambaluc-b",
         "ev-cambaluc-c",
-        "ev-cambaluc-oil-lamp"
+        "ev-cambaluc-oil-lamp",
+        "ev-leaf-01-32646",
+        "ev-leaf-01-35941",
+        "ev-leaf-03-2184"
       ],
       "exits": [
         "rt-cacanfu-cambaluc",
@@ -266,8 +318,14 @@
       "entryEvent": "ev-campichu-entry",
       "sites": [
         "ev-campichu-a",
+        "ev-voyage-inner6-3a",
+        "ev-voyage-inner6-3b",
+        "ev-thread-campichu-return",
+        "ev-thread-campichu",
+        "ev-thread-campichu-view",
         "ev-campichu-b",
-        "ev-campichu-cart-axle"
+        "ev-campichu-cart-axle",
+        "ev-leaf-01-24250"
       ],
       "exits": [
         "rt-campichu-etzina",
@@ -330,6 +388,11 @@
       "entryEvent": "ev-chinangli-entry",
       "sites": [
         "ev-chinangli-a",
+        "ev-voyage-east1-4a",
+        "ev-voyage-east1-4b",
+        "ev-thread-chinangli-return",
+        "ev-thread-chinangli",
+        "ev-thread-chinangli-view",
         "ev-chinangli-b",
         "ev-chinangli-rope-mark"
       ],
@@ -394,8 +457,14 @@
       "entryEvent": "ev-chinghianfu-entry",
       "sites": [
         "ev-gap-chinghianfu",
+        "ev-voyage-east5-2a",
+        "ev-voyage-east5-2b",
+        "ev-thread-chinghianfu-return",
+        "ev-thread-chinghianfu",
+        "ev-thread-chinghianfu-view",
         "ev-unique-chinghianfu",
-        "ev-chinghianfu-binder"
+        "ev-chinghianfu-binder",
+        "ev-leaf-02-10148"
       ],
       "exits": [
         "rt-caiju-chinghianfu",
@@ -453,6 +522,11 @@
       "entryEvent": "ev-chinginju-entry",
       "sites": [
         "ev-gap-chinginju",
+        "ev-voyage-east5-4a",
+        "ev-voyage-east5-4b",
+        "ev-thread-chinginju-return",
+        "ev-thread-chinginju",
+        "ev-thread-chinginju-view",
         "ev-unique-chinginju",
         "ev-chinginju-printer"
       ],
@@ -512,6 +586,10 @@
       "entryEvent": "ev-coigangiu-entry",
       "sites": [
         "ev-gap-coigangiu",
+        "ev-voyage-east4-1",
+        "ev-thread-coigangiu-return",
+        "ev-thread-coigangiu",
+        "ev-thread-coigangiu-view",
         "ev-unique-coigangiu",
         "ev-coigangiu-tablet"
       ],
@@ -550,6 +628,11 @@
       "entryEvent": "ev-coiganju-entry",
       "sites": [
         "ev-gap-coiganju",
+        "ev-voyage-east4-2a",
+        "ev-voyage-east4-2b",
+        "ev-thread-coiganju-return",
+        "ev-thread-coiganju",
+        "ev-thread-coiganju-view",
         "ev-unique-coiganju",
         "ev-coiganju-lantern"
       ],
@@ -608,8 +691,14 @@
       "entryEvent": "ev-etzina-entry",
       "sites": [
         "ev-gap-etzina",
+        "ev-voyage-inner6-4a",
+        "ev-voyage-inner6-4b",
+        "ev-thread-etzina-return",
+        "ev-thread-etzina",
+        "ev-thread-etzina-view",
         "ev-unique-etzina",
-        "ev-etzina-falcon-hood"
+        "ev-etzina-falcon-hood",
+        "ev-leaf-01-24564"
       ],
       "exits": [
         "rt-campichu-etzina",
@@ -667,8 +756,14 @@
       "entryEvent": "ev-fuju-entry",
       "sites": [
         "ev-gap-fuju",
+        "ev-voyage-east6-4a",
+        "ev-voyage-east6-4b",
+        "ev-thread-fuju-return",
+        "ev-thread-fuju",
+        "ev-thread-fuju-view",
         "ev-unique-fuju",
-        "ev-fuju-sugar-jar"
+        "ev-fuju-sugar-jar",
+        "ev-leaf-02-13798"
       ],
       "exits": [
         "rt-chamba-fuju",
@@ -725,6 +820,11 @@
       "entryEvent": "ev-kenjanfu-entry",
       "sites": [
         "ev-kenjanfu-a",
+        "ev-voyage-east2-2a",
+        "ev-voyage-east2-2b",
+        "ev-thread-kenjanfu-return",
+        "ev-thread-kenjanfu",
+        "ev-thread-kenjanfu-view",
         "ev-kenjanfu-b",
         "ev-kenjanfu-oilcloth"
       ],
@@ -789,10 +889,25 @@
       "entryEvent": "ev-kinsay-entry",
       "sites": [
         "ev-kinsay-a",
+        "ev-voyage-east5-5ac",
+        "ev-voyage-east5-5ad",
+        "ev-voyage-east5-5bc",
+        "ev-voyage-east5-5bd",
+        "ev-voyage-east6-1",
+        "ev-thread-kinsay-return",
+        "ev-thread-kinsay",
+        "ev-thread-kinsay-view",
+        "ev-thread-p0-059",
+        "ev-thread-p0-060",
+        "ev-thread-p0-061",
         "ev-kinsay-b",
         "ev-kinsay-c",
         "ev-kinsay-battuta-a",
-        "ev-kinsay-umbrellastall"
+        "ev-kinsay-umbrellastall",
+        "ev-leaf-02-10671",
+        "ev-leaf-02-10854",
+        "ev-leaf-02-11310",
+        "ev-leaf-03-2292"
       ],
       "exits": [
         "rt-cambaluc-kinsay",
@@ -872,6 +987,13 @@
       "entryEvent": "ev-linju-entry",
       "sites": [
         "ev-gap-linju",
+        "ev-voyage-east1-5ac",
+        "ev-voyage-east1-5ad",
+        "ev-voyage-east1-5bc",
+        "ev-voyage-east1-5bd",
+        "ev-thread-linju-return",
+        "ev-thread-linju",
+        "ev-thread-linju-view",
         "ev-unique-linju",
         "ev-linju-basketlid"
       ],
@@ -929,6 +1051,12 @@
       "entryEvent": "ev-mien-entry",
       "sites": [
         "ev-gap-mien",
+        "ev-voyage-south1-1",
+        "ev-thread-mien-return",
+        "ev-thread-mien",
+        "ev-thread-mien-view",
+        "ev-thread-p0-056",
+        "ev-thread-p0-057",
         "ev-unique-mien",
         "ev-mien-gatelatch"
       ],
@@ -985,6 +1113,13 @@
       "entryEvent": "ev-nanghin-entry",
       "sites": [
         "ev-gap-nanghin",
+        "ev-voyage-east4-5ac",
+        "ev-voyage-east4-5ad",
+        "ev-voyage-east4-5bc",
+        "ev-voyage-east4-5bd",
+        "ev-thread-nanghin-return",
+        "ev-thread-nanghin",
+        "ev-thread-nanghin-view",
         "ev-unique-nanghin",
         "ev-nanghin-bluehem"
       ],
@@ -1042,6 +1177,13 @@
       "entryEvent": "ev-paukin-entry",
       "sites": [
         "ev-gap-paukin",
+        "ev-voyage-east3-5ac",
+        "ev-voyage-east3-5ad",
+        "ev-voyage-east3-5bc",
+        "ev-voyage-east3-5bd",
+        "ev-thread-paukin-return",
+        "ev-thread-paukin",
+        "ev-thread-paukin-view",
         "ev-unique-paukin",
         "ev-paukin-threadcover"
       ],
@@ -1100,6 +1242,11 @@
       "entryEvent": "ev-saianfu-entry",
       "sites": [
         "ev-saianfu-a",
+        "ev-voyage-east3-2a",
+        "ev-voyage-east3-2b",
+        "ev-thread-saianfu-return",
+        "ev-thread-saianfu",
+        "ev-thread-saianfu-view",
         "ev-saianfu-b",
         "ev-saianfu-shutter"
       ],
@@ -1164,6 +1311,12 @@
       "entryEvent": "ev-siju-entry",
       "sites": [
         "ev-siju-a",
+        "ev-voyage-east3-4a",
+        "ev-voyage-east3-4b",
+        "ev-thread-siju-return",
+        "ev-thread-siju",
+        "ev-thread-siju-view",
+        "ev-thread-p0-048",
         "ev-siju-b",
         "ev-siju-millstone"
       ],
@@ -1228,8 +1381,14 @@
       "entryEvent": "ev-sindafu-entry",
       "sites": [
         "ev-gap-sindafu",
+        "ev-voyage-east2-1",
+        "ev-thread-sindafu-return",
+        "ev-thread-sindafu",
+        "ev-thread-sindafu-view",
+        "ev-thread-p0-055",
         "ev-unique-sindafu",
-        "ev-sindafu-stoolleg"
+        "ev-sindafu-stoolleg",
+        "ev-leaf-02-3208"
       ],
       "exits": [
         "rt-mien-sindafu",
@@ -1286,6 +1445,11 @@
       "entryEvent": "ev-sinju-entry",
       "sites": [
         "ev-sinju-a",
+        "ev-voyage-east4-4a",
+        "ev-voyage-east4-4b",
+        "ev-thread-sinju-return",
+        "ev-thread-sinju",
+        "ev-thread-sinju-view",
         "ev-sinju-b",
         "ev-sinju-bluecord"
       ],
@@ -1350,8 +1514,14 @@
       "entryEvent": "ev-sinjumatu-entry",
       "sites": [
         "ev-gap-sinjumatu",
+        "ev-voyage-east3-3a",
+        "ev-voyage-east3-3b",
+        "ev-thread-sinjumatu-return",
+        "ev-thread-sinjumatu",
+        "ev-thread-sinjumatu-view",
         "ev-unique-sinjumatu",
-        "ev-sinjumatu-lampdish"
+        "ev-sinjumatu-lampdish",
+        "ev-leaf-02-8184"
       ],
       "exits": [
         "rt-linju-sinjumatu",
@@ -1408,6 +1578,11 @@
       "entryEvent": "ev-suju-entry",
       "sites": [
         "ev-suju-a",
+        "ev-voyage-east5-3a",
+        "ev-voyage-east5-3b",
+        "ev-thread-suju-return",
+        "ev-thread-suju",
+        "ev-thread-suju-view",
         "ev-suju-b",
         "ev-suju-bridgeplank"
       ],
@@ -1472,6 +1647,11 @@
       "entryEvent": "ev-tanpiju-entry",
       "sites": [
         "ev-tanpiju-a",
+        "ev-voyage-east6-2a",
+        "ev-voyage-east6-2b",
+        "ev-thread-tanpiju-return",
+        "ev-thread-tanpiju",
+        "ev-thread-tanpiju-view",
         "ev-tanpiju-b",
         "ev-tanpiju-mulberrybasket"
       ],
@@ -1537,6 +1717,11 @@
       "entryEvent": "ev-tiju-entry",
       "sites": [
         "ev-gap-tiju",
+        "ev-voyage-east4-3a",
+        "ev-voyage-east4-3b",
+        "ev-thread-tiju-return",
+        "ev-thread-tiju",
+        "ev-thread-tiju-view",
         "ev-unique-tiju",
         "ev-tiju-saltbasket"
       ],
@@ -1596,11 +1781,20 @@
       "entryEvent": "ev-zayton-entry",
       "sites": [
         "ev-zayton-harbour",
+        "ev-voyage-east6-3a",
+        "ev-voyage-east6-3b",
+        "ev-thread-zayton-return",
+        "ev-thread-zayton",
+        "ev-thread-zayton-view",
+        "ev-thread-p0-016",
+        "ev-thread-p0-062",
+        "ev-thread-p1-015",
         "ev-zayton-fanfang",
         "ev-zayton-mazu",
         "ev-zayton-jiaobei-ask",
         "ev-zayton-battuta-a",
-        "ev-zayton-bowl"
+        "ev-zayton-bowl",
+        "ev-zayton-greeting"
       ],
       "exits": [
         "rt-chamba-zayton",

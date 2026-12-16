@@ -2,31 +2,32 @@
 unit: ephesus
 lang: zh
 source: en
-source_rev: 5c56241f4721
+source_rev: bbbf7124bb25
 status: draft
 translator: 人工校译
 notes: >
   人物与家事为 authored；中世纪住处在阿亚苏鲁克山一带，旧城与海岸变迁依据 UNESCO Ephesus。
+
 stamps:
   city.ephesus.name: 06a9e7515c15
-  ev.ephesus.entry.choice.pass: ccf3024d5f3c
-  ev.ephesus.entry.choice.rest: bd33e8f896ea
-  ev.ephesus.entry.body: 693f4319fc71
-  ev.ephesus.entry.title: 366c8a6fc446
-  ev.ev_ephesus_entry.choice_1_result: e7a906ce024d
-  ev.ev_ephesus_entry.choice_2_result: ea9d5ea8ae34
-  ev.gap.ephesus.scene.title: a718076e5a83
-  ev.gap.ephesus.scene.body: 6b492806b397
-  ev.gap.ephesus.scene.choice.talk: 646e4d0b7c59
-  ev.gap.ephesus.scene.choice.route: 9352007e439e
-  ev.gap.ephesus.scene.result.talk: 255e1a9c47b8
-  ev.gap.ephesus.scene.result.route: 2a45f6852e7d
-  ev.ephesus.olivejar.title: 6a9350429938
-  ev.ephesus.olivejar.body: 839a11e7742d
-  ev.ephesus.olivejar.choice.buy: df8640d37418
-  ev.ephesus.olivejar.choice.walk: ed33b3152812
-  ev.ephesus.olivejar.result.buy: dcae5fad3f0c
-  ev.ephesus.olivejar.result.walk: 6d4a20976b8f
+  ev.ephesus.entry.choice.pass: 1f6ea0e06085
+  ev.ephesus.entry.choice.rest: 9b1ed970b3df
+  ev.ephesus.entry.body: eac60b63320b
+  ev.ephesus.entry.title: 729466a6e50a
+  ev.ev_ephesus_entry.choice_1_result: 7fe0728a3c61
+  ev.ev_ephesus_entry.choice_2_result: 7532a8b23f02
+  ev.gap.ephesus.scene.title: 961949385120
+  ev.gap.ephesus.scene.body: 5d657f8277fd
+  ev.gap.ephesus.scene.choice.talk: 84c4fe541775
+  ev.gap.ephesus.scene.choice.route: d448494a0585
+  ev.gap.ephesus.scene.result.talk: fe9e6f8e4460
+  ev.gap.ephesus.scene.result.route: 1426d486b8b2
+  ev.ephesus.olivejar.title: 577ca5f4e2d4
+  ev.ephesus.olivejar.body: d02d83bc6baf
+  ev.ephesus.olivejar.choice.buy: fb56aeb4f0f0
+  ev.ephesus.olivejar.choice.walk: ad7e43033c92
+  ev.ephesus.olivejar.result.buy: 32ca19edee95
+  ev.ephesus.olivejar.result.walk: 2c543f4cc8f5
 ---
 
 ## city.ephesus.name
@@ -35,88 +36,72 @@ stamps:
 
 ## ev.ephesus.entry.choice.pass
 
-谢过莱拉，从旧石路继续走
+循着羊铃走
 
 ## ev.ephesus.entry.choice.rest
 
-在莱拉家歇一天
+在石柱下靠一会儿
 
 ## ev.ephesus.entry.body
 
-路往阿亚苏鲁克山上的住处爬。坡下是以弗所的旧城遗迹，早年通往海边的街道如今只剩石块。莱拉和女儿妮莎在路旁拾掉下的树枝。妮莎还捡了一块光滑的大理石，想跟柴火一起抱回去。
-
-“那块可烧不着。”莱拉说。妮莎当然知道。她想拿给外祖父看；老人每见到刻过边的石头，就爱讲旧城的故事。莱拉答应帮她拿石头，条件是妮莎自己抱那捆较轻的柴。
-
-她们问你从哪里来。莱拉指给你看上山的路，还有旅人能取水的地方。妮莎举着石头挨近你的地图，问你家乡的石头是不是也这么白。她拇指上沾了一层浅浅的石粉。
+以弗所的旧街远离了海水，石柱间能听到羊铃。外乡人常向村民打听旧港，得到的回答往往是一片田地和一句“别踩我的豆苗”。
 
 ## ev.ephesus.entry.title
 
-以弗所旧城上方
+以弗所初见
 
 ## ev.ev_ephesus_entry.choice_1_result
 
-你谢过莱拉，从旧石路继续走。妮莎举起石头，让你再看一眼她找到的刻痕。你把以弗所和上山的小路记进地图。
+羊群穿过长街，还知道绕开缺了一角的石阶。
 
 ## ev.ev_ephesus_entry.choice_2_result
 
-你在莱拉家待了一整天。妮莎的外祖父洗净石头，指给她看边缘的凿痕。晚饭后，他给你们讲山下旧街道的事。莱拉给你腾出地方睡了一晚。第二天早晨你才离开，体力恢复了些，也把以弗所记进地图。
+你枕着行囊睡熟了。归来的羊铃把你唤醒。
 
 ## ev.gap.ephesus.scene.title
 
-石匠的木尺
+空港
 
 ## ev.gap.ephesus.scene.body
 
-石匠优素福在山上住处附近的水渠边砌石阶，学徒阿尔达用一把磨旧的木尺量下一块石头。他们想垫一层矮台阶，让优素福的母亲取水时不用把水罐放到地上。
-
-阿尔达把线画短了。优素福让他拿着尺到缺口边再量一次，他才看见刚才尺子滑了。“祖母肯定看得出来。”阿尔达说。优素福说她在取水处什么都看得见，连谁忘了吃饭也知道。
-
-一位曾把石料运往北方君士坦丁堡的搬运人，正等他们把活做完。阿尔达重画线时，那人有空把途中停过的地方讲给你听。
-
-你问优素福母亲是不是自己要修石阶。“她说还能走，”优素福答，“可每回上来都把水罐搁在半路喘口气。”阿尔达问祖母见他们改了石头会不会生气。优素福说她多半先走一遍，再发表意见。等着的搬运人从车上拿来一块较薄的平石。阿尔达用磨旧的尺量过，发现正好塞进缺口。他这回慢慢重画线，优素福替他绷住量绳。
+老水手说脚下这片草从前停过船。
 
 ## ev.gap.ephesus.scene.choice.talk
 
-帮阿尔达重新量石阶
+拨开草
 
 ## ev.gap.ephesus.scene.choice.route
 
-听搬运人讲北行的路
+打听去君士坦丁堡的路
 
 ## ev.gap.ephesus.scene.result.talk
 
-你把木尺抵在缺口边，阿尔达重新画线，把石块修到合适。优素福的母亲来取水，提着罐子试了试新台阶，先谢阿尔达，再谢优素福。你把这处水渠和周围的路添进以弗所的地图。
+泥里还有系船的石孔。
 
 ## ev.gap.ephesus.scene.result.route
 
-搬运人说起往北去君士坦丁堡时停过的地方。阿尔达一边修石头，一边小声重复那些地名，说以后想去其中一座城看看。你把以弗所、君士坦丁堡和两地间的路记进地图。石块修好后，搬运人也上前扶了一把，才继续赶路。
+你把通往君士坦丁堡的转弯处记了下来。
 
 ## ev.ephesus.olivejar.title
 
-送往士麦那的油罐
+一滴金
 
 ## ev.ephesus.olivejar.body
 
-山脚下，玛丽卡和儿子彼得罗斯正在封橄榄油罐。彼得罗斯的姐姐去士麦那学手艺，上封信说想念母亲浇在热饼上的油。玛丽卡给她留了一小罐，用布包住罐口，怕塞子松。
-
-彼得罗斯想亲自送去。玛丽卡指着还没封好的大罐提醒他，答应帮忙的活儿得先做完。他说两件都来得及，试盖子时却把油蹭到了袖子上。玛丽卡递给他一块抹布，让他慢慢来。
-
-有一罐封好的油可以卖给旅人。玛丽卡又问你明天愿不愿意陪彼得罗斯走到车队歇脚处。姐姐的信里写过往士麦那一路的停留地，他想找个人陪着走头一段。
-
-你问姐姐知不知道有人要送油去。“她只说想尝一口，没叫我们送一整罐。”玛丽卡说。彼得罗斯答：“那她还能分给收留她学手艺的那家人。”母亲查看塞子，叫他先在包罐的布上写清姐姐名字，别和别家的货弄混。他伸手去拿炭条，才想起袖子还沾油，便请你替他扶住罐。门外车夫喊，若路湿，明早也可以再走。彼得罗斯看向母亲，她说先把标签写好，出发时再问天候。
+玛丽卡把一滴新油滴在你手背上。
 
 ## ev.ephesus.olivejar.choice.buy
 
-花 120 银买一罐封好的橄榄油
+买一罐橄榄油
 
 ## ev.ephesus.olivejar.choice.walk
 
-陪彼得罗斯走到车队歇脚处
+跟彼得走一程
 
 ## ev.ephesus.olivejar.result.buy
 
-你付钱买下一罐橄榄油。玛丽卡交给你之前，又检查了一遍塞子。彼得罗斯给姐姐的小罐换上干净布，说她一定先拿油蘸饼吃，才想起来看信的后半段。你带着买来的油继续上路。
+她把罐塞拧到滴油不漏。
 
 ## ev.ephesus.olivejar.result.walk
 
-第二天你陪彼得罗斯赶了一天路。他说姐姐教他认字，也常在信里写自己往士麦那走过的停留地。到车队歇脚处，他找到一位顺路的旅人，把小油罐和信托付给她。你把以弗所、士麦那和两地之间的路记进地图。彼得罗斯转身回家，还要帮母亲封那几只大罐。
+走到暮色四合，他指给你看士麦那的路。

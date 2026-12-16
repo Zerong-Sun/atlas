@@ -20,7 +20,21 @@
       "entryEvent": "ev-caracoron-entry",
       "sites": [
         "ev-caracoron-site-gap",
-        "ev-caracoron-teapot"
+        "ev-voyage-inner6-5ac",
+        "ev-voyage-inner6-5ad",
+        "ev-voyage-inner6-5bc",
+        "ev-voyage-inner6-5bd",
+        "ev-voyage-inner7-1",
+        "ev-thread-caracoron-return",
+        "ev-thread-caracoron",
+        "ev-thread-caracoron-view",
+        "ev-thread-p0-025",
+        "ev-thread-p0-028",
+        "ev-thread-p2-030",
+        "ev-thread-p2-033",
+        "ev-caracoron-teapot",
+        "ev-leaf-01-26640",
+        "ev-leaf-02-25214"
       ],
       "exits": [
         "rt-caracoron-campichu",
@@ -77,9 +91,28 @@
       "entryEvent": "ev-chandu-entry",
       "sites": [
         "ev-chandu-a",
+        "ev-voyage-east1-1",
+        "ev-voyage-inner7-4a",
+        "ev-voyage-inner7-4b",
+        "ev-thread-chandu-return",
+        "ev-thread-chandu",
+        "ev-thread-chandu-view",
+        "ev-thread-p0-004",
+        "ev-thread-p0-005",
+        "ev-thread-p0-007",
+        "ev-thread-p0-012",
+        "ev-thread-p0-013",
+        "ev-thread-p0-029",
+        "ev-thread-p0-030",
+        "ev-thread-p0-031",
+        "ev-thread-p0-032",
+        "ev-thread-p0-039",
+        "ev-thread-p0-040",
+        "ev-thread-p0-041",
         "ev-chandu-b",
         "ev-chandu-c",
-        "ev-chandu-mareblanket"
+        "ev-chandu-mareblanket",
+        "ev-leaf-01-28666"
       ],
       "exits": [
         "rt-chandu-cacanfu",
@@ -139,6 +172,11 @@
       "entryEvent": "ev-egrigaia-entry",
       "sites": [
         "ev-egrigaia-site-gap",
+        "ev-voyage-east2-3a",
+        "ev-voyage-east2-3b",
+        "ev-thread-egrigaia-return",
+        "ev-thread-egrigaia",
+        "ev-thread-egrigaia-view",
         "ev-egrigaia-whiteedge"
       ],
       "exits": [
@@ -191,6 +229,13 @@
       "entryEvent": "ev-tenduc-entry",
       "sites": [
         "ev-tenduc-a",
+        "ev-voyage-east2-4a",
+        "ev-voyage-east2-4b",
+        "ev-thread-tenduc-return",
+        "ev-thread-tenduc",
+        "ev-thread-tenduc-view",
+        "ev-thread-p0-026",
+        "ev-thread-p0-027",
         "ev-tenduc-b",
         "ev-tenduc-ribbons"
       ],

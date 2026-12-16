@@ -114,7 +114,7 @@ func _walk_queued(n: Node, city: String, site: Dictionary, followup_id: String, 
 	# Contract (Playtest #5): the choice's authored result page shows first;
 	# the followup opens only when the player dismisses it.
 	var result_open: bool = n._dialog_layer.visible \
-		and n._dialog._title.text == I18n.t("ui.choice_result_title")
+		and n._dialog.is_result_page()
 	if not result_open:
 		return "%s choice %d -> result page did not open (site=%s)" % [String(site.get("id", "")), choice_idx, site_open]
 	n._dialog.dismissed.emit()
@@ -136,7 +136,7 @@ func _walk_queued(n: Node, city: String, site: Dictionary, followup_id: String, 
 func _resolve_followup(n: Node, followup_id: String) -> bool:
 	n._resolve_choice(n._current_event, 0)
 	await process_frame
-	if not (n._dialog_layer.visible and n._dialog._title.text == I18n.t("ui.choice_result_title")):
+	if not (n._dialog_layer.visible and n._dialog.is_result_page()):
 		return false
 	n._dialog.dismissed.emit()
 	await process_frame
@@ -153,7 +153,7 @@ func _walk_instant(n: Node, city: String, site: Dictionary, followup_id: String)
 	await process_frame
 	if n._dialog_layer.visible and String(n._current_event.get("id", "")) == followup_id:
 		return "%s instant choice opened %s" % [String(site.get("id", "")), followup_id]
-	if n._dialog_layer.visible and n._dialog._title.text == I18n.t("ui.choice_result_title"):
+	if n._dialog_layer.visible and n._dialog.is_result_page():
 		n._dialog.dismissed.emit()
 		await process_frame
 	if not (not n._dialog_layer.visible and n._city_view.visible):

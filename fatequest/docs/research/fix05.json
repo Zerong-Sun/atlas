@@ -1,0 +1,98 @@
+{
+  "ev.thread.p3_000.body": [
+    "格拉纳达来的朝客在船账上指了三座岛。“船家要多算一天。你看，周五我们还在伊维萨，周日已经到梅诺卡了。”",
+    "A pilgrim from Granada points to three islands in the log. “The captain wants another day’s fare. Ibiza on Friday, Menorca by Sunday. Look.”"
+  ],
+  "ev.thread.p3_000.c0": [
+    "按望见岛影的日子核账",
+    "Check the days the islands came into sight"
+  ],
+  "ev.thread.p3_000.c0.end": [
+    "你把马略卡填进周六的空格。写账人拿指甲刮去多出来的那一天，朝客终于松开了钱袋。\n\n接着去「两张饼」。",
+    "You fill Saturday’s blank with Mallorca. The clerk scratches off the extra day. The pilgrim finally loosens his grip on his purse.\n\nNext stop — Two loaves."
+  ],
+  "ev.thread.p3_001.body": [
+    "搜船过后，一个马格里布来的穷学生连钱袋也找不到了。他在学舍门口兜售唯一的一本书。",
+    "After the inspection a penniless Maghribi student can’t find his purse. Outside the college he offers his only book for sale."
+  ],
+  "ev.thread.p3_001.c0": [
+    "陪他去领西来旅人的口粮",
+    "Take him to the bread line for western travellers"
+  ],
+  "ev.thread.p3_002.c0.end": [
+    "“从古斯往东，有一站得带足三天水。”驼商把香料留给下一队。再牵骆驼走两步，鞍子稳了。",
+    "“There’s a stretch east of Qus where we carry three days of water.” He leaves the spices for the next caravan. The saddle rides level."
+  ],
+  "ev.thread.p3_003.c0.end": [
+    "黑石板接着褐石板，又换成白的。到了易卜拉欣立足处，铺面往外一宽，老人松开袖子。“后半圈我领你走。”\n\n接着去「屋顶的两盏灯」。",
+    "Black slabs give way to brown, then white. Where the paving widens at Abraham’s Station he lets go. “My turn to lead.”\n\nNext stop — Rooftop watch."
+  ],
+  "ev.thread.p3_005.c0.end": [
+    "铃响时，他跳起来赶上队伍。第六夜在蓄雨水的池子边，他把你的铺盖挪到了离驼铃最远的地方。",
+    "He jumps at the bell and makes the start. On the sixth night beside the rain tanks he moves your bedding as far from the bells as he can."
+  ],
+  "ev.thread.p3_006.c0.end": [
+    "远望白得晃眼的宫殿只剩一截，旧城遍地碎砖。你把最后一块饼掰开，向导接了半块，没再提早饭。",
+    "The white palace that dazzled you from afar is a fragment. The old city is rubble. You split your last loaf. The guide takes half without another word about breakfast."
+  ],
+  "ev.thread.p3_008.body": [
+    "去阿卡的路上，迎面来了一队俘虏。头一回过境的小伙吓得把自己的行囊扔上了布商的货车。“算我一捆布吧。”",
+    "Captives pass on the road to Acre. A first-time traveller flings his bag onto a cloth cart. “Count me as a bale.”"
+  ],
+  "ev.thread.p3_008.c0": [
+    "陪他问清楚在哪儿纳税",
+    "Go with him to ask where dues fall"
+  ],
+  "ev.thread.p3_008.c0.end": [
+    "这一拨西来的旅人在此缴费，商货到阿卡再收。布商把包袱还给他。“真要算布，你可得先让我量量。”\n\n接着去「船已经走了」。",
+    "This group of western pilgrims pays here. Merchandise waits for Acre. The trader returns the bag. “If you’re cloth I’ll have to measure you.”\n\nNext stop — Already gone."
+  ],
+  "ev.thread.p3_009.c0.end": [
+    "天快黑才追上。水手把你的鞋从舷边递下来。你伸出一双磨起泡的手。“先拉我，鞋今晚可不许再下船了。”\n\n接着去「两股风」。",
+    "You catch up at dusk. A sailor offers your shoes over the rail. You hold up blistered hands. “Me first. Those shoes stay aboard tonight.”\n\nNext stop — Two winds."
+  ],
+  "ev.thread.p3_010.body": [
+    "阿卡港的船长拿水盆教新手认去西西里的路。核桃壳刚驶过代表克里特的石头，一阵风又把它吹了回来。",
+    "An Acre captain teaches the way to Sicily with a basin. A walnut shell clears the rock that stands for Crete. A gust blows it back."
+  ],
+  "ev.thread.p3_010.c0": [
+    "绕到盆另一侧，看山在哪边",
+    "Walk round the basin to check the mountain"
+  ],
+  "ev.thread.p3_010.c0.end": [
+    "方才在右手的山，如今在左手。船长敲敲盆沿。“那回天一亮，有人还当我们又发现了一座岛。”\n\n接着去「特拉帕尼的第三百条船」。",
+    "The mountain was to starboard. Now it’s to port. The captain taps the rim. “At first light someone thought we’d discovered another island.”\n\nNext stop — The three hundredth ship."
+  ],
+  "ev.thread.p3_011.body": [
+    "亚历山大港客舍里，墨西拿海难的幸存者要凑钱还救命的船资。一个老妇人不肯掏第二回。“早有人替我付了。”",
+    "In an Alexandria inn survivors of the Messina wreck are settling rescue fares. An old woman refuses a second collection. “Someone paid for me.”"
+  ],
+  "ev.thread.p3_011.c0": [
+    "请当时同船的人各说一遍",
+    "Hear the survivors separately"
+  ],
+  "ev.thread.p3_011.c0.end": [
+    "几个人都听说西西里国王替穷人出了上岸钱，谁也没亲眼看见。你让收钱人先把她的名字圈起来。老妇人把攥皱的衣角抚平。\n\n接着去「给麦地那的信」。",
+    "Several heard Sicily’s king covered landing fees for the poor. Nobody saw him pay. You have her name marked for inquiry. She smooths her crumpled hem.\n\nNext stop — A letter for al-Madinah."
+  ],
+  "ev.thread.p3_012.body": [
+    "西西里绣工托你捎信。封皮上只写了“麦地那”，去红海的伙计已经伸手来接，绣工却一个劲儿摆手。",
+    "A Sicilian embroiderer hands you a letter marked only al-Madinah. A sailor bound for the Red Sea reaches out. The embroiderer waves him off."
+  ],
+  "ev.thread.p3_013.body": [
+    "特拉帕尼来信，说国王不许船离港。等船的客人猜在备三百艘大船，隔壁桌又添了一百艘运粮的。",
+    "Letters from Trapani say the king has halted departures. Stranded passengers guess a fleet of three hundred. The next table adds a hundred supply ships."
+  ],
+  "ev.thread.p3_013.c0.end": [
+    "三封信都在猜，连船往哪儿去也说不准。你把屋里那张铺位又留了一晚。隔壁桌已经数到第五百艘。",
+    "Three guesses. Nobody even agrees on a destination. You keep your bed for another night. The next table is already up to five hundred."
+  ],
+  "ev.thread.p3_014.body": [
+    "格拉纳达来的老船客请你给他儿子画一张回家的路线图。画到伊维萨南边，他握住你的手腕。“别把那对老人家落下。”",
+    "A traveller from Granada asks for a chart home for his son. South of Ibiza he catches your wrist. “Don’t leave out the old couple.”"
+  ],
+  "ev.thread.p3_014.c0.end": [
+    "“老头，老太太。”他给两座山标上名字，又从卡塔赫纳往内陆画。“出门两年三个半月。从这儿开始，我是走回家的。”",
+    "“Old Man. Old Woman.” He labels the peaks, then draws inland from Cartagena. “Two years and three and a half months away. From here I walked home.”"
+  ]
+}

@@ -6,6 +6,7 @@ source_rev: 76552121ca2e
 status: translated
 translator: 人工校译
 notes: 剧情物品在背包中的显示名称。
+
 stamps:
   item.it-bactrian-fragment: dc41bdc64cff
   item.it-buddha-fragment: d3ac7800b5a6

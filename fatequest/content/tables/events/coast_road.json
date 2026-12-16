@@ -1,0 +1,642 @@
+{
+  "contentVersion": 1,
+  "table": "events",
+  "records": [
+    {
+      "id": "ev-coast-road-0",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-venice-milan",
+          "rt-milan-genoa",
+          "rt-genoa-pisa",
+          "rt-pisa-florence",
+          "rt-florence-rome",
+          "rt-rome-naples",
+          "rt-milan-florence",
+          "rt-venice-florence",
+          "rt-milan-paris",
+          "rt-paris-bruges",
+          "rt-paris-marseille",
+          "rt-marseille-genoa",
+          "rt-lisbon-seville",
+          "rt-seville-granada",
+          "rt-granada-valencia",
+          "rt-valencia-barcelona",
+          "rt-barcelona-marseille"
+        ]
+      },
+      "title": "port.road.0.title",
+      "body": "port.road.0.body",
+      "choices": [
+        {
+          "label": "port.road.0.0",
+          "resultText": "port.road.0.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.0.1",
+          "resultText": "port.road.0.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-1",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-venice-milan",
+          "rt-milan-genoa",
+          "rt-genoa-pisa",
+          "rt-pisa-florence",
+          "rt-florence-rome",
+          "rt-rome-naples",
+          "rt-milan-florence",
+          "rt-venice-florence",
+          "rt-milan-paris",
+          "rt-paris-bruges",
+          "rt-paris-marseille",
+          "rt-marseille-genoa",
+          "rt-lisbon-seville",
+          "rt-seville-granada",
+          "rt-granada-valencia",
+          "rt-valencia-barcelona",
+          "rt-barcelona-marseille"
+        ]
+      },
+      "title": "port.road.1.title",
+      "body": "port.road.1.body",
+      "choices": [
+        {
+          "label": "port.road.1.0",
+          "resultText": "port.road.1.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.1.1",
+          "resultText": "port.road.1.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-2",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-tangier-fez",
+          "rt-fez-marrakesh",
+          "rt-marrakesh-sijilmasa",
+          "rt-sijilmasa-tlemcen",
+          "rt-tlemcen-algiers",
+          "rt-algiers-bejaia",
+          "rt-bejaia-tunis",
+          "rt-tunis-kairouan",
+          "rt-kairouan-tripoli-libya",
+          "rt-tripoli-libya-alexandria",
+          "rt-fez-tlemcen",
+          "rt-sijilmasa-fez",
+          "rt-tunis-tripoli-libya",
+          "rt-tangier-marrakesh"
+        ]
+      },
+      "title": "port.road.2.title",
+      "body": "port.road.2.body",
+      "choices": [
+        {
+          "label": "port.road.2.0",
+          "resultText": "port.road.2.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.2.1",
+          "resultText": "port.road.2.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-3",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-tangier-fez",
+          "rt-fez-marrakesh",
+          "rt-marrakesh-sijilmasa",
+          "rt-sijilmasa-tlemcen",
+          "rt-tlemcen-algiers",
+          "rt-algiers-bejaia",
+          "rt-bejaia-tunis",
+          "rt-tunis-kairouan",
+          "rt-kairouan-tripoli-libya",
+          "rt-tripoli-libya-alexandria",
+          "rt-fez-tlemcen",
+          "rt-sijilmasa-fez",
+          "rt-tunis-tripoli-libya",
+          "rt-tangier-marrakesh"
+        ]
+      },
+      "title": "port.road.3.title",
+      "body": "port.road.3.body",
+      "choices": [
+        {
+          "label": "port.road.3.0",
+          "resultText": "port.road.3.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.3.1",
+          "resultText": "port.road.3.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-4",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-jeddah-mecha",
+          "rt-jeddah-medina",
+          "rt-muscat-calatu",
+          "rt-zeila-berbera",
+          "rt-malindi-mombasa",
+          "rt-goa-honnavar",
+          "rt-honnavar-mangalore",
+          "rt-mangalore-kannur",
+          "rt-kannur-melibar",
+          "rt-melibar-cranganore",
+          "rt-cranganore-coilum",
+          "rt-tana-goa",
+          "rt-bharuch-cambaet",
+          "rt-bharuch-multan",
+          "rt-multan-lahore",
+          "rt-lahore-delli",
+          "rt-delli-varanasi",
+          "rt-varanasi-satgaon",
+          "rt-satgaon-chittagong",
+          "rt-lahore-cabul",
+          "rt-multan-cabul",
+          "rt-galle-colombo",
+          "rt-mangalore-tana"
+        ]
+      },
+      "title": "port.road.4.title",
+      "body": "port.road.4.body",
+      "choices": [
+        {
+          "label": "port.road.4.0",
+          "resultText": "port.road.4.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.4.1",
+          "resultText": "port.road.4.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-5",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-jeddah-mecha",
+          "rt-jeddah-medina",
+          "rt-muscat-calatu",
+          "rt-zeila-berbera",
+          "rt-malindi-mombasa",
+          "rt-goa-honnavar",
+          "rt-honnavar-mangalore",
+          "rt-mangalore-kannur",
+          "rt-kannur-melibar",
+          "rt-melibar-cranganore",
+          "rt-cranganore-coilum",
+          "rt-tana-goa",
+          "rt-bharuch-cambaet",
+          "rt-bharuch-multan",
+          "rt-multan-lahore",
+          "rt-lahore-delli",
+          "rt-delli-varanasi",
+          "rt-varanasi-satgaon",
+          "rt-satgaon-chittagong",
+          "rt-lahore-cabul",
+          "rt-multan-cabul",
+          "rt-galle-colombo",
+          "rt-mangalore-tana"
+        ]
+      },
+      "title": "port.road.5.title",
+      "body": "port.road.5.body",
+      "choices": [
+        {
+          "label": "port.road.5.0",
+          "resultText": "port.road.5.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.5.1",
+          "resultText": "port.road.5.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-6",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-london-bruges",
+          "rt-venice-ragusa",
+          "rt-ragusa-messina",
+          "rt-messina-naples",
+          "rt-rome-marseille",
+          "rt-messina-tunis",
+          "rt-ragusa-constantinopolis",
+          "rt-messina-alexandria",
+          "rt-barcelona-bejaia",
+          "rt-valencia-algiers",
+          "rt-seville-tangier",
+          "rt-lisbon-tangier",
+          "rt-naples-tunis",
+          "rt-marseille-tunis",
+          "rt-genoa-barcelona",
+          "rt-venice-messina"
+        ]
+      },
+      "title": "port.road.6.title",
+      "body": "port.road.6.body",
+      "choices": [
+        {
+          "label": "port.road.6.0",
+          "resultText": "port.road.6.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.6.1",
+          "resultText": "port.road.6.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-7",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-london-bruges",
+          "rt-venice-ragusa",
+          "rt-ragusa-messina",
+          "rt-messina-naples",
+          "rt-rome-marseille",
+          "rt-messina-tunis",
+          "rt-ragusa-constantinopolis",
+          "rt-messina-alexandria",
+          "rt-barcelona-bejaia",
+          "rt-valencia-algiers",
+          "rt-seville-tangier",
+          "rt-lisbon-tangier",
+          "rt-naples-tunis",
+          "rt-marseille-tunis",
+          "rt-genoa-barcelona",
+          "rt-venice-messina"
+        ]
+      },
+      "title": "port.road.7.title",
+      "body": "port.road.7.body",
+      "choices": [
+        {
+          "label": "port.road.7.0",
+          "resultText": "port.road.7.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.7.1",
+          "resultText": "port.road.7.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-8",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-jeddah-aden",
+          "rt-aden-zeila",
+          "rt-berbera-mogadishu",
+          "rt-mogadishu-malindi",
+          "rt-mombasa-zanzibar",
+          "rt-zanzibar-kilwa",
+          "rt-kilwa-sofala",
+          "rt-kannur-cranganore",
+          "rt-colombo-coilum",
+          "rt-galle-maabar",
+          "rt-galle-chittagong",
+          "rt-muscat-ormus",
+          "rt-socotra-aden",
+          "rt-socotra-muscat",
+          "rt-bharuch-tana",
+          "rt-melibar-colombo",
+          "rt-galle-maldive",
+          "rt-jeddah-zeila",
+          "rt-mombasa-kilwa",
+          "rt-mogadishu-socotra",
+          "rt-socotra-melibar",
+          "rt-muscat-bharuch",
+          "rt-socotra-berbera",
+          "rt-galle-samara",
+          "rt-chittagong-samara",
+          "rt-malindi-kannur",
+          "rt-zanzibar-maldive",
+          "rt-muscat-goa"
+        ]
+      },
+      "title": "port.road.8.title",
+      "body": "port.road.8.body",
+      "choices": [
+        {
+          "label": "port.road.8.0",
+          "resultText": "port.road.8.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.8.1",
+          "resultText": "port.road.8.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "ev-coast-road-9",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "routes": [
+          "rt-jeddah-aden",
+          "rt-aden-zeila",
+          "rt-berbera-mogadishu",
+          "rt-mogadishu-malindi",
+          "rt-mombasa-zanzibar",
+          "rt-zanzibar-kilwa",
+          "rt-kilwa-sofala",
+          "rt-kannur-cranganore",
+          "rt-colombo-coilum",
+          "rt-galle-maabar",
+          "rt-galle-chittagong",
+          "rt-muscat-ormus",
+          "rt-socotra-aden",
+          "rt-socotra-muscat",
+          "rt-bharuch-tana",
+          "rt-melibar-colombo",
+          "rt-galle-maldive",
+          "rt-jeddah-zeila",
+          "rt-mombasa-kilwa",
+          "rt-mogadishu-socotra",
+          "rt-socotra-melibar",
+          "rt-muscat-bharuch",
+          "rt-socotra-berbera",
+          "rt-galle-samara",
+          "rt-chittagong-samara",
+          "rt-malindi-kannur",
+          "rt-zanzibar-maldive",
+          "rt-muscat-goa"
+        ]
+      },
+      "title": "port.road.9.title",
+      "body": "port.road.9.body",
+      "choices": [
+        {
+          "label": "port.road.9.0",
+          "resultText": "port.road.9.0.end",
+          "effects": [
+            {
+              "op": "fate",
+              "id": "rapport",
+              "value": 1,
+              "reason": "road-kindness"
+            }
+          ]
+        },
+        {
+          "label": "port.road.9.1",
+          "resultText": "port.road.9.1.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "road-work"
+            },
+            {
+              "op": "coins",
+              "value": 200,
+              "reason": "road-work"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    }
+  ]
+}

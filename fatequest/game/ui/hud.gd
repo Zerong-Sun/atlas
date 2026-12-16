@@ -152,7 +152,7 @@ func refresh(state: WorldState, clock: WorldClock, place_name: String, cargo_use
 	_put("place", place_name)
 	_put("date", I18n.t("ui.hud.date") % [g["year"], g["month"], g["day"], clock.date.ganzhi_day()])
 	# Money is kept in fen internally; show it the way a traveller would count.
-	var silver := int(state.coins / 100)
+	var silver := Panels.money(state.coins)
 	_put("coins", I18n.t("ui.hud.coins") % silver)
 	_put("days", I18n.t("ui.hud.days") % state.days_elapsed)
 	_put("cargo", "%d/%d" % [cargo_used, state.cargo_slots])
@@ -166,7 +166,7 @@ func refresh(state: WorldState, clock: WorldClock, place_name: String, cargo_use
 
 	# Deltas worth announcing. Cargo is not one: it changes on every trade and
 	# the market screen already shows the movement in place.
-	_track("coins", silver, I18n.t("ui.silver"))
+	_track("coins", state.coins, I18n.t("ui.silver"))
 	_track("days", state.days_elapsed, I18n.t("ui.days"))
 	_track("fate", int(state.fate.get("travel", 0))
 		+ int(state.fate.get("rapport", 0))
@@ -194,7 +194,8 @@ func _track(key: String, value: int, unit: String) -> void:
 	# Days going up is a cost, not a gain — time is the resource this game
 	# actually spends. Everything else reads the ordinary way.
 	var good := up if key != "days" else false
-	_flash(key, "%s%d%s" % ["+" if up else "−", absi(diff), unit], good)
+	var amount := Panels.money(absi(diff)) if key == "coins" else str(absi(diff))
+	_flash(key, "%s%s%s" % ["+" if up else "−", amount, unit], good)
 
 
 func _flash(key: String, text: String, good: bool) -> void:
@@ -221,22 +222,31 @@ func _flash(key: String, text: String, good: bool) -> void:
 	var tree := get_tree()
 	if tree == null:
 		return
-	tree.create_timer(FLASH_HOLD).timeout.connect(func() -> void:
-		if not is_instance_valid(rider) or not is_instance_valid(val):
-			return
-		if rider.text != text:
-			return  # a newer flash already claimed this cell
-		val.add_theme_color_override("font_color", Palette.ink())
-		if Motion.reduce_motion:
-			rider.text = ""
-			rider.modulate.a = 0.0
-		else:
-			var out := rider.create_tween()
-			out.tween_property(rider, "modulate:a", 0.0,
-				Motion.dur(0.25, Motion.Kind.FADE))
-			out.finished.connect(func() -> void:
-				if is_instance_valid(rider):
-					rider.text = ""))
+	# The tree can outlive the HUD when starting a new run. Bind a method
+	# on this node so Godot disconnects it on deletion, without retaining labels.
+	tree.create_timer(FLASH_HOLD).timeout.connect(_end_flash.bind(key, text))
+
+
+func _end_flash(key: String, text: String) -> void:
+	var rider: Label = _deltas.get(key)
+	var val: Label = _rows.get(key)
+	if not is_instance_valid(rider) or not is_instance_valid(val) or rider.text != text:
+		return
+	val.add_theme_color_override("font_color", Palette.ink())
+	if Motion.reduce_motion:
+		rider.text = ""
+		rider.modulate.a = 0.0
+	else:
+		var out := rider.create_tween()
+		out.tween_property(rider, "modulate:a", 0.0,
+			Motion.dur(0.25, Motion.Kind.FADE))
+		out.finished.connect(_clear_flash.bind(key, text))
+
+
+func _clear_flash(key: String, text: String) -> void:
+	var rider: Label = _deltas.get(key)
+	if is_instance_valid(rider) and rider.text == text:
+		rider.text = ""
 
 
 ## Call after loading a save, so the restored numbers are not announced as

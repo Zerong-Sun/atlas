@@ -20,6 +20,13 @@
       "entryEvent": "ev-badashan-entry",
       "sites": [
         "ev-badashan-a",
+        "ev-voyage-inner4-5ac",
+        "ev-voyage-inner4-5ad",
+        "ev-voyage-inner4-5bc",
+        "ev-voyage-inner4-5bd",
+        "ev-thread-badashan-return",
+        "ev-thread-badashan",
+        "ev-thread-badashan-view",
         "ev-badashan-b",
         "ev-badashan-bluepigment"
       ],
@@ -83,9 +90,17 @@
       "entryEvent": "ev-balc-entry",
       "sites": [
         "ev-balc-a",
+        "ev-voyage-inner2-3a",
+        "ev-voyage-inner2-3b",
+        "ev-thread-balc-return",
+        "ev-thread-balc",
+        "ev-thread-balc-view",
+        "ev-thread-p0-073",
+        "ev-thread-p0-074",
         "ev-balc-b",
         "ev-balc-c",
-        "ev-balc-threadspool"
+        "ev-balc-threadspool",
+        "ev-leaf-03-1239"
       ],
       "exits": [
         "rt-badashan-balc",
@@ -152,7 +167,21 @@
       "entryEvent": "ev-bochara-entry",
       "sites": [
         "ev-bochara-battuta-a",
-        "ev-bochara-recipe"
+        "ev-voyage-inner3-2a",
+        "ev-voyage-inner3-2b",
+        "ev-thread-bochara-return",
+        "ev-thread-bochara",
+        "ev-thread-bochara-view",
+        "ev-thread-p0-002",
+        "ev-thread-p0-003",
+        "ev-thread-p1-004",
+        "ev-thread-p2-001",
+        "ev-thread-p2-023",
+        "ev-bochara-recipe",
+        "ev-leaf-04-427",
+        "ev-leaf-04-440",
+        "ev-leaf-04-665",
+        "ev-leaf-04-2015"
       ],
       "exits": [
         "rt-bochara-merva",
@@ -197,13 +226,21 @@
       "entryEvent": "ev-cabul-entry",
       "sites": [
         "ev-cabul-site-gap",
-        "ev-cabul-bellstrap"
+        "ev-voyage-inner4-3a",
+        "ev-voyage-inner4-3b",
+        "ev-thread-cabul-return",
+        "ev-thread-cabul",
+        "ev-thread-cabul-view",
+        "ev-cabul-bellstrap",
+        "ev-leaf-03-1251"
       ],
       "exits": [
         "rt-badashan-cabul",
         "rt-cabul-balc",
         "rt-cabul-taican",
-        "rt-keshimur-cabul"
+        "rt-keshimur-cabul",
+        "rt-lahore-cabul",
+        "rt-multan-cabul"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c013",
@@ -236,8 +273,14 @@
       "entryEvent": "ev-camul-entry",
       "sites": [
         "ev-camul-a",
+        "ev-voyage-inner7-2a",
+        "ev-voyage-inner7-2b",
+        "ev-thread-camul-return",
+        "ev-thread-camul",
+        "ev-thread-camul-view",
         "ev-camul-b",
-        "ev-camul-waterboard"
+        "ev-camul-waterboard",
+        "ev-leaf-01-23935"
       ],
       "exits": [
         "rt-camul-etzina",
@@ -298,9 +341,16 @@
       "entryEvent": "ev-cascar-entry",
       "sites": [
         "ev-cascar-a",
+        "ev-voyage-inner3-4a",
+        "ev-voyage-inner3-4b",
+        "ev-voyage-inner5-1",
+        "ev-thread-cascar-return",
+        "ev-thread-cascar",
+        "ev-thread-cascar-view",
         "ev-cascar-b",
         "ev-cascar-c",
-        "ev-cascar-redthread"
+        "ev-cascar-redthread",
+        "ev-leaf-01-22123"
       ],
       "exits": [
         "rt-cascar-badashan",
@@ -364,7 +414,13 @@
       "entryEvent": "ev-charchan-entry",
       "sites": [
         "ev-charchan-site-gap",
-        "ev-charchan-stonebag"
+        "ev-voyage-inner5-4a",
+        "ev-voyage-inner5-4b",
+        "ev-thread-charchan-return",
+        "ev-thread-charchan",
+        "ev-thread-charchan-view",
+        "ev-charchan-stonebag",
+        "ev-leaf-01-22816"
       ],
       "exits": [
         "rt-charchan-cotan",
@@ -418,6 +474,11 @@
       "entryEvent": "ev-cotan-entry",
       "sites": [
         "ev-cotan-a",
+        "ev-voyage-inner5-2a",
+        "ev-voyage-inner5-2b",
+        "ev-thread-cotan-return",
+        "ev-thread-cotan",
+        "ev-thread-cotan-view",
         "ev-cotan-b",
         "ev-cotan-c",
         "ev-cotan-twoscripts"
@@ -486,14 +547,30 @@
       "entryEvent": "ev-delli-entry",
       "sites": [
         "ev-delli-battuta-a",
+        "ev-voyage-inner4-1",
+        "ev-thread-delli-return",
+        "ev-thread-delli",
+        "ev-thread-delli-view",
+        "ev-thread-p1-005",
+        "ev-thread-p1-006",
+        "ev-thread-p1-007",
+        "ev-thread-p1-008",
+        "ev-thread-p1-009",
+        "ev-thread-p1-010",
         "ev-delli-battuta-b",
-        "ev-delli-jarbands"
+        "ev-delli-jarbands",
+        "ev-leaf-03-1351",
+        "ev-leaf-03-1477",
+        "ev-voyage-coast10-4a",
+        "ev-voyage-coast10-4b"
       ],
       "exits": [
         "rt-delli-cambaet",
         "rt-delli-cotan",
         "rt-delli-keshimur",
-        "rt-semenat-delli"
+        "rt-semenat-delli",
+        "rt-lahore-delli",
+        "rt-delli-varanasi"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c016",
@@ -542,6 +619,11 @@
       "entryEvent": "ev-keshimur-entry",
       "sites": [
         "ev-keshimur-a",
+        "ev-voyage-inner4-2a",
+        "ev-voyage-inner4-2b",
+        "ev-thread-keshimur-return",
+        "ev-thread-keshimur",
+        "ev-thread-keshimur-view",
         "ev-keshimur-b",
         "ev-keshimur-bridgeplank"
       ],
@@ -604,6 +686,14 @@
       "entryEvent": "ev-lop-entry",
       "sites": [
         "ev-lop-bazaar",
+        "ev-voyage-inner5-5ac",
+        "ev-voyage-inner5-5ad",
+        "ev-voyage-inner5-5bc",
+        "ev-voyage-inner5-5bd",
+        "ev-voyage-inner6-1",
+        "ev-thread-lop-return",
+        "ev-thread-lop",
+        "ev-thread-lop-view",
         "ev-lop-shrine",
         "ev-lop-caravanserai",
         "ev-lop-stopper"
@@ -671,7 +761,18 @@
       "entryEvent": "ev-merva-entry",
       "sites": [
         "ev-merva-site-gap",
-        "ev-merva-waterturn"
+        "ev-voyage-inner2-5ac",
+        "ev-voyage-inner2-5ad",
+        "ev-voyage-inner2-5bc",
+        "ev-voyage-inner2-5bd",
+        "ev-voyage-inner3-1",
+        "ev-thread-merva-return",
+        "ev-thread-merva",
+        "ev-thread-merva-view",
+        "ev-thread-p2-002",
+        "ev-thread-p2-007",
+        "ev-merva-waterturn",
+        "ev-leaf-04-551"
       ],
       "exits": [
         "rt-bochara-merva",
@@ -706,6 +807,11 @@
       "entryEvent": "ev-pein-entry",
       "sites": [
         "ev-pein-site-gap",
+        "ev-voyage-inner5-3a",
+        "ev-voyage-inner5-3b",
+        "ev-thread-pein-return",
+        "ev-thread-pein",
+        "ev-thread-pein-view",
         "ev-pein-jarnames"
       ],
       "exits": [
@@ -760,7 +866,15 @@
       "entryEvent": "ev-sachiu-entry",
       "sites": [
         "ev-sachiu-site-gap",
-        "ev-sachiu-trough"
+        "ev-voyage-inner6-2a",
+        "ev-voyage-inner6-2b",
+        "ev-voyage-inner7-3a",
+        "ev-voyage-inner7-3b",
+        "ev-thread-sachiu-return",
+        "ev-thread-sachiu",
+        "ev-thread-sachiu-view",
+        "ev-sachiu-trough",
+        "ev-leaf-01-23449"
       ],
       "exits": [
         "rt-camul-sachiu",
@@ -820,13 +934,25 @@
       "entryEvent": "ev-samara-entry",
       "sites": [
         "ev-samara-site-gap",
+        "ev-voyage-south1-5ac",
+        "ev-voyage-south1-5ad",
+        "ev-voyage-south1-5bc",
+        "ev-voyage-south1-5bd",
+        "ev-voyage-south2-1",
+        "ev-thread-samara-return",
+        "ev-thread-samara",
+        "ev-thread-samara-view",
+        "ev-thread-p0-064",
+        "ev-thread-p1-016",
         "ev-samara-ropebasket"
       ],
       "exits": [
         "rt-cail-samara",
         "rt-java-major-samara",
         "rt-samara-chamba",
-        "rt-samara-pentam"
+        "rt-samara-pentam",
+        "rt-galle-samara",
+        "rt-chittagong-samara"
       ],
       "lore": {
         "origin": "authored",
@@ -863,9 +989,18 @@
       "entryEvent": "ev-samarcanda-entry",
       "sites": [
         "ev-samarcanda-a",
+        "ev-voyage-inner3-3a",
+        "ev-voyage-inner3-3b",
+        "ev-thread-samarcanda-return",
+        "ev-thread-samarcanda",
+        "ev-thread-samarcanda-view",
+        "ev-thread-p0-071",
+        "ev-thread-p0-072",
         "ev-samarcanda-b",
         "ev-samarcanda-c",
-        "ev-samarcanda-bluetile"
+        "ev-samarcanda-bluetile",
+        "ev-leaf-01-22254",
+        "ev-leaf-04-2755"
       ],
       "exits": [
         "rt-balc-samarcanda",
@@ -941,7 +1076,13 @@
       "entryEvent": "ev-sapurgan-entry",
       "sites": [
         "ev-sapurgan-site-gap",
-        "ev-sapurgan-cupseal"
+        "ev-voyage-inner2-4a",
+        "ev-voyage-inner2-4b",
+        "ev-thread-sapurgan-return",
+        "ev-thread-sapurgan",
+        "ev-thread-sapurgan-view",
+        "ev-sapurgan-cupseal",
+        "ev-leaf-01-20349"
       ],
       "exits": [
         "rt-balc-sapurgan",
@@ -997,6 +1138,11 @@
       "entryEvent": "ev-taican-entry",
       "sites": [
         "ev-taican-a",
+        "ev-voyage-inner4-4a",
+        "ev-voyage-inner4-4b",
+        "ev-thread-taican-return",
+        "ev-thread-taican",
+        "ev-thread-taican-view",
         "ev-taican-b",
         "ev-taican-sackmark"
       ],
@@ -1059,6 +1205,13 @@
       "entryEvent": "ev-yarcan-entry",
       "sites": [
         "ev-yarcan-site-gap",
+        "ev-voyage-inner3-5ac",
+        "ev-voyage-inner3-5ad",
+        "ev-voyage-inner3-5bc",
+        "ev-voyage-inner3-5bd",
+        "ev-thread-yarcan-return",
+        "ev-thread-yarcan",
+        "ev-thread-yarcan-view",
         "ev-yarcan-loomreed"
       ],
       "exits": [

@@ -2,7 +2,7 @@
 unit: samarcanda
 lang: zh
 source: en
-source_rev: 7488486118e6
+source_rev: 252bb8379c87
 status: translated
 translator: 人工校译
 notes: >
@@ -11,109 +11,109 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.samarcanda.bluetile.result.listen: 9750d8617961
-  ev.samarcanda.bluetile.choice.listen: 10ac70b8d3f3
-  ev.samarcanda.bluetile.result.set: 3e296f89ef81
-  ev.samarcanda.bluetile.choice.set: a0604dfe4353
-  ev.samarcanda.bluetile.body: b1e9ed7ac786
-  ev.samarcanda.bluetile.title: 2c7cbb379583
   city.samarcanda.name: 8d853391574f
-  ev.samarcanda.a.choice.dome: a268713f97d2
-  ev.samarcanda.a.choice.gardens: 584918599256
-  ev.samarcanda.a.choice.madrasa: fee1ba022432
-  ev.samarcanda.b.choice.learn: 7abf286873c8
-  ev.samarcanda.b.choice.manuscript: eab3511f5e66
-  ev.samarcanda.b.choice.paper: 7e64dc64ccce
-  ev.samarcanda.c.choice.pray: 57cc43463fd7
-  ev.samarcanda.c.choice.touch: 48f5c1a8dd1d
-  ev.samarcanda.c.choice.watch_pilgrims: a64d760d2928
-  ev.samarcanda.entry.choice.customs: deae2f675d79
-  ev.samarcanda.entry.choice.lore: 5ebf6b361d88
-  ev.samarcanda.entry.choice.market: 6b1292ea5456
-  ev.samarcanda.a.body: 9c2748f64ddb
-  ev.samarcanda.a.title: d73330bf1960
-  ev.samarcanda.b.body: b641ded26c95
-  ev.samarcanda.b.title: d5c2da983120
-  ev.samarcanda.c.body: cb57787c7568
-  ev.samarcanda.c.title: 72b1f546fb5b
-  ev.samarcanda.entry.body: f6fe9d97d48f
-  ev.samarcanda.entry.title: 19997d27ca09
-  ev.ev_samarcanda_entry.choice_1_result: 799fb8aa8fd3
-  ev.ev_samarcanda_entry.choice_2_result: 0da69d7ec54a
-  ev.ev_samarcanda_entry.choice_3_result: 77dcda51e043
-  ev.ev_samarcanda_a.choice_1_result: 06aec6a2e089
-  ev.ev_samarcanda_a.choice_2_result: f052f1a7c7b1
-  ev.ev_samarcanda_a.choice_3_result: 909f4bb8b979
-  ev.ev_samarcanda_b.choice_1_result: 24d38736cd36
-  ev.ev_samarcanda_b.choice_2_result: 3265db620bdf
-  ev.ev_samarcanda_b.choice_3_result: d0907ebab101
-  ev.ev_samarcanda_c.choice_1_result: 481f70293d2a
-  ev.ev_samarcanda_c.choice_2_result: c98c11ce7efd
-  ev.ev_samarcanda_c.choice_3_result: e7e89d74bd81
-  ev.ev_samarcanda_consequence_a.title: 0f6a6f396d43
-  ev.ev_samarcanda_consequence_a.body: 4f3464afd17b
-  ev.ev_samarcanda_consequence_a.choice_1: 151f4045b84a
-  ev.ev_samarcanda_consequence_a.choice_1_result: 947fc98e0986
-  ev.ev_samarcanda_consequence_a.choice_2: 03cd6a87f479
-  ev.ev_samarcanda_consequence_a.choice_2_result: 1ec6863cfcbb
-  ev.ev_samarcanda_consequence_a_resolution.title: f63bf9569fab
-  ev.ev_samarcanda_consequence_a_resolution.body: 724fd1c3c136
-  ev.ev_samarcanda_consequence_a_resolution.choice_1: 46bd037adfb4
-  ev.ev_samarcanda_consequence_a_resolution.choice_1_result: 0e714318097a
-  ev.ev_samarcanda_consequence_a_resolution.choice_2: 899ab561c4b6
-  ev.ev_samarcanda_consequence_a_resolution.choice_2_result: df96e748eeec
-  ev.ev_samarcanda_consequence_b.title: 72920ecab316
-  ev.ev_samarcanda_consequence_b.body: 1f53837dc751
-  ev.ev_samarcanda_consequence_b.choice_1: eb17f0471a00
-  ev.ev_samarcanda_consequence_b.choice_1_result: a4f84d7e505c
-  ev.ev_samarcanda_consequence_b.choice_2: b1eab0b657b8
-  ev.ev_samarcanda_consequence_b.choice_2_result: 5f9cf39ad82e
-  ev.ev_samarcanda_consequence_b_resolution.title: 1605003d1a9a
-  ev.ev_samarcanda_consequence_b_resolution.body: a5243e4ac9f9
-  ev.ev_samarcanda_consequence_b_resolution.choice_1: 7b29263684cb
-  ev.ev_samarcanda_consequence_b_resolution.choice_1_result: 630bd6720e6a
-  ev.ev_samarcanda_consequence_b_resolution.choice_2: 3d2f48f67c0a
-  ev.ev_samarcanda_consequence_b_resolution.choice_2_result: cbbfe996c4fd
-  ev.samarcanda.mentor_closure.title: 4d0c6afb596f
-  ev.samarcanda.mentor_closure.body: 788bd0a175cc
-  ev.samarcanda.mentor_closure.choice_1: b3e29c06df1c
-  ev.samarcanda.mentor_closure.choice_1_result: 29b90b8d4642
-  ev.samarcanda.mentor_closure.choice_2: bb8925d706e8
-  ev.samarcanda.mentor_closure.choice_2_result: 11546c66b7ab
-  ev.samarcanda.mentor_closure.choice_3: 761545ffd999
-  ev.samarcanda.mentor_closure.choice_3_result: c503359adb53
-  ev.ev_samarcanda_a_followup.title: 3c8ab194ba2b
-  ev.ev_samarcanda_a_followup.body: 0452af64277a
-  ev.ev_samarcanda_a_followup.choice_1: 042be53b9490
-  ev.ev_samarcanda_a_followup.choice_1_result: 0bfbcea43975
-  ev.ev_samarcanda_a_followup.choice_2: 043aaf6418ba
-  ev.ev_samarcanda_a_followup.choice_2_result: 800d75f0b0c6
-  ev.ev_samarcanda_a_followup.choice_3: 98ee36e7cfff
-  ev.ev_samarcanda_a_followup.choice_3_result: 0328bbd9fb60
-  ev.ev_samarcanda_b_followup.title: d187cece314a
-  ev.ev_samarcanda_b_followup.body: b6384e24d215
-  ev.ev_samarcanda_b_followup.choice_1: 2110a438f7b0
-  ev.ev_samarcanda_b_followup.choice_1_result: 2a9120abe9f6
-  ev.ev_samarcanda_b_followup.choice_2: a7da3b0613d4
-  ev.ev_samarcanda_b_followup.choice_2_result: b585c64a9f21
-  ev.ev_samarcanda_b_followup.choice_3: e9d172ba29d5
-  ev.ev_samarcanda_b_followup.choice_3_result: 37d57b63888d
-  ev.ev_samarcanda_c_followup.title: 1cd17391bdf8
-  ev.ev_samarcanda_c_followup.body: 8990ee98b81b
-  ev.ev_samarcanda_c_followup.choice_1: cb1974d05a92
-  ev.ev_samarcanda_c_followup.choice_1_result: 481744e62ffe
-  ev.ev_samarcanda_c_followup.choice_2: a0bbe76e6751
-  ev.ev_samarcanda_c_followup.choice_2_result: 886766880645
-  ev.ev_samarcanda_c_followup.choice_3: 257a54910777
-  ev.ev_samarcanda_c_followup.choice_3_result: d52263ca5ea9
-  ev.ev_samarcanda_mentor_followup.title: 5e38a487bf4d
-  ev.ev_samarcanda_mentor_followup.body: 82b1910e8291
-  ev.ev_samarcanda_mentor_followup.choice_1: 35bc46a33265
-  ev.ev_samarcanda_mentor_followup.choice_1_result: 5a1f5993cb9d
-  ev.ev_samarcanda_mentor_followup.choice_2: 2c6fcc4b4734
-  ev.ev_samarcanda_mentor_followup.choice_2_result: f26415199c0f
-  ev.ev_samarcanda_mentor_followup.choice_3: 2c07c4359936
-  ev.ev_samarcanda_mentor_followup.choice_3_result: e17f84ea48dc
+  ev.samarcanda.a.choice.dome: 4e47c828cd16
+  ev.samarcanda.a.choice.gardens: 2f1eb22d295e
+  ev.samarcanda.a.choice.madrasa: 9d0fd2811420
+  ev.samarcanda.b.choice.learn: 152947e4bff9
+  ev.samarcanda.b.choice.manuscript: 30a931a2da42
+  ev.samarcanda.b.choice.paper: 67773152984d
+  ev.samarcanda.c.choice.pray: ec6a72346454
+  ev.samarcanda.c.choice.touch: 5991c027a5ab
+  ev.samarcanda.c.choice.watch_pilgrims: 36c729222c82
+  ev.samarcanda.entry.choice.customs: ada6074f38c1
+  ev.samarcanda.entry.choice.lore: 9376ba04d4a1
+  ev.samarcanda.entry.choice.market: 04106878a02b
+  ev.samarcanda.a.body: 086883b9f6fe
+  ev.samarcanda.a.title: 1d4537ad91bd
+  ev.samarcanda.b.body: b05d1d72e775
+  ev.samarcanda.b.title: 6242570488a2
+  ev.samarcanda.c.body: 0a50a86f91d3
+  ev.samarcanda.c.title: ee77f03082f6
+  ev.samarcanda.entry.body: 66f0b8d89215
+  ev.samarcanda.entry.title: efe602678098
+  ev.ev_samarcanda_entry.choice_1_result: 6859476866e8
+  ev.ev_samarcanda_entry.choice_2_result: eac658753d5c
+  ev.ev_samarcanda_entry.choice_3_result: 97146b6d5f68
+  ev.ev_samarcanda_a.choice_1_result: c57a7b104880
+  ev.ev_samarcanda_a.choice_2_result: 0447fb31ef8e
+  ev.ev_samarcanda_a.choice_3_result: 0ef8ab85775e
+  ev.ev_samarcanda_b.choice_1_result: 4776c0e6bcca
+  ev.ev_samarcanda_b.choice_2_result: e3c832227d89
+  ev.ev_samarcanda_b.choice_3_result: 8f28bb9b786d
+  ev.ev_samarcanda_c.choice_1_result: 9ddb0d33e76d
+  ev.ev_samarcanda_c.choice_2_result: 8ca1bfc83dba
+  ev.ev_samarcanda_c.choice_3_result: 0ab68d7086b9
+  ev.ev_samarcanda_consequence_a.title: 3c9c9f015a1e
+  ev.ev_samarcanda_consequence_a.body: 84ce85e4f73c
+  ev.ev_samarcanda_consequence_a.choice_1: a6df73dc5ce0
+  ev.ev_samarcanda_consequence_a.choice_1_result: 7e1d9193fe8b
+  ev.ev_samarcanda_consequence_a.choice_2: 3eddbf5462ae
+  ev.ev_samarcanda_consequence_a.choice_2_result: 17c291d2f61d
+  ev.ev_samarcanda_consequence_a_resolution.title: fe93657001ef
+  ev.ev_samarcanda_consequence_a_resolution.body: 09e2100ad17d
+  ev.ev_samarcanda_consequence_a_resolution.choice_1: c5fadb58e203
+  ev.ev_samarcanda_consequence_a_resolution.choice_1_result: 19e518ca9c14
+  ev.ev_samarcanda_consequence_a_resolution.choice_2: a1d3b98f202c
+  ev.ev_samarcanda_consequence_a_resolution.choice_2_result: a24c4d2bbdeb
+  ev.ev_samarcanda_consequence_b.title: ad1d4b396522
+  ev.ev_samarcanda_consequence_b.body: 3565962287ac
+  ev.ev_samarcanda_consequence_b.choice_1: ef991d726e59
+  ev.ev_samarcanda_consequence_b.choice_1_result: a8a5f95da77a
+  ev.ev_samarcanda_consequence_b.choice_2: d4f186b56178
+  ev.ev_samarcanda_consequence_b.choice_2_result: feb784f81055
+  ev.ev_samarcanda_consequence_b_resolution.title: 1b159c6650b3
+  ev.ev_samarcanda_consequence_b_resolution.body: 0d67d192fbe9
+  ev.ev_samarcanda_consequence_b_resolution.choice_1: 9cd21bc0ac38
+  ev.ev_samarcanda_consequence_b_resolution.choice_1_result: 000b16a66a53
+  ev.ev_samarcanda_consequence_b_resolution.choice_2: 57e4974a6b47
+  ev.ev_samarcanda_consequence_b_resolution.choice_2_result: d9b967205202
+  ev.samarcanda.mentor_closure.title: 98c4a37e4226
+  ev.samarcanda.mentor_closure.body: 444ab50ffaa2
+  ev.samarcanda.mentor_closure.choice_1: b309b2b22dec
+  ev.samarcanda.mentor_closure.choice_1_result: c8441a70698d
+  ev.samarcanda.mentor_closure.choice_2: 847beaac1e83
+  ev.samarcanda.mentor_closure.choice_2_result: 06f899f89181
+  ev.samarcanda.mentor_closure.choice_3: b29af5eb4dd7
+  ev.samarcanda.mentor_closure.choice_3_result: 5624592c39b3
+  ev.ev_samarcanda_a_followup.title: 86cef8249403
+  ev.ev_samarcanda_a_followup.body: 8740d4429109
+  ev.ev_samarcanda_a_followup.choice_1: 3392d565527b
+  ev.ev_samarcanda_a_followup.choice_1_result: b51960a2c574
+  ev.ev_samarcanda_a_followup.choice_2: 9d7e3cde398e
+  ev.ev_samarcanda_a_followup.choice_2_result: 25a5564a88fe
+  ev.ev_samarcanda_a_followup.choice_3: a6b24c880b0b
+  ev.ev_samarcanda_a_followup.choice_3_result: 7eb9a028eb5d
+  ev.ev_samarcanda_b_followup.title: 5f35cce58cb6
+  ev.ev_samarcanda_b_followup.body: 353f7ecbab74
+  ev.ev_samarcanda_b_followup.choice_1: e0936c1ecc22
+  ev.ev_samarcanda_b_followup.choice_1_result: 9b5251ed19d9
+  ev.ev_samarcanda_b_followup.choice_2: 696401332df4
+  ev.ev_samarcanda_b_followup.choice_2_result: d5507edcdd68
+  ev.ev_samarcanda_b_followup.choice_3: 9ccb177648f1
+  ev.ev_samarcanda_b_followup.choice_3_result: 485dacc5a7d6
+  ev.ev_samarcanda_c_followup.title: 121b8279e304
+  ev.ev_samarcanda_c_followup.body: 1dcf3a648805
+  ev.ev_samarcanda_c_followup.choice_1: bcc4dae1064d
+  ev.ev_samarcanda_c_followup.choice_1_result: 60877153c3b1
+  ev.ev_samarcanda_c_followup.choice_2: b824c393e65b
+  ev.ev_samarcanda_c_followup.choice_2_result: e31bc43fc973
+  ev.ev_samarcanda_c_followup.choice_3: fe43e69398e1
+  ev.ev_samarcanda_c_followup.choice_3_result: a7ee1f89a6bb
+  ev.ev_samarcanda_mentor_followup.title: 8b71af00d759
+  ev.ev_samarcanda_mentor_followup.body: f6f29dad8b25
+  ev.ev_samarcanda_mentor_followup.choice_1: 3c4445d63a1f
+  ev.ev_samarcanda_mentor_followup.choice_1_result: d8d6b259c144
+  ev.ev_samarcanda_mentor_followup.choice_2: 18fbedc95223
+  ev.ev_samarcanda_mentor_followup.choice_2_result: 5f03ceaad7c2
+  ev.ev_samarcanda_mentor_followup.choice_3: d3f7e52bd1b6
+  ev.ev_samarcanda_mentor_followup.choice_3_result: 245f57e4b4e7
+  ev.samarcanda.bluetile.title: 3193d4dcacf2
+  ev.samarcanda.bluetile.body: 12ba647e2cf2
+  ev.samarcanda.bluetile.choice.set: ecf790b621d9
+  ev.samarcanda.bluetile.result.set: e3814c27b2fc
+  ev.samarcanda.bluetile.choice.listen: 559ef2faf321
+  ev.samarcanda.bluetile.result.listen: 9281ec7a4c39
 ---
 
 ## city.samarcanda.name
@@ -122,464 +122,456 @@ stamps:
 
 ## ev.samarcanda.a.choice.dome
 
-到廊下看蓝瓦小圆顶
+到圆顶下看看日晷原来的位置
 
 ## ev.samarcanda.a.choice.gardens
 
-跟园丁沿水渠走一段
+陪园丁去渠口讨水
 
 ## ev.samarcanda.a.choice.madrasa
 
-花两天听哈米德讲课
+用两天跟哈米德学量日影
 
 ## ev.samarcanda.b.choice.learn
 
-花一天看优素福造纸
+留一天，看袖口怎样变成信纸
 
 ## ev.samarcanda.b.choice.manuscript
 
-花 10 银买那本彩饰手稿
+花 10 银买窗边的彩饰手稿
 
 ## ev.samarcanda.b.choice.paper
 
-花 100 银买下一整包纸货
+付 100 银，买架上晾好的整包纸
 
 ## ev.samarcanda.c.choice.pray
 
-留下参加晚祷
+留下听晚祷
 
 ## ev.samarcanda.c.choice.touch
 
-摸摸石头，听这一家讲旧事
+摸摸石头。“就是这块？”
 
 ## ev.samarcanda.c.choice.watch_pilgrims
 
-问拉希德母亲旧笔记里的日期
+“您头一回听这故事，是什么时候？”
 
 ## ev.samarcanda.entry.choice.customs
 
-花两天跟希琳核货登记
+托希琳办入城手续
 
 ## ev.samarcanda.entry.choice.lore
 
-留一天听街坊讲城里的事
+听听教堂欠了谁的石头
 
 ## ev.samarcanda.entry.choice.market
 
-花 135 银买整包玉石商货
+买下整包玉石
 
 ## ev.samarcanda.a.body
 
-撒马尔罕一条水渠旁，教师哈米德等侄女把书带来。孩子膝盖以下全湿，说路上帮园丁把落进渠里的树枝往外拉。哈米德先问书湿了没有，她解开包布给他看。蓝瓦廊下的学生愿意先念下一段，让她晾干鞋。
+蓝瓦小圆顶下，哈米德收了一个瓜，答应替园丁找回丢掉的半个时辰。
 
-你问他们学什么。哈米德说，大家在拿日影与旅人的说法对照，算一天能走多少路。侄女说园丁比书上更清楚水渠拐弯处，哈米德便邀他一起讲。园丁说：“先把树枝从岸上搬开，行吗？”女孩已经卷起袖子。
-
-廊后有一间覆着蓝瓦小圆顶的屋子，沿渠再走便到一处园地。哈米德的课要讲两天；树枝搬好，园丁也愿意带来客看看水往哪里流。
+“东园说到正午才把水让给我。可你看，那边的日晷还早呢。”园丁指着墙，“昨天他们刚把它挪过。”
 
 ## ev.samarcanda.a.title
 
-水渠旁的一堂课
+卖掉正午的人
 
 ## ev.samarcanda.b.body
 
-造纸院里，优素福正压一张新纸，女儿玛丽亚姆数晾干的纸页。书写匠带来一本有彩饰的书，说要先替妹妹誊完家信，再把书装订。玛丽亚姆说妹妹等回信，怕是比买书的人着急。优素福听了，抽出一张干净纸给她。
+优素福从浆池里捞出一截蓝袖口。玛丽亚姆一把夺过来。“这是我妹妹出嫁那年穿的衣裳。谁卖给你的？”
 
-你问纸为何这么平滑。优素福拿石头给你看纸干后怎样磨。玛丽亚姆拦住他碰另一张，边角还潮着：“那张留给写信。”书写匠问她准备说些什么。她说要告诉妹妹，新学徒总把凉鞋搁在晾纸院。孩子在旁听见，忙去挪鞋。
+“从布哈拉收来的旧布，满满一车。我哪知道哪一件是谁的？”
 
-优素福有一整包纸货，开价 100 银。书写匠另有一本装订好的彩饰手稿，卖 10 银。玛丽亚姆问你想不想先看看他们怎么造纸，待会儿她再落笔写信。
+她把湿布拧干。“爹，给我留一张。我要拿它给妹妹写封信。”
 
 ## ev.samarcanda.b.title
 
-造纸院里的家书
+一张纸的前世
 
 ## ev.samarcanda.c.body
 
-清真寺院里，照料庭院的拉希德正擦墙边一块深色石头上的雨水。女儿想留一滴给祖母看。“她下过那么多场雨都见过。”父亲说。孩子答：“她还是会问这块石头有没有接到水。”拉希德便留下一小块湿痕，等老人来。
+拉希德的母亲搬来一块潮湿的石头。“有人说，当年教堂拿了穆斯林邻居的石头垫柱脚。邻居不肯收钱，只肯收回石头。王公限他们三天归还。”
 
-你问人们为何总看它。拉希德说邻居讲过不少石头的旧事，有人记得某些多雨年份，也有人路过时在这里说家里的消息。母亲带着折好的布来了，孩子忙指给她看那滴水。老人摸摸石头，转而问儿子屋顶漏处补好没。“这件我能答。”拉希德指着新抹的灰泥。
+“第三天呢？”
 
-一家人准备参加晚祷。拉希德收着一本旧笔记，记雨天和修屋的日期；母亲却记得其中一年的雨下得不一样。他们在长凳上给你腾出地方。
+“天一亮，石头已经挪开了。柱子悬着，离地足有三掌高。”
+
+拉希德叹了口气。“娘，您上回可说是两掌。”
 
 ## ev.samarcanda.c.title
 
-雨后的石头
+柱子底下的三掌空隙
 
 ## ev.samarcanda.entry.body
 
-撒马尔罕城门边，书记希琳在理旅人的货单，弟弟抱着一卷纸，要送去父亲的铺子。孩子问能不能留一张给家里写信。希琳说父亲早替他留了，只要他别把货送错门。弟弟指着巷子尽头的蓝瓦屋顶，说自己认得路。
+“出多少金子都不卖？”
 
-你问货物在哪儿登记。希琳指向桌子：排队核完要两天。弟弟说市里有一家人熟悉不同的街坊，也爱讲上一辈的城里旧事。“你自己去问，”希琳说，“他讲路时总漏掉走错桥那段。”孩子忙说只错过一回。
+“那是人家的石头。凭什么非得卖给教堂？”
 
-旁边商人拆开一整包玉石商货，开价 135 银。希琳先记下卖家的名字，又转向你；弟弟终于抱好纸卷，等人替他在图上指出那座桥。
+城门前，两名赶车人吵得脸红。挡在路上的第三辆车倒真装了一车石头。车主掀开毡子，露出一包青白的玉。
+
+“我这包倒肯卖。您出多少？”
+
+书记希琳敲敲窗框。“买货的往右。办入城手续的，到我这儿。”
 
 ## ev.samarcanda.entry.title
 
-撒马尔罕门边的书记
+一块不肯卖的石头
 
 ## ev.ev_samarcanda_entry.choice_1_result
 
-你花两天把货物与账页逐项对齐。希琳登记时指给你看几条市巷；队尾一位学生说，他认得会讲旧街名的人。
+第二天，希琳递出盖好印的文书，背面还画了街巷。“走旧桥，省半里路。”
+
+窗下有人小声说：“可那桥早拆了呀。”
 
 ## ev.ev_samarcanda_entry.choice_2_result
 
-你花一天听街坊讲故事，也陪希琳弟弟找到那座桥。父亲给了孩子答应留的纸，你把一家人说的城中见闻记下。后来一位造纸人来问你听到了什么。
+到黄昏，连茶铺里洗杯子的人都讲了一个版本。有人说教堂还了石头，有人说那根柱子至今还悬在半空。
+
+造纸人优素福问你：“要是两件事都是真的呢？”
 
 ## ev.ev_samarcanda_entry.choice_3_result
 
-你付 135 银买下整包玉石商货。希琳把买卖双方记在货签旁，商人替你绑好上路的包绳。你也把市里的见闻写进笔记。
+你用一天挑完这包玉，付清了 135 银。车主替你扎紧包袱。“日后教堂里有人来借去垫柱子，记得叫他立个字据。”
 
 ## ev.ev_samarcanda_a.choice_1_result
 
-你跟哈米德和学生们过了两天。侄女把园丁讲的渠路带进课里，大家拿实地的说法对照旅人的笔记。你学到新的核路办法，哈米德约你下次再来。
+头一天，你在石板上描下影子的去路。第二天，日影又从同一处经过。东园的日晷却慢了一截。园丁把瓜切开，分了你一半。
 
 ## ev.ev_samarcanda_a.choice_2_result
 
-你在小圆顶下看阳光慢慢移过蓝瓦。哈米德侄女讲起一场冬季风雨后，谁来修过这片屋顶。你记住了这间屋子和修瓦的人。
+蓝釉下面露出一圈白灰。你把旧刻痕画了下来，旁边添了园丁说的分水时辰。
 
 ## ev.ev_samarcanda_a.choice_3_result
 
-你跟园丁搬开树枝，沿渠走到他的园地。他把轮流取水的邻居介绍给你。你按名字向大家打招呼，他们也亲热地应了。
+你赶到时，两边的豆苗都打了蔫。你帮忙掀开闸板，两家园丁总算肯坐下来分瓜了。
 
 ## ev.ev_samarcanda_b.choice_1_result
 
-你付 100 银买下整包纸货。优素福和玛丽亚姆查过纸边是否干透，替你绑好。玛丽亚姆仍留了一张单独的纸给妹妹写信。
+你付清 100 银。玛丽亚姆替你包纸，特意挑了一张带蓝丝的贴在外头。
 
 ## ev.ev_samarcanda_b.choice_2_result
 
-你花一天看优素福压纸、晾纸、磨纸。学徒终于记得把鞋放到院外。优素福约你再来，看玛丽亚姆怎样写完给妹妹的信。
+捣了一整天，满池纸浆只剩几点蓝。优素福递来一面帘子。“捞轻些，她要寄很远。”
 
 ## ev.ev_samarcanda_b.choice_3_result
 
-你付 10 银买下装订好的手稿。书写匠指给你看其中一页边饰是妹妹画的，再替你包好防尘。你谢过这一家，把书稳妥收进包里。
+优素福收下 10 银，替你合上书页。书边一只金鸟的尾羽一直伸到了封底。
 
 ## ev.ev_samarcanda_c.choice_1_result
 
-你摸了摸雨后微凉的石头，听拉希德母亲讲她记得的那年雨季。女儿又追问一句，你也留下来听。
+“这块？我昨天从井边捡的。”她把你的手往上一托。“我要你量的是底下那段空。”
 
 ## ev.ev_samarcanda_c.choice_2_result
 
-你和这一家人一起参加晚祷。拉希德女儿把自己的布叠在祖母身边。离开院子时，他们祝你一路平安。
+祷声从门里传来。老人松开手，让石头沉沉地落进土里。你竟等了一瞬，才相信它会落下去。
 
 ## ev.ev_samarcanda_c.choice_3_result
 
-拉希德母亲念出笔记上一行日期，又说了其中哪些是她亲眼见过的。孙女想接着看下一页，拉希德便约你下次来再听。
+“那年下了大雨。去把你爹那本旧册子找来。”拉希德一听，笑了。
 
 ## ev.ev_samarcanda_consequence_a.title
 
-希琳账页上的住址
+旧桥还在吗
 
 ## ev.ev_samarcanda_consequence_a.body
 
-城门边等候的学生追到巷里，告诉你他叫纳迪尔。他替人送一张便条给老教师；水渠改道后，有些街名换了，纸上的住址又写得淡。“希琳说你刚抄过市里的路，”他问，“能帮我看看这座桥是哪一座吗？”
+窗下钻出个学生，叫纳迪尔。他要去旧桥头找先生借书。
 
-你问他为何不直接去找教师。纳迪尔说已经跑错过一家，主人请他喝了茶，却根本不认得那位先生。他妹妹在家等着，盼他把教师答应借的书带回去。纳迪尔给你看名字，承认有一个字母是自己抄错的。
-
-邻居出门抖席子。纳迪尔问她还记不记得旧桥名，她说记得，但得先看看便条，才敢叫你们往城那头走。纳迪尔举起纸，等她辨认。
+“昨天我妹妹照娘的说法走，找着了。今天我照图走，鞋都湿透了。”他抬起一只脚给你看。
 
 ## ev.ev_samarcanda_consequence_a.choice_1
 
-陪纳迪尔核旧桥名
+“带我去看看你踩空的地方。”
 
 ## ev.ev_samarcanda_consequence_a.choice_1_result
 
-你陪纳迪尔请邻居读淡掉的住址。她指出该走的桥，纳迪尔请你同行，好当面核清教师的名字。
+他一瘸一拐地领你走到渠边。两岸各有半截石阶。
 
 ## ev.ev_samarcanda_consequence_a.choice_2
 
-让纳迪尔自己去送便条
+“这回听你娘的吧。”
 
 ## ev.ev_samarcanda_consequence_a.choice_2_result
 
-你谢过邻居，把便条还给纳迪尔。他连念两遍改正后的桥名，沿她指的巷路赶回去。
+纳迪尔把图折好，脱下另一只鞋，光脚跑回了家。
 
 ## ev.ev_samarcanda_consequence_a_resolution.title
 
-老教师的门
+桥往哪儿搬了
 
 ## ev.ev_samarcanda_consequence_a_resolution.body
 
-纳迪尔还没敲完门，老教师就打开了。他妹妹先一步到了，正坐在桌边翻那本答应借的书。女孩说自己按母亲常用的旧桥名找到的。纳迪尔给她看褪色的便条，问为何没告诉他桥有两个名字。“你早饭都没吃就跑了。”妹妹说。
+“过桥喽！”
 
-你问绕渠的路还能否走。教师摊开一张小街图，写上最近修路的日期。纳迪尔妹妹又补了一条今早走过的小径，教师让她自己标进去，再请纳迪尔把新路线念一遍，免得下回又找错门。
+一个孩子推着轮子从你背后跑过。你回过头，巷口两根旧桥柱之间，纳迪尔的妹妹正靠着先生家门读书。
 
-这一家人愿你现在就带走改好的图。若再留一天，教师也能陪你把旧街名和新叫法一同抄进本子。
+“桥拆了，”她说，“地名又没拆。”
 
 ## ev.ev_samarcanda_consequence_a_resolution.choice_1
 
-今天带走核好的街图
+把图上的桥改成一扇门，带走
 
 ## ev.ev_samarcanda_consequence_a_resolution.choice_1_result
 
-你收下改好的街图。纳迪尔和妹妹最后核了一遍桥名，教师谢你帮着把便条送到对的门口。
+妹妹替你添了一行小字。“借书从后门。”
 
 ## ev.ev_samarcanda_consequence_a_resolution.choice_2
 
-留一天誊写旧街名和新叫法
+留一天，问清还有多少这样的街名
 
 ## ev.ev_samarcanda_consequence_a_resolution.choice_2_result
 
-你花一天抄教师记的街名。早饭后，纳迪尔妹妹还陪你走了一遍，指出那条小径。你的本子里留下新旧两种走法。
+傍晚，你的图上多了一口填平的井和三座早已搬走的浴堂。凭这些，总算能问到路了。
 
 ## ev.ev_samarcanda_consequence_b.title
 
-造纸人的两张单子
+两封一模一样的信
 
 ## ev.ev_samarcanda_consequence_b.body
 
-你在市里听完街坊故事，造纸人优素福带着两张单子来找你。一张记送他妹妹家书往西走的商队，一张记给造纸院运旧麻布的队伍。两张都有同一位车夫，日期却对不上。“玛丽亚姆说我抄错一张，”他告诉你，“大概是她看得准。”
+优素福掏出两封家书，笔迹分毫不差。“女儿托两支商队各带一封，怕半路丢了。可两封都退回来了。”
 
-你问日期为何急。优素福说妹妹答应带来母亲的消息，玛丽亚姆天天问什么时候能收到回信。他不想让女儿白等错一队。旁边老搬运工记得车夫，却记不清哪天出发。优素福问他第一次带的是纸还是布，对方倒答得出来。
-
-优素福坐下比对两张单子。等他们核清先后，他愿给你一份抄本；你也可以让这一家人自己慢慢对。
+一封写着收信人早已搬走。另一封写着，压根没这条街。
 
 ## ev.ev_samarcanda_consequence_b.choice_1
 
-帮优素福理清两趟车的先后
+对着光看两封信的封口
 
 ## ev.ev_samarcanda_consequence_b.choice_1_result
 
-你问搬运工当时载了什么，又与两张单子相对。优素福把改过的顺序写给玛丽亚姆看，说等她核好就带一份有日期的抄本来。
+两枚印上都缺了同一只鸟的尾巴。优素福认得这枚印。
 
 ## ev.ev_samarcanda_consequence_b.choice_2
 
-把两张单子留给优素福一家
+“还是让写信的人自己拆吧。”
 
 ## ev.ev_samarcanda_consequence_b.choice_2_result
 
-你把两张单子留给优素福。他谢过老搬运工，带纸回去请玛丽亚姆查造纸院自己的记录，打算晚饭前对完。
+他收回信。“她准会逼我明天亲自走一趟。”
 
 ## ev.ev_samarcanda_consequence_b_resolution.title
 
-等回信的日子
+懒人的脚程
 
 ## ev.ev_samarcanda_consequence_b_resolution.body
 
-玛丽亚姆找到了父亲的错处：他把运布商队回来的日子，写到了送信商队出发那一栏。优素福念出改好的日期，问她这下能不能别天天早晨追问回信。“该问的早晨我还是要问。”她说。老搬运工回来取纸，笑得差点把货包掉了。
+两支商队竟把信托给了同一个车夫。玛丽亚姆一眼就认出他那枚缺尾巴的鸟印。
 
-你问送信商队从西门哪处院子走。搬运工讲给你听，优素福把院名补上。玛丽亚姆又叫他写车夫的名字，那人答应过照看姑母的回信。她亲手把整行誊了一遍，字比父亲写得还稳。
-
-一家人愿把改好的日期告诉下一位往西走的学生。你现在能替他们转告，也可花一天为自己的行路笔记细抄一份。
+车夫往凳子上一坐。“我走了两趟。头一趟还在的那条街，第二趟改叫石榴巷了。你们问问西来的学生！”
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1
 
-今天把日期告诉下一位西行学生
+托西行的学生捎个口信
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1_result
 
-你把两个日期和车夫的名字告诉西行学生。玛丽亚姆让他复述一遍，他照做了，还答应若遇见姑母的商队就捎消息回来。
+学生把“石榴巷”念了两遍。车夫追上去，又教了他旧叫法。
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_2
 
-留一天誊写核过的两趟车账
+留一天，拿两趟车的日期对证
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_2_result
 
-你花一天抄下日期、货物和人名。优素福拿玛丽亚姆誊好的那页陪你核对。到傍晚，你有了一份实用的行路记录，她也知道该何时等姑母回信。
+更名那天恰好夹在两趟车之间。玛丽亚姆把第三封信交给车夫，封上画了一只长尾巴的鸟。
 
 ## ev.samarcanda.mentor_closure.title
 
-老学生的地图
+走不通的近路
 
 ## ev.samarcanda.mentor_closure.body
 
-纳迪尔的师兄巴希尔正在给一位年轻泥瓦匠画街图。泥瓦匠一家搬到了渠对岸。巴希尔标出几座桥，请他用手指从旧家走到新家。年轻人漏了一处岔路，巴希尔擦掉那段，画得更宽些：“图是给走路的人看的。”
+制图人巴希尔把同一条街画了两遍。第一张图上，桥离门只有十步。第二张上，要绕过半座园子。
 
-你问他怎样学会画得清楚。巴希尔说，早年常给教师送书，每走一条街都问住户怎么叫它。卖纸的姐姐路过，提醒一座桥最近修过。巴希尔问明日期，写在线旁。泥瓦匠这回顺着图找到了新住处。
-
-巴希尔愿当面讲讲画图的办法，也能花一天带你实走一回。姐姐留下一张干净纸，给下个要问路的人用。
+“你打算走路去，还是赶着一头驮满货的骆驼？”
 
 ## ev.samarcanda.mentor_closure.choice_1
 
-问巴希尔如何核一条路
+“多宽的桥，才值得画上去？”
 
 ## ev.samarcanda.mentor_closure.choice_1_result
 
-巴希尔让你画泥瓦匠那条路，再请姐姐说今早过的是哪座桥。你改了一笔，也懂得他怎样拿人的脚程来核图。
+“那得看谁付钱买图。”他用笔杆比了比你肩上的行囊。
 
 ## ev.samarcanda.mentor_closure.choice_2
 
-花一天跟巴希尔实走一回
+花一天跟巴希尔走两条路
 
 ## ev.samarcanda.mentor_closure.choice_2_result
 
-你花一天跟巴希尔走街过桥。他姐姐在修过的桥边遇上你们，叫你凭记忆画下刚走的路。巴希尔约你再来，和他的图对一对。
+你过了桥，驼背上的两只空筐却卡在栏杆间。到傍晚，你们才从园子那头把骆驼牵回来。
 
 ## ev.samarcanda.mentor_closure.choice_3
 
-谢过巴希尔，继续逛城
+“我先自己走走。”
 
 ## ev.samarcanda.mentor_closure.choice_3_result
 
-你谢过巴希尔和姐姐。泥瓦匠折好新图，往家走去。你也继续走，记着他们怎样让他亲自读一遍图。
+他朝你摆摆手。“要是看见一头骆驼在倒着走，替我让个道。”
 
 ## ev.ev_samarcanda_a_followup.title
 
-哈米德水渠上的星
+没有太阳的钟
 
 ## ev.ev_samarcanda_a_followup.body
 
-哈米德把星盘带到蓝瓦廊下。侄女转着它接住一束阳光，又问夜里该怎样用同一圈刻度。昨天听课的旅人指着星表上一颗熟悉的星，哈米德问他路上在哪儿看见它升起。旅人一时想不起，园丁提起他们宿营的渠湾，他才记起方位。
+“到了夜里，东园再把日晷搬走呢？”
 
-你问园丁为何又来听。园丁说学生答应帮忙清渠叶，他也想听他们算的时辰和自己平日记的是否一样。哈米德让他在星表旁画出渠路。侄女把两种说法都写下，两个大人差出一个多时辰时，她笑出了声。
-
-哈米德可花一天陪你看星表。那位旅人午饭后要往东去，认得去喀什噶尔的路。侄女则等着听你说自己走过哪一段。
+哈米德把星盘往你手心一放。“那就劳驾他们把天上的星星也挪一挪。”
 
 ## ev.ev_samarcanda_a_followup.choice_1
 
-花一天跟哈米德看星表
+再花一天学读星表
 
 ## ev.ev_samarcanda_a_followup.choice_1_result
 
-你花一天跟哈米德和侄女对星表，白天看日影，入夜再看星位。园丁傍晚又来核渠水的时辰。你把他们教的办法记下。
+入夜，你终于自己找出了要看的那颗星。哈米德在一旁悄悄收起了灯。
 
 ## ev.ev_samarcanda_a_followup.choice_2
 
-问东行旅人去喀什噶尔的路
+请东来的客人指出喀什噶尔
 
 ## ev.ev_samarcanda_a_followup.choice_2_result
 
-旅人逐处说出去喀什噶尔的落脚地。哈米德侄女拿家里的旧路记核了几个名字，你把目的地标在地图上。
+他在你的图上点出喀什噶尔，又把图转了半圈。“我来的时候，是往这边走。”
 
 ## ev.ev_samarcanda_a_followup.choice_3
 
-把自己走过的路讲给学生听
+给学生讲一次夜里赶路的事
 
 ## ev.ev_samarcanda_a_followup.choice_3_result
 
-你把自己走过的路讲给学生听。侄女追问沿途的水，你报出一个园丁也认得的地名。众人约你下次还到瓦廊下讲。
+孩子们想听你怎么认星。听到你怎样迷路，反倒笑得最开心。
 
 ## ev.ev_samarcanda_b_followup.title
 
-玛丽亚姆的信与磨纸石
+留一道蓝
 
 ## ev.ev_samarcanda_b_followup.body
 
-玛丽亚姆快写完给妹妹的信，优素福在一旁磨另一批纸。她请父亲留一张未磨的给小徒弟摸摸。孩子两张都摸过，说光滑那张墨一定跑得更快。玛丽亚姆蘸墨试给他看：磨好的纸，笔画反倒收得住边。
+玛丽亚姆刚写下妹妹的名字，墨就沿着一根蓝丝爬出去，拖了条长尾巴。
 
-你问造纸用的干净麻布从哪儿来。优素福说有商人经布哈拉来，也有人从附近人家收旧布。玛丽亚姆补充，妹妹总替他们留穿旧的衣服，每回信来都捎一小包。学徒问能不能替她写地址。“先把鞋从晾纸院挪走。”她说。孩子马上跑去搬。
-
-优素福另有一整包纸货，与先前那包分开，开价 100 银。你若留一天，他也肯让你拿磨石试手。玛丽亚姆先把信搁到一边，等墨全干。
+优素福伸手去拿磨石。她按住纸角。“磨得太光，她还能看出这是哪件衣裳吗？”
 
 ## ev.ev_samarcanda_b_followup.choice_1
 
-花 100 银买另一整包纸货
+花 100 银买下这批纸，给她留这一张
 
 ## ev.ev_samarcanda_b_followup.choice_1_result
 
-你付 100 银买下第二包纸货。优素福给你看它单独记的数目，玛丽亚姆查过纸边才打包。学徒把写地址的纸稳妥放到工作台外。
+你付了 100 银，带走一整包蓝丝纸。她朝你晃晃手里的信。“最贵的这一张归我。”
 
 ## ev.ev_samarcanda_b_followup.choice_2
 
-留一天学磨纸
+留一天学磨纸，试试绕过蓝丝
 
 ## ev.ev_samarcanda_b_followup.choice_2_result
 
-你在磨纸石旁过了一天。优素福带着你磨到纸面能稳稳收墨，玛丽亚姆用其中一张誊清家信。你把做法记进笔记。
+到晚上，蓝丝在纸上绕了一圈，恰好衬着一行细字。“你还穿蓝衣裳吗？”
 
 ## ev.ev_samarcanda_b_followup.choice_3
 
-问优素福布哈拉来麻布的路
+问运旧布的车从布哈拉哪边来
 
 ## ev.ev_samarcanda_b_followup.choice_3_result
 
-优素福说出西行商人的名字与布哈拉这座城。玛丽亚姆又指给你看妹妹上回包裹的记号，你便知道它走的是哪队。你把布哈拉标到地图上。
+优素福点出布哈拉的位置。“下回见着那车，替我问问还有没有配套的裙子。”
 
 ## ev.ev_samarcanda_c_followup.title
 
-庭院里的雨天笔记
+谁的手掌
 
 ## ev.ev_samarcanda_c_followup.body
 
-拉希德把院子的旧笔记拿到长凳上。母亲叫他找第一次漏雨是哪年。拉希德报了一个日子，老人却记得补梁是在女儿婚礼后，那又晚了一年。拉希德让自己女儿去找修屋的旧收据。孩子从一本祈祷书里翻出来，得意地念出泥瓦匠的名字。
+旧册上画了一只大手，旁边三只小手紧挨在一起。拉希德伸手一比，大的正合他手。
 
-你问笔记里有没有这块石头。拉希德翻出几条雨水积在石上的记录，写的人各不相同。母亲叫他把每个人的名字留在日期旁。从撒普尔干来的一家人进门，说亲戚曾讲过这个院子，他们想亲眼看看。拉希德给他们腾了凳子，女儿讲起今早见到的水滴。
+“小时候我爹给我讲这故事，我总嫌他比画得不够高。”
 
-石头已经干了。你若留一天，拉希德能把整本旧记念给你；新来的客人也能讲去撒马尔罕走过的路。母亲仍拿着收据，等儿子把日期改对。
+院里来了个撒普尔干的客人，听见这句话，也摊开了手。
 
 ## ev.ev_samarcanda_c_followup.choice_1
 
-摸摸石头，听拉希德母亲讲那年雨
+把手垫在石头下，请老人接着讲
 
 ## ev.ev_samarcanda_c_followup.choice_1_result
 
-你摸过已经干了的石头，听拉希德母亲把婚礼与修屋的先后讲清。孙女记下改正后的日期。你带着一家人的讲法离开。
+她在你掌上又垫了两只手。雨点落下来，三个人谁也舍不得先抽手。
 
 ## ev.ev_samarcanda_c_followup.choice_2
 
-留一天陪拉希德读雨天笔记
+花一天读完那年的雨记
 
 ## ev.ev_samarcanda_c_followup.choice_2_result
 
-你花一天读笔记。拉希德和母亲用收据对日期，女儿抄下曾来院里的人名。你把这一家人的记录补进自己的城中见闻。
+一整年只记了六场雨。最后一页用孩子的笔迹写着：“今天爹答应让我量柱子。”
 
 ## ev.ev_samarcanda_c_followup.choice_3
 
-问客人从撒普尔干怎么来
+让座给客人，请他指认撒普尔干
 
 ## ev.ev_samarcanda_c_followup.choice_3_result
 
-客人逐处说了从撒普尔干来的落脚地。拉希德女儿在你的地图上标城名，祖母给来客倒茶。他们也谢你关心这一路。
+客人在图上圈出撒普尔干，又拿自己的大手盖住半张图。满院子的人都笑了。
 
 ## ev.ev_samarcanda_mentor_followup.title
 
-巴希尔的第二张图
+骆驼的地图
 
 ## ev.ev_samarcanda_mentor_followup.body
 
-巴希尔姐姐带来一张干净纸，想请他画给运蓝色矿料的商队看。旧图上一座桥还标着封路，巴希尔问上周车夫实际走哪边。姐姐说了，反问他既然不能过，为何还画那座桥。“让后来的人知道路为什么绕。”巴希尔答。
+巴希尔的姐姐来买图。她的驮队要去巴达哈伤运青金石。巴希尔在小桥旁画了个驼头，又一笔划掉。
 
-你问蓝色矿料从哪里来。姐姐说商人从巴达哈伤带青金石来，画师会用；烧瓦的作坊则自己配蓝釉。抱着瓦片路过的陶工也说，各家烧出的蓝色都有些不同。巴希尔画绕路时，两人把几片瓦拿到日光下对颜色。
-
-巴希尔可以现在给你一份改过的街图，也能把巴达哈伤标在地图上；若留一天，他还能陪你实走。姐姐扶着纸，他把桥修好的日期写在旁边。
+“总算肯听我的了？”她问。
 
 ## ev.ev_samarcanda_mentor_followup.choice_1
 
-收下巴希尔改过的街图
+收下巴希尔送的街图
 
 ## ev.ev_samarcanda_mentor_followup.choice_1_result
 
-巴希尔把桥和绕路画进你的本子。姐姐核过修桥日期，你带走这份改好的记录。
+他在图角签上两个人的名字，想了想，又添上一枚蹄印。
 
 ## ev.ev_samarcanda_mentor_followup.choice_2
 
-问姐姐去巴达哈伤买青金石的路
+请她标出巴达哈伤
 
 ## ev.ev_samarcanda_mentor_followup.choice_2_result
 
-姐姐说出从巴达哈伤运青金石的商队，把城标在你的图上。陶工又让你看两片蓝釉的区别，才抱着瓦回作坊。
+她在群山间点出巴达哈伤。笔尖落下，留了一点矿石般的蓝。
 
 ## ev.ev_samarcanda_mentor_followup.choice_3
 
-花一天实走改过的路线
+再用一天试走驮队的路线
 
 ## ev.ev_samarcanda_mentor_followup.choice_3_result
 
-你花一天和巴希尔姐弟走过修好的桥，又记下旧绕路。回到纸铺，姐姐给你一张干净纸，正好誊成新图。
+黄昏，你们牵着骆驼穿过园门。两只筐都在，里头各多了一个瓜。
 
 ## ev.samarcanda.bluetile.title
 
-找不到的那片蓝瓦
+一块黄瓦
 
 ## ev.samarcanda.bluetile.body
 
-烧瓦院里，萨菲娅正把几片蓝瓦安到父亲做的院中长凳上，堆里却少了一片。表兄猜是买主顺手拿错了。萨菲娅问今天谁来买，他只记得卖纸人，对方根本没进院。父亲让他们先看阴处的晾架，免得冤枉人。
+满屋顶铺的都是蓝瓦，萨菲娅偏留了一块黄的。祖母坐在对街长凳上，朝她喊：“再往左两块！”
 
-你问这长凳为何非按这花样做。萨菲娅说祖母挑的：一条细蓝线，记着几个孩子小时候等烤饼时各坐哪里。祖母端着午饭出来，见他们找瓦便笑了。原来她怕雨打湿未烧透的背面，替他们把那片移到架下。表兄拿回来，承认自己该先找过再说。
-
-瓦找到了，长凳还得花一天细细铺好。祖母请你先坐下，听她讲那条蓝线，待会儿再和湿灰打交道。
+“您上来铺吧！”萨菲娅冲她喊，手却老老实实往左挪。
 
 ## ev.samarcanda.bluetile.choice.set
 
-花一天帮萨菲娅铺好蓝瓦
+上屋顶帮她铺一天瓦
 
 ## ev.samarcanda.bluetile.result.set
 
-你花一天陪萨菲娅和表兄铺好那条蓝线。父亲查了最后一处接缝，祖母第一个坐上新凳。邻居来看的时候，一家人也向你道谢。
+太阳落下时，黄瓦正把最后一缕光送到长凳上。祖母挪开身子，给你留了个亮堂堂的座。
 
 ## ev.samarcanda.bluetile.choice.listen
 
-陪祖母吃午饭，听她讲那张长凳
+坐下陪祖母吃午饭
 
 ## ev.samarcanda.bluetile.result.listen
 
-你陪祖母吃饭，听她逐个说孩子们过去坐哪里。萨菲娅在一旁听着，把两片瓦的次序换了。你把这一家人的旧事写进笔记。
+“老头子眼睛坏了，认得这点黄，就知道快到家了。”她朝街尽头一指。一个老人举着两张热饼，正朝你们招手。

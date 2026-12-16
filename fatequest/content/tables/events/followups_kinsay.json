@@ -32,12 +32,12 @@
             {
               "op": "reveal_map",
               "value": "suju",
-              "reason": "keeper-drew-the-water-road-south"
+              "reason": "keeper-drew-the-road-to-suju"
             },
             {
               "op": "codex",
               "value": "cx-kinsay",
-              "reason": "learned-the-water-road-to-suju"
+              "reason": "learned-the-road-to-suju"
             }
           ]
         },
@@ -54,12 +54,13 @@
         }
       ],
       "lore": {
-        "placeId": "kinsay",
         "origin": "hybrid",
+        "placeId": "great-city-of-kinsay",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c076"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -125,12 +126,13 @@
         }
       ],
       "lore": {
-        "placeId": "kinsay",
         "origin": "hybrid",
+        "placeId": "further-particulars-concerning-the-great-city-of-kinsay",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v2-b2-c076"
-        }
+          "chapterId": "v2-b2-c077"
+        },
+        "reviewed": true
       }
     },
     {
@@ -188,12 +190,13 @@
         }
       ],
       "lore": {
-        "placeId": "kinsay",
         "origin": "hybrid",
+        "placeId": "further-particulars-concerning-the-great-city-of-kinsay",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v2-b2-c076"
-        }
+          "chapterId": "v2-b2-c077"
+        },
+        "reviewed": true
       }
     },
     {
@@ -231,7 +234,7 @@
             {
               "op": "reveal_map",
               "value": "suju",
-              "reason": "cups-blessed-the-water-road-south"
+              "reason": "cups-blessed-the-road-to-suju"
             },
             {
               "op": "codex",

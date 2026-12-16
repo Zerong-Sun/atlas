@@ -15,6 +15,7 @@ var market: Market
 var state: WorldState
 var jdn: int = 0
 
+var _departures: Array = []
 var _city: Dictionary = {}
 var _stock_box: VBoxContainer
 var _hold_box: VBoxContainer
@@ -108,7 +109,8 @@ func _fit_description() -> void:
 		return
 	# A long cultural introduction must remain readable without consuming all
 	# of the shopping area on a short window or at the largest text size.
-	var limit := clampf(get_viewport_rect().size.y * 0.12, 48, 100)
+	var height := get_viewport_rect().size.y
+	var limit := 48.0 if height <= 500 else clampf(height * 0.12, 48, 100)
 	_description_scroll.custom_minimum_size.y = minf(_description.get_minimum_size().y, limit)
 
 
@@ -204,7 +206,7 @@ func refresh() -> void:
 	if focused != null and is_ancestor_of(focused):
 		focus_good = String(focused.get_meta("good_id", ""))
 		focus_action = String(focused.get_meta("trade_action", ""))
-	_purse.text = I18n.t("ui.market.purse") % int(state.coins / Market.FEN)
+	_purse.text = I18n.t("ui.market.purse") % Panels.money(state.coins)
 	_hold_label.text = I18n.t("ui.market.cargo") % [market.cargo_used(state), state.cargo_slots]
 
 	for c in _stock_box.get_children():
@@ -214,7 +216,11 @@ func refresh() -> void:
 		_hold_box.remove_child(c)
 		c.queue_free()
 
-	for good in market.stock(_city):
+	_departures = market.departures(_city, state, jdn)
+	var stock := market.stock(_city)
+	stock.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
+		return market.buy_price(a, _city, jdn, state.seed) < market.buy_price(b, _city, jdn, state.seed))
+	for good in stock:
 		_stock_box.add_child(_stock_row(good))
 	if _stock_box.get_child_count() == 0:
 		_stock_box.add_child(Panels.label(I18n.t("ui.market.empty"), UiScale.ui(), Palette.ink_soft()))
@@ -231,6 +237,8 @@ func refresh() -> void:
 ## Demand shown as words, not numbers: the player needs to recognise a market,
 ## not compute one.
 func _demand_note(good: Dictionary) -> String:
+	if market.local_order(_city) == good.id:
+		return I18n.t("ui.market.order")
 	match market.demand_tier(good, _city):
 		0:
 			# A regional price band does not establish that this city makes it.
@@ -297,7 +305,15 @@ func _stock_row(good: Dictionary) -> Control:
 	var check := market.can_buy(good, _city, state, jdn)
 	var sub := Label.new()
 	sub.text = I18n.t("ui.market.buy_sub") % [
-		int(int(check["price"]) / Market.FEN), _demand_note(good), int(good.get("bulk", 1))]
+		Panels.money(check.price), _demand_note(good), int(good.get("bulk", 1))]
+	if check.ok:
+		sub.text += I18n.t("ui.market.left") % Panels.money(state.coins - int(check.price))
+		var buyer := market.best_buyer(good, _city, state, jdn, _departures)
+		if not buyer.is_empty():
+			sub.text += "\n" + I18n.t("ui.market.buyer") % [I18n.t(buyer.city),
+				Panels.money(buyer.net), Panels.money(buyer.fare), Panels.money(buyer.margin)]
+		elif not _departures.is_empty() and _departures.all(func(leg): return leg.fare + check.price > state.coins):
+			sub.text += "\n" + I18n.t("ui.market.reserve")
 	sub.add_theme_font_size_override("font_size", UiScale.ui() - 3)
 	sub.add_theme_color_override("font_color", Palette.ink_soft())
 	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -313,7 +329,10 @@ func _stock_row(good: Dictionary) -> Control:
 		buy.disabled = true
 		var why: Array[String] = []
 		for r in check["reasons"]:
-			why.append(I18n.fmt(String(r)))
+			if String(r).begins_with("trade.cannot_afford:"):
+				why.append(I18n.t("ui.market.short") % Panels.money(int(check.price) - state.coins))
+			else:
+				why.append(I18n.fmt(String(r)))
 		buy.tooltip_text = I18n.list(PackedStringArray(why))
 		var reason := Panels.label(buy.tooltip_text, UiScale.ui() - 2, Palette.loss())
 		reason.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -359,23 +378,20 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 
 	var basis: Dictionary = state.purchases.get(String(good.get("id", "")), {})
 	var granted_here := int(basis.get("granted", {}).get(String(_city.get("id", "")), 0))
-	var price := market.sell_price(good, _city, jdn, state.seed)
+	var quote := market.proceeds(good, _city, jdn, state.seed, String(basis.get("band", "")))
 	var sub := Label.new()
 	if granted_here > 0:
 		# The travel brake (GDD §9.2). The quote stays visible, but the row
 		# tells the truth: this counter will not pay it.
-		sub.text = I18n.t("ui.market.sell_local_quote") % int(price / Market.FEN)
+		sub.text = I18n.t("ui.market.sell_local_quote") % Panels.money(quote.gross)
 		name_lbl.text += " — " + I18n.t("ui.market.local_grant_count") % granted_here
 	else:
-		sub.text = I18n.t("ui.market.sell_sub") % [int(price / Market.FEN), _demand_note(good)]
-		# The changer's cut, shown before the player commits: a sale across
-		# currency zones bleeds EXCHANGE_LOSS at the money-changer.
-		var bband := String(basis.get("band", ""))
-		var cband := String(_city.get("band", ""))
-		if not bband.is_empty() and bband != cband:
-			var cut := market.exchange_penalty(bband, cband, price)
-			if cut > 0:
-				sub.text += "\n" + I18n.t("ui.market.exchange_cut") % int(cut / Market.FEN)
+		sub.text = I18n.t("ui.market.sell_sub") % [Panels.money(quote.net), _demand_note(good)]
+		if int(quote.cut) > 0:
+			sub.text += "\n" + I18n.t("ui.market.exchange_cut") % Panels.money(quote.cut)
+		if basis.has("unit") and basis.get("granted", {}).is_empty():
+			sub.text += "\n" + I18n.t("ui.market.margin") % [
+				Panels.money(basis.unit), Panels.money(int(quote.net) - int(basis.unit))]
 	sub.add_theme_font_size_override("font_size", UiScale.ui() - 3)
 	sub.add_theme_color_override("font_color", Palette.ink_soft())
 	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART

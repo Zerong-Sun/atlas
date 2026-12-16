@@ -2,31 +2,32 @@
 unit: trapezus
 lang: zh
 source: en
-source_rev: f12398ff399c
+source_rev: 24b467ede099
 status: draft
 translator: 人工校译
 notes: >
   人物与家事为 authored；山海地貌可跨起始年代，不预设固定朝代、港务或船期。
+
 stamps:
   city.trapezus.name: 922e06069694
-  ev.trapezus.entry.choice.pass: 77b8651b1692
-  ev.trapezus.entry.choice.look: cb29577b2b09
-  ev.trapezus.entry.body: fc9ee210240f
-  ev.trapezus.entry.title: 536d0911f460
-  ev.ev_trapezus_entry.choice_1_result: e68f75a600a6
-  ev.ev_trapezus_entry.choice_2_result: 2534fc49f52c
-  ev.gap.trapezus.scene.title: ca4668c81c77
-  ev.gap.trapezus.scene.body: 83962cfecdc9
-  ev.gap.trapezus.scene.choice.talk: 70a0d8bcfe56
-  ev.gap.trapezus.scene.choice.route: 8fd67deb6157
-  ev.gap.trapezus.scene.result.talk: c06dc958667f
-  ev.gap.trapezus.scene.result.route: 5609e5964cc0
-  ev.trapezus.tworoads.title: 27cc8f0b57eb
-  ev.trapezus.tworoads.body: 27777a00d25c
-  ev.trapezus.tworoads.choice.ana: fda62a5df543
-  ev.trapezus.tworoads.choice.davit: d51a2dabe741
-  ev.trapezus.tworoads.result.ana: fb4b72dc20aa
-  ev.trapezus.tworoads.result.davit: da6f4fa131eb
+  ev.trapezus.entry.choice.pass: f09e8bc60a25
+  ev.trapezus.entry.choice.look: 30d4fe3b84c7
+  ev.trapezus.entry.body: 83038dee95f3
+  ev.trapezus.entry.title: f24a5cd8bb71
+  ev.ev_trapezus_entry.choice_1_result: f6519440013d
+  ev.ev_trapezus_entry.choice_2_result: da5a81613611
+  ev.gap.trapezus.scene.title: 4f2f273a92b9
+  ev.gap.trapezus.scene.body: 8e526240805d
+  ev.gap.trapezus.scene.choice.talk: 641d1ef657bd
+  ev.gap.trapezus.scene.choice.route: 54740d4bc69f
+  ev.gap.trapezus.scene.result.talk: d21e24a41614
+  ev.gap.trapezus.scene.result.route: 1426d486b8b2
+  ev.trapezus.tworoads.title: f55ef5b5a1de
+  ev.trapezus.tworoads.body: 3a2a25869b26
+  ev.trapezus.tworoads.choice.ana: 52d5c6e65c1a
+  ev.trapezus.tworoads.choice.davit: d65f6ec27175
+  ev.trapezus.tworoads.result.ana: 6b9b0760f8e6
+  ev.trapezus.tworoads.result.davit: 17689ca4c105
 ---
 
 ## city.trapezus.name
@@ -35,90 +36,72 @@ stamps:
 
 ## ev.trapezus.entry.choice.pass
 
-谢过塔玛尔，继续穿过城镇
+跟骡帮下坡
 
 ## ev.trapezus.entry.choice.look
 
-在塔玛尔家待一天，看看港边的路
+到港口问去喀法的船
 
 ## ev.trapezus.entry.body
 
-特拉布宗背着山，面向黑海。塔玛尔把两件羊毛斗篷搭在临海的矮墙上。女儿安娜先收下一件，风老把衣角掀起来。另一件是弟弟达维特的，他从早上起就忘在这里。
-
-“他说还要多吹会儿风。”安娜告诉你。塔玛尔说他其实是跑去看船，把斗篷忘了。姐弟俩准备往内陆走，她在出门前替他们补衣服，还等着达维特回来试好衣摆。
-
-塔玛尔问你接下来去哪里，指给你看下到船边的巷子。安娜知道旅人常在哪儿等船。你若能留一天，塔玛尔愿意陪你走走街巷，再问问船夫去喀法的船路。
-
-你问安娜，达维特会不会认错自己的斗篷。“认得，”她说，“只是他准说我的更暖。”塔玛尔朝船那边喊一声，达维特抱着打包用的小绳卷出现了。他试穿母亲留的斗篷，一侧袖子有点吊。塔玛尔叫他站稳，自己松开那道针脚。达维特说可以等，又指着下方的船夫，说那人答应讲去喀法的船。安娜提醒弟弟，除了船费，还得问哪天出发。
+特拉佩宗背后是山，脚下是海。骡帮肯替初到的旅人捎行李上坡，嫌你走得慢也会直说。
 
 ## ev.trapezus.entry.title
 
-特拉布宗海边
+特拉佩宗（特拉布宗）初见
 
 ## ev.ev_trapezus_entry.choice_1_result
 
-你谢过塔玛尔，继续赶路。达维特刚从船边跑上来，正好接住安娜扔给他的斗篷。走进下一条街前，你把特拉布宗记进地图。
+你走得比骡子快，它们却早从小径到了港边。
 
 ## ev.ev_trapezus_entry.choice_2_result
 
-你花了一整天跟塔玛尔和安娜从住处走到海边。一位去过喀法的船夫说出沿途停靠的地方，安娜让他把不熟的地名再念一遍。你把特拉布宗、喀法和两地间的海路记进地图。傍晚达维特回来试斗篷，塔玛尔改着衣摆，你也把笔记写完。第二天早晨你才走。
+骡夫把你领到一条空船边。船主刚从喀法回来，正好肯替你画航路。
 
 ## ev.gap.trapezus.scene.title
 
-船帆上的补丁
+坡上的驮队
 
 ## ev.gap.trapezus.scene.body
 
-水边，水手米哈伊尔和姐姐伊奥娜把破帆铺在干净的石头上。伊奥娜从家里带了块方布。米哈伊尔说补丁得盖过裂口外一大圈，她便回包里翻更大的一块。
-
-父亲在允许他们上船前，就教过两人缝东西。伊奥娜说自己学得比较快。米哈伊尔说父亲把针交给她，是因为她不会把针忘在帆里。伊奥娜终于找到了合适的布，请你帮忙压住一角。
-
-姐弟俩都去过喀法。沿途停靠的地名由伊奥娜记着；米哈伊尔倒能记住每次上船的人，常把停过的地方弄混。
-
-你问伊奥娜，父亲教完他们缝补后，还会不会检查。“每回都查，”她说，“扯补丁扯得我们以为他自己要扯坏。”米哈伊尔拿大布比过裂口，承认姐姐找的这块更合适。他请她替自己拿针，好把帆布挪开地上的积水。伊奥娜叫他先把针放进小木盒。旁边等船的人说傍晚可能起风，补牢了比抢早一刻更要紧。
+港里卸下一匹骡子，转头就往山上走。
 
 ## ev.gap.trapezus.scene.choice.talk
 
-替伊奥娜压住船帆
+跟到坡顶
 
 ## ev.gap.trapezus.scene.choice.route
 
-看伊奥娜记下的喀法停靠地
+打听去喀法（费奥多西亚）的路
 
 ## ev.gap.trapezus.scene.result.talk
 
-你压平船帆，伊奥娜沿着大补丁的边缝好。米哈伊尔把补好的帆折起来，抱回船边。往回走时，伊奥娜指给你看岸边几处棚屋和通往住处的巷子。你把这一片添进特拉布宗的地图。
+坡后全是等货的骡队。
 
 ## ev.gap.trapezus.scene.result.route
 
-伊奥娜打开折好的纸，念出往喀法去的停靠地。米哈伊尔想起其中两处遇见的人，先后顺序却说反了，伊奥娜笑着替他改正。你把特拉布宗、喀法和两地间的海路记进地图，随后帮他们把补好的帆叠起来。
+你把通往喀法（费奥多西亚）的转弯处记了下来。
 
 ## ev.trapezus.tworoads.title
 
-塔玛尔门前的两条路
+分家的路
 
 ## ev.trapezus.tworoads.body
 
-塔玛尔家门口放着两只行囊。安娜要往南去阿勒颇，看望教她织布的姨妈。达维特则带着父亲的旧纺锤，往东南去埃德萨；那里一位朋友答应帮忙修弯了的锤杆。
-
-安娜觉得达维特那只包太重。他说吃的都被她塞进自己包里了，还把饼全倒出来给她看。塔玛尔把饼分成两份。达维特没注意时，安娜又往他的包里添了一块。
-
-明早姐弟俩要走不同的内陆路。塔玛尔只能陪其中一人走到第一个歇脚处，问你愿不愿意陪另一人。两人都跟家人走过自己的那条路，你可以选一条，路上慢慢记。
-
-你问达维特为何要带着旧纺锤走那么远。“我出生前父亲就用它，”他说，“那边的朋友认得一位会修木杆的人。”安娜问他有没有把朋友地址放在找得到的地方。达维特摸过一个衣袋又摸另一个，最后从包饼的布里取出折好的纸。塔玛尔叫他收进腰带，别让食物把字弄脏。安娜笑他，自己也摸出给姨妈的信核了一遍。母亲给姐弟俩各塞一小包盐，嘱咐他们有机会便给家里报个平安。
+姐弟俩把家当分好，连猫都选了去处。
 
 ## ev.trapezus.tworoads.choice.ana
 
-陪安娜往阿勒颇走一天
+随安娜走
 
 ## ev.trapezus.tworoads.choice.davit
 
-陪达维特往埃德萨走一天
+陪达维特走
 
 ## ev.trapezus.tworoads.result.ana
 
-你陪安娜走了一整天。她指给你看姨妈教她认过的岔路，说出一家人以前赶路时住过的地方。到了第一处歇脚地，她打开包，发现塔玛尔在饼旁边悄悄塞了一小包干果。你把特拉布宗、阿勒颇和两地间的路记进地图。安娜谢过你，第二天早晨继续上路。
+走了一天，她带你认清阿勒颇的路。
 
 ## ev.trapezus.tworoads.result.davit
 
-你陪达维特沿东边的路走了一整天。他说起父亲当年背着纺锤，在什么地方停过。到了第一处歇脚地，他发现安娜悄悄添的那块饼，笑着把它留到明早吃。你把特拉布宗、埃德萨和两地间的路记进地图。达维特又取出纺锤看了看，确认锤杆这一天下来没有再弯。
+日落时，你和猫都认得埃德萨的路了。

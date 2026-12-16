@@ -132,4 +132,6 @@ static func fmt(key: String) -> String:
 	if tmpl == base:
 		# No template for this reason yet: show the argument, not the key.
 		return arg_text
+	if tmpl.contains("%s"):
+		return tmpl.replace("%s", arg_text)
 	return "%s%s" % [tmpl, arg_text]

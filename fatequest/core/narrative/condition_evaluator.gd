@@ -10,7 +10,7 @@ extends RefCounted
 
 const _LEAF_KEYS := [
 	"cities", "bands", "modes", "routes", "faiths", "season", "years",
-	"flags", "not_flags", "has_item", "lacks_item",
+	"return_after", "flags", "not_flags", "has_item", "has_good", "lacks_item",
 	"learned_divination", "language", "min_reputation", "fate", "coins",
 	"etiquette", "has_retainer",
 ]
@@ -81,6 +81,15 @@ func _leaf(key: String, val: Variant, state: WorldState, ctx: Dictionary) -> boo
 		"years":
 			var y: int = ctx.get("year", 0)
 			return y >= val[0] and y <= val[1]
+		"return_after":
+			# Only a genuine arrival after the meeting counts, even on reload.
+			var memory_id := String(val["memory"])
+			if not state.memory_days.has(memory_id) or state.journey_legs.is_empty():
+				return false
+			var leg: Dictionary = state.journey_legs.back()
+			var elapsed := state.days_elapsed - int(state.memory_days[memory_id])
+			return leg.get("to") == state.city and leg.get("from") != state.city \
+				and int(leg.get("arrival_jdn", leg.get("jdn", -1))) == state.jdn and elapsed >= int(val["days"])
 		"flags":
 			for f in val:
 				if not state.flags.get(f, false):
@@ -91,6 +100,9 @@ func _leaf(key: String, val: Variant, state: WorldState, ctx: Dictionary) -> boo
 				if state.flags.get(f, false):
 					return false
 			return true
+		"has_good":
+			return int(state.goods.get(String(val), 0)) > 0 \
+				and int(state.purchases.get(String(val), {}).get("granted", {}).get(state.city, 0)) == 0
 		"has_item":
 			for i in val:
 				if i not in state.items:
@@ -171,6 +183,10 @@ func _reason(key: String, val: Variant, state: WorldState) -> String:
 	match key:
 		"language":
 			return "explain.need_language:%s" % val
+		"has_good":
+			if int(state.goods.get(String(val), 0)) > 0:
+				return "explain.local_gift:%s" % val
+			return "explain.need_cargo:%s" % val
 		"has_item":
 			return "explain.need_item:%s" % ",".join(PackedStringArray(val))
 		"min_reputation":

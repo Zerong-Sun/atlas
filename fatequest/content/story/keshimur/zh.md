@@ -2,7 +2,7 @@
 unit: keshimur
 lang: zh
 source: en
-source_rev: d0daa82e5ac7
+source_rev: cf4e30fe7319
 status: translated
 translator: 人工校译
 notes: >
@@ -11,45 +11,45 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.keshimur.bridgeplank.result.learn: 52e142df9837
-  ev.keshimur.bridgeplank.choice.learn: 093db55c33db
-  ev.keshimur.bridgeplank.result.fit: fd9298239d24
-  ev.keshimur.bridgeplank.choice.fit: e66451122cd5
-  ev.keshimur.bridgeplank.body: b4cc6eead2a2
-  ev.keshimur.bridgeplank.title: 555c09bc8445
   city.keshimur.name: e94f58b037e0
-  ev.keshimur.entry.choice.market: af42e6a834b1
-  ev.keshimur.entry.choice.pass: c16a1c6fad7b
-  ev.keshimur.entry.choice.shrine: 14c970e03b34
-  ev.keshimur.entry.body: 54394797e744
-  ev.keshimur.entry.title: 23ea2916b525
-  ev.keshimur.a.title: 0f7bfc395b4c
-  ev.keshimur.a.body: e4c4c05d9150
-  ev.keshimur.a.choice.listen_tales: 22cbbf177466
-  ev.keshimur.a.choice.watch_shrine: c184ff9e8f2a
-  ev.keshimur.a.choice.ask_cabul: 7417c6653ef5
-  ev.keshimur.b.title: 0815933dabe8
-  ev.keshimur.b.body: 24faeb40d4d1
-  ev.keshimur.b.choice.hire_guide: ee5e90b0f9dd
-  ev.keshimur.b.choice.rest_valley: 140e50c1a374
-  ev.keshimur.b.choice.buy_turquoise: f0937b139186
-  ev.ev_keshimur_entry.choice_1_result: 39f8d9035934
-  ev.ev_keshimur_entry.choice_2_result: 564b9b21cb05
-  ev.ev_keshimur_entry.choice_3_result: 74ca12f9e01b
-  ev.ev_keshimur_a.choice_1_result: 903cf379b2dd
-  ev.ev_keshimur_a.choice_2_result: 05bc06e6e312
-  ev.ev_keshimur_a.choice_3_result: 7244fc32ba8e
-  ev.ev_keshimur_b.choice_1_result: 318f50451150
-  ev.ev_keshimur_b.choice_2_result: ae8d79cf0331
-  ev.ev_keshimur_b.choice_3_result: 8bfb6b0fc6d9
-  ev.ev_keshimur_a_followup.title: 78b473c0abd2
-  ev.ev_keshimur_a_followup.body: 38849d84c8d8
-  ev.ev_keshimur_a_followup.choice_1: faa0a096ca88
-  ev.ev_keshimur_a_followup.choice_1_result: 7680f4f62c64
-  ev.ev_keshimur_a_followup.choice_2: b4f3e357562e
-  ev.ev_keshimur_a_followup.choice_2_result: df0ae193d240
-  ev.ev_keshimur_a_followup.choice_3: b9510b620eee
-  ev.ev_keshimur_a_followup.choice_3_result: 508c58605f97
+  ev.keshimur.entry.choice.market: 99a0402e3d1c
+  ev.keshimur.entry.choice.pass: 377c16a30f5f
+  ev.keshimur.entry.choice.shrine: 97b3d56fa983
+  ev.keshimur.entry.body: be211c82b32a
+  ev.keshimur.entry.title: 870bd402facf
+  ev.keshimur.a.title: 74a714498722
+  ev.keshimur.a.body: cd3e81af59d7
+  ev.keshimur.a.choice.listen_tales: c530ee0e27c6
+  ev.keshimur.a.choice.watch_shrine: a453c80d0c1f
+  ev.keshimur.a.choice.ask_cabul: 49e622d74bfe
+  ev.keshimur.b.title: 14725c5920e9
+  ev.keshimur.b.body: 560065df3aa7
+  ev.keshimur.b.choice.hire_guide: 4d9f74a527eb
+  ev.keshimur.b.choice.rest_valley: e139e0b236fa
+  ev.keshimur.b.choice.buy_turquoise: d13cfaed40ce
+  ev.ev_keshimur_entry.choice_1_result: 9ab7336c73fd
+  ev.ev_keshimur_entry.choice_2_result: 165d86705476
+  ev.ev_keshimur_entry.choice_3_result: 77b937d2f23a
+  ev.ev_keshimur_a.choice_1_result: 2a3f6cbcf5fc
+  ev.ev_keshimur_a.choice_2_result: c526bf850e06
+  ev.ev_keshimur_a.choice_3_result: d64520e84c86
+  ev.ev_keshimur_b.choice_1_result: b43980939c10
+  ev.ev_keshimur_b.choice_2_result: 0c6ea65792d2
+  ev.ev_keshimur_b.choice_3_result: 4b7886d4bcc8
+  ev.ev_keshimur_a_followup.title: ce071ecb89b3
+  ev.ev_keshimur_a_followup.body: 5427c5075d83
+  ev.ev_keshimur_a_followup.choice_1: d30d89be2e5a
+  ev.ev_keshimur_a_followup.choice_1_result: e6c1d892cdab
+  ev.ev_keshimur_a_followup.choice_2: f2abaf942826
+  ev.ev_keshimur_a_followup.choice_2_result: e0b5fe13a2e3
+  ev.ev_keshimur_a_followup.choice_3: 1e2abedb77ef
+  ev.ev_keshimur_a_followup.choice_3_result: 0d5de17c5586
+  ev.keshimur.bridgeplank.title: 953e1150653d
+  ev.keshimur.bridgeplank.body: 7256a7d4870b
+  ev.keshimur.bridgeplank.choice.fit: 05f6f7105364
+  ev.keshimur.bridgeplank.result.fit: e02136f0b521
+  ev.keshimur.bridgeplank.choice.learn: 7a6838853a7f
+  ev.keshimur.bridgeplank.result.learn: 6df888fb6779
 ---
 
 ## city.keshimur.name
@@ -58,173 +58,152 @@ stamps:
 
 ## ev.keshimur.entry.choice.market
 
-在集市人家中留一天
+问织户怎么拣毛
 
 ## ev.keshimur.entry.choice.pass
 
-记下克什米尔，继续赶路
+掸净靴子进门
 
 ## ev.keshimur.entry.choice.shrine
 
-去山上的旧祠看看
+替织户扫净门槛
 
 ## ev.keshimur.entry.body
 
-克什米尔一处借宿的山院里，向导帮母亲给旅人盛米饭和奶。小表弟迟迟没抱柴回来，进门时说上头果园起雾，路一下看不清了。向导问他靠哪棵树认弯。“那棵歪松树。”孩子答，又承认自己走过了两遍才认出来。
-
-你问那条路是不是也通集市。母亲指向低处的巷子，说卖番红花和山羊毛的人常从那边来。她让儿子先把孩子的湿披风拿到火旁，免得着凉。向导给你添了一碗，问你打算去哪儿；山路有几条，他得先听清目的地才好说山口。
-
-表弟吃得很快，接着讲起山上一座旧祠的趣事：有人说石像对旅人开过口。母亲笑着问，那人当晚究竟吃过什么。孩子说，明天要去问个明白。
+克什米尔的织户留客烤火，却让你先掸净靴上的草刺。
 
 ## ev.keshimur.entry.title
 
-山院里等向导的人
+怯失迷儿（克什米尔）初见
 
 ## ev.keshimur.a.title
 
-旧祠边的一段故事
+会回嘴的神像
 
 ## ev.keshimur.a.body
 
-旧祠里，看守正替一盏小油灯换灯芯。向导的表弟盯着屋里的石像问：“它真的说过话吗？”看守说自己听过许多旅人讲，每个人记得的话都不一样，连孩子家里也有好几个版本。
-
-你问哪部分是他亲眼见过的。“这扇窗开着，灯就容易灭。”看守让孩子把手伸到窗边，感觉到一阵风。表弟关上窗，灯火稳了。旁边歇脚的运毛人问怎样到巴达哈伤方向的路，看守指向山下，又说今天雾重，出发前最好找向导再问。
-
-表弟想让你坐下听旧故事。看守收好灯具，愿意带你看看下山的小路；他也认得去喀布尔的旅人。孩子守在窗边，已经迫不及待要先把自己听来的那一版说给你。
+你刚问完路，祠里传出第二个声音。
 
 ## ev.keshimur.a.choice.listen_tales
 
-留一天听他们讲几种旧故事
+记下两句话
 
 ## ev.keshimur.a.choice.watch_shrine
 
-看看旧祠，问巴达哈伤在哪里
+随香客行礼
 
 ## ev.keshimur.a.choice.ask_cabul
 
-问喀布尔和巴达哈伤的方向
+去问向导
 
 ## ev.keshimur.b.title
 
-向导记雾的纸
+雾里打价
 
 ## ev.keshimur.b.body
 
-借宿院里，向导把几张记天气的纸摊在火旁。表弟在其中一张画了歪松树，却画到小溪的另一侧。向导让他从头说一遍走法。孩子说到过溪，自己停住，把树改回该在的位置。
-
-你问向导怎样挑翻山的日子。他说高处早晨也许看得清，午后云一压就又难认。母亲端来饭，问下一拨人凑齐前，家里是不是能在低谷住一周。向导说这样正好让表弟把路学牢。来院里的石商还带着整包绿松石商货，开价 100 银。
-
-向导说，若你出 6 银，他可以陪你用七天熟悉往德里方向的山道；你也可以在这周里和山院的人一起歇脚。表弟把纸转了个方向，笑着指给你看：歪松树终于画在溪的这一岸。
+向导说他会把雾喊开。
 
 ## ev.keshimur.b.choice.hire_guide
 
-花 6 银跟向导学七天山路
+雇他试试
 
 ## ev.keshimur.b.choice.rest_valley
 
-在低谷和山院人家歇七天
+留谷里住一周
 
 ## ev.keshimur.b.choice.buy_turquoise
 
-花 100 银买整包绿松石商货
+买绿松石
 
 ## ev.ev_keshimur_entry.choice_1_result
 
-离开前，向导的母亲又给你添了一点饭。你把克什米尔记进地图，表弟提醒你认准拐弯处那棵歪松树。
+门边扫出的一小堆草籽，够喂一只雀了。
 
 ## ev.ev_keshimur_entry.choice_2_result
 
-你在集市附近待了一天，听种花人和运羊毛的人讲各自的活。傍晚，表弟也弄清自己在雾里错过了哪条巷子。你记下见闻，把克什米尔标进地图。
+到晚上，你隔着一层厚毛也摸得出一枚草刺了。
 
 ## ev.ev_keshimur_entry.choice_3_result
 
-你去了山上的旧祠，和照看它的人好好聊过。向导的表弟带你走回山院，他们记住了你的拜访；你把克什米尔标进地图。
+主人给你让出炉边的位子，还让后来的人照你的样子做。
 
 ## ev.ev_keshimur_a.choice_1_result
 
-你留一天听看守和表弟讲各自听来的版本。孩子后来还去问母亲是谁最先讲给她听的；你把每个人确知的部分分开记下，等他们再来补故事。
+末尾多出一个字，值得再问看守。
 
 ## ev.ev_keshimur_a.choice_2_result
 
-你看守祠人照看油灯，又问运毛人巴达哈伤在哪个方向。她说了地名和常往那边走的人；你把它记进地图。这里的人也记得你安静听他们说话。
+他们指了巴达哈伤的路，让你再找看守。
 
 ## ev.ev_keshimur_a.choice_3_result
 
-看守和运毛人说了旅人往喀布尔、巴达哈伤各从哪里转路。你把两处地方记进地图，也写下他们对山里天气的不同提醒。
+他们分清喀布尔和巴达哈伤两条谷道，也说起旧祠。
 
 ## ev.ev_keshimur_b.choice_1_result
 
-你付了 6 银，跟向导走了七天。表弟在旁练习读改好的图；到最后，向导讲清往德里的山道，你也把他沿途提醒的事记了下来。
+一声山话喊来德里方向的驮队，雾也散了。
 
 ## ev.ev_keshimur_b.choice_2_result
 
-你和低谷的人家住了七天。向导的母亲给你在火边腾出位置；雾散时，表弟领你去看那棵歪松树。你记下这一周，和一家人也熟悉多了。
+整整七晚，薄被就够暖。
 
 ## ev.ev_keshimur_b.choice_3_result
 
-你付了 100 银买下整包绿松石。石商和你核过包布、数量，向导的母亲又给你找了块干地把货扎好。石商记住了这笔爽快的买卖。
+雾里挑的石头见光更蓝。
 
 ## ev.ev_keshimur_a_followup.title
 
-看守听来的那一版
+回声多的字
 
 ## ev.ev_keshimur_a_followup.body
 
-旧祠看守请向导的母亲也来一趟。她年轻时听旅人讲过石像开口的故事，却记不起那人说石像讲了什么。表弟有点失望：“我以为你记得那句话。”母亲说，她记得最清楚的是旅人在雾里迷路，后来循着祠里的灯才被找到。
-
-你问看守后来又听到什么。他把来讲故事的姓名写在各自版本旁，免得大家都说成同一件事。运毛人带来去喀布尔和德里方向的消息，说两边的路在低谷后分开。看守请她在纸背画个大致岔口。
-
-表弟盯着她画。门外一位山路向导说，若你要走下一段，他收 4 银同行。看守则请孩子趁母亲还在，再把她记得的那一版复述一遍。
+看守把你领到神像背后。
 
 ## ev.ev_keshimur_a_followup.choice_1
 
-留一天把这家人的故事听清楚
+站定再听
 
 ## ev.ev_keshimur_a_followup.choice_1_result
 
-你留一天，让母子俩各把记得的部分讲完。看守分别记下；到傍晚，男孩终于明白母亲那版为什么和自己的不同。你把这段口传写进笔记。
+多出的字是看守替迷路人补的“左”。
 
 ## ev.ev_keshimur_a_followup.choice_2
 
-问运毛人去喀布尔和德里的方向
+让他画路
 
 ## ev.ev_keshimur_a_followup.choice_2_result
 
-运毛人指给你看低谷里哪处岔口通往喀布尔、哪处接德里方向。你把两座城记进地图，也记下高处起雾时的提醒。
+左往喀布尔，右往德里。
 
 ## ev.ev_keshimur_a_followup.choice_3
 
-花 4 银雇山路向导
+雇熟路人
 
 ## ev.ev_keshimur_a_followup.choice_3_result
 
-你付了 4 银请向导同行。他看过你的行囊，约好下次动身的时辰，也让你认识同走的脚夫。离开旧祠时，下一段山路已经安排得稳妥些。
-
+山雨下来时，你已进了避雨洞。
 
 ## ev.keshimur.bridgeplank.title
 
-小桥上换木板
+一脚踩空
 
 ## ev.keshimur.bridgeplank.body
 
-低谷边，两姐妹正给一座窄木桥换板。父亲每逢集日都挑羊毛过桥，上周鞋子被裂开的旧板卡住了。妹妹想立刻把新板钉上去，姐姐却让她先压一篮重物试试。
-
-你帮着扶篮子，木板一头还是晃。“我照旧板的长度裁的。”妹妹说。姐姐指给她看石边磨出的痕，旧板原来搭在那里。父亲背着羊毛来了，问能不能先过去。“再等一刀。”姐妹俩同时答。他把羊毛放下，指着石头上多年前自己做过的记号，给她们看板应当落在哪里。
-
-她们说，你若留一天帮忙试稳这座桥，付你 0.7 银；若急着走，父亲至少可以讲给你听，这几块板怎样在溪上撑住。妹妹举起木锯，等姐姐说下一刀从哪儿下。
+桥正中少了块板。
 
 ## ev.keshimur.bridgeplank.choice.fit
 
-留一天帮她们试好桥板
+装回木板
 
 ## ev.keshimur.bridgeplank.result.fit
 
-你花一天，先压篮子，再挑羊毛试板。姐妹俩付你 0.7 银；父亲的鞋这回没再卡住，走到对岸还回头谢你们。
+头一个过桥的商人付了工钱。
 
 ## ev.keshimur.bridgeplank.choice.learn
 
-问桥板怎样搭在石沿上
+俯身看桥底
 
 ## ev.keshimur.bridgeplank.result.learn
 
-父亲指给你看石沿和自己当年留下的记号。姐妹俩装好最后一块板、拿羊毛篮试桥时，你把这点修桥办法记了下来。
+原来两端各有一道承木。

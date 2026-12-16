@@ -169,8 +169,19 @@ func _value(state: WorldState, name: String, clock: WorldClock) -> String:
 			var r := db.get_record(String(state.longest_leg.get("route", "")))
 			if r.is_empty():
 				return I18n.t("epilogue.no_long_road")
-			return "%s — %s" % [_city_name(String(r.get("from", ""))),
-				_city_name(String(r.get("to", "")))]
+			# The route table lists endpoints in an arbitrary order. The longest
+			# leg keeps the first traversal on a tie, including a return trip.
+			var a := String(r.get("from", ""))
+			var b := String(r.get("to", ""))
+			for leg in state.journey_legs:
+				if not leg is Dictionary:
+					continue
+				var origin := String(leg.get("from", ""))
+				var dest := String(leg.get("to", ""))
+				if (origin == a and dest == b) or (origin == b and dest == a):
+					return "%s → %s" % [_city_name(origin), _city_name(dest)]
+			# Earlier saves may have the record but no travel log.
+			return "%s ↔ %s" % [_city_name(a), _city_name(b)]
 		"richestTrade":
 			if state.best_trade.is_empty() or int(state.best_trade.get("profit", 0)) <= 0:
 				return I18n.t("epilogue.no_great_trade")

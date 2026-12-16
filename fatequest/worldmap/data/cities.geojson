@@ -3027,6 +3027,633 @@
      4.18
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "city-159",
+   "properties": {
+    "name_medieval": "Messina",
+    "name_modern": "Messina",
+    "part": "Europa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.555,
+     38.193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-160",
+   "properties": {
+    "name_medieval": "Ragusa",
+    "name_modern": "Ragusa",
+    "part": "Europa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.109,
+     42.641
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-161",
+   "properties": {
+    "name_medieval": "Valencia",
+    "name_modern": "Valencia",
+    "part": "Europa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.376,
+     39.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-162",
+   "properties": {
+    "name_medieval": "Zeila",
+    "name_modern": "Zeila",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.477,
+     11.354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-163",
+   "properties": {
+    "name_medieval": "Berbera",
+    "name_modern": "Berbera",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.015,
+     10.438
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-164",
+   "properties": {
+    "name_medieval": "Mogadishu",
+    "name_modern": "Mogadishu",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.341,
+     2.035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-165",
+   "properties": {
+    "name_medieval": "Malindi",
+    "name_modern": "Malindi",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.119,
+     -3.219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-166",
+   "properties": {
+    "name_medieval": "Mombasa",
+    "name_modern": "Mombasa",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.668,
+     -4.062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-167",
+   "properties": {
+    "name_medieval": "Zanzibar",
+    "name_modern": "Zanzibar Island",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.187,
+     -6.165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-168",
+   "properties": {
+    "name_medieval": "Kilwa",
+    "name_modern": "Kilwa Kisiwani",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.521,
+     -8.958
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-169",
+   "properties": {
+    "name_medieval": "Sofala",
+    "name_modern": "Sofala",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.73,
+     -20.17
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-170",
+   "properties": {
+    "name_medieval": "Fez",
+    "name_modern": "Fez",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.976,
+     34.063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-171",
+   "properties": {
+    "name_medieval": "Sijilmasa",
+    "name_modern": "Sijilmasa",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.275,
+     31.275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-172",
+   "properties": {
+    "name_medieval": "Tlemcen",
+    "name_modern": "Tlemcen",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.315,
+     34.883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-173",
+   "properties": {
+    "name_medieval": "Algiers",
+    "name_modern": "Algiers",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.061,
+     36.786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-174",
+   "properties": {
+    "name_medieval": "Tunis",
+    "name_modern": "Tunis",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.17,
+     36.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-175",
+   "properties": {
+    "name_medieval": "Bejaia",
+    "name_modern": "Béjaïa",
+    "part": "Africa",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.084,
+     36.753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-176",
+   "properties": {
+    "name_medieval": "Kannur",
+    "name_modern": "Kannur",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.37,
+     11.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-177",
+   "properties": {
+    "name_medieval": "Cranganore",
+    "name_modern": "Kodungallur",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.198,
+     10.226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-178",
+   "properties": {
+    "name_medieval": "Goa",
+    "name_modern": "Goa",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.901,
+     15.444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-179",
+   "properties": {
+    "name_medieval": "Mangalore",
+    "name_modern": "Mangalore",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.837,
+     12.863
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-180",
+   "properties": {
+    "name_medieval": "Honnavar",
+    "name_modern": "Honnavar",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.444,
+     14.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-181",
+   "properties": {
+    "name_medieval": "Bharuch",
+    "name_modern": "Bharuch",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.996,
+     21.704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-182",
+   "properties": {
+    "name_medieval": "Multan",
+    "name_modern": "Multan",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.475,
+     30.198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-183",
+   "properties": {
+    "name_medieval": "Lahore",
+    "name_modern": "Lahore",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.315,
+     31.583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-184",
+   "properties": {
+    "name_medieval": "Varanasi",
+    "name_modern": "Varanasi",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.01,
+     25.309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-185",
+   "properties": {
+    "name_medieval": "Satgaon",
+    "name_modern": "Satgaon",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.387,
+     22.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-186",
+   "properties": {
+    "name_medieval": "Chittagong",
+    "name_modern": "Chittagong",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.835,
+     22.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-187",
+   "properties": {
+    "name_medieval": "Colombo",
+    "name_modern": "Colombo",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.845,
+     6.937
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-188",
+   "properties": {
+    "name_medieval": "Galle",
+    "name_modern": "Galle",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.22,
+     6.032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-189",
+   "properties": {
+    "name_medieval": "Muscat",
+    "name_modern": "Muscat",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.594,
+     23.617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-190",
+   "properties": {
+    "name_medieval": "Jeddah",
+    "name_modern": "Jeddah",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.186,
+     21.484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "city-191",
+   "properties": {
+    "name_medieval": "Socotra",
+    "name_modern": "Socotra",
+    "part": "Asia",
+    "tier": 2,
+    "note": "Journey port or market",
+    "is_center": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.016,
+     12.655
+    ]
+   }
   }
  ]
 }

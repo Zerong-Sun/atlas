@@ -340,6 +340,9 @@ def main() -> None:
     coverage: list[dict] = []
 
     for ch in chapters:
+        # The disputed closing address has no independent story/event.
+        if ch["id"] == "v2-b4-c034":
+            continue
         kind = classify(ch["chapterTitle"], ch["rawBody"])
         band = assign_band(ch)
         body = condense(ch["rawBody"])

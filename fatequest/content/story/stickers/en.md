@@ -70,34 +70,15 @@ road is long, and it still seems too small to be worth so much.
 
 ## sticker.st-baldacum-brocade.body
 
-You keep a length of Baudas brocade worked with gold, woven in the city where they
-make many silk stuffs and gold brocades — nasich, nac, and cramoisy — richly wrought
-with figures of beasts and birds. It came out of the covered markets of Baudas,
-where the silk-merchants keep one vaulted lane and the silversmiths another, and
-each guild maintains its own mosque, bathhouse, and coffee-house. The money-changers
-sit behind low tables covered with mountains of silver dirhams, and the merchants
-drink sherbet cooled with snow from the Kurdish mountains. You keep the gold thread,
-and the pattern of it.
+I bought a bolt of gold brocade in Baghdad. In the light off the river the bird’s eye gleamed. The pearl dealer ran after me, suddenly generous.
 
 ## sticker.st-baldacum-fall.body
 
-You keep the proof of the fall of Baudas, the story told in the bazaars. The Caliph,
-trusting in his gold and his twenty thousand guards, refused to pay tribute to the
-Great Khan. Hulagu marched with a host that blackened the plain from horizon to
-horizon, broke the dikes of the Tigris, and drained the Caliph's moat. When the
-walls fell, he shut the Caliph in his own treasury — a tower full of gold, silver,
-jewels, and silk — and told him to eat his treasure. The Caliph starved among his
-wealth, and the city burned for a month.
+Did the caliph really starve in a tower of gold when Baghdad fell? The storyteller made it sound so. A listener remembered a different family, barefoot at the river gate with a chest.
 
 ## sticker.st-baldacum-palace.body
 
-You keep the emptiness of the Caliph's hall at Baudas, the great palace whose golden
-dome could be seen three days' journey away across the flat plain of the Tigris. Its
-halls were hung with silk embroidered with gold thread, its gardens watered by
-channels drawn from the river, and its treasury held the tribute of a hundred
-nations. The Caliph himself was never seen except by a handful of servants. When
-Hulagu came to the walls, all that gold and all those swords could not save him. The
-hall stands empty, and you carry the emptiness with you.
+Yusuf guards a palace court in Baghdad. Date stones from Basra bobbed in the channel by the wall. He asked me to guess who was feasting inside.
 
 ## sticker.st-cail-shrine.body
 
@@ -129,34 +110,15 @@ with the memory of how much a city may lose and still stand.
 
 ## sticker.st-cambaluc-court.body
 
-You keep the great hall of the Kaan at Cambaluc, the largest roofed building in the
-world, where six thousand men can sit at table when the Kaan holds his feasts. The
-roof is painted vermilion, blue, green, and gold; dragons coil around the beams and
-phoenixes spread their wings across the ceiling. The walls are hung with silk
-embroidered with hunts on horseback and battles between elephants and tigers. The
-Kaan sits on a raised dais at the northern end, on a throne of carved jade, so that
-his gaze falls on every guest.
+Gift bearers queued outside an office in Cambaluc. A frog sent to pray for rain sang louder than the steward. Whether anyone at the palace heard it, I couldn’t say.
 
 ## sticker.st-cambaluc-hill.body
 
-You keep the art of the green hill of Cambaluc, raised in the Kaan's great park of
-green jade, jasper, and lapis lazuli, brought block by block from the quarries of
-Badakhshan and Cotan. The trees upon it were dug up by the roots in distant forests,
-wrapped in silk and wet earth, and carried here on the backs of elephants; they grow
-as green as in their native soil. A thousand gardeners water them daily by hand, and
-the Kaan walks among them alone in the evenings, when no one may disturb him. You
-keep the hill.
+A pine walked above the rooftops. The gardener said the hill north of the palace was built by hand and elephants carried trees there, roots and all. I stood on tiptoe. Pine needles, yes. Elephants, no.
 
 ## sticker.st-cambaluc-suburbs.body
 
-You keep the counting of the twelve suburbs of Cambaluc, each larger than most
-cities of Christendom or Islam. The merchants of every province of the Kaan's empire
-— Cathay, Manzi, Tangut, Tibet, the Golden Horde, Persia, and India — keep their
-warehouses and counting-houses there; a thousand cart-loads of silk enter the city
-every day, and forty cart-loads of pepper and spice are consumed daily. No poor
-person goes hungry, for the Kaan maintains public granaries that distribute rice and
-millet to anyone who asks. You counted the cart-loads with the tally-men, and you
-keep the sum of it.
+A market stands outside each of the twelve gates of Cambaluc. The keeper claimed a thousand carts of silk came in every day. His daughter said he counted one empty cart three times.
 
 ## sticker.st-campichu-shrine.body
 
@@ -180,33 +142,15 @@ little mark stays with you.
 
 ## sticker.st-cascar-carpet.body
 
-You keep a carpet of Cascar, woven so fine that a man can pass it through a
-finger-ring. The women worked for months on it, knowing every dye by its smell:
-madder-root for red, indigo for blue, pomegranate rind for yellow, walnut hull for
-brown, and a secret mineral for a green that fades only after a hundred years. The
-patterns are said to contain prayers, protecting the owner from the evil eye, from
-snake-bite, and from the spirits of the desert. A merchant who buys a Cascar carpet
-never travels without it, and neither do you.
+The bird with one leg hides in a corner of the carpet. Tiny cotton stitches line the back. The weaver says it was the first bird her mother taught her to make.
 
 ## sticker.st-cascar-garden.body
 
-You keep the garden of the Tarim, the richest oasis on the Silk Road, where the
-melt-water from the Pamir and the Karakorum feeds a green paradise in the desert.
-Orchards of apricot, pomegranate, mulberry, walnut, and almond stretch for miles
-along the irrigation canals, and the vines grow so heavy with grapes that the
-trellises must be replaced every year. The people worship Mahommet and keep many old
-customs from before the time of the Prophet. You tasted the melons of Cascar — the
-sweetest and largest in the world — and have spoken of nothing else since.
+Strips of melon hang from the vines. Freshly cut, they block the sun. A few days later they flutter like yellow leaves.
 
 ## sticker.st-cascar-sleepers.body
 
-You keep the cave of the Seven Sleepers, cut in a limestone cliff outside Cascar,
-where seven holy men are said to sleep. The Muslims say they have slept since before
-the time of the Prophet, waiting for the Day of Judgment; the Christians say they
-are their own Seven Sleepers of Ephesus, miraculously transported here. A mosque and
-a chapel stand side by side at the cave entrance, and the monks and the mullahs take
-turns sweeping the cave, the offerings of candles, incense, and silver coins divided
-equally. You carried away both names of the sleepers.
+At the cave mouth two storytellers have seven names apiece. A child pairs them off with pebbles. He keeps an extra stone for the dog.
 
 ## sticker.st-chamba-shrine.body
 
@@ -326,43 +270,19 @@ You keep the mark of a shrine in Keshimur, a province of gentle weather and diff
 
 ## sticker.st-kinsay-canals.body
 
-You keep the twelve thousand bridges of Kinsay, the city built on water, where the
-streets are canals and the boats are the carriages. The bridges are of stone, and so
-tall that a ship with its mast raised can pass beneath without lowering the yard. A
-man could spend his whole life in Kinsay and never walk more than a hundred paces on
-dry land. From the drum-tower, a hundred canals radiate, their embankments straight
-as a sword-cut. The city has no walls — the water is its wall, guarded by the Kaan's
-fleet of patrol boats.
+They say Kinsay has twelve thousand stone bridges. I hired a boat to count them. At the eighth I fished out a hat. A bareheaded man kept pace with us along the bridge.
 
 ## sticker.st-kinsay-lake.body
 
-You keep the West Lake of Kinsay as it stood by moonlight, when the lanterns hung
-from the awning poles. The pleasure boats float day and night, painted in gold,
-blue, and vermilion — each boat a floating pavilion, with musicians playing the pipa
-and the guqin, and dancers in costumes embroidered with phoenixes. The lake is so
-large that a circuit takes a whole day, and its islands hold pleasure-palaces. A man
-who has not seen the West Lake by moonlight has not seen the most beautiful thing in
-the Kaan's empire.
+The moon rose in a painted window on West Lake. Each step the boatwoman took across the flat roof sent a shiver through the moon in my cup.
 
 ## sticker.st-kinsay-markets.body
 
-You keep the account of the ten great markets of Kinsay, each one half a mile on a
-side, surrounded by double-storied warehouses. Every fish of sea and lake, every
-fruit of the earth, every fabric, spice, drug, and perfume is sold in one of the ten
-squares, and forty cart-loads of pepper pass the customs every day. The main street
-is so finely paved that no water stands on it. On either side are bathhouses and
-restaurants, where a man bathes in perfumed water and dines on ten courses for a few
-copper coins.
+They say Kinsay has ten great markets. A fishmonger held up both hands, counting sea fish on the left and lake fish on the right. Ten fingers gone, and I’d seen just one stall.
 
 ## sticker.st-lop-jade.body
 
-You keep the jade of Lop, bought from the dealer who spreads his stones on black
-velvet. In a low voice he told you where the jade comes from: the riverbeds above
-Cotan, where the streams run down from the snow mountains and lay their gravel bare
-when the autumn waters fall, so that one who knows the season buys at the source
-for a tenth of the price. A piece of mutton-fat white jade the size of a man's fist
-costs more than a camel, and light passes through it like water. You keep his word
-with the stone.
+Mira, a jade dealer in Lop, showed me a white stone cut with a star. For a quarter of an hour she asked me about everyone I had met, especially anyone from Khotan.
 
 ## sticker.st-melibar-shrine.body
 
@@ -376,34 +296,15 @@ The little mark stays with you.
 
 ## sticker.st-ormus-fort.body
 
-You keep the fortress of Hormos, guarding the strait where the Persian Gulf opens
-into the Sea of India. Its walls of sun-baked brick and coral stone are thick enough
-to turn any mangonel, and its cisterns hold enough water to withstand a year's
-siege. Every ship that enters the harbor pays its toll in pepper and silk; the
-customs officer sits in a shaded alcove by the quay, weighing every bale on a brass
-scale. The city lives on the sea — every man is a sailor, a pearl-diver, or a
-merchant. You stood there, and you keep it.
+From the watch wall the ships ride higher after unloading. The watchman says you only see the shape of the harbour when the tide goes out.
 
 ## sticker.st-ormus-spice.body
 
-You keep the first spice from the Indies bought at Hormos, where pepper, cinnamon,
-ginger, nutmeg, cloves, and cardamom arrive on Arab dhows and Chinese junks. The
-warehouses are stacked with sacks marked in seven scripts, and the heat is so great
-a candle left inside will melt; men work at dawn and sleep through the midday. A
-cargo of pepper bought here for ten thousand bezants sells for sixty thousand in
-Venice, and the merchant princes' houses have wind-towers that funnel the sea
-breeze into cool underground chambers. You keep the spice, and the smell of the
-monsoon.
+One man sells pepper in front of the curtain. Another sneezes behind it. The old porter bets a copper they’re related.
 
 ## sticker.st-ormus-wind.body
 
-You keep the warning of the Wind of Death at Hormos, so hot that men caught in the
-open drop dead where they stand. The houses are built with tall towers that catch
-the slightest breeze and funnel it down into underground chambers; on the worst days
-the whole population sits in the irrigation channels up to their chins — men, women,
-animals together — and the dead are buried at night. A merchant who plans his
-arrival for the summer finds the city half-deserted, the warehouses shuttered, and
-the harbor empty of ships. You keep the warning.
+Marco Polo writes that when the hot summer wind swept in from the sands, people waited up to their necks in water until it passed.
 
 ## sticker.st-sachiu.body
 
@@ -427,37 +328,19 @@ the place stays with you.
 
 ## sticker.st-samarcanda-dome.body
 
-You keep a place beneath the turquoise dome of the Gur-i-Mir, rising above the old
-city like a second sky. Samarcand is called the garden of the world: its streets are
-lined with canals shaded by plane trees, every courtyard has a fountain, every
-mosque a turquoise dome, and the Registan's three great madrasas are the heart of
-learning in Central Asia, where scholars come from every country of Islam to study
-law, theology, astronomy, and medicine. Between Baghdad and Cambaluc there is no
-city whose name carries more weight with the caravans.
+A blue tile casts light into the arcade. The gardener looks up to see how far the shadow has to travel before it’s his turn to draw water.
 
 ## sticker.st-samarcanda-gardens.body
 
-You keep the walk along the canals of Samarcand. Plane trees shade the water, fountains sound in the courtyards, and turquoise domes rise above the mosques. At the square, students come to the madrasas from across Central Asia to study law, medicine, and astronomy. A scholar greets you beside the canal and says that the streets themselves can teach a traveller where the water comes from and where the roads lead.
+Two gardens share a canal. When the sluice opens the children launch their boats. The melon-rind one always runs aground at the first bend.
 
 ## sticker.st-samarcanda-paper.body
 
-You keep a sheaf of Samarcand paper, the best in the world, beaten and polished
-smooth with stone until it shines like watered silk. The secret was learned from
-Chinese prisoners taken in battle, when the armies of Islam first crossed the Oxus,
-but they have surpassed their teachers — the paper is whiter, smoother, and more
-durable than any made in Cathay. A single sheet can cost a day's wages for a skilled
-worker, but the calligraphers say it is worth it: ink never bleeds on Samarcand
-paper, and a book written on it will last three hundred years.
+A blue thread runs through the paper. Maryam says it comes from her sister’s old dress. She wants to keep that trace of blue for a letter home.
 
 ## sticker.st-samarcanda-stone.body
 
-You keep the mark of the weeping stone of Samarcand, the pillar of black basalt in
-the courtyard of the great mosque, brought here, they say, by the Prophet himself.
-It is polished by centuries of hands touching it for blessing. They say the stone
-weeps before disaster — drops of water appear on its surface, and within a year war,
-plague, or earthquake strikes the city. The last time it wept was the year before
-the Mongol rider first appeared on the northern horizon. You pressed your forehead
-to it, and the mark stays with you.
+They say the stone in the courtyard weeps. Rashid’s mother says it was already wet when she picked it up by the well. Nobody here has seen the stone from the church legend.
 
 ## sticker.st-siju-shrine.body
 

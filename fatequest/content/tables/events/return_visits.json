@@ -1,0 +1,160 @@
+{
+  "contentVersion": 1,
+  "table": "events",
+  "records": [
+    {
+      "id": "ev-alexandria-judge-return",
+      "kind": "entry",
+      "title": "ev.alexandria.judge_return.title",
+      "body": "ev.alexandria.judge_return.body",
+      "when": {
+        "cities": [
+          "alexandria"
+        ],
+        "return_after": {
+          "memory": "fl-alexandria-books",
+          "days": 730
+        }
+      },
+      "once": true,
+      "lore": {
+        "origin": "authored"
+      },
+      "choices": [
+        {
+          "label": "ev.alexandria.judge_return.choice.bow",
+          "resultText": "ev.alexandria.judge_return.result.bow",
+          "effects": [
+            {
+              "op": "reputation",
+              "scope": "city",
+              "id": "alexandria",
+              "value": 1,
+              "reason": "honoured-an-old-friend"
+            }
+          ]
+        },
+        {
+          "label": "ev.alexandria.judge_return.choice.ask",
+          "resultText": "ev.alexandria.judge_return.result.ask",
+          "effects": [
+            {
+              "op": "reveal_route",
+              "value": "rt-alexandria-babylonia-cairus",
+              "reason": "judge-named-the-cairo-road"
+            },
+            {
+              "op": "reveal_city",
+              "value": "babylonia-cairus",
+              "reason": "judge-named-cairo"
+            }
+          ]
+        },
+        {
+          "label": "ev.thread.arrival.alexandria",
+          "effects": [
+            {
+              "op": "reveal_map",
+              "value": "alexandria",
+              "reason": "local-contact"
+            },
+            {
+              "op": "queue_event",
+              "value": "ev-thread-p1-000",
+              "reason": "local-contact"
+            }
+          ]
+        }
+      ],
+      "priority": 20
+    },
+    {
+      "id": "ev-zayton-greeting",
+      "kind": "site",
+      "title": "ev.zayton.greeting.title",
+      "body": "ev.zayton.greeting.body",
+      "when": {
+        "cities": [
+          "zayton"
+        ],
+        "flags": [
+          "fl-promised-greeting"
+        ]
+      },
+      "once": true,
+      "lore": {
+        "origin": "authored"
+      },
+      "choices": [
+        {
+          "label": "ev.zayton.greeting.choice.say",
+          "resultText": "ev.zayton.greeting.result.say",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-fish-reply",
+              "reason": "accepted-a-message"
+            }
+          ]
+        },
+        {
+          "label": "ev.zayton.greeting.choice.ask",
+          "resultText": "ev.zayton.greeting.result.ask",
+          "effects": [
+            {
+              "op": "reputation",
+              "scope": "city",
+              "id": "zayton",
+              "value": 1,
+              "reason": "kept-a-promise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev-alexandria-greeting-home",
+      "kind": "site",
+      "title": "ev.alexandria.greeting_home.title",
+      "body": "ev.alexandria.greeting_home.body",
+      "when": {
+        "cities": [
+          "alexandria"
+        ],
+        "flags": [
+          "fl-fish-reply"
+        ]
+      },
+      "once": true,
+      "lore": {
+        "origin": "authored"
+      },
+      "choices": [
+        {
+          "label": "ev.alexandria.greeting_home.choice.say",
+          "resultText": "ev.alexandria.greeting_home.result.say",
+          "effects": [
+            {
+              "op": "reputation",
+              "scope": "city",
+              "id": "alexandria",
+              "value": 1,
+              "reason": "kept-a-promise"
+            }
+          ]
+        },
+        {
+          "label": "ev.alexandria.greeting_home.choice.ask",
+          "resultText": "ev.alexandria.greeting_home.result.ask",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-fishbones",
+              "reason": "accepted-a-message"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

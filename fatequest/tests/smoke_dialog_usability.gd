@@ -118,6 +118,27 @@ func _run() -> void:
 	viewport.queue_free()
 	await frames()
 
+	# Exercise the same key handler as a player, with a higher modal in front.
+	main._show_event(main.db.get_record("ev-alexandria-welcome-gate"))
+	await frames()
+	var page_title: String = main._dialog._title.text
+	var picked: String = main._dialog._choices.get_child(0).text
+	main._book_layer.visible = true
+	main._input(key(KEY_1))
+	check(not main._dialog.is_result_page(), "higher modal blocks story shortcuts")
+	main._book_layer.visible = false
+	main._input(key(KEY_1))
+	await frames()
+	check(main._dialog.is_result_page() and main._dialog._title.text == page_title, "answer keeps its scene title")
+	check(main._dialog._cue.visible and main._dialog._cue.text.contains(picked), "answer names the chosen action")
+	check(main._port_shot.visible and main._port_shot.texture != null, "scene stays behind answer")
+	check(inside(main._dialog, root.get_visible_rect().size), "answer fits the small viewport")
+	main._input(key(KEY_SPACE))
+	await frames()
+	check(not main._dialog_layer.visible or not main._dialog.is_result_page(), "space leaves the answer")
+	check(not main._dialog._auto_paragraphs("他喊道：“等等！”人群停下了。", 6).contains("！\n\n”"), "closing quote stays with speech")
+	check(main._dialog._choice_cost_hint({"effects": [{"op": "coins", "value": -800, "chance": 0.5}]}) == "", "chance costs are not promises")
+
 	# Changing text or animation preferences must preserve independently saved docks.
 	var config := ConfigFile.new()
 	config.set_value("dock", "log", 271.0)

@@ -109,6 +109,7 @@ static func serialize(state: WorldState, _clock: WorldClock, extra: Dictionary =
 			"revealed": state.revealed.duplicate(true),
 			"unlocked_routes": Array(state.unlocked_routes),
 			"learned_divinations": Array(state.learned_divinations),
+			"memory_days": state.memory_days.duplicate(),
 			"flags": state.flags.duplicate(true),
 			"city_reputation": state.city_reputation.duplicate(true),
 			"band_reputation": state.band_reputation.duplicate(true),
@@ -331,6 +332,8 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 
 	st.goods = (src.get("goods", {}) as Dictionary).duplicate(true)
 	st.revealed = (src.get("revealed", {}) as Dictionary).duplicate(true)
+	if src.get("memory_days") is Dictionary:
+		st.memory_days = src["memory_days"].duplicate()
 	st.flags = (src.get("flags", {}) as Dictionary).duplicate(true)
 	st.city_reputation = (src.get("city_reputation", {}) as Dictionary).duplicate(true)
 	st.band_reputation = (src.get("band_reputation", {}) as Dictionary).duplicate(true)

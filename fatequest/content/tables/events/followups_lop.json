@@ -76,12 +76,7 @@
         }
       ],
       "lore": {
-        "placeId": "lop",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -166,8 +161,9 @@
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
-        }
+          "chapterId": "v1-b1-c039"
+        },
+        "reviewed": true
       }
     },
     {

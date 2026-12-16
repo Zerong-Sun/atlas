@@ -1,0 +1,5137 @@
+{
+  "contentVersion": 1,
+  "table": "events",
+  "records": [
+    {
+      "id": "ev-leaf-05-2001",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "accon"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_2001.title",
+      "body": "ev.leaf.05_2001.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_2001.c0",
+          "resultText": "ev.leaf.05_2001.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-2001",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-2001-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_2001.c1",
+          "resultText": "ev.leaf.05_2001.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-2001",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-2001-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 2001,
+          "last": 2001
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-24136",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "aden"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_24136.title",
+      "body": "ev.leaf.02_24136.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_24136.c0",
+          "resultText": "ev.leaf.02_24136.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24136",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24136-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_24136.c1",
+          "resultText": "ev.leaf.02_24136.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24136",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24136-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 24136,
+          "last": 24144
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-925",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "aden"
+        ],
+        "flags": [
+          "fl-leaf-02-24136"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_925.title",
+      "body": "ev.leaf.03_925.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_925.c0",
+          "resultText": "ev.leaf.03_925.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-925",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-925-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_925.c1",
+          "resultText": "ev.leaf.03_925.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-925",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-925-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 925,
+          "last": 925
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-403",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "alexandria"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_403.title",
+      "body": "ev.leaf.03_403.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_403.c0",
+          "resultText": "ev.leaf.03_403.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-403",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-403-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_403.c1",
+          "resultText": "ev.leaf.03_403.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-403",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-403-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 403,
+          "last": 409
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-484",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "alexandria"
+        ],
+        "flags": [
+          "fl-leaf-03-403"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_484.title",
+      "body": "ev.leaf.05_484.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_484.c0",
+          "resultText": "ev.leaf.05_484.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-484",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-484-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_484.c1",
+          "resultText": "ev.leaf.05_484.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-484",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-484-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 484,
+          "last": 486
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-467",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "babylonia-cairus"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_467.title",
+      "body": "ev.leaf.03_467.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_467.c0",
+          "resultText": "ev.leaf.03_467.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-467",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-467-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_467.c1",
+          "resultText": "ev.leaf.03_467.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-467",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-467-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 467,
+          "last": 473
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-508",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "babylonia-cairus"
+        ],
+        "flags": [
+          "fl-leaf-03-467"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_508.title",
+      "body": "ev.leaf.05_508.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_508.c0",
+          "resultText": "ev.leaf.05_508.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-508",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-508-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_508.c1",
+          "resultText": "ev.leaf.05_508.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-508",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-508-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 508,
+          "last": 510
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-528",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "babylonia-cairus"
+        ],
+        "flags": [
+          "fl-leaf-05-508"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_528.title",
+      "body": "ev.leaf.05_528.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_528.c0",
+          "resultText": "ev.leaf.05_528.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-528",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-528-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_528.c1",
+          "resultText": "ev.leaf.05_528.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-528",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-528-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 528,
+          "last": 534
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-574",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "babylonia-cairus"
+        ],
+        "flags": [
+          "fl-leaf-05-528"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_574.title",
+      "body": "ev.leaf.05_574.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_574.c0",
+          "resultText": "ev.leaf.05_574.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-574",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-574-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_574.c1",
+          "resultText": "ev.leaf.05_574.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-574",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-574-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 574,
+          "last": 576
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-631",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "babylonia-cairus"
+        ],
+        "flags": [
+          "fl-leaf-05-574"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_631.title",
+      "body": "ev.leaf.05_631.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_631.c0",
+          "resultText": "ev.leaf.05_631.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-631",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-631-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_631.c1",
+          "resultText": "ev.leaf.05_631.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-631",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-631-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 631,
+          "last": 633
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1239",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "balc"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1239.title",
+      "body": "ev.leaf.03_1239.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1239.c0",
+          "resultText": "ev.leaf.03_1239.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1239",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1239-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1239.c1",
+          "resultText": "ev.leaf.03_1239.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1239",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1239-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1239,
+          "last": 1241
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-743",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_743.title",
+      "body": "ev.leaf.03_743.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_743.c0",
+          "resultText": "ev.leaf.03_743.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-743",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-743-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_743.c1",
+          "resultText": "ev.leaf.03_743.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-743",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-743-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 743,
+          "last": 743
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-824",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-03-743"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_824.title",
+      "body": "ev.leaf.04_824.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_824.c0",
+          "resultText": "ev.leaf.04_824.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-824",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-824-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_824.c1",
+          "resultText": "ev.leaf.04_824.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-824",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-824-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 824,
+          "last": 839
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-897",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-04-824"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_897.title",
+      "body": "ev.leaf.04_897.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_897.c0",
+          "resultText": "ev.leaf.04_897.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-897",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-897-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_897.c1",
+          "resultText": "ev.leaf.04_897.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-897",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-897-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 897,
+          "last": 925
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1773",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-04-897"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1773.title",
+      "body": "ev.leaf.04_1773.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1773.c0",
+          "resultText": "ev.leaf.04_1773.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1773",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1773-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1773.c1",
+          "resultText": "ev.leaf.04_1773.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1773",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1773-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1773,
+          "last": 1799
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2101",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-04-1773"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2101.title",
+      "body": "ev.leaf.04_2101.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2101.c0",
+          "resultText": "ev.leaf.04_2101.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2101",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2101-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2101.c1",
+          "resultText": "ev.leaf.04_2101.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2101",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2101-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2101,
+          "last": 2117
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1430",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-04-2101"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1430.title",
+      "body": "ev.leaf.05_1430.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1430.c0",
+          "resultText": "ev.leaf.05_1430.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1430",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1430-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1430.c1",
+          "resultText": "ev.leaf.05_1430.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1430",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1430-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1430,
+          "last": 1434
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1508",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "baldacum"
+        ],
+        "flags": [
+          "fl-leaf-05-1430"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1508.title",
+      "body": "ev.leaf.05_1508.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1508.c0",
+          "resultText": "ev.leaf.05_1508.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1508",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1508-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1508.c1",
+          "resultText": "ev.leaf.05_1508.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1508",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1508-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1508,
+          "last": 1508
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-3082",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "berrhoea"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_3082.title",
+      "body": "ev.leaf.04_3082.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_3082.c0",
+          "resultText": "ev.leaf.04_3082.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-3082",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-3082-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_3082.c1",
+          "resultText": "ev.leaf.04_3082.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-3082",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-3082-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 3082,
+          "last": 3100
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1659",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "berrhoea"
+        ],
+        "flags": [
+          "fl-leaf-04-3082"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1659.title",
+      "body": "ev.leaf.05_1659.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1659.c0",
+          "resultText": "ev.leaf.05_1659.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1659",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1659-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1659.c1",
+          "resultText": "ev.leaf.05_1659.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1659",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1659-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1659,
+          "last": 1659
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-427",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "bochara"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_427.title",
+      "body": "ev.leaf.04_427.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_427.c0",
+          "resultText": "ev.leaf.04_427.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-427",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-427-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_427.c1",
+          "resultText": "ev.leaf.04_427.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-427",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-427-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 427,
+          "last": 435
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-440",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "bochara"
+        ],
+        "flags": [
+          "fl-leaf-04-427"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_440.title",
+      "body": "ev.leaf.04_440.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_440.c0",
+          "resultText": "ev.leaf.04_440.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-440",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-440-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_440.c1",
+          "resultText": "ev.leaf.04_440.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-440",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-440-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 440,
+          "last": 440
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-665",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "bochara"
+        ],
+        "flags": [
+          "fl-leaf-04-440"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_665.title",
+      "body": "ev.leaf.04_665.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_665.c0",
+          "resultText": "ev.leaf.04_665.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-665",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-665-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_665.c1",
+          "resultText": "ev.leaf.04_665.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-665",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-665-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 665,
+          "last": 683
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2015",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "bochara"
+        ],
+        "flags": [
+          "fl-leaf-04-665"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2015.title",
+      "body": "ev.leaf.04_2015.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2015.c0",
+          "resultText": "ev.leaf.04_2015.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2015",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2015-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2015.c1",
+          "resultText": "ev.leaf.04_2015.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2015",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2015-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2015,
+          "last": 2025
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1251",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cabul"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1251.title",
+      "body": "ev.leaf.03_1251.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1251.c0",
+          "resultText": "ev.leaf.03_1251.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1251",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1251-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1251.c1",
+          "resultText": "ev.leaf.03_1251.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1251",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1251-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1251,
+          "last": 1251
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-7842",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cacanfu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_7842.title",
+      "body": "ev.leaf.02_7842.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_7842.c0",
+          "resultText": "ev.leaf.02_7842.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-7842",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-7842-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_7842.c1",
+          "resultText": "ev.leaf.02_7842.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-7842",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-7842-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 7842,
+          "last": 7848
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2693",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "caffa"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2693.title",
+      "body": "ev.leaf.04_2693.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2693.c0",
+          "resultText": "ev.leaf.04_2693.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2693",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2693-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2693.c1",
+          "resultText": "ev.leaf.04_2693.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2693",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2693-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2693,
+          "last": 2693
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-10030",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "caiju"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_10030.title",
+      "body": "ev.leaf.02_10030.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_10030.c0",
+          "resultText": "ev.leaf.02_10030.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10030",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10030-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_10030.c1",
+          "resultText": "ev.leaf.02_10030.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10030",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10030-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 10030,
+          "last": 10034
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-24750",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "calatu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_24750.title",
+      "body": "ev.leaf.02_24750.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_24750.c0",
+          "resultText": "ev.leaf.02_24750.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24750",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24750-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_24750.c1",
+          "resultText": "ev.leaf.02_24750.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24750",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24750-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 24750,
+          "last": 24762
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-32646",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cambaluc"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_32646.title",
+      "body": "ev.leaf.01_32646.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_32646.c0",
+          "resultText": "ev.leaf.01_32646.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-32646",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-32646-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_32646.c1",
+          "resultText": "ev.leaf.01_32646.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-32646",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-32646-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 32646,
+          "last": 32654
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-35941",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cambaluc"
+        ],
+        "flags": [
+          "fl-leaf-01-32646"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_35941.title",
+      "body": "ev.leaf.01_35941.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_35941.c0",
+          "resultText": "ev.leaf.01_35941.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-35941",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-35941-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_35941.c1",
+          "resultText": "ev.leaf.01_35941.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-35941",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-35941-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 35941,
+          "last": 35954
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-2184",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cambaluc"
+        ],
+        "flags": [
+          "fl-leaf-01-35941"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_2184.title",
+      "body": "ev.leaf.03_2184.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_2184.c0",
+          "resultText": "ev.leaf.03_2184.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2184",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2184-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_2184.c1",
+          "resultText": "ev.leaf.03_2184.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2184",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2184-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 2184,
+          "last": 2190
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-24250",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "campichu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_24250.title",
+      "body": "ev.leaf.01_24250.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_24250.c0",
+          "resultText": "ev.leaf.01_24250.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24250",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24250-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_24250.c1",
+          "resultText": "ev.leaf.01_24250.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24250",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24250-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 24250,
+          "last": 24257
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-23935",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "camul"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_23935.title",
+      "body": "ev.leaf.01_23935.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_23935.c0",
+          "resultText": "ev.leaf.01_23935.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23935",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23935-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_23935.c1",
+          "resultText": "ev.leaf.01_23935.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23935",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23935-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 23935,
+          "last": 23968
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-26640",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "caracoron"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_26640.title",
+      "body": "ev.leaf.01_26640.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_26640.c0",
+          "resultText": "ev.leaf.01_26640.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-26640",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-26640-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_26640.c1",
+          "resultText": "ev.leaf.01_26640.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-26640",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-26640-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 26640,
+          "last": 26651
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-25214",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "caracoron"
+        ],
+        "flags": [
+          "fl-leaf-01-26640"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_25214.title",
+      "body": "ev.leaf.02_25214.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_25214.c0",
+          "resultText": "ev.leaf.02_25214.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-25214",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-25214-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_25214.c1",
+          "resultText": "ev.leaf.02_25214.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-25214",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-25214-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 25214,
+          "last": 25253
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-22123",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "cascar"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_22123.title",
+      "body": "ev.leaf.01_22123.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_22123.c0",
+          "resultText": "ev.leaf.01_22123.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22123",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22123-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_22123.c1",
+          "resultText": "ev.leaf.01_22123.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22123",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22123-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 22123,
+          "last": 22134
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-28666",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "chandu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_28666.title",
+      "body": "ev.leaf.01_28666.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_28666.c0",
+          "resultText": "ev.leaf.01_28666.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-28666",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-28666-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_28666.c1",
+          "resultText": "ev.leaf.01_28666.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-28666",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-28666-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 28666,
+          "last": 28675
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-22816",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "charchan"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_22816.title",
+      "body": "ev.leaf.01_22816.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_22816.c0",
+          "resultText": "ev.leaf.01_22816.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22816",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22816-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_22816.c1",
+          "resultText": "ev.leaf.01_22816.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22816",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22816-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 22816,
+          "last": 22828
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-10148",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "chinghianfu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_10148.title",
+      "body": "ev.leaf.02_10148.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_10148.c0",
+          "resultText": "ev.leaf.02_10148.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10148",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10148-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_10148.c1",
+          "resultText": "ev.leaf.02_10148.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10148",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10148-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 10148,
+          "last": 10155
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-20646",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "coilum"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_20646.title",
+      "body": "ev.leaf.02_20646.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_20646.c0",
+          "resultText": "ev.leaf.02_20646.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-20646",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-20646-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_20646.c1",
+          "resultText": "ev.leaf.02_20646.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-20646",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-20646-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 20646,
+          "last": 20663
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1211",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "constantinopolis"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1211.title",
+      "body": "ev.leaf.03_1211.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1211.c0",
+          "resultText": "ev.leaf.03_1211.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1211",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1211-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1211.c1",
+          "resultText": "ev.leaf.03_1211.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1211",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1211-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1211,
+          "last": 1211
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1822",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "constantinopolis"
+        ],
+        "flags": [
+          "fl-leaf-03-1211"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1822.title",
+      "body": "ev.leaf.04_1822.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1822.c0",
+          "resultText": "ev.leaf.04_1822.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1822",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1822-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1822.c1",
+          "resultText": "ev.leaf.04_1822.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1822",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1822-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1822,
+          "last": 1832
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2794",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "constantinopolis"
+        ],
+        "flags": [
+          "fl-leaf-04-1822"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2794.title",
+      "body": "ev.leaf.04_2794.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2794.c0",
+          "resultText": "ev.leaf.04_2794.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2794",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2794-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2794.c1",
+          "resultText": "ev.leaf.04_2794.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2794",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2794-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2794,
+          "last": 2794
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1766",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "damascus"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1766.title",
+      "body": "ev.leaf.05_1766.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1766.c0",
+          "resultText": "ev.leaf.05_1766.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1766",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1766-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1766.c1",
+          "resultText": "ev.leaf.05_1766.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1766",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1766-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1766,
+          "last": 1766
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1774",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "damascus"
+        ],
+        "flags": [
+          "fl-leaf-05-1766"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1774.title",
+      "body": "ev.leaf.05_1774.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1774.c0",
+          "resultText": "ev.leaf.05_1774.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1774",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1774-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1774.c1",
+          "resultText": "ev.leaf.05_1774.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1774",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1774-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1774,
+          "last": 1774
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1899",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "damascus"
+        ],
+        "flags": [
+          "fl-leaf-05-1774"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1899.title",
+      "body": "ev.leaf.05_1899.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1899.c0",
+          "resultText": "ev.leaf.05_1899.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1899",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1899-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1899.c1",
+          "resultText": "ev.leaf.05_1899.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1899",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1899-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1899,
+          "last": 1899
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1351",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "delli"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1351.title",
+      "body": "ev.leaf.03_1351.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1351.c0",
+          "resultText": "ev.leaf.03_1351.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1351",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1351-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1351.c1",
+          "resultText": "ev.leaf.03_1351.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1351",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1351-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1351,
+          "last": 1351
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1477",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "delli"
+        ],
+        "flags": [
+          "fl-leaf-03-1351"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1477.title",
+      "body": "ev.leaf.03_1477.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1477.c0",
+          "resultText": "ev.leaf.03_1477.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1477",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1477-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1477.c1",
+          "resultText": "ev.leaf.03_1477.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1477",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1477-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1477,
+          "last": 1479
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-24493",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "dufar"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_24493.title",
+      "body": "ev.leaf.02_24493.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_24493.c0",
+          "resultText": "ev.leaf.02_24493.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24493",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24493-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_24493.c1",
+          "resultText": "ev.leaf.02_24493.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24493",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24493-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 24493,
+          "last": 24497
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1101",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "ephesus"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1101.title",
+      "body": "ev.leaf.03_1101.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1101.c0",
+          "resultText": "ev.leaf.03_1101.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1101",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1101-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1101.c1",
+          "resultText": "ev.leaf.03_1101.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1101",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1101-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1101,
+          "last": 1101
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-24392",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "esher"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_24392.title",
+      "body": "ev.leaf.02_24392.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_24392.c0",
+          "resultText": "ev.leaf.02_24392.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24392",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24392-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_24392.c1",
+          "resultText": "ev.leaf.02_24392.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24392",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-24392-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 24392,
+          "last": 24400
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-24564",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "etzina"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_24564.title",
+      "body": "ev.leaf.01_24564.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_24564.c0",
+          "resultText": "ev.leaf.01_24564.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24564",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24564-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_24564.c1",
+          "resultText": "ev.leaf.01_24564.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24564",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-24564-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 24564,
+          "last": 24578
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-13798",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "fuju"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_13798.title",
+      "body": "ev.leaf.02_13798.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_13798.c0",
+          "resultText": "ev.leaf.02_13798.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-13798",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-13798-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_13798.c1",
+          "resultText": "ev.leaf.02_13798.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-13798",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-13798-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 13798,
+          "last": 13809
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-10671",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kinsay"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_10671.title",
+      "body": "ev.leaf.02_10671.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_10671.c0",
+          "resultText": "ev.leaf.02_10671.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10671",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10671-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_10671.c1",
+          "resultText": "ev.leaf.02_10671.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10671",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10671-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 10671,
+          "last": 10673
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-10854",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kinsay"
+        ],
+        "flags": [
+          "fl-leaf-02-10671"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_10854.title",
+      "body": "ev.leaf.02_10854.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_10854.c0",
+          "resultText": "ev.leaf.02_10854.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10854",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10854-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_10854.c1",
+          "resultText": "ev.leaf.02_10854.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10854",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-10854-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 10854,
+          "last": 10859
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-11310",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kinsay"
+        ],
+        "flags": [
+          "fl-leaf-02-10854"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_11310.title",
+      "body": "ev.leaf.02_11310.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_11310.c0",
+          "resultText": "ev.leaf.02_11310.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-11310",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-11310-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_11310.c1",
+          "resultText": "ev.leaf.02_11310.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-11310",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-11310-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 11310,
+          "last": 11314
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-2292",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kinsay"
+        ],
+        "flags": [
+          "fl-leaf-02-11310"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_2292.title",
+      "body": "ev.leaf.03_2292.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_2292.c0",
+          "resultText": "ev.leaf.03_2292.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2292",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2292-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_2292.c1",
+          "resultText": "ev.leaf.03_2292.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2292",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-2292-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 2292,
+          "last": 2292
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1263",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kiovia"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1263.title",
+      "body": "ev.leaf.04_1263.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1263.c0",
+          "resultText": "ev.leaf.04_1263.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1263",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1263-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1263.c1",
+          "resultText": "ev.leaf.04_1263.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1263",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1263-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1263,
+          "last": 1281
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1706",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "kiovia"
+        ],
+        "flags": [
+          "fl-leaf-04-1263"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1706.title",
+      "body": "ev.leaf.04_1706.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1706.c0",
+          "resultText": "ev.leaf.04_1706.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1706",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1706-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1706.c1",
+          "resultText": "ev.leaf.04_1706.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1706",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1706-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1706,
+          "last": 1708
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-869",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "mecha"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_869.title",
+      "body": "ev.leaf.05_869.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_869.c0",
+          "resultText": "ev.leaf.05_869.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-869",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-869-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_869.c1",
+          "resultText": "ev.leaf.05_869.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-869",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-869-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 869,
+          "last": 877
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-999",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "mecha"
+        ],
+        "flags": [
+          "fl-leaf-05-869"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_999.title",
+      "body": "ev.leaf.05_999.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_999.c0",
+          "resultText": "ev.leaf.05_999.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-999",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-999-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_999.c1",
+          "resultText": "ev.leaf.05_999.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-999",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-999-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 999,
+          "last": 1003
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1042",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "mecha"
+        ],
+        "flags": [
+          "fl-leaf-05-999"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1042.title",
+      "body": "ev.leaf.05_1042.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1042.c0",
+          "resultText": "ev.leaf.05_1042.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1042",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1042-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1042.c1",
+          "resultText": "ev.leaf.05_1042.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1042",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1042-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1042,
+          "last": 1046
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1272",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "medina"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1272.title",
+      "body": "ev.leaf.05_1272.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1272.c0",
+          "resultText": "ev.leaf.05_1272.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1272",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1272-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1272.c1",
+          "resultText": "ev.leaf.05_1272.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1272",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1272-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1272,
+          "last": 1274
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-05-1375",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "medina"
+        ],
+        "flags": [
+          "fl-leaf-05-1272"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.05_1375.title",
+      "body": "ev.leaf.05_1375.body",
+      "choices": [
+        {
+          "label": "ev.leaf.05_1375.c0",
+          "resultText": "ev.leaf.05_1375.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1375",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1375-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.05_1375.c1",
+          "resultText": "ev.leaf.05_1375.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1375",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-05-1375-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-jubayr",
+          "sourceFile": "05",
+          "first": 1375,
+          "last": 1379
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1928",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "melibar"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1928.title",
+      "body": "ev.leaf.03_1928.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1928.c0",
+          "resultText": "ev.leaf.03_1928.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1928",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1928-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1928.c1",
+          "resultText": "ev.leaf.03_1928.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1928",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1928-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1928,
+          "last": 1930
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1934",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "melibar"
+        ],
+        "flags": [
+          "fl-leaf-03-1928"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1934.title",
+      "body": "ev.leaf.03_1934.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1934.c0",
+          "resultText": "ev.leaf.03_1934.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1934",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1934-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1934.c1",
+          "resultText": "ev.leaf.03_1934.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1934",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1934-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1934,
+          "last": 1934
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-551",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "merva"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_551.title",
+      "body": "ev.leaf.04_551.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_551.c0",
+          "resultText": "ev.leaf.04_551.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-551",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-551-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_551.c1",
+          "resultText": "ev.leaf.04_551.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-551",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-551-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 551,
+          "last": 565
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1935",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "moscovia"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1935.title",
+      "body": "ev.leaf.04_1935.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1935.c0",
+          "resultText": "ev.leaf.04_1935.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1935",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1935-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1935.c1",
+          "resultText": "ev.leaf.04_1935.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1935",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1935-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1935,
+          "last": 1947
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-26086",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "novogardia"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_26086.title",
+      "body": "ev.leaf.02_26086.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_26086.c0",
+          "resultText": "ev.leaf.02_26086.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-26086",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-26086-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_26086.c1",
+          "resultText": "ev.leaf.02_26086.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-26086",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-26086-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 26086,
+          "last": 26091
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1021",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "novogardia"
+        ],
+        "flags": [
+          "fl-leaf-02-26086"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1021.title",
+      "body": "ev.leaf.04_1021.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1021.c0",
+          "resultText": "ev.leaf.04_1021.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1021",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1021-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1021.c1",
+          "resultText": "ev.leaf.04_1021.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1021",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1021-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1021,
+          "last": 1021
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1754",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "novogardia"
+        ],
+        "flags": [
+          "fl-leaf-04-1021"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1754.title",
+      "body": "ev.leaf.04_1754.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1754.c0",
+          "resultText": "ev.leaf.04_1754.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1754",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1754-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1754.c1",
+          "resultText": "ev.leaf.04_1754.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1754",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1754-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1754,
+          "last": 1754
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-801",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "ormus"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_801.title",
+      "body": "ev.leaf.03_801.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_801.c0",
+          "resultText": "ev.leaf.03_801.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-801",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-801-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_801.c1",
+          "resultText": "ev.leaf.03_801.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-801",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-801-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 801,
+          "last": 801
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1029",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "ormus"
+        ],
+        "flags": [
+          "fl-leaf-03-801"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1029.title",
+      "body": "ev.leaf.03_1029.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1029.c0",
+          "resultText": "ev.leaf.03_1029.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1029",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1029-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1029.c1",
+          "resultText": "ev.leaf.03_1029.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1029",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1029-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1029,
+          "last": 1029
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-16464",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "pentam"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_16464.title",
+      "body": "ev.leaf.02_16464.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_16464.c0",
+          "resultText": "ev.leaf.02_16464.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-16464",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-16464-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_16464.c1",
+          "resultText": "ev.leaf.02_16464.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-16464",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-16464-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 16464,
+          "last": 16471
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-23449",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "sachiu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_23449.title",
+      "body": "ev.leaf.01_23449.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_23449.c0",
+          "resultText": "ev.leaf.01_23449.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23449",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23449-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_23449.c1",
+          "resultText": "ev.leaf.01_23449.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23449",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-23449-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 23449,
+          "last": 23462
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-22254",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "samarcanda"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_22254.title",
+      "body": "ev.leaf.01_22254.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_22254.c0",
+          "resultText": "ev.leaf.01_22254.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22254",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22254-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_22254.c1",
+          "resultText": "ev.leaf.01_22254.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22254",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-22254-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 22254,
+          "last": 22291
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2755",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "samarcanda"
+        ],
+        "flags": [
+          "fl-leaf-01-22254"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2755.title",
+      "body": "ev.leaf.04_2755.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2755.c0",
+          "resultText": "ev.leaf.04_2755.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2755",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2755-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2755.c1",
+          "resultText": "ev.leaf.04_2755.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2755",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2755-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2755,
+          "last": 2757
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-20349",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "sapurgan"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_20349.title",
+      "body": "ev.leaf.01_20349.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_20349.c0",
+          "resultText": "ev.leaf.01_20349.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-20349",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-20349-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_20349.c1",
+          "resultText": "ev.leaf.01_20349.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-20349",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-20349-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 20349,
+          "last": 20355
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-3208",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "sindafu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_3208.title",
+      "body": "ev.leaf.02_3208.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_3208.c0",
+          "resultText": "ev.leaf.02_3208.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-3208",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-3208-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_3208.c1",
+          "resultText": "ev.leaf.02_3208.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-3208",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-3208-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 3208,
+          "last": 3220
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-02-8184",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "sinjumatu"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.02_8184.title",
+      "body": "ev.leaf.02_8184.body",
+      "choices": [
+        {
+          "label": "ev.leaf.02_8184.c0",
+          "resultText": "ev.leaf.02_8184.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-8184",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-8184-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.02_8184.c1",
+          "resultText": "ev.leaf.02_8184.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-8184",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-02-8184-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "02",
+          "first": 8184,
+          "last": 8193
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1083",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "smyrna"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1083.title",
+      "body": "ev.leaf.03_1083.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1083.c0",
+          "resultText": "ev.leaf.03_1083.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1083",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1083-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1083.c1",
+          "resultText": "ev.leaf.03_1083.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1083",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1083-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1083,
+          "last": 1085
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-03-1091",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "smyrna"
+        ],
+        "flags": [
+          "fl-leaf-03-1083"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.03_1091.title",
+      "body": "ev.leaf.03_1091.body",
+      "choices": [
+        {
+          "label": "ev.leaf.03_1091.c0",
+          "resultText": "ev.leaf.03_1091.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1091",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1091-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.03_1091.c1",
+          "resultText": "ev.leaf.03_1091.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1091",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-03-1091-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-battuta",
+          "sourceFile": "03",
+          "first": 1091,
+          "last": 1091
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-844",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tana-azov"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_844.title",
+      "body": "ev.leaf.04_844.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_844.c0",
+          "resultText": "ev.leaf.04_844.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-844",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-844-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_844.c1",
+          "resultText": "ev.leaf.04_844.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-844",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-844-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 844,
+          "last": 852
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1516",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tana-azov"
+        ],
+        "flags": [
+          "fl-leaf-04-844"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1516.title",
+      "body": "ev.leaf.04_1516.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1516.c0",
+          "resultText": "ev.leaf.04_1516.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1516",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1516-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1516.c1",
+          "resultText": "ev.leaf.04_1516.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1516",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1516-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1516,
+          "last": 1516
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2454",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tana-azov"
+        ],
+        "flags": [
+          "fl-leaf-04-1516"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2454.title",
+      "body": "ev.leaf.04_2454.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2454.c0",
+          "resultText": "ev.leaf.04_2454.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2454",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2454-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2454.c1",
+          "resultText": "ev.leaf.04_2454.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2454",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2454-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2454,
+          "last": 2454
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-2645",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tana-azov"
+        ],
+        "flags": [
+          "fl-leaf-04-2454"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_2645.title",
+      "body": "ev.leaf.04_2645.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_2645.c0",
+          "resultText": "ev.leaf.04_2645.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2645",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2645-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_2645.c1",
+          "resultText": "ev.leaf.04_2645.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2645",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-2645-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 2645,
+          "last": 2645
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1208",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tana-azov"
+        ],
+        "flags": [
+          "fl-leaf-04-2645"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1208.title",
+      "body": "ev.leaf.04_1208.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1208.c0",
+          "resultText": "ev.leaf.04_1208.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1208",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1208-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1208.c1",
+          "resultText": "ev.leaf.04_1208.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1208",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1208-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1208,
+          "last": 1210
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-16100",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tauris"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_16100.title",
+      "body": "ev.leaf.01_16100.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_16100.c0",
+          "resultText": "ev.leaf.01_16100.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-16100",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-16100-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_16100.c1",
+          "resultText": "ev.leaf.01_16100.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-16100",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-16100-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 16100,
+          "last": 16108
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-04-1476",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "tauris"
+        ],
+        "flags": [
+          "fl-leaf-01-16100"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.04_1476.title",
+      "body": "ev.leaf.04_1476.body",
+      "choices": [
+        {
+          "label": "ev.leaf.04_1476.c0",
+          "resultText": "ev.leaf.04_1476.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1476",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1476-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.04_1476.c1",
+          "resultText": "ev.leaf.04_1476.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1476",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-04-1476-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "ibn-fadlan",
+          "sourceFile": "04",
+          "first": 1476,
+          "last": 1485
+        }
+      }
+    },
+    {
+      "id": "ev-leaf-01-14071",
+      "kind": "site",
+      "when": {
+        "cities": [
+          "trapezus"
+        ]
+      },
+      "once": true,
+      "title": "ev.leaf.01_14071.title",
+      "body": "ev.leaf.01_14071.body",
+      "choices": [
+        {
+          "label": "ev.leaf.01_14071.c0",
+          "resultText": "ev.leaf.01_14071.c0.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-14071",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-14071-0",
+              "reason": "encounter"
+            }
+          ]
+        },
+        {
+          "label": "ev.leaf.01_14071.c1",
+          "resultText": "ev.leaf.01_14071.c1.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-14071",
+              "reason": "encounter"
+            },
+            {
+              "op": "flag",
+              "value": "fl-leaf-01-14071-1",
+              "reason": "encounter"
+            }
+          ]
+        }
+      ],
+      "lore": {
+        "origin": "hybrid",
+        "ref": {
+          "book": "marco-polo",
+          "sourceFile": "01",
+          "first": 14071,
+          "last": 14089
+        }
+      }
+    }
+  ]
+}

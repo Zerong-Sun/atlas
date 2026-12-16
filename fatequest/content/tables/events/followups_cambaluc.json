@@ -56,12 +56,7 @@
         }
       ],
       "lore": {
-        "placeId": "cambaluc",
-        "origin": "source",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b2-c022"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -127,12 +122,13 @@
         }
       ],
       "lore": {
-        "placeId": "cambaluc",
-        "origin": "source",
+        "placeId": "cambaluc-2",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b2-c022"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -194,12 +190,13 @@
         }
       ],
       "lore": {
-        "placeId": "cambaluc",
-        "origin": "source",
+        "origin": "hybrid",
+        "placeId": "palace-of-the-great-kaan",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b2-c022"
-        }
+          "chapterId": "v1-b2-c010"
+        },
+        "reviewed": true
       }
     },
     {

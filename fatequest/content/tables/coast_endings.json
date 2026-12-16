@@ -1,0 +1,70 @@
+{
+  "contentVersion": 1,
+  "table": "endings",
+  "records": [
+    {
+      "id": "end-coast-europe",
+      "layer": 2,
+      "name": "end.coast.europe.name",
+      "conditions": {
+        "visitedCities": 5,
+        "flags": [
+          "fl-coast-europe"
+        ]
+      },
+      "epilogue": "end.coast.europe.epilogue",
+      "variables": [
+        "lastCity"
+      ],
+      "sticker": "st-coast-europe"
+    },
+    {
+      "id": "end-coast-maghreb",
+      "layer": 2,
+      "name": "end.coast.maghreb.name",
+      "conditions": {
+        "visitedCities": 5,
+        "flags": [
+          "fl-coast-maghreb"
+        ]
+      },
+      "epilogue": "end.coast.maghreb.epilogue",
+      "variables": [
+        "lastCity"
+      ],
+      "sticker": "st-coast-maghreb"
+    },
+    {
+      "id": "end-coast-eastafrica",
+      "layer": 2,
+      "name": "end.coast.eastafrica.name",
+      "conditions": {
+        "visitedCities": 5,
+        "flags": [
+          "fl-coast-eastafrica"
+        ]
+      },
+      "epilogue": "end.coast.eastafrica.epilogue",
+      "variables": [
+        "lastCity"
+      ],
+      "sticker": "st-coast-eastafrica"
+    },
+    {
+      "id": "end-coast-ocean",
+      "layer": 2,
+      "name": "end.coast.ocean.name",
+      "conditions": {
+        "visitedCities": 5,
+        "flags": [
+          "fl-coast-ocean"
+        ]
+      },
+      "epilogue": "end.coast.ocean.epilogue",
+      "variables": [
+        "lastCity"
+      ],
+      "sticker": "st-coast-ocean"
+    }
+  ]
+}

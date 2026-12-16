@@ -2,127 +2,124 @@
 unit: tauris
 lang: zh
 source: en
-source_rev: e1d1027e74e0
-status: translated
-translator: 人工校译
+source_rev: 83ce9c174ca0
+status: draft
 notes: >
-  使用自然、清楚的现代中文；正文分段，人物对白口语自然，风土细节从人物当下目的和行动中带出。保留英文源文事实、数字、专名和实际玩法效果；传闻、转述与亲历要分清。
-  Christendom 作「基督教国」不作「西方」；数字关系照搬不改写。
-  地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
+  据游记中的商贸与果园描写取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/tauris.md。
 
 stamps:
-  ev.tauris.inkstone.result.day: 688b2626edf9
-  ev.tauris.inkstone.result.names: bf79b9b6ea90
-  ev.tauris.inkstone.choice.day: d39ceebdb631
-  ev.tauris.inkstone.choice.names: 256380d9c858
-  ev.tauris.inkstone.body: 5e5e9431d9af
-  ev.tauris.inkstone.title: ff7005cd4407
   city.tauris.name: 0d76dc9ff8f7
-  ev.tauris.a.choice.merchants: 82b85745c54b
-  ev.tauris.a.choice.pearls: a8af23420e99
-  ev.tauris.a.choice.view: bf6dd680bfc1
-  ev.tauris.b.choice.browse: ff34c8e44c28
-  ev.tauris.b.choice.dragoman: 9f71d2bb00c3
-  ev.tauris.b.choice.latin: 04b5ed13a65e
-  ev.tauris.c.choice.fruit: 59d28feca441
-  ev.tauris.c.choice.rest: e49874cbbdf2
-  ev.tauris.c.choice.wander: 7c1066a09d25
-  ev.tauris.entry.choice.customs: 88ef04d4b0e9
-  ev.tauris.entry.choice.lore: 711481aabdbf
-  ev.tauris.entry.choice.market: ebdd7e4cfebe
-  ev.tauris.mentor_tarot.body: d8d003c14c45
-  ev.tauris.mentor_tarot.choice.ask: 7e60272a748e
-  ev.tauris.mentor_tarot.choice.learn: f5cd530a4e40
-  ev.tauris.mentor_tarot.title: 2e2eb9638aed
-  ev.tauris.a.body: bef56b9e62ed
-  ev.tauris.a.title: 454e9f4a9d75
-  ev.tauris.b.body: 6cdb276789ed
-  ev.tauris.b.title: 02046c6d33be
-  ev.tauris.c.body: 3ab209b7aa02
-  ev.tauris.c.title: 66f3edd86e5e
-  ev.tauris.entry.body: ba1c08785d9b
-  ev.tauris.entry.title: 69a01a5f26c2
-  ev.ev_tauris_entry.choice_1_result: 0927185dd573
-  ev.ev_tauris_entry.choice_2_result: 1f18b4c97d94
-  ev.ev_tauris_entry.choice_3_result: 079e3ee5b52a
-  ev.ev_tauris_mentor_tarot.choice_1_result: 628678471603
-  ev.ev_tauris_mentor_tarot.choice_2_result: fd52cf98fd90
-  ev.ev_tauris_mentor_tarot.choice_3_result: ac6356ab7b83
-  ev.ev_tauris_mentor_astrodice.choice_1_result: 9ab5620be1de
-  ev.ev_tauris_mentor_astrodice.choice_2_result: 0f895458456c
-  ev.ev_tauris_a.choice_1_result: 2ffa7dcf96d5
-  ev.ev_tauris_a.choice_2_result: 98caea91b24b
-  ev.ev_tauris_a.choice_3_result: dd9a61d9398b
-  ev.ev_tauris_b.choice_1_result: 62eee165420b
-  ev.ev_tauris_b.choice_2_result: e24cd68bc715
-  ev.ev_tauris_b.choice_3_result: e73b3f2c0a30
-  ev.ev_tauris_c.choice_1_result: 65ea60941d7e
-  ev.ev_tauris_c.choice_2_result: 0dc771bec66e
-  ev.ev_tauris_c.choice_3_result: 518ac682e6b0
-  ev.ev_tauris_consequence_a.title: 162241c716f7
-  ev.ev_tauris_consequence_a.body: 8c9b38ada0ac
-  ev.ev_tauris_consequence_a.choice_1: ed6a732013c8
-  ev.ev_tauris_consequence_a.choice_1_result: 8ff0089e06e6
-  ev.ev_tauris_consequence_a.choice_2: a952da41c125
-  ev.ev_tauris_consequence_a.choice_2_result: 842e7ba1faf6
-  ev.ev_tauris_consequence_a_resolution.title: 65afe630818e
-  ev.ev_tauris_consequence_a_resolution.body: a8f38235dea1
-  ev.ev_tauris_consequence_a_resolution.choice_1: 5195775dd904
-  ev.ev_tauris_consequence_a_resolution.choice_1_result: 42c9f8109dd5
-  ev.ev_tauris_consequence_b.title: 48cb34b72ad8
-  ev.ev_tauris_consequence_b.body: 7e5578e2abcb
-  ev.ev_tauris_consequence_b.choice_1: 1396e5cb4f0b
-  ev.ev_tauris_consequence_b.choice_1_result: 8c74d2cf2677
-  ev.ev_tauris_consequence_b.choice_2: 88c5b8b380f4
-  ev.ev_tauris_consequence_b.choice_2_result: 7e9996539ead
-  ev.ev_tauris_consequence_b_resolution.title: a4515f92a4e1
-  ev.ev_tauris_consequence_b_resolution.body: a7185a4c00da
-  ev.ev_tauris_consequence_b_resolution.choice_1: f5b4ea299aa5
-  ev.ev_tauris_consequence_b_resolution.choice_1_result: 7e9d0b89ab98
-  ev.ev_tauris_a_merchants_followup.title: 417a0e4d00b1
-  ev.ev_tauris_a_merchants_followup.body: 8522f35b4b67
-  ev.ev_tauris_a_merchants_followup.choice_1: 213f317c25f6
-  ev.ev_tauris_a_merchants_followup.choice_1_result: 3b978b11fc2e
-  ev.ev_tauris_a_merchants_followup.choice_2: ba38d47006a5
-  ev.ev_tauris_a_merchants_followup.choice_2_result: d65d2aba78d9
-  ev.ev_tauris_a_merchants_followup.choice_3: 46b7871a9d1a
-  ev.ev_tauris_a_merchants_followup.choice_3_result: dc48283ee4ce
-  ev.ev_tauris_b_followup.title: b46115d2f272
-  ev.ev_tauris_b_followup.body: 78b1eda1e6f2
-  ev.ev_tauris_b_followup.choice_1: a8af23420e99
-  ev.ev_tauris_b_followup.choice_1_result: 7a4c47ead970
-  ev.ev_tauris_b_followup.choice_2: 454ee6e741a5
-  ev.ev_tauris_b_followup.choice_2_result: 2466cd34b423
-  ev.ev_tauris_b_followup.choice_3: 203810d1f850
-  ev.ev_tauris_b_followup.choice_3_result: 53050e115f86
-  ev.ev_tauris_c_followup.title: 5d7047e10a58
-  ev.ev_tauris_c_followup.body: 3e291b43a9c8
-  ev.ev_tauris_c_followup.choice_1: a544f41fe191
-  ev.ev_tauris_c_followup.choice_1_result: f62dbfa8c02b
-  ev.ev_tauris_c_followup.choice_2: 1c3657cc2c17
-  ev.ev_tauris_c_followup.choice_2_result: 8ef7eb6b101a
-  ev.ev_tauris_c_followup.choice_3: 839baa517745
-  ev.ev_tauris_c_followup.choice_3_result: cbda84a37202
-  ev.ev_tauris_mentor_followup.title: ff9d67cdca2d
-  ev.ev_tauris_mentor_followup.body: 8f692f45f70b
-  ev.ev_tauris_mentor_followup.choice_1: f6761c3c3bbe
-  ev.ev_tauris_mentor_followup.choice_1_result: 1f4c1bdcbb47
-  ev.ev_tauris_mentor_followup.choice_2: 4de9266a81c1
-  ev.ev_tauris_mentor_followup.choice_2_result: 9de9fe0698cd
-  ev.ev_tauris_mentor_followup.choice_3: 204ef81cd376
-  ev.ev_tauris_mentor_followup.choice_3_result: 9f983873ceb6
-  ev.ev_tauris_mentor_astrodice_followup.title: a1d7ed5f7e13
-  ev.ev_tauris_mentor_astrodice_followup.body: b55ff9f9a849
-  ev.ev_tauris_mentor_astrodice_followup.choice_1: 676043ea2eb3
-  ev.ev_tauris_mentor_astrodice_followup.choice_1_result: 81bc5034d9a0
-  ev.ev_tauris_mentor_astrodice_followup.choice_2: 8a216e373e1b
-  ev.ev_tauris_mentor_astrodice_followup.choice_2_result: b1dd89295ad9
-  ev.ev_tauris_mentor_astrodice_followup.choice_3: 15aa3c0d1749
-  ev.ev_tauris_mentor_astrodice_followup.choice_3_result: c546ea588236
-  ev.ev_tauris_consequence_a_resolution.choice_2: 277dbb9be3fc
-  ev.ev_tauris_consequence_a_resolution.choice_2_result: 3f59031b0792
-  ev.ev_tauris_consequence_b_resolution.choice_2: 86ff0a76501e
-  ev.ev_tauris_consequence_b_resolution.choice_2_result: 3e3476e11aa3
+  ev.tauris.a.choice.merchants: acb720402926
+  ev.tauris.a.choice.pearls: c2567525cf40
+  ev.tauris.a.choice.view: 47323ec3a174
+  ev.tauris.b.choice.browse: 8096280636e0
+  ev.tauris.b.choice.dragoman: 5c63aade044c
+  ev.tauris.b.choice.latin: 66b389bd6604
+  ev.tauris.c.choice.fruit: b171d3b04545
+  ev.tauris.c.choice.rest: f663789a53cb
+  ev.tauris.c.choice.wander: 0fc6a503ec6c
+  ev.tauris.entry.choice.customs: c455da573f31
+  ev.tauris.entry.choice.lore: 2053affc3256
+  ev.tauris.entry.choice.market: 99bfd642987b
+  ev.tauris.mentor_tarot.body: d6d6fca4cf7b
+  ev.tauris.mentor_tarot.choice.ask: dd5b162f01f9
+  ev.tauris.mentor_tarot.choice.learn: dc95d99a281e
+  ev.tauris.mentor_tarot.title: 151c08cda302
+  ev.tauris.a.body: b94edd1abc70
+  ev.tauris.a.title: a682157fced9
+  ev.tauris.b.body: ad44e21b0ca6
+  ev.tauris.b.title: 2dd0de9b56c5
+  ev.tauris.c.body: eef9440fc524
+  ev.tauris.c.title: 12bb8d7751e3
+  ev.tauris.entry.body: 56c673475e08
+  ev.tauris.entry.title: f681b46d9e67
+  ev.ev_tauris_entry.choice_1_result: ed8bd2f8749c
+  ev.ev_tauris_entry.choice_2_result: f73c76d00a2b
+  ev.ev_tauris_entry.choice_3_result: 7f7e7ceb83a4
+  ev.ev_tauris_mentor_tarot.choice_1_result: 22345c6ee28d
+  ev.ev_tauris_mentor_tarot.choice_2_result: 10115fe44637
+  ev.ev_tauris_mentor_tarot.choice_3_result: 8cff8ce71ab9
+  ev.ev_tauris_mentor_astrodice.choice_1_result: ee946b0fb6ee
+  ev.ev_tauris_mentor_astrodice.choice_2_result: 74ab62e22d8d
+  ev.ev_tauris_a.choice_1_result: ecdf06f49d7b
+  ev.ev_tauris_a.choice_2_result: fc0bc290f123
+  ev.ev_tauris_a.choice_3_result: f334b48760fc
+  ev.ev_tauris_b.choice_1_result: 26bfa3eedc00
+  ev.ev_tauris_b.choice_2_result: 79ab09015b9c
+  ev.ev_tauris_b.choice_3_result: 24b92473f10d
+  ev.ev_tauris_c.choice_1_result: 7c0556bd0b5a
+  ev.ev_tauris_c.choice_2_result: 8c6c7c5e8612
+  ev.ev_tauris_c.choice_3_result: 45d7158b9171
+  ev.ev_tauris_consequence_a.title: 7c3f7880072b
+  ev.ev_tauris_consequence_a.body: 14cc6a07d7a3
+  ev.ev_tauris_consequence_a.choice_1: e962401781e1
+  ev.ev_tauris_consequence_a.choice_1_result: 7372a5eee857
+  ev.ev_tauris_consequence_a.choice_2: a0d870021096
+  ev.ev_tauris_consequence_a.choice_2_result: b52e06b611eb
+  ev.ev_tauris_consequence_a_resolution.title: 3a03f47e0911
+  ev.ev_tauris_consequence_a_resolution.body: 37fd2bbdeacf
+  ev.ev_tauris_consequence_a_resolution.choice_1: 8175bd8df3c7
+  ev.ev_tauris_consequence_a_resolution.choice_1_result: cd5bb9679969
+  ev.ev_tauris_consequence_b.title: bba449947c60
+  ev.ev_tauris_consequence_b.body: c06b08eeb406
+  ev.ev_tauris_consequence_b.choice_1: d14307c108da
+  ev.ev_tauris_consequence_b.choice_1_result: 148bea764cb2
+  ev.ev_tauris_consequence_b.choice_2: 2007cc046a79
+  ev.ev_tauris_consequence_b.choice_2_result: 907c28a0338c
+  ev.ev_tauris_consequence_b_resolution.title: 53173c6740ed
+  ev.ev_tauris_consequence_b_resolution.body: f77703ca18cd
+  ev.ev_tauris_consequence_b_resolution.choice_1: 081a146757e1
+  ev.ev_tauris_consequence_b_resolution.choice_1_result: 9c8990e74831
+  ev.ev_tauris_a_merchants_followup.title: e3f4d736f0e2
+  ev.ev_tauris_a_merchants_followup.body: 2b20ef524029
+  ev.ev_tauris_a_merchants_followup.choice_1: 67990a1987e4
+  ev.ev_tauris_a_merchants_followup.choice_1_result: cedc289b828d
+  ev.ev_tauris_a_merchants_followup.choice_2: d089a825c2a0
+  ev.ev_tauris_a_merchants_followup.choice_2_result: a514141428e7
+  ev.ev_tauris_a_merchants_followup.choice_3: 25d0883068a8
+  ev.ev_tauris_a_merchants_followup.choice_3_result: df234a25c563
+  ev.ev_tauris_b_followup.title: 9226e613d35a
+  ev.ev_tauris_b_followup.body: 49cc1dd7fda2
+  ev.ev_tauris_b_followup.choice_1: 7acfd6eef814
+  ev.ev_tauris_b_followup.choice_1_result: e0719371fb28
+  ev.ev_tauris_b_followup.choice_2: fc2e6beaf55a
+  ev.ev_tauris_b_followup.choice_2_result: 8093e0b51552
+  ev.ev_tauris_b_followup.choice_3: 79770fb85737
+  ev.ev_tauris_b_followup.choice_3_result: 15a3dd0d0701
+  ev.ev_tauris_c_followup.title: c880fe6de230
+  ev.ev_tauris_c_followup.body: c7d75fc6fb7b
+  ev.ev_tauris_c_followup.choice_1: 751a432f65d9
+  ev.ev_tauris_c_followup.choice_1_result: 07dea82397ad
+  ev.ev_tauris_c_followup.choice_2: 79238eed7ff9
+  ev.ev_tauris_c_followup.choice_2_result: ee060580994c
+  ev.ev_tauris_c_followup.choice_3: 53c5cde71295
+  ev.ev_tauris_c_followup.choice_3_result: d018a8171c6c
+  ev.ev_tauris_mentor_followup.title: c502d332f781
+  ev.ev_tauris_mentor_followup.body: 60820acef2e8
+  ev.ev_tauris_mentor_followup.choice_1: 9bbf2ce6b439
+  ev.ev_tauris_mentor_followup.choice_1_result: 17e59722c709
+  ev.ev_tauris_mentor_followup.choice_2: 40252a70a36f
+  ev.ev_tauris_mentor_followup.choice_2_result: 05d1931f9a0a
+  ev.ev_tauris_mentor_followup.choice_3: 89ea15704687
+  ev.ev_tauris_mentor_followup.choice_3_result: 923a9f1f1a7c
+  ev.ev_tauris_mentor_astrodice_followup.title: 4917949034df
+  ev.ev_tauris_mentor_astrodice_followup.body: 9f6f9b8c7912
+  ev.ev_tauris_mentor_astrodice_followup.choice_1: 6c97832d785b
+  ev.ev_tauris_mentor_astrodice_followup.choice_1_result: 29798cc19be1
+  ev.ev_tauris_mentor_astrodice_followup.choice_2: cff2057b3c05
+  ev.ev_tauris_mentor_astrodice_followup.choice_2_result: 47f1f7a7197a
+  ev.ev_tauris_mentor_astrodice_followup.choice_3: ff3e9dd66bfb
+  ev.ev_tauris_mentor_astrodice_followup.choice_3_result: e34843f042a5
+  ev.ev_tauris_consequence_a_resolution.choice_2: 98420fd43761
+  ev.ev_tauris_consequence_a_resolution.choice_2_result: 0d1c8f4aa240
+  ev.ev_tauris_consequence_b_resolution.choice_2: fc3f4cb13ac6
+  ev.ev_tauris_consequence_b_resolution.choice_2_result: 58c7b1b8f960
+  ev.tauris.inkstone.title: c68132de2b65
+  ev.tauris.inkstone.body: 41b9daa29368
+  ev.tauris.inkstone.choice.names: 04a557c0245f
+  ev.tauris.inkstone.choice.day: 2961c894e0ba
+  ev.tauris.inkstone.result.names: c34cf4529c06
+  ev.tauris.inkstone.result.day: 5e0fb6751167
 ---
 
 ## city.tauris.name
@@ -131,504 +128,512 @@ stamps:
 
 ## ev.tauris.a.choice.merchants
 
-问商人去报达与特拉布宗的路
+“二位画给我看，报达和特拉布宗各在哪儿？”
 
 ## ev.tauris.a.choice.pearls
 
-花 135 银买整件珍珠商货
+买下整包珍珠，连脚边那颗也算上（135 银）
 
 ## ev.tauris.a.choice.view
 
-花一天走上市集上方的小山
+上山看驮队往哪儿走（一天）
 
 ## ev.tauris.b.choice.browse
 
-听北路客人讲喀法
+“喀法在哪儿？你们怎么讲价？”
 
 ## ev.tauris.b.choice.dragoman
 
-花二十天、20 银跟米丽亚姆学波斯语
+“我付 20 银。教我二十天波斯语。”
 
 ## ev.tauris.b.choice.latin
 
-问西来的商人去君士坦丁堡的路
+用波斯语问清单价，再问西客去君士坦丁堡的路
 
 ## ev.tauris.c.choice.fruit
 
-花 1.2 银买一小包果干
+买小包果干带走（1.2 银）
 
 ## ev.tauris.c.choice.rest
 
-在希琳家园子里歇两周
+在树下住两周，替希琳听水
 
 ## ev.tauris.c.choice.wander
 
-跟希琳沿坎儿井水渠走走
+“躺在这儿，能听见哪儿的水？”
 
 ## ev.tauris.entry.choice.customs
 
-花两天登记查货
+去秤房查同一队的货
 
 ## ev.tauris.entry.choice.lore
 
-留一天听挑夫讲旧街巷
+请挑夫带你去井边
 
 ## ev.tauris.entry.choice.market
 
-花 145.8 银买法拉的整包钢材
+买下法拉那包大马士革钢
 
 ## ev.tauris.mentor_tarot.body
 
-商队旅舍旁，露琪娅寡妇正整理一副画了图的纸牌，外甥在修牌盒。他问为何两张牌各画一条不同的出城路。“画师没法把两条路都放进一张。”她说。外甥说这理由可不高明，她便叫他自己画一张试试。
+旅舍里只剩一张空椅子。你刚要坐，寡妇露琪娅用一张画牌压住了椅面。
 
-你问她用牌做什么。露琪娅说她常拿它们让旅人把眼前的选择讲清楚：想得到什么，付得起什么，同行人又会怎样。外甥说有些客人后来还会回来，把路上的结果讲给她听。“您每回都听？”你问。“带着晚饭来，我就听。”她说。外甥抱怨饭碗都是自己端的，露琪娅把修好的盒子放在桌边，问你想知道什么。
+“有人了。”
 
-隔桌一位老师把画了星象记号的骰子与小图摆好。露琪娅外甥请他先别掷，等这边把话说完。那人笑着把骰子握回掌心。
+牌上画着一个背包袱的男人。你看看门口。
+
+“他死了六年了。想学我丈夫留下的牌，就坐他的位置。想学星骰，找隔桌那位。”
 
 ## ev.tauris.mentor_tarot.choice.ask
 
-问露琪娅怎样用这副牌
+“你丈夫拿这副牌算过什么？”
 
 ## ev.tauris.mentor_tarot.choice.learn
 
-花十天、60 银跟露琪娅学牌
+坐下来学塔罗（60 银，十天）
 
 ## ev.tauris.mentor_tarot.title
 
-旅店寡妇的图画牌
+露琪娅的空椅子
 
 ## ev.tauris.a.body
 
-珠商纳林在桌上铺了块深色布，让女儿分辨几颗珠子的颜色。她从小碗里拣出一颗，问为何单独放。“客人挑了一半，暂时留在这儿。”父亲说。女儿放回去，又问客人什么时候来。纳林也说不准，便把那人的名字写在碗旁。
+纳林一掀黑绒布，一颗珍珠滚出了铺子。你伸脚一挡，正好拦住它。
 
-你问起旁边几位商人正争哪条路。一人从报达来，驮架坏过；另一人在等特拉布宗的消息，才敢往西发布。纳林把他们叫来，问各自路上第一处可靠的落脚点。两人说的天气不一样，讲着讲着才发现走的是不同季节。纳林女儿把季节写在两份记事旁。
+“好脚法。买下这一包吧，135 银。”
 
-桌上有整件珍珠商货，开价 135 银。市集上方的小山也能走，几位商人说站高处更好指路。尘土起来前，纳林把深色布盖回那位未归客人的珠子上。
+两个商人笑出了声。报达来的那个说，南路滚掉一颗珠子，还有人替你捡。特拉布宗来的那个说，走北路吧，至少骡子有水喝。
+
+纳林把珠子放回包里。“谁也别信。上山去看看，他俩的驮队往哪头走。”
 
 ## ev.tauris.a.title
 
-珠商桌旁与山路
+珍珠滚下山去
 
 ## ev.tauris.b.body
 
-有顶的摊棚旁，通译米丽亚姆坐在长凳上，帮卖布人听懂客人的订货。客人说意大利语，摊主答波斯语，她请两边都把布的数量再说一遍。学徒举手指帮着数，却把样布也算成一整匹。米丽亚姆把样布拿下来，让他重新点。
+热那亚商人已经把金锦搭上肩，织工却死死拽住另一头。
 
-你问她怎样学会在商人之间通话。她说母亲从前给旅人留宿，饭桌上叫每个孩子都认真听。如今她女儿也把新词抄进小本。一位西来的商人说自己知道回君士坦丁堡的路，另一位北路客人刚从喀法来。米丽亚姆让前者坐下，省得大家隔着货摊喊。
+“他付了一匹的钱。”通译米丽亚姆咬着一截线头，腾出手来比画。“织工开的是一肘的价。谁肯再替我翻一遍？”
 
-她愿花二十天教你波斯语，学费 20 银。眼下她先叫学徒分别用两种话把订货念给客人听。
+旁边有个北来的客人看得津津有味。“在喀法，这会儿早就动手了。”
 
 ## ev.tauris.b.title
 
-通译坐的长凳
+一匹金锦，两种价钱
 
 ## ev.tauris.c.body
 
-市集外的园子里，管水的希琳正挪木闸，要让下一股水流到新栽的杏树。侄子带来给工人吃的果干，想趁大家没洗手就分。“先放长凳上。”她说。“蚂蚁会先吃。”孩子回嘴。她找了只陶碗装好，叫他先提洗手水。
+你在城外摘了个杏子，刚咬一口，树上有人说：“酸吧？”
 
-你问园子怎样分到水。希琳给你看坎儿井出水口的人家轮次表。邻居来说自家石榴树也干了。希琳核过名单，说她家在杏树后面。邻居看了看木闸，决定等水时先帮她清渠里的落叶。侄子把陶碗从长凳挪开，免得人碰倒。
+希琳坐在枝杈间，怀里兜着一衫熟杏。“树底下是留给贼吃的。帮我接着。”
 
-园子能留宿歇两周，侄子也卖一小包果干，价钱 1.2 银。希琳还在看第一股水流到了哪棵树根。
+最后落下来的是一床卷起的毡子。她说果园缺个夜里听水的人，管住两周。要是急着赶路，她还有晒好的果干。
 
 ## ev.tauris.c.title
 
-园子的分水时辰
+杏树下的空床
 
 ## ev.tauris.entry.body
 
-大不里士有顶的市集里，卖钢料的法拉正和弟弟核账。弟弟把一整包大马士革钢材的重量抄到小件货那一栏。“我拿这页去报关，人家会奇怪骡子怎么驮得这样轻。”法拉说。弟弟把大包搬起来，认出自己看错了货签。法拉并排摆好两张签，让他重新念。
+“让开！”
 
-你问新来的货该在哪儿登记。法拉说大宗货查清要两天；弟弟则愿带你认市集的公井和入口。挑夫听见你问路，讲起井外那些旧房：这里换过几回管事，也有人家一面修屋一面住着，他祖母还记得一家作坊搬来前街口怎样拐弯。
+一头骡子拖着半截绳冲进大不里士的集市。卖钢的法拉一把抓住笼头，摸到鞍下一手血。
 
-法拉这整包钢材开价 145.8 银。弟弟重写账页，她请你再看一次重量，才准备封签。
+“我弟弟昨晚还骑着它呢。”她拽住你的袖子。“买钢吗？我得雇人去找他。”
+
+秤房里有人认得那根绳。门口的挑夫说，他今早还在井边见过法拉的弟弟。
 
 ## ev.tauris.entry.title
 
-钢料商的账本
+谁把驮绳割了？
 
 ## ev.ev_tauris_entry.choice_1_result
 
-你花两天把货物与税簿逐项核对。法拉弟弟帮忙把重货抬上秤，挑夫指给你看阴凉的等候处。登记完，一位掮客来问你还想不想认识市集里的人。
+在秤房守到第二天，你认全了市集的出入口。终于，一车货进了门。车上七根驮绳的断口都齐得像刀切过。
 
 ## ev.ev_tauris_entry.choice_2_result
 
-你花一天跟挑夫走他祖母讲过的街巷。旧墙修过的地方，他让你看两种砖色。到了公井，管水的妇人问你听过什么，也想讲讲自家的旧事。
+挑夫带你穿街走巷，挨家打听。天快黑了，井边还有个人没走，脚下放着一只沾血的靴子。
 
 ## ev.ev_tauris_entry.choice_3_result
 
-你花一天称重、绑好法拉的整包钢材，付了 145.8 银。弟弟把改准的货签念给你听。钢材入了你的货账，法拉也记下这笔买卖。
+法拉数完钱，立刻雇了个骑手。傍晚你来取钢，撞见一个跛脚青年正给骡子裹伤。
+
+“姐，找我的人也得派人去找吗？”
 
 ## ev.ev_tauris_mentor_tarot.choice_1_result
 
-你付 60 银，跟露琪娅学了十天。外甥每晚从旅人的饭桌上带来新例子，露琪娅要你用平常话解释每张图。临别时，她邀你再回牌桌坐坐。
+你付了 60 银。十天里，露琪娅让你替每个过客翻牌。到了第十晚，她头一次在你面前坐下，当起了客人。
 
 ## ev.ev_tauris_mentor_tarot.choice_2_result
 
-你在另一桌学了七天星辰骰，付 70 银。露琪娅外甥陪你把骰面记号与旁边的小图逐一核过。老师请你试着自己读一次掷出的结果，之后再来。
+你付给骰师 70 银。第七天，你已经能读懂三枚骰子的组合。他让你自己挑个问题。
 
 ## ev.ev_tauris_mentor_tarot.choice_3_result
 
-露琪娅摊开牌，先问你看见什么，才说她的读法。外甥又给出另一种答法，她让你们自己比较。离开时，你明白了她讲图画的方式。
+“哪天能回家。”露琪娅翻开一张牌，画上是一扇开着的门。“你瞧，他每次都挑这张。”
 
 ## ev.ev_tauris_mentor_astrodice.choice_1_result
 
-你花七天跟老师学有记号的星辰骰，付 70 银。每次掷前，他都要你念出各面符号，掷后再把读出的结果记下。露琪娅外甥过来，拿他画的小图与你核对。
+收下 70 银，他把你从地上拉起来。“第一课，找只盘子。”七天后，轮到你独自解骰了。
 
 ## ev.ev_tauris_mentor_astrodice.choice_2_result
 
-骰术老师指给你看盘上的记号，又请你不看盘说出其中一个。你记住的比自己以为的多，他再补上漏掉的一处。
+“先说你怕什么。怕误船，和怕上船，问法可不一样。”他把三枚骰子在你面前排开，挨个讲给你听。
 
 ## ev.ev_tauris_a.choice_1_result
 
-商人们在你的图上指出报达与特拉布宗。纳林女儿把行路季节标在旁边，另一位旅人说收市后也愿拿自己的路程来核对。
+两人各用一根手指，从桌上同一摊酒渍往南北两头划。划到南路第一口井，两根手指碰到了一起。
 
 ## ev.ev_tauris_a.choice_2_result
 
-你付 135 银买下整件珍珠商货。纳林当着女儿的面称重封包，她又核过货签上的名字，你才把货带走。
+纳林收了 135 银，把一包珍珠缝进双层布里。你抖了两下。这回一颗也没掉。
 
 ## ev.ev_tauris_a.choice_3_result
 
-你花一天走小山上的路。站高处，纳林女儿指给你看市集顶棚与商队来时的几条道。你记下所见，在他收摊前回到桌边。
+直到日落，两队骡子都没动。倒有个热那亚人背着一袋宝石，独自混进了西去的羊群。
 
 ## ev.ev_tauris_b.choice_1_result
 
-你帮米丽亚姆把布的数量核清，再同西来的商人坐下。他在图上指出君士坦丁堡。学徒把正确订货念出来，摊主向你们三人道谢。
+你请织工伸出前臂。热那亚人终于松了手，笑着向同行介绍你，还画出了君士坦丁堡的位置。米丽亚姆拉住你：“先别走。”
 
 ## ev.ev_tauris_b.choice_2_result
 
-你付 20 银，跟米丽亚姆学了二十天波斯语。她女儿每晚吃饭时都拿常见货名考你。学完时，你不用等人翻译，也能答上来。
+第一天，米丽亚姆教你说“太贵”。第二十天，你已经能用波斯语跟她争那 20 银的学费了。
 
 ## ev.ev_tauris_b.choice_3_result
 
-北路客人指出喀法，也讲了这边哪几户商家有亲戚在那里。米丽亚姆女儿把城名仔细抄下来，你也在图上标好。
+北客蘸酒在桌上点出喀法。“我们先请客人喝上三杯。第四杯才谈钱。”
 
 ## ev.ev_tauris_c.choice_1_result
 
-你在园子里歇了十四天。希琳侄子学会先送洗手水再分果干，邻居的石榴树也轮到了水。你准备离开时，希琳又拿来轮次表，想给你看新改的一处。
+两周里，你和希琳轮流睡那张毡子。到最后一夜，你光听水声就知道哪家的闸开了。今夜却静得出奇。
 
 ## ev.ev_tauris_c.choice_2_result
 
-你花 1.2 银买了这小包果干。侄子包好，方便路上带着，又问希琳掉下的碎块能否留给蚂蚁。她叫他放远些，别撒进水渠。
+你付了 1.2 银。希琳往果干里塞了颗青杏。“下回想偷，记得往高处爬。”
 
 ## ev.ev_tauris_c.choice_3_result
 
-你跟希琳沿坎儿井的支渠走，看她等一家浇完便挪木闸。邻居指给你看落叶最易堵在何处。你把园里分水的办法记下来。
+希琳领你顺渠走到坎儿井的出口。贴着地面，能听见脚下有条看不见的溪流。
 
 ## ev.ev_tauris_consequence_a.title
 
-长凳旁的掮客
+一封信，七根绳
 
 ## ev.ev_tauris_consequence_a.body
 
-你在税署核完两天货，掮客达乌德招呼你到市集旁的长凳。他替外城一位布商带信，信封上的印泥却在包里磕裂了。学徒说再盖一次就好。达乌德叫他先念地址；有一行被水洇花，两人一时看不出该送给哪位表亲。
+“山口翻了车。牲口挤在一处，法拉的弟弟怕压死人，把绳子全割了。手上缝了六针，还亲自赶车回来。”
 
-你问能不能重写。达乌德说寄信人还在城里，愿意再签一份。学徒想跑去请人，忽然想起自己答应先替法拉送改好的账页。达乌德让他把那件事办完。他也认得市集街上两位能给新封签作证的人。
+掮客达乌德从车底摸出一封信。蜡印裂开，露出半行字。
 
-达乌德愿介绍你认识寄信人和那两位见证人。学徒把裂了印的信压在杯子下面，省得风吹走，等你答话。
+“……见信请付来人……”
+
+达乌德把信往你袖里一塞。“跑一趟，分你一半。”
 
 ## ev.ev_tauris_consequence_a.choice_1
 
-去见寄信人和两位见证人
+“行，先请寄信人来。再找两个见证。”
 
 ## ev.ev_tauris_consequence_a.choice_1_result
 
-你向达乌德问清三人的名字，随他去寄信人的摊位。学徒送完法拉的账页也赶来。几人重写好信，约你等封签做好再来。
+达乌德的笑容僵住了。寄信人一到，他就说自己还有匹马要卖，溜了。
 
 ## ev.ev_tauris_consequence_a.choice_2
 
-谢过达乌德，把信交还寄信人处理
+把信退回原主，别沾这笔钱
 
 ## ev.ev_tauris_consequence_a.choice_2_result
 
-你谢过达乌德，帮他把坏了封印的信还给寄信人。学徒正好送来法拉改准的账页，达乌德便接着忙市集的事。
+寄信人当面撕了信。碎纸里露出后半行：“……所欠七根驮绳的工钱。”
 
 ## ev.ev_tauris_consequence_a_resolution.title
 
-给信重盖的印
+凭信取钱
 
 ## ev.ev_tauris_consequence_a_resolution.body
 
-寄信人已重写好信，两位市集见证人正同达乌德核地址。一人熟悉收信人的姓氏，另一人知道那家人进城常走哪条街。起初两人抢着说，达乌德便请一人报名字、一人报地方，再一并写到纸上。
+寄信人读完信，笑得直咳嗽。
 
-你问谁来送信。商队传信人天黑前会经过，此刻正忙着给牲口装货。学徒愿拿封好的信去找他。达乌德提醒先等印泥干透。寄信人点头，把信放在背阴处。
+“七根绳子的工钱，他还想分一半？那孩子割绳救了我一命。劳驾，帮我在下面添一句。”
 
-达乌德问你愿现在把核准的信送到传信人手上，还是留一天帮学徒处理其余市集告示。学徒用指背轻碰封印，等它干。
-
-寄信人又叫学徒核一遍城名。他照做，才终于把纸放回桌上。
+他当着两个见证人的面，把欠绳匠的钱翻了一倍，重新封好信。院外，传信人已经上了马。
 
 ## ev.ev_tauris_consequence_a_resolution.choice_1
 
-把封好的信送到商队传信人手里
+追上传信人，亲手交信
 
 ## ev.ev_tauris_consequence_a_resolution.choice_1_result
 
-你赶在商队启程前把核准的信送到。传信人念一遍地址，收进其他信件里。达乌德学徒回去告诉寄信人，这封信已经上路。
+骑手把信收进贴身皮囊。“绳匠是我爹。他一定又要说我送错了。”
 
 ## ev.ev_tauris_consequence_b.title
 
-公井旁的管水人
+一只靴子
 
 ## ev.ev_tauris_consequence_b.body
 
-你走过旧街回来，公井旁的管水人叫住你。她名叫莱拉，孙子在一堆修墙砖下找到一块旧石记号，想拿井桶里的水洗。莱拉说排队的人还等着喝水，另给他一只盆，让他用冲洗水罐剩下的水。
+“血是骡子的。那小子把它从翻倒的车底拖出来，自己也扭了脚。”管水的莱拉把靴子踢过来。“我借他一双旧鞋，他一瘸一拐回去赶车了。”
 
-你问石上写什么。莱拉认出一户人家的姓，第二行磨得厉害。邻居记得那家从前住在东边巷口。孙子问能否把石头放回原处。莱拉说得先问现在住在那里的人；旧石搬走后，那段墙又修过。
-
-她愿画给你看公井与东巷的位置。孙子扶稳湿石，邻居又凑近辨认最后一个字母。
-
-排队取水的妇人问那只盆用完会不会放回去。孙子说先洗净，再还给大家。
+她用湿手指在石板上画出一条巷子。“可他非说骡子走的是这条近道。奇了，我嫁来那年，这里就砌了墙。”
 
 ## ev.ev_tauris_consequence_b.choice_1
 
-收下莱拉的图，去问东巷住户
+趁水迹没干，照着走一趟
 
 ## ev.ev_tauris_consequence_b.choice_1_result
 
-你拿着莱拉的图到东巷问住户。他们记得那块旧石，邀孙子带来看看。莱拉说等公井排队的人少些便过去。
+东巷尽头果然是堵墙。墙后传来一声响亮的驴叫。
 
 ## ev.ev_tauris_consequence_b.choice_2
 
-把图留给莱拉，谢过她
+“骡子认得的路，留给骡子走吧。”
 
 ## ev.ev_tauris_consequence_b.choice_2_result
 
-你把图留在公井旁。莱拉拿干净石头压住，等排队的人散了，孙子还能照着找东巷。邻居帮忙把盆端走。
+莱拉笑了。她提起水桶，一瓢水就冲掉了整条街。
 
 ## ev.ev_tauris_consequence_b_resolution.title
 
-东巷的旧石
+穿墙的骡子
 
 ## ev.ev_tauris_consequence_b_resolution.body
 
-东巷那户人家也来了公井看旧石。祖母认出刻着的姓：她的祖父曾住在修墙前的老屋。儿子问石头是否该放回他们家门口。莱拉说起孙子在哪里找到，又请孩子指给大家看旧砖堆。
+墙根有个男孩，正往一块磨得发亮的石头上撒麸皮。
 
-你同他们走过去。祖母讲自己小时候街道怎样拐弯，孙子拿她的话和你的图对照。儿子提议把石头留在公井旁，让邻居都看得见。莱拉先问这一家愿不愿意。
+“我爷爷以前在这儿收过路钱。后来他们砌了墙。”他朝旁边的染坊努努嘴。“你进去看看。”
 
-祖母点头，接着问：“下回有人见到，谁来告诉他们这石头的事？”莱拉孙子看向你。他已经听明白，却还想把话再说准一些。
-
-孙子用干手指沿刻字轻轻摸过，到了磨薄的边沿便放轻了力。
+染缸之间留着一条窄道。尽头一扇活门，刚好够一头骡子钻过去。隔壁铺主却说，这条道归他，明天就封。
 
 ## ev.ev_tauris_consequence_b_resolution.choice_1
 
-陪孙子把旧石的故事讲给邻居
+带男孩去找街坊，让他们认认那块石头
 
 ## ev.ev_tauris_consequence_b_resolution.choice_1_result
 
-你陪莱拉孙子告诉邻居石上是谁的名字、它又为何搬了地方。东巷祖母纠正了一处细节，谢过你们。公井边的人记得你在这件事里出的力。
+三个老人同时认出了收钱的石座。铺主改口了。“人可以过。骡子得把嘴套上，我的葡萄可没招惹谁。”
 
 ## ev.ev_tauris_a_merchants_followup.title
 
-商人们摊开路簿
+井里有水吗？
 
 ## ev.ev_tauris_a_merchants_followup.body
 
-收市后，第三位旅人把自己的路簿带到纳林的珠商桌旁。从报达来的商人发现其中一页少记了一口井，问那井是不是干了。“春天还有，”旅人说，“只是我那趟没停。”纳林女儿把两人的话都写上，没有替任何一方删掉。
+“我拿脑袋担保，井里有水。”报达商人说。
 
-你问南边去泰西封怎么走。旅人另翻一页，指出过河处、收税的桌子和牲口歇脚的地方。纳林女儿问歇脚处为何画了问号。旅人说那周骡子生病，自己难说那处好坏。先前在市集帮你办事的掮客也来了。他的商队快出发，更想把那问号写清，不愿听人说得像都确定了。
+“上个月我自己下去过，干得能睡人。”
 
-他们在桌上又点一盏灯。掮客请你把听明白的路说一遍，路簿才好收回皮套。
+两人把路簿推到你面前。井名一样，一本画着两棵树，一本画着一座坟。院里正在装水，领队嫌重，想卸掉一半。
 
 ## ev.ev_tauris_a_merchants_followup.choice_1
 
-问清南去泰西封的路
+先弄清去泰西封会经过哪一口井
 
 ## ev.ev_tauris_a_merchants_followup.choice_1_result
 
-旅人和报达商人对照南路的走法。你在图上标出泰西封与过河处；纳林女儿仍在那处不确定的歇脚地旁留着问号。
+报达商人沿河画出泰西封的位置。“看见两棵树就往河边拐。那口井，咱们绕开。”
 
 ## ev.ev_tauris_a_merchants_followup.choice_2
 
-把那口井的两种记录告诉掮客
+把两幅图给领队看，劝他带足水
 
 ## ev.ev_tauris_a_merchants_followup.choice_2_result
 
-你把两位旅人对井的说法都告诉掮客。他在商队清单上添了备用水，在众人面前谢过你。纳林女儿也把两份记录都留在簿上。
+领队一声唿哨，水囊又上了驮架。他当着西来商队的面，给你让了上座。
 
 ## ev.ev_tauris_a_merchants_followup.choice_3
 
-留一天和商人们核水站
+等汲水人回来当面对质（一天）
 
 ## ev.ev_tauris_a_merchants_followup.choice_3_result
 
-你花一天按旅人走过的日期逐处核水站。最后纳林女儿重画一份清楚的图，不确定的地方也照样标着。你记下他们怎样对路。
+入夜，汲水人听完，朝两人伸出两根手指。“两口井。底下那口干了，上头那口还甜。”
 
 ## ev.ev_tauris_b_followup.title
 
-米丽亚姆账上的第二笔
+谁出通译的钱
 
 ## ev.ev_tauris_b_followup.body
 
-你同西来的商人谈过后，米丽亚姆女儿又请你到通译长凳。一位珠商带来整件珍珠货，两位买主把货名写成了不同字样。一人的货单要去尼尼微，另一人正给留在大不里士的家里写信。米丽亚姆请两边把标签念出来。女儿听出末尾一词不同，母亲在吵闹的市集里倒没听清。
+米丽亚姆把手伸到两人中间。两人都指着对方。
 
-你问珠货今日卖不卖。摊主说这整件开价 135 银，谁买都得先把名字记准。旁边书记熟悉去尼尼微的路，愿在空纸上替人标一标。米丽亚姆女儿想留一天看看税簿如何记珠与布，母亲说可以，只要别把两张订货抄混。摊主把珠货放在桌上，等她们重写标签。
+“这句话倒用不着翻。”她叹了口气。
+
+织工解下一包珍珠，说谁肯出 135 银，他就有现钱付她。市集的书记抱着税簿挤进来，催米丽亚姆走。去尼尼微的商队还等他算税。
 
 ## ev.ev_tauris_b_followup.choice_1
 
-花 135 银买下整件珍珠商货
+付 135 银，买织工的整包珍珠
 
 ## ev.ev_tauris_b_followup.choice_1_result
 
-你付 135 银买下珠货。米丽亚姆和女儿把改准的名字念一遍，摊主才封包。写另一张货单的买主在旁确认，自己的货仍留在长凳上。
+你拿走一包珍珠。织工刚收齐 135 银，米丽亚姆就从他掌心拣走了自己的那份。
 
 ## ev.ev_tauris_b_followup.choice_2
 
-请书记讲去尼尼微的路
+趁书记还在，问去尼尼微的路
 
 ## ev.ev_tauris_b_followup.choice_2_result
 
-书记在空纸上指出尼尼微，讲了沿途旅人常问水的地方。米丽亚姆女儿抄下城名，请你在地图上核过写法。
+书记掀起税簿一角，露出下面的行程图。你刚找到尼尼微，簿子就啪地合上了。
 
 ## ev.ev_tauris_b_followup.choice_3
 
-留一天帮忙核市集税簿
+替米丽亚姆去税棚顶一天班
 
 ## ev.ev_tauris_b_followup.choice_3_result
 
-你花一天陪米丽亚姆母女把货签与税簿对齐。傍晚，两笔订货分得清清楚楚，书记谢你留下明白的记录。市集几户人家也记住了你。
+你在税棚喊了一天的价。收摊时，市集上的人已经会学你的口音了。米丽亚姆隔着人群冲你晃了晃钱袋。
 
 ## ev.ev_tauris_c_followup.title
 
-挪闸的时候
+最后一夜没有水
 
 ## ev.ev_tauris_c_followup.body
 
-希琳带你到一处弯道，邻居家的石榴渠就在这里从杏树渠分开。侄子在分水表上画了个新记号，却落在另一户名字旁。邻居指出来，问这一笔墨会不会让她错过轮次。“不会。”希琳说。她叫孩子划掉错处，也别涂得旧字全看不见，再把改过的顺序念一遍。
+你和希琳摸黑找到上游。闸板上压着一块大石，石头上坐着个满脸泥的姑娘。
 
-你问水渠往去伊斯帕罕的路上还能延多远。希琳说到了干地边就断，旅人得在下一座村子继续问。邻居正好认得村里管井的一家，愿写下名字。侄子又带来一包路上吃的果干，价钱 5 银。这回希琳叫他放在既躲开蚂蚁、又不会沾水的地方。孩子挑了高架，等她点头。
+“我家的石榴都裂了。借半夜水，成不成？”
+
+希琳把灯递给你。“天亮去伊斯帕罕的车就走。你要赶车，路上吃的我也装好了。要是肯再留一天，帮我俩分个时辰。”
 
 ## ev.ev_tauris_c_followup.choice_1
 
-花 5 银买这包路用果干
+付 5 银，买下整袋路粮
 
 ## ev.ev_tauris_c_followup.choice_1_result
 
-你付 5 银买下果干。侄子从高架拿下来，细细包紧，又查了一回绳结，免得路上松开。希琳看他如今这样仔细，笑了。
+你付了 5 银。袋里一层杏干一层葡萄干，底下垫着那块两人轮流睡过的毡子的一角。
 
 ## ev.ev_tauris_c_followup.choice_2
 
-问去伊斯帕罕的路
+请希琳指给你看去伊斯帕罕的路
 
 ## ev.ev_tauris_c_followup.choice_2_result
 
-希琳邻居告诉你下一村那户管井人家的名字。你在图上标出伊斯帕罕，也记下园渠尽头，知道到哪里还得再问。
+希琳把灯举高。远处一串火光刚刚动起来。“跟上最后那盏。车队去伊斯帕罕。”
 
 ## ev.ev_tauris_c_followup.choice_3
 
-留一天帮她们核分水轮次
+留一天，替两家守闸分水
 
 ## ev.ev_tauris_c_followup.choice_3_result
 
-你花一天和希琳侄子挨户核名单，把各家的轮次念给当事人听。邻居的石榴树按时得了水。希琳谢你肯陪孩子把这件慢活做完。
+你们用一只漏水的陶碗计时。第二天夜里，姑娘送来了两颗裂开的石榴，甜得粘手。
 
 ## ev.ev_tauris_mentor_followup.title
 
-露琪娅留下的一张牌
+给死人算归期
 
 ## ev.ev_tauris_mentor_followup.body
 
-你回露琪娅的桌边，外甥终于在同一张牌上画出两条路。它们在一口井边交会，又各自分开。他问这样是否更明白。露琪娅说故事讲得清楚多了，走哪边仍得旅人自己定。外甥指着井说画得太大，真井还没拇指宽。
+“我丈夫什么时候回来？”露琪娅问。
 
-你问南去忽鲁谟斯的路。露琪娅认识走过那边的商队人家，说他们能在图上指出港口。她还照外甥的画法清描了一张牌，愿作为学完之后的纪念给你。隔桌有位客人想听人怎样准备海路，她邀你留一天，讲讲自己见过的事。外甥把牌转向你，等你评价画上的岔口。
+你没去碰牌。她等了一会儿，忽然笑了。“总算有个肯闭嘴的。”
 
-露琪娅说他自己那张牌上的井可以画大些，方便记住。外甥听了笑起来。
+她把那张背包袱的男人推给你。“归你了。他最后一趟去的忽鲁谟斯。门口那伙人跟他走过一程。”
 
 ## ev.ev_tauris_mentor_followup.choice_1
 
-收下露琪娅画的纪念牌
+收下画着她丈夫的牌
 
 ## ev.ev_tauris_mentor_followup.choice_1_result
 
-你收下露琪娅描的牌。外甥在小井旁的背面签了名字，她说下回回城，记得带个路上的故事来。
+翻到背面，你才看见一个女人坐在空椅子旁，手里拿着一张牌。
 
 ## ev.ev_tauris_mentor_followup.choice_2
 
-向商队人家问去忽鲁谟斯的路
+去向同行的人打听忽鲁谟斯
 
 ## ev.ev_tauris_mentor_followup.choice_2_result
 
-露琪娅把你介绍给那户商队人家。他们在图上指出忽鲁谟斯，也标出内陆最后的水站。外甥照着他们的话，把画上的井挪到了更准的地方。
+一个老船客告诉你忽鲁谟斯在哪儿。他还记得，那人一到海边就把鞋脱了。
 
 ## ev.ev_tauris_mentor_followup.choice_3
 
-留一天在露琪娅桌边听旅人讲路
+再陪她坐一天，替过客听心事
 
 ## ev.ev_tauris_mentor_followup.choice_3_result
 
-你留一天在露琪娅桌边对照旅人讲的路。一位妇人说起海路怎样打包，儿子接着补了她漏掉的事。露琪娅谢你肯让每个人都讲完。
+这一天你很少翻牌。晚饭时，门口已经有人专程来找你说话。
 
 ## ev.ev_tauris_mentor_astrodice_followup.title
 
-再看一次骰面
+骰子停了
 
 ## ev.ev_tauris_mentor_astrodice_followup.body
 
-骰术老师把记号盘铺在长凳上，露琪娅的外甥也来修牌盒。孩子问骰子能不能解决去南路的争论。老师说骰子能让大家把问题说清，反问他究竟知道多少去忽鲁谟斯的路。“只听商队人家讲过。”孩子承认。
+你问南行的事，骰子停在盘沿。一名船客伸手要拨。
 
-你想亲自核方向。老师叫来一位往南运过货的妇人，请她指出最后一口井。她把外甥在图上的记号挪了一格。孩子问为何自己画错，她说有座山正挡着从路上看井的视线。老师放下骰子，问你想记住这次掷出的记号、记下那段路，还是再留一天练着辨认骰面。妇人也站着等你答。
+“歪了，重来。”
 
-外甥请妇人自己把山画上。她画完，把炭笔递还给他，让他接着画路。
+骰师盖住盘子。“刚才他押了钱，赌你不会跟他去忽鲁谟斯。你自己拿主意。”
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_1
 
-把这次掷出的记号写进笔记
+照原样记下这一掷
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_1_result
 
-你画下骰子落定时的样子，把老师的解释写在旁边。外甥照盘核了记号。这份记录留给你日后练习。
+你把盘沿也画进了笔记。骰师看了半晌，蘸墨添上一根伸来的手指。
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_2
 
-问南路旅人去忽鲁谟斯的走法
+“先说说，忽鲁谟斯怎么走？”
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_2_result
 
-旅人在你的图上指出忽鲁谟斯，改准最后一口井的位置。她走前，老师还让外甥问清那座挡住视线的山。
+船客把盘子翻过来，在盘底的面粉上给你画出了南下忽鲁谟斯的路。
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_3
 
-留一天练习辨认骰面
+留下摆一天骰摊，歪了就重掷
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_3_result
 
-你花一天跟老师练习。黄昏时，外甥也认全了每个记号，只是画井仍画得太大。老师谢你肯陪他认真学。
+到收摊时，整间旅舍都知道你这儿能重掷。船客排了三回队。
 
 ## ev.ev_tauris_consequence_a_resolution.choice_2
 
-留一天帮学徒核其余市集告示
+请寄信人自己送，留下替学徒贴告示（一天）
 
 ## ev.ev_tauris_consequence_a_resolution.choice_2_result
 
-你留一天陪学徒核其余告示上的名字和街口记号。达乌德亲自把封好的信交给商队。傍晚，长凳上不再散着待办的纸。
+一天下来，市集的门柱都贴上了寻物告示。最后有人来寻一只靴子，说是留在了井边。
 
 ## ev.ev_tauris_consequence_b_resolution.choice_2
 
-留一天在公井旁写清旧石来历
+在井边替两家写份通行约定（一天）
 
 ## ev.ev_tauris_consequence_b_resolution.choice_2_result
 
-你花一天核这一家的说法，写了张清楚的说明留在井边。莱拉孙子念给祖母听，她点头认可。旧石也放在来往人看得到的地方。
+两家争了一天，最后只写了九个字。“日落关门，牲口不得停。”
 
 ## ev.tauris.inkstone.title
 
-陶工写在碗底的名字
+摔一只给我听
 
 ## ev.tauris.inkstone.body
 
-市集后面的陶院里，萨米拉把碗摆上晾架，父亲在旁磨一点蓝颜料。弟弟在自己捏的每只碗底都写了名字，连预备交给姑母卖的也写。“给姑母留个地方写她的记号。”萨米拉说。弟弟问买主难道不该知道是谁捏的。父亲说只要碗底还没干透，两个人的名字都能留下。
+“摔。”陶工萨米拉递给你一只碗。
 
-你问她们怎样分清各家订的碗。萨米拉有账，可最后两只样子太像。弟弟把碗举到亮处，在一只碗沿下找到小小的指印，想起那只确实是自己做的。姑母来了，说另一只要给等了一个星期的邻居。萨米拉请弟弟趁泥未干写上邻居的名字。孩子犹豫：手上还有灰，怕把碗沿蹭脏。父亲放下颜料，递来干净布巾。
+来收货的客人变了脸色。“我订的五十只，一只也不能少。”
+
+“你说我的碗有暗裂，只肯付一半钱。摔开看看，裂口里有没有窑灰。”她把手一松。
 
 ## ev.tauris.inkstone.choice.names
 
-帮一家人把两只碗的名字核准
+接住碗，敲给客人听
 
 ## ev.tauris.inkstone.choice.day
 
-留一天跟萨米拉学晾碗的活
+让它落地，留下帮萨米拉再做一只（一天）
 
 ## ev.tauris.inkstone.result.names
 
-你念出两张订货，萨米拉弟弟洗净手，把名字写到对的碗底。姑母把邻居那只带去，邻居看了小记号，向一家人道谢。萨米拉把改准的名单折好，放在晾架旁。
+碗沿响得像铃。客人红着脸，掏出另一半钱。隔壁几家陶铺都探出头来，请你也去敲一敲。
 
 ## ev.tauris.inkstone.result.day
 
-你留一天，随风与阴影挪动晾架上的碗。萨米拉让你看哪些碗沿还得等，才好落字。黄昏，弟弟已能把姑母的记号写在自己名字旁，泥面没有蹭花。
+断面雪白，客人一声不吭付了全款。你跟萨米拉忙到日落，才拉出一个勉强像碗的东西。“给我吧，”她说，“我缺个花盆。”

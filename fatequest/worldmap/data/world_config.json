@@ -5,7 +5,7 @@
  "crs": "EPSG:4326 (WGS84 lon/lat)",
  "bbox": {
   "west": -20.0,
-  "south": -8.0,
+  "south": -23.0,
   "east": 122.0,
   "north": 66.0
  },
@@ -16,7 +16,7 @@
  },
  "orientation_note": "Medieval maps put EAST at the top. Rotate rendering -90deg (east-up) for the authentic look.",
  "counts": {
-  "cities": 158,
+  "cities": 192,
   "mountains": 26,
   "rivers": 27,
   "seas": 20,

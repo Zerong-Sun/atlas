@@ -2,7 +2,7 @@
 unit: egrigaia
 lang: zh
 source: en
-source_rev: b43e7df837c4
+source_rev: 66bdd4c7330b
 status: translated
 translator: 人工校译
 notes: >
@@ -11,25 +11,25 @@ notes: >
   对话直接回应眼前的问题，少解释、少重复；专名首次出现时用常见中文名。
 
 stamps:
-  ev.egrigaia.whiteedge.result.weave: a45e54abd0b6
-  ev.egrigaia.whiteedge.choice.weave: c84416b429aa
-  ev.egrigaia.whiteedge.result.deliver: ca5ba0026be0
-  ev.egrigaia.whiteedge.choice.deliver: 9ad9df9c4691
-  ev.egrigaia.whiteedge.body: f2e8961aae06
-  ev.egrigaia.whiteedge.title: 48f7cae853f3
   city.egrigaia.name: 57f818573ddc
-  ev.egrigaia.entry.choice.look: aca8aed4b80c
-  ev.egrigaia.entry.choice.pass: 47ba109423b3
-  ev.egrigaia.entry.body: 11fb7898a56b
-  ev.egrigaia.entry.title: 76ef539e54d3
-  ev.ev_egrigaia_entry.choice_1_result: 51638f39382d
-  ev.ev_egrigaia_entry.choice_2_result: f857b8510a4c
-  ev.egrigaia.site_gap.title: afa7259d12e5
-  ev.egrigaia.site_gap.body: a4ede1514661
-  ev.egrigaia.site_gap.choice.route: 554bdd07a46b
-  ev.ev_egrigaia_site_gap.choice_1_result: 0b48e9ea74d9
-  ev.egrigaia.site_gap.choice.interact: 2a8659be56a0
-  ev.ev_egrigaia_site_gap.choice_2_result: 3fbb9ac0c58e
+  ev.egrigaia.entry.choice.look: c6ee48675b75
+  ev.egrigaia.entry.choice.pass: 1dccc17e382c
+  ev.egrigaia.entry.body: 3ae774255d45
+  ev.egrigaia.entry.title: 77122ddbeb4e
+  ev.ev_egrigaia_entry.choice_1_result: c69ea4d8d32e
+  ev.ev_egrigaia_entry.choice_2_result: 3e2efaf43fbf
+  ev.egrigaia.site_gap.title: 9b8fc307e874
+  ev.egrigaia.site_gap.body: 8f39cf70ca58
+  ev.egrigaia.site_gap.choice.route: ded517e57abe
+  ev.ev_egrigaia_site_gap.choice_1_result: faa7c7d4d735
+  ev.egrigaia.site_gap.choice.interact: 563b1e4a1a6f
+  ev.ev_egrigaia_site_gap.choice_2_result: be4627ca264d
+  ev.egrigaia.whiteedge.title: 2beef1e39e8a
+  ev.egrigaia.whiteedge.body: df575cb9cec6
+  ev.egrigaia.whiteedge.choice.deliver: 07d82b58f699
+  ev.egrigaia.whiteedge.result.deliver: 86754644c139
+  ev.egrigaia.whiteedge.choice.weave: ca1bd9a661b8
+  ev.egrigaia.whiteedge.result.weave: cc8ade8ad7af
 ---
 
 ## city.egrigaia.name
@@ -38,84 +38,72 @@ stamps:
 
 ## ev.egrigaia.entry.choice.look
 
-留一天看一家人怎样把布交出去
+向织户讨教怎么认料
 
 ## ev.egrigaia.entry.choice.pass
 
-问清出城的路后继续走
+摸摸驼毛料子
 
 ## ev.egrigaia.entry.body
 
-额里合牙的织坊里，萨兰正挂一匹浅色驼毛布，母亲在旁边查有没有落灰。弟弟抱布过院时，擦到了装炭的篮子，还说自己没碰着。母亲指给他看布边的灰印，叫他端清水来。萨兰说只洗这一角就行，不必整匹打湿。
-
-你问布干后交给谁。萨兰说附近商路上的买主约好了来取，沾灰的边合不合要求，还得让母亲看过。弟弟端水回来，担心买主生气。母亲说：“他会问怎么回事。洗好后给他看布边就是。”
-
-买主来早了些，萨兰请他在阴处等等。她愿告诉你哪几家织白驼毛布；若留一天，弟弟也认得能歇脚的地方。
+额里合牙的驼毛织物又轻又暖。织户请远客摸料子前，总先端来一盆水，怕风沙刮坏细绒。
 
 ## ev.egrigaia.entry.title
 
-额里合牙的白驼毛
+额里合牙（宁夏）初见
 
 ## ev.ev_egrigaia_entry.choice_1_result
 
-萨兰弟弟指给你看织坊外的路。你动身时，母亲正查洗好的布边。你在图上记下额里合牙，继续赶路。
+一匹布搭上肩，竟比看着轻得多。
 
 ## ev.ev_egrigaia_entry.choice_2_result
 
-你留一天，看萨兰洗净那一角、晾干，再拿给买主查。他看过布纹，收下了。弟弟领你找到歇脚处，你把额里合牙的见闻写进本子。
+你学会了闭着眼摸布边。最软的那块，织娘留给了孙儿。
 
 ## ev.egrigaia.site_gap.title
 
-毡帐顶的烟孔
+一线天
 
 ## ev.egrigaia.site_gap.body
 
-牧地边的毡帐里，奥林正松开顶上的绳，让做饭的烟出去。妻子说开口还窄，他调大了些，风却转向，烟又往锅边扑。女儿把门帘掀起一角，凉风从低处进，烟便向上走。奥林谢她看见自己漏掉的地方。
-
-你问烟孔边补过的毡能否撑住。妻子指给你看上一场雪后缝的新针脚。女儿说有一处还得补一针，跑去拿针。今晚有客人来吃饭，锅得尽快放回火上。奥林扶好毡边，让妻子动手。
-
-来打水的牧人认得去汪古部营地的路，也叫得出沿途住处。奥林把绳留松一点，让你试着调烟孔，女儿在旁边看烟往哪儿走。
+帐里人仰着头，拿烟孔当窗。
 
 ## ev.egrigaia.site_gap.choice.route
 
-问牧人去汪古部营地怎么走
+问往丰州的路
 
 ## ev.ev_egrigaia_site_gap.choice_1_result
 
-牧人说了去汪古部营地沿途能歇的地方，指出牲口常走的河谷。奥林女儿帮你把路标在图上，才回火边照看锅。
+主人顺着烟飘的方向指给你看。
 
 ## ev.egrigaia.site_gap.choice.interact
 
-帮奥林调帐顶烟孔
+学开合顶毡
 
 ## ev.ev_egrigaia_site_gap.choice_2_result
 
-你拉住绳子，让奥林妻子补完那针。女儿从帐里看烟有没有倒灌，这一家才把锅放回火上。你记住了他们按风向调烟孔的办法。
+绳子一收，雨就落在屋外。
 
 ## ev.egrigaia.whiteedge.title
 
-给祖母织的布边
+摸得到的白边
 
 ## ev.egrigaia.whiteedge.body
 
-小织帐里，两姐妹正商量给祖母的白驼毛披肩织什么边。妹妹喜欢鲜红线，姐姐说祖母要的是一道细蓝边。“她也许照样喜欢红的。”妹妹说。帮她们理经线的父亲问，祖母平时来做客戴什么。姐妹几乎同时答：那条旧蓝巾。
-
-你问披肩何时送。她们明天要到附近营地见祖母。妹妹已织好一只红穗子，舍不得拆。姐姐说可以系在包布上。父亲让她们拿到日光里再看。白驼毛一照，两种颜色都鲜明。
-
-邻居有车，今天就能把织好的披肩送到祖母营地，也愿付帮忙送的人 0.8 银。姐妹若再留一天，也肯让你看布边怎样织完。妹妹把红穗子搁在蓝线旁，自己先笑了。
+祖母眼花，姐妹俩特意把披肩边织厚了。
 
 ## ev.egrigaia.whiteedge.choice.deliver
 
-今天帮忙把披肩送给祖母
+把驼绒披肩送去
 
 ## ev.egrigaia.whiteedge.result.deliver
 
-你随邻居的车把披肩送到营地。祖母先看见包布上的红穗子，再看见蓝色布边，一下知道是两姐妹一起织的。邻居按约付你 0.8 银。
+祖母摸出是谁收的针。
 
 ## ev.egrigaia.whiteedge.choice.weave
 
-多留一天跟姐妹学织那道布边
+跟姐妹学织边
 
 ## ev.egrigaia.whiteedge.result.weave
 
-你第二天留下来看姐妹把细蓝边织完。妹妹把红穗系在包布上。父亲谢你愿意花时间听她们商量、看她们做工。
+你多绕一圈，布边就挺了起来。

@@ -1,19 +1,9 @@
 class_name Market
 extends RefCounted
 
-## Prices, cargo and money. See GDD §9.
-##
-## Two rules shape everything here:
-##
-##   1. A price is a FUNCTION of (city, good, day, seed) — never stored state.
-##      The same market on the same morning always quotes the same figure, so a
-##      player can leave, think, and come back without the world reshuffling
-##      under them; and a save needs to record nothing about prices at all.
-##
-##   2. Arbitrage must be braked by travel (GDD §9.2). Buying at 150 and selling
-##      at 900 is the headline, but fares, spread, spoilage, theft and currency
-##      loss eat most of it. If they ever stop doing so the game becomes a
-##      spreadsheet, which is what gate G6 exists to catch.
+## Quotes stay fixed for a fortnight. Persistent local orders give two nearby
+## towns a reason to trade without making waiting in one town profitable.
+const QUOTE_DAYS := 14
 
 ## Money is integer fen throughout — 1/100 of a coin. No floats touch a purse.
 const FEN := 100
@@ -22,6 +12,8 @@ const FEN := 100
 ## across the Silk Road bleeds a few percent at every money-changer.
 const CURRENCY_BY_BAND := {
 	"europe": "ducat",
+	"maghreb": "dinar",
+	"swahili": "dinar",
 	"west_asia": "dinar",
 	"central_asia": "dirham",
 	"steppe": "silver-ingot",
@@ -33,6 +25,7 @@ const EXCHANGE_LOSS := 0.06
 
 
 var db: ContentDb
+var _orders := {}
 
 
 func _init(p_db: ContentDb) -> void:
@@ -46,11 +39,26 @@ func _init(p_db: ContentDb) -> void:
 func demand_tier(good: Dictionary, city: Dictionary) -> int:
 	var band := String(city.get("band", ""))
 	var origin: Array = good.get("origin", [])
-	if band in origin or String(city.get("id", "")) in origin:
+	if band in origin or String(city.get("id", "")) in origin \
+			or good.id in city.get("market", {}).get("supply", []):
 		return 0
 	if band in (good.get("hot", {}).get("bands", []) as Array):
 		return 2
 	return 1
+
+
+## A town pays extra for one everyday good stocked by its own region.
+## Keep that order fixed across time and saves, on both sides of the spread.
+func local_order(city: Dictionary) -> String:
+	var id := String(city.get("id", ""))
+	if not _orders.has(id):
+		var candidates: Array[String] = []
+		for g in stock(city):
+			if int(g.base[0]) <= 4000 and demand_tier(g, city) == 0:
+				candidates.append(g.id)
+		candidates.sort()
+		_orders[id] = "" if candidates.is_empty() else candidates[id.hash() % candidates.size()]
+	return _orders[id]
 
 
 ## Mid price in fen, before spread. Deterministic in (city, good, day).
@@ -64,20 +72,12 @@ func mid_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> in
 	var lo := int(band_range[0])
 	var hi := int(band_range[1])
 
-	# The day's quote sits somewhere in the band. Seeded per city+good+day so a
-	# market is stable within a day and moves between days.
-	var rng := Rng.new("%s:price:%s:%s:%d" % [seed, city.get("id", ""), good.get("id", ""), jdn])
-	var t := rng.next()
-
-	# A city that produces the good has a glut; a city that craves it has a
-	# shortage. Skewing within the band beats widening it, which would make the
-	# extremes unreachable.
-	if tier == 0:
-		t = t * 0.6
-	elif tier == 2:
-		t = 0.4 + t * 0.6
-
-	return lo + int(round(float(hi - lo) * t))
+	var period := floori(float(jdn) / QUOTE_DAYS)
+	var rng := Rng.new("%s:price:%s:%s:%d" % [seed, city.id, good.id, period])
+	var price := lo + int(round(float(hi - lo) * rng.next()))
+	if tier == 0 and local_order(city) == good.id:
+		price = roundi(price * 1.50)
+	return price
 
 
 ## What the player pays. The spread is the merchant's cut and always works
@@ -91,6 +91,47 @@ func sell_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> i
 	var spread := float(city.get("market", {}).get("spread", 0.2))
 	var gross := float(mid_price(good, city, jdn, seed)) * (1.0 - spread * 0.5)
 	return int(round(gross))
+
+
+## One source of truth for the market screen, route hints and sale effects.
+func proceeds(good: Dictionary, city: Dictionary, jdn: int, seed: String,
+		from_band: String) -> Dictionary:
+	var gross := sell_price(good, city, jdn, seed)
+	var cut := exchange_penalty(from_band, city.band, gross) if not from_band.is_empty() else 0
+	return {"gross": gross, "cut": cut, "net": gross - cut}
+
+
+## Only quote direct roads available now. Keep enough money and room for this
+## lot. The buyer's price is today's, never a peek at the future random stream.
+func departures(city: Dictionary, state: WorldState, jdn: int) -> Array:
+	var travel := Travel.new(db, EffectExecutor.new())
+	var month := WorldClock.new(jdn).month()
+	var out := []
+	for road in travel.routes_from(city.id):
+		if not travel.is_route_known(road, state):
+			continue
+		var target := db.get_record(travel.other_end(road, city.id))
+		if not target.has("market"):
+			continue
+		for mode in road.modes:
+			var q := travel.availability(road, state, month, mode)
+			if q.ok:
+				out.append({"city": target, "fare": q.cost, "room": q.cargo_capacity - q.cargo_used})
+	return out
+
+
+func best_buyer(good: Dictionary, city: Dictionary, state: WorldState, jdn: int,
+		offers: Array) -> Dictionary:
+	var price := buy_price(good, city, jdn, state.seed)
+	var best := {}
+	for leg in offers:
+		if leg.room < int(good.bulk) or price + int(leg.fare) > state.coins:
+			continue
+		var net := int(proceeds(good, leg.city, jdn, state.seed, city.band).net)
+		var margin := net - price - int(leg.fare)
+		if net > price and margin > int(best.get("margin", -2147483648)):
+			best = {"city": leg.city.name, "fare": leg.fare, "net": net, "margin": margin}
+	return best
 
 
 ## Selling into a different currency zone from where you bought loses on the
@@ -122,7 +163,7 @@ func can_buy(good: Dictionary, city: Dictionary, state: WorldState, jdn: int) ->
 	var reasons: Array[String] = []
 	var price := buy_price(good, city, jdn, state.seed)
 	if state.coins < price:
-		reasons.append("trade.cannot_afford:%d" % int(price / FEN))
+		reasons.append("trade.cannot_afford:%d" % int(price - state.coins))
 	var bulk := int(good.get("bulk", 1))
 	if cargo_free(state) < bulk:
 		reasons.append("trade.no_cargo_room:%d" % bulk)
@@ -181,13 +222,10 @@ func sell_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 	# pure market lots carry no grant and stay liquidatable at a spread loss.
 	if int(basis.get("granted", {}).get(String(city.get("id", "")), 0)) > 0:
 		return []
-	var gross := sell_price(good, city, jdn, seed)
-	var gid := String(good.get("id", ""))
-	var band := String(city.get("band", ""))
-	var bought_band := String(basis.get("band", ""))
-	var loss := 0
-	if bought_band != "" and bought_band != band:
-		loss = exchange_penalty(bought_band, band, gross)
+	var quote := proceeds(good, city, jdn, seed, String(basis.get("band", "")))
+	var gross := int(quote.gross)
+	var loss := int(quote.cut)
+	var gid := String(good.id)
 	var why := "sold-%s-at-%s" % [gid, city.get("id", "")]
 	var out: Array = [
 		{"op": "goods", "id": gid, "value": -1, "reason": why},
@@ -212,6 +250,8 @@ func travel_losses(state: WorldState, route: Dictionary, days: int, rng: Rng) ->
 			continue
 		var r: Dictionary = g.get("risk", {})
 		var spoil := float(r.get("spoil", 0.0)) * (float(days) / 30.0)
+		if state.flags.has("trade.skill.merchant"):
+			spoil *= 0.5
 		var theft := float(r.get("theft", 0.0)) * (1.0 + 0.25 * float(risk))
 		var lot := int(state.goods[gid])
 		for i in lot:
@@ -232,4 +272,6 @@ func stock(city: Dictionary) -> Array:
 		var g := db.get_record(String(gid))
 		if not g.is_empty():
 			out.append(g)
+	# Present everyday lots before luxuries to all trade clients.
+	out.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return a.base[0] < b.base[0])
 	return out

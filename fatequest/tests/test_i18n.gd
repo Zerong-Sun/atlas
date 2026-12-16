@@ -8,6 +8,11 @@ func _ok(c: bool, w: String) -> void:
 
 
 func run() -> bool:
+	for lang in ["zh", "en"]:
+		I18n.load_lang(lang)
+		for key in ["explain.need_cargo", "explain.local_gift"]:
+			var hint := I18n.fmt(key + ":pepper")
+			_ok(hint == I18n.t(key) % I18n.t("good.pepper.name"), lang + " " + key)
 	I18n.load_lang("zh")
 	# Known key from corpus
 	var zh_name := I18n.t("div.lot.name")

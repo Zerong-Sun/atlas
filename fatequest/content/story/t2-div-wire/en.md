@@ -2,7 +2,7 @@
 unit: t2-div-wire
 lang: en
 role: source
-status: reviewed
+status: draft
 voice: yule
 ---
 
@@ -16,343 +16,347 @@ He cuts marks into birch before every ford.
 
 ## ev.zayton.mentor.choice.learn_jiaobei
 
-Sit with her, and learn the temple cups
+Pay 30 silver for three days with the blocks
 
 ## ev.kinsay.mentor_jiaobei.title
 
-Cups at Kinsay
+When the Gods Laugh
 
 ## ev.kinsay.mentor_jiaobei.body
 
-A temple reader in Kinsay will teach the three answers of the cups — leave, refuse, or ask again. She says the laugh of the cups is not failure; it is the craft admitting it has no counsel yet.
+Two wooden blocks land flat sides up by the temple gate.
+
+“Laughing at me again!” A girl scoops them up and stamps her foot.
+
+“She asks, if she leaves for Suju tomorrow, can she catch yesterday’s boat?” Her aunt offers you the blocks. “How would you put it?”
 
 ## ev.kinsay.mentor_jiaobei.choice.learn
 
-Pay and learn the cups
+Pay 30 silver for three days of casting
 
 ## ev.kinsay.mentor_jiaobei.choice.ask
 
-Ask only how the cups are read
+“How do you know it’s laughter?”
 
 ## ev.ormus.mentor_astrodice.title
 
-The Pilot’s Three Dice
+Six Casts for One Captain
 
 ## ev.ormus.mentor_astrodice.body
 
-A pilot at the Hormuz landing has three marked dice in a leather cup. His niece is making a tide list for the crews while her father answers a sailor who wants to know whether to cast before departure. ‘First tell me whether the water jars are aboard,’ the pilot says. The sailor admits one is still at the well and goes to fetch it.
+The captain peeks beneath the leather cup.
 
-The niece shows you the marks on the dice and asks what you would want to know before crossing. You mention wind. She writes it beside the tide, then asks her father whether she has forgotten anything. ‘The boat itself,’ he says, pointing to a frayed rope laid across the table. You ask whether the dice can settle that. He smiles and gives you the rope to inspect.
+“Again.”
 
-He teaches the dice over seven days for 70 silver, beginning with the names of their faces. If you only want an explanation now, he will read one example while his niece finishes the tide list. The sailor returns with the last water jar, breathing hard but pleased to have remembered it.
+“Six times already.” The pilot takes it away. “If you’ve made up your mind to sail today, why ask my star dice?”
+
+When the captain leaves, he slides three dice towards you.
 
 ## ev.ormus.mentor_astrodice.choice.learn
 
-Pay 70 silver for seven days of star-dice lessons
+Study star dice for seven days for 70 silver
 
 ## ev.ormus.mentor_astrodice.choice.ask
 
-Ask the pilot to explain one cast
+“What did he get on the sixth cast?”
 
 ## ev.tauris.mentor_astrodice.title
 
-Star-dice in Tauris
+Stars Under the Table
 
 ## ev.tauris.mentor_astrodice.body
 
-Beside the card table, another reader keeps three dice for the hour of departure.
+A die rolls to your boot. From under the table a voice asks, “Which face is up?”
+
+You bend down. Each of the three dice bears different marks.
+
+“A planet, a sign, a house,” says the dice master. “Give me seven days and I’ll teach you to read them together.”
 
 ## ev.tauris.mentor_astrodice.choice.learn
 
-Learn the star-dice
+Learn star dice with him (70 silver, 7 days)
 
 ## ev.tauris.mentor_astrodice.choice.ask
 
-Ask what the houses mean on the road
+“Can they tell me when to leave?”
 
 ## ev.tauris.mentor_tarot.choice.learn_astrodice
 
-Pay and learn the star-dice as well
+Learn star dice at the next table (70 silver, 7 days)
 
 ## ev.baldacum.mentor_geomancy.title
 
-The Sand Reader’s Covered Tray
+Before the Wind Rises
 
 ## ev.baldacum.mentor_geomancy.body
 
-A sand-reader works in a courtyard near the river market. His daughter is pressing the corner of a cloth over the tray while he marks a row of dots in fine sand. A gust gets beneath the cloth and erases one line. ‘I told you to move indoors,’ she says. Her father replies that the light is better here, then accepts her help in finding a sheltered corner.
+The geomancer finishes his last row. His daughter throws a sleeve over the tray. You glimpse tiny creatures in the sand.
 
-You ask what the figures mean. He draws one set again and has his daughter count the marks before he names it. She corrects him when he misses a dot; he laughs and gives her the stylus. A boatman comes to ask about his southbound trip, and the reader first asks when the vessel is ready. ‘After the rope is mended,’ the man answers.
-
-The reader offers a ten-day course for 80 silver, beginning with how the figures are made. His daughter leaves room at the edge of the tray for you to try one before deciding. The boatman waits nearby for his own turn.
+“Father blames the wind for spoiling his figures.” She lifts a corner. “I blame ants.”
 
 ## ev.baldacum.mentor_geomancy.choice.learn
 
-Pay 80 silver for the ten-day sand-reading course
+Study geomancy out of the wind (80 silver, 10 days)
 
 ## ev.baldacum.mentor_geomancy.choice.ask
 
-Ask to see one figure made
+“Which marks did the ants make?”
 
 ## ev.baldacum.mentor_bazi.choice.learn_geomancy
 
-Pay 80 silver and study sand-reading for ten days
+Learn geomancy in the yard (80 silver, 10 days)
 
 ## ev.alexandria.mentor_geomancy.title
 
-Sand by the Pharos road
+A Ship in the Sand
 
 ## ev.alexandria.mentor_geomancy.body
 
-Near the warehouses a geomancer casts for risk on the sea lanes and the desert posts alike.
+A sailor asks when the ship will be back. The old man smooths the sand in his tray. “Which ship?”
+
+“My boy’s first voyage. I can’t remember the name.”
+
+The old man slides the tray across. “Then ask about your boy.”
 
 ## ev.alexandria.mentor_geomancy.choice.learn
 
-Pay and learn geomancy
+Study geomancy for ten days · 80 silver
 
 ## ev.alexandria.mentor_geomancy.choice.ask
 
-Ask what Populus means for a voyage
+“How can you tell without the ship’s name?”
 
 ## ev.kiovia.mentor_runes.title
 
-The Northern Traveller’s Runes
+A wooden ford
 
 ## ev.kiovia.mentor_runes.body
 
-A traveller from the northern road shows you rune marks cut into a birch stave. He says his sister taught him to draw one when he could not decide which ferry to take. He turns the stave so you can see each cut and offers to explain his method.
-
-You ask whether his sister carved the marks herself. ‘Some of them,’ he says, turning the staff. ‘She learnt the older forms from a book and changed the handle so I could tell them apart by touch.’ A ferryman calls for passengers while the traveller is still showing you a worn line. He says he once drew that sign before choosing a boat, then stayed to ask the ferryman about the weather anyway. His sister laughed when he told her: the piece of wood had made him stop and think long enough to ask.
-
-He lays the staff across his knees and demonstrates how he selects a marked piece without seeing it first. You ask what he charges for instruction. Fifty silver for seven days, he says; there is time to practise and to hear how his sister taught him. If you are only passing through, he will show you a single draw now, before the next ferry calls.
+An elder makes a river of runes.
 
 ## ev.kiovia.mentor_runes.choice.learn
 
-Pay and learn the runes
+Pay for lessons
 
 ## ev.kiovia.mentor_runes.choice.ask
 
-Hear how a single rune is drawn
+Listen in
 
 ## ev.caffa.mentor_runes.title
 
-Runes at Caffa
+Cast for the sea
 
 ## ev.caffa.mentor_runes.body
 
-On the quay a northern trader casts runes for the steppe road inland.
+An elder casts runes. “Which is your ship?”
 
 ## ev.caffa.mentor_runes.choice.learn
 
-Pay and learn the runes
+Pay for lessons
 
 ## ev.caffa.mentor_runes.choice.ask
 
-Ask what Raidho names on this quay
+Watch him gather them
 
 ## ev.road.jiaobei_counsel.title
 
-Counsel of jiaobei
+Temple steps
 
 ## ev.road.jiaobei_counsel.body
 
-The road offers a moment to cast jiaobei. Great fortune and great ill omen are both spoken here without shame.
+The boatman waits. Two divining blocks gleam with use.
 
 ## ev.road.jiaobei_counsel.choice.cast
 
-Cast jiaobei
+Cast for departure
 
 ## ev.road.jiaobei_counsel.choice.walk
 
-Walk on
+Board now
 
 ## ev.road.astrodice_counsel.title
 
-Counsel of astrodice
+Borrow a bowl
 
 ## ev.road.astrodice_counsel.body
 
-The road offers a moment to cast astrodice. Great fortune and great ill omen are both spoken here without shame.
+Dice skitter seaward on the rolling deck.
 
 ## ev.road.astrodice_counsel.choice.cast
 
-Cast astrodice
+Roll in a bowl
 
 ## ev.road.astrodice_counsel.choice.walk
 
-Walk on
+Put them away
 
 ## ev.road.geomancy_counsel.title
 
-Counsel of geomancy
+Sheltered sand
 
 ## ev.road.geomancy_counsel.body
 
-The road offers a moment to cast geomancy. Great fortune and great ill omen are both spoken here without shame.
+A handspan of sand lies smooth behind a wall.
 
 ## ev.road.geomancy_counsel.choice.cast
 
-Cast geomancy
+Cast in sand
 
 ## ev.road.geomancy_counsel.choice.walk
 
-Walk on
+Step over
 
 ## ev.road.runes_counsel.title
 
-Counsel of runes
+Rattle
 
 ## ev.road.runes_counsel.body
 
-The road offers a moment to cast runes. Great fortune and great ill omen are both spoken here without shame.
+Rune stones knock together aboard the ferry.
 
 ## ev.road.runes_counsel.choice.cast
 
-Cast runes
+Draw a stone
 
 ## ev.road.runes_counsel.choice.walk
 
-Walk on
+Tie the pouch
 
 ## ev.zayton.jiaobei_ask.title
 
-Ask the Cups
+One last question
 
 ## ev.zayton.jiaobei_ask.body
 
-At the temple threshold the cups wait. A bright answer is called great fortune; a dark one, great ill omen — and still you must choose a road.
+The temple is closing. Lin reaches through the gap with the blocks in her palm. “If the gods laugh, you’ll have to wait till tomorrow. Shall we?”
 
 ## ev.zayton.jiaobei_ask.choice.cast
 
-Cast the cups
+Cast for the day of departure
 
 ## ev.zayton.jiaobei_ask.choice.leave
 
-Leave without asking
+“Save it for the next person.”
 
 ## ev.ormus.astrodice_tide.title
 
-Before the Tide Turns
+The Tide Won’t Wait
 
 ## ev.ormus.astrodice_tide.body
 
-At the landing, a captain has set his cargo by the boat but has not given the order to load. The pilot checks the tide mark on the wall, and his niece counts the water jars. One of the crew asks whether you will cast the three dice you learned or simply ask the captain when he is ready.
+Water laps at the top step. The helmsman says there’s time. The captain slides three star dice across to you.
 
-You ask what has delayed them. The captain holds up a wet rope. It slipped during loading, and he wants a new knot before anyone carries another bundle aboard. The pilot says the water is still favourable, then kneels to help the sailor tie it. His niece writes the time beside the tide mark.
-
-A porter arrives with the last cargo bundle. He asks whether to put it down or wait. The captain points to dry stones until the rope is secure. The pilot’s niece moves the leather dice cup away from the splash and leaves it beside you while the knot is tested.
+“One cast. Miss this tide and we load tomorrow.”
 
 ## ev.ormus.astrodice_tide.choice.cast
 
-Cast the three dice for this departure
+Cast the star dice for this tide
 
 ## ev.ormus.astrodice_tide.choice.sail
 
-Ask the captain and prepare to sail
+“Today we listen to the helm.”
 
 ## ev.baldacum.geomancy_court.title
 
-A Question at the Courtyard Gate
+Your Turn to Ask
 
 ## ev.baldacum.geomancy_court.body
 
-You find the sand-reader and his daughter at the courtyard gate. She has set the tray on a low stool, where the wall protects it from the river wind. A neighbour is waiting with a question about a missing parcel. The reader asks which shop last saw it, and the neighbour names two; his daughter writes both down.
+An empty tray waits in the courtyard. The geomancer hands you a twig and turns away with his daughter.
 
-‘Should we make a figure first?’ the girl asks. ‘After we know what he is asking,’ her father says. The neighbour checks his own delivery slip and realises one shop was closed that day. You ask whether he wants to go there now. He says he will ask the open shop first, then come back if the parcel still cannot be found.
-
-The tray is ready for your own question. The reader remembers the figures you learned and offers you the stylus. His daughter smooths the sand at the edge, leaving a clean place for you to begin.
+“Your question this time. If it’s private, ask it silently.”
 
 ## ev.baldacum.geomancy_court.choice.cast
 
-Lay out the sand figures for your question
+Hold your question in mind and cast the figures
 
 ## ev.baldacum.geomancy_court.choice.leave
 
-Thank them and continue
+“Knowing what to ask is enough today.” Leave
 
 ## ev.kiovia.runes_ford.title
 
-A Rune at the Kyiv Ferry
+Floating sign
 
 ## ev.kiovia.runes_ford.body
 
-At the Kyiv ferry, a traveller from the northern road holds a carved rune token between his fingers. He says his sister gave it to him when he left home. Now he offers to draw one for you before the crossing.
-
-The ferryman is still loading sacks. ‘Ask him if you like,’ she says, ‘but keep your bag in your hands when you board.’ The traveller laughs and puts his sister’s token safely away while you decide.
+A ferryman nets a rune board.
 
 ## ev.kiovia.runes_ford.choice.cast
 
-Draw a rune before boarding
+Read it
 
 ## ev.kiovia.runes_ford.choice.ford
 
-Board the ferry now
+Cross as usual
 
 ## ev.road.bazi_counsel.title
 
-Counsel of the pillars
+Departure hour
 
 ## ev.road.bazi_counsel.body
 
-The road offers a moment to cast the four pillars. Great fortune and great ill omen may both be named.
+Three crows and still they wait for a lucky hour.
 
 ## ev.road.bazi_counsel.choice.cast
 
-Cast the pillars
+Read the pillars
 
 ## ev.road.bazi_counsel.choice.walk
 
-Walk on
+Call them aboard
 
 ## ev.ev_alexandria_mentor_geomancy.choice_1_result
 
+On the tenth day you can cast a figure unaided. “Next!” the old man calls.
 
-You pay and learn geomancy. You pay 8000 coins. You spend 10 days learning the art. You can now read it on any road. A mark is set on this affair.
+It’s the sailor again. This time he wants to know if his boy will ever set foot on a ship again.
 
 ## ev.ev_alexandria_mentor_geomancy.choice_2_result
 
-You ask what Populus means for a voyage. The account is written down before the hour turns.
+“Suppose the ship comes back without his boy. Will that make him happy?”
+
+Under those words you sketch the old man’s method of casting a figure.
 
 ## ev.ev_kiovia_mentor_runes.choice_1_result
 
-You pay the traveller 50 silver and spend seven days learning how he draws and reads the runes. At the end he lets you cast them yourself, then packs away his sister’s stave.
+Days later you can pick out the ford.
 
 ## ev.ev_kiovia_mentor_runes.choice_2_result
 
-He draws one mark and tells you how he reads it. You write down his account in your travel book, then return the stave to him.
+He chants the names once.
 
 ## ev.ev_caffa_mentor_runes.choice_1_result
 
-
-You pay and learn the runes. You pay 5000 coins. You spend 7 days learning the art. You can now read it on any road. A mark is set on this affair.
+Days later he lets you read for a sailor.
 
 ## ev.ev_caffa_mentor_runes.choice_2_result
 
-You ask what Raidho names on this quay. The account is written down before the hour turns.
+He shows you the rune like a sail.
 
 ## ev.ev_road_jiaobei_counsel.choice_2_result
 
-You walk on. The matter is marked and will not be forgotten.
+The plank comes up behind you.
 
 ## ev.ev_road_astrodice_counsel.choice_2_result
 
-You walk on. A mark is set on this affair.
+The cook gets his bowl just in time.
 
 ## ev.ev_road_geomancy_counsel.choice_2_result
 
-You walk on. The matter is marked and will not be forgotten.
+Footprints remain.
 
 ## ev.ev_road_runes_counsel.choice_2_result
 
-You walk on. The matter is marked and will not be forgotten.
+One hand free for the rail.
 
 ## ev.ev_kiovia_runes_ford.choice_2_result
 
-You carry your bag aboard and cross with the other travellers. On the far bank, the ferryman hands back a strap that slipped from your pack. You thank her and continue.
+The hull scrapes sand but makes it.
 
 ## ev.ev_road_bazi_counsel.choice_2_result
 
-You walk on. A mark is set on this affair.
+Wheels drown out the rooster.
 
 ## codex.cx-astrodice.name
 

@@ -124,7 +124,7 @@ func _walk_branch(n: Node, entry_id: String, choice_idx: int,
 		n._resolve_choice(n._current_event, 0)
 		await process_frame
 		# Resolution pages may show a result dialog; dismiss it.
-		if n._dialog_layer.visible and n._dialog._title.text == I18n.t("ui.choice_result_title"):
+		if n._dialog_layer.visible and n._dialog.is_result_page():
 			n._dialog.dismissed.emit()
 			await process_frame
 	var returned: bool = not n._dialog_layer.visible and n._city_view.visible

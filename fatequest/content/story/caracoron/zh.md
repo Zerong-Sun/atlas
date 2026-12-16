@@ -2,7 +2,7 @@
 unit: caracoron
 lang: zh
 source: en
-source_rev: 1ec926c039ea
+source_rev: 8b843e1d1bc4
 status: translated
 translator: 人工校译
 notes: >
@@ -11,25 +11,25 @@ notes: >
   对话直接回应眼前的问题，少解释、少重复；专名首次出现时用常见中文名。
 
 stamps:
-  ev.caracoron.teapot.result.wagon: 814db02dc027
-  ev.caracoron.teapot.choice.wagon: 8d3f80f27ffc
-  ev.caracoron.teapot.result.pin: 605fef994771
-  ev.caracoron.teapot.choice.pin: 29a833f4fc53
-  ev.caracoron.teapot.body: d0c8ea9e616a
-  ev.caracoron.teapot.title: 53e4aa684698
   city.caracoron.name: 4880f5b9c1d1
-  ev.caracoron.entry.choice.look: 5d869e226889
-  ev.caracoron.entry.choice.pass: ea32f5f9f073
-  ev.caracoron.entry.body: 0b7a71bbd337
-  ev.caracoron.entry.title: bea553b8f541
-  ev.ev_caracoron_entry.choice_1_result: 9c31a3f13f61
-  ev.ev_caracoron_entry.choice_2_result: 30a1f8784f78
-  ev.caracoron.site_gap.title: a94cea42fec1
-  ev.caracoron.site_gap.body: 854f87c959a5
-  ev.caracoron.site_gap.choice.route: be31a03a4ad4
-  ev.ev_caracoron_site_gap.choice_1_result: 08092e45ea59
-  ev.caracoron.site_gap.choice.interact: ae77b0a7b83f
-  ev.ev_caracoron_site_gap.choice_2_result: 5f6931a1bd7b
+  ev.caracoron.entry.choice.look: 8333b5273133
+  ev.caracoron.entry.choice.pass: bd8f02fc5d5f
+  ev.caracoron.entry.body: dbe9b7b9bc91
+  ev.caracoron.entry.title: 41231f90013b
+  ev.ev_caracoron_entry.choice_1_result: 77300e941d49
+  ev.ev_caracoron_entry.choice_2_result: 1c1b916de21a
+  ev.caracoron.site_gap.title: 7848fbf58165
+  ev.caracoron.site_gap.body: ca3be5fe3619
+  ev.caracoron.site_gap.choice.route: 99852b9d66eb
+  ev.ev_caracoron_site_gap.choice_1_result: 9a801c42b90b
+  ev.caracoron.site_gap.choice.interact: 9c25a3c51316
+  ev.ev_caracoron_site_gap.choice_2_result: fd29581d4d24
+  ev.caracoron.teapot.title: a6b7b1e554a7
+  ev.caracoron.teapot.body: 9fdc004e42fa
+  ev.caracoron.teapot.choice.pin: 434d7ba24577
+  ev.caracoron.teapot.result.pin: 5538e423fd26
+  ev.caracoron.teapot.choice.wagon: ad7b1bd63d3f
+  ev.caracoron.teapot.result.wagon: 65949d4f2a04
 ---
 
 ## city.caracoron.name
@@ -38,84 +38,72 @@ stamps:
 
 ## ev.caracoron.entry.choice.look
 
-留一天听这一家人讲路名
+看看匠人如何交代尺寸
 
 ## ev.caracoron.entry.choice.pass
 
-问清出车院的路后继续走
+朝炉火走
 
 ## ev.caracoron.entry.body
 
-哈剌和林城边的车院里，木匠正给车轮换辐条，姐姐扶着轮圈。旁边的男孩想赶在日落前把车送到祖母家。“轮子先站得稳，车才走得快。”木匠说。孩子蹲下来，看他敲进最后一枚木楔。
-
-你问这处车院用了多久。姐姐说换过不少管事人，许多人家仍在这里修车、接商队。母亲至今用旧名叫一条巷，有旅人问市集，常走到另一座门去。木匠笑着说，只要先讲清要找谁家，母亲指路可准了。邻居端茶过来，又问孩子查没查另一只轮子。孩子这才想起还没看。
-
-姐姐邀你留一天，听她讲几条路如何在这里汇合。男孩先把茶送去祖母屋里，回来扶车，让叔叔试一试新轮。
+哈剌和林的炉火烧到深夜。各地匠人听不懂彼此的乡音，外客只要在沙地上画得出样子，就有人肯接活。
 
 ## ev.caracoron.entry.title
 
-哈剌和林的车院
+哈剌和林初见
 
 ## ev.ev_caracoron_entry.choice_1_result
 
-木匠姐姐说了车院外的路，儿子又指出祖母至今用旧名叫的那座门。你把哈剌和林标在地图上，接着赶路。
+拐过街角，亮光从一扇门移到了另一扇。两家正在轮流拉风箱。
 
 ## ev.ev_caracoron_entry.choice_2_result
 
-你留一天，看这一家修车，也听他们对照新旧街名。孩子把修好的车送给祖母，又折回来领你认市集门。你把城和听来的事写进笔记。
+一截打着结的绳子传过四双手。傍晚，两半铜盖一合，严丝合缝。
 
 ## ev.caracoron.site_gap.title
 
-马夫搓的马鬃绳
+尾巴打的结
 
 ## ev.caracoron.site_gap.body
 
-营帐外，马夫阿勒坦正把洗过的马鬃搓成细绳，女儿把松端绕在木钉上。小马伸鼻子去碰她的袖口，她一缩手，没让它把绳叼进嘴里。“见什么动就想咬。”她说。阿勒坦让她把木钉挪到马够不到的地方。
-
-你问绳用在哪里。阿勒坦说弟弟的鞍袋裂了，出门前得补。女儿问晴天打紧的结，淋雨后会不会勒坏袋口。他拿短绳蘸水，让她摸摸鬃绳收紧的样子，再在练习结里留一点余地。弟弟带着鞍袋来，谢她记得问。
-
-阿勒坦跟驮队去过哈密，认得路。手边也留了几缕鬃毛，你若想试，他可以边教边等女儿补完鞍袋。
+马夫指着一团鬃毛。“这就是我的盘缠。”
 
 ## ev.caracoron.site_gap.choice.route
 
-问阿勒坦去哈密的路
+问去哈密怎么走
 
 ## ev.ev_caracoron_site_gap.choice_1_result
 
-阿勒坦说了去哈密沿途的歇脚处和牧群取草的地方。女儿拿叔叔上次的行程核了两处地名。你标完路，他们也把鞍袋缝好了。
+他在地上牵出一根往哈密的长线。
 
 ## ev.caracoron.site_gap.choice.interact
 
-试着搓阿勒坦留下的马鬃
+学他搓绳
 
 ## ev.ev_caracoron_site_gap.choice_2_result
 
-阿勒坦教你把两股鬃毛反向合在一起，女儿把木钉交给你，叫你拉得匀些。弟弟试了补好的鞍袋，你也学会他们这套修法。
+一把乱毛在你膝上拧成了钱袋绳。
 
 ## ev.caracoron.teapot.title
 
-送到车院那头的茶壶
+一提就掉
 
 ## ev.caracoron.teapot.body
 
-几家商队同住的车院里，巴彦正热茶，一只旧茶壶的把手有点松。父亲去年补过一次，如今她想把茶送给在院那头修车的姨母。小儿子问为何不等姨母过来。巴彦说老人从早上就钻在车底，值得他们先送杯茶去。
-
-你问把手还能不能提。巴彦隔着布把茶壶抬起，给你看松掉的销钉。做铁活的哥哥带来一枚新钉，装时却需要有人扶住把手。孩子伸出双手，舅舅叫他躲开烫的那边。巴彦先把茶壶搁下，等它凉些。
-
-市里一枚合用的销钉卖 1 银；你也可以留到第二天，跟这一家修好车再把茶送去。孩子已经给姨母找出一只干净杯子。
+巴彦提着壶把来了，壶还在姑妈车上。
 
 ## ev.caracoron.teapot.choice.pin
 
-花 1 银买合用的销钉
+买枚小销钉
 
 ## ev.caracoron.teapot.result.pin
 
-你带回销钉，扶住已经凉了的把手，让巴彦哥哥装好。孩子端着第一杯茶跑去姨母身边。院里几家人都谢你帮着修好茶壶。
+这回壶跟着把手来了。
 
 ## ev.caracoron.teapot.choice.wagon
 
-再留一天帮他们修好那辆车
+帮姑妈修车
 
 ## ev.caracoron.teapot.result.wagon
 
-你第二天在姨母车旁递工具、扶车轮。中午巴彦送茶来，姨母终于坐下喝了一杯。你记住这一家人怎样合力把活做完。
+车厢不再颠，姑妈总算肯把茶斟满。

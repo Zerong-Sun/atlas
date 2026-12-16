@@ -2,7 +2,7 @@
 unit: tiju
 lang: zh
 source: en
-source_rev: ec2d10239bc6
+source_rev: 8a38e1f4f01e
 status: translated
 translator: 人工校译
 notes: >
@@ -11,27 +11,27 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.tiju.saltbasket.result.day: e6e1938ebcac
-  ev.tiju.saltbasket.result.labels: f4043ffb7758
-  ev.tiju.saltbasket.choice.day: 966eed402893
-  ev.tiju.saltbasket.choice.labels: 67ce2473d867
-  ev.tiju.saltbasket.body: 5a4c9b0d2be0
-  ev.tiju.saltbasket.title: 8187f5c6933a
   city.tiju.name: ec6f1b90314f
   codex.cx-tiju.name: ec6f1b90314f
   codex.cx-tiju.body: f8149f75e63a
-  ev.tiju.entry.choice.look: d4122089a9d5
-  ev.tiju.entry.choice.pass: 7fa06171b4bf
-  ev.tiju.entry.body: 3349aba3d9c9
-  ev.tiju.entry.title: 597a8d9f1a1f
-  ev.ev_tiju_entry.choice_1_result: 3570499845a3
-  ev.ev_tiju_entry.choice_2_result: 80d1b4efa15a
-  ev.ev_gap_tiju.title: fdc05fe0dbc2
-  ev.ev_gap_tiju.body: a88d188cd6a8
-  ev.ev_gap_tiju.choice.route: f5528ae55ddb
-  ev.ev_gap_tiju.choice.route_result: 3a8723f4588b
-  ev.ev_gap_tiju.choice.scene: 2a5a05498ceb
-  ev.ev_gap_tiju.choice.scene_result: 93eac394df67
+  ev.tiju.entry.choice.look: 0b449dedfed6
+  ev.tiju.entry.choice.pass: 45d2304eea3c
+  ev.tiju.entry.body: 0557269ad635
+  ev.tiju.entry.title: 708e1530a82f
+  ev.ev_tiju_entry.choice_1_result: 141776ac16a7
+  ev.ev_tiju_entry.choice_2_result: cb5ef24a15cd
+  ev.ev_gap_tiju.title: 1088f40804e1
+  ev.ev_gap_tiju.body: f1c4d43e9f6b
+  ev.ev_gap_tiju.choice.route: f7388aa4b2c7
+  ev.ev_gap_tiju.choice.route_result: 1426d486b8b2
+  ev.ev_gap_tiju.choice.scene: bc2467efdabe
+  ev.ev_gap_tiju.choice.scene_result: 6d2554983786
+  ev.tiju.saltbasket.title: 4dfba6709ce1
+  ev.tiju.saltbasket.body: f923a44be67f
+  ev.tiju.saltbasket.choice.labels: 063fa4a15221
+  ev.tiju.saltbasket.choice.day: 9cc367fbae28
+  ev.tiju.saltbasket.result.labels: 17a062efd5f5
+  ev.tiju.saltbasket.result.day: 8fb1269035c1
 ---
 
 ## city.tiju.name
@@ -48,84 +48,72 @@ stamps:
 
 ## ev.tiju.entry.choice.look
 
-留一天看阿敏一家在盐田干活
+等盐船卸空
 
 ## ev.tiju.entry.choice.pass
 
-继续往泰州镇里走
+看船身上的水印
 
 ## ev.tiju.entry.body
 
-泰州城外的盐田边，阿敏正量晒池，弟弟拎来饭篮，把饭碗放在盐样上。他试了一下碗盖，说如今连盖都带海味。阿敏叫他把饭挪到干净木板上，又问有没有给姑母带一份。带了。姑母提着筛子来，还让孩子指给自己看碗放在哪儿。
-
-你问入城该走哪条路。阿敏指向屋舍，说车把盐运进去，小商贩又把工具和吃食带出来。姑母说想认识这里，可以留一天看盐田与市集。弟弟问那你是不是会留下吃饭。阿敏说先点完晒池，再开饭篮。
-
-邻居喊一口池已可刮盐。阿敏叫弟弟把饭放好，先拿干净筛子来。
+泰州盐船吃水深，岸边的孩子会看船身猜斤两。灶户待远客舍得放盐，惜柴，热饭得赶早。
 
 ## ev.tiju.entry.title
 
-盐田边的饭篮
+泰州初见
 
 ## ev.ev_tiju_entry.choice_1_result
 
-你沿路走进泰州。身后，阿敏弟弟把筛子送到晒池，姑母已把饭篮好好搁在干净木板上。
+孩子们抢着替你报数，最小的那个把船工也算进去了。
 
 ## ev.ev_tiju_entry.choice_2_result
 
-你留一天看盐田的活。阿敏教你认哪口池可以刮，饭后姑母也让你试了筛子。弟弟终于记得让饭篮离盐样远些。
+水印升到你胸前。早上猜得最准的孩子趴在岸边，笑得直不起腰。
 
 ## ev.ev_gap_tiju.title
 
-磨刀人的石头
+盐袋口
 
 ## ev.ev_gap_tiju.body
 
-盐田旁，磨刀人正替阿敏磨刮盐用的刀。女儿往石头上倒多了水，问刀刃会不会坏。父亲叫她擦净细看。刀刃还好，只是地上湿了。她去拿布巾，又问下回是不是少倒点。“一点一点来。”父亲说。
-
-你问去真州的陆路。他妹妹上月带刀去那边市集，下午该回来。磨刀人能指出第一处转弯，女儿说后面的路姑母更熟。阿敏来取刀，问赶下一口盐池来不来得及。磨刀人在一截苇杆上试刃，才把刀柄朝她递过去。
-
-女儿把布巾干的一边给你擦手。她还留着一把练手的小刀，想在磨石上再稳稳推一回。
+袋口白了一圈，掌柜说昨夜返潮。
 
 ## ev.ev_gap_tiju.choice.route
 
-问磨刀人的妹妹去真州的陆路
+打听去真州（仪征）的路
 
 ## ev.ev_gap_tiju.choice.route_result
 
-磨刀人的妹妹回来，讲清去真州的路，连过了第一处市集后怎么拐也说了。女儿照着你的图逐道核，你把路标下。
+你把通往真州（仪征）的转弯处记了下来。
 
 ## ev.ev_gap_tiju.choice.scene
 
-陪女儿用小刀练稳磨石上的手
+换干麻绳
 
 ## ev.ev_gap_tiju.choice.scene_result
 
-你扶着练手的小刀，女儿每次只添一点水。父亲查过刃口，点了头。阿敏带着自己的刮刀回盐田，向你道谢。
+这一回盐没再往外漏。
 
 ## ev.tiju.saltbasket.title
 
-装盐样的小篮
+盐落无声
 
 ## ev.tiju.saltbasket.body
 
-盐田里，阿敏姑母把三份盐样分开，等饭后给买主看。弟弟却在两只小篮上写了同样记号，说盐看起来都一样。姑母叫他摸一摸：一份颗粒粗，一份细，还有一份仍带潮。孩子搓搓手指，承认如今能分清了。
-
-你问潮的为何要另放。阿敏说它还得在晒池里待一阵，今天拿走，买主回家就要接着晒。姑母叫弟弟改好记号，再对买主把话讲明白。邻居送来托篮木板，板却窄，放不下三只。孩子说只摆已经干的两篮。阿敏点头，接着问他记不记得饭前洗手。孩子看看满手盐，往水罐边去了。
-
-姑母问干盐篮谁送进屋。孩子洗完手自己答应了，阿敏递给他一块干净布垫篮把。
+两篮盐样，一篮倒得响，一篮闷声不响。
 
 ## ev.tiju.saltbasket.choice.labels
 
-陪弟弟把两份干盐样讲给买主
+给客人讲分别
 
 ## ev.tiju.saltbasket.choice.day
 
-留一天看第三份盐样怎样晒干
+守到最后一篮干透
 
 ## ev.tiju.saltbasket.result.labels
 
-你陪孩子把改准的两张签念给买主。姑母确认一篮粗、一篮细，潮的那份仍留在晒场。买主谢这一家把盐的情况说清。
+干盐沙沙响，湿盐还粘着筐。
 
 ## ev.tiju.saltbasket.result.day
 
-你留一天随日头挪动，跟阿敏反复查第三份盐样。傍晚，盐粒不再黏手。弟弟写好新签，高高兴兴把篮放上木板。
+轻轻一摇，两篮唱起同一首歌。

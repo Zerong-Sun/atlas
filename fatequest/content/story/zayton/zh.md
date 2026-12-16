@@ -2,9 +2,9 @@
 unit: zayton
 lang: zh
 source: en
-source_rev: b6d9aa5e45c0
-status: translated
-translator: 人工校译
+source_rev: d21185657462
+status: draft
+translator: AI 辅助改写，待人工审校
 notes: >
   使用自然、清楚的现代中文；正文分段，人物对白口语自然，风土细节从人物当下目的和行动中带出。保留英文源文事实、数字、专名和实际玩法效果；传闻、转述与亲历要分清。
   Christendom 作「基督教国」不作「西方」；数字关系照搬不改写。
@@ -12,47 +12,47 @@ notes: >
 
 stamps:
   city.zayton.name: b3ec3778ce19
-  city.zayton.wonder: f4d9f3ff515d
-  ev.zayton.entry.title: 4904400daea2
-  ev.zayton.entry.body: 7f49a44ee750
-  ev.zayton.entry.choice.customs: e7634fdbccf0
-  ev.zayton.entry.choice.slip: 96bdcb0bda6d
-  ev.zayton.entry.choice.ask_ships: bf5afe646792
-  ev.zayton.ledger_consequence.title: c49736b8a438
-  ev.zayton.ledger_consequence.body: 9f07da732dd6
-  ev.zayton.ledger_consequence.choice.copy: 908c9efd717b
-  ev.zayton.ledger_consequence.choice.refuse: 563ddb62e0e2
-  ev.zayton.watch_consequence.title: d67e0900f974
-  ev.zayton.watch_consequence.body: 10ec643101e7
-  ev.zayton.watch_consequence.choice.pay: e44b904f7df3
-  ev.zayton.watch_consequence.choice.submit: 8803606154b8
-  ev.zayton.pilot_consequence.title: e06743d691d3
-  ev.zayton.pilot_consequence.body: 73dc2857303a
-  ev.zayton.pilot_consequence.choice.chamba: 93125dd0510a
-  ev.zayton.pilot_consequence.choice.local: cc3c87e8eb92
+  city.zayton.wonder: 46f8dd8096c0
+  ev.zayton.entry.title: 1ccc3a282818
+  ev.zayton.entry.body: 517a5ff99c34
+  ev.zayton.entry.choice.customs: d4a171d576a1
+  ev.zayton.entry.choice.slip: d5873784de8e
+  ev.zayton.entry.choice.ask_ships: 05a03b2bf45d
+  ev.zayton.ledger_consequence.title: c60f33bd8bb8
+  ev.zayton.ledger_consequence.body: f14557253789
+  ev.zayton.ledger_consequence.choice.copy: 981ad206280d
+  ev.zayton.ledger_consequence.choice.refuse: 4be1193764fd
+  ev.zayton.watch_consequence.title: cd97a32a7f90
+  ev.zayton.watch_consequence.body: 9199a6a16cca
+  ev.zayton.watch_consequence.choice.pay: 132628496a01
+  ev.zayton.watch_consequence.choice.submit: 20649d3dac9c
+  ev.zayton.pilot_consequence.title: eb9f95f3a8fd
+  ev.zayton.pilot_consequence.body: ad5d676d906f
+  ev.zayton.pilot_consequence.choice.chamba: f2ebe95cd2d8
+  ev.zayton.pilot_consequence.choice.local: 849148aaa656
   city.zayton.market.name: 9544599e4537
   city.zayton.shrine.name: f445f38318d3
-  city.zayton.shrine.desc: 39d154d2719f
-  city.zayton.market.desc: 9a5dfa23bfb8
-  ev.zayton.fanfang.body: f2e3aed3f4e5
-  ev.zayton.fanfang.choice.interpreter: 4a9fbe1de154
-  ev.zayton.fanfang.choice.persian: d3e691ade033
-  ev.zayton.fanfang.choice.silk: 820db2db1952
-  ev.zayton.fanfang.title: 9727aa827ef6
-  ev.zayton.harbour.body: 97ae746c884a
-  ev.zayton.harbour.choice.monsoon: f0262c9ee0ba
-  ev.zayton.harbour.choice.pepper: 14f0b6b15d8e
-  ev.zayton.harbour.choice.watch: 5d6fe521800c
-  ev.zayton.harbour.title: 4649d2ffb11e
-  ev.zayton.mazu.body: 1f337aba58db
-  ev.zayton.mazu.choice.lots: d0178d77279e
-  ev.zayton.mazu.choice.offer: e5ff91898e74
-  ev.zayton.mazu.choice.watch: e5bd83511b82
-  ev.zayton.mazu.title: f445f38318d3
-  ev.zayton.mentor.body: 34d872e09b54
-  ev.zayton.mentor.choice.ask: 37d738836bce
-  ev.zayton.mentor.choice.learn: 0537f5e4236b
-  ev.zayton.mentor.title: dcd3c709f544
+  city.zayton.shrine.desc: 507cd105975e
+  city.zayton.market.desc: 6b8e9cbaefbe
+  ev.zayton.fanfang.body: 64a3939b075e
+  ev.zayton.fanfang.choice.interpreter: 932d14ae405c
+  ev.zayton.fanfang.choice.persian: 13d3d9292ef0
+  ev.zayton.fanfang.choice.silk: 40e08ea5d20d
+  ev.zayton.fanfang.title: 25214f9db3b3
+  ev.zayton.harbour.body: 0ce1bfa397e5
+  ev.zayton.harbour.choice.monsoon: 593ff9661434
+  ev.zayton.harbour.choice.pepper: 793c8531afcd
+  ev.zayton.harbour.choice.watch: af9f3ef45ca1
+  ev.zayton.harbour.title: 506bb24cf880
+  ev.zayton.mazu.body: acf1f38fb84f
+  ev.zayton.mazu.choice.lots: 6e401d43800d
+  ev.zayton.mazu.choice.offer: 7518cbd4888a
+  ev.zayton.mazu.choice.watch: 1a9b4acf664c
+  ev.zayton.mazu.title: df89d5ddf739
+  ev.zayton.mentor.body: 6bd00fc4ae5e
+  ev.zayton.mentor.choice.ask: 4305d3e3ecb5
+  ev.zayton.mentor.choice.learn: 1f2bb501b250
+  ev.zayton.mentor.title: ec7240c2d09d
   market.zayton.item.cinnabar: 14a579950462
   market.zayton.item.dehua-porcelain: 0757e2e22899
   market.zayton.item.ginger: 145faa69e0b6
@@ -65,85 +65,85 @@ stamps:
   market.zayton.item.silk: cb0933e8d1cc
   market.zayton.item.sugar: c92a7af00746
   market.zayton.item.tea: d8a2a9c1a5a2
-  ev.ev_zayton_entry.choice_1_result: 5c60ca64a462
-  ev.ev_zayton_entry.choice_2_result: 1c88fb8d02ef
-  ev.ev_zayton_entry.choice_3_result: bd08b17e607f
-  ev.ev_zayton_jiaobei_ask.choice_1_result: 6c435a9456c4
-  ev.ev_zayton_jiaobei_ask.choice_2_result: 332ac3dfff1f
-  ev.ev_zayton_pilot_consequence.choice_1_result: 33099bc748d5
-  ev.ev_zayton_pilot_consequence.choice_2_result: cd1d26925cd6
-  ev.ev_zayton_harbour.choice_1_result: 321f72b32b0a
-  ev.ev_zayton_harbour.choice_2_result: ee60e691fc02
-  ev.ev_zayton_fanfang.choice_1_result: 2a3f20623f2a
-  ev.ev_zayton_fanfang.choice_2_result: 5248e3b5264f
-  ev.ev_zayton_fanfang.choice_3_result: e93509ed6589
-  ev.ev_zayton_mazu.choice_1_result: cabea9d449e2
-  ev.ev_zayton_mazu.choice_2_result: 372398544a1e
-  ev.ev_zayton_mazu.choice_3_result: 76b13b8accf6
-  ev.ev_zayton_mentor.choice_1_result: 1b6cd858c85a
-  ev.ev_zayton_mentor.choice_2_result: af2f28779e91
-  ev.ev_zayton_mentor.choice_3_result: 527752156bcc
-  ev.ev_zayton_ledger_consequence_resolution.choice_1_result: a587761e4f65
-  ev.ev_zayton_watch_consequence_resolution.choice_1_result: d219f78faf1e
-  ev.ev_zayton_ledger_consequence.choice_1_result: 05bd59e31d38
-  ev.ev_zayton_ledger_consequence.choice_2_result: 7499fc71a6b4
-  ev.ev_zayton_watch_consequence.choice_1_result: e894102d549e
-  ev.ev_zayton_watch_consequence.choice_2_result: b14a04da52e2
-  ev.ev_zayton_ledger_consequence_resolution.title: 39b1991e5d00
-  ev.ev_zayton_ledger_consequence_resolution.body: c1b8fadd1996
-  ev.ev_zayton_ledger_consequence_resolution.choice_1: a9a6332891b5
-  ev.ev_zayton_ledger_consequence_resolution.choice_2: 156f17dcb491
-  ev.ev_zayton_watch_consequence_resolution.title: 93fbadcc03b9
-  ev.ev_zayton_watch_consequence_resolution.body: bc65738d3134
-  ev.ev_zayton_watch_consequence_resolution.choice_1: 62f10d2411fc
-  ev.ev_zayton_watch_consequence_resolution.choice_2: 0e314bbb5119
-  ev.ev_zayton_harbour_followup.title: b2762956c8cb
-  ev.ev_zayton_harbour_followup.body: e0fe864ab84c
-  ev.ev_zayton_harbour_followup.choice_1: ec851e8b860c
-  ev.ev_zayton_harbour_followup.choice_1_result: 4586a04fce66
-  ev.ev_zayton_harbour_followup.choice_2: eff13a9071d7
-  ev.ev_zayton_harbour_followup.choice_2_result: 68000ad00f87
-  ev.ev_zayton_harbour_followup.choice_3: c1157f993e82
-  ev.ev_zayton_harbour_followup.choice_3_result: f25eeb57a19f
-  ev.ev_zayton_fanfang_followup.title: 52e8dff7589f
-  ev.ev_zayton_fanfang_followup.body: 739ad24129d6
-  ev.ev_zayton_fanfang_followup.choice_1: 70a1bcc5230f
-  ev.ev_zayton_fanfang_followup.choice_1_result: 9be1ab159d68
-  ev.ev_zayton_fanfang_followup.choice_2: 6f3889f134a9
-  ev.ev_zayton_fanfang_followup.choice_2_result: a84284db5a1a
-  ev.ev_zayton_fanfang_followup.choice_3: 8a8107916db6
-  ev.ev_zayton_fanfang_followup.choice_3_result: 2d8fedfd0021
-  ev.ev_zayton_fanfang_followup.choice_4: 7cf0d5586aa4
-  ev.ev_zayton_fanfang_followup.choice_4_result: cdc46b661b15
-  ev.ev_zayton_mazu_followup.title: c2728e67a362
-  ev.ev_zayton_mazu_followup.body: 7e15a022769d
-  ev.ev_zayton_mazu_followup.choice_1: 59a0c48eabcc
-  ev.ev_zayton_mazu_followup.choice_1_result: fe3710c8466e
-  ev.ev_zayton_mazu_followup.choice_2: 4886f739c8e6
-  ev.ev_zayton_mazu_followup.choice_2_result: 6fda5df99439
-  ev.ev_zayton_mentor_followup.title: 0437372a459f
-  ev.ev_zayton_mentor_followup.body: 3e5d4a548289
-  ev.ev_zayton_mentor_followup.choice_1: 108dfd86a376
-  ev.ev_zayton_mentor_followup.choice_1_result: 4ddc09fc7c6d
-  ev.ev_zayton_mentor_followup.choice_2: 0c493c719e95
-  ev.ev_zayton_mentor_followup.choice_2_result: 395b776a7d2c
-  ev.ev_zayton_mentor_followup.choice_3: f90e51f36836
-  ev.ev_zayton_mentor_followup.choice_3_result: f6bf4a45ecd0
-  ev.ev_zayton_mentor_jiaobei_followup.title: c22322c51e22
-  ev.ev_zayton_mentor_jiaobei_followup.body: 9171c67a5549
-  ev.ev_zayton_mentor_jiaobei_followup.choice_1: f00fd889bbc0
-  ev.ev_zayton_mentor_jiaobei_followup.choice_1_result: 4a57a4b7f3c6
-  ev.ev_zayton_mentor_jiaobei_followup.choice_2: 3a15a479f9f9
-  ev.ev_zayton_mentor_jiaobei_followup.choice_2_result: 5ffa16e0fc75
-  ev.ev_zayton_mentor_jiaobei_followup.choice_3: c66e5cd5f920
-  ev.ev_zayton_mentor_jiaobei_followup.choice_3_result: fbfbcb1e0761
+  ev.ev_zayton_entry.choice_1_result: 9e0aad642659
+  ev.ev_zayton_entry.choice_2_result: ee161e8051ae
+  ev.ev_zayton_entry.choice_3_result: 24bf4656e0dc
+  ev.ev_zayton_jiaobei_ask.choice_1_result: d4397c14c567
+  ev.ev_zayton_jiaobei_ask.choice_2_result: b14ef06541a0
+  ev.ev_zayton_pilot_consequence.choice_1_result: bed9689f0b02
+  ev.ev_zayton_pilot_consequence.choice_2_result: 49a1f6d300e5
+  ev.ev_zayton_harbour.choice_1_result: dbea06687812
+  ev.ev_zayton_harbour.choice_2_result: 6b8a2decc2a3
+  ev.ev_zayton_fanfang.choice_1_result: 15ebe7a97693
+  ev.ev_zayton_fanfang.choice_2_result: 1b9cba8a2b90
+  ev.ev_zayton_fanfang.choice_3_result: b67aab6bc880
+  ev.ev_zayton_mazu.choice_1_result: 63fff06992c7
+  ev.ev_zayton_mazu.choice_2_result: 345146c14285
+  ev.ev_zayton_mazu.choice_3_result: ce4fa217dba6
+  ev.ev_zayton_mentor.choice_1_result: 910212103515
+  ev.ev_zayton_mentor.choice_2_result: d4d82f5ca85f
+  ev.ev_zayton_mentor.choice_3_result: 9d20700e6083
+  ev.ev_zayton_ledger_consequence_resolution.choice_1_result: 413bd28f0c39
+  ev.ev_zayton_watch_consequence_resolution.choice_1_result: ad9372a8539f
+  ev.ev_zayton_ledger_consequence.choice_1_result: 72d2ea318066
+  ev.ev_zayton_ledger_consequence.choice_2_result: 8dd5a9f7e401
+  ev.ev_zayton_watch_consequence.choice_1_result: eb1237297048
+  ev.ev_zayton_watch_consequence.choice_2_result: 37ac85b40f6e
+  ev.ev_zayton_ledger_consequence_resolution.title: bbdfae847466
+  ev.ev_zayton_ledger_consequence_resolution.body: bff1fda9dcb6
+  ev.ev_zayton_ledger_consequence_resolution.choice_1: b36466e6de87
+  ev.ev_zayton_ledger_consequence_resolution.choice_2: cc9aee7ae238
+  ev.ev_zayton_watch_consequence_resolution.title: c8a47b4be3c3
+  ev.ev_zayton_watch_consequence_resolution.body: ea9b75e1ffa0
+  ev.ev_zayton_watch_consequence_resolution.choice_1: e6a24293ea0f
+  ev.ev_zayton_watch_consequence_resolution.choice_2: 69b08c91050c
+  ev.ev_zayton_harbour_followup.title: 8beffa994343
+  ev.ev_zayton_harbour_followup.body: 851267995326
+  ev.ev_zayton_harbour_followup.choice_1: 29d8d2059c46
+  ev.ev_zayton_harbour_followup.choice_1_result: abf430209928
+  ev.ev_zayton_harbour_followup.choice_2: aa2e3728179e
+  ev.ev_zayton_harbour_followup.choice_2_result: 925961b79073
+  ev.ev_zayton_harbour_followup.choice_3: 493501041788
+  ev.ev_zayton_harbour_followup.choice_3_result: 06c052fd7dca
+  ev.ev_zayton_fanfang_followup.title: 49ebfe1e1ac8
+  ev.ev_zayton_fanfang_followup.body: 64f3e68df333
+  ev.ev_zayton_fanfang_followup.choice_1: 58cec5aac7a5
+  ev.ev_zayton_fanfang_followup.choice_1_result: 734caef245f7
+  ev.ev_zayton_fanfang_followup.choice_2: 5f049c31159e
+  ev.ev_zayton_fanfang_followup.choice_2_result: e02fc9852c7c
+  ev.ev_zayton_fanfang_followup.choice_3: 76cfe387c9bb
+  ev.ev_zayton_fanfang_followup.choice_3_result: 50f89a2c0034
+  ev.ev_zayton_fanfang_followup.choice_4: 831ba8a73d50
+  ev.ev_zayton_fanfang_followup.choice_4_result: c6a1503ee373
+  ev.ev_zayton_mazu_followup.title: 7cc9201e6c57
+  ev.ev_zayton_mazu_followup.body: 93051ef3c151
+  ev.ev_zayton_mazu_followup.choice_1: 189e26c14569
+  ev.ev_zayton_mazu_followup.choice_1_result: e1d148f8db87
+  ev.ev_zayton_mazu_followup.choice_2: 65e8f5e1c778
+  ev.ev_zayton_mazu_followup.choice_2_result: 77abbaac9c63
+  ev.ev_zayton_mentor_followup.title: fe626e672cc4
+  ev.ev_zayton_mentor_followup.body: bda4d7fefc66
+  ev.ev_zayton_mentor_followup.choice_1: 47349a08859d
+  ev.ev_zayton_mentor_followup.choice_1_result: 92808b660ab9
+  ev.ev_zayton_mentor_followup.choice_2: a26485055d37
+  ev.ev_zayton_mentor_followup.choice_2_result: 2539a191863e
+  ev.ev_zayton_mentor_followup.choice_3: 2e8f3b1fc268
+  ev.ev_zayton_mentor_followup.choice_3_result: 61b210809656
+  ev.ev_zayton_mentor_jiaobei_followup.title: 99e8197598a9
+  ev.ev_zayton_mentor_jiaobei_followup.body: 2c36642a4cab
+  ev.ev_zayton_mentor_jiaobei_followup.choice_1: 7dbc37d5a1d5
+  ev.ev_zayton_mentor_jiaobei_followup.choice_1_result: f7c000d0cddf
+  ev.ev_zayton_mentor_jiaobei_followup.choice_2: 6edb793da945
+  ev.ev_zayton_mentor_jiaobei_followup.choice_2_result: fbe107b35acd
+  ev.ev_zayton_mentor_jiaobei_followup.choice_3: bd34c7e20b01
+  ev.ev_zayton_mentor_jiaobei_followup.choice_3_result: 4745f310f15f
   codex.cx-zayton-watch.name: 95bac79e64a2
-  codex.cx-zayton-watch.body: e703b0336670
-  ev.ev_zayton_harbour.choice_3_result: 0b9aa4a63136
-  ev.ev_zayton_ledger_consequence_resolution.choice_2_result: ed6478362a58
-  ev.ev_zayton_mazu_followup.choice_3: d2dfe2876c2c
-  ev.ev_zayton_mazu_followup.choice_3_result: 183dd9e5bfb9
-  ev.ev_zayton_watch_consequence_resolution.choice_2_result: d4971566c4cd
+  codex.cx-zayton-watch.body: b4444279d380
+  ev.ev_zayton_harbour.choice_3_result: dbe8235f63df
+  ev.ev_zayton_ledger_consequence_resolution.choice_2_result: b447fb1b60fb
+  ev.ev_zayton_mazu_followup.choice_3: f603562278b7
+  ev.ev_zayton_mazu_followup.choice_3_result: 541bec173b80
+  ev.ev_zayton_watch_consequence_resolution.choice_2_result: 855ed9a2b32d
 ---
 
 ## city.zayton.name
@@ -152,91 +152,97 @@ stamps:
 
 ## city.zayton.wonder
 
-刺桐的船进进出出，码头上的人有时只凭船帆就知道谁回来了。住在桥头的阿禾替母亲卖热汤，熟悉各家船工的口味。有人从印度带来胡椒，有人带着空舱来接瓷器。阿禾等的是舅舅的船；他上回临走，答应把船上的破木碗带回来修。
+有个西来的商人说，往亚历山大运一船胡椒，往刺桐就得运一百船。桥头卖汤的阿禾听了直乐。“他要是见过我娘下胡椒的手，准得再添十船。”
 
 ## ev.zayton.entry.title
 
-抵达刺桐港
+一船胡椒，谁拿大头？
 
 ## ev.zayton.entry.body
 
-你进刺桐时，港口已经忙了一上午。挑夫排着队过关，一位姑娘坐在麻袋上，用炭笔给每只袋子添记号。她叫阿禾，今天替舅舅照看货。舅舅的船昨晚靠岸，船身还沾着从南边带回的盐霜。
+“猜猜这一船，有多少归我舅舅？”
 
-“这两只不能一起送。”阿禾拦住一个挑夫，“一只归桥头的汤铺，一只要给西街的药铺。”挑夫看了看记号，问她怎么没早说。阿禾把木牌翻过来给他看，背面也刻了同样的字。她舅舅从税关出来，催她先把自己的名字写进册子，免得日后找不到这一批货是谁交的。
+卖汤的姑娘往桌上撒了百来粒胡椒，拨开十粒给税关，又推了四十四粒给船主。
 
-你问登记要等多久。舅舅说，这几天货船靠岸多，登记办妥得等两天；若想先问船路，他可以把你介绍给靠岸的领航员。阿禾问你能不能替她向关口解释那只写错的药材袋。她已经把正确的收货人记在木牌上，正等有人陪她过去说明。桥头的汤铺开始生火，她母亲朝这边招手，问舅舅回来后有没有先吃一口热的。
+“剩下的全归他？”
+
+“他是个撑篙的。”她拈起一粒，丢进汤里。
+
+关门口一阵哄闹。船主说舱里少了个人，整船的工钱都得扣下。姑娘一把扯下围裙。
+
+“我叫阿禾。要报关就得排两天。想出去，灶后有扇门。要是肯陪我替舅舅讨钱，趁他们还没收摊，咱们去找画匠。”
 
 ## ev.zayton.entry.choice.customs
 
-在税关登记货物，等两天办妥手续
+去报关的队尾等着
 
 ## ev.zayton.entry.choice.slip
 
-请阿禾带你从侧门先走
+“借厨房过一下。”
 
 ## ev.zayton.entry.choice.ask_ships
 
-留一天，问阿禾舅舅怎么走海路
+陪她舅舅等领航人
 
 ## ev.zayton.ledger_consequence.title
 
-税册上的路线
+墨还没干
 
 ## ev.zayton.ledger_consequence.body
 
-隔天早上，阿禾拿着重抄的税册来找你。她昨天发现写错的那只药材袋已经改到药铺名下，旁边留着关口书吏的签名。你的货也在册上，去杭州的陆路写在页边。
+“一份留关里，一份送杭州。还要一份？”书吏把笔搁在砚边。
 
-舅舅靠在船边喝汤，见她把纸卷得太紧，叫她松一点，墨迹还没干透。阿禾摊开纸，问你要不要留一份盖章副本。“遇上下一处关口，拿出来给人看，省得把这一段重新讲一遍。”她指着自己的名字，又说这是她第一次独自抄完一整页。
+身后有人催：“都报完了还磨蹭什么！”
 
-你问她为什么这么在意那只药材袋。药铺掌柜去年救过她母亲，这回船上带的是他托人买的药材。阿禾不想让东西在仓里多等一晚。书吏走过来核过数，借给她一块干净的压纸板，让她把最后一栏写完。
+书吏压低声音：“往北走，万一有人跟你收第二回税呢？”
 
 ## ev.zayton.ledger_consequence.choice.copy
 
-收下副本，问清去杭州的陆路
+等他盖印，顺便打听杭州的路
 
 ## ev.zayton.ledger_consequence.choice.refuse
 
-不留副本，只申报货物
+“报过就好。下一位！”
 
 ## ev.zayton.watch_consequence.title
 
-夜巡提灯来查
+灶后的脚印
 
 ## ev.zayton.watch_consequence.body
 
-夜里，巡港人提灯来到你住的院子。阿禾也跟在后面，怀里抱着白天那本册子。你那批货没留下申报记号，巡港人要么收一笔迟报费，要么把货留在仓里核两天。
+夜里，巡港的老郭端着一碗汤坐到你对面。
 
-领头的老郭把灯放在桌角，先问货如今在哪里。阿禾答出仓号，又补了一句：“我白天在那儿见过他，袋子都还封着。”老郭叫她别替人做主，只让她把见到的写清楚。他是她父亲的老朋友，平常也会来桥头喝汤；今晚值班，照着册子办事。
+“走后门，好歹把鞋底擦擦。”他拿筷子往下一指。白面粉印子从厨房一路延伸到桌底。
 
-你问若留下货，谁来照看。老郭说仓门有人守，他会把封条的记号交给你一份。阿禾从袖里摸出炭笔，愿意帮你把货单再抄一遍。她母亲端来一碗汤给巡港人，叫他先吹凉再喝，灯油的烟已经把院子熏得呛人。
+“迟报十二银。要不就把货留下，等两天，开仓验完再领。”
 
 ## ev.zayton.watch_consequence.choice.pay
 
-现在补交迟报费用
+付十二银，补报
 
 ## ev.zayton.watch_consequence.choice.submit
 
-把货物留仓查验两天
+“那就开仓验吧。”等两天
 
 ## ev.zayton.pilot_consequence.title
 
-领航员画出两条路
+老吴的两只鞋
 
 ## ev.zayton.pilot_consequence.body
 
-阿禾的舅舅把你带到一张旧桌旁。领航员老吴正在修木尺，尺边的刻痕被海水泡浅了。他让阿禾拿一只碗接水，在湿桌面上画出从刺桐出去的两条路：一条乘船向南，等合适的风去占城；一条从岸上往北，走车路到福州。
+老吴把草鞋脱下来，一只鞋尖朝南，一只朝北。
 
-“你只问我一段，我就先讲清这一段。”老吴把木尺放下。阿禾问他为什么每回都重新画，他说去年有艘新船把旧记号抄错，到了岔口才发现。舅舅听见便接话：“那一回是我船上的人，差点把给药铺的货带去别的港。”阿禾笑他记到现在，又让你挑一条先问。
+“往占城，我带。往福州，找我妹夫。他赶骡子。”
 
-老吴说完会把路上可补水、可歇脚的地方写在木片上。阿禾负责认字，免得他把自己潦草的笔画认错。
+他打了个哈欠。“快挑一头，石头烫脚。”
 
 ## ev.zayton.pilot_consequence.choice.chamba
 
-问清南下占婆的季风航线
+“南边。几时有顺风？”
 
 ## ev.zayton.pilot_consequence.choice.local
 
-问清北上福州的陆路
+“往北。你妹夫在哪儿？”
 
 ## city.zayton.market.name
 
@@ -248,103 +254,107 @@ stamps:
 
 ## city.zayton.shrine.desc
 
-锚地上方的山丘上有座天妃庙，面朝海面。船主出海前常来这里烧纸、供米，再斟上一杯酒。有人摇签筒，请庙里的人读签。水手们不把这叫占卜，只说是出海前来问一问。
+庙里一排小木船，帆上写着船名。有人在船头供了一碗白饭，筷子搁得整整齐齐。
 
 ## city.zayton.market.desc
 
-刺桐的码头整天忙个不停。胡椒装在齐人高的麻袋里上岸，珍珠放上黄铜小秤称重，檀香木和沉香木则成堆码放。这里的税费不低：大汗收一成商税，船运费另算，小件收三成、大件四成，胡椒则收四成四。算上运费和商税，货价的一大半都要先交出去。商人仍愿意再来，因为剩下的利润足够可观。
+秤盘上只放一粒珍珠，秤下却堆了半条街的檀香木。胡椒船刚靠岸，几个牙人已经踢掉了鞋，蹚水过去抢头一袋。
 
 ## ev.zayton.fanfang.body
 
-番坊的井边，波斯商人法里德和本地织工阿青正在等一匹丝晾干。阿青的弟弟前些天把两种丝线混进同一束，织出来的边纹比原样宽了一指。法里德答应帮她向买家解释，条件是她先告诉他这匹布究竟能不能照原价卖。
+一匹花绸横在巷子当中，堵了半条街。织工阿青攥着一头，另一头在波斯商人法里德手里。
 
-“你先摸边上。”阿青把布递给你，“这里是我后来拆开重织的。”法里德听懂了她说的本地话，却一时找不到给外地买家讲清的词。他在这条街住了十几年，儿子在街口卖香料，家里吃饭时常要换几种语言。阿青说他讲价太慢，法里德说她织得太快，两人都笑了。
+“客人住你家，欠我的钱自然找你要。”
 
-你若懂波斯语，法里德愿意带你认识往占城去的船家；若想学他们平日用的阿拉伯语，街上的通译可以教你一段日子。阿青把丝重新铺开，报出整匹的价，问你要不要等弟弟回来看看他织的下一匹。
+法里德一串急话，通译只译了三个字：“他不认。”
+
+阿青见你摸了摸绸边，立刻松了手。“一百二十银。卖给你，省得我等那人回来。”
 
 ## ev.zayton.fanfang.choice.interpreter
 
-付三十银，跟街坊通译学二十天阿拉伯语
+付三十银，跟通译学二十天阿拉伯语
 
 ## ev.zayton.fanfang.choice.persian
 
-用波斯语问法里德去占城的船
+用波斯语问：“你的客人上了去占城的船？”
 
 ## ev.zayton.fanfang.choice.silk
 
-付一百二十银，买下阿青这匹丝
+“我现付。”花一百二十银买绸
 
 ## ev.zayton.fanfang.title
 
-番坊街区
+谁替客人作保
 
 ## ev.zayton.harbour.body
 
-码头上，老郑正把胡椒袋从船板移到干地。他的女儿拿着一把小秤，给邻居家分出先要用的半袋。老郑叫她先把袋口扎紧，潮气一进来，后面的人拿到手就会抱怨。旁边的船工正在补帆，针粗得像一根小钉。
+老郑用牙咬开一粒胡椒，辣得直吸气。
 
-“你是要买一整袋，还是问船什么时候走？”老郑见你停下，先把价和货的来处说清。女儿插话说，这一袋是南边来的，舅舅装船时写了她的名字，叫她亲自核。她想等数完货，带你到外堤看看各船怎样找泊位。
+“印度来的，干透了。一百八十银。要就快点，船上那批还没卸，等他们抬下来，价可就变了。”
 
-老郑昨天听说往占城的船要等风向，今早又去问了领航员。他说若你愿意留一天，可以和他把发船的日子问实。女儿把分好的半袋交给邻居，问父亲晚上能不能带她上船看新补的帆。老郑答应了，只叫她先洗掉手上的胡椒粉。
+他女儿阿苗在栈桥上竖起两根指头。老郑一把将麻袋口扎紧。
 
 ## ev.zayton.harbour.choice.monsoon
 
-留一天问老郑去占城的风期
+“我想去占城。”留一天等风信
 
 ## ev.zayton.harbour.choice.pepper
 
-付一百八十银，买下老郑的一整袋胡椒
+付一百八十银，买下整袋
 
 ## ev.zayton.harbour.choice.watch
 
-留一天，和阿苗看船靠岸
+跟阿苗看一天船，先不买
 
 ## ev.zayton.harbour.title
 
-刺桐码头
+头一袋胡椒
 
 ## ev.zayton.mazu.body
 
-山上的天妃庙今天有人来还愿。船工老吴带着女儿小菱，把米和纸放在供桌旁。去年一阵逆风让他们在海上多待了好几天，小菱当时守着淡水罐，回来后把每天的用水都记在木片上。她把木片也带来了，想给庙边的老妇人看。
+“保我爹明天出不了海。”
 
-“你记的字比我画的海路清楚。”老吴说。小菱指着其中一道被雨水洇开的痕迹，问他那天到底剩了多少水。老吴想了想，让她问同船的舅舅。他们在桌前吵过一回，后来每次出海前都一起重查水罐。
+跪在天妃像前的小菱说得很轻。老吴听见了。
 
-老妇人叫小菱把木片放干，再听她读签。你可以添一份香火钱，陪他们坐下说说航程；若已学过求签，也能自己试一支。庙外的风把纸角吹起来，小菱追着捡回，问父亲下次能不能让她保管新木片。
+“丫头，明天不起锚，一船人喝西北风？”
+
+小菱从袖里掏出一截烂绳。“爹，你猜这是哪根缆上割下来的？”
 
 ## ev.zayton.mazu.choice.lots
 
-摇签筒求一支签
+摇签问自己的船期
 
 ## ev.zayton.mazu.choice.offer
 
-添八银香火，陪老吴父女坐下
+添八银香火，坐到父女中间
 
 ## ev.zayton.mazu.choice.watch
 
-看小菱和船工整理出海记录
+看看船工认不认得这根绳
 
 ## ev.zayton.mazu.title
 
-天妃庙里的求签
+天妃庙里两炷香
 
 ## ev.zayton.mentor.body
 
-庙边的老妇人姓林，常替出海的人读签。小菱拿着那块记水的木片来请教，她先让孩子把上面写错的一日划掉，再问那天船上实际做了什么。“你要记得细，回来才知道哪里算错了。”林婆婆把笔还给她。
+林婆婆把一支签递给你，上头只写着四个字，倦鸟归林。
 
-她年轻时跟着母亲学读签，如今邻街的孩子也来学。庙里午后没人时，她会把签文一条条讲给学徒听，再让他们试着问船工，哪句话和眼前的事有关。小菱问能不能只学自己最喜欢的那支，林婆婆说先把编号认全，喜欢的那支每天都能翻出来。
+“要回家的听了欢喜，要出门的听了丧气。同一支签，收谁的钱好？”
 
-你若愿意留下两周，她能教你读签；想学掷杯，庙祝另有三天的短课。她也欢迎你先坐下来听一会儿。老吴在门口等女儿，问她木片看完没有。小菱说看完了，还多记下了下一回出船前要查的三只水罐。
+桌上一对红筊叫她的袖子扫落。她弯腰去捡，笑道：“要嫌我话多，这两个倒是干脆。”
 
 ## ev.zayton.mentor.choice.ask
 
-先坐下，听林婆婆讲一支签
+“那只鸟，到底该不该飞？”
 
 ## ev.zayton.mentor.choice.learn
 
-付五十银，跟林婆婆学十四天读签
+付五十银，学十四天解签
 
 ## ev.zayton.mentor.title
 
-庙门边的解签老妇
+林婆婆的摊子
 
 ## market.zayton.item.cinnabar
 
@@ -396,319 +406,299 @@ stamps:
 
 ## ev.ev_zayton_entry.choice_1_result
 
-你和阿禾一起把货单交给书吏。队伍长，登记和核数用了两天。她帮你认出药铺那只袋子，书吏答应明天给你盖印副本。你把刺桐标进地图。
+两天里，汤铺往关口送了六趟饭。最后一趟，阿禾用空担子替你在地上划出了港里的街巷。轮到你了。
 
 ## ev.ev_zayton_entry.choice_2_result
 
-阿禾领你从侧门出去，货单还留在你手里。她催你天黑前补登，老郭夜里巡港会照着册子查。街上有人听说你绕过税关，对你冷淡了些。
+门闩刚落，外头就有人喊：“又一个没报关的！”汤铺里顿时静了。
 
 ## ev.ev_zayton_entry.choice_3_result
 
-阿禾舅舅带你在码头问了一天船路。老吴答应第二天把南下和北上的两条路分别画给你看。你在地图上标出刺桐，也记住桥头的汤铺。
+等到日落，港里的岔路都走熟了。舅舅终于在一张翻扣的舢板底下找到了睡午觉的老吴。
 
 ## ev.ev_zayton_jiaobei_ask.choice_1_result
 
-你在庙前掷下两枚杯筊，等它们落定。庙祝替你解读完，笑道：“下回有事，再来问就是。”
+木筊打了个转，停在门槛前。林婆婆低头去看，你也跟着屏住了气。
 
 ## ev.ev_zayton_jiaobei_ask.choice_2_result
 
-你没有掷杯，直接离开了神祠。你没有求问，签筒里的签也没有动。
+林婆婆收回手，门闩轻轻响了一声。
 
 ## ev.ev_zayton_pilot_consequence.choice_1_result
 
-老吴把去占城的海路画在木片上，标出靠岸补水的港口。他叫阿禾念一遍，确认每个地名都写清了。
+老吴拿鞋跟在沙里划出占城的海岸。“等北风吹得稳了，再来这儿找我。”
 
 ## ev.ev_zayton_pilot_consequence.choice_2_result
 
-老吴把去福州的陆路交给舅舅来讲。舅舅说了沿途能歇脚的镇子，阿禾把第一个岔口写在你的木片背面。
+骡队就在桥边。你替老吴把两只鞋都拎了过去。他妹夫大笑，腾出地方让你看去福州的路图。
 
 ## ev.ev_zayton_harbour.choice_1_result
 
-你付一百八十银买下一整袋胡椒。老郑把货钱和运费分别写在账上，阿苗替你扎紧袋口，叫你记得放在干处。
+袋子刚上肩，阿苗就喊：“爹！又来了两船！”老郑没敢抬头看你。
 
 ## ev.ev_zayton_harbour.choice_2_result
 
-你留了一天，跟老郑把去占城的船期问实。领航员说要等合适的风，也把靠岸补水的地方画给你看。
+傍晚驶进来一艘空船。老郑指给你看它绕过的那道沙洲，说等风换了向，去占城也得这样绕。
 
 ## ev.ev_zayton_fanfang.choice_1_result
 
-法里德用波斯语介绍了认识的船主，还请阿青替你把几处停靠的港名写下。他记住了你的来意，约你过两天再来井边见买家。
+“他在船上挑货！晚上还得回我家吃饭！”法里德拉你去看船泊在哪儿。阿青也跟了来，街坊总算听懂了这场争执。
 
 ## ev.ev_zayton_fanfang.choice_2_result
 
-你付三十银，在番坊住了二十天跟通译学阿拉伯语。他让你每天去井边替人问一件小事。临走时，你已经能听懂船家报的港名。
+通译每天领你去阿拉伯商人的货栈听人讨价。第二十天，他又想省掉半句话，被你当场逮住了。
 
 ## ev.ev_zayton_fanfang.choice_3_result
 
-你付一百二十银，收下阿青织好的整匹丝。她弟弟用干布包住边纹，叮嘱你别把香料盒和布放在同一个袋里。
+阿青一剪刀剪断绸尾的线。法里德手上一空，只好给他那位客人另找一匹。
 
 ## ev.ev_zayton_mazu.choice_1_result
 
-你添了八银香火，陪老吴父女坐在庙边。小菱给你看水罐木片，问你看不看得清那道被雨洇开的字。
+老吴往旁边让了半个蒲团。小菱把烂绳放到灯下，一搓就散成了麻。
 
 ## ev.ev_zayton_mazu.choice_2_result
 
-你摇出一支签，按学过的方法找出签页。小菱听你念完，问这回要先查水罐还是船期。
+竹签落在石板上。庙里一静，连外头拍岸的浪声都听得清清楚楚。
 
 ## ev.ev_zayton_mazu.choice_3_result
 
-你看小菱把木片晾干，又帮她压住被风吹起的纸角。老吴记住了你的名字，叫你下山时留心湿滑的石阶。
+“船头那根。”一个水手脱口而出。小菱转身去拜天妃，背后响起一片争吵。
 
 ## ev.ev_zayton_mentor.choice_1_result
 
-你付五十银，留了十四天跟林婆婆读签。最后一天，她让你替小菱找出一支签的编号，答应出海前再给你练一回。
+十四天里，林婆婆叫你听了几十个人的心事。最后一天，她才让你坐上她的凳子，接过签筒。
 
 ## ev.ev_zayton_mentor.choice_2_result
 
-你付三十银，跟庙祝学了三天掷杯。他让你每次先说清问题，再看木杯落定后的样子。小菱在旁边，也学会认几种杯相。
+前两天，林婆婆总嫌问题太长。第三天，才问了半句，她就把筊杯塞进你手心。
 
 ## ev.ev_zayton_mentor.choice_3_result
 
-林婆婆把签筒和签页并排放在你面前。她问你最在意哪一段路，等你说完，才示范如何按编号找那支签。
+“你都还没告诉我，它的窝在哪儿。”林婆婆把签递了回来。
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_1_result
 
-你把副本拿给港务官，他按印记核过货主和件数，又把纸还给你。阿禾从药铺回来，说那包药已经送到。
+港务官拿两枚印一对，点了点头。副本还在你手里，门已经关上了。
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_1_result
 
-你把凭据交到官署，老郭当面划掉迟报记录。阿禾把仓房号码念给他，三人的记法对上了。
+值夜的书吏隔着门缝接过湿纸。“老郭的字，泡烂了我都认得。”
 
 ## ev.ev_zayton_ledger_consequence.choice_1_result
 
-你收好盖印副本。阿禾指着杭州那一行，叫你到下一处驿站再问一遍路况。她的药材袋也已经登记妥当。
+他吹干墨迹，把副本对折。去杭州沿途该在哪儿换脚力，都写在了背面。
 
 ## ev.ev_zayton_ledger_consequence.choice_2_result
 
-你不留副本，只请书吏完成申报。他把你的货主和件数念给你听，阿禾看着你在自己的本子上记下。
+书吏一抬手，等在身后的人立刻挤到了案前。袖子上多了一道没干的红印。
 
 ## ev.ev_zayton_watch_consequence.choice_1_result
 
-你补交十二银迟报费。老郭开出凭据，阿禾陪你把封条记号核对一遍，货也从仓里取了回来。
+老郭点清钱，当场补了申报。汤还没凉，收据已经递到眼前。
 
 ## ev.ev_zayton_watch_consequence.choice_2_result
 
-你把货留在仓里查了两天。老郭每天核一遍封条，阿禾替你记下查验的人和时辰。第二天傍晚，货物交还给你。
+第二天傍晚，仓门开了。老郭放行时特意看了一眼你的鞋。今夜他巡哪几条街，你也摸清了。
 
 ## ev.ev_zayton_ledger_consequence_resolution.title
 
-刺桐：盖印的税册副本
+第二枚印
 
 ## ev.ev_zayton_ledger_consequence_resolution.body
 
-阿禾把盖好印的副本拿到桥头，展开让你核最后一遍。她母亲正在盛汤，瞥见纸边那个歪歪的记号，笑着说：“你舅舅写字还是老样子。”阿禾说这次是她自己写的，立刻用手指盖住歪处。
-
-书吏随后走来，告诉你副本上货主、件数和来处都已经登记。他请你把印记收好，到了下一处关口，拿给查货的人看。阿禾问他能不能把那只药材袋也再核一次。书吏把册子翻到她写的那页，念出药铺掌柜的名字，她这才放心。
-
-你可以现在把副本拿给港务官验看，也可以留一天抄进旅途笔记。阿禾说她晚些时候要去药铺，若你还在桥边，她会告诉你那包药有没有送到。母亲把一碗热汤推给她，叫她先吃完再跑。
+码头官署快落锁了。门口贴着张告示，凡带副本出港的，趁早来验印。看门人已经吹灭了一盏灯。
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_1
 
-天黑前把副本拿给港务官验看
+“等等！还有一份。”
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_2
 
-把副本收进旅行笔记
+留一天，摹下印样
 
 ## ev.ev_zayton_watch_consequence_resolution.title
 
-刺桐：巡夜人开的凭据
+湿透的收据
 
 ## ev.ev_zayton_watch_consequence_resolution.body
 
-老郭把迟报费的凭据送到院门口，阿禾正替母亲洗汤碗。她认出上面的封条记号，问货是不是已经从仓里取回。老郭说查过了，件数和货主都对得上。阿禾把手擦干，帮你把凭据夹进硬纸板里。
-
-“这回我学会了。”她对老郭说，“晚上看见没有记号，先去仓里找袋子。”老郭告诉她还要问是谁收的货，少了一步，第二天又得从头找。母亲隔着门说他每次讲规矩都像教孩子写字，老郭笑着接过她给的一碗汤。
-
-凭据现在可以交回码头官署，正式划掉迟报记录；你也能留一天，把印记和查验经过抄清。老郭请你走时把仓房号码念给他听。阿禾也跟着念了一遍，听出你们记的是同一处。
+老郭刚走，屋檐上的积水就泼进了窗。收据湿了半边。官署那头还有灯火，墨也还认得出。
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_1
 
-天黑前把凭据交到码头官署
+趁字没洇开，送去官署
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_2
 
-把凭据收进旅行笔记
+花一天把它压干，留作凭证
 
 ## ev.ev_zayton_harbour_followup.title
 
-刺桐：运费怎么算
+第二袋的价钱
 
 ## ev.ev_zayton_harbour_followup.body
 
-老郑的女儿阿苗终于把那半袋胡椒送到邻居家。她回码头时，父亲正摊着一张运费账，算另一袋能不能赶上下一班船。阿苗看见你，先报了胡椒的整袋价，又把袋口掀开让你闻。她说上回那袋已经有人买走，这一袋是舅舅从南边带来的同批货。
+隔壁摊上，同样一袋胡椒，只卖一百二十银。
 
-“船费写在这里。”老郑用指尖点着账页，“你只买货，我就把货钱算给你；要托我运走，另算船上的位置。”阿苗问他为何每次都要讲两遍。老郑说新来的客人要知道自己付的是哪一笔，老客人也未必记得上回的数。
+“十成里，税关拿走一成，船主要四成四，”老郑急了，“我也得吃饭哪！”
 
-你可以用商人价买一整袋，也能问阿苗下次去占城的船何时等到合适的风。若愿意再留一天，她会带你看舅舅怎样补帆。父亲把账本合上，叫她先给邻居送去借来的小秤。
+阿苗把第二袋往前推了推。“爹，这一袋卖他一百二十。就当你今天少吃两顿。”
 
 ## ev.ev_zayton_harbour_followup.choice_1
 
-按商人之间的价格买这袋胡椒
+“这袋也给我。”付一百二十银
 
 ## ev.ev_zayton_harbour_followup.choice_1_result
 
-你付一百二十银买下一整袋胡椒。阿苗重新称过，老郑把货钱写进账本，另把船费留待你决定去向时再算。
+这回是阿苗收钱。老郑把两袋拴到一起，嘴里还在算他那四成四。
 
 ## ev.ev_zayton_harbour_followup.choice_2
 
-问季风什么时候转向占婆
+“告诉我占城的风期，咱们两清。”
 
 ## ev.ev_zayton_harbour_followup.choice_2_result
 
-掌柜朝南边的锚地一指：“等季风转了，去占婆的船就能走。错过这一季，就得等下一季；出海前先打听船期，别光看风向。”
+老郑从怀里摸出一张旧海图，把去占城的航线铺在袋子上讲了一遍。讲到逆风时，他才又敢看你的眼睛。
 
 ## ev.ev_zayton_harbour_followup.choice_3
 
-再在码头看一天船
+再看一天，瞧瞧还来几船
 
 ## ev.ev_zayton_harbour_followup.choice_3_result
 
-你和阿苗在码头待了一天，看她舅舅补好帆，又认出几艘刚从南边回来的船。老郑让她替你把船名写下。
+一整天只来了一条渔船。老郑捧着饭碗，远远冲你笑。
 
 ## ev.ev_zayton_fanfang_followup.title
 
-刺桐：番坊里的买卖
+担保人的晚饭
 
 ## ev.ev_zayton_fanfang_followup.body
 
-阿青把重织好的丝送到井边。法里德的儿子正在给她弟弟看香料盒，两个年轻人争论哪种颜色配这匹丝更好。阿青叫他们先把盒子放远，手上的香料粉沾到布上就难洗。法里德替她把丝卷开，边纹这回织得齐整。
+客人果然回来了，吃到第二碗饭才说嫌花样太艳。阿青气得把绸子抛给你。“一百银！只卖你。”
 
-“你报个价。”他说。阿青先向你报整匹一百银，又向法里德说明织工费里有弟弟那几天拆线重织的工。法里德点点头，说若你现在不买，也可先问他往占城的船；他认识的船主正为一批瓷器找地方放。
-
-阿青的弟弟把香料盒收好，问能不能把你的名字记进街上商人的来客簿。法里德说记名字之前先问人愿不愿意，下回有新丝才好让人捎信。井边另有位读旧书的学者，说可以借你几页旅行见闻。阿青让弟弟先把丝收进干布里，等你选好再拿出来。
+法里德挪了挪凳子。“来，你坐我旁边。下回我再替人作保，劳你踢我一脚。”
 
 ## ev.ev_zayton_fanfang_followup.choice_1
 
-按织工的价钱买下这匹丝
+花一百银买下花绸
 
 ## ev.ev_zayton_fanfang_followup.choice_1_result
 
-你付一百银买下阿青重织的整匹丝。她弟弟把布包好，法里德替你在账上写清价钱和收货人的名字。
+阿青把绸子包得严严实实，特意让那位客人看清了价钱。
 
 ## ev.ev_zayton_fanfang_followup.choice_2
 
-问海商通往占婆的航线
+请客人指点占城的航路
 
 ## ev.ev_zayton_fanfang_followup.choice_2_result
 
-法里德带你见到去占城的船主。那人画出沿途停靠的港口，阿青的弟弟帮你念清木板上被磨淡的地名。
+饭碗移开，一张海图摊了出来。客人用沾油的指尖一路点到占城。
 
 ## ev.ev_zayton_fanfang_followup.choice_3
 
-请番坊记下你的名字
+“下回少个通译，来找我。”
 
 ## ev.ev_zayton_fanfang_followup.choice_3_result
 
-法里德请你把名字留在来客簿上。阿青答应下次有新织的丝，先托街口的孩子给你捎信。
+法里德叫伙计记住你的名字。隔桌立刻有人来问一句波斯话怎么骂人。
 
 ## ev.ev_zayton_fanfang_followup.choice_4
 
-抄下这些商人的见闻
+留一天，听他们讲作保的规矩
 
 ## ev.ev_zayton_fanfang_followup.choice_4_result
 
-学者把几页旧旅行笔记借给你。你在灯下抄下船工讲过的港名、取水处和季风转向的日子，第二天把纸还给他。
+到第二天晚饭，法里德总算拿定了主意。“往后我请客吃饭，谁也别想在我家过夜。”隔桌的学者笑出了声，招呼你过去看他抄的几桩奇事。
 
 ## ev.ev_zayton_mazu_followup.title
 
-刺桐：出海前再问一次
+等一根新缆
 
 ## ev.ev_zayton_mazu_followup.body
 
-小菱又带着记水的木片上山。今天老吴的船准备出港，她把三只水罐逐个查过，发现其中一只木塞松了。老吴在庙前与船工说话，她便先找庙祝借了根干净的绳，把木塞拴牢，等父亲来亲眼看。
+老吴叫人去买新缆。小菱这才把自己的香点着了。
 
-“这只原来放在哪儿？”老吴问。小菱说靠船尾，昨晚补帆的人挪过它。两人回忆了一遍，决定以后移动水罐也要在木片上记一笔。林婆婆读完另一位船主的签，过来听他们说完，提醒小菱把日期也写上。
-
-你若愿意，可以添一份香火钱，同船工们坐一会儿；也能问林婆婆出海前该去哪里确认船期。留下来听一天，她还会把小菱的新木片给你看。小菱问父亲能不能自己把松塞的事告诉船长，老吴让她去，他在后面听着。
+“刚才许愿叫他走不成，现在改口，还来得及吗？”
 
 ## ev.ev_zayton_mazu_followup.choice_1
 
-在船队出海前上供
+再添八银，替船上众人上供
 
 ## ev.ev_zayton_mazu_followup.choice_1_result
 
-你添八银香火，陪老吴和小菱把要带上船的水罐记号核完。小菱把松木塞的事亲口告诉了船长。
+小菱挨个念出船工的名字。最后一个念到老吴，他在旁边应了一声，惹得女儿直笑。
 
 ## ev.ev_zayton_mazu_followup.choice_2
 
-求一支签，问出海的事
+替自己求签，问去占城的风期
 
 ## ev.ev_zayton_mazu_followup.choice_2_result
 
-林婆婆把去占城的船路指给你，又请老吴说明下一次装水的日子。小菱把这两个日期都写在木片上。
+“有风可借。”老吴听了签文，拿香脚在灰里勾出占城的航道。
 
 ## ev.ev_zayton_mentor_followup.title
 
-刺桐：老妇人的临别提醒
+轮到你解签
 
 ## ev.ev_zayton_mentor_followup.body
 
-两周的课结束时，林婆婆把签筒交给你，叫你替老吴问一次行程。老吴正在庙外等女儿，手里拿着新写的水罐清单。小菱探头进来，说这回她想听你读完，再告诉你船长给的出发日子。
-
-你抽出一支签，林婆婆先问你看见哪个编号，接着让你找出签页。你念到“候潮”时，老吴在门外说港口的潮水明早要变，他已经和船长约好再去看一次缆绳。林婆婆叫你把这件眼前的事记在签页旁。
-
-你可以收下签，带着小菱写的提醒出门；也可以问林婆婆通往占城的海路，她会指你去找老吴；若想给庙里的灯添油，她会让你亲手把灯芯拨正。小菱把清单递给父亲，又问你读到哪一句最像他们这趟要做的事。
+最后一签又是倦鸟归林。林婆婆收起摊子，单留了一盏灯。“今儿个你自己解。”
 
 ## ev.ev_zayton_mentor_followup.choice_1
 
-收下她替你抽的签
+“先飞一程才好回家。”收下签
 
 ## ev.ev_zayton_mentor_followup.choice_1_result
 
-你收下那支签，把老吴明早核缆绳的事写在签页旁。小菱说等你从港口回来，她还想听你讲见到了哪艘船。
+林婆婆点点头。“那就趁这阵好风。”签纸折起来，刚好塞进衣领。
 
 ## ev.ev_zayton_mentor_followup.choice_2
 
-问她哪条路更合适
+“婆婆，要是你，会往哪儿飞？”
 
 ## ev.ev_zayton_mentor_followup.choice_2_result
 
-林婆婆带你去找老吴。他在船边把通往占城的海路和补水港口讲清，小菱把水罐清单递给你作参考。
+“占城。我那小儿子在那边。”她指给你看海船出港的水道，又向天妃像欠了欠身。
 
 ## ev.ev_zayton_mentor_followup.choice_3
 
-给庙里的灯烛添些香火钱
+留下五银灯油钱
 
 ## ev.ev_zayton_mentor_followup.choice_3_result
 
-你付五银给庙里的灯添油，林婆婆教你把灯芯拨正。小菱从门外探头，叫你下山时记得带上自己的签页。
+林婆婆收了钱，挑亮灯芯。“再坐会儿吧，够烧一宿的。”
 
 ## ev.ev_zayton_mentor_jiaobei_followup.title
 
-刺桐：临别前掷一回杯
+一句话的功夫
 
 ## ev.ev_zayton_mentor_jiaobei_followup.body
 
-庙祝把两枚木杯放在桌上，想让你独自再掷一次。他教你的三天里，小菱常坐在旁边看，如今她也认得杯落地后各面朝向的样子。庙祝问你这回要问什么，你说了下一段行程，他请你把目的地和出发的日子讲清楚。
-
-木杯落定，小菱先看见其中一枚晃到了桌边。“这算不算还没停？”她问。庙祝让她等，木杯终于安稳了。他没有急着读，叫你自己先说见到了什么。小菱听你讲完，跑去取她的水罐清单，说等你决定去哪里，也要问船长水够不够。
-
-你可以把判词记进本子，问庙祝爪哇那边的船路，或留下来再练一天。他把木杯重新放在你手边，小菱则守着那张清单，等你说下一步打算。
+“只问一件事，要一口气说得完。”林婆婆把两枚筊合在一起。“可别跟上回那个船主似的，一张嘴就是十六个港口。”
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_1
 
-收下判词，当作路上的护符
+把判词折好，留作护身符
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_1_result
 
-你把判词和木杯落定的样子记进本子。庙祝请你再念一遍问题，小菱在旁边替你核对了目的地的名字。
+她用红线把判词系好。“路上再想起那句话，拆开看看。”
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_2
 
-问掷杯该走哪条航线
+“爪哇呢？”
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_2_result
 
-庙祝介绍了去爪哇的船家，提醒你再问清装水的日子。小菱把自己查水罐的方法也讲给你听。
+筊落定，林婆婆朝墙上一指。海神像底下有张水手供的海图，爪哇就在她指尖。
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_3
 
-留下来练一天掷杯
+再练一天，替香客掷筊
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_3_result
 
-你留下来练了一整天。最后一回，庙祝让你自己说出杯相，小菱听完，问你哪天去港口找船。
+到日落，庙门外已有人排队等你。林婆婆远远喊：“明儿可要算你摊钱啦！”
 
 ## codex.cx-zayton-watch.name
 
@@ -716,24 +706,24 @@ stamps:
 
 ## codex.cx-zayton-watch.body
 
-入夜，刺桐港便交给巡夜人。瞭望所彻夜亮着一盏灯，码头的名册就着灯核验每一笔上岸的货物； 凡找不到记号者，领头人并不拔刀，只把一块迟报木牌放在桌上——补交费用，或让货物留仓查验两日。 夜间的巡守自有一本账，记下每一道影子。刺桐的夜自有它的规矩，规矩认得每个人的名字。
+老郭巡夜，先去桥头喝汤，再去验货。迟报要补十二银，也可以把货留在仓里等两天。
 
 ## ev.ev_zayton_harbour.choice_3_result
 
-你跟阿苗在外堤待了一天。她认出舅舅的船，带你看新补的帆，还指给你看各家船在港里等泊位的地方。
+日落时，胡椒袋堆得比人还高。阿苗踮起脚尖，还是看不见她爹。
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_2_result
 
-你留了一天，把副本抄进旅途笔记。阿禾替你核对货主那一栏，母亲则给你们端来一碗热汤。
+折腾了一天才描准印角那道小缺口。把副本夹回笔记，旁边添了一行小字，免得日后把两枚印认混。
 
 ## ev.ev_zayton_mazu_followup.choice_3
 
-留下来陪水手们听签问路
+陪父女俩等一天
 
 ## ev.ev_zayton_mazu_followup.choice_3_result
 
-你在庙里留了一天，听船工们问签，也看小菱把新水罐记录抄完。老吴来接她时，她把写好的木片拿给父亲看。
+隔天抬来的缆绳比小菱的胳膊还粗。她抢先攀上去荡了两下，才肯放父亲走。
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_2_result
 
-你留了一天抄清查验经过。阿禾补上白天见到的封条记号，老郭确认后收回迟报牌。
+一整天过去，纸总算干了。笔记对页印出半个倒写的“郭”。

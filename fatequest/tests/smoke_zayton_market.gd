@@ -1,0 +1,74 @@
+extends SceneTree
+
+var failures := 0
+
+func check(value: bool, label: String) -> void:
+	if not value:
+		printerr("FAIL ", label)
+		failures += 1
+
+func frame(label: String) -> void:
+	await process_frame
+	await process_frame
+	if DisplayServer.get_name() != "headless":
+		await create_timer(.62).timeout
+		await RenderingServer.frame_post_draw
+		root.get_texture().get_image().save_png("res://build/zayton/visit-" + label + ".png")
+
+func _initialize() -> void:
+	if not OS.get_user_data_dir().ends_with("FateQuest-UI-Audit"):
+		quit(2)
+		return
+	await process_frame
+	var main = load("res://game/screens/main.tscn").instantiate()
+	root.add_child(main)
+	await process_frame
+	main._desk.get_node("OpeningLeaf/BeginZaytonButton").pressed.emit()
+	await process_frame
+	main._on_event_dismissed()
+	await frame("city")
+	var city = main._city_view
+	var market = main._south_market
+	var start: int = main.state.coins
+	city._chart_btn.pressed.emit()
+	await frame("plan")
+	for site in city._figures.get_children():
+		if site.get_meta("event_id","") == "hall":
+			city._chart.get_child(site.get_index()).pressed.emit()
+	await frame("hall")
+	check(main._top_modal() == market and market.place == "hall", "select dance from map")
+	check(market._music.playing and market._actor.visible, "music and performance")
+	if market._director != null:
+		check(market._director._song_timer.paused, "defer background music during the performance")
+	market._actions.get_child(0).pressed.emit()
+	var t: float = market._elapsed
+	await process_frame
+	check(market._elapsed == t and market._music.stream_paused, "pause")
+	market._actions.get_child(1).pressed.emit()
+	check(not market._paused, "restart")
+	market._nav.get_node("song").pressed.emit()
+	await frame("song")
+	check(market._shader.get_shader_parameter("singing"), "song pose")
+	market._nav.get_node("cakes").pressed.emit()
+	await frame("cakes")
+	check(not market._music.playing and not market._stage.visible, "stop at stall")
+	if market._director != null:
+		check(not market._director._song_timer.paused, "background timer resumes")
+		for player: AudioStreamPlayer in market._director._stem_players.values():
+			check(not player.stream_paused, "background tracks resume")
+	market._actions.get_child(0).pressed.emit()
+	market._actions.get_child(1).pressed.emit()
+	check(main.state.coins == start - 150, "prices")
+	main.executor.execute(main.state,[{"op":"coins","value":-main.state.coins,"reason":"test"}])
+	market._actions.get_child(0).pressed.emit()
+	check(main.state.coins == 0,"no overdraft")
+	market._nav.get_node("silk").pressed.emit()
+	market._actions.get_child(0).pressed.emit()
+	await frame("weave")
+	check(market._bg.texture != null, "weave view")
+	market._nav.get_node("bazaar").pressed.emit()
+	await frame("street")
+	market._nav.get_child(-1).pressed.emit()
+	check(not market.visible and city._chart.visible and main._top_modal() == null, "back to chart")
+	print("ZAYTON MARKET failures=",failures)
+	quit(1 if failures else 0)

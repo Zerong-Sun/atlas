@@ -2,7 +2,7 @@
 unit: coigangiu
 lang: zh
 source: en
-source_rev: a73de56b86a6
+source_rev: baf30c185ab5
 status: translated
 translator: 人工校译
 notes: >
@@ -12,24 +12,24 @@ notes: >
 
 stamps:
   city.coigangiu.name: 42481621bd13
-  ev.coigangiu.entry.body: ede3cb329b70
-  ev.coigangiu.entry.choice.pass: 90c7a9b33818
-  ev.coigangiu.entry.choice.rest: 87d21653af53
-  ev.coigangiu.entry.title: 52d8cab27e03
-  ev.ev_coigangiu_entry.choice_1_result: 59058465eedb
-  ev.ev_coigangiu_entry.choice_2_result: 3b084c7deb0f
-  ev.ev_gap_coigangiu.title: 3f2c8efe0c7e
-  ev.ev_gap_coigangiu.body: ecbbbc9fffaf
-  ev.ev_gap_coigangiu.choice.route: 8ee7ae6798eb
-  ev.ev_gap_coigangiu.choice.route_result: 2d67c87372ae
-  ev.ev_gap_coigangiu.choice.scene: cd17da06d196
-  ev.ev_gap_coigangiu.choice.scene_result: 9a4451badb3c
-  ev.coigangiu.tablet.title: a7dfa1e7906c
-  ev.coigangiu.tablet.body: ef5f1ac284a2
-  ev.coigangiu.tablet.choice.return: 15d879d2e104
-  ev.coigangiu.tablet.result.return: f4ad07f6104a
-  ev.coigangiu.tablet.choice.wait: f91880ed33c3
-  ev.coigangiu.tablet.result.wait: 5447d5465d5a
+  ev.coigangiu.entry.choice.pass: 8bc11c308e0e
+  ev.coigangiu.entry.choice.rest: 8d0f932bd4aa
+  ev.coigangiu.entry.body: 4eb15b3c7c51
+  ev.coigangiu.entry.title: 261202351a9a
+  ev.ev_coigangiu_entry.choice_1_result: 0e76d7750636
+  ev.ev_coigangiu_entry.choice_2_result: 08a640eda007
+  ev.ev_gap_coigangiu.title: 022e02129535
+  ev.ev_gap_coigangiu.body: 08d410ebfca8
+  ev.ev_gap_coigangiu.choice.route: a883d0bed94b
+  ev.ev_gap_coigangiu.choice.route_result: 1426d486b8b2
+  ev.ev_gap_coigangiu.choice.scene: 6de2a98d201c
+  ev.ev_gap_coigangiu.choice.scene_result: 253b9c8ffe0e
+  ev.coigangiu.tablet.title: 91965784ee02
+  ev.coigangiu.tablet.body: 13adf53e1a74
+  ev.coigangiu.tablet.choice.return: bc2b1c2e9289
+  ev.coigangiu.tablet.result.return: 4b6953053776
+  ev.coigangiu.tablet.choice.wait: e08ac9f48039
+  ev.coigangiu.tablet.result.wait: 34e5743822fa
 ---
 
 ## city.coigangiu.name
@@ -38,72 +38,72 @@ stamps:
 
 ## ev.coigangiu.entry.choice.pass
 
-穿过淮阴继续走
+去河滩讨碗饭
 
 ## ev.coigangiu.entry.choice.rest
 
-在码头边留一天休息
+在倒扣的船旁歇脚
 
 ## ev.coigangiu.entry.body
 
-淮阴运河埠头，一位船夫把矮长凳挪到柳树阴下。父亲从前坐着补网，如今嫌凳脚泡在湿岸边。“放这里就干了。”儿子说。老人坐下试，发现一只凳脚压着小石子，晃得厉害。你替他们抬起那一角，儿子把石子拨开。卖鱼妇人提着一锅热汤经过，要分给收工的船员，问老人吃不吃。“等我把手洗了。”老人举起刚修过绳的手。妇人把锅放到平木板上，也请你若走累了，就在旁边坐一会儿。你问穿城的路，儿子指向码头外的街和下一个城门。老人让你先尝一口汤，再听他们说说今日河上有什么船来了。儿子把洗手的水端给父亲，自己也拿了只碗。
+淮阴河滩常有新来的船工。当地人肯分外客一碗饭，轮到分配船位就要听谁最懂水。
 
 ## ev.coigangiu.entry.title
 
-船夫安稳的长凳
+淮阴初见
 
 ## ev.ev_coigangiu_entry.choice_1_result
 
-老船夫坐回稳稳的凳上，卖鱼妇人给他盛了汤。儿子指给你看码头外的街，你穿过淮阴，也记住了城门与水边小路的位置。
+饭是热的。船工让你快吃，下一拨人等着用碗。
 
 ## ev.ev_coigangiu_entry.choice_2_result
 
-你又留了一天。午间卖鱼妇人送来热饭，老船夫在旁边补绳，你靠着树阴歇了个够。吃过饭又睡了一觉，体力恢复；临走前，儿子指清出城的路。
+醒来时河风已经转向，湿袜子全干了。
 
 ## ev.ev_gap_coigangiu.title
 
-阴凉处的鱼篓
+粮船的号子
 
 ## ev.ev_gap_coigangiu.body
 
-捕鱼人把鱼篓搬进船棚下的阴凉处。侄子用干芦草垫了一只篓，却塞得太满，鱼都放不进去。“上头留点空。”她说。侄子抽掉一把草，又问篓盖为什么不能系紧。她掀开篓盖，让他摸摸里面闷住的热气。你替他们把另一只篓放上矮木板，避开被太阳晒热的石头。一名推小车的旅人停下买鱼，要带给宝应路边的一户人家，问能否放到傍晚。捕鱼人挑出最凉的一篓，让他压在车上的布篷下。侄子又问路上第一处村子有多远，旅人指着运河桥外的转弯，说了路旁能认出的树。捕鱼人请他也给你画一下路，自己还得把余下的篓收好。
+号子起得慢，桨落得齐。
 
 ## ev.ev_gap_coigangiu.choice.route
 
-问旅人去宝应的陆路
+打听去宝应的路
 
 ## ev.ev_gap_coigangiu.choice.route_result
 
-旅人在你的木板上画出往宝应去的陆路，从运河桥开始。侄子一边替他系鱼篓，一边复述转弯。捕鱼人叫他们把鱼放在遮阳布下，才让小车走。
+你把通往宝应的转弯处记了下来。
 
 ## ev.ev_gap_coigangiu.choice.scene
 
-帮忙给鱼篓垫草、遮阴
+跟着唱
 
 ## ev.ev_gap_coigangiu.choice.scene_result
 
-你把鱼篓摆上木板，侄子在每只篓里铺了薄些的一层芦草。捕鱼人检查篓盖下还能透气，他自己把最后一篓搬进阴凉处，还谢你帮他找好位置。
+你一抢拍，全船都笑了。
 
 ## ev.coigangiu.tablet.title
 
-弄丢的算题纸
+桥头算术
 
 ## ev.coigangiu.tablet.body
 
-码头边，一个孩子翻遍父亲小船的木板，找不到自己的算题纸。早上他用过，记得放在座位下面。父亲等着开船做活，仍让他先找。“我答应先生把算题带回去。”孩子说。你问他上岸时有没有拿着纸。姐姐想起来，她曾带到卖鱼妇人的摊子，核对家里的一个数目。卖鱼妇人从高架上取下纸，说自己怕水溅到才放在那里，可纸角还是湿了，一个数字晕得看不清。孩子要猜自己写了什么。“照实告诉先生吧。”姐姐说，“家里的旧账我还能陪你核。”父亲问你能否陪姐姐现在送去。先生明天也在学堂，可以教孩子怎样保存旧纸、重新誊写。孩子捏着纸上没湿的一角，等姐姐收拾好鱼篮。
+一块写满数目的小板随水漂来。
 
 ## ev.coigangiu.tablet.choice.return
 
-陪姐姐把算题送给先生
+捞起还给孩子
 
 ## ev.coigangiu.tablet.result.return
 
-你和姐姐穿过拥挤的鱼摊，把算题纸送到先生手里。先生看过能辨的数，问姐姐晕掉的那一处，叫孩子自己讲清纸怎么湿的。他先把纸晾干，再收进其他功课里。那家人谢你送来。
+他赶在先生回头前坐好了。
 
 ## ev.coigangiu.tablet.choice.wait
 
-第二天再来看誊写算题
+旁听一堂课
 
 ## ev.coigangiu.tablet.result.wait
 
-你第二天回来，先生把晾干的旧纸放在新纸旁，让孩子先抄还能认出的数字。姐姐带来家里的账簿，陪他核对晕掉的那个数。父亲看过改好的算题，才去忙自己的船。
+娘教儿子算船费，儿子教娘写名字。

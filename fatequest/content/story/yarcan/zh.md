@@ -2,7 +2,7 @@
 unit: yarcan
 lang: zh
 source: en
-source_rev: 864521afe52d
+source_rev: b642c1f5c198
 status: translated
 translator: 人工校译
 notes: >
@@ -11,25 +11,25 @@ notes: >
   对话直接回应眼前的问题，少解释、少重复；专名首次出现时用常见中文名。
 
 stamps:
-  ev.yarcan.loomreed.result.letter: 104c0203c043
-  ev.yarcan.loomreed.choice.letter: 1292ff5e7ee4
-  ev.yarcan.loomreed.result.buy: 6be274ad09db
-  ev.yarcan.loomreed.choice.buy: 1319f6b3511e
-  ev.yarcan.loomreed.body: 967b06143dac
-  ev.yarcan.loomreed.title: 7f3fd61e7320
   city.yarcan.name: 1525829e3200
-  ev.yarcan.entry.choice.look: 4f5c001ea83e
-  ev.yarcan.entry.choice.pass: d76120aea125
-  ev.yarcan.entry.body: 061dbc70056c
-  ev.yarcan.entry.title: ad092889eb69
-  ev.ev_yarcan_entry.choice_1_result: 29f269c8adb7
-  ev.ev_yarcan_entry.choice_2_result: d0b25a5a5210
-  ev.yarcan.site_gap.title: 0a28b2ce7745
-  ev.yarcan.site_gap.body: d42efa48eccd
-  ev.yarcan.site_gap.choice.route: ddba71fb2b9a
-  ev.ev_yarcan_site_gap.choice_1_result: 450a1b9e99b2
-  ev.yarcan.site_gap.choice.interact: 2116846adfba
-  ev.ev_yarcan_site_gap.choice_2_result: 17c8157219c3
+  ev.yarcan.entry.choice.look: 5e9f5a080b99
+  ev.yarcan.entry.choice.pass: c2305343d706
+  ev.yarcan.entry.body: f78e6d70b3dc
+  ev.yarcan.entry.title: a9b8a13fb663
+  ev.ev_yarcan_entry.choice_1_result: 0c11e79644c8
+  ev.ev_yarcan_entry.choice_2_result: df47aff644ea
+  ev.yarcan.site_gap.title: 838e5c8b31b7
+  ev.yarcan.site_gap.body: 4147f8d6f140
+  ev.yarcan.site_gap.choice.route: fa4484984ff5
+  ev.ev_yarcan_site_gap.choice_1_result: 48e1d2c6b682
+  ev.yarcan.site_gap.choice.interact: 83cb64f24009
+  ev.ev_yarcan_site_gap.choice_2_result: 0c9297744610
+  ev.yarcan.loomreed.title: f33fae5fffa6
+  ev.yarcan.loomreed.body: 7a5f22e9e9fd
+  ev.yarcan.loomreed.choice.buy: d601b9395be2
+  ev.yarcan.loomreed.result.buy: 7d80c278c052
+  ev.yarcan.loomreed.choice.letter: 5aa7daf134e2
+  ev.yarcan.loomreed.result.letter: b1b414303277
 ---
 
 ## city.yarcan.name
@@ -38,84 +38,72 @@ stamps:
 
 ## ev.yarcan.entry.choice.look
 
-留一天跟纳西尔一家和街坊走走
+问果农哪串能摘
 
 ## ev.yarcan.entry.choice.pass
 
-问清下一处井后继续走
+坐下分葡萄
 
 ## ev.yarcan.entry.body
 
-鸦儿看的布摊上，商人纳西尔正把姐姐织好的一卷布捆起来。姐姐又拿来一条窄布，要他一起带上。“这是给姨母的，”纳西尔说，“当成货卖了，她得来找那道边花。”姐姐展开给你看，角上织着姨母挑的小花样。
-
-你问旅人常不常向他们买布。纳西尔说商队会来，街坊也会来。巷对面的修鞋匠从小认识姐弟俩，正在补纳西尔的靴子。他叫姐姐把窄布拿近些，想比比自己手里蓝鞋绳的颜色。姐姐笑他，又找借口离开工作台。
-
-纳西尔能指给你看出城商队常用的几口井。姐姐邀你留一天，看看布、皮货和河石怎样在这些人家之间转手。修鞋匠举起补好的靴子，问到底是谁的脚要穿它。
+叶尔羌人邀外客到树下分葡萄。果园主人怕你随手掐掉明年的枝。
 
 ## ev.yarcan.entry.title
 
-鸦儿看的布摊
+鸦儿看（叶尔羌）初见
 
 ## ev.ev_yarcan_entry.choice_1_result
 
-纳西尔说了出鸦儿看沿途可用的井。你动身时，修鞋匠也把靴子还给他。你在地图上记下这座城。
+一串葡萄传了一圈，回到你手里还剩下最甜的尖儿。
 
 ## ev.ev_yarcan_entry.choice_2_result
 
-你花一天跟纳西尔姐姐走过布摊与修鞋的巷子。傍晚姨母来取带花边的窄布，谢过帮忙留货的人。你把鸦儿看的见闻记进本子。
+他领你一路尝到日头偏西，末了才承认想听听外乡人爱吃哪种。
 
 ## ev.yarcan.site_gap.title
 
-果园主人的接枝刀
+一树两味
 
 ## ev.yarcan.site_gap.body
 
-果园里，法丽达把剪下的枝条包在湿布里。儿子想趁午后天热前接好。她说树是准备好了，先问问他拿的是谁家的枝。那是邻居老树上的，两家孩子小时候就分着吃它的果子。邻居提着篮子来了，问一段枝够不够。
-
-你问新枝怎么接活。法丽达给你看斜削的切口，指出两边的皮要贴在哪里。儿子扶住树，邻居答应法丽达去市集时替她浇水。她用布条缠好，留出新芽长的余地。孩子问以后果子会不会和老树一模一样。“得等它长出来才知道。”母亲说。
-
-邻居最近去过喀什噶尔，认得沿途落脚地。法丽达又拿出一根湿布包着的枝，准备趁太阳照到这一排前接给你看。
+果园主从同一棵树摘下酸甜两种果子。
 
 ## ev.yarcan.site_gap.choice.route
 
-问邻居去喀什噶尔怎么走
+问甜果的去处
 
 ## ev.ev_yarcan_site_gap.choice_1_result
 
-邻居说了去喀什噶尔沿途的歇脚处，指出下一处水在哪里。法丽达儿子帮你标了路线，又跑回去扶那棵小树。
+他带你认出去喀什噶尔的路。
 
 ## ev.yarcan.site_gap.choice.interact
 
-看法丽达怎样接上新枝
+看他接枝
 
 ## ev.ev_yarcan_site_gap.choice_2_result
 
-法丽达把两边树皮对齐，请你扶着布条，让儿子绕好。邻居把浇水壶装满。你也知道了往后新芽长起时，这一家人会先查什么。
+两段树皮贴合，麻线绕紧了接口。
 
 ## ev.yarcan.loomreed.title
 
-织机里断掉的筘片
+花边缺一齿
 
 ## ev.yarcan.loomreed.body
 
-织布屋里，迪拉拉让织机停着，布边只织到一半。一片窄筘断了，蓝线总往旁边滑。妹妹去找替换的，抱回来的却是宽机用的。孩子说它放得进框，迪拉拉让她看齿间的距离：这花样用它，线就疏了。
-
-你问布什么时候要。迪拉拉说姨母明天办家宴，等一个随商队回来的表亲，这段布边要用在那天。她可以借邻居的合用筘片，自己这片也得尽早换。妹妹说愿送信去姨母家，把误工的事讲明白；姨母知道缘由会理解的。迪拉拉先让她把信念一遍。
-
-隔院有合用的新筘片，卖 1 银。迪拉拉已把线按次序理好，片子一来就能接着织。妹妹拿着信，等人陪她出门。
+迪拉拉的织筘断了一片，花边跟着开叉。
 
 ## ev.yarcan.loomreed.choice.buy
 
-花 1 银买合用的新筘片
+买新筘换上
 
 ## ev.yarcan.loomreed.result.buy
 
-你把合用的筘片带给迪拉拉。妹妹扶住线，她装好后继续织，蓝色布边终于直了。姨母傍晚来取，看见赶上了家宴，向你道谢。
+姐妹俩赶完了最后一尺花边。
 
 ## ev.yarcan.loomreed.choice.letter
 
-陪妹妹把信送去姨母家说明缘由
+陪姐妹去见买主
 
 ## ev.yarcan.loomreed.result.letter
 
-你陪女孩到姨母家。姨母读过迪拉拉的信，从自家储物间找出合用的筘片借她们。姐妹俩一道把花边织完，你记住了这一家人商量办法时的样子。
+看过破样，买主答应宽限。

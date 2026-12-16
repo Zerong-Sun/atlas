@@ -109,11 +109,12 @@
         }
       ],
       "lore": {
-        "storyId": "a-certain-desert",
         "origin": "hybrid",
+        "reviewed": true,
+        "placeId": "lop",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
+          "chapterId": "v1-b1-c039"
         }
       }
     },
@@ -743,11 +744,12 @@
         }
       ],
       "lore": {
-        "storyId": "the-kingdom-of-taianfu",
         "origin": "hybrid",
+        "reviewed": true,
+        "storyId": "the-kingdom-of-taianfu",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "THE KINGDOM OF TAIANFU"
+          "chapterId": "v2-b2-c037"
         }
       }
     },
@@ -1646,7 +1648,7 @@
             {
               "op": "reputation",
               "value": 1,
-              "reason": "checked-family-journey-list",
+              "reason": "defended-the-lamp-oil-story",
               "scope": "band",
               "id": "west_asia"
             }
@@ -1659,7 +1661,7 @@
             {
               "op": "days",
               "value": 1,
-              "reason": "carried-merchant-goods-to-next-post"
+              "reason": "carried-the-oil-to-the-next-post"
             },
             {
               "op": "coins",
@@ -1674,8 +1676,9 @@
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "HOW THE TWO BROTHERS AGAIN DEPARTED FROM VENICE, ON THEIR WAY BACK TO THE GREAT KAAN, AND TOOK WITH THEM MARK, THE SON OF MESSER NICOLAS"
-        }
+          "chapterId": "I · Prologue X"
+        },
+        "reviewed": true
       }
     },
     {
@@ -4272,12 +4275,7 @@
         }
       ],
       "lore": {
-        "storyId": "steppe-wolf-pack",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "steppe-wolf-pack"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4333,12 +4331,7 @@
         }
       ],
       "lore": {
-        "storyId": "steppe-sick-child",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "steppe-sick-child"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4388,12 +4381,7 @@
         }
       ],
       "lore": {
-        "storyId": "khwarazm-salt-caravan",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "khwarazm-salt-caravan"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4448,12 +4436,7 @@
         }
       ],
       "lore": {
-        "storyId": "steppe-eclipse-omen",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "steppe-eclipse-omen"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4584,12 +4567,7 @@
         }
       ],
       "lore": {
-        "storyId": "steppe-thunderstorm",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "steppe-thunderstorm"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4638,12 +4616,7 @@
         }
       ],
       "lore": {
-        "storyId": "steppe-kurgan",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "steppe-kurgan"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -4840,12 +4813,7 @@
         }
       ],
       "lore": {
-        "storyId": "aral-salt-mirage",
-        "origin": "authored",
-        "ref": {
-          "book": "ibn-fadlan",
-          "chapterId": "aral-salt-mirage"
-        }
+        "origin": "authored"
       }
     },
     {

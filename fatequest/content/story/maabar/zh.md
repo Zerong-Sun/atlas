@@ -2,7 +2,7 @@
 unit: maabar
 lang: zh
 source: en
-source_rev: 5c290b3a2977
+source_rev: aa4682fb0b4f
 status: translated
 translator: 人工校译
 notes: >
@@ -12,24 +12,24 @@ notes: >
 
 stamps:
   city.maabar.name: 11a8a37d3ede
-  ev.maabar.entry.body: 0cf45c68230e
-  ev.maabar.entry.choice.look: bf04b179d695
-  ev.maabar.entry.choice.pass: 91966e421e13
-  ev.maabar.entry.title: 4848344af5c0
-  ev.ev_maabar_entry.choice_1_result: 4abfb407a85b
-  ev.ev_maabar_entry.choice_2_result: 7763ef27e9d4
-  ev.maabar.site_gap.title: 4da10c9c7f23
-  ev.maabar.site_gap.body: 7571345ed310
-  ev.maabar.site_gap.choice.route: d3de9d76b7b7
-  ev.ev_maabar_site_gap.choice_1_result: 71b3db4abfe6
-  ev.maabar.site_gap.choice.interact: 8b2759c0dd51
-  ev.ev_maabar_site_gap.choice_2_result: e899a9a453f1
-  ev.maabar.courtyard.title: ac069bbc587c
-  ev.maabar.courtyard.body: 0721e384ee2e
-  ev.maabar.courtyard.choice.hook: 91c5550b5e47
-  ev.maabar.courtyard.result.hook: b3409cda5478
-  ev.maabar.courtyard.choice.seat: 68b69ba887ad
-  ev.maabar.courtyard.result.seat: d0f8f4fa5284
+  ev.maabar.entry.choice.look: 7c367c61e6a0
+  ev.maabar.entry.choice.pass: 52b831004d8c
+  ev.maabar.entry.body: ec7be6368b6f
+  ev.maabar.entry.title: e830b121085b
+  ev.ev_maabar_entry.choice_1_result: 5a5047706ebb
+  ev.ev_maabar_entry.choice_2_result: e2139223a726
+  ev.maabar.site_gap.title: d6ef356c078e
+  ev.maabar.site_gap.body: 33d0b692b6cf
+  ev.maabar.site_gap.choice.route: ce50d10ccd46
+  ev.ev_maabar_site_gap.choice_1_result: c4391cc5a5eb
+  ev.maabar.site_gap.choice.interact: 8cd7464f9cbe
+  ev.ev_maabar_site_gap.choice_2_result: 2782c7e05fb6
+  ev.maabar.courtyard.title: 60ac5718b74f
+  ev.maabar.courtyard.body: b4c007848511
+  ev.maabar.courtyard.choice.hook: ac79f6ede2cb
+  ev.maabar.courtyard.result.hook: 0892d0d97017
+  ev.maabar.courtyard.choice.seat: ede812bb88c0
+  ev.maabar.courtyard.result.seat: f889703109aa
 ---
 
 ## city.maabar.name
@@ -38,72 +38,72 @@ stamps:
 
 ## ev.maabar.entry.choice.look
 
-在集市里逛一天
+等潜水人收工
 
 ## ev.maabar.entry.choice.pass
 
-问清穿城的路，继续走
+隔着人群看珠子
 
 ## ev.maabar.entry.body
 
-马八儿的集市上，母子俩正把鱼篮搬到阴凉处。儿子把最大的篮子摆在最前面，挡了隔壁布商开摊的路。“人家也要摆货。”母亲说。少年把篮子拖开，问邻居这样够不够。布商铺开一匹棉布，向他道谢。一位马夫牵着刚坐船来的马经过，少年又挪开最后一只篮子，给马蹄留出地方。你问沿岸继续走的路。布商指向集市水井后的街，说搬货人往俱蓝就走那边。母亲给你倒水，也叫儿子给马夫送一杯。“鱼钱以后再收。”她说。少年提着水追过去，正好能近些看那匹马。若你留下来，母亲和布商可以带你看看收市后各家的货往哪里去。
+马八儿珠场让生客远远挑货。潜水人上岸第一件事，是数齐自家的人头。
 
 ## ev.maabar.entry.title
 
-马八儿集市的鱼篮
+马八儿初见
 
 ## ev.ev_maabar_entry.choice_1_result
 
-布商指给你看集市水井和后面的大路。你经过时，少年正提水给马夫。你记清马八儿穿城的方向，继续走。
+一粒珠子滚到盘沿，四只手同时按了上去。
 
 ## ev.ev_maabar_entry.choice_2_result
 
-你在集市待了一天。母亲趁天还不太热卖完了鱼，布商带你看她怎样把剩下的布折好交给搬货人。少年回来给大家讲那匹马。到傍晚，沿岸的路和市集里的人，你都认得了。
+你这才见到他们的手，指尖泡得起皱，拣起珠子却一个不落。
 
 ## ev.maabar.site_gap.title
 
-织工的一根断线
+断经
 
 ## ev.maabar.site_gap.body
 
-马八儿的织棚里，一根经线断了，织机暂时停下。学徒伸手想拿一根粗线接上。织工说：“先拿它和旁边的比比。”少年用手指拉过，发现织出来会明显凸一条。你问怎样接线才不会在布上留一个硬结。她把断头叠在一起，轻轻搓紧，往布边藏好。学徒试着接下一根，问沾点水有没有用。“一点就够。”她递来湿布。一位搬货人来收要送去俱蓝的布。她请他等织机重新动起来，他就坐在门边看少年接线。你问路时，他指给你看自己要走的方向，随后等织工检查接好的那一根。搬货人把手背到身后，免得碰到还没织完的布。
+织工用小指勾住一根断线。
 
 ## ev.maabar.site_gap.choice.route
 
-问搬货人去俱蓝的路
+问成布去哪
 
 ## ev.ev_maabar_site_gap.choice_1_result
 
-搬货人带你到街角，指明往俱蓝的陆路。他说载布的车走哪条车辙，还让你自己重复了第一个转弯。织工织完这匹布，他才会回去取货。
+他朝俱蓝的方向努嘴。
 
 ## ev.maabar.site_gap.choice.interact
 
-帮学徒接好断线
+学着接线
 
 ## ev.ev_maabar_site_gap.choice_2_result
 
-你拨开旁边几根线，学徒把断头叠在一起搓紧。织工让织机先走一回，检查接头是否藏进布边。她也指给你看，若用那根粗线，成品上会多出怎样一道痕。
+小结藏进了布背。
 
 ## ev.maabar.courtyard.title
 
-无花果树旁的木箱
+树下吊箱
 
 ## ev.maabar.courtyard.body
 
-集市旁的一处院子里，老人想把木箱挪离小无花果树。孙女把箱子放在那里撑遮阳布，箱角却顶住了树干。“我是想给您留个坐的地方。”她说。老人谢过她，问能否把布改系在墙上。姑娘找出墙里一枚旧铁环，刚一拉就松了。隔壁做木工的人拿来一只牢靠的新钩，问谁能替他扶着布，好让他装上。老人答应照价付新钩和工钱。姑娘想帮忙，祖父却先请她给邻居倒水：“回来就扶另一头。”无花果树的叶子已被太阳晒得微微垂下。你可以帮木工装钩，也可以和姑娘把箱子挪开，给祖父摆一个安全的座位。
+挂果箱的钩子弯了。
 
 ## ev.maabar.courtyard.choice.hook
 
-帮木工装好新钩
+帮忙修钩
 
 ## ev.maabar.courtyard.result.hook
 
-你扶着遮阳布，木工把新钩装进墙里。孙女带水回来，系好自己那端。老人终于能在树旁坐下，箱子也没再顶着树干。木工把修理工钱分了一份给你。
+箱子挂稳，你分到工钱。
 
 ## ev.maabar.courtyard.choice.seat
 
-帮姑娘给祖父安置座位
+给树搭凉棚
 
 ## ev.maabar.courtyard.result.seat
 
-你和孙女把箱子挪开，摆稳一个座位。祖父坐上去，请她把遮阳布再拉低一点。隔壁木工装好了钩，院里的人谢你让这里又能舒服地歇脚。
+最嫩的叶子舒展开来。

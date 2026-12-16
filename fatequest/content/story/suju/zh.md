@@ -2,7 +2,7 @@
 unit: suju
 lang: zh
 source: en
-source_rev: 31104e190e9d
+source_rev: 769398c3055a
 status: translated
 translator: 人工校译
 notes: >
@@ -11,45 +11,45 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  ev.suju.bridgeplank.result.day: ad0bab55c376
-  ev.suju.bridgeplank.result.fix: 195846af8df2
-  ev.suju.bridgeplank.choice.day: 9ba1b7075bc3
-  ev.suju.bridgeplank.choice.fix: 5ab4849e9ef9
-  ev.suju.bridgeplank.body: 3fb08006efa8
-  ev.suju.bridgeplank.title: 21373d175615
   city.suju.name: 2610161de8fd
-  ev.suju.entry.choice.market: 42b63ff6c99a
-  ev.suju.entry.choice.pass: 341365651d7d
-  ev.suju.entry.choice.shrine: 84c8ba1e7971
-  ev.suju.entry.body: ef23c2afb930
-  ev.suju.entry.title: 10c6666aa750
-  ev.suju.a.title: 20c5c6426f4e
-  ev.suju.a.body: a90fca85a9e5
-  ev.suju.a.choice.brocade: f4b57c950441
-  ev.suju.a.choice.silk: 83d97b3dc1bc
-  ev.suju.a.choice.circuit: dd03faaedcb4
-  ev.suju.b.title: 11fbd39e531f
-  ev.suju.b.body: 82afd5c017e1
-  ev.suju.b.choice.gardens: 75fe4c788a4c
-  ev.suju.b.choice.rhubarb: 615e1c4bd4fb
-  ev.suju.b.choice.bridges: 748de4faf338
-  ev.ev_suju_entry.choice_1_result: c69d0c0835a4
-  ev.ev_suju_entry.choice_2_result: 707b59578cb1
-  ev.ev_suju_entry.choice_3_result: e2125bca475f
-  ev.ev_suju_a.choice_1_result: 4df076c5adf1
-  ev.ev_suju_a.choice_2_result: c1c0d07d71fa
-  ev.ev_suju_a.choice_3_result: d0ba776c0e5c
-  ev.ev_suju_b.choice_1_result: ae4ddf4a8096
-  ev.ev_suju_b.choice_2_result: a91610d5086c
-  ev.ev_suju_b.choice_3_result: fd3a091cb3d4
-  ev.ev_suju_a_followup.title: cdecc155bcc8
-  ev.ev_suju_a_followup.body: 4688b0983b46
-  ev.ev_suju_a_followup.choice_1: eee8a2a858c9
-  ev.ev_suju_a_followup.choice_1_result: 9685f7eee2ad
-  ev.ev_suju_a_followup.choice_2: 65995f453f29
-  ev.ev_suju_a_followup.choice_2_result: 3e19345c113f
-  ev.ev_suju_a_followup.choice_3: 06994e5f511e
-  ev.ev_suju_a_followup.choice_3_result: 3717fd1966ee
+  ev.suju.entry.choice.market: cfb3896e4665
+  ev.suju.entry.choice.pass: 3ccdc0bad150
+  ev.suju.entry.choice.shrine: 6f581dca4521
+  ev.suju.entry.body: de740099c705
+  ev.suju.entry.title: a83b1e1601ba
+  ev.suju.a.title: 8a733a2156f5
+  ev.suju.a.body: d3f3a3d3d2ba
+  ev.suju.a.choice.brocade: f7e3935adc5d
+  ev.suju.a.choice.silk: bb2e80933280
+  ev.suju.a.choice.circuit: 17f62be5ab6e
+  ev.suju.b.title: df72146d3be5
+  ev.suju.b.body: 4a254a1bc6c0
+  ev.suju.b.choice.gardens: 926370d87f44
+  ev.suju.b.choice.rhubarb: 281b17c36b02
+  ev.suju.b.choice.bridges: 9384b8541c5e
+  ev.ev_suju_entry.choice_1_result: 612cf1ce5c1b
+  ev.ev_suju_entry.choice_2_result: 4e076eb33541
+  ev.ev_suju_entry.choice_3_result: 751030edcb25
+  ev.ev_suju_a.choice_1_result: 7014ae5da162
+  ev.ev_suju_a.choice_2_result: 30872e494d02
+  ev.ev_suju_a.choice_3_result: 399c0421b36f
+  ev.ev_suju_b.choice_1_result: 98ee29229d4d
+  ev.ev_suju_b.choice_2_result: ca915f8c4c2d
+  ev.ev_suju_b.choice_3_result: 38a14a8bab32
+  ev.ev_suju_a_followup.title: ba5540cd2f54
+  ev.ev_suju_a_followup.body: 71c8b01b5bf7
+  ev.ev_suju_a_followup.choice_1: 06d9c90aea63
+  ev.ev_suju_a_followup.choice_1_result: 6ea25bef1fd6
+  ev.ev_suju_a_followup.choice_2: 52809b611694
+  ev.ev_suju_a_followup.choice_2_result: 3277c7f8ffee
+  ev.ev_suju_a_followup.choice_3: d55e3a64068e
+  ev.ev_suju_a_followup.choice_3_result: ade30c2101b1
+  ev.suju.bridgeplank.title: d44e6c3041d2
+  ev.suju.bridgeplank.body: 9d982861508a
+  ev.suju.bridgeplank.choice.fix: 3ea519e703d7
+  ev.suju.bridgeplank.choice.day: f69279c8e633
+  ev.suju.bridgeplank.result.fix: 02fb1a723e56
+  ev.suju.bridgeplank.result.day: 657febf714fc
 ---
 
 ## city.suju.name
@@ -58,174 +58,152 @@ stamps:
 
 ## ev.suju.entry.choice.market
 
-留一天看看丝作坊
+听织户猜哪家赶工
 
 ## ev.suju.entry.choice.pass
 
-继续走向作坊街
+循着梭声进巷
 
 ## ev.suju.entry.choice.shrine
 
-帮忙把新席抬进桥街小祠
+替织户守住门口
 
 ## ev.suju.entry.body
 
-苏州一座运河桥上，织工阿雯抱着折好的丝布，怕它蹭到潮湿栏杆。儿子想拿短的一头，长边却拖下去。“靠中间扶。”她说。孩子换了手，两人把布干干净净抬过桥。
-
-你问作坊街从哪儿起。阿雯指向桥后。母亲在近旁园子里卖药根，早请孩子送完布带午饭去。孩子问祖母还会不会领他看鱼池。阿雯说若他在关水闸前到，祖母多半有空。邻居请母子路过桥街小祠时顺手帮忙，管祠人正等人抬新席进去。
-
-阿雯把布放上干凳，查过两边。她愿花一天带你看市集和作坊；儿子在旁数刚才过桥时有几道布折没沾湿。
+苏州织户听梭声就知道隔壁赶不赶工。外客买小样尽管上门，若要借花本，连亲戚也得留押钱。
 
 ## ev.suju.entry.title
 
-桥边的织工
+苏州初见
 
 ## ev.suju.a.title
 
-阿雯织机上的金线
+梭子里的太阳
 
 ## ev.suju.a.body
 
-阿雯作坊里，妹妹正在丝布花纹上添金线。织过三道，她停下来问亮的地方够不够大。阿雯把布举向窗：“再加一片花瓣。”妹妹问为何不把金线织满整匹。阿雯指给她看布会变得多重，又算了要用多少线。妹妹自己试着添那一瓣。
-
-你问织好的丝货往哪儿走。商人有一整包商货，开价 150 银，要往杭州送。另一位等着看样布的客人熟悉去镇江府的路。阿雯叫他等妹妹把末尾那道金线收住再碰。客人答应，顺手拿出路簿给你看。
-
-妹妹把织物举到臂长处，问新花瓣在光里亮不亮。阿雯又把它挪到窗边，叫她自己看。
+阿雯换上金线，半间屋子都亮了。
 
 ## ev.suju.a.choice.brocade
 
-留两天看阿雯织锦，问去杭州的路
+看她织完一行
 
 ## ev.suju.a.choice.silk
 
-花 150 银买整包丝货
+向她买金锦
 
 ## ev.suju.a.choice.circuit
 
-问等样布的客人去镇江府的路
+骑马绕城
 
 ## ev.suju.b.title
 
-织坊后面的园子
+园中苦味
 
 ## ev.suju.b.body
 
-织坊街后，阿雯母亲陆婶正清园渠里的叶。阿雯儿子带午饭来，问今天还能不能看鱼池。“清完这道闸就去。”陆婶说。孩子捞叶，却把一尾小鱼也舀进篮。陆婶叫他把篮浸回池里，鱼自己游出去了。孩子问鱼还会不会认得他。陆婶笑说鱼更认得水。
-
-你问池边种什么。陆婶留些姜供家里吃，另有一整包大黄根商货，开价 100 银。邻居要去常州，正在核园里的记事。陆婶请她指出沿河道哪儿转陆路，自己先教孩子挪水闸。
-
-鱼从篮里游走了。孩子叫祖母来看，陆婶让他把闸先开一掌宽。
+富商家的花园，最贵的东西埋在地下。
 
 ## ev.suju.b.choice.gardens
 
-留一天陪陆婶理园子，问去常州的路
+沿水廊逛
 
 ## ev.suju.b.choice.rhubarb
 
-花 100 银买陆婶整包大黄根商货
+买大黄
 
 ## ev.suju.b.choice.bridges
 
-问陆婶桥与水渠的事
+登上石桥
 
 ## ev.ev_suju_entry.choice_1_result
 
-你过桥走进苏州作坊街。阿雯和儿子从干凳上抬起丝布，送去给买主。
+你敲了三回门，屋里停梭才听见。
 
 ## ev.ev_suju_entry.choice_2_result
 
-你留一天在作坊间走。阿雯给你看精细布料怎样在各家之间保持干爽；儿子也学会收好长边，不让它拖地。你把城里的手艺记下。
+天黑还响的那家，果然等来两个举灯催货的人。
 
 ## ev.ev_suju_entry.choice_3_result
 
-你帮邻居把新席抬进小祠。管祠人谢过你，阿雯儿子把饭篮放在门边，也帮着铺平。桥街的人记住了你。
+你拦住了三个问价的人。织娘从窗里探出头：“总算织完这一行。”
 
 ## ev.ev_suju_a.choice_1_result
 
-你留两天看阿雯姐妹织完花纹，又备下一段布。商人在图上指出杭州。阿雯说新线来了还可再来看。
+货去杭州，她约你看下一匹。
 
 ## ev.ev_suju_a.choice_2_result
 
-你花 150 银买下整包丝货。阿雯查过织面，妹妹捆好货，商人在重量旁写下你的名字。这家人谢你等金线收妥才接货。
+她留了块同色样子，许你再挑。
 
 ## ev.ev_suju_a.choice_3_result
 
-客人在路簿上指出镇江府，讲上次运布在哪儿歇过。阿雯妹妹请他核一遍样布货签上的地名。
+传说六十里的城墙，西门外还接着大道。
 
 ## ev.ev_suju_b.choice_1_result
 
-你花一天帮陆婶清园渠。邻居在图上指出常州，阿雯儿子也学会开闸时别再捞进小鱼。你记下园子里的日常。
+管事指给你看东边各镇送来的花。
 
 ## ev.ev_suju_b.choice_2_result
 
-你付 100 银买下整包大黄根。陆婶查过根已晒干，让孙子系上干净货签。邻居去常州前帮你把包放稳。
+主人亲手挖了一根，苦得你直皱眉。
 
 ## ev.ev_suju_b.choice_3_result
 
-陆婶带你看桥怎样接着作坊街和园子，水闸又从哪条渠引水。孙子问池里的鱼会走哪座桥，她说鱼要的是水，可不用踩石板。
+满城水道都映着园墙。
 
 ## ev.ev_suju_a_followup.title
 
-运河边的新丝单
+桥边裁锦
 
 ## ev.ev_suju_a_followup.body
 
-阿雯妹妹又织完一朵花，这回金线在边上收得轻些。她问你看不看得出差别。陆婶从园里来了，带一位要为家人挑礼布的邻居。阿雯先请邻居讲收礼人喜欢什么，再谈价。邻居说姐姐爱素色，只要一点亮处。妹妹指着新花纹，问这样行不行。
-
-你问阿雯整包布往哪儿卖。她另有整包丝货，开价 100 银。往杭州的商人在查车，镇江府来的客人则希望样布签上的路名写准。阿雯让妹妹自己写，再请你念给她核。
-
-陆婶在凳上放一碗水。邻居把花纹拿到日光里，看过才答织工。
-
-“亮的地方只在这里。”妹妹指给邻居看。邻居点头，请她从素边把布递过来。
+阿雯把锦铺上桥栏，河里也多了一匹。
 
 ## ev.ev_suju_a_followup.choice_1
 
-花 100 银买新整包丝货
+买下岸上那匹
 
 ## ev.ev_suju_a_followup.choice_1_result
 
-你付 100 银买下新整包丝货。阿雯姐妹查织面、核货签，才把货绑好。邻居选中的小段礼布仍留给她。
+河里那匹随你过了桥。
 
 ## ev.ev_suju_a_followup.choice_2
 
-问去杭州的商人路怎么走
+问杭州水路
 
 ## ev.ev_suju_a_followup.choice_2_result
 
-商人在图上指出杭州，也讲他常在哪儿查车。阿雯妹妹把城名抄到新丝单旁。
+她拿剪尖逐座桥点给你看。
 
 ## ev.ev_suju_a_followup.choice_3
 
-留一天核镇江府方向的布单
+沿桥走一圈
 
 ## ev.ev_suju_a_followup.choice_3_result
 
-你花一天把布单与镇江府客人的路簿逐页核。阿雯妹妹找出一个写重的地名，谢你陪她从头读完。
+最后那座桥下有人招客去镇江。
 
 ## ev.suju.bridgeplank.title
 
-桥上松动的木板
+桥板告状
 
 ## ev.suju.bridgeplank.body
 
-阿雯作坊旁那座桥上，一处修补口的木板松了。木匠阿宝放只篮子提醒路人，阿雯儿子仍想跨过去，赶紧到祖母园里。“那边就三步。”孩子说。阿宝问若抱着整段丝布，脚下板子一晃会怎样。孩子想起刚才同母亲抬布，改走安全的另一边。
-
-你问何时能修。阿宝有合适木料，缺人帮着扶住再钉。等过桥的卖鱼妇人说送完鱼能帮，可鱼不能在日头下久放。阿雯儿子愿陪她把篮送到阴处摊位。阿宝又量了一次缝，发现一块小石顶在旧板底下。他请你守住示警的篮，自己抬板去取石。
-
-“您还会来鱼池边吗？”阿雯儿子问卖鱼人。妇人说鱼先送出日头，随后就来。
+谁踩在第三块板上，桥就叫一声。
 
 ## ev.suju.bridgeplank.choice.fix
 
-帮阿宝扶着修好桥板
+按牢松板
 
 ## ev.suju.bridgeplank.choice.day
 
-留一天陪阿宝查桥上别的松板
+挨块试过
 
 ## ev.suju.bridgeplank.result.fix
 
-你扶住木板，阿宝取石、钉牢。卖鱼妇人送完货，拿空篮回来走过试了一回。阿雯儿子仍从安全一侧过桥，向你谢了修板的事。
+挑担人悄无声息地走过。
 
 ## ev.suju.bridgeplank.result.day
 
-你花一天跟阿宝查桥，又标出两处以后要修的地方。卖鱼妇人送完货给你们带水。阿雯儿子也学会踩上去前先看木板松不松。
+每逢钉头翘起，脚底就有回音。
