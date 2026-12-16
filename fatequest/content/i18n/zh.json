@@ -243,6 +243,7 @@
   "end.coast.maghreb.name": "替人捎家书的人",
   "end.coast.ocean.epilogue": "你在{lastCity}租下一间屋子。第一场雨落下时，避雨的旅人挤满门廊。有人借纸画路，有人添上渡口。等雨停了，你已舍不得把那张纸揭下来了。",
   "end.coast.ocean.name": "把旅舍留给雨季",
+  "explain.local_gift": "这批%s里有本城赠货，须到别处交割。",
   "explain.need_cargo": "须有一份可交割的%s",
   "port.algiers.act0": "替货主拆下柜脚，送到坡顶再装",
   "port.algiers.act0.result": "柜脚归位，柜底多了一道刮痕。货主付钱时说正好记住这条巷子。",

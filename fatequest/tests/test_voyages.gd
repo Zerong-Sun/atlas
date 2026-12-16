@@ -9,6 +9,15 @@ func check(ok: bool, message: String) -> void:
 		printerr("FAIL ", message)
 		failures += 1
 
+func _coast_ending(voyage: String) -> String:
+	match voyage:
+		"coast1", "coast2", "coast3", "coast4": return "end-coast-europe"
+		"coast5", "coast6": return "end-coast-maghreb"
+		"coast7", "coast8": return "end-coast-eastafrica"
+		"coast9", "coast10", "coast11", "coast12": return "end-coast-ocean"
+		_: return ""
+
+
 func _init() -> void:
 	var db := ContentDb.new()
 	db.load_all()
@@ -17,6 +26,8 @@ func _init() -> void:
 	var machine := EventMachine.new(db, cond, exec)
 	var travel := Travel.new(db, exec, cond)
 	var rng := Rng.new("stories")
+	var ending := Ending.new(db)
+	var coast_outcomes := 0
 	var endings := {}
 	var cities := {}
 	var visited := {}
@@ -48,6 +59,10 @@ func _init() -> void:
 					if stage == 4:
 						check(active.is_empty(), scene.id)
 						check(Logbook.entries(s, db, true) == [scene], scene.id + " finished")
+						if scene.id.begins_with("ev-voyage-coast"):
+							var expected := _coast_ending(String(scene.id).get_slice("-", 2))
+							check(ending.best(s).id == expected, scene.id + " regional ending")
+							coast_outcomes += 1
 						endings[scene.id] = true
 						break
 					check(active.size() == 1, scene.id + " journal")
@@ -81,6 +96,7 @@ func _init() -> void:
 					check(arrived, scene.id + " no usable transport")
 					if not arrived:
 						break
+	check(coast_outcomes == 48, "regional outcomes")
 	check(cities.size() == db.cities().size() and visited.size() == 396 and endings.size() == 144, "coverage")
 	print("VOYAGES cities=", cities.size(), " scenes=", visited.size(), " endings=", endings.size(), " failures=", failures)
 	quit(1 if failures else 0)

@@ -31,22 +31,24 @@ func run_scenarios(pasts: Array) -> void:
 	for ev in db.get_table("events"):
 		if ev.id.begins_with("ev-voyage-") and ev.id.ends_with("-1"):
 			starts.append(ev)
-	if starts.size() != 24:
-		printerr("Expected 24 voyage starts, got ", starts.size())
+	if starts.size() != 36:
+		printerr("Expected 36 voyage starts, got ", starts.size())
 		quit(1)
 		return
-	for arch in ["merchant", "scribe", "battuta"]:
+	var roles := ["merchant", "scribe", "battuta"]
+	var policies := ["cash", "work", "trade", "care"]
+	for arch in roles:
 		var a := db.get_record(arch)
 		var people := db.get_table("character_names").filter(func(p: Dictionary) -> bool:
 			return p.culture == a.culture and p.faith == a.faith)
 		for past in pasts:
 			var candidate := CharacterGenerator.generate_candidate(a, db.get_record("era-1292"),
 				Rng.new("economy:" + arch), 0, people.front(), past)
-			for play in ["cash", "work", "trade", "care"]:
+			for play in policies:
 				policy = play
 				for start in starts:
 					simulate(candidate, start)
-	if completed != 288 * pasts.size() or bought == 0:
+	if completed != roles.size() * policies.size() * starts.size() * pasts.size() or bought == 0:
 		printerr("Missing simulations or purchases")
 		broken += 1
 	print("ECONOMY runs=", completed, " invariant failures=", broken)

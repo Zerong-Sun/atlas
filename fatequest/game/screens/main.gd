@@ -347,11 +347,12 @@ func _build_desk() -> void:
 	departures.add_theme_color_override("font_color", Palette.ink())
 	departures.add_theme_font_size_override("font_size", UiScale.body())
 	var menu := departures.get_popup()
-	for role_id in ["polo", "healer", "merchant", "battuta", "cartographer", "pilgrim-scholar", "translator", "steppe"]:
-		var role := db.get_record(role_id)
+	for role: Dictionary in db.get_table("archetypes"):
+		if not role.has("regionalStart"):
+			continue
 		var start := String(role.regionalStart.start)
 		menu.add_item(_city_name(start) + "  ·  " + I18n.t(role.name))
-		menu.set_item_metadata(menu.item_count - 1, role_id)
+		menu.set_item_metadata(menu.item_count - 1, role.id)
 	menu.index_pressed.connect(func(index: int):
 		_begin_region(String(menu.get_item_metadata(index))))
 	opening_leaf.add_child(departures)

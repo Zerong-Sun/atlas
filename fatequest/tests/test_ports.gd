@@ -21,9 +21,11 @@ func _audit() -> bool:
 	db.load_all()
 	var executor := EffectExecutor.new()
 	var travel := Travel.new(db, executor)
+	var market := Market.new(db)
 	var events := EventMachine.new(db, ConditionEvaluator.new(db), executor)
 	var rng := Rng.new("cargo")
 	var ids := {}
+	I18n.load_lang("zh")
 	var map := MapProjection.from_config()
 	map.set_viewport(1280,720)
 	for city in db.cities():
@@ -39,11 +41,26 @@ func _audit() -> bool:
 		s.jdn = GameDate.from_gregorian(1325,6,14).jdn
 		var good := String(order.choices[0].needs.has_good)
 		check(good in city.market.goods, city.id + " local supply")
-		check(not events.choice_states(order, s)[0].enabled, city.id + " no empty sale")
-		s.goods[good] = 1
-		s.purchases[good] = {"granted": {s.city: 1}}
-		check(not events.choice_states(order, s)[0].enabled, city.id + " no grant resale")
-		s.purchases.clear()
+		var missing: Dictionary = events.choice_states(order, s)[0]
+		check(not missing.enabled, city.id + " no empty sale")
+		var hint := I18n.fmt(missing.reasons[0])
+		check(hint.contains(I18n.t(db.get_record(good).name)) and not hint.contains("%s"), city.id + " cargo hint")
+		check(order.id in city.sites, city.id + " order reachable")
+		var worker := s.duplicate_state()
+		check(events.choose(order, 1, worker, rng).resolved and worker.coins == Market.FEN
+			and worker.days_elapsed == 1, city.id + " one day's wages")
+		var buyer := s.duplicate_state()
+		buyer.coins = 100000
+		executor.execute(buyer, market.buy_effects(db.get_record(good), city, buyer.jdn, buyer.seed))
+		var balance := buyer.coins
+		check(events.choose(order, 0, buyer, rng).resolved and buyer.coins > balance
+			and not buyer.goods.has(good) and not buyer.purchases.has(good), city.id + " purchased delivery")
+		executor.execute(s, [{"op":"goods", "id":good, "value":1, "reason":"local gift"}])
+		var blocked: Dictionary = events.choice_states(order, s)[0]
+		check(not blocked.enabled, city.id + " no grant resale")
+		check(blocked.reasons != missing.reasons, city.id + " gift restriction explained")
+		s.purchases[good].granted = {"other": 1}
+		check(events.choice_states(order, s)[0].enabled, city.id + " gift from elsewhere")
 		check(events.choose(order, 0, s, rng).resolved and not s.goods.has(good) and s.coins > 0, city.id + " delivery")
 		var paid := s.coins
 		check(not events.choose(order, 1, s, rng).resolved and paid == s.coins, city.id + " one receipt")

@@ -184,6 +184,8 @@ func _reason(key: String, val: Variant, state: WorldState) -> String:
 		"language":
 			return "explain.need_language:%s" % val
 		"has_good":
+			if int(state.goods.get(String(val), 0)) > 0:
+				return "explain.local_gift:%s" % val
 			return "explain.need_cargo:%s" % val
 		"has_item":
 			return "explain.need_item:%s" % ",".join(PackedStringArray(val))

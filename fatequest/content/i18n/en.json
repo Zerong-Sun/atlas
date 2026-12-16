@@ -243,6 +243,7 @@
   "end.coast.maghreb.name": "The letter carrier",
   "end.coast.ocean.epilogue": "You rent a room in {lastCity}. At the first rain, travellers crowd under the eaves. One sketches a road, another adds a ferry. When the rain stops you leave the map on the wall.",
   "end.coast.ocean.name": "A roof for the rains",
+  "explain.local_gift": "This lot of %s includes a local gift. Deliver it in another town.",
   "explain.need_cargo": "Bring one lot of %s",
   "port.algiers.act0": "Remove the feet and refit them uphill for wages",
   "port.algiers.act0.result": "The feet go back on. The owner pays, saying the scratch will remind him which alley to avoid.",
