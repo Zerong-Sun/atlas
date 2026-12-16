@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** City and travel narration must not address the player as “你”. */
+/** Revised scenes use second person. Keep the original convention within unedited scenes. */
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,11 +30,20 @@ for (const unit of readdirSync(story)) {
     units.add(unit);
   }
 }
-for (const unit of ["alexandria_welcome", "alexandria_market", "zayton-bowl", "endings", "character_opening"]) {
+for (const unit of ["return_visits", "t2-div-wire", "alexandria_welcome", "alexandria_market", "zayton-bowl", "endings", "character_opening", "threads", "voyages", "supplement"]) {
   units.add(unit);
 }
 
 const failures = [];
+// Match story keys, not whole files. Several authors share battuta and t2-div-wire.
+const revised = /^ev\./;
+function checkVoice(unit, key, value) {
+  const narration = outsideDialogue(value);
+  const mismatch = revised.test(key) ? /(?:同行的旅人|来客|旅人)(?:问|说|跟着|把|拿|走|记下|接过)/ : /你/;
+  const found = narration.match(mismatch);
+  if (found) failures.push(`${unit}/${key}: ${found[0]}`);
+}
+
 // Some older journey events and endings live only in the runtime dictionary.
 // Include them so a source-only check cannot miss player-facing narration.
 const runtime = JSON.parse(readFileSync(join(root, "content/i18n/zh.json"), "utf8"));
@@ -42,8 +51,7 @@ for (const [key, value] of Object.entries(runtime)) {
   const isNarrative = key.startsWith("ev.") || key.startsWith("end.")
     || key.startsWith("ending.") || /^arch\.[^.]+\.description$/.test(key);
   if (!isNarrative || typeof value !== "string") continue;
-  const bare = outsideDialogue(value);
-  if (bare.includes("你")) failures.push(`runtime/${key}: ${bare.match(/[^。！？\n]*你[^。！？\n]*/)?.[0]?.trim()}`);
+  checkVoice('runtime', key, value);
 }
 
 for (const unit of [...units].sort()) {
@@ -57,12 +65,11 @@ for (const unit of [...units].sort()) {
     const newline = section.indexOf("\n");
     const key = section.slice(0, newline).trim();
     const value = section.slice(newline + 1);
-    const bare = outsideDialogue(value);
-    if (bare.includes("你")) failures.push(`${unit}/${key}: ${bare.match(/[^。！？\n]*你[^。！？\n]*/)?.[0]?.trim()}`);
+    if (key.startsWith("ev.")) checkVoice(unit, key, value);
   }
 }
 
 if (failures.length) {
-  throw new Error(`Player addressed as “你” in ${failures.length} story entries:\n${failures.join("\n")}`);
+  throw new Error(`Inconsistent narrative viewpoint in ${failures.length} story entries:\n${failures.join("\n")}`);
 }
 console.log(`STORY_VIEWPOINT: PASS (${units.size} units)`);

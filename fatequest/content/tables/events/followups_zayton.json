@@ -70,12 +70,13 @@
         }
       ],
       "lore": {
-        "placeId": "zayton",
+        "placeId": "great-haven-of-zayton",
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c082"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -161,12 +162,13 @@
         }
       ],
       "lore": {
-        "placeId": "zayton",
         "origin": "hybrid",
+        "placeId": "zaitun",
         "ref": {
-          "book": "marco-polo",
-          "chapterId": "v2-b2-c082"
-        }
+          "book": "ibn-battuta",
+          "chapterId": "battuta-c023"
+        },
+        "reviewed": true
       }
     },
     {

@@ -2,40 +2,41 @@
 unit: unique-site-coigangiu
 lang: zh
 source: en
-source_rev: 4f926153b3c1
+source_rev: a8ac38572cd9
 status: translated
 translator: 人工校译
 notes: >
   场景据原文地理与物产演绎；具体人物与行动为新撰。保留费用、耗时和实际效果。
+
 stamps:
-  ev.ev_unique_coigangiu.title: 80479d778672
-  ev.ev_unique_coigangiu.body: 58ba9271a86f
-  ev.ev_unique_coigangiu.choice_a: 0e3951f1f248
-  ev.ev_unique_coigangiu.choice_a_result: a4db6e237e32
-  ev.ev_unique_coigangiu.choice_b: fe981c81b017
-  ev.ev_unique_coigangiu.choice_b_result: 0d340433e074
+  ev.ev_unique_coigangiu.title: a037f901edae
+  ev.ev_unique_coigangiu.body: f6b8f55c5777
+  ev.ev_unique_coigangiu.choice_a: 95110d74c4c0
+  ev.ev_unique_coigangiu.choice_a_result: 4fd9320c7c1b
+  ev.ev_unique_coigangiu.choice_b: 1e2abedb77ef
+  ev.ev_unique_coigangiu.choice_b_result: 59456bd28daf
 ---
 
 ## ev.ev_unique_coigangiu.title
 
-粮船还缺一双手
+空桨
 
 ## ev.ev_unique_coigangiu.body
 
-淮阴埠头的一艘粮船要过一处难走的河弯，船主还缺一个划桨的人，想请人帮到下一处停船位。女儿正在检查桨带，发现其中一根磨得起毛。“到了水心断掉，划桨就使不上力。”她说。父亲找出完好的备用带，让她亲手换好。“过弯、靠岸、再回来，得忙整整一天。”船主说，工钱也会照付。船棚旁一位本地向导听见，说自己能带人认清往宝应的干路，收一点引路钱。女儿问他雨后第一座桥还能不能走，他说早上刚过，在沙地上画了坚实的那一侧。船主用两手拉了拉新桨带，向岸上喊谁愿意接备用桨。
+粮船空了个位置，岸上十个人招手。
 
 ## ev.ev_unique_coigangiu.choice_a
 
-替粮船划一天桨
+去划桨
 
 ## ev.ev_unique_coigangiu.choice_a_result
 
-一位旅人接过备用桨，跟着粮船过了河弯，忙到它靠稳才回埠头，整整划了一天。船主付了约好的工钱，也告诉别的船员是谁来帮忙。女儿很高兴，她换的桨带撑住了全程。
+两手起泡，船赶上了潮。
 
 ## ev.ev_unique_coigangiu.choice_b
 
-付钱请向导指认往宝应的路
+请人带路
 
 ## ev.ev_unique_coigangiu.choice_b_result
 
-向导收了引路费，领旅人走到第一座桥，指清往宝应的干燥路面，又在木板上标出后面的转弯。粮船离岸时，船主的女儿还从船上喊了声再见。
+向导指向宝应。

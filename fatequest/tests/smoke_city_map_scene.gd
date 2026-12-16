@@ -64,9 +64,9 @@ func run() -> void:
 		n._open_city()
 		await frames()
 		for p in city._figures.get_children():
-			if p.get_meta("event_id") == "ev-zayton-harbour":
+			if p.get_meta("event_id", "") == "ev-zayton-harbour":
 				check(p.disabled and p.get_meta("done"), "completed once-only place is visible and disabled")
-			if p.get_meta("event_id") == "ev-zayton-mentor":
+			if p.get_meta("event_id", "") == "ev-zayton-mentor":
 				check(not p.disabled and not p.get_meta("once"), "repeatable place remains accessible")
 		n.state.once_fired.erase("ev-zayton-harbour")
 		n._refresh_hud()

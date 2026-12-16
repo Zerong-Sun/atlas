@@ -12,6 +12,14 @@ const DEFAULT_AGE_MIN := 18
 const DEFAULT_AGE_MAX := 60
 const FATE_KEYS := ["travel", "rapport", "wealth"]
 
+# Deal these separately from heritage and occupation. Coin adjustments are
+# in fen. The poorest authored start still keeps 12 silver after buying bags.
+const OPENING_PASTS := [
+	{"id": "carrier", "coins": -800, "cargo": 2, "travel": 0},
+	{"id": "broker", "coins": 1600, "cargo": -1, "travel": 0},
+	{"id": "courier", "coins": -500, "cargo": 0, "travel": 4},
+]
+
 
 static func generate_slate(archetypes: Array, eras: Array, names: Array, rng: Rng,
 		count: int = 3) -> Array:
@@ -44,7 +52,14 @@ static func generate_slate(archetypes: Array, eras: Array, names: Array, rng: Rn
 	var out: Array = []
 	var used_cultures := {}
 	var used_names := {}
-	for archetype in pool:
+	var used_starts := {}
+	# Keep single-person vignettes on their authored kits. For a three-way
+	# draw, prefer different departure cities before considering repeats.
+	var deal := rng.fork("opening-pasts").shuffle(OPENING_PASTS) if count == 3 else []
+	for position in range(pool.size() * 2):
+		var archetype: Dictionary = pool[position % pool.size()]
+		if position < pool.size() and used_starts.has(archetype.get("start", "")):
+			continue
 		if out.size() >= count:
 			break
 		var available_eras: Array = archetype.get("availableEras", [])
@@ -65,15 +80,17 @@ static func generate_slate(archetypes: Array, eras: Array, names: Array, rng: Rn
 			continue
 		var index := out.size()
 		var person: Dictionary = rng.fork("name:%d" % index).pick(available_names)
+		var past: Dictionary = deal[index] if not deal.is_empty() else {}
 		out.append(generate_candidate(archetype, era,
-			rng.fork("candidate:%d" % index), index, person))
+			rng.fork("candidate:%d" % index), index, person, past))
+		used_starts[archetype.get("start", "")] = true
 		used_cultures[culture] = true
 		used_names[String(person.get("name", ""))] = true
 	return out if out.size() == count else []
 
 
 static func generate_candidate(archetype: Dictionary, era: Dictionary, rng: Rng,
-		index: int, person: Dictionary) -> Dictionary:
+		index: int, person: Dictionary, past: Dictionary = {}) -> Dictionary:
 	var start: Dictionary = era.get("startDate", {})
 	var start_year := int(start.get("year", 1292))
 	var age_range: Array = era.get("ageRange", [DEFAULT_AGE_MIN, DEFAULT_AGE_MAX])
@@ -103,10 +120,24 @@ static func generate_candidate(archetype: Dictionary, era: Dictionary, rng: Rng,
 		fate[key] = clampi(15 + jitter + authored, 0, 31)
 
 	var candidate := archetype.duplicate(true)
+	if not past.is_empty():
+		# Save actual deltas if a future kit would otherwise go below zero
+		# or exceed the fate ceiling. Never mutate shared content records.
+		var changes := past.duplicate(true)
+		var kit: Dictionary = candidate.get("startKit", {})
+		var coins := int(kit.get("coins", 0))
+		changes.coins = maxi(-coins, int(changes.coins))
+		changes.travel = mini(31 - int(fate.travel), int(changes.travel))
+		kit["coins"] = coins + int(changes.coins)
+		candidate["startKit"] = kit
+		fate.travel += int(changes.travel)
+		candidate["opening_past"] = changes
 	var fingerprint := "%s:%s:%s:%d:%d-%02d-%02d:%d-%d-%d" % [
 		String(era.get("id", "era")), String(archetype.get("id", "traveller")),
 		String(person.get("id", "")), index, birth_year, birth_month, birth_day,
 		fate.travel, fate.rapport, fate.wealth]
+	if not past.is_empty():
+		fingerprint += ":" + String(past.id)
 	candidate["candidate_id"] = "%s:%s:%08x" % [String(era.get("id", "era")),
 		String(archetype.get("id", "traveller")), Rng.hash_seed(fingerprint)]
 	candidate["era_id"] = String(era.get("id", ""))

@@ -69,12 +69,7 @@
         }
       ],
       "lore": {
-        "placeId": "baldacum",
-        "origin": "source",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c006"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -140,12 +135,13 @@
         }
       ],
       "lore": {
-        "placeId": "baldacum",
-        "origin": "source",
+        "placeId": "baudas",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c006"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -214,12 +210,13 @@
         }
       ],
       "lore": {
-        "placeId": "baldacum",
-        "origin": "source",
+        "placeId": "baudas",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c006"
-        }
+        },
+        "reviewed": true
       }
     },
     {

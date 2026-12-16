@@ -2,7 +2,7 @@
 unit: java-major
 lang: zh
 source: en
-source_rev: 6349dc21899e
+source_rev: b9d303f9c324
 status: translated
 translator: 人工校译
 notes: >
@@ -13,18 +13,18 @@ notes: >
 
 stamps:
   city.java-major.name: 0b8296a70ad0
-  ev.java-major.entry.body: e4fd4714c726
-  ev.java-major.entry.choice.look: 26acf1218ce4
-  ev.java-major.entry.choice.pass: 4e136f92267c
-  ev.java-major.entry.title: 9a9fe1b94270
-  ev.ev_java_major_entry.choice_1_result: 91d48943662a
-  ev.ev_java_major_entry.choice_2_result: 6c2bf15b1065
-  ev.java-major.reed-case.title: a5c2bdaf74b2
-  ev.java-major.reed-case.body: 2f311f58ef40
-  ev.java-major.reed-case.choice.repair: 2ede313af45d
-  ev.java-major.reed-case.result.repair: 4be048764296
-  ev.java-major.reed-case.choice.stay: f1094cb3df94
-  ev.java-major.reed-case.result.stay: b28b53eed3b5
+  ev.java-major.entry.choice.look: 115622dcc358
+  ev.java-major.entry.choice.pass: c4cf889f89da
+  ev.java-major.entry.body: 38eac36776cd
+  ev.java-major.entry.title: 9a3d6b706c8e
+  ev.ev_java_major_entry.choice_1_result: 12fbf0d229a3
+  ev.ev_java_major_entry.choice_2_result: b3f7e846d172
+  ev.java-major.reed-case.title: bbf19603b620
+  ev.java-major.reed-case.body: c26538818732
+  ev.java-major.reed-case.choice.repair: 0dbba19595c6
+  ev.java-major.reed-case.result.repair: a4bb6e58be34
+  ev.java-major.reed-case.choice.stay: e41e27b3928b
+  ev.java-major.reed-case.result.stay: 29ce426c8c38
 ---
 
 ## city.java-major.name
@@ -33,48 +33,48 @@ stamps:
 
 ## ev.java-major.entry.choice.look
 
-留一天打听下一程海路
+打听往占城的船
 
 ## ev.java-major.entry.choice.pass
 
-穿过港镇继续赶路
+随米贩进港
 
 ## ev.java-major.entry.body
 
-码头上，水手把货单摊在屋檐下，纸角还因昨天的暴雨卷着。他的弟弟从船上搬下一袋袋货，照着记号报数，到了一个标签被雨洗掉的木箱却停住了。“这是木商的，还是香料铺的？”他问。水手掀开箱盖，让他看里面裹好的干树皮。香料铺来的姑娘认出包布上的结：“我父亲打的是双套结。”她翻出自家清单，指给弟弟看对应的一行。刚到港的旅人问再下暴雨怎样保住这些货，水手说仓房里垫了木板，姑娘接话说昨晚已经把前一批搬上去了。她有位舅舅搭船去占城，熟悉这一带的海路。弟弟重新写了标签，系上前又念了一遍箱里装的东西。水手看他终于没有弄错，才告诉旅人穿过镇子的街道在哪边，也说若来客肯留一天，他舅舅回来可以画出下一程的路。
+爪哇港里，外商问几时开船，米贩问几时开锅。逆风一久，全港都得添饭。
 
 ## ev.java-major.entry.title
 
-雨后的货单
+大爪哇初见
 
 ## ev.ev_java_major_entry.choice_1_result
 
-弟弟系牢新标签，香料铺的姐姐扶住木箱让他打结。水手指给来客看码头外的街道。旅人记着仓房和出口的位置，穿过这座港镇。
+还没见着船，你已经闻见了锅巴香。
 
 ## ev.ev_java_major_entry.choice_2_result
 
-同行的旅人又留了一天，陪他们把淋过雨的货分清。姑娘的舅舅从开往占城的船上回来，在木板上给旅人画出那座港口和海路。弟弟把地名抄进新货单，这次一直把纸放在屋檐里。
+船主拿米粒摆出沿途停靠的港口。一只鸡吃掉了头两站。
 
 ## ev.java-major.reed-case.title
 
-补帆匠的芦苇针盒
+漏针筒
 
 ## ev.java-major.reed-case.body
 
-补帆匠合不上装针的芦苇盒，盒盖沿着编织边裂开，学徒已经从地上捡过两回针。“我先用布裹着吧。”他说。她摇头：“那你又会把整包针放到火盆旁。”学徒承认昨天船长送来破帆时，他确实把针放错过地方。路过的旅人问还有没有备用盒。补帆匠拿出另一个，盒身完好，却少了背带。学徒在旧帆布下面翻出那条带子，正好船长又来问，下一次涨潮前能不能把帆补好。“现在还说不准，针盒修好才能开工。”补帆匠回他。她拿出一条布边，让学徒沿裂口缝牢，再自己想好把背带安在哪里。学徒把盒子摆来摆去，终于找到一处不会碰到盖扣的位置。他请旅人替他按住盒边；补帆匠则说，如果来客明天还来，可以看他们怎样处理帆上更大的裂口。
+补帆匠每走一步就掉一根针。
 
 ## ev.java-major.reed-case.choice.repair
 
-现在帮学徒补好针盒
+换一节芦管
 
 ## ev.java-major.reed-case.result.repair
 
-帮忙的旅人按住裂开的芦苇边，学徒把布边缝好，又安上背带。补帆匠合上盒子摇了摇，一根针也没有掉。船长见针盒修好了，说等帆补完他自己来搬上船。她当面记住了帮忙者的名字。
+新筒封得严严实实。
 
 ## ev.java-major.reed-case.choice.stay
 
-留一天看他们修那面船帆
+看他何时落针
 
 ## ev.java-major.reed-case.result.stay
 
-同行的旅人又留了一天，看补帆匠教徒弟怎样放补片，免得把整块帆布拉歪。船长回来验活，他们还把帆展开迎风试了试。到收工时，旅人也弄明白为什么每缝一段就要把布铺平。
+等风松下来，一针能穿两层帆。

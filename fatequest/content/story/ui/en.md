@@ -192,11 +192,11 @@ The Book of Far Roads
 
 ## ui.cargo.purse_line
 
-cargo %d/%d · purse %d silver
+cargo %d/%d · purse %s silver
 
 ## ui.cargo.sell_here
 
-sells here for %d silver
+net %s silver each
 
 ## ui.chain.paused
 
@@ -228,7 +228,7 @@ You know of this city, but no reliable road to it has been learned.
 
 ## ui.city.status
 
-%d silver · cargo %d/%d · day %d · %s
+%s silver · cargo %d/%d · day %d · %s
 
 ## ui.city.tap_hint
 
@@ -528,7 +528,7 @@ If the book is closed here:
 
 ## ui.ending.ledger
 
-%d coins, %d companions, %d codex entries
+%s silver, %d companions, %d codex entries
 
 ## ui.ending.missed
 
@@ -548,7 +548,7 @@ Laying Down the Pen
 
 ## ui.hud.coins
 
-%d silver
+%s silver
 
 ## ui.hud.date
 
@@ -604,7 +604,7 @@ Dark cups: denied
 
 ## ui.market.buy_sub
 
-%d silver · %s · %d slots
+%s silver · %s · %d slots
 
 ## ui.market.cargo
 
@@ -616,11 +616,11 @@ cargo %d/%d
 
 ## ui.market.purse
 
-Purse: %d silver
+Purse %s silver
 
 ## ui.market.sell_sub
 
-Sells here for %d silver · %s
+Net %s silver · %s
 
 ## ui.market.local_grant
 
@@ -632,11 +632,11 @@ of these, %d got here
 
 ## ui.market.sell_local_quote
 
-Here it would fetch %d silver — but it is not sold here
+Quote %s silver · Local gifts cannot be sold here
 
 ## ui.market.exchange_cut
 
-the changer takes %d silver
+Exchange fee of %s silver deducted
 
 ## ui.market.abandon
 
@@ -1113,3 +1113,27 @@ Next step: %s
 ## ui.choice.cost_hint
 
 Cost: %s
+
+## ui.market.margin
+
+Avg cost %s · Gain/loss %s per unit before fares
+
+## ui.market.short
+
+Short by %s silver
+
+## ui.market.left
+
+ · Leaves %s
+
+## ui.market.order
+
+Local premium
+
+## ui.market.reserve
+
+You would be short of fare to all available markets
+
+## ui.market.buyer
+
+%s today · Net %s · Fare %s · One-way gain/loss %s

@@ -2,51 +2,52 @@
 unit: kerman
 lang: zh
 source: en
-source_rev: 8ab59ff807d3
+source_rev: 712742cb1d42
 status: draft
 translator: 人工校译
 notes: >
   使用自然现代中文；人物因具体事情开口，选项与实际效果对应。
+
 stamps:
   city.kerman.name: b0e9e69876e6
-  ev.kerman.entry.title: 5c6fd9663cfa
-  ev.kerman.entry.body: 1a603d25fb76
-  ev.kerman.entry.choice.pass: 76cb413422f7
-  ev.kerman.entry.choice.market: 6ff684f7379c
-  ev.kerman.entry.choice.shrine: 27bc5a640250
-  ev.ev_kerman_entry.choice_1_result: 66d561b90e74
-  ev.ev_kerman_entry.choice_2_result: 58bf70d8b2fa
-  ev.ev_kerman_entry.choice_3_result: 53f4f6f779cb
-  ev.kerman.a.title: 091567bf33a3
-  ev.kerman.a.body: a2eb0bdb8206
-  ev.kerman.a.choice.watch-forge: cc581f9062bd
-  ev.kerman.a.choice.buy-turquoise: 704033ab3159
-  ev.kerman.a.choice.ask-roads: 8c348c1feccd
-  ev.ev_kerman_a.choice_1_result: 38164acf4833
-  ev.ev_kerman_a.choice_2_result: 4a71539b2f77
-  ev.ev_kerman_a.choice_3_result: 2f623019a61e
-  ev.kerman.b.title: 9662ee286a79
-  ev.kerman.b.body: 069a6f355a75
-  ev.kerman.b.choice.browse: a0dec6b005e3
-  ev.kerman.b.choice.buy-silk: 93e89f1295cd
-  ev.kerman.b.choice.visit-mews: 5c0e4bb74f52
-  ev.ev_kerman_b.choice_1_result: 66865ac664bf
-  ev.ev_kerman_b.choice_2_result: c19b3de05420
-  ev.ev_kerman_b.choice_3_result: 32aa22c0c457
-  ev.ev_kerman_a_followup.title: c14a7e5cd038
-  ev.ev_kerman_a_followup.body: 72c9a8d0321e
-  ev.ev_kerman_a_followup.choice_1: 133267b700c4
-  ev.ev_kerman_a_followup.choice_1_result: 56d634f03b3c
-  ev.ev_kerman_a_followup.choice_2: 411d4d8955d3
-  ev.ev_kerman_a_followup.choice_2_result: 25f0e3c75737
-  ev.ev_kerman_a_followup.choice_3: 62ad66633831
-  ev.ev_kerman_a_followup.choice_3_result: 849fd216abbe
-  ev.kerman.patternbook.title: f9308fb43d76
-  ev.kerman.patternbook.body: 96f3bc8e0ba3
-  ev.kerman.patternbook.choice.copy: 8d699ff53a6b
-  ev.kerman.patternbook.choice.thread: 2a5a0f3f0402
-  ev.kerman.patternbook.result.copy: e20641d07ce2
-  ev.kerman.patternbook.result.thread: 2972283e8da4
+  ev.kerman.entry.title: bf5f04111abc
+  ev.kerman.entry.body: b9ba76be7ba3
+  ev.kerman.entry.choice.pass: 50c741b464a0
+  ev.kerman.entry.choice.market: 4daf0e33b88a
+  ev.kerman.entry.choice.shrine: 1c7f33aece97
+  ev.ev_kerman_entry.choice_1_result: 8a8a20a26493
+  ev.ev_kerman_entry.choice_2_result: 1da703d5ea33
+  ev.ev_kerman_entry.choice_3_result: 57ce0eb5f69b
+  ev.kerman.a.title: 77d1962a3509
+  ev.kerman.a.body: 5f3b88bcc82a
+  ev.kerman.a.choice.watch-forge: a71e75732446
+  ev.kerman.a.choice.buy-turquoise: 972f3428591f
+  ev.kerman.a.choice.ask-roads: 0bf750acc439
+  ev.ev_kerman_a.choice_1_result: a603d31b1add
+  ev.ev_kerman_a.choice_2_result: 33d6c56d3b39
+  ev.ev_kerman_a.choice_3_result: 1323ca51acc3
+  ev.kerman.b.title: be412cc8dcc9
+  ev.kerman.b.body: 7bfdcf4350d8
+  ev.kerman.b.choice.browse: c4df01e1ce96
+  ev.kerman.b.choice.buy-silk: 2a4a1e00f2da
+  ev.kerman.b.choice.visit-mews: ae7317c4c8a7
+  ev.ev_kerman_b.choice_1_result: 86e81afcadef
+  ev.ev_kerman_b.choice_2_result: 12778d14b5e4
+  ev.ev_kerman_b.choice_3_result: 28f6bad2baf2
+  ev.ev_kerman_a_followup.title: 3428d8f2cda1
+  ev.ev_kerman_a_followup.body: 15d5a82e847e
+  ev.ev_kerman_a_followup.choice_1: 64b606e8e319
+  ev.ev_kerman_a_followup.choice_1_result: 4f150f4a5a93
+  ev.ev_kerman_a_followup.choice_2: 6a8c23ffc265
+  ev.ev_kerman_a_followup.choice_2_result: cfed41a76129
+  ev.ev_kerman_a_followup.choice_3: ae910877815a
+  ev.ev_kerman_a_followup.choice_3_result: 7d2a499b0d92
+  ev.kerman.patternbook.title: ea324d8447e3
+  ev.kerman.patternbook.body: 630e88299486
+  ev.kerman.patternbook.choice.copy: 31106782ebb7
+  ev.kerman.patternbook.choice.thread: e9a79ca07fe0
+  ev.kerman.patternbook.result.copy: 4f9d516cf011
+  ev.kerman.patternbook.result.thread: c8376beea975
 ---
 
 ## city.kerman.name
@@ -55,172 +56,152 @@ stamps:
 
 ## ev.kerman.entry.title
 
-克尔曼的作坊街
+克尔曼初见
 
 ## ev.kerman.entry.body
 
-克尔曼的一间作坊里，年轻绣工索拉雅举着丝绣，母亲逐针查看。弟弟从铁匠街回来，给驮鞍带了一枚新扣环，尺寸却又买错了。
-
-“先放门边吧，”母亲说，“午饭后请铁匠换一枚。”索拉雅指出市集、清真寺和去山里的路。绿松石商人、金属匠和绣工都在这几条街上做生意，家家似乎都认识隔壁的人。
-
-弟弟问要不要自己去换扣环。母亲说：“当然。你跟拉希德讲清量过的尺寸，别再凭眼睛猜。”他看看鞍带，承认刚才根本没量。来客问索拉雅，绣工和铁匠是不是常接同一支商队的活。“母亲给他们缝驮包的布罩，”她说，“他们也替我们修绣架。这儿坐上一会儿，半条街的人都会进门。”弟弟找出绳尺，终于认真量了起来。
+克尔曼的绣娘爱看外乡人的衣领。遇见新针法，半条街都会请你进屋喝水。
 
 ## ev.kerman.entry.choice.pass
 
-穿城继续走
+翻出衣领给绣娘看
 
 ## ev.kerman.entry.choice.market
 
-花一天逛市集
+看绣娘拆解针法
 
 ## ev.kerman.entry.choice.shrine
 
-去清真寺院里坐坐
+让绣娘描下花样
 
 ## ev.ev_kerman_entry.choice_1_result
 
-索拉雅指出穿过作坊的巷子。来客把克尔曼记进地图，继续赶路。
+她瞧了半天，开口就问谁给你补的这个洞。
 
 ## ev.ev_kerman_entry.choice_2_result
 
-来客花一天走过市集摊位，把金属器具和丝绣花样记进行记。索拉雅也在地图上标出这座城。
+到了傍晚，你那块不起眼的补丁上了三条帕子。
 
 ## ev.ev_kerman_entry.choice_3_result
 
-来客到清真寺院里坐了坐。院里的商人送来一件小纪念物，先前说过话的人也亲切地打招呼。克尔曼随即记进地图。
+你站得笔挺。绣娘笑道：“上回那人怕痒，花都描歪了。”
 
 ## ev.kerman.a.title
 
-铁匠与卖石头的人
+蓝石与铁火
 
 ## ev.kerman.a.body
 
-索拉雅弟弟买错的扣环出自铁匠拉希德的铺子。拉希德拿出两种尺寸，让孩子放在一起比。隔壁商人摆着一批山里来的绿松石，拿其中一块举到光下反复看。
-
-拉希德愿意示范怎样试马具扣环。商人也肯卖出整批石头。巷口的商队领队熟悉通往耶兹德和忽鲁谟斯的路。
-
-拉希德把皮带递给索拉雅的弟弟，叫他找磨损的孔。孩子找出两个。“所以买回去的扣环才短了。”拉希德说。卖石头的商人问来客是想买货，还是只想看。来客问他怎样把石头分成一批。他展开包布，指出挑拣时做的记号：“买主可以一块块验，最好就在这里看完，免得包好后又拆。”孩子拿着皮带去比新扣环，来客也有时间问路或看拉希德打铁。
+铁匠拉希德敲着一块发亮的钢。
 
 ## ev.kerman.a.choice.watch-forge
 
-花一天看拉希德打铁
+看他收锤
 
 ## ev.kerman.a.choice.buy-turquoise
 
-花 100 银买下一批绿松石
+买绿松石原石
 
 ## ev.kerman.a.choice.ask-roads
 
-问商队去耶兹德和忽鲁谟斯的路
+问商队去向
 
 ## ev.ev_kerman_a.choice_1_result
 
-来客在炉边待了一天，看拉希德把扣环安到皮带上，又把做法记进行记。离开前，他邀来客改天再来，聊聊路上怎样用这些金属件。
+好钢成了马扣。他招你近看。
 
 ## ev.ev_kerman_a.choice_2_result
 
-买主付了 100 银，买下那批绿松石，并记下商人说的产地。拉希德见买主还在看铺子，便约做好下一件配件时再来。
+石贩指出矿山，叫你拿去给拉希德配座。
 
 ## ev.ev_kerman_a.choice_3_result
 
-商队领队说起北面的耶兹德和海湾方向的忽鲁谟斯。两地记进地图。商队众人又问来客走过哪些路；聊了许久，往后再遇见也认得。
+一队北上，一队往海湾，各留了路标。
 
 ## ev.kerman.b.title
 
-索拉雅的绣品与鹰房
+谁的鹰
 
 ## ev.kerman.b.body
 
-索拉雅和母亲把一块绣布铺在桌上，枝叶间绣着鸟，买主来之前还得收好布边。一个驯鹰人进门取她们缝的鹰帽，说若来客有兴趣，可以去山边的鹰房看看；他正有一只训练好的猎鹰要卖。
-
-索拉雅又拿出一整包供商人转卖的绣丝。来客也可留下，看她怎么收布边。
-
-索拉雅的母亲问驯鹰人，鹰帽是不是正好遮住鸟眼。“帽子合适，绳子长了些。”他说。索拉雅折回绳头，迅速补了两针。来客问整包绣丝是不是同一个花样。“不是，”她掀开一角，露出几种颜色，“商人带去不同地方，都能找着喜欢的买主。若是我，还会留一段送熟人。”驯鹰人接过改好的鹰帽，边检查边听她说话，随后又邀来客去鹰房看那只待售的鸟。
+绣架上的鹰和架上的真鹰对眼了。
 
 ## ev.kerman.b.choice.browse
 
-花一天看索拉雅收好布边
+逛绣巷
 
 ## ev.kerman.b.choice.buy-silk
 
-花 100 银买下一整包绣丝
+买绣绢送人
 
 ## ev.kerman.b.choice.visit-mews
 
-花 135 银买一只训练好的猎鹰
+买真鹰
 
 ## ev.ev_kerman_b.choice_1_result
 
-来客在作坊待了一天，看索拉雅把线头收牢。临走前，做好的花样也画进行记。
+一条巷里数出七种丝绣翅膀。
 
 ## ev.ev_kerman_b.choice_2_result
 
-买主付了 100 银，买下那包商货绣丝。索拉雅扎牢后，建议留一段送人。路上，买主把那段绣丝送给一位袖口磨破的同行者。她道了谢，又帮忙把剩下的整包货扎得更结实，才和大家一道出发。
+鹰安静地折进盒里。
 
 ## ev.ev_kerman_b.choice_3_result
 
-买主在鹰房付了 135 银，买下一只训练好的猎鹰。驯鹰人教买主怎样握住脚绊，还说起山那边的卡马迪。那个地方也记进地图。
+鹰师指点你从东边山口放飞。
 
 ## ev.ev_kerman_a_followup.title
 
-拉希德的马具配件
+一扣两用
 
 ## ev.ev_kerman_a_followup.body
 
-来客再来时，拉希德把做好的鞍具配件和一块磨旧的皮子摆在桌上。外甥女下个月跟商队出门，他想让她的驮鞍一路都结实。旁边架子上还有一整包未打制的大马士革钢材，准备卖给商队。
-
-“她倒想让我给她打一把剑。”他说，“可这件更用得上。”那包货可按铺里的价格买下，问他去忽鲁谟斯的路，或留下帮他试皮带，今后把他的手艺介绍给别人。
-
-外甥女牵来驮鞍，问新皮带上坡时会不会松。拉希德让她自己拉。她一只脚抵住长凳，猛拉了一下，扣环纹丝不动。“我就想试这个。”她说。来客问架上的那包是什么。“给商人备的大马士革钢材，”拉希德答，“整批可以卖。给她的这几件配件已经有主了。”他说完又去看外甥女的鞍，等来客决定是买货、问路，还是留下搭把手。
+拉希德翻转马扣，背面能嵌宝石。
 
 ## ev.ev_kerman_a_followup.choice_1
 
-花 146 银买一批大马士革钢材
+买下马扣
 
 ## ev.ev_kerman_a_followup.choice_1_result
 
-买主付了 146 银，买下那批大马士革钢材。拉希德交货前又检查一遍包扎，还展示给外甥女打扣环时用的那种钢。材料和炉边的见闻也记进行记。
+他教你把石座合紧。
 
 ## ev.ev_kerman_a_followup.choice_2
 
-问拉希德去忽鲁谟斯怎么走
+问石头销路
 
 ## ev.ev_kerman_a_followup.choice_2_result
 
-拉希德讲了去忽鲁谟斯路上的山口和补水处。那座城也记进地图，又把他说的走法写进行记。
+他画出通往忽鲁谟斯的宝石路。
 
 ## ev.ev_kerman_a_followup.choice_3
 
-留一天试皮带，往后介绍他的手艺
+答应沿途夸他
 
 ## ev.ev_kerman_a_followup.choice_3_result
 
-来客和拉希德花一天逐条检查皮带。外甥女来取鞍时，谢过来客帮忙。拉希德把来客介绍给巷里的其他匠人；往后再遇见，他们也会亲切地招呼。
+你等他打好印，省得记错名字。
 
 ## ev.kerman.patternbook.title
 
-索拉雅弟弟想学的花样
+反过来的鸟
 
 ## ev.kerman.patternbook.body
 
-索拉雅的弟弟找出一块旧布，角上绣着一只小鸟。他想照着绣一只，送给母亲过生日，可旧布太薄，不能老摊在桌上。索拉雅答应忙完手上的活就教他起针。
-
-弟弟请来客坐一会儿，想请人帮他把形状画下来。他还缺几色新丝线，听说卖线的店主认识去耶兹德的商队。
-
-“我画的翅膀怎么像叶子？”弟弟举起纸问。索拉雅转了转旧布：“看见尾巴了吗？给它留点地方，不然你的小鸟要坐在自己的羽毛上。”他擦掉一笔，旧布却在桌上滑开，便请来客帮忙扶稳。母亲在隔壁问一位客人订的蓝布剪好了没有，索拉雅赶紧拿白纸盖住画。弟弟捏着炭条，等着把翅膀描完；桌边还放着要去买丝线的颜色单。
+索拉雅的弟弟把花样描反了。
 
 ## ev.kerman.patternbook.choice.copy
 
-帮他描下小鸟花样
+添一只相对的鸟
 
 ## ev.kerman.patternbook.choice.thread
 
-陪他买线，问去耶兹德的路
+问线贩去处
 
 ## ev.kerman.patternbook.result.copy
 
-来客帮他描下小鸟的轮廓。索拉雅又标出每种颜色从哪儿起针。弟弟把纸样收好，留着母亲生日时用。一家人都认真谢过来客。
+错样成了双鸟图。
 
 ## ev.kerman.patternbook.result.thread
 
-丝线店的主人说起一支去耶兹德的商队，还指出它从城里哪儿出发。索拉雅的弟弟挑颜色时，路线和耶兹德也标进地图。
+他抖开线头，比出耶兹德的路。

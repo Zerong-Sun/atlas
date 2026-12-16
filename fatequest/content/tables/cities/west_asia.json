@@ -19,7 +19,25 @@
       "entryEvent": "ev-accon-entry",
       "sites": [
         "ev-accon-battuta-a",
-        "ev-accon-netmaker"
+        "ev-voyage-west1-5ac",
+        "ev-voyage-west1-5ad",
+        "ev-voyage-west1-5bc",
+        "ev-voyage-west1-5bd",
+        "ev-voyage-west2-1",
+        "ev-thread-accon-return",
+        "ev-thread-accon",
+        "ev-thread-accon-view",
+        "ev-thread-p0-008",
+        "ev-thread-p0-009",
+        "ev-thread-p0-010",
+        "ev-thread-p0-011",
+        "ev-thread-p2-014",
+        "ev-thread-p3-008",
+        "ev-thread-p3-009",
+        "ev-thread-p3-010",
+        "ev-thread-p3-013",
+        "ev-accon-netmaker",
+        "ev-leaf-05-2001"
       ],
       "exits": [
         "rt-accon-damascus",
@@ -75,9 +93,25 @@
       "entryEvent": "ev-alexandria-entry",
       "sites": [
         "ev-alexandria-welcome-gate",
+        "ev-voyage-west1-1",
+        "ev-thread-alexandria-return",
+        "ev-thread-alexandria",
+        "ev-thread-alexandria-view",
+        "ev-thread-p1-000",
+        "ev-thread-p1-001",
+        "ev-thread-p2-013",
+        "ev-thread-p2-017",
+        "ev-thread-p3-000",
+        "ev-thread-p3-001",
+        "ev-thread-p3-011",
+        "ev-thread-p3-012",
+        "ev-thread-p3-014",
         "ev-alexandria-water-seller",
         "ev-alexandria-battuta-a",
-        "ev-alexandria-battuta-b"
+        "ev-alexandria-battuta-b",
+        "ev-alexandria-greeting-home",
+        "ev-leaf-03-403",
+        "ev-leaf-05-484"
       ],
       "exits": [
         "rt-alexandria-babylonia-cairus",
@@ -133,6 +167,14 @@
       "entryEvent": "ev-antiochia-entry",
       "sites": [
         "ev-gap-antiochia-scene",
+        "ev-voyage-west2-5ac",
+        "ev-voyage-west2-5ad",
+        "ev-voyage-west2-5bc",
+        "ev-voyage-west2-5bd",
+        "ev-thread-antiochia-return",
+        "ev-thread-antiochia",
+        "ev-thread-antiochia-view",
+        "ev-thread-p2-016",
         "ev-antiochia-two-names"
       ],
       "exits": [
@@ -187,7 +229,18 @@
       "entryEvent": "ev-babylonia-cairus-entry",
       "sites": [
         "ev-gap-babylonia-cairus-scene",
-        "ev-cairo-caravan"
+        "ev-voyage-west1-2a",
+        "ev-voyage-west1-2b",
+        "ev-thread-babylonia-cairus-return",
+        "ev-thread-babylonia-cairus",
+        "ev-thread-babylonia-cairus-view",
+        "ev-thread-p3-002",
+        "ev-cairo-caravan",
+        "ev-leaf-03-467",
+        "ev-leaf-05-508",
+        "ev-leaf-05-528",
+        "ev-leaf-05-574",
+        "ev-leaf-05-631"
       ],
       "exits": [
         "rt-alexandria-babylonia-cairus",
@@ -253,10 +306,29 @@
       "entryEvent": "ev-baldacum-entry",
       "sites": [
         "ev-baldacum-a",
+        "ev-voyage-west6-3a",
+        "ev-voyage-west6-3b",
+        "ev-thread-baldacum-return",
+        "ev-thread-baldacum",
+        "ev-thread-baldacum-view",
+        "ev-thread-p0-018",
+        "ev-thread-p0-019",
+        "ev-thread-p0-020",
+        "ev-thread-p0-021",
+        "ev-thread-p2-000",
+        "ev-thread-p2-010",
+        "ev-thread-p2-029",
         "ev-baldacum-b",
         "ev-baldacum-c",
         "ev-baldacum-geomancy-court",
-        "ev-baldacum-boatplug"
+        "ev-baldacum-boatplug",
+        "ev-leaf-03-743",
+        "ev-leaf-04-824",
+        "ev-leaf-04-897",
+        "ev-leaf-04-1773",
+        "ev-leaf-04-2101",
+        "ev-leaf-05-1430",
+        "ev-leaf-05-1508"
       ],
       "exits": [
         "rt-baldacum-basora",
@@ -327,6 +399,14 @@
       "entryEvent": "ev-basora-entry",
       "sites": [
         "ev-gap-basora-scene",
+        "ev-voyage-west6-5ac",
+        "ev-voyage-west6-5ad",
+        "ev-voyage-west6-5bc",
+        "ev-voyage-west6-5bd",
+        "ev-thread-basora-return",
+        "ev-thread-basora",
+        "ev-thread-basora-view",
+        "ev-thread-p2-015",
         "ev-basora-dateboat"
       ],
       "exits": [
@@ -363,7 +443,14 @@
       "entryEvent": "ev-berrhoea-entry",
       "sites": [
         "ev-gap-berrhoea-scene",
-        "ev-berrhoea-lentilpot"
+        "ev-voyage-west3-4a",
+        "ev-voyage-west3-4b",
+        "ev-thread-berrhoea-return",
+        "ev-thread-berrhoea",
+        "ev-thread-berrhoea-view",
+        "ev-berrhoea-lentilpot",
+        "ev-leaf-04-3082",
+        "ev-leaf-05-1659"
       ],
       "exits": [
         "rt-antiochia-berrhoea",
@@ -424,6 +511,11 @@
       "entryEvent": "ev-bethleem-entry",
       "sites": [
         "ev-gap-bethleem-scene",
+        "ev-voyage-west1-3a",
+        "ev-voyage-west1-3b",
+        "ev-thread-bethleem-return",
+        "ev-thread-bethleem",
+        "ev-thread-bethleem-view",
         "ev-bethleem-stool"
       ],
       "exits": [
@@ -460,7 +552,20 @@
       "entryEvent": "ev-caffa-entry",
       "sites": [
         "ev-caffa-site-gap",
-        "ev-caffa-leathercut"
+        "ev-voyage-west4-5ac",
+        "ev-voyage-west4-5ad",
+        "ev-voyage-west4-5bc",
+        "ev-voyage-west4-5bd",
+        "ev-thread-caffa-return",
+        "ev-thread-caffa",
+        "ev-thread-caffa-view",
+        "ev-thread-p0-001",
+        "ev-thread-p0-095",
+        "ev-thread-p0-096",
+        "ev-thread-p0-097",
+        "ev-thread-p2-032",
+        "ev-caffa-leathercut",
+        "ev-leaf-04-2693"
       ],
       "exits": [
         "rt-caffa-constantinopolis",
@@ -499,6 +604,11 @@
       "entryEvent": "ev-camadi-entry",
       "sites": [
         "ev-camadi-a",
+        "ev-voyage-inner1-4a",
+        "ev-voyage-inner1-4b",
+        "ev-thread-camadi-return",
+        "ev-thread-camadi",
+        "ev-thread-camadi-view",
         "ev-camadi-b",
         "ev-camadi-oldwell"
       ],
@@ -559,6 +669,10 @@
       "entryEvent": "ev-cobinan-entry",
       "sites": [
         "ev-gap-cobinan-scene",
+        "ev-voyage-inner2-1",
+        "ev-thread-cobinan-return",
+        "ev-thread-cobinan",
+        "ev-thread-cobinan-view",
         "ev-cobinan-mirrorcase"
       ],
       "exits": [
@@ -614,7 +728,19 @@
       "entryEvent": "ev-constantinopolis-entry",
       "sites": [
         "ev-gap-constantinopolis-scene",
-        "ev-constantinopolis-waterjar"
+        "ev-voyage-west4-4a",
+        "ev-voyage-west4-4b",
+        "ev-thread-constantinopolis-return",
+        "ev-thread-constantinopolis",
+        "ev-thread-constantinopolis-view",
+        "ev-thread-p0-000",
+        "ev-thread-p0-088",
+        "ev-thread-p0-089",
+        "ev-thread-p2-024",
+        "ev-constantinopolis-waterjar",
+        "ev-leaf-03-1211",
+        "ev-leaf-04-1822",
+        "ev-leaf-04-2794"
       ],
       "exits": [
         "rt-caffa-constantinopolis",
@@ -680,6 +806,12 @@
       "entryEvent": "ev-ctesiphon-entry",
       "sites": [
         "ev-gap-ctesiphon-scene",
+        "ev-voyage-west6-4a",
+        "ev-voyage-west6-4b",
+        "ev-thread-ctesiphon-return",
+        "ev-thread-ctesiphon",
+        "ev-thread-ctesiphon-view",
+        "ev-thread-p3-006",
         "ev-ctesiphon-shelter"
       ],
       "exits": [
@@ -714,7 +846,17 @@
       "entryEvent": "ev-damascus-entry",
       "sites": [
         "ev-gap-damascus-scene",
-        "ev-damascus-dyework"
+        "ev-voyage-west2-2a",
+        "ev-voyage-west2-2b",
+        "ev-thread-damascus-return",
+        "ev-thread-damascus",
+        "ev-thread-damascus-view",
+        "ev-thread-p1-002",
+        "ev-thread-p3-007",
+        "ev-damascus-dyework",
+        "ev-leaf-05-1766",
+        "ev-leaf-05-1774",
+        "ev-leaf-05-1899"
       ],
       "exits": [
         "rt-accon-damascus",
@@ -774,6 +916,11 @@
       "entryEvent": "ev-edessa-entry",
       "sites": [
         "ev-gap-edessa-scene",
+        "ev-voyage-west3-3a",
+        "ev-voyage-west3-3b",
+        "ev-thread-edessa-return",
+        "ev-thread-edessa",
+        "ev-thread-edessa-view",
         "ev-edessa-clayletter"
       ],
       "exits": [
@@ -808,7 +955,13 @@
       "entryEvent": "ev-ephesus-entry",
       "sites": [
         "ev-gap-ephesus-scene",
-        "ev-ephesus-olivejar"
+        "ev-voyage-west4-2a",
+        "ev-voyage-west4-2b",
+        "ev-thread-ephesus-return",
+        "ev-thread-ephesus",
+        "ev-thread-ephesus-view",
+        "ev-ephesus-olivejar",
+        "ev-leaf-03-1101"
       ],
       "exits": [
         "rt-constantinopolis-ephesus",
@@ -841,6 +994,12 @@
       "entryEvent": "ev-hierusalem-entry",
       "sites": [
         "ev-gap-hierusalem-scene",
+        "ev-voyage-west1-4a",
+        "ev-voyage-west1-4b",
+        "ev-thread-hierusalem-return",
+        "ev-thread-hierusalem",
+        "ev-thread-hierusalem-view",
+        "ev-thread-p0-006",
         "ev-jerusalem-sandals"
       ],
       "exits": [
@@ -902,6 +1061,15 @@
       "entryEvent": "ev-ispahan-entry",
       "sites": [
         "ev-gap-ispahan-scene",
+        "ev-voyage-inner1-1",
+        "ev-thread-ispahan-return",
+        "ev-thread-ispahan",
+        "ev-thread-ispahan-view",
+        "ev-thread-p0-075",
+        "ev-thread-p0-076",
+        "ev-thread-p0-077",
+        "ev-thread-p1-003",
+        "ev-thread-p2-009",
         "ev-ispahan-clothnote"
       ],
       "exits": [
@@ -935,6 +1103,13 @@
       "entryEvent": "ev-kerman-entry",
       "sites": [
         "ev-kerman-a",
+        "ev-voyage-inner1-3a",
+        "ev-voyage-inner1-3b",
+        "ev-thread-kerman-return",
+        "ev-thread-kerman",
+        "ev-thread-kerman-view",
+        "ev-thread-p0-086",
+        "ev-thread-p0-087",
         "ev-kerman-b",
         "ev-kerman-patternbook"
       ],
@@ -995,7 +1170,21 @@
       "entryEvent": "ev-kiovia-entry",
       "sites": [
         "ev-kiovia-runes-ford",
-        "ev-kiovia-waxcandle"
+        "ev-voyage-west5-5ac",
+        "ev-voyage-west5-5ad",
+        "ev-voyage-west5-5bc",
+        "ev-voyage-west5-5bd",
+        "ev-thread-kiovia-return",
+        "ev-thread-kiovia",
+        "ev-thread-kiovia-view",
+        "ev-thread-p0-093",
+        "ev-thread-p0-094",
+        "ev-thread-p2-005",
+        "ev-thread-p2-022",
+        "ev-thread-p2-025",
+        "ev-kiovia-waxcandle",
+        "ev-leaf-04-1263",
+        "ev-leaf-04-1706"
       ],
       "exits": [
         "rt-kiovia-caffa",
@@ -1047,7 +1236,15 @@
       "entryEvent": "ev-moscovia-entry",
       "sites": [
         "ev-gap-moscovia-scene",
-        "ev-moscovia-birchletter"
+        "ev-voyage-west5-4a",
+        "ev-voyage-west5-4b",
+        "ev-thread-moscovia-return",
+        "ev-thread-moscovia",
+        "ev-thread-moscovia-view",
+        "ev-thread-p2-028",
+        "ev-thread-p2-031",
+        "ev-moscovia-birchletter",
+        "ev-leaf-04-1935"
       ],
       "exits": [
         "rt-kiovia-moscovia",
@@ -1080,6 +1277,11 @@
       "entryEvent": "ev-nicaea-entry",
       "sites": [
         "ev-gap-nicaea-scene",
+        "ev-voyage-west4-3a",
+        "ev-voyage-west4-3b",
+        "ev-thread-nicaea-return",
+        "ev-thread-nicaea",
+        "ev-thread-nicaea-view",
         "ev-nicaea-figpath"
       ],
       "exits": [
@@ -1113,6 +1315,11 @@
       "entryEvent": "ev-ninive-entry",
       "sites": [
         "ev-gap-ninive-scene",
+        "ev-voyage-west6-2a",
+        "ev-voyage-west6-2b",
+        "ev-thread-ninive-return",
+        "ev-thread-ninive",
+        "ev-thread-ninive-view",
         "ev-ninive-ferrybowl"
       ],
       "exits": [
@@ -1155,7 +1362,19 @@
       "entryEvent": "ev-novogardia-entry",
       "sites": [
         "ev-gap-novogardia-scene",
-        "ev-novogardia-barknote"
+        "ev-voyage-west5-3a",
+        "ev-voyage-west5-3b",
+        "ev-thread-novogardia-return",
+        "ev-thread-novogardia",
+        "ev-thread-novogardia-view",
+        "ev-thread-p2-003",
+        "ev-thread-p2-008",
+        "ev-thread-p2-019",
+        "ev-thread-p2-027",
+        "ev-novogardia-barknote",
+        "ev-leaf-02-26086",
+        "ev-leaf-04-1021",
+        "ev-leaf-04-1754"
       ],
       "exits": [
         "rt-moscovia-novogardia",
@@ -1188,10 +1407,23 @@
       "entryEvent": "ev-ormus-entry",
       "sites": [
         "ev-ormus-a",
+        "ev-voyage-inner1-5ac",
+        "ev-voyage-inner1-5ad",
+        "ev-voyage-inner1-5bc",
+        "ev-voyage-inner1-5bd",
+        "ev-voyage-inner2-2a",
+        "ev-voyage-inner2-2b",
+        "ev-thread-ormus-return",
+        "ev-thread-ormus",
+        "ev-thread-ormus-view",
+        "ev-thread-p0-017",
+        "ev-thread-p0-070",
         "ev-ormus-b",
         "ev-ormus-c",
         "ev-ormus-astrodice-tide",
-        "ev-ormus-netweight"
+        "ev-ormus-netweight",
+        "ev-leaf-03-801",
+        "ev-leaf-03-1029"
       ],
       "exits": [
         "rt-baldacum-ormus",
@@ -1268,6 +1500,13 @@
       "entryEvent": "ev-petra-entry",
       "sites": [
         "ev-gap-petra-scene",
+        "ev-voyage-south5-5ac",
+        "ev-voyage-south5-5ad",
+        "ev-voyage-south5-5bc",
+        "ev-voyage-south5-5bd",
+        "ev-thread-petra-return",
+        "ev-thread-petra",
+        "ev-thread-petra-view",
         "ev-petra-goatbell"
       ],
       "exits": [
@@ -1303,7 +1542,13 @@
       "entryEvent": "ev-smyrna-entry",
       "sites": [
         "ev-gap-smyrna-scene",
-        "ev-smyrna-grapes"
+        "ev-voyage-west4-1",
+        "ev-thread-smyrna-return",
+        "ev-thread-smyrna",
+        "ev-thread-smyrna-view",
+        "ev-smyrna-grapes",
+        "ev-leaf-03-1083",
+        "ev-leaf-03-1091"
       ],
       "exits": [
         "rt-constantinopolis-smyrna",
@@ -1339,7 +1584,24 @@
       "entryEvent": "ev-tana-azov-entry",
       "sites": [
         "ev-gap-tana-azov-scene",
-        "ev-tana-porridge"
+        "ev-voyage-west5-2a",
+        "ev-voyage-west5-2b",
+        "ev-thread-tana-azov-return",
+        "ev-thread-tana-azov",
+        "ev-thread-tana-azov-view",
+        "ev-thread-p0-090",
+        "ev-thread-p0-091",
+        "ev-thread-p0-092",
+        "ev-thread-p2-004",
+        "ev-thread-p2-018",
+        "ev-thread-p2-020",
+        "ev-thread-p2-026",
+        "ev-tana-porridge",
+        "ev-leaf-04-844",
+        "ev-leaf-04-1516",
+        "ev-leaf-04-2454",
+        "ev-leaf-04-2645",
+        "ev-leaf-04-1208"
       ],
       "exits": [
         "rt-caffa-tana-azov",
@@ -1374,6 +1636,11 @@
       "entryEvent": "ev-tarsus-entry",
       "sites": [
         "ev-gap-tarsus-scene",
+        "ev-voyage-west3-2a",
+        "ev-voyage-west3-2b",
+        "ev-thread-tarsus-return",
+        "ev-thread-tarsus",
+        "ev-thread-tarsus-view",
         "ev-tarsus-reedbasket"
       ],
       "exits": [
@@ -1408,9 +1675,26 @@
       "entryEvent": "ev-tauris-entry",
       "sites": [
         "ev-tauris-a",
+        "ev-voyage-west6-1",
+        "ev-thread-tauris-return",
+        "ev-thread-tauris",
+        "ev-thread-tauris-view",
+        "ev-thread-p0-023",
+        "ev-thread-p0-024",
+        "ev-thread-p0-081",
+        "ev-thread-p0-082",
+        "ev-thread-p0-083",
+        "ev-thread-p0-084",
+        "ev-thread-p0-085",
+        "ev-thread-p2-006",
+        "ev-thread-p2-012",
+        "ev-thread-p2-021",
         "ev-tauris-b",
         "ev-tauris-c",
-        "ev-tauris-inkstone"
+        "ev-tauris-inkstone",
+        "ev-tauris-mentor-astrodice",
+        "ev-leaf-01-16100",
+        "ev-leaf-04-1476"
       ],
       "exits": [
         "rt-ninive-tauris",
@@ -1471,7 +1755,16 @@
       "entryEvent": "ev-trapezus-entry",
       "sites": [
         "ev-gap-trapezus-scene",
-        "ev-trapezus-tworoads"
+        "ev-voyage-west3-5ac",
+        "ev-voyage-west3-5ad",
+        "ev-voyage-west3-5bc",
+        "ev-voyage-west3-5bd",
+        "ev-voyage-west5-1",
+        "ev-thread-trapezus-return",
+        "ev-thread-trapezus",
+        "ev-thread-trapezus-view",
+        "ev-trapezus-tworoads",
+        "ev-leaf-01-14071"
       ],
       "exits": [
         "rt-caffa-trapezus",
@@ -1522,6 +1815,12 @@
       "entryEvent": "ev-tripolis-entry",
       "sites": [
         "ev-gap-tripolis-scene",
+        "ev-voyage-west2-4a",
+        "ev-voyage-west2-4b",
+        "ev-voyage-west3-1",
+        "ev-thread-tripolis-return",
+        "ev-thread-tripolis",
+        "ev-thread-tripolis-view",
         "ev-tripolis-quay",
         "ev-tripolis-oven"
       ],
@@ -1561,6 +1860,11 @@
       "entryEvent": "ev-tyrus-entry",
       "sites": [
         "ev-gap-tyrus-scene",
+        "ev-voyage-west2-3a",
+        "ev-voyage-west2-3b",
+        "ev-thread-tyrus-return",
+        "ev-thread-tyrus",
+        "ev-thread-tyrus-view",
         "ev-tyrus-fishrack"
       ],
       "exits": [
@@ -1597,6 +1901,15 @@
       "entryEvent": "ev-yasdi-entry",
       "sites": [
         "ev-yasdi-battuta-a",
+        "ev-voyage-inner1-2a",
+        "ev-voyage-inner1-2b",
+        "ev-thread-yasdi-return",
+        "ev-thread-yasdi",
+        "ev-thread-yasdi-view",
+        "ev-thread-p0-022",
+        "ev-thread-p0-078",
+        "ev-thread-p0-079",
+        "ev-thread-p0-080",
         "ev-yasdi-threadwell"
       ],
       "exits": [

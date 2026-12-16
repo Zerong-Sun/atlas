@@ -9,22 +9,6 @@ notes: >
   简体为主，地名与专名沿用简体惯例；与 glossary 保持一致。
 
 stamps:
-  ui.choice.cost_coins: f4f5ef934dee
-  ui.choice.cost_days: 3e2e10815b59
-  ui.choice.cost_hint: cf68a3a95331
-  ui.guide.goal_reach: 2f8cb6769f72
-  ui.guide.goal_network: 77bc8362e10c
-  ui.guide.goal_arrived: 05a4fa21c43c
-  ui.guide.explore: ba6ffc552ba8
-  ui.guide.depart: 1996e8448043
-  ui.guide.prepare: ad5a367d3402
-  ui.guide.explore_more: da59a2a35a47
-  ui.guide.line: 2d55a93c353f
-  ui.guide.next_only: f0e70d206279
-  ui.route_button_fmt: e68ff017028e
-  ui.route.need_fare: 5a8387955b2b
-  ui.stay.one_year: 91647badc37b
-  ui.stay.one_month: cd8c117e6dd5
   ui.astrodice.house.0: 85bc0f95858d
   ui.astrodice.house.1: 35466d70b118
   ui.astrodice.house.2: b806303b6f41
@@ -70,8 +54,8 @@ stamps:
   ui.boot.title_b: d70ff4411cd4
   ui.cargo.bulk_line: aee20aafa1fc
   ui.cargo.empty_hands: 6ac42f479dad
-  ui.cargo.purse_line: 06a74a1e445d
-  ui.cargo.sell_here: 7ada9689c424
+  ui.cargo.purse_line: 630f570ee35d
+  ui.cargo.sell_here: 8d920075794c
   ui.chain.paused: c72600fe6e90
   ui.choice.rejected: 3c2117c32912
   ui.choice.stale: b6ab017446e6
@@ -79,7 +63,7 @@ stamps:
   ui.city.intro_unknown: 2856d1f92cdd
   ui.city.road_unknown: c09bf0351c0c
   ui.city.route_line: 29e1a42d2e8d
-  ui.city.status: 494e8700a51f
+  ui.city.status: 9104f1905f90
   ui.city.tap_hint: 87df29e4246a
   ui.codex.name_only: eeaac5b1f4ca
   ui.codex.no_record: 9b05ebe78da4
@@ -154,12 +138,12 @@ stamps:
   ui.div.verdict.wait: 26b83994dca8
   ui.ending.intro: f2adf6e46372
   ui.ending.journey: 8f46471fce21
-  ui.ending.ledger: fe5c358f9ac5
+  ui.ending.ledger: bdae445c717b
   ui.ending.missed: 919cae25b50c
   ui.ending.named: 5d99724d1f89
   ui.ending.path: 8d8ddcf60492
   ui.ending.title: 66bee7be071b
-  ui.hud.coins: 73c3867b9e2a
+  ui.hud.coins: f4f5ef934dee
   ui.hud.date: f6a8c413a498
   ui.hud.days: e4cdc6c2bc70
   ui.hud.fate: 962bcd26fc9e
@@ -173,15 +157,15 @@ stamps:
   ui.jiaobei.laugh: aa2cd6cc2171
   ui.jiaobei.yin: 05dc27bb34ca
   ui.load.banner: 22c7aaf14a34
-  ui.market.buy_sub: 9a286d4efe49
+  ui.market.buy_sub: dbbd09e2f4d9
   ui.market.cargo: d6bed175dbfc
   ui.market.empty: d29a0939bcb5
-  ui.market.purse: c43e6f25c675
-  ui.market.sell_sub: 7bc1f36cf822
+  ui.market.purse: a096183b3524
+  ui.market.sell_sub: 0ef7e2a0f81c
   ui.market.local_grant: 17b4739f8a95
   ui.market.local_grant_count: f0c16ce49bf8
-  ui.market.sell_local_quote: 6daf326793a9
-  ui.market.exchange_cut: 442d8a56a500
+  ui.market.sell_local_quote: 9d38f25ae74b
+  ui.market.exchange_cut: ce72623c5ba8
   ui.market.abandon: d09252c46a7b
   ui.market.abandon_tip: 26949dfedb36
   ui.market.confirm_abandon: a563666c977e
@@ -283,6 +267,28 @@ stamps:
   ui.stay.job.healing.body: 59e7ece59df6
   ui.stay.job.copying: f41b432d5e99
   ui.stay.job.copying.body: 8842fb13666b
+  ui.stay.one_month: cd8c117e6dd5
+  ui.stay.one_year: 91647badc37b
+  ui.route.need_fare: 5a8387955b2b
+  ui.route_button_fmt: e68ff017028e
+  ui.guide.goal_reach: 2f8cb6769f72
+  ui.guide.goal_network: 77bc8362e10c
+  ui.guide.goal_arrived: 05a4fa21c43c
+  ui.guide.explore: ba6ffc552ba8
+  ui.guide.depart: 1996e8448043
+  ui.guide.prepare: ad5a367d3402
+  ui.guide.explore_more: da59a2a35a47
+  ui.guide.line: 2d55a93c353f
+  ui.guide.next_only: f0e70d206279
+  ui.choice.cost_coins: f4f5ef934dee
+  ui.choice.cost_days: 3e2e10815b59
+  ui.choice.cost_hint: cf68a3a95331
+  ui.market.margin: b6beee92b173
+  ui.market.short: ebfdf86f3b7d
+  ui.market.left: 2377b750fdfb
+  ui.market.order: 642f7f00fedc
+  ui.market.reserve: b6f3d864acc9
+  ui.market.buyer: f442f6be316f
 ---
 
 ## ui.astrodice.house.0
@@ -467,11 +473,11 @@ The Book of Far Roads
 
 ## ui.cargo.purse_line
 
-货格 %d/%d　囊中 %d 银
+货格 %d/%d　囊中 %s 银
 
 ## ui.cargo.sell_here
 
-在此可售 %d 银
+每件到手 %s 银
 
 ## ui.chain.paused
 
@@ -503,7 +509,7 @@ The Book of Far Roads
 
 ## ui.city.status
 
-%d 银 · 货格 %d/%d · 第 %d 日 · %s
+%s 银 · 货格 %d/%d · 第 %d 日 · %s
 
 ## ui.city.tap_hint
 
@@ -803,7 +809,7 @@ The Book of Far Roads
 
 ## ui.ending.ledger
 
-囊中 %d 钱，同行 %d 人，图鉴 %d 条
+囊中 %s 银，同行 %d 人，图鉴 %d 条
 
 ## ui.ending.missed
 
@@ -823,7 +829,7 @@ The Book of Far Roads
 
 ## ui.hud.coins
 
-银 %d
+银 %s
 
 ## ui.hud.date
 
@@ -879,7 +885,7 @@ The Book of Far Roads
 
 ## ui.market.buy_sub
 
-%d 银 · %s · 占 %d 格
+%s 银 · %s · 占 %d 格
 
 ## ui.market.cargo
 
@@ -891,11 +897,11 @@ The Book of Far Roads
 
 ## ui.market.purse
 
-钱袋：%d 银
+钱袋 %s 银
 
 ## ui.market.sell_sub
 
-在此可售 %d 银 · %s
+到手 %s 银 · %s
 
 ## ui.market.local_grant
 
@@ -907,11 +913,11 @@ The Book of Far Roads
 
 ## ui.market.sell_local_quote
 
-此处可值 %d 银——但此地不买
+市价 %s 银 · 本地所得不能在这里卖
 
 ## ui.market.exchange_cut
 
-兑换抽银 %d
+已扣汇费 %s 银
 
 ## ui.market.abandon
 
@@ -1388,3 +1394,27 @@ The Book of Far Roads
 ## ui.choice.cost_hint
 
 代价：%s
+
+## ui.market.margin
+
+均价 %s · 每件盈亏 %s 银（未扣路费）
+
+## ui.market.short
+
+还差 %s 银
+
+## ui.market.left
+
+ · 买后余 %s
+
+## ui.market.order
+
+本城加价收购
+
+## ui.market.reserve
+
+买后不够付当前可走的邻市路费
+
+## ui.market.buyer
+
+%s 今日到手 %s · 路费 %s · 单件往程盈亏 %s

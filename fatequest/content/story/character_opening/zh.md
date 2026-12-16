@@ -3,9 +3,9 @@ status: draft
 voice: authored
 
 stamps:
-  arch.battuta.description: 865f0e46d0b3
-  arch.polo.description: ba66bd302f9b
   arch.polo.name: ddcaa31cb905
+  arch.polo.description: 69f1dc95ef07
+  arch.battuta.description: 99b65eeefde9
 ---
 
 ## arch.polo.name
@@ -14,8 +14,8 @@ stamps:
 
 ## arch.polo.description
 
-从大不里士随商队出发，带着一封介绍信寻找东行的道路。
+信封上写着领队的名字。大不里士城门口，三个赶车人都说认识他，指的却是三个方向。
 
 ## arch.battuta.description
 
-从亚历山大港启程，随朝觐队伍寻找前往麦加的路。
+亚历山大港，朝觐的人都在灌水。你掏出介绍信，问旁边的人：“往麦加去的，排哪一队？”

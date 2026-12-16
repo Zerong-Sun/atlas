@@ -331,7 +331,13 @@
             {
               "op": "days",
               "value": 1,
-              "reason": "delivered-the-students-book-slip"
+              "reason": "carried-the-scholars-books"
+            },
+            {
+              "op": "flag",
+              "value": "fl-alexandria-books",
+              "remember": true,
+              "reason": "remembered-the-scholar-at-the-gate"
             },
             {
               "op": "reputation",
@@ -345,11 +351,12 @@
       ],
       "lore": {
         "storyId": "judge-of-alexandria-omen",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "ibn-battuta",
           "chapterId": "battuta-c001"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -375,12 +382,17 @@
             {
               "op": "days",
               "value": 1,
-              "reason": "helped-copy-three-addresses"
+              "reason": "learnt-three-names"
+            },
+            {
+              "op": "flag",
+              "value": "fl-promised-greeting",
+              "reason": "promised-to-greet-the-imams-brothers"
             },
             {
               "op": "reputation",
               "value": 1,
-              "reason": "letter-writer-thanked-the-helper",
+              "reason": "imams-guests-remember-the-traveller",
               "scope": "city",
               "id": "alexandria"
             }
@@ -409,7 +421,7 @@
             {
               "op": "reputation",
               "value": 1,
-              "reason": "delivered-the-sealed-letter-to-the-gate",
+              "reason": "passed-the-greeting-to-a-pilgrim",
               "scope": "city",
               "id": "alexandria"
             }
@@ -418,11 +430,12 @@
       ],
       "lore": {
         "storyId": "borhan-oddins-prophecy",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "ibn-battuta",
           "chapterId": "battuta-c002"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -559,7 +572,7 @@
       ],
       "lore": {
         "placeId": "badashan",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c029"
@@ -667,7 +680,7 @@
       ],
       "lore": {
         "placeId": "badashan",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c029"
@@ -1028,11 +1041,12 @@
       ],
       "lore": {
         "placeId": "baudas",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c006"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -1126,11 +1140,12 @@
       ],
       "lore": {
         "placeId": "baudas",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c006"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -1229,11 +1244,12 @@
       ],
       "lore": {
         "placeId": "baudas",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c006"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -1362,7 +1378,7 @@
         }
       ],
       "lore": {
-        "origin": "hybrid"
+        "origin": "authored"
       }
     },
     {
@@ -2030,7 +2046,7 @@
       ],
       "lore": {
         "placeId": "camadi",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c018"
@@ -2143,7 +2159,7 @@
       ],
       "lore": {
         "placeId": "camadi",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c018"
@@ -2269,11 +2285,12 @@
       ],
       "lore": {
         "placeId": "cambaluc-2",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b2-c022"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -2362,11 +2379,12 @@
       ],
       "lore": {
         "placeId": "cambaluc-2",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b2-c022"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -2442,12 +2460,13 @@
         }
       ],
       "lore": {
-        "placeId": "cambaluc-2",
-        "origin": "source",
+        "origin": "hybrid",
+        "placeId": "palace-of-the-great-kaan",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b2-c022"
-        }
+          "chapterId": "v1-b2-c010"
+        },
+        "reviewed": true
       }
     },
     {
@@ -2544,7 +2563,7 @@
       ],
       "lore": {
         "placeId": "campichu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c044"
@@ -2643,7 +2662,7 @@
       ],
       "lore": {
         "placeId": "campichu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c044"
@@ -2819,12 +2838,7 @@
         }
       ],
       "lore": {
-        "placeId": "camul",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c041"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -2954,7 +2968,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c033"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -3049,7 +3064,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c033"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -3128,12 +3144,7 @@
         }
       ],
       "lore": {
-        "placeId": "cascar",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c033"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -3699,7 +3710,7 @@
       ],
       "lore": {
         "placeId": "chinangli",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c061"
@@ -3787,7 +3798,7 @@
       ],
       "lore": {
         "placeId": "chinangli",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c061"
@@ -3907,12 +3918,7 @@
         }
       ],
       "lore": {
-        "placeId": "a-province-called-cotan",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c036"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -6710,7 +6716,7 @@
       ],
       "lore": {
         "placeId": "kenjanfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c041"
@@ -6803,7 +6809,7 @@
       ],
       "lore": {
         "placeId": "kenjanfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c041"
@@ -6905,7 +6911,7 @@
       ],
       "lore": {
         "placeId": "kingdom-of-kerman",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c017"
@@ -7002,7 +7008,7 @@
       ],
       "lore": {
         "placeId": "kingdom-of-kerman",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c017"
@@ -7104,7 +7110,7 @@
       ],
       "lore": {
         "placeId": "keshimur",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c031"
@@ -7212,7 +7218,7 @@
       ],
       "lore": {
         "placeId": "keshimur",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c031"
@@ -7310,7 +7316,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c076"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -7406,12 +7413,13 @@
         }
       ],
       "lore": {
-        "placeId": "great-city-of-kinsay",
+        "placeId": "further-particulars-concerning-the-great-city-of-kinsay",
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v2-b2-c076"
-        }
+          "chapterId": "v2-b2-c077"
+        },
+        "reviewed": true
       }
     },
     {
@@ -7507,7 +7515,8 @@
         "ref": {
           "book": "ibn-battuta",
           "chapterId": "battuta-c024"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -7588,12 +7597,13 @@
         }
       ],
       "lore": {
-        "placeId": "great-city-of-kinsay",
+        "placeId": "further-particulars-concerning-the-great-city-of-kinsay",
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v2-b2-c076"
-        }
+          "chapterId": "v2-b2-c077"
+        },
+        "reviewed": true
       }
     },
     {
@@ -7662,12 +7672,7 @@
         }
       ],
       "lore": {
-        "placeId": "lop",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -7780,8 +7785,9 @@
         "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
-          "chapterId": "v1-b1-c39"
-        }
+          "chapterId": "v1-b1-c039"
+        },
+        "reviewed": true
       }
     },
     {
@@ -8247,12 +8253,7 @@
         }
       ],
       "lore": {
-        "placeId": "kingdom-of-melibar",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v2-b3-c025"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -8478,11 +8479,12 @@
       ],
       "lore": {
         "placeId": "descent-to-the-city-of-hormos",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -8579,11 +8581,12 @@
       ],
       "lore": {
         "placeId": "descent-to-the-city-of-hormos",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -8664,11 +8667,12 @@
       ],
       "lore": {
         "placeId": "descent-to-the-city-of-hormos",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -8845,7 +8849,7 @@
       ],
       "lore": {
         "placeId": "very-noble-city-of-saianfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c070"
@@ -8938,7 +8942,7 @@
       ],
       "lore": {
         "placeId": "very-noble-city-of-saianfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c070"
@@ -9061,12 +9065,7 @@
         }
       ],
       "lore": {
-        "placeId": "samarcan",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c034"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -9156,12 +9155,7 @@
         }
       ],
       "lore": {
-        "placeId": "samarcan",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c034"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -9238,7 +9232,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c034"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -9420,7 +9415,7 @@
       ],
       "lore": {
         "placeId": "siju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c064"
@@ -9514,7 +9509,7 @@
       ],
       "lore": {
         "placeId": "siju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c064"
@@ -9620,7 +9615,7 @@
       ],
       "lore": {
         "placeId": "sinju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c071"
@@ -9708,7 +9703,7 @@
       ],
       "lore": {
         "placeId": "sinju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c071"
@@ -9816,7 +9811,7 @@
       ],
       "lore": {
         "placeId": "suju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c075"
@@ -9909,7 +9904,7 @@
       ],
       "lore": {
         "placeId": "suju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c075"
@@ -10258,7 +10253,7 @@
       ],
       "lore": {
         "placeId": "tanpiju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c079"
@@ -10377,7 +10372,7 @@
       ],
       "lore": {
         "placeId": "tanpiju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c079"
@@ -10471,7 +10466,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c011"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -10575,7 +10571,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c011"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -10660,7 +10657,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c011"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -11050,7 +11048,13 @@
         }
       ],
       "lore": {
-        "origin": "authored"
+        "origin": "hybrid",
+        "placeId": "zaitun",
+        "ref": {
+          "book": "ibn-battuta",
+          "chapterId": "battuta-c023"
+        },
+        "reviewed": true
       }
     }
   ]

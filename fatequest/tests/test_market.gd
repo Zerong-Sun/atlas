@@ -2,13 +2,8 @@ extends RefCounted
 
 ## Trade correctness plus the G6 balance gate (ARCHITECTURE §9, GDD §9.2).
 ##
-## The headline numbers look absurd — buy at 150, sell at 900 — and they are
-## meant to. What has to be true is that the FULL circuit, after fares, spread,
-## spoilage, theft and money-changers, lands in a sane band. A world where a
-## single run turns 220 silver into 20,000 is a spreadsheet, not a journey.
-##
-## This is the first test that pays off the determinism rule directly: ten
-## thousand simulated runs need no window and no frames.
+## A trade must cover the spread, any exchange charge, cargo risk and fares.
+## Everyday lots are small enough to leave room for a fare on a modest purse.
 
 const RUNS := 4000
 
@@ -27,6 +22,7 @@ func run() -> bool:
 
 	_correctness(db, mk, exec)
 	_determinism(db, mk)
+	_access_and_quotes(db, mk)
 	_balance(db, mk, exec)
 
 	print("test_market: %s" % ("PASS" if _f == 0 else "FAIL (%d)" % _f))
@@ -195,3 +191,48 @@ func _balance(db: ContentDb, mk: Market, exec: EffectExecutor) -> void:
 	# And it must not be a licence to print it.
 	_ok(p90 < 4.0, "the top decile is not a money printer (p90 %+.1f%%)" % (p90 * 100.0))
 	_ok(median > -0.5, "the median run is not ruinous (%.1f%%)" % (median * 100.0))
+
+
+func _access_and_quotes(db: ContentDb, mk: Market) -> void:
+	var counters := 0
+	var tips := 0
+	var state := WorldState.new()
+	state.seed = "quotes"
+	state.jdn = GameDate.from_gregorian(1292, 4, 11).jdn
+	state.coins = 20000
+	var travel := Travel.new(db, EffectExecutor.new())
+	for city in db.cities():
+		if not city.has("market"):
+			continue
+		counters += 1
+		state.city = city.id
+		var cheap := false
+		state.unlocked_routes.clear()
+		_ok(mk.departures(city, state, state.jdn).is_empty(), "do not reveal unknown roads")
+		for route in travel.routes_from(city.id):
+			state.unlocked_routes.append(route.id)
+		var legs := mk.departures(city, state, state.jdn)
+		for g in mk.stock(city):
+			var price := mk.buy_price(g, city, state.jdn, state.seed)
+			cheap = cheap or (price <= 1800 and int(g.bulk) == 1)
+			var first_day := state.jdn - state.jdn % Market.QUOTE_DAYS
+			_ok(price == mk.buy_price(g, city, first_day, state.seed), "stable within fortnight")
+			for day in [1, 14, 28, 90]:
+				_ok(mk.sell_price(g, city, state.jdn + day, state.seed) <= price, "waiting cannot mint money")
+			var buyer := mk.best_buyer(g, city, state, state.jdn, legs)
+			if buyer.is_empty():
+				continue
+			tips += 1
+			_ok(price + buyer.fare <= state.coins, "buyer leaves fare")
+			_ok(buyer.margin == buyer.net - buyer.fare - price, "one-way trading margin")
+			var match_found := false
+			for leg in legs:
+				if leg.city.name != buyer.city or leg.fare != buyer.fare or leg.room < g.bulk:
+					continue
+				var sale := mk.sell_effects(g, leg.city, state.jdn, state.seed, {"band":city.band})
+				match_found = sale[1].value == buyer.net
+				break
+			_ok(match_found, "nearby counter actually pays quoted net")
+		_ok(cheap, "month of common work can buy a lot in " + city.id)
+	_ok(counters > 0 and tips > 0, "market coverage")
+	print("    checked ", counters, " markets and ", tips, " one-leg offers")

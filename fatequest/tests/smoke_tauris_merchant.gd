@@ -42,7 +42,7 @@ func _init() -> void:
 	var second_clicked := Driver.choice(n, 0)
 	await process_frame
 	var result_visible: bool = n._dialog_layer.visible \
-		and n._dialog._title.text == I18n.t("ui.choice_result_title") \
+		and n._dialog.is_result_page() \
 		and (n._dialog._body.text.contains("Ctesiphon") or n._dialog._body.text.contains("泰西封"))
 	var continued := Driver.continue_result(n)
 	await process_frame

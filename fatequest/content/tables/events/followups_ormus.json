@@ -62,12 +62,13 @@
         }
       ],
       "lore": {
-        "placeId": "ormus",
-        "origin": "source",
+        "placeId": "descent-to-the-city-of-hormos",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -133,12 +134,13 @@
         }
       ],
       "lore": {
-        "placeId": "ormus",
-        "origin": "source",
+        "placeId": "descent-to-the-city-of-hormos",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -200,12 +202,13 @@
         }
       ],
       "lore": {
-        "placeId": "ormus",
-        "origin": "source",
+        "placeId": "descent-to-the-city-of-hormos",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c019"
-        }
+        },
+        "reviewed": true
       }
     },
     {
@@ -271,7 +274,7 @@
         }
       ],
       "lore": {
-        "placeId": "ormus",
+        "placeId": "descent-to-the-city-of-hormos",
         "origin": "authored"
       }
     }

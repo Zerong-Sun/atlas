@@ -2,7 +2,7 @@
 unit: bochara
 lang: zh
 source: en
-source_rev: c4d84194d404
+source_rev: e7aad0615242
 status: translated
 translator: 人工校译
 notes: >
@@ -11,19 +11,19 @@ notes: >
   对话直接回应眼前的问题，少解释、少重复；专名首次出现时用常见中文名。
 
 stamps:
-  ev.bochara.recipe.result.eat: 501cf8e04af3
-  ev.bochara.recipe.choice.eat: 1a984e76b0f2
-  ev.bochara.recipe.result.work: 81556d2b3b32
-  ev.bochara.recipe.choice.work: 8a40455b6223
-  ev.bochara.recipe.body: d14aef5524d4
-  ev.bochara.recipe.title: f16537077e43
   city.bochara.name: 61d048de58ec
-  ev.bochara.entry.choice.pass: 26c37adbb305
-  ev.bochara.entry.choice.rest: 576136ac6137
-  ev.bochara.entry.body: b80b3c7f368f
-  ev.bochara.entry.title: 2fa5b79951c2
-  ev.ev_bochara_entry.choice_1_result: e4f655707f03
-  ev.ev_bochara_entry.choice_2_result: e3551c17b2e0
+  ev.bochara.entry.choice.pass: 1916151297d6
+  ev.bochara.entry.choice.rest: 947656bb6d44
+  ev.bochara.entry.body: e33e4baace66
+  ev.bochara.entry.title: ee4a44294183
+  ev.ev_bochara_entry.choice_1_result: e1cbc9cc4d1a
+  ev.ev_bochara_entry.choice_2_result: d48cda1573b5
+  ev.bochara.recipe.title: b876502be8c0
+  ev.bochara.recipe.body: 3c500a91e7ee
+  ev.bochara.recipe.choice.work: 538ae49db7c8
+  ev.bochara.recipe.result.work: 4a483685d360
+  ev.bochara.recipe.choice.eat: afc58849b6bc
+  ev.bochara.recipe.result.eat: 382f25d51e0b
 ---
 
 ## city.bochara.name
@@ -32,57 +32,48 @@ stamps:
 
 ## ev.bochara.entry.choice.pass
 
-记下布哈拉，继续赶路
+卷好袖子进书铺
 
 ## ev.bochara.entry.choice.rest
 
-在布棚旁歇一天
+在书铺后院歇一歇
 
 ## ev.bochara.entry.body
 
-布哈拉的布棚边，染匠正陪女儿清点明早要随商队出城的布卷。女孩摆到第六卷，忽然把父亲叫回来：外面的绳子松了，她不肯让车夫就这样搬上车。父亲解开布包看了看，笑着说：“幸好你先发现。布没划破，换根绳就行。”
-
-邻居端来一碗水，问车上还能不能捎她家的小包。“让你儿子趁车夫还在装货时送来。”染匠说。她听见行路人报出来路，便指向旁边一条巷子：“那儿能借宿。晚上常有走这条路的人吃饭，想找同行者可以去问问。”
-
-女孩找了新绳，把旧绳留在手里。父亲说：“这卷归你看着，明早还得数一遍。”她问来客今天就走吗。车夫还在布棚旁商量怎样装下一车货，女孩等父亲回话，好再数一遍布卷。
+布哈拉书铺让生客坐读，抄手却盯着你沾油的袖口。
 
 ## ev.bochara.entry.title
 
-布哈拉的布棚
+不花剌（布哈拉）初见
 
 ## ev.ev_bochara_entry.choice_1_result
 
-染匠的女儿让开路，又在身后喊了一声，提醒行路人出城前看看水囊。布哈拉记在地图上，行路人继续前行。
+抄手这才松开压住书角的两根手指。
 
 ## ev.ev_bochara_entry.choice_2_result
 
-行路人在布棚旁歇了一天。晚饭前，女孩重新扎好了六卷布，邻居的儿子也把家里的小包送到了。歇足之后，行路人把布哈拉记进地图。
-
+你醒来还惦记着书里那场官司。抄手告诉你，原告也睡着了。
 
 ## ev.bochara.recipe.title
 
-烤饼人的炉子
+烫手的差事
 
 ## ev.bochara.recipe.body
 
-烤饼人哈米德的炉子还能放下一盘。姐姐端来家里的面团，商队里一个赶车人又请他在日落前烤好路上吃的饼。哈米德拨了拨炉里的炭，说两家的面都能烤，只是他得先喝口水。姐姐把碗递过去：“你从早上就没停过，先吃一块。”
-
-“你答应先烤我的。”姐姐提醒他。哈米德点头：“记得。可你上回还说，别让赶路的人饿着走。”赶车人放下布袋，说自己能等姐姐这盘出炉，但天黑前必须回车上。旁边有人问哈米德去打水时谁看火，外甥立刻举手，接着又承认自己分不清饼什么时候熟。
-
-哈米德揪一小团面给孩子练手。哈米德要给烤盘换位置，愿意按天付工钱请人搭手；热饼也已经出炉，姐姐接着替他看火。
+饼师招呼你接饼，手上连块布都没有。
 
 ## ev.bochara.recipe.choice.work
 
-留下来忙一天，帮孩子照看烤盘
+卷袖帮工
 
 ## ev.bochara.recipe.result.work
 
-行路人陪孩子看饼边慢慢上色。姐姐那盘烤好时，他先喊哈米德过来看，才小心端出来。哈米德付了 1 银作一天工钱，让外甥带第一块熟饼回家。
+忙到午后，工钱烫得像饼。
 
 ## ev.bochara.recipe.choice.eat
 
-花 0.4 银买块热饼
+买块热饼
 
 ## ev.bochara.recipe.result.eat
 
-行路人付了 0.4 银，吃下热饼，脚下也有了力气。哈米德喝水时，姐姐接过炉叉，赶车人在门边坐下等自己的那一盘。
+你一路换手一路吃。

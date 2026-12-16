@@ -51,7 +51,19 @@ func _init() -> void:
 	for card in n._city_view._figures.get_children():
 		_check(card.size.x <= n._city_view._figure_scroll.size.x, "city card fits viewport")
 		var labels: Array[Node] = card.find_children("*", "Label", true, false)
-		_check(labels.size() >= 2, "scene landmark includes title and availability")
+		if card == n._city_view._chart:
+			_check(card.get_child_count() == n._city_view._figures.get_child_count() - 1, "one port pin per stop")
+		elif card is Button and card.has_meta("point"):
+			# The port map uses named buttons, with availability in the tooltip.
+			var event_id := String(card.get_meta("event_id", ""))
+			_check(not event_id.is_empty() and not card.text.is_empty(), "port stop has a name and destination")
+			if event_id.begins_with("ev-"):
+				var ev: Dictionary = n.db.get_record(event_id)
+				_check(card.text.contains(I18n.t(ev.title)), "port event shows the current title")
+				var status := "ui.city.card_done" if card.disabled else ("ui.city.card_ready" if ev.get("once", false) else "ui.city.card_repeat")
+				_check(card.tooltip_text == I18n.t(status), "port event shows availability")
+		else:
+			_check(labels.size() >= 2, "scene landmark includes title and availability")
 		for child in labels:
 			_check(child.size.x <= card.size.x, "city title/status fit landmark")
 

@@ -255,7 +255,7 @@ for (const g of byTable.goods ?? []) {
 
 // --------------------------------- G10: every effect carries a reason
 const CONDITION_KEYS = new Set(["any","all","not","cities","bands","modes","routes","faiths","season","years",
-  "flags","not_flags","has_item","lacks_item","learned_divination","language",
+  "return_after","flags","not_flags","has_item","lacks_item","learned_divination","language",
   "min_reputation","fate","coins","etiquette","has_retainer"]);
 const OPS = new Set(["coins","days","goods","item","remove_item","cargo_slots","reputation",
   "faith","language","etiquette","fate","unlock_route","reveal_map","reveal_city","reveal_route",
@@ -279,6 +279,13 @@ function checkCondition(cond, f, where) {
   if (!cond || typeof cond !== "object") return;
   for (const k of Object.keys(cond)) {
     if (!CONDITION_KEYS.has(k)) err("G1", f, `${where}: unknown condition key "${k}"`);
+    if (k === "return_after") {
+      const r = cond[k];
+      const seen = (byTable.events ?? []).some(ev => ev.choices?.some(ch =>
+        ch.effects?.some(fx => fx.op === "flag" && fx.remember === true && fx.value === r?.memory)));
+      if (!seen || !Number.isInteger(r?.days) || r.days < 1)
+        err("G1", f, `${where}: return_after needs a recorded memory and positive whole days`);
+    }
     if (k === "routes") {
       if (!Array.isArray(cond[k]) || cond[k].length === 0)
         err("G1", f, `${where}.routes: expected a non-empty route ID list`);
@@ -293,6 +300,7 @@ function checkCondition(cond, f, where) {
 for (const e of byTable.events ?? []) {
   const f = recordFile.get(e.id);
   if (!(e.choices?.length > 0)) err("G1", f, `${e.id}: event requires at least one choice`);
+  if (e.kind === "entry" && e.when?.return_after && e.when.cities?.length) mark(e.id);
   checkCondition(e.when, f, `${e.id}.when`);
   for (const [i, ch] of (e.choices ?? []).entries()) {
     checkCondition(ch.showWhen, f, `${e.id}.choices[${i}].showWhen`);

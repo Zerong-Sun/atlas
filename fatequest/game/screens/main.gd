@@ -5,6 +5,7 @@ const CharacterGeneratorCore = preload("res://core/character/character_generator
 const MortalityCore = preload("res://core/life/mortality.gd")
 const LegacyBookCore = preload("res://core/life/legacy_book.gd")
 const DivinationCatalogCore = preload("res://core/divination/catalog.gd")
+const VoyageLog = preload("res://core/world/voyage_log.gd")
 const JourneyGuideCore = preload("res://core/world/journey_guide.gd")
 
 ## P1 shell: desk -> map -> travel + events. Deliberately plain; art lands in
@@ -79,8 +80,12 @@ var _panel: VBoxContainer
 var _city_life_layer: Control
 var _city_life_view: PanelContainer
 var _city_view: Control
+var _walk: Control
+var _walk_restore: Dictionary = {}
 var _dialog: PanelContainer
 var _dialog_layer: Control
+var _port_shot: TextureRect
+var _south_market: Control
 var _current_event: Dictionary = {}
 var _last_modal: Control
 var _modal_focus_history: Dictionary = {}
@@ -156,6 +161,8 @@ var _lesson_method := ""
 var _lesson_annex := false
 var _annex_layer: Control
 var _annex_view: PanelContainer
+var _run_rng_seed := ""
+var _reading_checkpoint: Dictionary = {}
 var _pending_pages_in_sequence := 0
 var _result_then_chain := false  ## a result page is up; dismissing it fires the queued chain
 
@@ -331,6 +338,15 @@ func _build_desk() -> void:
 			else:
 				_show_desk_load_error(slot))
 		opening_leaf.add_child(cont)
+
+	var walk_start := Panels.primary_button(I18n.t("walk.start"), _begin_kinsay)
+	walk_start.name = "BeginKinsayButton"
+	opening_leaf.add_child(walk_start)
+
+	var port_start := Panels.styled_button("刺桐港 · 一船胡椒，谁拿大头？" if I18n.lang() == "zh"
+		else "Zayton · A cargo of pepper", _begin_zayton)
+	port_start.name = "BeginZaytonButton"
+	opening_leaf.add_child(port_start)
 
 	var begin_new := Panels.primary_button(I18n.t("ui.boot.begin_new"),
 		_draw_character)
@@ -540,6 +556,13 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 		UiScale.body(), Palette.ink())
 	role.name = "CharacterRole"
 	box.add_child(role)
+	var past: Dictionary = candidate.get("opening_past", {})
+	if not past.is_empty():
+		var advantage := absi(int(past.cargo)) if int(past.cargo) != 0 else int(past.travel)
+		var preview := Panels.label(I18n.t("ui.boot.past.%s" % past.id) % [
+			advantage, absi(int(past.coins)) / Market.FEN], UiScale.ui(), Palette.ink())
+		preview.name = "CharacterPast"
+		box.add_child(preview)
 	var description_key := String(candidate.get("description", ""))
 	if not description_key.is_empty():
 		var description := Panels.label(I18n.t(description_key), UiScale.ui(), Palette.ink())
@@ -571,6 +594,9 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 	var kit := Panels.label(I18n.t("ui.boot.kit") % [
 		int(candidate.get("startKit", {}).get("coins", 0)) / Market.FEN,
 		I18n.list(PackedStringArray(languages))], UiScale.ui(), Palette.ink_soft())
+	if not past.is_empty():
+		kit.text += I18n.gap() + I18n.t("ui.boot.past.capacity") % (
+			WorldState.new().cargo_slots + int(past.cargo))
 	kit.name = "CharacterKit"
 	kit.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(kit)
@@ -616,8 +642,7 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 
 func _choose_character(candidate: Dictionary, draw_number: int) -> void:
 	if _character_confirmed or state != null or draw_number != _draw_count \
-		or not _draw_candidates.any(func(current: Dictionary):
-		return current.get("candidate_id", "") == candidate.get("candidate_id", "")):
+		or not _draw_candidates.has(candidate):
 		return
 	_drawn_archetype = candidate
 	_confirm_character_draw()
@@ -628,6 +653,23 @@ func _confirm_character_draw() -> void:
 		return
 	_character_confirmed = true
 	_begin(_drawn_archetype)
+
+
+func _begin_zayton() -> void:
+	# Start this vignette on arrival. Keep the standard merchant origin intact.
+	var candidates := CharacterGeneratorCore.generate_slate([db.get_record("merchant")],
+		[db.get_record("era-1292")], db.get_table("character_names"), _draw_rng.fork("zayton"), 1)
+	if not candidates.is_empty():
+		var merchant: Dictionary = candidates[0].duplicate(true)
+		merchant["start"] = "zayton"
+		_begin(merchant)
+
+
+func _begin_kinsay() -> void:
+	var candidates := CharacterGeneratorCore.generate_slate([db.get_record("cartographer")],
+		[db.get_record("era-1292")], db.get_table("character_names"), _draw_rng.fork("kinsay"), 1)
+	if not candidates.is_empty():
+		_begin(candidates[0])
 
 
 func _begin(archetype: Dictionary) -> void:
@@ -653,8 +695,9 @@ func _begin(archetype: Dictionary) -> void:
 		"year": START_JDN_Y, "month": 4, "day": 11})
 	clock = WorldClock.new(GameDate.from_gregorian(int(start_date.get("year", START_JDN_Y)),
 		int(start_date.get("month", 4)), int(start_date.get("day", 11))).jdn)
-	rng = Rng.new("run:%s:%d" % [archetype.get("candidate_id", archetype.get("id", "x")),
-		clock.date.jdn])
+	_run_rng_seed = "run:%s:%d" % [archetype.get("candidate_id", archetype.get("id", "x")),
+		clock.date.jdn]
+	rng = Rng.new(_run_rng_seed)
 	executor = EffectExecutor.new()
 	conditions = ConditionEvaluator.new(db)
 	events = EventMachine.new(db, conditions, executor)
@@ -709,6 +752,13 @@ func _begin(archetype: Dictionary) -> void:
 		"op": "reveal_city", "value": String(state.city), "level": 3,
 		"reason": "character-start-city",
 	}]
+	var past: Dictionary = archetype.get("opening_past", {})
+	if not past.is_empty():
+		# Funds and fate already came from the displayed candidate snapshot.
+		state.character["opening_past"] = past.duplicate(true)
+		if int(past.cargo) != 0:
+			opening_effects.append({"op": "cargo_slots", "value": int(past.cargo),
+				"reason": "character-starting-panniers"})
 	for known_city in archetype.get("knownCities", []):
 		opening_effects.append({
 			"op": "reveal_city", "value": String(known_city), "level": 1,
@@ -967,6 +1017,15 @@ func _build_map() -> void:
 	_city_view.setup(db)
 	add_child(_city_view)
 	_city_view.site_chosen.connect(_on_site_chosen)
+	_south_market = preload("res://game/zayton/market.gd").new()
+	add_child(_south_market)
+	_south_market.paid.connect(func():
+		_refresh_hud()
+		_sync_city_status()
+		_autosave())
+	_city_view.visit_requested.connect(func(place: String):
+		_south_market.visit(place, state, executor))
+	_city_view.walk_requested.connect(_open_walk)
 	_city_view.leave_requested.connect(_close_city)
 	_city_view.market_requested.connect(_open_market)
 	_city_view.bag_requested.connect(_open_bag)
@@ -988,6 +1047,13 @@ func _build_map() -> void:
 	scrim.set_anchors_preset(Control.PRESET_FULL_RECT)
 	scrim.color = Palette.scrim_color()
 	_dialog_layer.add_child(scrim)
+	_port_shot = TextureRect.new()
+	_port_shot.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_port_shot.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	_port_shot.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_port_shot.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_port_shot.hide()
+	_dialog_layer.add_child(_port_shot)
 
 	var centre := CenterContainer.new()
 	centre.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -1169,6 +1235,9 @@ func _modal_entries() -> Dictionary:
 	if _hire_ui != null and is_instance_valid(_hire_ui) and _hire_ui._layer != null:
 		layers.append(_hire_ui._layer)
 		closers.append(_hire_ui._on_cancel)
+	if is_instance_valid(_south_market):
+		layers.append(_south_market)
+		closers.append(_south_market.close)
 	return {"layers": layers, "closers": closers}
 
 
@@ -1193,6 +1262,8 @@ func _modal_focusables(node: Node, out: Array[Control]) -> void:
 func _process(_delta: float) -> void:
 	var modal := _top_modal()
 	var in_city := _city_view != null and _city_view.visible
+	if _map != null:
+		_map.visible = not in_city
 	if _controls != null:
 		_controls.visible = modal == null and not in_city
 	if _right_spine != null:
@@ -1706,6 +1777,10 @@ func _input(event: InputEvent) -> void:
 		if event.keycode == KEY_ESCAPE:
 			_unhandled_key_input(event)
 			return
+		if modal == _dialog_layer and not event.is_command_or_control_pressed() and not event.alt_pressed:
+			if _dialog.shortcut(event.keycode):
+				get_viewport().set_input_as_handled()
+				return
 		if event.keycode == KEY_TAB:
 			var targets: Array[Control] = []
 			_modal_focusables(modal, targets)
@@ -1810,6 +1885,11 @@ func _refresh_controls() -> void:
 
 
 func _refresh_hud() -> void:
+	# Choices can advance time outside the travel and market screens too.
+	if clock.date.jdn != state.jdn:
+		clock = WorldClock.new(state.jdn)
+		if _audio_ready():
+			_audio.set_jdn(state.jdn)
 	var used := 0
 	for n in state.goods.values():
 		used += int(n)
@@ -1892,7 +1972,8 @@ func _arrive() -> void:
 	# this is the safety net for the openings that don't.
 	travel.ensure_way_out(state, clock.month())
 	_refresh_hud()
-	_autosave()
+	_reading_checkpoint = {}
+	_pending_pages_in_sequence = 0
 	if _audio_ready(): _audio.set_jdn(state.jdn)
 	var city := db.get_record(state.city)
 	var ctx := _ctx()
@@ -1900,6 +1981,11 @@ func _arrive() -> void:
 	# gives way to the entry art or the city itself. Clear it unconditionally
 	# so a held plate can never sit over the arrival screen.
 	_hide_transit()
+	# In Hangzhou the two baskets can be approached on foot at the quay.
+	if state.city == "kinsay":
+		_autosave()
+		_open_city()
+		return
 	# Prefer a dedicated entry plate when one exists.
 	var entry_art := MapArt.city_entry(String(city.get("id", "")))
 	if entry_art != null and _transit_layer != null:
@@ -1914,6 +2000,9 @@ func _arrive() -> void:
 			if entry_generation == _transit_generation and is_instance_valid(_transit_layer):
 				_hide_transit())
 	var ev := events.pick("entry", state, rng, ctx)
+	if not ev.is_empty():
+		_reading_checkpoint = {"entry": ev.id}
+	_autosave()
 	if _audio_ready(): _audio.set_place(city, ev if not ev.is_empty() else {})
 	if ev.is_empty():
 		_open_city()
@@ -1961,6 +2050,8 @@ func _on_dialog_choice(index: int) -> void:
 
 func _on_event_dismissed() -> void:
 	_dialog_layer.visible = false
+	var was_reading := not _reading_checkpoint.is_empty()
+	_reading_checkpoint = {}
 	# A result page that was shown ahead of a queued consequence: the chain
 	# fires now, on the player's own "continue". If nothing is left to chain,
 	# fall through to the normal city flow — a dismissal must never strand
@@ -1969,9 +2060,13 @@ func _on_event_dismissed() -> void:
 		_result_then_chain = false
 		if _show_next_pending_event():
 			return
+	# Journey completion and advancing the queue save their own checkpoints.
+	if was_reading and state.active_journey.is_empty():
+		_autosave()
 	# “先不动手” pauses a committed consequence instead of silently hiding a
 	# durable active_event with no way back to it.
-	if state != null and state.active_event == String(_current_event.get("id", "")):
+	if state != null and not state.active_event.is_empty() \
+			and state.active_event == String(_current_event.get("id", "")):
 		_show_pending_pause()
 	elif state != null and not state.active_journey.is_empty():
 		_complete_journey()
@@ -2076,7 +2171,7 @@ func _open_ending() -> void:
 		_city_name(state.start_city) if not state.start_city.is_empty() else I18n.t("ui.not_started"),
 		_city_name(state.city)] + "\n"
 	lines += ind + I18n.t("ui.ending.ledger") % [
-		int(state.coins / Market.FEN), state.retainers.size(), state.codex.size()] + "\n"
+		Panels.money(state.coins), state.retainers.size(), state.codex.size()] + "\n"
 	lines += "\n[color=#6a5a48]%s[/color]\n\n" % I18n.t("ui.ending.named")
 	lines += ind + "[b]%s[/b]\n" % I18n.t(String(e.get("name", "")))
 
@@ -2126,15 +2221,10 @@ func _confirm_ending() -> void:
 	if not sid.is_empty():
 		executor.execute(state, [{"op": "sticker", "value": sid,
 			"reason": "ending-%s" % e.get("id", "")}], {"rng": rng, "event_id": "ending"})
-		var sticker_art := MapArt.sticker_icon(sid)
-		if sticker_art != null:
-			var tr := TextureRect.new()
-			tr.texture = sticker_art
-			tr.custom_minimum_size = Vector2(72, 72)
-			tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-			tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-			tr.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-			(_ending_ui["box"] as VBoxContainer).add_child(tr)
+		var preview := _ending_ui.get("sticker_preview") as TextureRect
+		if is_instance_valid(preview):
+			preview.custom_minimum_size = Vector2(72, 72)
+		_autosave()
 	_say("[color=#4a6a4a]· %s[/color]" % (I18n.t("log.journey_ended") % I18n.t(String(e.get("name", "")))))
 	_refresh_hud()
 
@@ -2432,6 +2522,52 @@ func _ensure_book_reader() -> void:
 				_book_layer.visible = false)
 
 
+func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
+	var scenes := VoyageLog.entries(state, db, finished)
+	if scenes.is_empty():
+		return
+	var zh := I18n.lang() == "zh"
+	var caption := "未完的约定" if zh else "Promises to keep"
+	if finished:
+		caption = "走过的路" if zh else "Completed voyages"
+	list.add_child(Panels.heading(caption))
+	for scene in scenes:
+		var opening := db.get_record(VoyageLog.first_id(scene))
+		var place := _city_name(scene.when.cities[0])
+		var line := I18n.t(opening.title) + "   →   " + place + " · " + I18n.t(scene.title)
+		if finished:
+			line += "\n" + I18n.t(scene.choices[0].resultText)
+		else:
+			line += "  " + String(scene.id).get_slice("-", 3).left(1) + "/5"
+		var note := Panels.label(line, UiScale.ui(), Palette.ink())
+		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		list.add_child(note)
+
+
+func _add_voyage_starts(list: VBoxContainer) -> void:
+	var leads: Array[String] = []
+	for event in db.get_table("events"):
+		var id := String(event.id)
+		if not id.begins_with("ev-voyage-") or not id.ends_with("-1") or state.once_fired.get(id, false):
+			continue
+		var city_id := String(event.when.cities[0])
+		var label := _city_name(city_id) + "   ·   " + I18n.t(event.title)
+		if city_id == state.city:
+			leads.push_front("◆ " + label)
+		else:
+			leads.append(label)
+	if leads.is_empty():
+		return
+	var caption := "打听沿途的故事" if I18n.lang() == "zh" else "Ask about other voyages"
+	var note := Panels.label("\n".join(leads), UiScale.ui(), Palette.ink())
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	note.visible = false
+	var toggle := Panels.styled_button(caption + "  (%d)" % leads.size(), func(): note.visible = not note.visible)
+	toggle.name = "VoyageLeads"
+	list.add_child(toggle)
+	list.add_child(note)
+
+
 func _open_bag() -> void:
 	var list: VBoxContainer = _bag["list"]
 	for c in list.get_children():
@@ -2443,6 +2579,7 @@ func _open_bag() -> void:
 			I18n.t(person_name), I18n.t(String(role.get("name", "")))],
 			UiScale.body(), Palette.ink()))
 
+	_add_voyage_log(list, false)
 	var here := db.get_record(state.city)
 	var rows := 0
 	for gid in state.goods:
@@ -2450,10 +2587,14 @@ func _open_bag() -> void:
 		if g.is_empty():
 			continue
 		var n := int(state.goods[gid])
-		var worth := _market.sell_price(g, here, state.jdn, state.seed) if here.has("market") else 0
 		var line := I18n.t("ui.cargo.bulk_line") % [I18n.t(g.get("name", "")), n, int(g.get("bulk", 1)) * n]
-		if worth > 0:
-			line += I18n.gap() + I18n.t("ui.cargo.sell_here") % int(worth / Market.FEN)
+		if here.has("market"):
+			var basis: Dictionary = state.purchases.get(gid, {})
+			if int(basis.get("granted", {}).get(state.city, 0)) > 0:
+				line += I18n.gap() + I18n.t("ui.market.local_grant")
+			else:
+				var offer := _market.proceeds(g, here, state.jdn, state.seed, String(basis.get("band", "")))
+				line += I18n.gap() + I18n.t("ui.cargo.sell_here") % Panels.money(offer.net)
 		list.add_child(_icon_line(MapArt.goods_icon(String(gid)), line))
 		rows += 1
 
@@ -2467,7 +2608,7 @@ func _open_bag() -> void:
 
 	list.add_child(Panels.label("", UiScale.ui(), Palette.ink()))
 	list.add_child(Panels.label(I18n.t("ui.cargo.purse_line") % [
-		_market.cargo_used(state), state.cargo_slots, int(state.coins / Market.FEN)],
+		_market.cargo_used(state), state.cargo_slots, Panels.money(state.coins)],
 		UiScale.ui(), Palette.ink_soft()))
 	# Learned arts and the codex belong here too — they are what the journey
 	# actually accumulates.
@@ -2479,6 +2620,8 @@ func _open_bag() -> void:
 			PackedStringArray(arts)), UiScale.ui(), Palette.ink_soft()))
 	list.add_child(Panels.label(I18n.t("ui.bag.codex_stickers") % [
 		state.codex.size(), state.stickers.size()], UiScale.ui(), Palette.ink_soft()))
+	_add_voyage_starts(list)
+	_add_voyage_log(list, true)
 	_bag["layer"].visible = true
 	Motion.crossfade_in(_bag["layer"], 0.18)
 
@@ -2673,8 +2816,44 @@ func _open_city() -> void:
 		_audio.set_place(c)
 	_city_view.visible = true
 	_city_view.show_city(c, state, conditions, _ctx())
-	_city_view.set_journey_guide(_journey_guide_text(c))
 	_sync_city_status()
+	if state.city == "kinsay":
+		_open_walk()
+	elif is_instance_valid(_walk):
+		_city_view.set_walking(false)
+		_walk.queue_free()
+		_walk = null
+
+
+func _open_walk() -> void:
+	if state.city != "kinsay" or not state.active_journey.is_empty():
+		return
+	if not is_instance_valid(_walk):
+		_walk = preload("res://game/kinsay/walk.gd").new()
+		_walk.name = "KinsayWalk"
+		_walk.blocked = func(): return _top_modal() != null
+		_walk.city_requested.connect(_show_city_menu)
+		_walk.event_requested.connect(_on_site_chosen)
+		_walk.market_requested.connect(_open_market)
+		_walk.changed.connect(_on_walk_changed)
+		_city_view.add_child(_walk)
+	_city_view.set_walking(true)
+	_walk.bind(state, db, conditions, executor, _ctx(), _walk_restore)
+	_walk_restore = {}
+
+
+func _show_city_menu() -> void:
+	_walk.hide()
+	_city_view.set_walking(false)
+	_city_view.show_city(db.get_record(state.city), state, conditions, _ctx())
+	_city_view.focus_walk_button()
+
+
+func _on_walk_changed() -> void:
+	_refresh_hud()
+	_sync_city_status()
+	if not _save("auto"):
+		_walk.warn_save()
 
 
 func _journey_guide_text(city: Dictionary, include_goal: bool = true) -> String:
@@ -2720,7 +2899,11 @@ func _autosave() -> void:
 
 func _save(slot: String) -> bool:
 	# Wall-clock time comes from the presentation layer; the kernel never reads it.
-	return SaveGame.write(slot, state, clock, {"archetype": _archetype_id},
+	var extra := {"archetype": _archetype_id, "run_rng_seed": _run_rng_seed,
+		"chain_page": _pending_pages_in_sequence, "reading": _reading_checkpoint}
+	if state.city == "kinsay" and is_instance_valid(_walk) and _walk.state == state:
+		extra["kinsay_view"] = _walk.street.snapshot()
+	return SaveGame.write(slot, state, clock, extra,
 		Time.get_datetime_string_from_system(true))
 
 
@@ -2736,11 +2919,23 @@ func _restore_document(doc: Dictionary) -> bool:
 	if back.is_empty():
 		return false
 	state = back["state"]
+	_hide_transit()
+	_travel_confirm_layer.hide()
+	_city_view.hide()
+	_current_event = {}
+	_reading_checkpoint = {}
+	_result_then_chain = false
+	if is_instance_valid(_walk):
+		_walk.hide()
+		_city_view.set_walking(false)
+	var view_data: Variant = back["extra"].get("kinsay_view", {})
+	_walk_restore = view_data if view_data is Dictionary else {}
 	clock = back["clock"]
 	_archetype_id = String((back["extra"] as Dictionary).get("archetype", _archetype_id))
 	# The RNG is reseeded from the saved seed, so a loaded world continues
 	# deterministically rather than diverging from the run that produced it.
-	rng = Rng.new(state.seed)
+	_run_rng_seed = String(back.extra.get("run_rng_seed", state.seed))
+	rng = Rng.new(_run_rng_seed)
 	# Older saves recorded these visits before their follow-on stories gained
 	# flags. Restore the prerequisites from the once-only visit history.
 	var legacy_site_flags := {
@@ -2786,7 +2981,7 @@ func _restore_document(doc: Dictionary) -> bool:
 	if _book_layer != null:
 		_book_layer.visible = false
 	_bag["layer"].visible = false
-	_pending_pages_in_sequence = 0
+	_pending_pages_in_sequence = maxi(0, int(back.extra.get("chain_page", 0)))
 	if _city_life_layer != null:
 		_city_life_layer.hide()
 	if CityLifeCore.retired(state):
@@ -2804,10 +2999,41 @@ func _restore_document(doc: Dictionary) -> bool:
 		# Populate it now; every route renders disabled with "journey in
 		# progress", which is the same state the roads panel shows mid-trip.
 		_show_roads(RoadPanelOrigin.RESUME)
-		if not _show_next_pending_event():
-			_complete_journey()
-	elif not _show_next_pending_event():
+	if _resume_reading(back.extra.get("reading", {})) or _show_next_pending_event():
+		return true
+	if not state.active_journey.is_empty():
+		_complete_journey()
+	else:
 		_open_city()
+	return true
+
+
+## An already applied choice must only replay the text, never its effects.
+## Absent or obsolete presentation data falls through to the durable FIFO.
+func _resume_reading(page: Variant) -> bool:
+	if not page is Dictionary or page.is_empty() or not state.active_event.is_empty():
+		return false
+	if page.has("entry"):
+		if not state.active_journey.is_empty() or not state.pending_events.is_empty():
+			return false
+		var entry := events.pick("entry", state, rng, _ctx())
+		if entry.is_empty() or entry.id != page.entry:
+			return false
+		_reading_checkpoint = page
+		_show_event(entry)
+		return true
+	var ev := db.get_record(String(page.get("event", "")))
+	var index := int(page.get("choice", -1))
+	var choices: Array = ev.get("choices", [])
+	if index < 0 or index >= choices.size():
+		return false
+	var key := String(choices[index].get("resultText", ""))
+	if key.is_empty() or key != page.get("result", "") or not I18n.has(key):
+		return false
+	_reading_checkpoint = page
+	_current_event = ev
+	_result_then_chain = not state.pending_events.is_empty()
+	_present_result(key, ev, index)
 	return true
 
 
@@ -2815,8 +3041,10 @@ func _sync_city_status() -> void:
 	if _city_view == null or not _city_view.has_method("set_status"):
 		return
 	var c := db.get_record(state.city)
+	if _city_view.visible:
+		_city_view.set_journey_guide(_journey_guide_text(c))
 	var g := clock.date.civil(String(c.get("culture", "latin")))
-	_city_view.set_status(int(state.coins / Market.FEN), _market.cargo_used(state),
+	_city_view.set_status(state.coins, _market.cargo_used(state),
 		state.cargo_slots, state.days_elapsed,
 		I18n.t("ui.date.full") % [g["year"], g["month"], g["day"]])
 
@@ -2900,14 +3128,29 @@ func _show_event(ev: Dictionary) -> void:
 			_audio.set_travel(route if not route.is_empty() else state.active_journey)
 		else:
 			_audio.set_place(c, ev)
-	art = MapArt.event_portrait(ev, culture)
+	_story_backdrop(ev, c)
+	art = MapArt.event_portrait(ev, culture) if not String(ev.id).begins_with("ev-zayton-") else null
 	_dialog_layer.visible = true
 	_dialog.show_event(ev, states, art, _pending_context())
-	# N3 — panel expands in place (rise fights CenterContainer layout).
-	Motion.parchment_expand(_dialog, 0.25)
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
 	if _audio_ready(): _audio.sfx("page")
+
+
+func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
+	var shot := preload("res://game/zayton/port.gd").shot(String(ev.id))
+	if shot == null:
+		shot = MapArt.event_scene(ev, city)
+	_port_shot.visible = shot != null
+	_port_shot.texture = shot
+	_dialog.location_key = String(city.get("name", "")) if state.active_journey.is_empty() else "ui.story.road"
+
+
+func _present_result(key: String, ev: Dictionary, index: int) -> void:
+	var city := db.get_record(state.city)
+	_story_backdrop(ev, city)
+	_dialog_layer.visible = true
+	_dialog.show_result(key, ev, index)
 
 
 func _pending_context() -> String:
@@ -3109,6 +3352,10 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 			},
 		], {"rng": rng, "event_id": "queued-event-resolved"})
 	_refresh_hud()
+	if state.pending_events.is_empty():
+		_pending_pages_in_sequence = 0
+	_reading_checkpoint = {} if result_text_key.is_empty() else {
+		"event": ev.id, "choice": index, "result": result_text_key}
 	# A committed choice may have changed the FIFO, active event, inventory or
 	# journey checkpoint. Save at this boundary so quitting between pages never
 	# rolls the player back to a choice that has already been applied.
@@ -3120,8 +3367,7 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 	# chain follows on dismissal, so no authored result ever goes unread.
 	if not result_text_key.is_empty() and not state.pending_events.is_empty():
 		_result_then_chain = true
-		_dialog_layer.visible = true
-		_dialog.show_result(result_text_key)
+		_present_result(result_text_key, ev, index)
 		return
 	if _show_next_pending_event():
 		return
@@ -3134,12 +3380,10 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 			return
 		# The result page must be dismissed before arrival; otherwise the player
 		# sees the city transition before they can read what the choice caused.
-		_dialog_layer.visible = true
-		_dialog.show_result(result_text_key)
+		_present_result(result_text_key, ev, index)
 		return
 	if not result_text_key.is_empty():
-		_dialog_layer.visible = true
-		_dialog.show_result(result_text_key)
+		_present_result(result_text_key, ev, index)
 		return
 	if _city_view.visible:
 		_city_view.show_city(db.get_record(state.city), state, conditions, _ctx())
@@ -3155,7 +3399,7 @@ func _show_next_pending_event() -> bool:
 			_skip_completed_consequence(state.active_event, true)
 		elif not resumed.is_empty():
 			_city_view.visible = false
-			_pending_pages_in_sequence += 1
+			_pending_pages_in_sequence = maxi(1, _pending_pages_in_sequence)
 			_show_event(resumed)
 			return true
 		else:
@@ -3204,9 +3448,9 @@ func _show_next_pending_event() -> bool:
 			"value": event_id,
 			"reason": "opened-queued-event",
 		}], {"rng": rng, "event_id": "consequence-queue"})
+		_pending_pages_in_sequence += 1
 		_autosave()
 		_city_view.visible = false
-		_pending_pages_in_sequence += 1
 		_show_event(next)
 		return true
 	_pending_pages_in_sequence = 0
@@ -3232,6 +3476,7 @@ func _skip_completed_consequence(event_id: String, clear_active: bool) -> void:
 
 
 func _show_pending_pause() -> void:
+	_hide_transit()
 	_dialog_layer.visible = false
 	_city_view.visible = false
 	_clear_panel()
@@ -3243,7 +3488,6 @@ func _show_pending_pause() -> void:
 
 
 func _continue_pending() -> void:
-	_pending_pages_in_sequence = 0
 	if _show_next_pending_event():
 		return
 	if not state.active_journey.is_empty():
@@ -3256,6 +3500,20 @@ func _continue_pending() -> void:
 ## the city, map, arrival and resume paths, each with a different safe return.
 ## Routes are deliberately rendered before optional city actions: the player
 ## asking "where can I go?" must see a destination without scrolling.
+func _road_budget(routes: Array) -> String:
+	return preload("res://game/ui/road_advice.gd").summary(state, travel, routes, TREATMENT_COST)
+
+
+static func _next_open_month(route: Dictionary, month: int) -> int:
+	var months: Array = route.get("season", {}).get("open", [])
+	if not months.is_empty() and month not in months:
+		for offset in range(1, 12):
+			var candidate := (month + offset - 1) % 12 + 1
+			if candidate in months:
+				return candidate
+	return 0
+
+
 func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	if CityLifeCore.retired(state):
 		_open_city_life()
@@ -3283,6 +3541,18 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	for route in travel.routes_from(state.city):
 		if travel.is_route_known(route, state):
 			known_routes.append(route)
+	var budget := _road_budget(known_routes)
+	if not budget.is_empty():
+		var notice := Panels.label(budget, UiScale.ui(), Palette.ink_soft())
+		notice.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_panel.add_child(notice)
+	var life_stage := String(state.life.get("stage", MortalityCore.STABLE))
+	if life_stage != MortalityCore.STABLE and not state.life.deceased:
+		var care := Panels.primary_button(I18n.t("ui.life.seek_care") % [
+				int(TREATMENT_COST / Market.FEN), TREATMENT_DAYS], _seek_care)
+		care.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		care.disabled = state.coins < TREATMENT_COST
+		_panel.add_child(care)
 	# Put unfamiliar destinations first so the route list suggests a clear way on.
 	known_routes.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
 		var a_dest := travel.other_end(a, state.city)
@@ -3311,8 +3581,10 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			btn.disabled = not av["ok"]
 			if not av["ok"]:
 				var rr: Array[String] = []
+				var next_month := _next_open_month(r, clock.month())
 				for reason in av["reasons"]:
-					rr.append(Panels.explain_reason(String(reason)))
+					rr.append(preload("res://game/ui/road_advice.gd").explain(
+						String(reason), state, next_month))
 				var why := I18n.list(PackedStringArray(rr))
 				btn.text += I18n.gap() + I18n.t("ui.why_fmt") % why
 				btn.tooltip_text = why
@@ -3331,16 +3603,10 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	# They are intentionally not duplicated above the route list.
 	_panel.add_child(Panels.rule())
 	_panel.add_child(Panels.heading(I18n.t("ui.city.explore_more")))
-	var life_stage := String(state.life.get("stage", MortalityCore.STABLE))
-	if life_stage != MortalityCore.STABLE:
-		var care := Panels.primary_button(I18n.t("ui.life.seek_care") % [
-				int(TREATMENT_COST / Market.FEN), TREATMENT_DAYS], _seek_care)
-		care.disabled = state.coins < TREATMENT_COST
-		_panel.add_child(care)
-		if life_stage in [MortalityCore.GRAVE, MortalityCore.DYING] \
+	if life_stage in [MortalityCore.GRAVE, MortalityCore.DYING] \
 				and not bool(state.life.get("legacy_prepared", false)):
-			_panel.add_child(Panels.translated_button("ui.life.prepare_legacy",
-				_prepare_legacy))
+		_panel.add_child(Panels.translated_button("ui.life.prepare_legacy",
+			_prepare_legacy))
 
 	var here_sites: Array = []
 	for site_id in here.get("sites", []):
@@ -3371,7 +3637,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 
 
 func _on_depart(route: Dictionary, mode: String) -> void:
-	_travel_confirm.open(route, mode, state.city, state)
+	_travel_confirm.open(route, mode, state.city, state, TREATMENT_COST)
 	_travel_confirm_layer.visible = true
 	Motion.parchment_expand(_travel_confirm, 0.22)
 
@@ -3452,10 +3718,12 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 	# the location changed. Checkpoint here so quitting inside a road event
 	# resumes that event and still completes the arrival afterwards.
 	_pending_pages_in_sequence = 0
+	_reading_checkpoint = {}
+	_result_then_chain = false
+	_refresh_hud()
+	_autosave()
 	if not state.pending_events.is_empty():
-		_save("auto")
 		if _show_next_pending_event():
-			_refresh_hud()
 			return
 		_complete_journey()
 		return
@@ -3483,6 +3751,7 @@ func _seek_care() -> void:
 	_say(I18n.t("ui.life.care_result") % [int(state.life.get("vitality", 100)),
 		I18n.t("life.stage.%s" % String(state.life.get("stage", MortalityCore.STABLE)))])
 	_refresh_hud()
+	_autosave()
 	_show_roads(RoadPanelOrigin.CITY)
 
 

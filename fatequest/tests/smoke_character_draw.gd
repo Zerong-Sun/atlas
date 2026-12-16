@@ -72,7 +72,16 @@ func _init() -> void:
 			_check(description != null and description.text == I18n.t(candidate.description)
 				and not description.text.begins_with("arch."),
 				language + ": identity background appears on the actual candidate card")
+			var past: Dictionary = candidate.opening_past
+			var preview := card.find_child("CharacterPast", true, false) as Label
+			var key := "ui.boot.past.%s" % past.id
+			_check(preview != null and I18n.t(key) != key and preview.text == I18n.t(key) % [
+				maxi(absi(int(past.cargo)), int(past.travel)), absi(int(past.coins)) / Market.FEN],
+				language + ": the card previews the exact cost and benefit")
 			var kit := card.find_child("CharacterKit", true, false) as Label
+			_check(kit != null and kit.text.contains(I18n.t("ui.boot.past.capacity") % (
+				WorldState.new().cargo_slots + int(past.cargo))),
+				language + ": the card shows the resulting cargo capacity")
 			_check(kit != null and kit.text.contains(str(int(candidate.startKit.coins) / Market.FEN))
 				and kit.text.contains(I18n.t("lang.%s" % candidate.startKit.languages[0])),
 				language + ": funds and language appear before the choice")
@@ -135,6 +144,10 @@ func _init() -> void:
 		var accept := cards.get_child(2).find_child("AcceptCharacterButton", true, false) as Button
 		scroll.ensure_control_visible(accept)
 		await _settle()
+		var forged := chosen.duplicate(true)
+		forged.startKit.coins += 1000
+		main._choose_character(forged, main._draw_count)
+		_check(main.state == null, language + ": a modified offer cannot start a run")
 		accept.pressed.emit()
 		await _settle()
 		_check(main.state != null and main.state.city == chosen.get("start", ""),
@@ -155,17 +168,24 @@ func _init() -> void:
 			language + ": displayed era and birth date set the actual clocks")
 		var saved := SaveGame.serialize(main.state, main.clock)
 		var restored := SaveGame.deserialize(saved)
+		_check(main.state.cargo_slots == WorldState.new().cargo_slots + int(chosen.opening_past.cargo)
+			and restored["state"].cargo_slots == main.state.cargo_slots
+			and restored["state"].character.opening_past == chosen.opening_past
+			and restored["state"].coins == main.state.coins and restored["state"].fate == chosen.fate,
+			language + ": past and its effects survive a save without reapplying")
 		_check(not restored.is_empty() and restored["state"].character.get("person_name", "")
 			== chosen.person_name and restored["state"].character.get("era_id", "") == chosen.era_id,
 			language + ": save and load preserve the chosen name and era")
 		main.queue_free()
 		await _settle()
-	# The third card was chosen above; verify the other two button bindings too.
-	for chosen_index in [0, 1]:
+	# Start all three offers from the same deterministic slate, verifying each
+	# adjustment in real gameplay rather than just checking the card labels.
+	var checked_pasts := {}
+	for chosen_index in [0, 1, 2]:
 		var main = load("res://game/screens/main.tscn").instantiate()
 		root.add_child(main)
 		await _settle()
-		main._draw_rng = Rng.new("position:%d" % chosen_index)
+		main._draw_rng = Rng.new("same-slate")
 		var begin := main._desk.get_node("OpeningLeaf/BeginNewJourneyButton") as Button
 		begin.pressed.emit()
 		await _settle()
@@ -175,12 +195,17 @@ func _init() -> void:
 			"AcceptCharacterButton", true, false) as Button
 		accept.pressed.emit()
 		await _settle()
+		checked_pasts[chosen.opening_past.id] = true
+		_check(main.state.coins == chosen.startKit.coins and main.state.fate == chosen.fate
+			and main.state.cargo_slots == WorldState.new().cargo_slots + int(chosen.opening_past.cargo),
+			"choice %d applies its displayed funds, fate and capacity" % chosen_index)
 		_check(main.state != null and main.state.city == chosen.start
 			and main.state.character.get("archetype_id", "") == chosen.id
 			and main.state.character.get("person_name", "") == chosen.person_name,
 			"candidate button %d starts its own person and city" % chosen_index)
 		main.queue_free()
 		await _settle()
+	_check(checked_pasts.size() == 3, "all three pasts playable on one slate")
 	for failure in failures:
 		printerr("FAIL: " + failure)
 	print("CHARACTER_DRAW: %s (%d failures; zh/en LARGE; 960x640 and 1280x720)" % [

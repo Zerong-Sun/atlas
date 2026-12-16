@@ -136,7 +136,7 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 		var branch: String = "pass" if roll < chance else "fail"
 		for e in ch.get(branch, {}).get("effects", []):
 			var ee: Dictionary = e.duplicate(true)
-			if String(ee.get("value", "")) == "$subject":
+			if ee.get("value") is String and ee["value"] == "$subject":
 				ee["value"] = dctx.subject
 			effects.append(ee)
 	else:

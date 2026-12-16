@@ -1,0 +1,86 @@
+extends SceneTree
+
+const Logbook = preload("res://core/world/voyage_log.gd")
+const Guide = preload("res://core/world/journey_guide.gd")
+var failures := 0
+
+func check(ok: bool, message: String) -> void:
+	if not ok:
+		printerr("FAIL ", message)
+		failures += 1
+
+func _init() -> void:
+	var db := ContentDb.new()
+	db.load_all()
+	var cond := ConditionEvaluator.new(db)
+	var exec := EffectExecutor.new()
+	var machine := EventMachine.new(db, cond, exec)
+	var travel := Travel.new(db, exec, cond)
+	var rng := Rng.new("stories")
+	var endings := {}
+	var cities := {}
+	var visited := {}
+	for start in db.get_table("events"):
+		if not start.id.begins_with("ev-voyage-") or not start.id.ends_with("-1"):
+			continue
+		for first in 2:
+			for turn in 2:
+				var s := WorldState.new()
+				s.seed = "stories"
+				s.jdn = GameDate.from_gregorian(1292, 5, 1).jdn
+				s.coins = 1000000
+				var scene: Dictionary = start
+				s.city = start.when.cities[0]
+				for stage in 5:
+					var city := db.get_record(s.city)
+					cities[s.city] = true
+					visited[scene.id] = true
+					check(scene.id in city.sites, scene.id)
+					check(scene in machine.candidates("site", s), scene.id)
+					if stage > 0:
+						var hint := Guide.next_step(s, city, db, cond, travel, {}, 5)
+						check(hint.get("site") == scene.id, scene.id + " guide")
+					var pick := first if stage == 0 else (turn if stage == 3 else 0)
+					check(machine.choose(scene, pick, s, rng).resolved, scene.id)
+					check(scene not in machine.candidates("site", s), scene.id + " once")
+					s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
+					var active := Logbook.entries(s, db)
+					if stage == 4:
+						check(active.is_empty(), scene.id)
+						check(Logbook.entries(s, db, true) == [scene], scene.id + " finished")
+						endings[scene.id] = true
+						break
+					check(active.size() == 1, scene.id + " journal")
+					if active.is_empty():
+						break
+					scene = active[0]
+					check(not cond.evaluate(scene.when, s, {}), scene.id + " wrong city")
+					var dest: String = scene.when.cities[0]
+					var step := Guide.next_step(s, city, db, cond, travel, {}, 5)
+					check(step.get("destination") == dest, scene.id + " route")
+					# Use real fares, seasons and compatible transport. The travel tests
+					# exercise incidental road encounters separately from the city arcs.
+					var arrived := false
+					for road in travel.routes_from(s.city):
+						if travel.other_end(road, s.city) != dest:
+							continue
+						for wait_month in 13:
+							for mode in road.modes:
+								if not travel.availability(road, s, WorldClock.new(s.jdn).month(), mode).ok:
+									continue
+								var before := s.coins
+								var trip := travel.depart(road, mode, s, rng)
+								arrived = trip.ok and s.city == dest and s.coins == before - trip.cost
+								s.pending_events.clear()
+								exec.execute(s, [{"op":"end_journey","value":true,"reason":"test"}])
+								break
+							if arrived:
+								break
+							s.jdn += 30
+						break
+					check(arrived, scene.id + " no usable transport")
+					if not arrived:
+						break
+	check(cities.size() == 103 and visited.size() == 264 and endings.size() == 96, "coverage")
+	print("VOYAGES cities=", cities.size(), " scenes=", visited.size(), " endings=", endings.size(), " failures=", failures)
+	quit(1 if failures else 0)

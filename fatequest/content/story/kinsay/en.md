@@ -2,11 +2,10 @@
 unit: kinsay
 lang: en
 role: source
-status: reviewed
-voice: yule
+status: draft
+voice: authored
 notes: >
-  Observational register after the Yule-Cordier translation: second person,
-  present tense, no modern vocabulary, no interiority. See LORE_PIPELINE §4.
+  Bilingual adaptation. See docs/narrative/kinsay.md for sources and invented scenes.
 ---
 
 ## city.kinsay.name
@@ -15,418 +14,442 @@ Kinsay
 
 ## ev.kinsay.a.body
 
-At a bridge near the landing, the repairer Ming pulls a worn wooden wedge from beneath a railing. His daughter puts down a basket of replacement wedges and asks why the boatmen complained again. “They hear the railing rattle when they pass underneath,” he says. “I promised I would fix it before a child puts a hand through the gap.” She hands him a wedge and checks the fit while he taps it in. The bridge carries people to a market on one bank and boats pass below it all morning.
+“Twelve thousand stone bridges in Kinsay, they say.”
 
-You ask why he has left one plank unfastened. Ming says a barge carrying tall crates is due after noon. “I need to make sure its load clears the bridge before I close that side.” His daughter points out that a cart driver is already waiting to cross. Ming calls across to the driver and explains the delay. The man says he can take the next bridge if Ming tells him which slope is easier for a laden cart. Ming turns to you: “You have time to look around. Tell me what the crossing is like from the water or the road.”
+Ming pokes his head out under the rail. “Who counted? I look after seven. By the time I’ve walked them all I’m late for supper again.”
+
+His daughter waves from a skiff. “Father! Number eight wants you!”
+
+A mule cart blocks the approach. Below, a boat waits to pass. “Which way are you going?” Ming calls. “Find out who’s holding up whom!”
 
 ## ev.kinsay.a.choice.boat
 
-Pay 2 silver and spend a day seeing the bridge from a hired boat
+Hire a boat for 2 silver and spend a day below the bridges
 
 ## ev.kinsay.a.choice.tower
 
-Climb the drum tower and ask about the way to Suju
+Climb the drum tower and locate Suju
 
 ## ev.kinsay.a.choice.walk
 
-Spend a day crossing the bridges on foot
+Spend a day counting on foot
 
 ## ev.kinsay.a.title
 
-The Bridge Repairer
+Counting Bridges
 
 ## ev.kinsay.b.body
 
-In the market, a pepper merchant named Qiao has two ledgers open beside the scales. His nephew carries a damp sack in from the landing and wants to put it with the dry stock. “Feel the seam,” Qiao tells him. “If it is wet, we open it first.” The boy thinks the boat took on water. Qiao asks him to find the boatman before he decides what happened. The boatman comes over and explains that rain ran under the awning while the cargo was being unloaded.
+“A customs man reckons Kinsay eats forty-three loads of pepper a day.” Qiao nods at the noodle shop. “They must use a whole load themselves.”
 
-You ask why the merchant keeps two books. One records what came by boat; the other records what he has actually dried and sold. “A buyer needs to know which lot he is taking,” Qiao says. The nephew spreads the wet pepper on a mat and asks if it can still be sold. “After it dries, we will check it again. Until then, keep the bags apart.” A bathhouse worker stops by to ask whether the boy is joining the family meal later. Qiao points across the lane: “There is hot water there if you want to rest after the market.”
+A volley of sneezes. A cook’s hand slips and half a jar goes into the pot.
+
+When Qiao stops laughing he nudges two dry bales onto the scale. “A hundred and eight silver each. If you’re eating first, ask for extra water.”
 
 ## ev.kinsay.b.choice.bath
 
-Pay 1 silver for a bath and meal; stay a day
+Spend a day and 1 silver on a hot bath and noodles
 
 ## ev.kinsay.b.choice.count_pepper
 
-Check the incoming ledger and ask about the port of Zayton
+“Where do you buy?” Locate Zayton
 
 ## ev.kinsay.b.choice.pepper
 
-Pay 216 silver for two merchant lots of pepper
+Buy both lots for 216 silver
 
 ## ev.kinsay.b.title
 
-A Pepper Merchant’s Ledger
+Who Eats Forty-Three Loads of Pepper?
 
 ## ev.kinsay.c.body
 
-At the West Lake, a boatwoman named Lan is washing cups at the shore. Her younger brother has promised a family a boat for an evening gathering, but he has tied the awning so low that their elderly aunt cannot sit upright. “You were thinking of the wind,” Lan says, lifting one corner. “She was thinking of her back.” He reties it higher and asks you to hold the pole while he works. Their aunt arrives carrying a small packet of snacks and tests the seat before approving it.
+An embroidered shoe drops from the roof into an empty dish.
 
-You ask whether the family is going far. “Only as far as the lanterns,” the aunt says. “I want to hear my niece play before everyone goes back to work.” Lan takes a pipa from its cloth cover and checks a string. Her brother offers to take you around the lake on another boat if you want to spend the day afloat. The aunt suggests a seat on the bank if you would rather listen from shore. As they speak, the first lantern is lit, and Lan's brother calls out to the family waiting by the steps.
+“Pass it up, would you?”
+
+You lean out of the window. Lan stands on the flat roof, pole in hand. Through the painted shutters across the table you can see laundry drying beneath a pagoda on the far shore.
+
+“Five silver for the day. Give me my shoe back and the music’s free.”
 
 ## ev.kinsay.c.choice.boat
 
-Pay 5 silver and spend a day on the lake by boat
+Charter the boat for a day for 5 silver
 
 ## ev.kinsay.c.choice.moonlight
 
-Wait on shore for the moon to rise
+Wait for the moon to fall into the dish
 
 ## ev.kinsay.c.choice.watch
 
-Stay on shore and listen to Lan play
+Pass up the shoe and listen from shore
 
 ## ev.kinsay.c.title
 
-A Boat by the Lake
+Someone on the Roof
 
 ## ev.kinsay.entry.body
 
-At a canal landing, a woman lifts two baskets of porcelain from a small boat. Her son has tied the cords tightly, but the upper basket rocks each time someone steps across the gangplank. “Hold the rail for me,” she says. “The bowls are for my sister's shop. She has already promised them to a wedding family.” Her son protests that he checked the knot twice. She sets the basket down and asks him to show her where the cord crosses the rim. He finds the loose part himself and pulls it through again.
+“Underneath! Don’t pull the cord!”
 
-You ask where a newcomer should go first. “If you have goods, the clerks are beside the next landing,” she says. “If you want to know how the city works, ask the boatmen; they hear every household's news.” Her son points toward a lane where a market awning is being raised. “And if you need a bowl for supper, Mother will tell you which ones you can actually afford.” She laughs, then tells him to carry the lighter basket to his aunt. He waits while she checks the knot one last time.
+A heavy basket lands in your arms. Dozens of bowls chatter in their beds of straw.
+
+Xiuniang lifts the lid. Pairs of fish cover the bowls on top. A pair of mandarin ducks peeks out underneath.
+
+“Oh, no. Two weddings on the island today. I’m supplying both.”
+
+To a crash of gongs the first bridal boat shoots out from under the bridge. Xiuniang eyes the endless line at the freight desk. “Waiting to land your goods too?”
 
 ## ev.kinsay.entry.choice.customs
 
-Spend two days with the landing clerks and declare your goods
+Join the customs queue on the quay
 
 ## ev.kinsay.entry.choice.lore
 
-Stay a day and ask the boatmen about the city
+See the city from the boat
 
 ## ev.kinsay.entry.choice.market
 
-Spend a day at the market and buy a Dehua porcelain lot for 145.8 silver
+“Any Dehua porcelain left? I’ll take a piece.”
 
 ## ev.kinsay.entry.title
 
-At the Canal Landing
+One Basket, Two Brides
 
 ## ev.ev_kinsay_entry.choice_1_result
 
-The clerk weighs your load and has you check the name written against it. The queue and inspection take two days. The woman from the landing returns with her sister, who needs help finding a missing carrier. A grain boatman overhears and calls you over with a useful name.
+Two days later the wedding boats are unloading empty wine jars. You know your way round Kinsay now. Xiuniang is back, with a heap of returned bowls at her feet.
 
 ## ev.ev_kinsay_entry.choice_2_result
 
-You spend a day listening to the boatmen as they mend rope and unload baskets. One tells you which bridge floods after heavy rain; another remembers when the market moved its fish stalls. A porter hears your questions and offers to show you how the landing keeps track of incoming boats.
+One push of the pole takes you past three back doors. A rice shop passes out empty sacks, a tavern a dinner box. At the third a cat hops aboard for half the ride. By nightfall you’re at the east landing.
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-You spend the day moving between stalls with the woman and her son. She lets you inspect a merchant lot of Dehua porcelain, checks each piece against its packing list, and watches you pay 145.8 silver for the full lot. Her son helps tie the load so the bowls will travel safely.
+Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain arrives at the landing, yours for 145.8 silver. You peek under the lid. Not a bird in sight.
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 
-You pay thirty silver and spend three days with the temple reader. She has you say each question clearly before casting the paired wooden pieces, then asks what you understood from their fall. On the last day she lets you answer a visitor while she listens. She invites you back before you leave the city.
+The first day you ask. The second her aunt laughs. On the third the girl finally tells the truth. The person she’s chasing never boarded.
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_2_result
 
-The temple reader shows you the paired wooden cups and explains what visitors ask of them. A child waiting with his mother asks why the pieces sometimes land alike; she asks him what he would do if his own question were unclear. You leave knowing where to find her if you want to learn more.
+She sets both flat faces upward. “A laughing cast. See the two wide grins?” The girl tries to hold back, then joins in.
 
 ## ev.ev_kinsay_a.choice_1_result
 
-You pay two silver for a boat and spend the day passing under the bridges. Ming and his daughter call down whenever the railing sounds loose. By afternoon you can tell him which crossing rattles in the current, and he asks you to return when the repair is finished.
+From below it’s plain. The driver is fishing for his hat and the boatman dares not hit his pole. You scoop up the hat, pass it over and make a sketch of the scene.
 
 ## ev.ev_kinsay_a.choice_2_result
 
-You walk the crossings for a day, carrying a note from Ming to the cart driver at the gentler slope. When you return, the daughter has marked two loose planks in charcoal. Ming promises to replace them before the next market morning.
+Nine by dusk. Ming’s daughter takes one look at your sketch. “This one here. Once going out, once coming back.”
 
 ## ev.ev_kinsay_a.choice_3_result
 
-From the drum tower you see the bridge repair and the landing in one glance. A watchman points out the district where travellers ask about Suju. He names the city and tells you which landing can arrange the next leg.
+From above, the bridges seem to touch. The watchman points north. “Suju’s that way. Hasn’t that cart moved yet?”
 
 ## ev.ev_kinsay_b.choice_1_result
 
-Qiao checks two dry merchant lots against his ledger, then has his nephew tie them separately. You pay 216 silver and take both lots. The nephew writes your mark beside the sale so he can find the proper entry if you return.
+Both lots are weighed and sealed when the noodle cook arrives. “Sold,” says Qiao, spreading his hands. “Try a lighter touch!”
 
 ## ev.ev_kinsay_b.choice_2_result
 
-You pay one silver and spend the day between the bathhouse and the market meal. The nephew comes in after putting the pepper under cover. He admits he judged the boatman too quickly, and Qiao asks him to carry the dry ledger home before the evening rain.
+A quarter of an hour in the steaming bathhouse and not a drop of sweat. Two bites of noodles do the trick.
 
 ## ev.ev_kinsay_b.choice_3_result
 
-Qiao shows you the incoming entries and names Zayton as the seaport used by one of his suppliers. His nephew finds the matching seal on a sack. You note the port so you can ask about it when choosing your next journey.
+Qiao circles Zayton on your map. “Smell your sleeves when you get there. Same as this.”
 
 ## ev.ev_kinsay_c.choice_1_result
 
-You pay five silver for the boat and spend the day on the lake. Lan’s brother learns to leave the awning high enough for every passenger; by evening he can retie it without being reminded. Lan invites you back when she next plays by the shore.
+Midway across the lake, Kinsay fills one long window. Lan’s brother snaps the shutter closed. When he opens it again the city is gone. Green hills fill the frame.
 
 ## ev.ev_kinsay_c.choice_2_result
 
-You stay on the bank while Lan plays for her aunt’s family. When the song ends, her brother brings the washed cups ashore and asks whether the sound carried clearly across the water. You tell him it did.
+Lan sits cross-legged on the roof to play her pipa. Everyone on shore looks up. Her passengers can see only a pair of shoes.
 
 ## ev.ev_kinsay_c.choice_3_result
 
-You wait on shore as the moon rises. The aunt shares a little of her snack and asks about the water near your home. You tell her what you remember; Lan listens as she wraps the pipa. When they leave, her brother keeps a lantern lit on the steps until the last passenger is ashore.
+A deckhand pours water into the dish. Just as the moon slips in, the boat comes to rest. A perfect circle.
 
 ## ev.ev_kinsay_consequence_a.title
 
-The Carrier on the Landing
+Two Bowls Short
 
 ## ev.ev_kinsay_consequence_a.body
 
-When you finish at the clerks’ table, the woman with the porcelain baskets is still looking for her sister’s carrier. A grain boatman named Wu puts down his pole and calls to her son: “Did he say which bridge he would cross?” The boy remembers a noodle stall with a red sign, but not its name. Wu knows the stall and says the carrier may be waiting at the wrong landing. You ask why he is helping when his own boat is due to leave. “His father helped me once when the current took my rope,” Wu says. “I can spare a few words.”
+Both families have complained. One got two extra fish bowls. The other is short a pair of ducks. The porter swore the count was right and vanished.
 
-Wu has a clerk’s name written on the back of an old delivery slip. The clerk can tell them which baskets were registered at the other landing. The woman asks you to carry the note or keep the name until she has checked the noodle stall. Her son offers to run, and she tells him to take the bridge with the gentler steps: one basket has already been damaged today. Wu waits for your answer with the slip in his open hand.
+Wu squats on the steps eating noodles. “Want the porter? Try the noodle stall. Want compensation? Find the man who witnessed the loading. Here, he left a note.”
 
 ## ev.ev_kinsay_consequence_a.choice_1
 
-Take Wu’s note and ask who can verify the delivery
+“Let me see. Who was there?”
 
 ## ev.ev_kinsay_consequence_a.choice_1_result
 
-Wu names the clerk at the other landing and explains where his desk stands. The woman sends her son to the noodle stall while you hold the note. Wu asks you to bring back any answer before his grain boat leaves.
+Just a thumbprint. Wu sets down his bowl. “Come along. The fellow who left that print is missing the tip of his thumb.”
 
 ## ev.ev_kinsay_consequence_a.choice_2
 
-Let the family check the noodle stall first
+Catch the porter at the noodle stall
 
 ## ev.ev_kinsay_consequence_a.choice_2_result
 
-The woman folds the note and takes her son across the bridge. Wu returns to his boat, but he promises to stay at the landing until she has called back. You part with them while the search is still under way.
+There he is. He unties a bundle from each end of his pole. “Broke two. Bought these to replace them. Do the ducks look right?”
 
 ## ev.ev_kinsay_consequence_a_resolution.title
 
-A Name on the Delivery Slip
+Half a Thumbprint
 
 ## ev.ev_kinsay_consequence_a_resolution.body
 
-The clerk at the second landing finds the entry: the carrier brought the sister’s empty baskets here, then went to the noodle stall to wait for the full ones. The woman had assumed he would be waiting at the first landing. You return with the explanation just as her son comes back from the stall. “He is there,” the boy says, out of breath. “And he has not eaten.” The woman sends him back with a bowl of noodles while she checks the porcelain once more.
+The east landing clerk holds up his thumb. A perfect match.
 
-Wu wants the clerk’s name returned to the delivery slip so the family can use it next time. He also says you can take the afternoon to learn how the two landings divide the work. The woman hears this and says, “You have already spent enough time on our bowls. If you stay, at least eat with us.” Her son is already trying to carry both baskets, so she takes one from him and waits while you decide what to do next.
+“I saw both baskets aboard. They changed boats at the west landing. I won’t answer for what came after.” He pushes the brush at you. “If you put down my name, put down East Landing too.”
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_1
 
-Return the clerk’s name to the family’s delivery slip
+Give Xiuniang the witness’s name and landing
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_1_result
 
-You write the name and landing clearly on the slip. The woman checks it with Wu, then folds it into her basket cover. Next time her carrier crosses to the wrong side, she knows whom to ask.
+Xiuniang takes the slip straight to the west landing. The clerk exhales and finally lets his hand out of his sleeve.
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2
 
-Stay another day to learn both landings’ routine
+Spend a day following a transfer
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2_result
 
-You stay through the next day’s arrivals. Wu shows you which boats unload grain first and where fragile bowls are carried ashore. At supper the woman’s sister thanks you and gives her son the task of keeping tomorrow’s delivery slip.
+Freight off in the east, passengers aboard in the west. In a day among the baskets you watch one load change shoulders twice without touching the ground.
 
 ## ev.ev_kinsay_consequence_b.title
 
-The Porter’s Boat List
+Rice After Dark
 
 ## ev.ev_kinsay_consequence_b.body
 
-The porter who heard you questioning the boatmen is called A-sheng. He keeps a board of arriving boats under the landing awning. This morning his younger sister has copied one boat name twice and left another blank. She says the two boatmen both called out at once. A-sheng asks her to read each mark back to him before the boats leave. You wait while they compare the names with the ropes tied along the bank.
+Sheng is waving a white cloth in the dark. “Stop!” calls his sister. “The book says all the rice is in.”
 
-“Do strangers ever need this list?” you ask. “All the time,” he says. “Someone’s uncle is arriving with rice; someone else has sent a parcel downriver. If I guess, the wrong family goes home empty-handed.” His sister points at a boat with blue paint on its bow and remembers the missing name. A-sheng offers to write down how the landing checks cargo and timing, since you have been asking about the city. She holds out the board and asks whether you want her careful copy or only a spoken explanation.
+“Then tell the noodle stall to boil the book for breakfast.”
+
+He points at a flicker beneath the arch. “See? One more boat.”
 
 ## ev.ev_kinsay_consequence_b.choice_1
 
-Ask A-sheng and his sister for a written copy
+“Copy out the arrivals. I’ll get help.”
 
 ## ev.ev_kinsay_consequence_b.choice_1_result
 
-His sister writes each step while A-sheng checks her wording against the board. She leaves space beside the boat names so later arrivals can be added. They invite you to return when the evening boats come in.
+His sister adds a line and stops short of the name. The lamp hasn’t moved an inch.
 
 ## ev.ev_kinsay_consequence_b.choice_2
 
-Thank them and leave the list with the family
+“Keep the book. I’ll ask at the stall.”
 
 ## ev.ev_kinsay_consequence_b.choice_2_result
 
-You thank them and leave the board where the next family can consult it. A-sheng’s sister taps the corrected boat name with her finger and says she will read it twice before closing tonight.
+The cook stokes the fire. “Right. Two bowls for those two when they’re done. On me.”
 
 ## ev.ev_kinsay_consequence_b_resolution.title
 
-The Evening Arrivals
+The Stationary Light
 
 ## ev.ev_kinsay_consequence_b_resolution.body
 
-At dusk a woman comes to the landing asking for a boat carrying her brother’s rice. The boat’s paint has faded, so she cannot recognize it by the bow. A-sheng checks the board and calls to the crew; his sister reads back the name and the number of sacks. One sack was left at the previous landing, the crewman says, and will arrive tomorrow. The woman sighs, then asks whether she should wait or send someone for it.
+A long whistle comes from the arch. Sheng leaps up. “Grounded! While it’s shallow we could send porters out for a sack.”
 
-A-sheng shows you where the new arrival is added to the list. His sister asks you to pass the corrected notice to the next porter, who will be on duty after dark. You can do that now, or stay another day to see the missing sack arrive and learn how they correct a boat entry. “Either way,” she says, “please tell her what we actually found, so she does not sit here all night for one sack.” The woman is still waiting beside her empty cart.
+His sister hands you the amended notice. The night gang is at the west landing. Or you could stay for the rising water.
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_1
 
-Pass the corrected boat notice to the night porter
+Take the news to the night gang
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_1_result
 
-You tell the woman one sack will arrive tomorrow, then hand the corrected notice to the next porter. He reads it back before taking over. A-sheng’s sister smiles when she hears her careful count repeated without a mistake.
+The porters roll up their trousers and wade in. The white cloth waves three times. The lamp under the arch answers in kind.
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_2
 
-Stay a day for the missing sack and the corrected entry
+Wait a day and cross off the delivery yourself
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_2_result
 
-You stay another day. When the missing sack comes in, A-sheng’s sister marks its arrival and sends word to the woman. She asks you to check that the new number agrees with the cart before she closes the board.
+Next day the tide slides the hull off the stones. Only then will Sheng’s sister circle the boat’s name. All the porridge is gone.
 
 ## ev.ev_kinsay_a_followup.title
 
-Ming Checks the Bridge
+The Eighth Bridge
 
 ## ev.ev_kinsay_a_followup.body
 
-When you return, Ming has replaced the loose plank. His daughter is standing below with a boatman, waiting for a barge carrying tall crates. “I told Father the railing was tight,” she says, “but we have not tested it with this load.” Ming calls down to ask whether the crate clears the beam. The boatman answers that it does, though one rope is catching on a nail. Ming makes a charcoal mark, then walks down to see it himself.
+Ming claps the hat on his head.
 
-You ask who keeps track of repairs after the two of them leave. The daughter shows you a small board with the bridge name, the date, and the boatman’s complaint. “He thought I would forget,” she says, pointing at her father. Ming protests that he only asked her to write larger. She hands the board to you so you can read the marks. A traveller beside you asks which crossing leads toward Suju; Ming knows whom to ask at the south landing. He waits for the barge to clear before putting the last wedge in place.
+“Wasn’t that the driver’s?”
+
+“Mine! He knocked it off with his whip.”
+
+His daughter waits by the eighth bridge with a bag of wedges. The board beside her is crowded with boat names.
 
 ## ev.ev_kinsay_a_followup.choice_1
 
-Read the repair board and ask how bridge traffic is recorded
+“Did all these boats hit the bridge?”
 
 ## ev.ev_kinsay_a_followup.choice_1_result
 
-Ming’s daughter reads the repair marks with you and adds the snagged rope to the board. You remember the bridge by its work and the people who use it. The boatman later calls up to say the next barge passed cleanly.
+“They lent us money for repairs.” Ming rubs the bottom line. “That one paid for half the bridge and wouldn’t let me cut the name any bigger.”
 
 ## ev.ev_kinsay_a_followup.choice_2
 
-Ask Ming’s daughter which landing knows the way to Suju
+Ask his daughter to point out Suju
 
 ## ev.ev_kinsay_a_followup.choice_2_result
 
-She walks you to the south landing and introduces the traveller who was also asking. Together they name Suju and show you where to gather news of the onward journey. Ming calls from the bridge that the cart can cross now.
+She sets down a wedge, point north. “Suju. Eyes ahead now. Stop counting.”
 
 ## ev.ev_kinsay_a_followup.choice_3
 
-Spend another day checking the crossings with Ming
+Spend another day on their rounds
 
 ## ev.ev_kinsay_a_followup.choice_3_result
 
-You spend the next day walking the crossings with Ming. His daughter meets you at noon with food and a fresh charcoal stick. By dusk the repair board has three new notes, including one about a step that is too steep for the cloth cart.
+At the eighth bridge his daughter shoulders the tools. “Home!” Ming runs a slow hand along the rail and pretends not to hear.
 
 ## ev.ev_kinsay_b_followup.title
 
-The Dry Pepper Ledger
+Over a Bowl of Noodles
 
 ## ev.ev_kinsay_b_followup.body
 
-The next time you pass Qiao’s stall, his nephew has moved the pepper mats into a strip of sunlight. A buyer is asking for a single dry merchant lot. The nephew reaches for the damp ledger, then stops and opens the other book. “This one,” he says. Qiao asks him to weigh it again because yesterday’s rain may have changed the load. The boy complains that he has already done the work twice, but puts the sack on the scale.
+A pot of cold tea arrives from the next table. Qiao sits down with his empty bowl.
 
-You ask whether the wet shipment has recovered. “Some of it,” Qiao says. “We will keep the spoiled handful for our own cooking; I will not send it across the river as a full lot.” The nephew points to a seal from Zayton on the sack and says he wants to see that seaport one day. Qiao reminds him that a trader first has to know the stock in front of him. A woman from the bathhouse brings them warm food, and the boy asks you to hold the book while he clears a place to eat.
+“Finished it? Brave soul! One more dry lot just in from the warehouse, same price. Or if you’ve time, help me work out how much pepper this street really eats.”
 
 ## ev.ev_kinsay_b_followup.choice_1
 
-Pay 108 silver for one dry merchant lot of pepper
+Buy one lot at 108 silver
 
 ## ev.ev_kinsay_b_followup.choice_1_result
 
-The nephew weighs one dry lot while you watch and writes 108 silver beside it. You pay, take the full lot, and wait as he seals it for travel. Qiao makes him read the entry aloud before he closes the book.
+Qiao takes your 108 silver. The cook brings a bowl of noodles with the purchase. Qiao hastily pushes it out of reach.
 
 ## ev.ev_kinsay_b_followup.choice_2
 
-Ask which route brought the pepper from Zayton
+“Tell me about Zayton first.”
 
 ## ev.ev_kinsay_b_followup.choice_2_result
 
-The nephew traces the supplier’s mark to Zayton and asks Qiao to check the name. Qiao confirms the seaport and tells you where local boatmen hear news of its arrivals. The boy repeats the name so he will remember it too.
+Chopsticks point south. Qiao marks Zayton on your map and tells you of spices sold before they even reach the quay.
 
 ## ev.ev_kinsay_b_followup.choice_3
 
-Spend a day learning how Qiao checks the market books
+Spend another day checking shop by shop
 
 ## ev.ev_kinsay_b_followup.choice_3_result
 
-You spend the day checking weights and delivery marks with Qiao’s nephew. When the bathhouse woman returns at dusk, he can explain which pepper is ready for sale without asking his uncle. Qiao lets him write that day’s final line himself.
+At the third shop the sums unravel. The first shop ground its pepper and sold it on to both the others. Qiao taps his bowl. “We’ve eaten that load three times.”
 
 ## ev.ev_kinsay_c_followup.title
 
-Lan’s Evening Song
+A Tune from Home
 
 ## ev.ev_kinsay_c_followup.body
 
-Lan is on the shore again, mending the cloth around her pipa. Her brother has brought their aunt a stool so she need not sit low in the boat. “You remembered my back,” the aunt says. “Now remember to eat before the guests come.” He says there will be time after he has checked the lamps. Lan asks him to bring the stool into the dry patch of ground first; the lake has risen since morning.
+Lan’s aunt meets the boat with a little lamp. Hearing there’s a stranger aboard, she asks where you come from. “And what do you sing there to put children to sleep?”
 
-You ask what she is playing tonight. “The tune my aunt taught me,” Lan says. The aunt corrects her: she taught only the first half; Lan made up the rest while waiting for boats to return. “She leaves out that part whenever she tells the story,” the aunt adds. Lan laughs and asks you to listen for the new phrase. Nearby, a child is setting little lamps in a bowl of water to see which will float. Lan’s brother tells him to keep the real lamps away from the awning. As the family finds its places, Lan holds the pipa across her knees and looks toward you.
+Lan has her pipa ready.
 
 ## ev.ev_kinsay_c_followup.choice_1
 
-Share a song from home with Lan’s family
+Hum a lullaby from home
 
 ## ev.ev_kinsay_c_followup.choice_1_result
 
-You share a few lines you remember. Lan tries them on the pipa while her aunt taps the beat on the stool. The brother says the next boatload will ask where the new tune came from.
+On the second round you forget the words. Her aunt takes over in the local tongue without missing a note.
 
 ## ev.ev_kinsay_c_followup.choice_2
 
-Ask the child and aunt about the lamps on the water
+“Who’s the lamp for?”
 
 ## ev.ev_kinsay_c_followup.choice_2_result
 
-The child says his lamps are only a floating game. The aunt tells you how families set real lamps out for gatherings and for people returning after dark. Lan’s brother makes sure the last step stays lit until everyone is ashore.
+“So she knows our boat.” Her aunt raises the light. A dozen others spring up on the water. “Ah. Same idea.”
 
 ## ev.ev_kinsay_c_followup.choice_3
 
-Stay another day to help with the evening boats
+Spend another day helping meet the evening boats
 
 ## ev.ev_kinsay_c_followup.choice_3_result
 
-You stay through the next evening, carrying stools and guiding late passengers to the steps. Lan’s brother introduces you to the regular boat families. When the last lamp goes out, the aunt thanks you for making room for her at every stop.
+By the next evening you can name the boatwomen by the sound of their poles. Lan has her brother take over just to catch you out.
 
 ## ev.ev_kinsay_mentor_followup.title
 
-The Temple Reader’s Cups
+On Whose Behalf?
 
 ## ev.ev_kinsay_mentor_followup.body
 
-You find the temple reader at a low table, repairing a cloth pouch for her wooden cups. Her niece holds the needle and asks why she keeps mending a bag that could be replaced. “Your grandmother made it,” the reader says. “Also, the new cloth is rough against the carved edges.” The niece runs a finger over a cup and agrees. When she sees you, she asks whether you are the traveller who spent three days learning with her aunt.
+The girl waits at the gate, bundle on her back. “He took the road. Aunt knew all along. She was waiting for me to say it.”
 
-You ask how the reader decides when to let a visitor ask again. She says she first asks what the person means, then lets the cups rest while they talk. The niece admits that yesterday she had asked whether she should travel south without telling anyone why. Her aunt made her explain that she wanted to visit a friend in Suju. “Once she said the name, we could talk about the road,” the reader says. She closes the pouch and sets it between you. Her niece is still holding the thread, waiting to hear what you make of the story.
+Her aunt offers a pair of blocks carved with lotus flowers. “Don’t ask on her behalf next time. Once she’s in a hurry she’ll tell you everything.”
 
 ## ev.ev_kinsay_mentor_followup.choice_1
 
-Accept the reader’s carved cups as a parting gift
+Accept the lotus blocks
 
 ## ev.ev_kinsay_mentor_followup.choice_1_result
 
-The reader gives you the carved pair in its repaired pouch. Her niece ties the last stitch and asks you to keep the cloth dry on the road. You remember the questions they discussed at the table.
+The two blossoms fit together in your palm. Her aunt winks. “Don’t be too precious to use them for your own troubles.”
 
 ## ev.ev_kinsay_mentor_followup.choice_2
 
-Ask the niece how she plans to reach Suju
+“Which way to Suju?”
 
 ## ev.ev_kinsay_mentor_followup.choice_2_result
 
-The niece unfolds a note from her friend in Suju and shows you the names of the places she will ask about on the way. Her aunt corrects one crossing. You note Suju and where to gather reliable travel news.
+She points to Suju on the map. “North. If you see a man with a blue bundle, tell him I’m not chasing him.”
 
 ## ev.ev_kinsay_mentor_followup.choice_3
 
-Spend another day helping the niece practise clear questions
+Spend another day practising questions about herself
 
 ## ev.ev_kinsay_mentor_followup.choice_3_result
 
-You stay another day at the table. The niece asks visitors what they need before reaching for the cups, and you help her write down the questions. By evening she can explain her own journey to Suju without hiding her friend’s name.
+At dusk she leaves him out for the first time. “Can I go to Suju on my own?” Her aunt quietly gives her the stool.
 
 ## ev.kinsay.umbrellastall.title
 
-The Umbrella That Would Not Close
+An Umbrella with a List
 
 ## ev.kinsay.umbrellastall.body
 
-In a lane behind the market, the umbrella maker Fang is trying to close a paper umbrella. One rib catches on the frame. His daughter says the umbrella belongs to Uncle Chen, who left it here before going to look after his sick mother. “He needs it by evening,” she says. Fang asks her to bring the knife, but she asks him to find the bent rib first; if they cut the paper now, the painted flower will tear. He pauses, then opens the umbrella over a bowl of water so they can see where it bends.
+Rain runs off the rim onto Chen’s left shoulder. Fang turns the umbrella halfway round and opens it again. Now the right shoulder is wet.
 
-You ask whether Chen can come back for it. The daughter says he has been staying across town and may not be able to leave his mother. “I can carry it,” she says, “but Father says the glue must dry before we close it again.” Fang takes a little glue on a reed and shows her where to spread it. Rain begins tapping the roof tiles, and a noodle seller across the lane calls to ask whether anyone wants a warm bowl. The daughter looks at the umbrella, then at the rain, trying to work out when she can leave.
+“I’ll come back tomorrow.” Chen leaves.
+
+Fang’s daughter holds the umbrella over a bowl of water. “Lend me your eyes. One rib’s too short. Look in the bowl.”
 
 ## ev.kinsay.umbrellastall.choice.deliver
 
-Stay a day and help deliver Chen’s umbrella after it dries
+Wait a day for it to dry and deliver it to Chen
 
 ## ev.kinsay.umbrellastall.result.deliver
 
-You wait until the next day for the glue to dry, then carry the umbrella across town with Fang’s daughter. Chen opens it by his mother’s doorway and checks the repaired rib. His mother asks the daughter to tell Fang that the painted flower is still intact. Back at the stall, she repeats the message to her father before he can ask.
+Naturally the sun is out next day. Chen crosses the bridge with both shoulders in shade, praising Fang to every passer-by.
 
 ## ev.kinsay.umbrellastall.choice.learn
 
-Watch Fang repair the rib and ask how he keeps the paper intact
+Watch Fang replace a rib without tearing the paper
 
 ## ev.kinsay.umbrellastall.result.learn
 
-Fang lets you hold the umbrella while he resets the rib. His daughter shows you how she tests the frame in the reflection before touching the paper. You leave knowing why the maker waits for glue to dry, and she has a clearer way to explain the repair to Chen.
+Fang slips a bamboo sliver under the old rib. His daughter steadies the paper with a fingertip. In the bowl the ribs now form an even ring.
 
 ## ev.kinsay.umbrellastall.choice.noodles
 
-Pay 1 silver for noodles and eat with the umbrella makers
+Join them for hot noodles for 1 silver
 
 ## ev.kinsay.umbrellastall.result.noodles
 
-You pay one silver for a bowl and eat it while the rain passes. Fang’s daughter finally sits down too. She asks the noodle seller to keep an eye on the drying umbrella if she has to step outside. Warmed and fed, you leave her and Fang discussing the safest hour to make the delivery.
+Hot broth brings the feeling back into your fingers. Halfway through the meal Fang starts gesturing with his chopsticks. Another idea.

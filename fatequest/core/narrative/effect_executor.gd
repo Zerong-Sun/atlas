@@ -288,6 +288,9 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 				return false
 			state.active_journey = (val as Dictionary).duplicate(true)
 		"end_journey":
+			if not state.active_journey.is_empty() and not state.journey_legs.is_empty():
+				# Encounters can add days after goto recorded the base travel time.
+				state.journey_legs.back()["arrival_jdn"] = state.jdn
 			state.active_journey.clear()
 		"recovery":
 			var bucket := id if not id.is_empty() else "general"
@@ -299,6 +302,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 				state.learned_divinations.append(String(val))
 		"flag":
 			state.flags[String(val)] = true
+			if e.get("remember", false) and not state.memory_days.has(String(val)):
+				state.memory_days[String(val)] = state.days_elapsed
 		"unflag":
 			state.flags.erase(String(val))
 		"goto":

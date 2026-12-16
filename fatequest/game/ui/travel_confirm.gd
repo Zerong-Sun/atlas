@@ -63,7 +63,8 @@ func setup(p_db: ContentDb, p_travel: Travel) -> void:
 	travel = p_travel
 
 
-func open(route: Dictionary, mode: String, origin: String, state: WorldState) -> void:
+func open(route: Dictionary, mode: String, origin: String, state: WorldState,
+		care_cost := 0) -> void:
 	Panels.restyle_tree(self)
 	_intro.add_theme_font_size_override("normal_font_size", UiScale.body())
 	_intro.add_theme_constant_override("line_separation", Metrics.xs())
@@ -74,12 +75,15 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState) ->
 	var city := db.get_record(dest)
 	var transport := I18n.t("transport.%s.name" % mode)
 	_title.text = I18n.t("ui.travel.title") % I18n.t(city.get("name", dest))
+	var quote := travel.availability(route, state, WorldClock.new(state.jdn).month(), mode)
 	_facts.text = I18n.t("ui.travel.facts") % [
 		transport,
-		travel.total_days(route, mode),
-		Panels.money(travel.total_cost(route, mode)),
-		travel.total_risk(route, mode),
+		quote.days,
+		Panels.money(quote.cost),
+		quote.risk,
 	]
+	_facts.text += "\n" + preload("res://game/ui/road_advice.gd").confirmation(state, quote, care_cost)
+	_scroll.scroll_vertical = 0
 	var entry := db.get_record(String(city.get("entryEvent", "")))
 	var key := String(entry.get("body", ""))
 	var intro := I18n.t(key) if not key.is_empty() else ""

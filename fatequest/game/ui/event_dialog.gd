@@ -18,8 +18,18 @@ var _keyboard_hint: Label
 var _generation := 0
 var _submitted := false
 var _event: Dictionary = {}
+var _cue: Label
+var _turn: Tween
+var _numbers: Array[Button] = []
+
+const INK := Color("172829")
+const PAPER := Color("f7f1df")
+const TEAL := Color("15534d")
+const OCHRE := Color("854627")
 var _states: Array = []
 var _result_key := ""
+var location_key := ""
+var _chosen := -1
 var _chain_context := ""
 
 
@@ -42,14 +52,22 @@ func _ready() -> void:
 	head.add_child(titles)
 	_title = Label.new()
 	_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	titles.add_child(_title)
 	_origin = Label.new()
 	_origin.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	titles.add_child(_origin)
+	titles.add_child(_title)
 	_context = Label.new()
 	_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	titles.add_child(_context)
-	_root.add_child(Panels.rule())
+	var rule := ColorRect.new()
+	rule.custom_minimum_size.y = 1
+	rule.color = Color("caba96")
+	_root.add_child(rule)
+	_cue = Label.new()
+	_cue.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_cue.max_lines_visible = 2
+	_cue.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	_root.add_child(_cue)
 	_scroll = ScrollContainer.new()
 	_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
@@ -62,9 +80,9 @@ func _ready() -> void:
 	_body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_scroll.add_child(_body)
-	_root.add_child(Panels.reading_hint(_scroll))
+	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	_body.resized.connect(func(): _fit_scroll.call_deferred())
-	_root.add_child(Panels.rule())
+
 	_choice_scroll = ScrollContainer.new()
 	_choice_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_choice_scroll.follow_focus = true
@@ -90,19 +108,30 @@ func _ready() -> void:
 func restyle() -> void:
 	if _root == null:
 		return
-	add_theme_stylebox_override("panel", Panels.reading_style())
-	Panels.decorate(self)
+	var paper := StyleBoxFlat.new()
+	paper.bg_color = Color.WHITE if UiScale.high_contrast else PAPER
+	paper.set_corner_radius_all(5)
+	paper.border_width_top = 4
+	paper.border_color = TEAL
+	paper.shadow_color = Color(0.02, 0.05, 0.05, 0.34)
+	paper.shadow_size = 20
+	paper.shadow_offset = Vector2(0, 6)
+	paper.content_margin_left = 30
+	paper.content_margin_right = 30
+	paper.content_margin_top = 22
+	paper.content_margin_bottom = 18
+	add_theme_stylebox_override("panel", paper)
 	_title.add_theme_font_size_override("font_size", UiScale.title())
-	_title.add_theme_color_override("font_color", Palette.ink())
-	for label in [_origin, _context, _keyboard_hint]:
-		label.add_theme_font_size_override("font_size", maxi(UiScale.ui() - 2, 10))
-		label.add_theme_color_override("font_color", Palette.ink_faint())
-	_context.add_theme_color_override("font_color", Palette.accent())
-	_body.add_theme_font_size_override("normal_font_size", UiScale.body())
-	_body.add_theme_color_override("default_color", Palette.ink())
-	_body.add_theme_constant_override("line_separation", int(round(UiScale.body() * 0.25)))
-	_body.add_theme_constant_override("paragraph_separation", Metrics.sm())
-	_keyboard_hint.text = ""
+	_title.add_theme_color_override("font_color", INK)
+	for label in [_origin, _context, _keyboard_hint, _cue]:
+		label.add_theme_font_size_override("font_size", maxi(UiScale.ui() - 1, 14))
+		label.add_theme_color_override("font_color", OCHRE if label == _cue else TEAL)
+	_keyboard_hint.add_theme_color_override("font_color", Palette.ink_faint())
+	_body.add_theme_font_size_override("normal_font_size", UiScale.body() + 2)
+	_body.add_theme_color_override("default_color", INK)
+	_body.add_theme_constant_override("line_separation", int(round(UiScale.body() * 0.4)))
+	_body.add_theme_constant_override("paragraph_separation", 0)
+	_keyboard_hint.text = I18n.t("ui.story.keys")
 	_leave.tooltip_text = I18n.t("ui.event.pause_hint")
 	if not _event.is_empty() or not _result_key.is_empty():
 		_render_page()
@@ -119,6 +148,7 @@ func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null
 		chain_context: String = "") -> void:
 	_submitted = false
 	_event = ev
+	_chosen = -1
 	_states = choice_states
 	_result_key = ""
 	_chain_context = chain_context
@@ -131,10 +161,11 @@ func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null
 	call_deferred("_fit_scroll")
 
 
-func show_result(result_key: String) -> void:
+func show_result(result_key: String, ev: Dictionary = {}, index: int = -1) -> void:
+	_chosen = index
 	_submitted = false
 	_result_key = result_key
-	_event = {}
+	_event = ev
 	_states = []
 	_chain_context = ""
 	_portrait.texture = null
@@ -150,10 +181,16 @@ func show_result(result_key: String) -> void:
 func _render_page() -> void:
 	_generation += 1
 	_clear_choices()
+	_numbers.clear()
+	_choices.add_theme_constant_override("separation", 7)
 	var is_result := not _result_key.is_empty()
-	_title.text = I18n.t("ui.choice_result_title") if is_result else I18n.t(_event.get("title", ""))
-	_origin.text = I18n.t("ui.source_authored") if is_result else _origin_note(_event)
+	_title.text = I18n.t(_event.get("title", "ui.choice_result_title"))
+	_origin.text = I18n.t(location_key) if not location_key.is_empty() else ""
 	_origin.visible = not _origin.text.is_empty()
+	_cue.text = ""
+	if is_result and _chosen >= 0 and _chosen < _event.get("choices", []).size():
+		_cue.text = "›  " + I18n.t(_event.choices[_chosen].label)
+	_cue.visible = not _cue.text.is_empty()
 	_context.text = _chain_context
 	_context.visible = not _chain_context.is_empty() and not is_result
 	var body_key := _result_key if is_result else String(_event.get("body", ""))
@@ -164,6 +201,7 @@ func _render_page() -> void:
 		var token := _generation
 		var next := Panels.primary_button(I18n.t("ui.continue_pending"),
 			func(): _dismiss_page(token))
+		_ink_button(next, true)
 		_choices.add_child(next)
 	else:
 		var any_open := false
@@ -171,13 +209,10 @@ func _render_page() -> void:
 			if not _states[i].get("visible", true):
 				continue
 			any_open = any_open or bool(_states[i]["enabled"])
-			_choices.add_child(_make_choice(_states[i], i))
-			var cost := _choice_cost_hint(_states[i]["choice"])
-			if not cost.is_empty():
-				var cost_label := Panels.label(cost, maxi(UiScale.ui() - 2, 11), Palette.ink_soft())
-				cost_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-				cost_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-				_choices.add_child(cost_label)
+			var option := _make_choice(_states[i], i)
+			_choices.add_child(option)
+			_numbers.append(option)
+			_ink_button(option, false, _numbers.size(), _choice_cost_hint(_states[i]["choice"]))
 		# Retire the old control as well as its callback. An already queued click
 		# must never dismiss the next page synchronously opened by this signal.
 		_footer.remove_child(_leave)
@@ -187,9 +222,67 @@ func _render_page() -> void:
 			I18n.t("ui.hold_for_now") if any_open else I18n.t("ui.walk_away"),
 			func(): _dismiss_page(token))
 		_leave.tooltip_text = I18n.t("ui.event.pause_hint")
+		_leave.flat = true
+		for mode in ["normal", "hover", "pressed"]:
+			_leave.add_theme_stylebox_override(mode, StyleBoxEmpty.new())
 		_footer.add_child(_leave)
 	if _submitted:
 		_disable_actions()
+
+
+func is_result_page() -> bool:
+	return not _result_key.is_empty()
+
+
+func _ink_button(btn: Button, primary: bool, number := 0, cost := "") -> void:
+	var inset := 42 if number > 0 else 14
+	for mode in ["normal", "hover", "pressed", "disabled", "focus"]:
+		var box := StyleBoxFlat.new()
+		box.set_corner_radius_all(4)
+		box.content_margin_left = inset
+		box.content_margin_right = 14
+		box.content_margin_top = 10
+		box.content_margin_bottom = 10 + (UiScale.ui() + 6 if not cost.is_empty() else 0)
+		box.bg_color = TEAL if primary else Color("ebe5d2")
+		if mode == "hover" or mode == "pressed":
+			box.bg_color = Color("103a36") if primary else Color("d7e1cd")
+		if mode == "focus":
+			box.draw_center = false
+			box.set_border_width_all(2)
+			box.border_color = OCHRE if primary else TEAL
+		if mode == "disabled":
+			box.bg_color = Color("eee9db")
+		btn.add_theme_stylebox_override(mode, box)
+	for key in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_hover_pressed_color"]:
+		btn.add_theme_color_override(key, Color.WHITE if primary else INK)
+	btn.add_theme_font_size_override("font_size", UiScale.ui() + 1)
+	if number > 0:
+		var numeral := Panels.label(str(number), UiScale.ui(), Palette.ink_faint() if btn.disabled else TEAL)
+		numeral.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		numeral.position = Vector2(15, 10)
+		btn.add_child(numeral)
+	if not cost.is_empty():
+		var note := Panels.label(cost, UiScale.ui() - 2, OCHRE)
+		note.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		note.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
+		note.offset_top = -UiScale.ui() - 13
+		note.offset_left = inset
+		note.offset_bottom = -7
+		note.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		btn.add_child(note)
+
+
+func shortcut(key: Key) -> bool:
+	if key == KEY_SPACE and is_result_page():
+		request_dismiss()
+		return true
+	var slot := int(key) - KEY_1
+	if slot < 0 or slot >= mini(_numbers.size(), 9):
+		return false
+	var b := _numbers[slot]
+	if not b.disabled:
+		_submit_choice(int(b.get_meta("choice_index")), _generation)
+	return true
 
 
 func set_chain_context(text: String) -> void:
@@ -230,6 +323,8 @@ func _choice_cost_hint(choice: Dictionary) -> String:
 	var coins_spent := 0
 	var days := 0
 	for effect in choice.get("effects", []):
+		if effect.has("when") or float(effect.get("chance", 1.0)) < 1.0:
+			continue
 		match String(effect.get("op", "")):
 			"coins": coins_spent += maxi(0, -int(effect.get("value", 0)))
 			"days": days += maxi(0, int(effect.get("value", 0)))
@@ -266,53 +361,57 @@ func request_dismiss() -> void:
 
 
 func animate_choices() -> void:
-	Motion.stagger_in(_choices.get_children(), 0.035, 0.14)
+	if _turn != null:
+		_turn.kill()
+	_body.modulate.a = 1.0
+	_choices.modulate.a = 1.0
+	if Motion.reduce_motion:
+		return
+	# The page stays still. Ink deepens before the actions come into focus.
+	# Nothing waits for a timer to become selectable.
+	_turn = create_tween().set_parallel().set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_SINE)
+	_turn.tween_property(_body, "modulate:a", 1.0, Motion.dur(0.23)).from(0.24)
+	_turn.tween_property(_choices, "modulate:a", 1.0, Motion.dur(0.21)).from(0.44).set_delay(Motion.dur(0.09))
 
 
 func _fit_scroll() -> void:
 	if _root == null:
 		return
 	var vp := get_viewport_rect().size
-	var width := maxf(280.0, minf(Metrics.measure(vp.x), vp.x - 24.0))
-	var height := minf(620.0, vp.y - 32.0)
+	var compact := vp.y < 700 or vp.x < 920
+	var width := minf(vp.x - 36, clampf(vp.x * 0.49, 560, 780) + (UiScale.body() - 17) * 12)
+	var centre := get_parent() as CenterContainer
+	if centre != null:
+		centre.anchor_left = maxf(0.0, 1.0 - (width + 2 * clampf(vp.x * 0.055, 20, 104)) / vp.x)
+	var height := vp.y - 42
+	_root.add_theme_constant_override("separation", 7 if compact else 12)
+	_portrait.custom_minimum_size = Vector2(50, 64) if compact else Vector2(66, 84)
+	_keyboard_hint.visible = vp.x >= 780 and not _numbers.is_empty()
 	custom_minimum_size.x = width
-	# A portrait introduces a speaker; it must not take half the reading area.
-	var portrait_h := minf(96.0 * Metrics.factor(), height * 0.18)
-	_portrait.custom_minimum_size = Vector2(portrait_h * 0.8, portrait_h)
-	_scroll.custom_minimum_size = Vector2(0,
-		minf(maxf(_body.get_content_height() + 12, float(UiScale.body()) * 3.0), height * 0.42))
-	var choices_h := _choices.get_combined_minimum_size().y
-	_choice_scroll.custom_minimum_size = Vector2(0,
-		minf(maxf(choices_h, Metrics.tap_target()), height * 0.28))
-	_keyboard_hint.visible = false
 	var padding := get_theme_stylebox("panel").get_minimum_size().y
 	var fixed := _root.get_combined_minimum_size().y - _scroll.get_combined_minimum_size().y - _choice_scroll.get_combined_minimum_size().y
-	var available := maxf(80, height - padding - fixed)
-	_choice_scroll.custom_minimum_size.y = minf(maxf(choices_h, Metrics.tap_target()), available * 0.42)
-	_scroll.custom_minimum_size.y = minf(maxf(_body.get_content_height() + 12, UiScale.body() * 3.0), available - _choice_scroll.custom_minimum_size.y)
-	custom_minimum_size.y = minf(height, maxf(300.0, _root.get_combined_minimum_size().y + padding))
+	var available := maxf(90, height - padding - fixed)
+	var reading := maxf(_body.get_content_height() + 8, UiScale.body() * 3.5)
+	var actions := maxf(_choices.get_combined_minimum_size().y, Metrics.tap_target())
+	var choice_space := minf(actions, maxf(available * 0.45, available - reading))
+	_choice_scroll.custom_minimum_size.y = choice_space
+	_scroll.custom_minimum_size.y = minf(reading, available - choice_space)
+	custom_minimum_size.y = minf(height, maxf(300, _root.get_combined_minimum_size().y + padding))
 	size = custom_minimum_size
 
 
-## GDD §19: the player must always be able to tell record from invention.
+## Editorial provenance for inspection outside the scene.
 func _origin_note(ev: Dictionary) -> String:
 	var lore: Dictionary = ev.get("lore", {})
-	match String(lore.get("origin", "")):
-		"source":
-			var ref: Dictionary = lore.get("ref", {})
-			var ch := String(ref.get("chapterId", ""))
-			var book := String(ref.get("book", ""))
-			var source_key := "source.book.%s" % book
-			var source := I18n.t(source_key) if book in [
-				"marco-polo", "ibn-battuta", "ibn-fadlan", "ibn-jubayr",
-				"rubruck", "odoric", "conti", "tafur", "yingya-shenglan",
-			] else I18n.t("ui.source_record")
-			return source + " %s" % ch if ch != "" else source
-		"hybrid":
-			return I18n.t("ui.source_hybrid")
-		"authored":
-			return I18n.t("ui.source_authored")
-	return ""
+	var ref: Dictionary = lore.get("ref", {})
+	var book := String(ref.get("book", ""))
+	if book.is_empty() or lore.get("origin") == "authored":
+		return I18n.t("ui.source_authored")
+	if not lore.get("reviewed", false):
+		return I18n.t("ui.source_lead")
+	var chapter := String(ref.get("chapterId", ""))
+	var credit := I18n.t("source.book." + book)
+	return "%s · %s %s" % [I18n.t("ui.source_hybrid"), credit, chapter]
 
 
 ## A wall of unbroken prose is hard to track however wide the column, and the
@@ -329,6 +428,13 @@ static func _auto_paragraphs(text: String, max_chars: int = 120) -> String:
 		var ch := text[i]
 		buf += ch
 		if ends.contains(ch) and buf.length() >= max_chars:
+			if i + 1 < text.length() and "”’」』".contains(text[i + 1]):
+				continue
+			if ch == "." and i + 1 < text.length() and text[i + 1].is_valid_int():
+				continue
+			out += buf.strip_edges() + "\n\n"
+			buf = ""
+		elif "”’」』".contains(ch) and buf.length() >= max_chars and i > 0 and ends.contains(text[i - 1]):
 			out += buf.strip_edges() + "\n\n"
 			buf = ""
 	out += buf

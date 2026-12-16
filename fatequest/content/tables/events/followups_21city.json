@@ -78,7 +78,7 @@
       ],
       "lore": {
         "placeId": "kingdom-of-kerman",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c017"
@@ -176,7 +176,7 @@
       ],
       "lore": {
         "placeId": "camadi",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c018"
@@ -341,7 +341,7 @@
       ],
       "lore": {
         "placeId": "badashan",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c029"
@@ -440,7 +440,7 @@
       ],
       "lore": {
         "placeId": "badashan",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c029"
@@ -621,7 +621,7 @@
       ],
       "lore": {
         "placeId": "keshimur",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c031"
@@ -796,7 +796,7 @@
       ],
       "lore": {
         "placeId": "tanpiju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c079"
@@ -895,7 +895,7 @@
       ],
       "lore": {
         "placeId": "tanpiju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c079"
@@ -982,7 +982,7 @@
       ],
       "lore": {
         "placeId": "campichu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c044"
@@ -1069,7 +1069,7 @@
       ],
       "lore": {
         "placeId": "chinangli",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c061"
@@ -1156,7 +1156,7 @@
       ],
       "lore": {
         "placeId": "kenjanfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c041"
@@ -1248,7 +1248,7 @@
       ],
       "lore": {
         "placeId": "very-noble-city-of-saianfu",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c070"
@@ -1335,7 +1335,7 @@
       ],
       "lore": {
         "placeId": "siju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c064"
@@ -1427,7 +1427,7 @@
       ],
       "lore": {
         "placeId": "sinju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c071"
@@ -1514,7 +1514,7 @@
       ],
       "lore": {
         "placeId": "suju",
-        "origin": "source",
+        "origin": "hybrid",
         "ref": {
           "book": "marco-polo",
           "chapterId": "v2-b2-c075"

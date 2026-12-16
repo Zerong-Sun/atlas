@@ -96,6 +96,7 @@ const required = [
   "content/tables/cities/china.json",
   "content/tables/events/entry.json",
   "content/tables/events/site.json",
+  "content/tables/events/threads.json", "content/tables/events/voyages.json", "content/tables/events/supplement.json",
   "content/tables/events/consequence_12.json",
   "content/i18n/en.json",
   "content/i18n/zh.json",
@@ -104,6 +105,7 @@ const requiredMissing = required.filter((p) => !has(p));
 if (!hasScene) requiredMissing.push("game/screens/main.tscn");
 
 const excludePrefixes = [
+  "assets/books/", "archive/", "scripts/", "build/",
   "content/story/", "docs/", "tests/", "tools/", "worldmap/",
   "assets/art/_archive/", "assets/art/_sheets/",
 ];

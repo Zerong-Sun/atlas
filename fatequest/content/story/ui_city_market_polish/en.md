@@ -20,7 +20,7 @@ Talk or visit again →
 
 ## ui.market.trade_hint
 
-Each trade is for one item. Check the price and cargo space before buying.
+Prices change every 14 days. Nearby estimates use today’s quote for one unit and one fare. Prices and cargo may change en route.
 
 ## ui.market.bought
 

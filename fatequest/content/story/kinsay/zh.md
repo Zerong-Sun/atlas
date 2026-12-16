@@ -2,114 +2,112 @@
 unit: kinsay
 lang: zh
 source: en
-source_rev: 425083db807b
+source_rev: 548200ea3684
 status: translated
-translator: 人工校译
+translator: Codex
 notes: >
-  使用自然、清楚的现代中文；正文分段，人物对白口语自然，风土细节从人物当下目的和行动中带出。保留英文源文事实、数字、专名和实际玩法效果；传闻、转述与亲历要分清。
-  Christendom 作「基督教国」不作「西方」；数字关系照搬不改写。
-  地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
+  双语改编，来源与虚构见 docs/narrative/kinsay.md。
 
 stamps:
-  ev.kinsay.umbrellastall.result.noodles: beceefb7dca3
-  ev.kinsay.umbrellastall.choice.noodles: 7b5fd6b0f7c6
-  ev.kinsay.umbrellastall.result.learn: 4ea7a823b3cd
-  ev.kinsay.umbrellastall.choice.learn: 75204a786be0
-  ev.kinsay.umbrellastall.result.deliver: fc622aa742e0
-  ev.kinsay.umbrellastall.choice.deliver: 04b3ee402225
-  ev.kinsay.umbrellastall.body: d585abd83bbc
-  ev.kinsay.umbrellastall.title: f988ad5a33b3
   city.kinsay.name: bf7f3cb66f25
-  ev.kinsay.a.choice.boat: 71a7880f7177
-  ev.kinsay.a.choice.tower: 41ad03714c2f
-  ev.kinsay.a.choice.walk: 41546b1b3115
-  ev.kinsay.b.choice.bath: 4ef5f887de90
-  ev.kinsay.b.choice.count_pepper: a97cd4827b4d
-  ev.kinsay.b.choice.pepper: 34d610c2602b
-  ev.kinsay.c.choice.boat: ae5e095f6e20
-  ev.kinsay.c.choice.moonlight: 3e4538f35db1
-  ev.kinsay.c.choice.watch: e1699c3ec100
-  ev.kinsay.entry.choice.customs: 58af53ccf393
-  ev.kinsay.entry.choice.lore: 66929c7b865e
-  ev.kinsay.entry.choice.market: cb90cb11d537
-  ev.kinsay.a.body: f3cc85cf8ee8
-  ev.kinsay.a.title: 8698d22848db
-  ev.kinsay.b.body: c9817d652f6d
-  ev.kinsay.b.title: c7de121f66c6
-  ev.kinsay.c.body: 34802d1ddca1
-  ev.kinsay.c.title: 01504d7b6520
-  ev.kinsay.entry.title: f2509b170f39
-  ev.kinsay.entry.body: 096a6a77fa39
-  ev.ev_kinsay_entry.choice_1_result: f5e96fa5fa50
-  ev.ev_kinsay_entry.choice_2_result: 07886c64b9da
-  ev.ev_kinsay_mentor_jiaobei.choice_1_result: 2026b1c484da
-  ev.ev_kinsay_mentor_jiaobei.choice_2_result: d29a647b5a7d
-  ev.ev_kinsay_a.choice_1_result: 9d5d10363b8a
-  ev.ev_kinsay_a.choice_2_result: 5e51a9735f1b
-  ev.ev_kinsay_a.choice_3_result: 3b5b7beffc8f
-  ev.ev_kinsay_b.choice_1_result: cac1075fa46d
-  ev.ev_kinsay_b.choice_2_result: 81f0419a11cd
-  ev.ev_kinsay_b.choice_3_result: 709f03053558
-  ev.ev_kinsay_c.choice_1_result: 986b3cceefda
-  ev.ev_kinsay_c.choice_2_result: 9368b1c82ed8
-  ev.ev_kinsay_c.choice_3_result: 6f7e1e341db4
-  ev.ev_kinsay_consequence_a.title: 716ed1f4b87f
-  ev.ev_kinsay_consequence_a.body: 9ad750b9f480
-  ev.ev_kinsay_consequence_a.choice_1: f13132bd70be
-  ev.ev_kinsay_consequence_a.choice_1_result: b2a13b2ae13e
-  ev.ev_kinsay_consequence_a.choice_2: f902847be061
-  ev.ev_kinsay_consequence_a.choice_2_result: b923747d6e17
-  ev.ev_kinsay_consequence_a_resolution.title: fa6163ac90e2
-  ev.ev_kinsay_consequence_a_resolution.body: f26331767ed0
-  ev.ev_kinsay_consequence_a_resolution.choice_1: f11133cac61b
-  ev.ev_kinsay_consequence_a_resolution.choice_1_result: 9ccacda891af
-  ev.ev_kinsay_consequence_a_resolution.choice_2: 0f83f698041c
-  ev.ev_kinsay_consequence_a_resolution.choice_2_result: e5ed8c3ba407
-  ev.ev_kinsay_consequence_b.title: bc2bf557d37f
-  ev.ev_kinsay_consequence_b.body: e29db61e8147
-  ev.ev_kinsay_consequence_b.choice_1: bea6a3f50fb9
-  ev.ev_kinsay_consequence_b.choice_1_result: 57ae8751a277
-  ev.ev_kinsay_consequence_b.choice_2: 5c2ea8917ab6
-  ev.ev_kinsay_consequence_b.choice_2_result: 099271f2909e
-  ev.ev_kinsay_consequence_b_resolution.title: 6ef72de8d94e
-  ev.ev_kinsay_consequence_b_resolution.body: 01454efb77ce
-  ev.ev_kinsay_consequence_b_resolution.choice_1: 6db1218aa3a3
-  ev.ev_kinsay_consequence_b_resolution.choice_1_result: a92c6d494953
-  ev.ev_kinsay_a_followup.title: b0859a4da645
-  ev.ev_kinsay_a_followup.body: 2019fcf72b5d
-  ev.ev_kinsay_a_followup.choice_1: 62e7e8c7b0f2
-  ev.ev_kinsay_a_followup.choice_1_result: fd9c6a7c6dcd
-  ev.ev_kinsay_a_followup.choice_2: 91aff102b577
-  ev.ev_kinsay_a_followup.choice_2_result: 773b490ddefa
-  ev.ev_kinsay_a_followup.choice_3: 964ba12bb28f
-  ev.ev_kinsay_a_followup.choice_3_result: 53e4c838d9d6
-  ev.ev_kinsay_b_followup.title: 8a10ccbb707e
-  ev.ev_kinsay_b_followup.body: f70dfe4c5457
-  ev.ev_kinsay_b_followup.choice_1: 93ff292f0ed4
-  ev.ev_kinsay_b_followup.choice_1_result: b13d11176db2
-  ev.ev_kinsay_b_followup.choice_2: 97290dc269f4
-  ev.ev_kinsay_b_followup.choice_2_result: 92546e35bb02
-  ev.ev_kinsay_b_followup.choice_3: 6f2e05c26d4f
-  ev.ev_kinsay_b_followup.choice_3_result: feb53ef7e187
-  ev.ev_kinsay_c_followup.title: d43d60e5e190
-  ev.ev_kinsay_c_followup.body: 177b0c8d59e4
-  ev.ev_kinsay_c_followup.choice_1: 6178d41ba8f5
-  ev.ev_kinsay_c_followup.choice_1_result: d558deabb5df
-  ev.ev_kinsay_c_followup.choice_2: 4abaa118815b
-  ev.ev_kinsay_c_followup.choice_2_result: 5f927e7eb250
-  ev.ev_kinsay_c_followup.choice_3: 9b900533386e
-  ev.ev_kinsay_c_followup.choice_3_result: b2ccf749b05b
-  ev.ev_kinsay_mentor_followup.title: 256fa874ee9a
-  ev.ev_kinsay_mentor_followup.body: c8b3a695edee
-  ev.ev_kinsay_mentor_followup.choice_1: 2d15471d3769
-  ev.ev_kinsay_mentor_followup.choice_1_result: 316282e4c536
-  ev.ev_kinsay_mentor_followup.choice_2: 3ae36dc7dc0f
-  ev.ev_kinsay_mentor_followup.choice_2_result: 075ea39e9c82
-  ev.ev_kinsay_mentor_followup.choice_3: de75d48124c8
-  ev.ev_kinsay_mentor_followup.choice_3_result: 088fdcc54cc6
-  ev.ev_kinsay_consequence_b_resolution.choice_2: 75083be3a0f1
-  ev.ev_kinsay_consequence_b_resolution.choice_2_result: b16e06f50152
-  ev.ev_kinsay_entry.choice_3_result: 76e265e2562b
+  ev.kinsay.a.choice.boat: 34dfa853dfe0
+  ev.kinsay.a.choice.tower: a63533f871d5
+  ev.kinsay.a.choice.walk: 8dd29af6cecc
+  ev.kinsay.b.choice.bath: 456358ef1c54
+  ev.kinsay.b.choice.count_pepper: 47b842b78b45
+  ev.kinsay.b.choice.pepper: bf55957654ab
+  ev.kinsay.c.choice.boat: 4e008ab04f16
+  ev.kinsay.c.choice.moonlight: e7a6e70a7f3f
+  ev.kinsay.c.choice.watch: b8dd7372c431
+  ev.kinsay.entry.choice.customs: 89cc79a01f6d
+  ev.kinsay.entry.choice.lore: a81ff4efb23c
+  ev.kinsay.entry.choice.market: 99a36edf9a51
+  ev.kinsay.a.body: b6fa2e3b744a
+  ev.kinsay.a.title: 976383e04377
+  ev.kinsay.b.body: b527d081cc00
+  ev.kinsay.b.title: 70e0a2d9a5f0
+  ev.kinsay.c.body: 06926ad94670
+  ev.kinsay.c.title: 41f6e21b2d84
+  ev.kinsay.entry.title: dd236abe6968
+  ev.kinsay.entry.body: f27da5144f9e
+  ev.ev_kinsay_entry.choice_1_result: 1154a69f39f2
+  ev.ev_kinsay_entry.choice_2_result: 4683398402df
+  ev.ev_kinsay_mentor_jiaobei.choice_1_result: 85161ed2ab12
+  ev.ev_kinsay_mentor_jiaobei.choice_2_result: b6911e791237
+  ev.ev_kinsay_a.choice_1_result: f35ee302fb8d
+  ev.ev_kinsay_a.choice_2_result: 35445cbeaa27
+  ev.ev_kinsay_a.choice_3_result: 0e7ff1875a4b
+  ev.ev_kinsay_b.choice_1_result: e38dad2f9e8f
+  ev.ev_kinsay_b.choice_2_result: 494e7fc7e6ae
+  ev.ev_kinsay_b.choice_3_result: 2c482882d22f
+  ev.ev_kinsay_c.choice_1_result: 9fe4dab76417
+  ev.ev_kinsay_c.choice_2_result: 16860dccf71c
+  ev.ev_kinsay_c.choice_3_result: d8ce6ddd9853
+  ev.ev_kinsay_consequence_a.title: 96b6e7fa8107
+  ev.ev_kinsay_consequence_a.body: cc6c777968bc
+  ev.ev_kinsay_consequence_a.choice_1: cff447e4760e
+  ev.ev_kinsay_consequence_a.choice_1_result: 16fc7863c5f6
+  ev.ev_kinsay_consequence_a.choice_2: b4eafc5cd786
+  ev.ev_kinsay_consequence_a.choice_2_result: e6f04482a9d8
+  ev.ev_kinsay_consequence_a_resolution.title: 97e60209a9e8
+  ev.ev_kinsay_consequence_a_resolution.body: 46fa451594d4
+  ev.ev_kinsay_consequence_a_resolution.choice_1: edc1d7cf73a2
+  ev.ev_kinsay_consequence_a_resolution.choice_1_result: 5fedb30be2ec
+  ev.ev_kinsay_consequence_a_resolution.choice_2: 1d2bfa914fbc
+  ev.ev_kinsay_consequence_a_resolution.choice_2_result: ed01157c8d59
+  ev.ev_kinsay_consequence_b.title: 36d2406e0002
+  ev.ev_kinsay_consequence_b.body: 5ab86905e990
+  ev.ev_kinsay_consequence_b.choice_1: c5c760933f4a
+  ev.ev_kinsay_consequence_b.choice_1_result: 3ab994f1731e
+  ev.ev_kinsay_consequence_b.choice_2: 6084d72314e2
+  ev.ev_kinsay_consequence_b.choice_2_result: f1b201ca01d4
+  ev.ev_kinsay_consequence_b_resolution.title: 01e236379e8d
+  ev.ev_kinsay_consequence_b_resolution.body: 43bbc075550e
+  ev.ev_kinsay_consequence_b_resolution.choice_1: cc7c5f369096
+  ev.ev_kinsay_consequence_b_resolution.choice_1_result: d051b6999e15
+  ev.ev_kinsay_a_followup.title: a2b06ab54107
+  ev.ev_kinsay_a_followup.body: ac0787c8945e
+  ev.ev_kinsay_a_followup.choice_1: 7f7e83135333
+  ev.ev_kinsay_a_followup.choice_1_result: b2f38a022f7b
+  ev.ev_kinsay_a_followup.choice_2: 0ff4b2e006a1
+  ev.ev_kinsay_a_followup.choice_2_result: 4ce9d7ab48a4
+  ev.ev_kinsay_a_followup.choice_3: a0122a20a9d4
+  ev.ev_kinsay_a_followup.choice_3_result: 959acda8ecc1
+  ev.ev_kinsay_b_followup.title: 44911db51f3f
+  ev.ev_kinsay_b_followup.body: 1260a58a56e4
+  ev.ev_kinsay_b_followup.choice_1: 8cab677c4505
+  ev.ev_kinsay_b_followup.choice_1_result: f2d68b8211b7
+  ev.ev_kinsay_b_followup.choice_2: d6560fb4cf07
+  ev.ev_kinsay_b_followup.choice_2_result: ca5f7ff07bca
+  ev.ev_kinsay_b_followup.choice_3: 23078e0f636a
+  ev.ev_kinsay_b_followup.choice_3_result: da8025478cca
+  ev.ev_kinsay_c_followup.title: 99618e810e21
+  ev.ev_kinsay_c_followup.body: c319f28895c7
+  ev.ev_kinsay_c_followup.choice_1: aa96186fcc6a
+  ev.ev_kinsay_c_followup.choice_1_result: 9becd8cd8eab
+  ev.ev_kinsay_c_followup.choice_2: a877418dd08f
+  ev.ev_kinsay_c_followup.choice_2_result: fddb228499aa
+  ev.ev_kinsay_c_followup.choice_3: be5c197bc4ae
+  ev.ev_kinsay_c_followup.choice_3_result: 5964de541102
+  ev.ev_kinsay_mentor_followup.title: e734b5ee766d
+  ev.ev_kinsay_mentor_followup.body: d8cfcce2d18c
+  ev.ev_kinsay_mentor_followup.choice_1: 5ebc1a83a9c8
+  ev.ev_kinsay_mentor_followup.choice_1_result: 86524ec224eb
+  ev.ev_kinsay_mentor_followup.choice_2: 2adfdf06d76d
+  ev.ev_kinsay_mentor_followup.choice_2_result: a443105257ce
+  ev.ev_kinsay_mentor_followup.choice_3: 6527dcd03700
+  ev.ev_kinsay_mentor_followup.choice_3_result: 21ff0fee9d7e
+  ev.ev_kinsay_consequence_b_resolution.choice_2: 31cd0ba36447
+  ev.ev_kinsay_consequence_b_resolution.choice_2_result: f5d7f57d7195
+  ev.ev_kinsay_entry.choice_3_result: d096c88ae7a8
+  ev.kinsay.umbrellastall.title: 420da76a2f03
+  ev.kinsay.umbrellastall.body: 006bbba5fef2
+  ev.kinsay.umbrellastall.choice.deliver: da3f77ad0fa6
+  ev.kinsay.umbrellastall.result.deliver: 8979292689a3
+  ev.kinsay.umbrellastall.choice.learn: 3c8dc6e5f409
+  ev.kinsay.umbrellastall.result.learn: e355852401ea
+  ev.kinsay.umbrellastall.choice.noodles: 19ba7d45a3b6
+  ev.kinsay.umbrellastall.result.noodles: cc2d5d2cc969
 ---
 
 ## city.kinsay.name
@@ -118,418 +116,442 @@ stamps:
 
 ## ev.kinsay.a.choice.boat
 
-花二银租船，从水上看一天桥
+花二银雇船，从桥下看一天
 
 ## ev.kinsay.a.choice.tower
 
-登鼓楼，打听去苏州的路
+上鼓楼辨方向，打听苏州在哪边
 
 ## ev.kinsay.a.choice.walk
 
-花一天步行过桥
+步行一天，替明叔数桥
 
 ## ev.kinsay.b.choice.bath
 
-花一银洗澡吃饭，在集市留一天
+花一银洗个热水澡，吃碗面，歇一天
 
 ## ev.kinsay.b.choice.count_pepper
 
-看进货账，打听刺桐港
+“打哪儿进的货？”看看刺桐的位置
 
 ## ev.kinsay.b.choice.pepper
 
-花二百一十六银买两件胡椒商货
+付二百一十六银，两件全要
 
 ## ev.kinsay.c.choice.boat
 
-花五银租船，在湖上待一天
+花五银包船一天
 
 ## ev.kinsay.c.choice.moonlight
 
-在岸边等月亮升起
+等月亮落进那只碟子
 
 ## ev.kinsay.c.choice.watch
 
-留在岸边听阿兰弹琴
+递还绣鞋，在岸边听一曲
 
 ## ev.kinsay.entry.choice.customs
 
-花两天在埠头登记货物
+去埠头排队报货
 
 ## ev.kinsay.entry.choice.lore
 
-留一天，听船夫讲城里的事
+跟船夫跑一趟，看看水城
 
 ## ev.kinsay.entry.choice.market
 
-逛一天集市，花一百四十五点八银买一件德化瓷货
+“还有德化瓷吗？我买一件。”
 
 ## ev.kinsay.a.body
 
-埠头旁的桥上，修桥人明叔从栏杆底下拔出一块磨薄的木楔。女儿提着新楔子过来，问：“船夫今天又来抱怨啦？”“他们从桥下过，听见栏杆咯噔响。万一孩子把手伸进缝里，得出事。”女儿递给他一块木料，又蹲下看他敲得牢不牢。桥这一头通集市，那一头有挑担的人排队，船却一直从下面缓缓过。
+“听说行在有一万二千座石桥？”
 
-路过的旅人问他为什么还有一块桥板没钉。明叔说午后有条船运高箱子，得先看箱顶能不能过去。女儿望见一辆装满布的车在等，就替父亲朝车夫喊了原因。车夫说可以绕下一座桥，只怕那边坡太陡。明叔搁下锤子，给他指了另一条缓坡，又让女儿拿木炭记下船只到来的时辰。“有空的话，走桥上、坐船下都看一眼，”他说，“回来告诉我哪儿还晃。”
+明叔从桥栏底下钻出来。“嚯！谁数的？我管这七座，每天走个来回，回家还少不了挨骂。”
+
+他女儿在船上招手。“爹！第八座也来找你了！”
+
+一辆骡车堵在桥头，底下的船正等着过。明叔把手拢到嘴边：“你从哪边过去？替我瞧瞧，到底谁堵着谁！”
 
 ## ev.kinsay.a.title
 
-桥上的木楔
+桥上数桥
 
 ## ev.kinsay.b.body
 
-集市里，卖胡椒的乔掌柜把两本账摊在秤旁。侄子从埠头背回一袋潮货，正要跟干货码在一块。乔掌柜叫他摸摸袋口：“湿的先打开。”侄子猜是船漏了水，乔掌柜让他先把船夫找来。船夫赶到，说卸货时下了一阵急雨，棚布边上淌进了水。侄子有点脸红，赶紧把袋子挪开。
+“税关有人说，行在一天就吃得下四十三担胡椒。”乔掌柜朝街对面的汤饼铺努努嘴。“我看他家就得占去一担。”
 
-旅人问怎么要记两本。乔掌柜说一本记船上来的数，一本记真正晒干、能卖出去的数。“买家挑的是哪批，得说清。”侄子把湿胡椒摊开，又问这些还能卖吗。乔掌柜抓起一点闻了闻：“晒过再查，今天先别混。”隔壁浴堂的伙计来叫侄子吃饭，侄子说要先看住晾晒的席子。乔掌柜朝巷口指了指：“逛累了，那边能洗个热水澡，晚饭也有。”
+屋里一串喷嚏。伙计手一抖，半罐胡椒撒进了锅。
+
+乔掌柜笑够了，才把脚边两包干货踢到秤下。“一包一百零八银。你要是打算先去吃碗面，记得多叫一壶水。”
 
 ## ev.kinsay.b.title
 
-胡椒摊的两本账
+谁吃掉了四十三担胡椒
 
 ## ev.kinsay.c.body
 
-西湖边，船娘阿兰正蹲着洗杯子。弟弟替一户人家约了晚间的船，却把篷布扎得太低，家里的老姨坐进去直不起腰。阿兰把篷角往上托：“你只想着挡风，姨娘的背可受不了。”弟弟扶住竹竿，阿兰重新系好篷绳。老姨提着一包点心到了，先坐进去试了试，才说这回舒服。弟弟笑着把点心接过来。
+一只绣鞋从船篷上掉下来，正落进桌上的空碟。
 
-旅人问他们是不是要划很远。老姨说只到前头有灯的地方，“我想听阿兰弹一曲。明天大家又得各忙各的。”阿兰从布包里取出琵琶，拨了一下弦，让弟弟再拿块干布擦船板。弟弟说另有一只船空着，若想在湖上待一天，空船可以租去慢慢划。老姨拍了拍岸边长凳，说在这儿也听得见。说话间第一盏灯亮了，等船的人从石阶那边朝他们挥手。
+“劳驾，递上来！”
+
+你探出窗，才看见船娘阿兰站在平平的篷顶上撑船。四面花窗大开，隔着一桌杯盘，连对岸塔下晾的衣裳都看得见。
+
+“五银包一天。鞋还我，听曲子倒不用钱。”
 
 ## ev.kinsay.c.title
 
-湖边等船的人
+屋顶有人
 
 ## ev.kinsay.entry.title
 
-河埠头的两只筐
+一筐瓷，两家喜事
 
 ## ev.kinsay.entry.body
 
-河埠头上，一个女人正把两筐瓷碗从小船上搬下来。儿子把绳子捆得很紧，可有人踏上跳板，上头那只筐就跟着晃。她叫儿子扶住筐沿，说碗要送到妹妹的铺子里，妹妹已经答应给一户办喜事的人家留好。儿子嘟囔：“我明明检查过两遍。”她把筐放下，让他自己找绳子压在筐沿的地方。他摸到一截松线，重新穿过去，手指都勒红了。
+“托住底！别拽绳！”
 
-旅人问初来的人先往哪儿走。她说有货就去隔壁埠头找书吏，想认识城里的人就跟船夫聊聊。“他们知道哪家添了孩子，哪家又要搬铺子。”儿子指着一条刚支起棚布的巷子：“要买吃饭的碗，也能去那边。娘知道哪只便宜。”她笑着让他先把轻的那筐送给姨母。儿子没动，等她再看一遍绳结，才放心提起扁担。
+竹筐沉甸甸地压上你的手臂。隔着一层稻草，一摞瓷碗叮叮当当地响起来。
+
+秀娘掀开筐盖。上头几只碗底一色描着双鱼，底下却露出一对鸳鸯。
+
+“坏了。湖心岛上今天办两场喜事，两家都叫我送碗。”
+
+远处一阵锣鼓，头一条迎亲船已钻出了桥洞。秀娘望望你，又望望长得看不到头的报货队伍。“你也等着上岸？”
 
 ## ev.ev_kinsay_entry.choice_1_result
 
-书吏称过旅人的货，叫旅人核对写在货单上的名字。排队和核验用了两天。埠头那女人又带着妹妹来找走散的挑夫，一位运粮船夫听见了，把旅人叫过去，说他知道一个能帮忙的人。
+两天过去，喜船都回来卸空坛子了。你也摸清了行在的街巷，秀娘却又守在原处，脚边堆着退回来的瓷碗。
 
 ## ev.ev_kinsay_entry.choice_2_result
 
-旅人留了一天，听船夫们一边补绳卸筐，一边讲哪座桥雨后容易积水、鱼摊什么时候搬过地方。旁边的脚夫听旅人问得仔细，提议带着看看埠头怎样记下每天进城的船。
+船夫一篙撑过三家后门。米铺递出空袋，酒楼递出食盒，到了第三家，一只猫跳上来搭了半程船。入夜，船夫在东埠收篙。
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 
-旅人付三十银，跟庙边的读筊人学了三天。每回掷木筊前，她都请旅人把问题说清，再问从落地的样子里听懂了什么。第三天她请旅人试着回答一位来客，自己在旁边听。临走时，她约旅人再来一趟。
+头一天，你只管问。第二天，姑母只管笑。第三天，姑娘终于说实话了。她想追的那个人，压根没上船。
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_2_result
 
-庙边的读筊人拿出一对木筊给旅人看，讲来客通常怎样发问。等在一旁的孩子问两片落得一样是什么意思，她反问他：要是自己问得含糊，该怎么重新说？旅人记下了她在庙门边的位置。
+她把两枚筊平面朝上摆好。“笑筊。瞧，像不像两张咧开的嘴？”姑娘忍了又忍，也跟着笑了。
 
 ## ev.ev_kinsay_a.choice_1_result
 
-旅人付了二银租船，在水道上走了一整天。明叔和女儿听见桥下船响，就从栏杆边探头询问。到了下午，旅人已能告诉他哪一处迎着水流会颤。他请旅人等修完再来看看。
+从水面看得清清楚楚。车夫蹲在桥上捞斗笠，船夫不敢撞他的竹竿。你捞起斗笠塞给船夫，留下一幅桥下见闻图。
 
 ## ev.ev_kinsay_a.choice_2_result
 
-旅人花一天从一座桥走到另一座桥，替明叔把缓坡的路告诉那位车夫。回程时，女儿已用炭记下两块松木板。明叔说下次集市开门前就换好。
+走到傍晚，竟数了九座。明叔的女儿看过你的图，拿指头一戳：“这座，你来回各数了一遍。”
 
 ## ev.ev_kinsay_a.choice_3_result
 
-从鼓楼上，旅人一眼看见修桥的地方和埠头。守楼人指给旅人看往苏州方向去的客商常在哪片街巷歇脚，也告诉旅人到哪处埠头问下一程。
+楼上看去，桥面一座挨一座。更夫指向北面：“苏州在那头。底下那辆车，怎么还没走？”
 
 ## ev.ev_kinsay_b.choice_1_result
 
-乔掌柜照着账核过两件晒干的胡椒商货，叫侄子分别捆好。旅人付了二百一十六银，把两件货都收下。侄子在账旁写了买主的记号，免得回头找不到这一笔。
+两件胡椒过秤封好，汤饼铺也来了买主。乔掌柜摊开手：“这两包都归人家了。你们倒是少撒些！”
 
 ## ev.ev_kinsay_b.choice_2_result
 
-旅人付一银，洗了热水澡，又在集市吃了饭，留到天色暗下来。侄子把晾晒的胡椒收进棚里，也来吃了一口。他承认早晨怪错了船夫，乔掌柜便叫他带着干货账本回家，别再淋湿。
+浴堂里热气腾腾，坐了一刻钟也没出汗。那碗面吃了两口，汗就下来了。
 
 ## ev.ev_kinsay_b.choice_3_result
 
-乔掌柜翻出进货那本账，指着一家供货人常走的海港：刺桐。侄子在袋角找到相同的印记。旅人把这座港城记下来，留待安排下一段路。
+乔掌柜在图上圈出刺桐。“等你到了那儿，先闻闻衣袖。都是这个味儿。”
 
 ## ev.ev_kinsay_c.choice_1_result
 
-旅人付了五银租船，在湖上待了一天。阿兰的弟弟学会留出足够高的篷顶，傍晚换客时，不用姐姐提醒也能重新系好。阿兰说下次在岸边弹琴，旅人还可以过来听。
+船过湖心，行在铺满了一扇长窗。阿兰的弟弟啪地关上一扇，再拉开时，城没了，满窗青山。
 
 ## ev.ev_kinsay_c.choice_2_result
 
-旅人留在岸边，听阿兰给老姨一家弹了几支曲子。曲终时，弟弟把洗净的杯子搬上岸，问隔着水听不听得清。旅人说听得清，老姨也笑着点头。
+阿兰盘腿坐在篷顶弹琵琶。岸上的人纷纷仰起头，船里的客人倒只看得见一双鞋。
 
 ## ev.ev_kinsay_c.choice_3_result
 
-旅人在岸边等月亮升起。老姨分给旅人一点点心，问旅人的家乡的水边是什么样。旅人讲了自己记得的景色，阿兰一边收琴一边听。她们走时，弟弟一直在石阶上提着灯，等最后一个客人上岸才吹灭。
+伙计往碟里斟了点水。月影晃进去的时候，船恰好靠岸，圆得连一丝缺口都没有。
 
 ## ev.ev_kinsay_consequence_a.title
 
-埠头找挑夫
+少了一副碗
 
 ## ev.ev_kinsay_consequence_a.body
 
-旅人从书吏桌前出来时，那位搬瓷筐的女人还在找妹妹家的挑夫。运粮船夫吴叔放下篙，问她儿子：“他说过要过哪座桥吗？”儿子记得桥头有个红招牌的面摊，想不起摊名。吴叔认得那里，猜挑夫去了另一个埠头。旅人问他自己的船不是要开吗，怎么还帮着找。吴叔说那挑夫的父亲以前替他拽住过一根被水冲走的绳，“说几句话的工夫还来得及。”
+秀娘说两家都来退货。一家多了两只鱼碗，另一家少了一对鸳鸯。挑夫倒说交得分毫不差，转眼又不见了。
 
-他从旧货单背面抄出一个书吏的名字。那书吏能查另一个埠头登记了哪些筐。女人想请旅人先带着名字过去，也可以等她问过面摊再说。儿子说自己跑得快，她让他走台阶平缓的那座桥，今天已经磕坏了一只碗。吴叔把纸条摊在手心，等旅人接下。
+老吴蹲在石阶上吃面。“要找人，去面摊。要人赔钱，得找当天看着装船的那个。喏，他留了张条子。”
 
 ## ev.ev_kinsay_consequence_a.choice_1
 
-接过吴叔的纸条，问谁能核对这批货
+“我看看。谁在场？”
 
 ## ev.ev_kinsay_consequence_a.choice_1_result
 
-吴叔告诉旅人另一处埠头的书吏坐在哪张桌前。女人让儿子去问面摊，旅人拿着纸条去找人。吴叔请旅人在粮船开走前带回一句准信。
+纸上只有一枚拇指印。老吴把碗搁下：“跟我来。按这印子的人，手上少一截。”
 
 ## ev.ev_kinsay_consequence_a.choice_2
 
-让那家人先去面摊找找
+陪秀娘去面摊堵人
 
 ## ev.ev_kinsay_consequence_a.choice_2_result
 
-女人把纸条收好，带着儿子过桥。吴叔回到船上，答应等她从桥头喊回消息再开船。旅人与他们在埠头道别，找人的事还在继续。
+挑夫果然在。他从扁担两头解下两只布包。“碎了两只，我买来赔的。你瞧，鸳鸯画得像不像？”
 
 ## ev.ev_kinsay_consequence_a_resolution.title
 
-货单背面的名字
+半枚指印
 
 ## ev.ev_kinsay_consequence_a_resolution.body
 
-另一个埠头的书吏翻到了登记：挑夫先把妹妹家的空筐送来，再去面摊等装满的货。女人原以为他会回第一个埠头。旅人带着这个消息往回走，正碰上她儿子从面摊跑来。“人在那儿，”孩子喘着气说，“还没吃饭呢。”女人让他先送一碗面过去，自己又掀开筐布查了查瓷碗。
+东埠书吏竖起拇指，正好和纸上的印子对得上。
 
-吴叔想把书吏的名字写回货单，下次这家人再来便好找。也可以留到下午，听他讲两个埠头怎样分工。女人在旁边听见，插了一句：“为这些碗跑了半天。要再待着，至少跟我们吃一口。”儿子又想同时挑两筐，她从他肩上拿下一筐，等旅人说下一步怎么办。
+“我是看着两筐上船的。西埠还倒了一回船，后头的事可别算在我头上。”他把笔往你手里一推。“要写我的名字，就把东埠二字也写上。”
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_1
 
-把书吏名字写回那家的货单
+在秀娘的货单上写明见证人和地点
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_1_result
 
-旅人把书吏姓名和埠头位置清楚写在货单上。女人请吴叔核过，便把纸折进筐布里。下次挑夫走错边，她知道该问谁。
+秀娘接了货单，径直去了西埠。书吏松了口气，终于肯把那只手从袖里伸出来了。
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2
 
-多留一天，弄清两个埠头如何分工
+留一天，跟一趟换船的货
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2_result
 
-旅人又留了一天，看第二天的船陆续靠岸。吴叔指给旅人看粮船先在哪儿卸货、怕碰的瓷碗该从哪处搬上岸。晚饭时女人的妹妹向旅人道谢，还把明天的货单交给儿子保管。
+东埠卸货，西埠接客。你随竹筐挤了一趟，亲眼见到一担碗在三双肩上换了两回，中间连地都没沾。
 
 ## ev.ev_kinsay_consequence_b.title
 
-脚夫的船簿
+天黑以后到的米
 
 ## ev.ev_kinsay_consequence_b.body
 
-听见旅人问船夫的脚夫叫阿生，在埠头棚下管进船的木牌。今天妹妹把一个船名抄了两遍，另有一格空着。她说刚才两位船夫同时报号，实在听乱了。阿生让她趁船还没走，把每个记号念给他听。旅人在旁边等着，看兄妹俩对照岸边的缆绳查了一遍。
+天都黑了，阿生还在桥头挥一块白布。妹妹在岸边喊：“别招了！船簿上说今天的米都到了。”
 
-旅人问外来人也用得着这张牌吗。阿生说天天有人来找船：有人等舅舅送米，有人等包裹。“我要是猜错，别人一家就白跑。”妹妹指着船头刷蓝漆的那只，忽然想起漏掉的名字，赶紧补上。阿生说旅人既然想知道城里怎样过船，可以把查货、等船的规矩写给旅人。妹妹把木牌递过来，问旅人要不要她亲手抄一份，还是听哥哥讲讲就行。
+“那你去跟面摊说，叫他们明早把船簿熬成粥。”
+
+他指指桥洞里一点忽明忽暗的火光。“看见没？还有一条。”
 
 ## ev.ev_kinsay_consequence_b.choice_1
 
-请阿生兄妹抄一份船簿说明
+“给我抄一份船讯，我去叫人。”
 
 ## ev.ev_kinsay_consequence_b.choice_1_result
 
-妹妹逐条写下，阿生照木牌核对她的措辞。她在船名旁留出空白，方便添上晚到的船。兄妹俩请旅人傍晚再来，看这份簿子如何接着用。
+妹妹提笔添了一条船，写到船名时却停住了。那盏灯还在原处，一动没动。
 
 ## ev.ev_kinsay_consequence_b.choice_2
 
-谢过他们，把船簿留给兄妹俩
+“你们留着船簿，我去问面摊。”
 
 ## ev.ev_kinsay_consequence_b.choice_2_result
 
-旅人谢过他们，把木牌留在棚下，让下一户找船的人也能看。阿生的妹妹用指尖点了点刚补的船名，说今晚收工前还要再念两遍。
+面摊老板往灶里添了把柴。“知道了。给那兄妹俩留两碗，算我请。”
 
 ## ev.ev_kinsay_consequence_b_resolution.title
 
-傍晚进船
+灯怎么不动了
 
 ## ev.ev_kinsay_consequence_b_resolution.body
 
-傍晚，一位女人来问载着哥哥家米的船到了没有。船头的蓝漆晒褪了，她认不出是哪只。阿生查木牌，喊船上的人报数，妹妹再把船名和袋数念一遍。船夫说有一袋昨天留在上一处埠头，明天才会补送。女人叹口气，问该在这里等，还是派人去接。
+桥洞里传来一声长哨。阿生跳起来：“搁浅了！趁水还浅，得叫几个脚夫去接一袋米。”
 
-阿生让旅人看新进的船怎样添在牌上。妹妹请旅人把改好的消息带给夜里当值的脚夫；也可以多留一天，看那袋米送来后怎么改账。“不管怎样，先告诉她我们查到的数，”她说，“别让人家为一袋米守整夜。”那位女人还站在空车旁等答复，手里攥着哥哥寄来的小纸条。
+他妹妹把改过的船讯塞过来。夜班的人在西埠，守在这儿也能等到涨水。
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_1
 
-把改好的船讯交给夜班脚夫
+把船讯送给夜班脚夫
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_1_result
 
-旅人先告诉那女人少的一袋米明天才到，再把改好的船讯交给夜班脚夫。他接班前照着念了一遍。妹妹听见自己核过的数一字不差，终于笑了。
+脚夫们卷起裤管下了水。白布在桥头晃了三下，桥洞里也有盏灯跟着晃了三下。
 
 ## ev.ev_kinsay_a_followup.title
 
-明叔回桥上
+第八座桥
 
 ## ev.ev_kinsay_a_followup.body
 
-旅人再到桥边时，明叔已经换上那块松木板。女儿站在桥下，陪一位船夫等运高箱子的驳船过去。“我说栏杆牢了，”她告诉旅人，“可这批箱子还没试过。”明叔从桥上喊箱顶有没有碰梁。船夫说没碰，倒有根绳子勾到一枚钉子。明叔拿炭画了记号，下桥亲自看。女儿蹲在船头，帮船夫把绳子解开。
+明叔接过斗笠往头上一扣。
 
-旅人问他们走后谁记得修过哪儿。女儿拿出小木牌，上面写着桥名、日子和船夫的抱怨。“我爹怕我忘，”她说。明叔立刻说自己只是叫她把字写大些。她把木牌递给旅人看。旁边一位客人也凑过来，想打听往苏州去该过哪座桥。明叔说南边埠头有人熟悉那条路，等这只驳船过去就带他问。船头最后一只箱子刚露出来，父女俩都抬头看着。
+“车夫的？”
+
+“我的！他一鞭子把它扫下去了。”
+
+他女儿挎着一包木楔，等在第八座桥边。桥头木牌上密密麻麻，刻的全是船名。
 
 ## ev.ev_kinsay_a_followup.choice_1
 
-看修桥木牌，问他们怎样记过桥的船
+“这些船都撞过桥？”
 
 ## ev.ev_kinsay_a_followup.choice_1_result
 
-明叔女儿陪旅人读木牌，还把刚才勾绳子的事添上。旅人记住这座桥的做法和每天用桥的人。后来船夫从水上喊了一声，说下一只驳船过得顺当。
+“借过钱修桥的。”明叔抹了抹最底下一行，“这一条最阔气。出了半座桥的钱，还不许我把名字刻大。”
 
 ## ev.ev_kinsay_a_followup.choice_2
 
-问明叔女儿去苏州该找哪个埠头
+请她指一指苏州的方向
 
 ## ev.ev_kinsay_a_followup.choice_2_result
 
-她带旅人去南边埠头，顺便介绍了刚才同样问路的客人。两人把苏州的位置和打听下一程的地方讲清。明叔在桥上喊，等着的布车现在可以过了。
+她把木楔一摆，尖头朝北。“苏州。记得往那头走，过桥可别光顾着数。”
 
 ## ev.ev_kinsay_a_followup.choice_3
 
-再花一天跟明叔看几座桥
+再留一天，陪父女俩巡桥
 
 ## ev.ev_kinsay_a_followup.choice_3_result
 
-旅人又花一天跟明叔走了几座桥。女儿中午送来饭和一根新炭笔。天暗前，木牌上多了三处记号，其中一处是布车嫌桥阶太陡。
+走完第八座，他女儿把工具往肩上一甩。“回家！”明叔沿着桥栏慢慢摸过去，假装没听见。
 
 ## ev.ev_kinsay_b_followup.title
 
-晒干的胡椒账
+一碗面的交情
 
 ## ev.ev_kinsay_b_followup.body
 
-旅人再经过乔掌柜的摊子时，侄子已把晒胡椒的席子挪到一小片太阳下。一位买家要一整件干货，侄子伸手去拿潮货账，想了想，又换成另一本。“这批才对。”乔掌柜让他重新过秤，说昨天下雨，重量可能有变。侄子抱怨已经称过两回，嘴上说着，手还是把袋子搬了上去。
+隔壁桌有人递来一壶凉茶。乔掌柜端着自己的空碗坐下来。
 
-旅人问那袋受潮的货怎么样了。乔掌柜说大半能用，坏掉的一小把留着自家做饭，不能混进整件商货卖。侄子指给旅人看袋上的刺桐印记，说自己也想去一趟那座海港。乔掌柜让他先把眼前的数认准，路以后慢慢走。浴堂的女人端来热饭，侄子请乔掌柜替他扶一下账本，好腾出桌角摆碗。买家还在等着看最后的重量。
+“吃完了？好汉！库里刚送来一件干胡椒，老价钱。你若不急，咱们也可以合计合计，这一街的人到底吃得下多少。”
 
 ## ev.ev_kinsay_b_followup.choice_1
 
-花一百零八银买一整件干胡椒
+按原价买一件，一百零八银
 
 ## ev.ev_kinsay_b_followup.choice_1_result
 
-侄子当着买主的面称好一整件干胡椒，在账旁写下一百零八银。旅人付钱收货，等他封好袋口。乔掌柜让他把这一笔念出来，才合上账本。
+掌柜刚收下一百零八银，厨子就端来一碗面，说是买胡椒送的。乔掌柜赶紧把碗推远了。
 
 ## ev.ev_kinsay_b_followup.choice_2
 
-问胡椒从刺桐怎样运来
+“先说说刺桐这地方。”
 
 ## ev.ev_kinsay_b_followup.choice_2_result
 
-侄子顺着供货人的印记找到刺桐，请乔掌柜核对。乔掌柜确认了这座海港，告诉旅人本地船夫常在哪儿听到来船消息。侄子又念了一遍城名，怕自己过后忘掉。
+筷子往南一指。乔掌柜把刺桐标在你的图上，又说起码头上那些还没卸船就卖光的香料。
 
 ## ev.ev_kinsay_b_followup.choice_3
 
-花一天跟乔掌柜看集市账本
+再花一天，跟他挨家算一算
 
 ## ev.ev_kinsay_b_followup.choice_3_result
 
-旅人花一天跟侄子对重量、认货印。傍晚浴堂的女人再来送饭时，他已经能自己说清哪批胡椒可以卖。乔掌柜把当天最后一行账留给他写。
+查到第三家，账就对不上了。第一家买去的胡椒，磨成粉又卖给了后两家。乔掌柜拿筷子敲敲碗沿：“这一担，咱俩吃了三回。”
 
 ## ev.ev_kinsay_c_followup.title
 
-阿兰的晚曲
+借一段乡音
 
 ## ev.ev_kinsay_c_followup.body
 
-阿兰又在岸边，正补琵琶包上的布。弟弟给老姨搬来一张凳子，免得她在船里坐得低。“你倒记得我的腰，”老姨说，“客人来前也记得吃饭。”弟弟说查完灯就吃。阿兰叫他先把凳子挪到干地上，今天湖水涨了一点，凳脚边已经湿了。弟弟摸了摸地，赶紧换了位置。
+靠岸时，老姨提着一盏小灯来接阿兰。她听说船上有远客，先问家乡在哪儿，接着就问：“那边哄孩子睡觉，唱什么？”
 
-旅人问今晚弹什么。阿兰说弹老姨教的曲子，老姨立刻接话：“我只教过前半段，后头是你等船回来时自己编的。每次说起来，都把这段藏着。”阿兰笑着弹了新添的那句。旁边有个孩子把小灯放进水碗，试哪只浮得稳。弟弟怕他碰着真灯，叫他去石阶那边玩。等一家人都坐好了，阿兰把琵琶横在膝上，问旅人家乡有没有人会唱给等船的人听。
+阿兰已经抱好了琵琶。
 
 ## ev.ev_kinsay_c_followup.choice_1
 
-给阿兰一家讲一支家乡的曲子
+哼一段家乡的摇篮曲
 
 ## ev.ev_kinsay_c_followup.choice_1_result
 
-旅人唱了几句还记得的调子。阿兰在琵琶上试，老姨在凳边轻轻打拍子。弟弟说下一船客人准会问她新曲子从哪儿学的。
+第二遍你忘了词，老姨用行在话接了下去。竟一个音也没走。
 
 ## ev.ev_kinsay_c_followup.choice_2
 
-问孩子和老姨为何在水边放灯
+“这盏灯是留给谁的？”
 
 ## ev.ev_kinsay_c_followup.choice_2_result
 
-孩子说自己那几盏只是放在水碗里玩的。老姨讲起家人聚会、夜里等船时怎样留灯。阿兰弟弟把石阶上最后一盏灯留着，直到人都上岸。
+“给她认船的。”老姨把灯一提，水面上又亮起十几盏。“哎，家家都想到了。”
 
 ## ev.ev_kinsay_c_followup.choice_3
 
-再留一天，帮他们照看晚间的船
+再帮一天忙，替老姨接晚船
 
 ## ev.ev_kinsay_c_followup.choice_3_result
 
-旅人又留到第二天傍晚，帮他们搬凳子、领晚到的客人下石阶。阿兰弟弟把常来的船家介绍给旅人。最后一盏灯熄时，老姨向旅人道谢，说这两天总记得替她留位置。
+到第二晚，你已能听着船篙点水的声音喊出船娘的名字。阿兰偏叫弟弟撑船，害你请错了人。
 
 ## ev.ev_kinsay_mentor_followup.title
 
-庙门边的木筊
+替谁问的
 
 ## ev.ev_kinsay_mentor_followup.body
 
-旅人在庙门边找到读筊人，她正缝装木筊的小布袋。侄女替她拿针，问旧袋子补了这么多次，怎么不换一个。读筊人说这是侄女祖母做的，新布又太粗，容易磨坏筊杯边上的刻纹。侄女摸了摸那道纹，觉得确实有点毛。她认出来客，问是不是前些天跟姑母学了三日。
+姑娘背上包袱，站在庙门边等你。“他走的是陆路。姑母早知道，一直等我自己说。”
 
-旅人问有人想再问一次时，她会怎么做。读筊人说先听他把真正想问的事讲清，再让木筊在桌上歇一会儿。侄女承认昨天自己问过能不能南下，却没说是想去苏州看朋友。“她说出朋友的名字，我们才好谈路。”读筊人收了布袋，放在桌子中间。侄女手里还攥着线头，等旅人说说刚才这件事该怎么问。
+姑母递来一对雕着莲花的筊。“下回可别替她问了。她一着急，什么都肯告诉你。”
 
 ## ev.ev_kinsay_mentor_followup.choice_1
 
-收下读筊人送的雕花木筊
+收下这对莲花筊
 
 ## ev.ev_kinsay_mentor_followup.choice_1_result
 
-读筊人把雕花木筊装进刚补好的袋子，送到旅人手上。侄女打好最后一个结，嘱咐路上别让布袋淋湿。旅人记得她们在桌边谈过的那几个问题。
+两朵莲花合起来，正好藏在掌心。姑母冲你眨眼：“自己有事的时候，也舍得拿出来用啊。”
 
 ## ev.ev_kinsay_mentor_followup.choice_2
 
-问侄女去苏州打算走哪条路
+“苏州往哪边走？”
 
 ## ev.ev_kinsay_mentor_followup.choice_2_result
 
-侄女展开苏州朋友寄来的便条，指给旅人看途中要打听的几处地方。姑母替她改正了一个过桥地点。旅人也记下苏州的位置，以及从哪里问可靠的行路消息。
+姑娘指了指图上苏州的位置。“往北。要是路上见着一个背蓝包袱的，就说我没追他。”
 
 ## ev.ev_kinsay_mentor_followup.choice_3
 
-再留一天，陪侄女练习把问题问清
+再陪她练一天，只问自己的事
 
 ## ev.ev_kinsay_mentor_followup.choice_3_result
 
-旅人又在庙边留了一天。侄女先问来客究竟想知道什么，再碰木筊，旅人替她把问题记下来。到傍晚，她也能把自己去苏州看朋友的打算讲清，不再把朋友的名字藏着。
+天快黑时，她第一次没提那个人。“我一个人去苏州，行不行？”姑母悄悄把摊子让给了她。
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_2
 
-多留一天，等那袋米到后把记录改好
+留一天，等米靠岸再销账
 
 ## ev.ev_kinsay_consequence_b_resolution.choice_2_result
 
-旅人又留了一天。少的那袋米运来时，阿生妹妹在木牌上补了到货记号，也托人叫来那位女人。她请旅人看车上的袋数和新记录对不对，核完才把木牌收进棚里。
+次日潮来，船底擦着石头滑了出来。阿生妹妹这才肯在船名下画圈。面摊的粥早卖光了。
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-旅人跟着那女人和儿子逛了一天集市。她帮旅人核对一件德化瓷货里的碗盘和货单，看买主付了一百四十五点八银，才让儿子把整件货重新捆好。儿子这回主动检查绳结，还请旅人摸一摸筐底稳不稳。
+秀娘给你指了窑商的铺子。傍晚，花 145.8 银买下的一整件白瓷送到埠头。你忍不住掀盖看了一眼。好在一只鸟也没有。
 
 ## ev.kinsay.umbrellastall.title
 
-合不拢的伞
+只肯往左歪的伞
 
 ## ev.kinsay.umbrellastall.body
 
-集市后头的小巷里，做伞的方叔正试着收起一把纸伞，伞骨却卡住了。女儿说伞是陈叔的；陈叔去照顾生病的母亲，傍晚要用。方叔叫她拿刀，女儿拦住他：“先找哪根骨头弯了吧。现在划纸，画上的花就破了。”方叔停下手，把伞撑在水碗上方，两人对着倒影才看清歪的是哪一处。
+雨水沿伞沿滴下来，全滴在陈叔左肩。方叔收回伞，转了半圈再撑开，这回湿的是右肩。
 
-旅人问陈叔能不能自己来取。女儿说他这几天住在城另一边，未必走得开。“我可以送，”她说，“只是爹说胶得干了才能收。”方叔用细苇杆蘸一点胶，教她涂在伞骨接缝处。屋瓦上开始有雨点，巷对面的面摊老板隔着雨问他们要不要热面。女儿看看伞，又看看天，盘算什么时候能送过去。方叔把修好的伞撑在门口，叫她先摸摸接缝还黏不黏。
+“我明早再来。”陈叔走了。
+
+方叔的女儿把伞倒扣在水碗上方。“借你的眼睛用用。看倒影，有根伞骨比别的短。”
 
 ## ev.kinsay.umbrellastall.choice.deliver
 
-留一天，等伞干了帮她送给陈叔
+留一天，等伞干了给陈叔送去
 
 ## ev.kinsay.umbrellastall.result.deliver
 
-旅人等到第二天胶干，和方叔女儿一道把伞送过城。陈叔在母亲门口撑开伞，试了试修好的伞骨。老人还托女儿转告方叔，伞面上的花一点没破。回到铺子，她没等父亲开口，就把这句话告诉了他。
+第二天偏偏放晴。陈叔打着伞走到桥上，两边肩头都在阴凉里。见人就夸方家的手艺。
 
 ## ev.kinsay.umbrellastall.choice.learn
 
-看方叔修伞骨，问他怎样护住伞纸
+看方叔怎样换骨不伤纸
 
 ## ev.kinsay.umbrellastall.result.learn
 
-方叔请旅人扶着伞柄，自己把伞骨接回原位。女儿让旅人看水里的倒影，先找歪处，再动伞纸。旅人弄明白为什么要等胶干，她也想好了见到陈叔时怎么讲这次修补。
+方叔在旧骨下垫了一片薄竹，女儿拿指腹轻轻压住伞纸。等你再看碗里，那一圈影子已经齐了。
 
 ## ev.kinsay.umbrellastall.choice.noodles
 
-花一银买热面，和做伞的父女一起吃
+花一银，跟父女俩吃碗热面
 
 ## ev.kinsay.umbrellastall.result.noodles
 
-旅人付一银买了热面，趁雨还没停，坐在门边吃完。方叔女儿也终于肯歇一会儿，请面摊老板替她照看门口晾着的伞。吃过热饭，旅人听父女俩商量好哪一刻送伞最稳妥，便向他们道别。
+热汤下肚，冻僵的手指又有了知觉。方叔吃到一半，拿筷子比画起来。他又想出了个新法子。

@@ -6,6 +6,7 @@ status: translated
 translator: 人工校译
 notes: >
   只记录场景中亲眼所见或人物所说的旅行经验；不把场景道具写成史料结论。
+
 stamps:
   codex.cx-axuma.name: 1d6ccb2f9551
   codex.cx-axuma.body: f86473b41eb7

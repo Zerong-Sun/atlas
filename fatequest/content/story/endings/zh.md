@@ -8,33 +8,33 @@ notes: >
   结语保留真实变量，用具体动作收束各类旅程。第二人称，现代自然中文。
 
 stamps:
-  end.cartographer.epilogue: 20f0986c4f2a
-  end.cartographer.name: a1688fe51891
-  end.diviner.epilogue: 854834bc2679
-  end.diviner.name: ab61fc3a3abf
-  end.lay_down.epilogue: b0fc833ae6cf
-  end.lay_down.name: b957da663012
-  end.markets.epilogue: 17316c903b80
-  end.markets.name: 7ea4a468427a
-  end.no_return.epilogue: 63a21606d85d
-  end.no_return.name: 89a415f987aa
-  end.returned.epilogue: 4c6ade03bc7b
-  end.returned.name: 3d1f88dbf97f
-  end.stayed.epilogue: 17c2d09c7747
-  end.stayed.name: f07622947390
-  end.witness.epilogue: a5fa4fb2dbac
-  end.witness.name: 1fd80e2f4aff
-  epilogue.no_great_trade: 48f2ce8c29b2
-  epilogue.no_long_road: 4b98f4571633
   epilogue.nowhere: a6a74437bc0e
+  epilogue.no_long_road: 4b98f4571633
+  epilogue.no_great_trade: 48f2ce8c29b2
+  faith.latin: 0f38bf29aed0
+  faith.orthodox: fb88ab17fac8
+  faith.islam: 7a31915951dd
   faith.buddhism: a7236272bf8f
   faith.daoism: 6363bebf18b4
-  faith.folk: 80dfe568b4c4
-  faith.hindu: 9fabb449f636
-  faith.islam: 7a31915951dd
-  faith.latin: 0f38bf29aed0
   faith.nestorian: 19051a020ef2
-  faith.orthodox: fb88ab17fac8
+  faith.hindu: 9fabb449f636
+  faith.folk: 80dfe568b4c4
+  end.returned.name: 3d1f88dbf97f
+  end.returned.epilogue: 4c6ade03bc7b
+  end.stayed.name: f07622947390
+  end.stayed.epilogue: 17c2d09c7747
+  end.witness.name: 1fd80e2f4aff
+  end.witness.epilogue: a5fa4fb2dbac
+  end.markets.name: 7ea4a468427a
+  end.markets.epilogue: 17316c903b80
+  end.no_return.name: 89a415f987aa
+  end.no_return.epilogue: 63a21606d85d
+  end.cartographer.name: a1688fe51891
+  end.cartographer.epilogue: 20f0986c4f2a
+  end.diviner.name: ab61fc3a3abf
+  end.diviner.epilogue: 854834bc2679
+  end.lay_down.name: b957da663012
+  end.lay_down.epilogue: b0fc833ae6cf
 ---
 
 ## epilogue.nowhere

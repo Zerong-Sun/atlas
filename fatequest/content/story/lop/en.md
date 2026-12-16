@@ -1,12 +1,10 @@
 ---
 unit: lop
 lang: en
+status: draft
+voice: player
 role: source
-status: reviewed
-voice: yule
-notes: >
-  Observational register after the Yule-Cordier translation: second person,
-  present tense, no modern vocabulary, no interiority. See LORE_PIPELINE §4.
+notes: docs/narrative/lop.md
 ---
 
 ## city.lop.name
@@ -15,456 +13,448 @@ Lop
 
 ## ev.lop.bazaar.body
 
-At the Lop market, a jade dealer named Mira has two cloth parcels open on her mat. Her daughter places a pebble beside each to remember which caravan brought it. The girl reaches for a white stone from Cotan, then stops: its tag bears the name of a cousin she has not seen in months. Mira asks her to read the whole note before asking about the price.
+Mira holds a white stone against a scale weight. A chipped star is cut into it.
 
-You ask whether the cousin found the stone. The daughter reads that he bought it from a river picker and sent it with the autumn caravan. He also asks if her broken sandal has been mended. ‘He remembers everything except his own boots,’ she says. Mira laughs and ties a fresh strip of cloth around the parcel so it will not be mixed with another buyer’s goods.
+“My daughter carved that. Her father carried it next to his heart. Today it turned up in a sack of jade from Khotan.”
 
-Mira has a full trading lot of jade for 135 silver. Her daughter knows the river towns named on the tags, though she is still reading the cousin’s note when a customer arrives. She folds it carefully and asks you to wait a moment.
+Before the last camel is unloaded her daughter has cornered the driver.
 
 ## ev.lop.bazaar.choice.ask_prices
 
-Ask Mira’s daughter about the river towns
+Ask her daughter which way the caravan came
 
 ## ev.lop.bazaar.choice.buy_jade
 
-Buy the full jade trading lot for 135 silver
+“Keep the stone.” Buy the jade (135 silver)
 
 ## ev.lop.bazaar.title
 
-The Jade Dealer’s Ledger
+The White Stone Came Back
 
 ## ev.lop.caravanserai.body
 
-At the caravan inn, a guide named Arslan is counting water skins with a family bound for Sachiu. The father says there are six; his daughter points to a seventh beneath the bench. Arslan lifts it and finds the stopper cracked. ‘We count the water that stays inside,’ he tells her. The innkeeper brings a new stopper and asks who will fit it.
+Arslan hangs a waterskin upside down from a beam. The sand below is dry.
 
-You ask how the party will cross. Arslan lays out the wells he expects to use and shows where the road crosses a salt flat. A cook who travelled with him last season interrupts to correct the name of one stopping place. Arslan checks her memory against his marks and changes the line. The family watches them work through it instead of rushing to load the animals.
+“See? No leak,” says the owner.
 
-Arslan charges 2 silver to guide a party; a shared place with a later caravan costs 1.2 silver and means waiting eight days. The innkeeper also keeps a prepared provisions bundle for 0.8 silver. The daughter stays beside the repaired skin until she sees that it holds water.
+The guide wrings a stream of water from the sodden strap. “If I’m taking you to Sachiu, replace the lot.”
+
+Outside, the next caravan leader holds up eight fingers. He can wait.
 
 ## ev.lop.caravanserai.choice.hire_guide
 
-Hire Arslan to guide you for 2 silver
+Hire Arslan for 2 silver
 
 ## ev.lop.caravanserai.choice.provision
 
-Buy the prepared provisions for 0.8 silver
+Buy provisions only (0.8 silver)
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-Wait eight days and reserve a caravan place for 1.2 silver
+Pay 1.2 silver and wait eight days for the next caravan
 
 ## ev.lop.caravanserai.title
 
-The Guide at the Caravan Inn
+Where the Water Goes
 
 ## ev.lop.entry.body
 
-At the inn in Lop, Aysen is checking the seams of a water skin while her nephew counts the sacks for a departing caravan. He counts a sack twice and cannot understand why the list has one too many. Aysen sets the skin down and asks him to start with the loads already tied. You help him separate the empty bags from the full ones.
+A row of men sleep soundly at the inn in Lop. Outside, somebody beats a pot. “Up! All bound for Sachiu!”
 
-You ask how long they prepare for the crossing. Aysen says some families stay several days to rest their animals and learn which wells are usable; every party makes its own plan from the water it can actually carry. A well keeper comes in with a new report about a bitter well. The nephew asks whether that means their caravan must wait. ‘It means we talk to the guide before we choose,’ Aysen tells him.
+Esen, the innkeeper, puts a hand on the pot to still it.
 
-She offers you a place to sleep for the day. The well keeper is staying until evening and will answer questions once he has eaten. The nephew finally gets the sacks to match the list and calls his aunt over to check them.
+“They only arrived yesterday. You promised the beasts a week.”
+
+“Ask the well keeper how many days the eastern spring has left.”
+
+The man by the door sits up, clutching one boot.
 
 ## ev.lop.entry.choice.ask
 
-Ask the well keeper about the crossing
+Get to the well keeper before the crowd
 
 ## ev.lop.entry.choice.rest
 
-Rest a day at Aysen’s inn
+Rest and see who dares set off
 
 ## ev.lop.entry.title
 
-A Night at the Lop Inn
+Six Days Short
 
 ## ev.lop.shrine.body
 
-In a shallow cave outside Lop, an elderly keeper named Tuma trims the wick of a small lamp. Her grandson sweeps sand from the threshold, stopping every time the wind blows it back. ‘Sweep the corner first,’ she tells him. ‘Then the door.’ He asks why the travellers have left so many names on the wall. Tuma says some wanted their families to know they reached this place; others simply wanted someone to read them.
+Tuma lowers a lamp almost to the floor of the cave. A line of tiny footprints rises out of the stone.
 
-You ask which marks Tuma can still read. She points to an old prayer, then to a more recent note about a well. A passing merchant says that well changed after last year’s flood. Tuma asks him to add the new account beside the older one, with the date, so the next travellers understand both. He finds a piece of charcoal and kneels near the wall.
+“Who carved them?”
 
-Tuma accepts half a silver for lamp oil from those who wish to give. Her grandson finally clears the doorway and sits down to listen as the merchant tells her what happened at the well.
+“A little more oil and I can show you his name.”
 
 ## ev.lop.shrine.choice.offer
 
-Give 0.5 silver toward lamp oil
+Spend 0.5 silver on oil and carry the light over
 
 ## ev.lop.shrine.choice.watch
 
-Stay and hear the travellers’ accounts
+Sit at the entrance and listen to passers-by
 
 ## ev.lop.shrine.title
 
-The Keeper of the Cave Lamps
+A Line in Shadow
 
 ## ev.ev_lop_entry.choice_1_result
 
-You rest for a day, check your water skin and talk with Aysen’s nephew while the caravan sorts its loads. The route toward Sachiu is marked for you; the old well keeper comes back after supper.
+At sunset every camel is still there. With soot from the pot Esen sketches the road to Sachiu on a table. For the first camp he draws two circles.
 
 ## ev.ev_lop_entry.choice_2_result
 
-The well keeper tells you which water has turned bitter and which is still used. You listen to Aysen and her nephew check the sacks, then record what you learned about the desert before the caravan leaves.
+The keeper is trying to shoo a donkey away. You lend a hand. He offers you the half bucket it left behind. “Smell that.”
 
 ## ev.ev_lop_bazaar.choice_1_result
 
-You pay 135 silver for the full lot. Mira and her daughter check every tag before wrapping it for you; the cousin’s parcel stays on their own mat. The girl promises to tell you more of his road when she is free.
+Mira ties up the jade and hands it over. Her daughter waves frantically. “Wait! There’s another sack. Come and look.”
 
 ## ev.ev_lop_bazaar.choice_2_result
 
-Mira’s daughter traces the river towns on your map and names the road toward Sachiu. You note how her cousin’s parcel came from a picker near Cotan; she is glad someone asked about his journey.
+“They bought the jade in Khotan and stopped at Sachiu.” She points out the caravan’s approach and runs to question the next arrivals.
 
 ## ev.ev_lop_caravanserai.choice_1_result
 
-You pay Arslan 2 silver. He checks your water skins with you and marks the crossing toward Sachiu; the family’s daughter comes over to show how she fixed the stopper. He asks you back before departure to go over the stages.
+Arslan takes the money and hangs the new skins upside down in a row. “While we wait, come and learn the way.”
 
 ## ev.ev_lop_caravanserai.choice_2_result
 
-You pay 1.2 silver and spend eight days waiting for the shared caravan to assemble. The family uses the time to mend its load straps; you check yours alongside them. Arslan marks the road to Sachiu, and a place in the party is ready when you choose to leave.
+On the eighth day your bedding secures a place for Sachiu. The leader spent the last night sleeping with his arms around a waterskin.
 
 ## ev.ev_lop_caravanserai.choice_3_result
 
-You pay 0.8 silver for the provision bundle. The innkeeper checks the seal on each water skin and wraps the dry food against dust. You take the supplies and remember what Arslan said about counting usable water.
+The bread is hard enough to knock on a door. Esen says to break off small pieces and let them soften in your mouth. It saves water.
 
 ## ev.ev_lop_shrine.choice_1_result
 
-You give Tuma 0.5 silver for lamp oil. Her grandson fills the little dish and sets it beside the wall. Tuma thanks you before asking the merchant to finish his dated note.
+The flame rises. A line of letters ends the trail, with a fresh white scratch beside it. Tuma leans in and nearly singes his eyebrows.
 
 ## ev.ev_lop_shrine.choice_2_result
 
-You listen as the merchant explains how the well changed. Tuma reads an older name on the wall and remembers the family who left it. You take their accounts into your travel notes.
+One says a child went looking for a camel. Another says a camel went looking for a child. You try both stories on the next visitor.
 
 ## ev.ev_lop_consequence_a.title
 
-A Note from the Well Keeper
+Two Wells
 
 ## ev.ev_lop_consequence_a.body
 
-The well keeper from Aysen’s inn finds you while his granddaughter is drying a stained map against the wall. She has copied a list of wells, but the ink ran across one name when she spilled tea. ‘I can remember the place,’ the old man says. ‘I want her to see how I check it before she writes it again.’ He asks you to hold the map in the light.
+“Not even a donkey will drink from the one on the left. The one on the right will serve fifty.” Esen taps the two circles.
 
-You ask whether the damaged name belongs to a well still in use. The granddaughter says a caravan stopped there last season. Her grandfather asks which guide she heard it from. She recalls Arslan and points out his mark beside the name. The old man agrees to ask him that evening. He has another copy of the list for you if you want to carry it, though he asks you to keep the uncertain name marked as uncertain.
-
-The girl smooths the paper on the table. She has saved a blank strip for the answer, and she waits for her grandfather to fetch Arslan.
-
-The granddaughter asks him if the bitter well should stay on the list. ‘Yes,’ he says. ‘A warning is useful even when the water changes again.’ She puts a dot beside it, ready to add a new date after the next traveller reports back.
+The man by the door has found his other boot. “You’ve got them backwards.”
 
 ## ev.ev_lop_consequence_a.choice_1
 
-Take the copy and ask how they check the well
+Go round to his side of the table
 
 ## ev.ev_lop_consequence_a.choice_1_result
 
-You take the copy with the uncertain place left blank. The granddaughter writes Arslan’s name beside it so you know whom to ask. The well keeper says he will meet you again once they have checked the report.
+From here east has become west. You turn the pot halfway round. Both men grab the handle.
 
 ## ev.ev_lop_consequence_a.choice_2
 
-Thank them and leave the list at the inn
+Leave them to it and fill your skins here
 
 ## ev.ev_lop_consequence_a.choice_2_result
 
-You thank the family and leave the list with the granddaughter. She weighs the corners with pebbles so it will dry flat. The well keeper wishes you a careful crossing.
+You lift the first bucket. A queue has formed behind you, with the two loudest men in it.
 
 ## ev.ev_lop_consequence_a_resolution.title
 
-The Name of the Well
+Handle to the East
 
 ## ev.ev_lop_consequence_a_resolution.body
 
-By evening, the granddaughter has found Arslan. He remembers stopping at the well, but says its name changed when a nearby caravan camp moved. The well keeper repeats both names to you while his granddaughter writes them side by side. ‘If someone asks with the older name, they should still find the water,’ she says.
+Esen points the handle towards sunrise. Two fingers finally settle on the same well.
 
-You ask whether the well is sweet. Arslan says it was when he last used it, and the keeper adds the date to the note. The granddaughter draws a small cup beside the name, then asks whether that mark is too childish. Her grandfather says it will help him find the line when he is tired.
-
-The paper has dried. The family has supper waiting, and there is time either to take the checked account now or to stay one more day and copy the full list in your own hand.
-
-The granddaughter writes only the names of those who saw the well themselves. Her grandfather checks the line and asks her to make the date large enough for tired eyes.
+“Good,” says the man. “Let’s take the pot.”
 
 ## ev.ev_lop_consequence_a_resolution.choice_1
 
-Take the checked account tonight
+Copy the map onto a flatbread to take along
 
 ## ev.ev_lop_consequence_a_resolution.choice_1_result
 
-You take the checked account before supper. The granddaughter reads the two well names back to you, and you repeat them once so she knows the writing is clear.
+Esen bites a notch in the edge for the handle. “Save the rest until after the first night.”
 
 ## ev.ev_lop_consequence_a_resolution.choice_2
 
-Spend another day copying the full list
+Wait a day for someone who has been there
 
 ## ev.ev_lop_consequence_a_resolution.choice_2_result
 
-You spend the next day copying the wells. The granddaughter checks your lines while her grandfather mends a water-skin stopper. By evening your book carries the full account, including the date of Arslan’s report.
+A driver returns the next afternoon. A thorn bush grows by the sweet well, he says. You add three spikes to the circle.
 
 ## ev.ev_lop_consequence_b.title
 
-The Cook’s Water List
+The Donkey’s Verdict
 
 ## ev.ev_lop_consequence_b.body
 
-The caravan cook from Aysen’s inn comes to find you with a list of water stops. She has put a mark beside every well where her party was able to cook. Her younger brother reads the list aloud and stops at one name. ‘We did not use that well last time,’ he says. She agrees: the water was too bitter, and they brought enough from the previous stop.
+The bucket smells of brine. The cook drinks a ladleful without blinking.
 
-You ask whether another party might have a different report. The cook says Arslan did last season, before the late floods. She wants to date her own list so travellers can compare the accounts. Her brother says he will copy it once she has finished. He was with her on the crossing but still remembers the taste of each camp’s stew better than the well names.
+“The eastern well always tastes like this.”
 
-The cook has a clean page ready for your book. She asks whether you want to keep a copy or let her take it back to the inn wall where more people can read it.
+The keeper eyes him. “Yesterday you said it saved you salting the soup.”
 
 ## ev.ev_lop_consequence_b.choice_1
 
-Keep a dated copy of the cook’s list
+“Let’s try yesterday’s soup.”
 
 ## ev.ev_lop_consequence_b.choice_1_result
 
-You keep the dated copy. Her brother checks the spelling of the last well, then promises to bring another page if Arslan adds a new report.
+In the kitchen the cook lifts the lids off two identical jars. One lid bears a sun inside, the other a moon.
 
 ## ev.ev_lop_consequence_b.choice_2
 
-Let the cook post the list at the inn
+Put the bucket outside for the leader to taste
 
 ## ev.ev_lop_consequence_b.choice_2_result
 
-The cook takes the sheet back to the inn. Her brother holds it while she pins the top corners. A traveller already waiting there reads the date before asking about the bitter well.
+One sip, three spits. At last the clanging outside stops.
 
 ## ev.ev_lop_consequence_b_resolution.title
 
-A Second Note on the Wall
+Day Water, Night Water
 
 ## ev.ev_lop_consequence_b_resolution.body
 
-The cook’s brother returns with Arslan’s newer account. A well on her list has a repaired lining, and a caravan used it last week. The cook does not cross out the older warning. She writes the new date beneath it and asks her brother to read both lines aloud. He does, then asks if everyone will understand why the reports differ.
+“Sun came this morning. Moon came last night.”
 
-You suggest writing who made each report. The cook adds her name to the first and Arslan’s to the second. Her brother grins; he can now tell the travellers which person to ask. A man waiting to leave the inn listens and checks the water in his own skins before speaking.
+You taste both. Last night’s water is sweet. This morning’s is brackish. The cook swaps the lids.
 
-The cook offers you the updated copy. If you stay the day, she can show you the inn’s full wall of dated notes and how often it changes.
+“Now tell me which party went to the wrong well.”
 
 ## ev.ev_lop_consequence_b_resolution.choice_1
 
-Share the updated list with the next party
+Tell the next caravan both accounts
 
 ## ev.ev_lop_consequence_b_resolution.choice_1_result
 
-You read both dated reports to the next party. Its cook notes the repaired well, then checks how much water they carry. Aysen hears you name both witnesses and thanks you for passing the account on clearly.
+The leader pockets some salt. “I’ll taste it when we get there. If it’s sweet we’ll have a proper supper.”
 
 ## ev.ev_lop_consequence_b_resolution.choice_2
 
-Spend a day copying the full wall of notes
+Watch the next delivery (1 day)
 
 ## ev.ev_lop_consequence_b_resolution.choice_2_result
 
-You spend a day copying the dated notes. The cook’s brother checks the names with you and points out where an older warning still helps. Your book now holds a record that can be updated on the road.
+Two brothers bring the water next day, each with a donkey. Asked about the eastern well, they point in different directions.
 
 ## ev.lop.mentor_closure.title
 
-The Wind Reader at Lop
+Which Way Is the Wind Blowing?
 
 ## ev.lop.mentor_closure.body
 
-At the edge of Lop, an older guide named Mergen is tightening the cords on a small wind screen. His niece holds one end and complains that he always asks her to watch the sand rather than the sky. He asks where the last gust came from. She points to the marks it left against the screen and gives him the right answer.
+Mergen drops a handful of sand from the roof. His niece catches half of it in the yard.
 
-You ask how he taught her. Mergen says they walk the same ground on different mornings and compare what has changed. His niece adds that he also makes her ask the caravan cook about water before she names a route. ‘I did that because you were right once,’ he says. She reminds him it was more than once, and he lets her finish the knot.
-
-Mergen has time for a short answer now or a full day of practice. He folds the screen and asks his niece to show you the dust that has gathered along its lower edge.
+“He says we can leave tomorrow.” She shakes sand out of her hair. “He said that this morning too. Who do you believe?”
 
 ## ev.lop.mentor_closure.choice_1
 
-Ask Mergen how he reads the wind
+Ask Mergen what kept him here
 
 ## ev.lop.mentor_closure.choice_1_result
 
-Mergen lets his niece explain the sand marks first, then shows you which gust made them. You repeat the method with another patch of ground. He says you can come back with more questions.
+He points at the camels by the wall, noses buried in each other’s coats. “I voted to go. They disagreed.”
 
 ## ev.lop.mentor_closure.choice_2
 
-Spend a day practising with Mergen and his niece
+Watch the wind with them for a day
 
 ## ev.lop.mentor_closure.choice_2_result
 
-You spend a day walking with the two of them, comparing the ground in morning and afternoon light. His niece insists you ask the cook about water as well. At the end Mergen invites you back for one more account.
+By dusk you’ve changed places. You scatter sand from the roof. Mergen stands below. His niece has taken cover under the eaves.
 
 ## ev.lop.mentor_closure.choice_3
 
-Thank them and return to your caravan
+“I trust the camels.” Go back to the caravan
 
 ## ev.lop.mentor_closure.choice_3_result
 
-You thank Mergen and his niece. She waves with the loose end of the cord before her uncle tells her to tie it down. You go back to your caravan with their demonstration in mind.
+His niece snorts. “At last, an expert.”
 
 ## ev.ev_lop_bazaar_followup.title
 
-The Parcel from Cotan
+The Missing Point
 
 ## ev.ev_lop_bazaar_followup.body
 
-Mira’s daughter has finished reading her cousin’s note. He wrote that the river was high when he left Cotan and that the pickers would have to wait for lower water. Mira asks her to put the date beside his name in the ledger. ‘If he returns next season, we should know which stones he meant,’ she says. The daughter writes it carefully, then looks at the loose strip on her sandal and laughs at his reminder.
+A white stone in the second sack bears the very same star. Mira’s daughter clicks the two together.
 
-You ask whether the dealer has more jade to sell. Mira brings out another full trading parcel, priced at 135 silver. She lets her daughter show the marks on its wrapping; this one came with a different caravan and has its own tally. The girl asks if you want to hear where the river pickers work when the water falls. Mira says there is time before the next customer.
+“He’s still trading! He said he’d send me one for every sack he sold.”
 
-A porter comes to collect the cousin’s parcel. The daughter gives him the note to return with it, then asks him to tell her cousin that the sandal has finally been repaired.
+Mira closes her eyes. “Would it kill the man to send a word?”
 
 ## ev.ev_lop_bazaar_followup.choice_1
 
-Buy the other full jade parcel for 135 silver
+Buy the second sack too (another 135 silver)
 
 ## ev.ev_lop_bazaar_followup.choice_1_result
 
-You pay 135 silver for the separate lot. Mira’s daughter reads its tally aloud and helps you seal the wrapping. The cousin’s parcel goes with the porter; your own lot is ready for the road.
+Both sacks go onto the pack frame. Mira lays the stars in her daughter’s palm and asks how they might send a message back.
 
 ## ev.ev_lop_bazaar_followup.choice_2
 
-Ask the daughter about the rivers and Sachiu road
+Ask her daughter where the road to Sachiu branches off
 
 ## ev.ev_lop_bazaar_followup.choice_2_result
 
-The daughter tells you when the pickers can work the riverbanks near Cotan. She also names Sachiu as a town on the road east. You mark it on your map while she folds the cousin’s letter.
+She marks Khotan and Sachiu with the stars. Halfway to the fork she has an idea. “I’ll carve one for him too!”
 
 ## ev.ev_lop_bazaar_followup.choice_3
 
-Stay a day and hear how the salt flats change
+Spend a day hearing Mira’s account of the salt flats
 
 ## ev.ev_lop_bazaar_followup.choice_3_result
 
-You stay a day. Mira tells you which salt flats caravans used last season and which wells had to be checked again. Her daughter compares the dates in the ledger, and you add their account to your travel book.
+Salt crust covers the road Mira took in her youth. At dusk she finds a third star under the counter. “The first one was for me.”
 
 ## ev.ev_lop_caravanserai_followup.title
 
-Arslan’s Route Board
+The Erased Fork
 
 ## ev.ev_lop_caravanserai_followup.body
 
-Arslan has redrawn the route on a wooden board because the inn floor was swept before the family could copy it. The father holds the board while his daughter reads the well names back. She stops at a mark that looks like a grain sack. ‘That is where the cook found dry fuel,’ Arslan says. ‘I should have drawn a fire.’ The cook laughs and says a sack is closer to what she carried.
+Arslan rubs the right-hand fork off his board with a thumb.
 
-You ask how the party will know when to move. Arslan explains the hour he expects to leave and asks each traveller to show him a full water skin. The daughter raises hers with its new stopper. Her father asks if they must buy another bundle of food. Arslan gives him a list but says to count what the family already has first.
+“Someone heard drums that way last night. Swore it was the caravan ahead.”
 
-The innkeeper has an extra provision bundle for 12 silver. Arslan can also spend the next day explaining the stages in detail. He leaves the board against the wall so everyone can check the marks again.
+“Did you find it?”
+
+“No drums. Took us till dawn to find the man.”
 
 ## ev.ev_lop_caravanserai_followup.choice_1
 
-Confirm your place with Arslan and copy the route
+Have him mark the way to Sachiu with his thumb
 
 ## ev.ev_lop_caravanserai_followup.choice_1_result
 
-You copy the stages toward Sachiu from Arslan’s board. He checks that you know which well follows the salt flat and confirms your place in the party. You can choose your departure when you have finished preparing.
+A thumbprint dents the clay. Arslan makes you trace the road again. This time you could find it by touch.
 
 ## ev.ev_lop_caravanserai_followup.choice_2
 
-Buy the extra provision bundle for 12 silver
+Buy his travelling provisions (12 silver)
 
 ## ev.ev_lop_caravanserai_followup.choice_2_result
 
-You pay 12 silver for the extra bundle. The innkeeper checks the dried food and water skins against Arslan’s list, then ties them where you can reach them easily on the road.
+He hands over the bundle. You weigh it in your hands. Why so much more than at the inn? “Because I meant to eat it myself.”
 
 ## ev.ev_lop_caravanserai_followup.choice_3
 
-Spend another day learning the stages
+Practise finding the way at night (1 day)
 
 ## ev.ev_lop_caravanserai_followup.choice_3_result
 
-You stay another day. Arslan takes you through the board one stage at a time, and the cook corrects the fuel marks. You leave knowing what to check before each move.
+At night he blows out the light. Bells ring in the wind. You wait until you feel one tremble against your palm on a camel’s neck before taking a step.
 
 ## ev.ev_lop_shrine_followup.title
 
-A New Mark Beside the Old
+Bigger Feet
 
 ## ev.ev_lop_shrine_followup.body
 
-The merchant who spoke with Tuma has returned with two other travellers. One used the old well name, the other a newer one. Tuma places them before the cave wall and asks each to describe the same place. Her grandson draws a small cup beside both names. ‘Will people know these mean one well?’ he asks. Tuma tells him to write the distance from the next camp as well.
+Tuma brushes off the dust. Two large footprints stand beside the little ones, the cuts still white.
 
-You ask how she keeps old reports from misleading people. Tuma says she lets later travellers add dates and names, then reads the reports together. The merchant points to a charcoal line left by monks who once stayed in the cave. He wants to copy it before the wind wears it away. Tuma brings him a lamp so he can see.
-
-The grandson holds the light while the merchant writes. Tuma says she can read the older account aloud, or give you room to copy it yourself. There is also an empty oil dish for those who wish to help keep the lamp burning.
+“First time he came I had to lift him up to reach this spot.” He moves the lamp aside.
 
 ## ev.ev_lop_shrine_followup.choice_1
 
-Ask Tuma to read the older account
+Ask Tuma to read the old inscription
 
 ## ev.ev_lop_shrine_followup.choice_1_result
 
-Tuma reads the older marks aloud, stopping when the merchant explains a newer well name. Her grandson copies both names. You leave knowing which parts of the cave account still help travellers.
+“When I grow up I’ll take Father with me.” Tuma reads the last word twice. “He came for me today.”
 
 ## ev.ev_lop_shrine_followup.choice_2
 
-Give 0.3 silver for the cave lamps
+Spend another 0.3 silver to light both pairs
 
 ## ev.ev_lop_shrine_followup.choice_2_result
 
-You give Tuma 0.3 silver. Her grandson fills the lamp and returns it to the merchant, who can now finish copying the worn line. Tuma thanks you as the light steadies.
+Tuma lights a second lamp. Two shadows, one short and one long, stretch out of the cave.
 
 ## ev.ev_lop_shrine_followup.choice_3
 
-Spend a day copying the cave wall
+Spend a day tracing both pairs
 
 ## ev.ev_lop_shrine_followup.choice_3_result
 
-You spend a day copying the wall. Tuma reads names you cannot make out, and her grandson holds the lamp when the light fades. Your notes preserve both the old account and the new dates.
+Tuma rolls up your tracing and tucks it into new boots. “We leave tomorrow. About time this old man saw the road.”
 
 ## ev.ev_lop_mentor_followup.title
 
-Mergen’s Second Look
+Higher Than the Wind
 
 ## ev.ev_lop_mentor_followup.body
 
-Mergen and his niece find you outside the inn, where yesterday’s wind has left a fresh ridge of sand against the stones. He asks her to say what changed. She points out a narrow gap that had been clear in the morning. You ask whether a caravan could still pass through it. ‘After we check the ground beneath,’ Mergen says. His niece takes a stick and feels for firm gravel.
+Not a grain has landed on Mergen. He dusts his spotless collar and lifts his chin at his niece.
 
-The cook walks by with a water list and asks whether their lesson has reached the wells yet. The niece laughs and shows her the old and new names on the page. Mergen says he learned to listen to the cook after once taking a dry path without enough water. His niece teases him for telling that story again; he says repeating a useful mistake costs less than making it.
-
-He offers to copy his notes for you, spend a day answering questions about this crossing, or mark the road toward Sachiu on your map. His niece tests the gap one more time before anyone puts a foot on it.
+She takes you outside the wall. Half a dune is trying to get in under the gate.
 
 ## ev.ev_lop_mentor_followup.choice_1
 
-Take Mergen’s checked notes
+Take her sketches of the wind on both sides
 
 ## ev.ev_lop_mentor_followup.choice_1_result
 
-Mergen copies the wind marks and the two well names into your book. His niece checks the last line and adds the date. You take their account onto the road.
+She sticks the sketches back to back. “Next time somebody promises a clear day, ask which side they’re standing on.”
 
 ## ev.ev_lop_mentor_followup.choice_2
 
-Stay a day and ask how to judge this crossing
+Spend another day testing it outside town
 
 ## ev.ev_lop_mentor_followup.choice_2_result
 
-You stay a day with Mergen and his niece. They compare the ground, the wind and the cook’s water list with you before suggesting a departure hour. You leave better prepared for the crossing.
+This time you stand upwind. Mergen has learnt his lesson too. From a safe distance he shouts, “Don’t throw it! I can see!”
 
 ## ev.ev_lop_mentor_followup.choice_3
 
-Ask the niece to mark the road toward Sachiu
+Ask her to point out the road to Sachiu
 
 ## ev.ev_lop_mentor_followup.choice_3_result
 
-The niece marks the road toward Sachiu on your map, asking Mergen to check the last well. He agrees with her line. She rolls up the map and makes you name the first stop before handing it back.
+From the wall she picks out the first marker on the road to Sachiu. Everyone waiting below climbs up to see.
 
 ## codex.cx-desert-of-lop.body
 
-Men say of the Desert of Lop that no one could ride across it in a year, and where it is narrowest it still takes a month; it is all sand and barren mountains, with nothing at all to eat. Travellers who mean to cross rest a week at Lop and load provision for a month for man and beast, since in a day and a night you find sweet water enough for fifty or a hundred persons with their beasts. The walls of the caravanserai keep the record of the crossing: names of travellers who made it, prayers for those who did not, and the monks' charcoal account of the days between wells and the bad water.
+Polo says travellers rest in Lop for a week and take a month’s provisions for themselves and their beasts. Some wells are brackish. Even a sweet spring may run short when a large caravan arrives.
 
 ## codex.cx-jade-rivers.body
 
-The jade of Lop's market comes down from the streams above Cotan, where the waters run from the snow mountains and lay their gravel bare when the autumn rivers fall. The best stones are gathered in the weeks when the water is low, and the dealers keep them on black velvet to show the colour — a piece of mutton-fat white jade the size of a man's fist costs more than a camel. A man who knows the season may buy at the source for a tenth of the bazaar price; the rivers run east, and their course bends toward Sachiu.
+Mira says the jade gatherers of Khotan love a falling river. How often has she gone? “Never. That’s my husband’s trade.”
 
 ## codex.cx-desert-voices.body
 
-If you cross the Desert of Lop by night and chance to lag behind your company or fall asleep, when you try to rejoin it you hear spirits talking in the air, and the voices seem to be those of your companions. Sometimes they call you by name; a traveller may be led away so that he never finds his party again, and many have perished in this way. Even by daylight you may hear these spirit-voices, and now and then the sound of instruments — drums, fifes — playing in the air. Such are the perils of the Desert of Lop.
+Polo retells a story of travellers in the desert of Lop who hear companions calling them by name. Some follow all night and only at dawn discover their mistake. Others hear drums.
 
 ## ev.lop.stopper.title
 
-The Stopper That Would Not Hold
+A Singing Waterskin
 
 ## ev.lop.stopper.body
 
-At the inn’s outer bench, a leatherworker named Saran is testing a water-skin stopper for her brother’s next caravan. He pours in a cup of water, turns the skin and waits. A drop appears along the seam. Her brother says the leather looked sound yesterday. ‘It did when it was dry,’ Saran answers, and loosens the stitching to see where it pulls.
+Saran pushes a waterskin under water. Bubbles stream up. Three stoppers later the whistle is louder than ever.
 
-You ask whether she has time to mend it before the caravan leaves. Saran says her brother can take another skin, but she wants this one returned to its owner without a leak. A girl from the next table says the owner is her mother, who needs it for the small orchard behind the inn. She has come every morning to ask if it is ready. Saran promises to bring it herself when it holds water.
-
-Her brother offers to pay a helper 0.8 silver to carry the repaired skin across town today. Saran can also show you how she tests the seam if you stay until the following day. She fills the skin again and watches the stopper closely.
+“They need this at the orchard. Can you hear where that sound is coming from?”
 
 ## ev.lop.stopper.choice.deliver
 
-Deliver the repaired skin to the orchard
+Pinch the seam, patch it and deliver it (earn 0.8 silver)
 
 ## ev.lop.stopper.result.deliver
 
-You carry the repaired skin to the girl’s mother. She fills it at the orchard well and finds the seam dry. Saran’s brother pays you 0.8 silver as promised, and the girl runs back to tell her the good news.
+Silence. Saran grins and threads a needle. At the orchard the owner pays you 0.8 silver for the delivery.
 
 ## ev.lop.stopper.choice.learn
 
-Stay until tomorrow and learn Saran’s leak test
+Spend a day learning to find leaks
 
 ## ev.lop.stopper.result.learn
 
-You stay another day while Saran wets and tests several seams. She lets you find the weak stitch on an old practice skin. Her brother leaves with another water skin, and you carry the method into your next crossing.
+By morning you can find a leak with your eyes shut. You try your own skin before leaving. It sings too.

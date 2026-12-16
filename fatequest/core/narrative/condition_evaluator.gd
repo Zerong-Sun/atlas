@@ -10,7 +10,7 @@ extends RefCounted
 
 const _LEAF_KEYS := [
 	"cities", "bands", "modes", "routes", "faiths", "season", "years",
-	"flags", "not_flags", "has_item", "lacks_item",
+	"return_after", "flags", "not_flags", "has_item", "lacks_item",
 	"learned_divination", "language", "min_reputation", "fate", "coins",
 	"etiquette", "has_retainer",
 ]
@@ -81,6 +81,15 @@ func _leaf(key: String, val: Variant, state: WorldState, ctx: Dictionary) -> boo
 		"years":
 			var y: int = ctx.get("year", 0)
 			return y >= val[0] and y <= val[1]
+		"return_after":
+			# Only a genuine arrival after the meeting counts, even on reload.
+			var memory_id := String(val["memory"])
+			if not state.memory_days.has(memory_id) or state.journey_legs.is_empty():
+				return false
+			var leg: Dictionary = state.journey_legs.back()
+			var elapsed := state.days_elapsed - int(state.memory_days[memory_id])
+			return leg.get("to") == state.city and leg.get("from") != state.city \
+				and int(leg.get("arrival_jdn", leg.get("jdn", -1))) == state.jdn and elapsed >= int(val["days"])
 		"flags":
 			for f in val:
 				if not state.flags.get(f, false):

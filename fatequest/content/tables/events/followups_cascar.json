@@ -62,12 +62,7 @@
         }
       ],
       "lore": {
-        "placeId": "cascar",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c033"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -143,12 +138,7 @@
         }
       ],
       "lore": {
-        "placeId": "cascar",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c033"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -211,12 +201,7 @@
         }
       ],
       "lore": {
-        "placeId": "cascar",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c033"
-        }
+        "origin": "authored"
       }
     },
     {

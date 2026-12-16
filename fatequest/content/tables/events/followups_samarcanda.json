@@ -61,12 +61,7 @@
         }
       ],
       "lore": {
-        "placeId": "samarcan",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c034"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -142,12 +137,7 @@
         }
       ],
       "lore": {
-        "placeId": "samarcan",
-        "origin": "hybrid",
-        "ref": {
-          "book": "marco-polo",
-          "chapterId": "v1-b1-c034"
-        }
+        "origin": "authored"
       }
     },
     {
@@ -215,7 +205,8 @@
         "ref": {
           "book": "marco-polo",
           "chapterId": "v1-b1-c034"
-        }
+        },
+        "reviewed": true
       }
     },
     {
