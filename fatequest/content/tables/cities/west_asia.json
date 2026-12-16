@@ -116,7 +116,9 @@
       "exits": [
         "rt-alexandria-babylonia-cairus",
         "rt-alexandria-bethleem",
-        "rt-alexandria-hierusalem"
+        "rt-alexandria-hierusalem",
+        "rt-tripoli-libya-alexandria",
+        "rt-messina-alexandria"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c002",
@@ -746,7 +748,8 @@
         "rt-caffa-constantinopolis",
         "rt-constantinopolis-ephesus",
         "rt-constantinopolis-nicaea",
-        "rt-constantinopolis-smyrna"
+        "rt-constantinopolis-smyrna",
+        "rt-ragusa-constantinopolis"
       ],
       "lore": {
         "placeId": "ibn-jubayr:jubayr-m023",
@@ -1423,7 +1426,11 @@
         "ev-ormus-astrodice-tide",
         "ev-ormus-netweight",
         "ev-leaf-03-801",
-        "ev-leaf-03-1029"
+        "ev-leaf-03-1029",
+        "ev-voyage-coast12-5aa",
+        "ev-voyage-coast12-5ab",
+        "ev-voyage-coast12-5ba",
+        "ev-voyage-coast12-5bb"
       ],
       "exits": [
         "rt-baldacum-ormus",
@@ -1431,7 +1438,8 @@
         "rt-ormus-balc",
         "rt-ormus-calatu",
         "rt-ormus-cobinan",
-        "rt-ormus-kerman"
+        "rt-ormus-kerman",
+        "rt-muscat-ormus"
       ],
       "lore": {
         "placeId": "descent-to-the-city-of-hormos",

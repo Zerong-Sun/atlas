@@ -96,6 +96,10 @@ const CURRENCY_ART := {
 
 ## Ending sticker id (st-*) → art stem when a dedicated sticker exists.
 const STICKER_ART := {
+	"st-coast-europe": "sticker-market",
+	"st-coast-maghreb": "sticker-silk",
+	"st-coast-eastafrica": "sticker-battuta",
+	"st-coast-ocean": "sticker-map",
 	"st-returned": "sticker-polo",
 	"st-stayed": "sticker-stop",
 	"st-witness": "sticker-translate",

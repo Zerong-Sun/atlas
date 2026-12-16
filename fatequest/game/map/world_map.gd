@@ -41,6 +41,7 @@ var _label_hits: Array = []
 ## Keeping them out of _draw matters while a route tween redraws every frame.
 var _mountain_visuals: Array = []
 var _route_visuals: Array = []
+var _passages: Dictionary = {}
 var _city_visuals: Array = []
 var _map_font: Font
 var _map_font_lang := ""
@@ -254,13 +255,24 @@ func _cache_visuals() -> void:
 			index += step
 
 	_route_visuals.clear()
+	_passages.clear()
 	for route in routes:
 		var a: Vector2 = _city_pos.get(route.get("from", ""), Vector2.ZERO)
 		var b: Vector2 = _city_pos.get(route.get("to", ""), Vector2.ZERO)
 		if a == Vector2.ZERO or b == Vector2.ZERO:
 			continue
 		var kind := String(route.get("kind", "land"))
+		var points := PackedVector2Array([a])
+		for waypoint in route.get("via", []):
+			points.append(projection.to_view(float(waypoint[0]), float(waypoint[1])))
+		points.append(b)
+		_passages[route.from + ">" + route.to] = points
+		if route.get("reverse", false):
+			var inbound := points.duplicate()
+			inbound.reverse()
+			_passages[route.to + ">" + route.from] = inbound
 		_route_visuals.append({
+			"points": points,
 			"record": route,
 			"a": a,
 			"b": b,
@@ -453,19 +465,16 @@ func _update_mask() -> void:
 		# Better-known places clear a wider circle.
 		_stamp(u * MASK_W, v * MASK_H, CLEAR_RADIUS * (0.7 + 0.22 * float(k)))
 
-	for r in routes:
-		if intel(String(r.get("id", ""))) <= 0:
+	for visual in _route_visuals:
+		if intel(visual.record.id) <= 0:
 			continue
-		var a: Vector2 = _city_pos.get(r.get("from", ""), Vector2.ZERO)
-		var b: Vector2 = _city_pos.get(r.get("to", ""), Vector2.ZERO)
-		if a == Vector2.ZERO or b == Vector2.ZERO:
-			continue
-		for t in range(0, 13):
-			var f := float(t) / 12.0
-			var p := a.lerp(b, f)
-			var pu := (p.x - projection.origin.x) / maxf(projection.width, 1.0)
-			var pv := (p.y - projection.origin.y) / maxf(projection.height, 1.0)
-			_stamp(pu * MASK_W, pv * MASK_H, CLEAR_RADIUS * 0.55)
+		var points: PackedVector2Array = visual.points
+		for i in range(1, points.size()):
+			for t in 13:
+				var p := points[i-1].lerp(points[i], float(t) / 12.0)
+				var pu := (p.x - projection.origin.x) / maxf(projection.width, 1.0)
+				var pv := (p.y - projection.origin.y) / maxf(projection.height, 1.0)
+				_stamp(pu * MASK_W, pv * MASK_H, CLEAR_RADIUS * 0.55)
 
 	if _mask_tex == null:
 		_mask_tex = ImageTexture.create_from_image(_mask_img)
@@ -752,8 +761,6 @@ func _draw_mountains() -> void:
 func _draw_routes() -> void:
 	for visual in _route_visuals:
 		var r: Dictionary = visual.get("record", {})
-		var a: Vector2 = visual.get("a", Vector2.ZERO)
-		var b: Vector2 = visual.get("b", Vector2.ZERO)
 		# A road you have not heard of is not drawn at all. This is the whole of
 		# P2: the world does not unfold in advance.
 		# Knowing both cities does not reveal the road between them. Route intel
@@ -764,22 +771,31 @@ func _draw_routes() -> void:
 
 		var kind := String(visual.get("kind", "land"))
 		var color := Color("37697b", 0.55) if kind in ["sea", "coastal"] else Color("94734a", 0.55)
-		draw_dashed_line(a, b, color, 1.4 / zoom, 6.0 / zoom, true)
+		var points: PackedVector2Array = visual.points
+		for i in range(1, points.size()):
+			draw_dashed_line(points[i-1], points[i], color, 1.4 / zoom, 6.0 / zoom, true)
 
 	# N2 M2 — the stroke currently being drawn on departure.
 	if not _route_draw.is_empty():
-		var fa: Vector2 = _city_pos.get(String(_route_draw.get("from", "")), Vector2.ZERO)
-		var fb: Vector2 = _city_pos.get(String(_route_draw.get("to", "")), Vector2.ZERO)
-		var prog := float(_route_draw.get("progress", 0.0))
-		if fa != Vector2.ZERO and fb != Vector2.ZERO and prog > 0.001:
-			var mid := fa.lerp(fb, prog)
-			var kind2 := String(_route_draw.get("kind", "land"))
-			var brush2 := MapArt.route_brush(kind2)
-			var w2 := 14.0 if bool(_route_draw.get("trunk", false)) else 11.0
-			if brush2 != null:
-				_draw_brush_line(brush2, fa, mid, w2 / zoom, 0.95, kind2)
+		var key := String(_route_draw.from) + ">" + String(_route_draw.to)
+		var points: PackedVector2Array = _passages.get(key, PackedVector2Array())
+		var remaining := 0.0
+		for i in range(1, points.size()):
+			remaining += points[i-1].distance_to(points[i])
+		remaining *= float(_route_draw.progress)
+		var kind2 := String(_route_draw.kind)
+		var brush := MapArt.route_brush(kind2)
+		var width := 14.0 if _route_draw.trunk else 11.0
+		for i in range(1, points.size()):
+			if remaining <= 0.001:
+				break
+			var start := points[i-1]
+			var tip := start.move_toward(points[i], remaining)
+			if brush != null:
+				_draw_brush_line(brush, start, tip, width / zoom, 0.95, kind2)
 			else:
-				draw_line(fa, mid, Color("b04a2a", 0.9), 3.0 / zoom, true)
+				draw_line(start, tip, Color("b04a2a", 0.9), 3.0 / zoom, true)
+			remaining -= start.distance_to(points[i])
 
 
 ## Stretches the brush texture along the segment, rotated to match. Godot has no
@@ -815,13 +831,20 @@ func _draw_journey() -> void:
 		if drawn.has(key) or not _city_pos.has(from_id) or not _city_pos.has(to_id):
 			continue
 		drawn[key] = true
-		var a: Vector2 = _city_pos[from_id]
-		var b: Vector2 = _city_pos[to_id]
+		var points: PackedVector2Array = _passages.get(key, PackedVector2Array([_city_pos[from_id], _city_pos[to_id]]))
+		var longest := 1
+		for i in range(1, points.size()):
+			var delta := points[i] - points[i-1]
+			var offset := delta.normalized().orthogonal() * 3.0 / zoom
+			draw_line(points[i-1] + offset, points[i] + offset, Palette.RED, 2.5 / zoom, true)
+			if delta.length_squared() > points[longest-1].distance_squared_to(points[longest]):
+				longest = i
+		var a := points[longest-1]
+		var b := points[longest]
 		if a.distance_to(b) < 0.01:
 			continue
 		var direction := (b - a).normalized()
 		var side := direction.orthogonal() * 3.0 / zoom
-		draw_line(a + side, b + side, Palette.RED, 2.5 / zoom, true)
 		var tip := a.lerp(b, 0.62) + side
 		var back := tip - direction * 11.0 / zoom
 		draw_colored_polygon(PackedVector2Array([tip, back + direction.orthogonal() * 5.0 / zoom,

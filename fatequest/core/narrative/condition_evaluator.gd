@@ -10,7 +10,7 @@ extends RefCounted
 
 const _LEAF_KEYS := [
 	"cities", "bands", "modes", "routes", "faiths", "season", "years",
-	"return_after", "flags", "not_flags", "has_item", "lacks_item",
+	"return_after", "flags", "not_flags", "has_item", "has_good", "lacks_item",
 	"learned_divination", "language", "min_reputation", "fate", "coins",
 	"etiquette", "has_retainer",
 ]
@@ -100,6 +100,9 @@ func _leaf(key: String, val: Variant, state: WorldState, ctx: Dictionary) -> boo
 				if state.flags.get(f, false):
 					return false
 			return true
+		"has_good":
+			return int(state.goods.get(String(val), 0)) > 0 \
+				and int(state.purchases.get(String(val), {}).get("granted", {}).get(state.city, 0)) == 0
 		"has_item":
 			for i in val:
 				if i not in state.items:
@@ -180,6 +183,8 @@ func _reason(key: String, val: Variant, state: WorldState) -> String:
 	match key:
 		"language":
 			return "explain.need_language:%s" % val
+		"has_good":
+			return "explain.need_cargo:%s" % val
 		"has_item":
 			return "explain.need_item:%s" % ",".join(PackedStringArray(val))
 		"min_reputation":

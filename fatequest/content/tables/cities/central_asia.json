@@ -238,7 +238,9 @@
         "rt-badashan-cabul",
         "rt-cabul-balc",
         "rt-cabul-taican",
-        "rt-keshimur-cabul"
+        "rt-keshimur-cabul",
+        "rt-lahore-cabul",
+        "rt-multan-cabul"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c013",
@@ -558,13 +560,17 @@
         "ev-delli-battuta-b",
         "ev-delli-jarbands",
         "ev-leaf-03-1351",
-        "ev-leaf-03-1477"
+        "ev-leaf-03-1477",
+        "ev-voyage-coast10-4a",
+        "ev-voyage-coast10-4b"
       ],
       "exits": [
         "rt-delli-cambaet",
         "rt-delli-cotan",
         "rt-delli-keshimur",
-        "rt-semenat-delli"
+        "rt-semenat-delli",
+        "rt-lahore-delli",
+        "rt-delli-varanasi"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c016",
@@ -944,7 +950,9 @@
         "rt-cail-samara",
         "rt-java-major-samara",
         "rt-samara-chamba",
-        "rt-samara-pentam"
+        "rt-samara-pentam",
+        "rt-galle-samara",
+        "rt-chittagong-samara"
       ],
       "lore": {
         "origin": "authored",

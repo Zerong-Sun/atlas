@@ -9,7 +9,7 @@ extends RefCounted
 ## Every local GeoJSON layer remains WGS84 lon/lat and is projected here.
 
 var west: float = -20.0
-var south: float = -8.0
+var south: float = -23.0
 var east: float = 122.0
 var north: float = 66.0
 var width: float = 1280.0

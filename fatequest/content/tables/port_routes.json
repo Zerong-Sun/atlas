@@ -1,0 +1,4369 @@
+{
+  "contentVersion": 1,
+  "table": "routes",
+  "records": [
+    {
+      "id": "rt-venice-milan",
+      "from": "venice",
+      "to": "milan",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 10,
+      "distanceKm": 299,
+      "cost": 196,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          11.9,
+          45.42
+        ]
+      ]
+    },
+    {
+      "id": "rt-milan-genoa",
+      "from": "milan",
+      "to": "genoa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 146,
+      "cost": 114,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-genoa-pisa",
+      "from": "genoa",
+      "to": "pisa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 6,
+      "distanceKm": 171,
+      "cost": 127,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-pisa-florence",
+      "from": "pisa",
+      "to": "florence",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 3,
+      "distanceKm": 84,
+      "cost": 80,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-florence-rome",
+      "from": "florence",
+      "to": "rome",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 9,
+      "distanceKm": 282,
+      "cost": 187,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-rome-naples",
+      "from": "rome",
+      "to": "naples",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 8,
+      "distanceKm": 230,
+      "cost": 159,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-milan-florence",
+      "from": "milan",
+      "to": "florence",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 10,
+      "distanceKm": 304,
+      "cost": 199,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-venice-florence",
+      "from": "venice",
+      "to": "florence",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 8,
+      "distanceKm": 249,
+      "cost": 169,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-milan-paris",
+      "from": "milan",
+      "to": "paris",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 25,
+      "distanceKm": 780,
+      "cost": 456,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-paris-bruges",
+      "from": "paris",
+      "to": "bruges",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 11,
+      "distanceKm": 328,
+      "cost": 212,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-paris-marseille",
+      "from": "paris",
+      "to": "marseille",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 26,
+      "distanceKm": 806,
+      "cost": 470,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-marseille-genoa",
+      "from": "marseille",
+      "to": "genoa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 12,
+      "distanceKm": 380,
+      "cost": 240,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-lisbon-seville",
+      "from": "lisbon",
+      "to": "seville",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 12,
+      "distanceKm": 381,
+      "cost": 241,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-seville-granada",
+      "from": "seville",
+      "to": "granada",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 9,
+      "distanceKm": 260,
+      "cost": 175,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-granada-valencia",
+      "from": "granada",
+      "to": "valencia",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 15,
+      "distanceKm": 463,
+      "cost": 285,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-valencia-barcelona",
+      "from": "valencia",
+      "to": "barcelona",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 12,
+      "distanceKm": 370,
+      "cost": 235,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-barcelona-marseille",
+      "from": "barcelona",
+      "to": "marseille",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 13,
+      "distanceKm": 412,
+      "cost": 257,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tangier-fez",
+      "from": "tangier",
+      "to": "fez",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 8,
+      "distanceKm": 251,
+      "cost": 171,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-fez-marrakesh",
+      "from": "fez",
+      "to": "marrakesh",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 15,
+      "distanceKm": 476,
+      "cost": 292,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-marrakesh-sijilmasa",
+      "from": "marrakesh",
+      "to": "sijilmasa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 14,
+      "distanceKm": 432,
+      "cost": 268,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-sijilmasa-tlemcen",
+      "from": "sijilmasa",
+      "to": "tlemcen",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 19,
+      "distanceKm": 594,
+      "cost": 356,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tlemcen-algiers",
+      "from": "tlemcen",
+      "to": "algiers",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 18,
+      "distanceKm": 546,
+      "cost": 330,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-algiers-bejaia",
+      "from": "algiers",
+      "to": "bejaia",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 7,
+      "distanceKm": 220,
+      "cost": 154,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-bejaia-tunis",
+      "from": "bejaia",
+      "to": "tunis",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 18,
+      "distanceKm": 553,
+      "cost": 334,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tunis-kairouan",
+      "from": "tunis",
+      "to": "kairouan",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 152,
+      "cost": 117,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-kairouan-tripoli-libya",
+      "from": "kairouan",
+      "to": "tripoli-libya",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 17,
+      "distanceKm": 513,
+      "cost": 312,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tripoli-libya-alexandria",
+      "from": "tripoli-libya",
+      "to": "alexandria",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 61,
+      "distanceKm": 1935,
+      "cost": 1080,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          15.1,
+          32
+        ],
+        [
+          16.7,
+          31
+        ],
+        [
+          18.9,
+          30.5
+        ],
+        [
+          20.5,
+          31.9
+        ],
+        [
+          23,
+          32.1
+        ],
+        [
+          25,
+          31.5
+        ]
+      ]
+    },
+    {
+      "id": "rt-fez-tlemcen",
+      "from": "fez",
+      "to": "tlemcen",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 14,
+      "distanceKm": 424,
+      "cost": 264,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-sijilmasa-fez",
+      "from": "sijilmasa",
+      "to": "fez",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 13,
+      "distanceKm": 387,
+      "cost": 244,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tunis-tripoli-libya",
+      "from": "tunis",
+      "to": "tripoli-libya",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 20,
+      "distanceKm": 628,
+      "cost": 374,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tangier-marrakesh",
+      "from": "tangier",
+      "to": "marrakesh",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 20,
+      "distanceKm": 614,
+      "cost": 367,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-jeddah-mecha",
+      "from": "jeddah",
+      "to": "mecha",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 3,
+      "distanceKm": 81,
+      "cost": 79,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-jeddah-medina",
+      "from": "jeddah",
+      "to": "medina",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 13,
+      "distanceKm": 409,
+      "cost": 256,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-muscat-calatu",
+      "from": "muscat",
+      "to": "calatu",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 158,
+      "cost": 120,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-zeila-berbera",
+      "from": "zeila",
+      "to": "berbera",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 8,
+      "distanceKm": 240,
+      "cost": 165,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-malindi-mombasa",
+      "from": "malindi",
+      "to": "mombasa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 130,
+      "cost": 105,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-goa-honnavar",
+      "from": "goa",
+      "to": "honnavar",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 6,
+      "distanceKm": 173,
+      "cost": 128,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-honnavar-mangalore",
+      "from": "honnavar",
+      "to": "mangalore",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 7,
+      "distanceKm": 199,
+      "cost": 142,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-mangalore-kannur",
+      "from": "mangalore",
+      "to": "kannur",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 152,
+      "cost": 117,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-kannur-melibar",
+      "from": "kannur",
+      "to": "melibar",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 4,
+      "distanceKm": 99,
+      "cost": 88,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-melibar-cranganore",
+      "from": "melibar",
+      "to": "cranganore",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 151,
+      "cost": 117,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-cranganore-coilum",
+      "from": "cranganore",
+      "to": "coilum",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 6,
+      "distanceKm": 189,
+      "cost": 137,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-tana-goa",
+      "from": "tana",
+      "to": "goa",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 17,
+      "distanceKm": 523,
+      "cost": 317,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-bharuch-cambaet",
+      "from": "bharuch",
+      "to": "cambaet",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 3,
+      "distanceKm": 95,
+      "cost": 86,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-bharuch-multan",
+      "from": "bharuch",
+      "to": "multan",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 37,
+      "distanceKm": 1167,
+      "cost": 665,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-multan-lahore",
+      "from": "multan",
+      "to": "lahore",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 12,
+      "distanceKm": 380,
+      "cost": 240,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-lahore-delli",
+      "from": "lahore",
+      "to": "delli",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 17,
+      "distanceKm": 525,
+      "cost": 318,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-delli-varanasi",
+      "from": "delli",
+      "to": "varanasi",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 27,
+      "distanceKm": 833,
+      "cost": 485,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-varanasi-satgaon",
+      "from": "varanasi",
+      "to": "satgaon",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 24,
+      "distanceKm": 737,
+      "cost": 433,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-satgaon-chittagong",
+      "from": "satgaon",
+      "to": "chittagong",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 14,
+      "distanceKm": 441,
+      "cost": 273,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-lahore-cabul",
+      "from": "lahore",
+      "to": "cabul",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 23,
+      "distanceKm": 708,
+      "cost": 417,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-multan-cabul",
+      "from": "multan",
+      "to": "cabul",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 21,
+      "distanceKm": 644,
+      "cost": 383,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-galle-colombo",
+      "from": "galle",
+      "to": "colombo",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 5,
+      "distanceKm": 133,
+      "cost": 107,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-mangalore-tana",
+      "from": "mangalore",
+      "to": "tana",
+      "reverse": true,
+      "kind": "land",
+      "modes": [
+        "foot",
+        "caravan",
+        "horse"
+      ],
+      "days": 28,
+      "distanceKm": 893,
+      "cost": 517,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "bandits"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-london-bruges",
+      "from": "london",
+      "to": "bruges",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 3,
+      "distanceKm": 273,
+      "cost": 109,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          0.9,
+          51.47
+        ],
+        [
+          1.55,
+          51.45
+        ],
+        [
+          2.95,
+          51.36
+        ]
+      ]
+    },
+    {
+      "id": "rt-venice-ragusa",
+      "from": "venice",
+      "to": "ragusa",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 645,
+      "cost": 209,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          12.6,
+          45.2
+        ],
+        [
+          13.4,
+          44.2
+        ],
+        [
+          15.8,
+          42.65
+        ],
+        [
+          17.9,
+          42.48
+        ]
+      ]
+    },
+    {
+      "id": "rt-ragusa-messina",
+      "from": "ragusa",
+      "to": "messina",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 9,
+      "distanceKm": 797,
+      "cost": 250,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          18.9,
+          41.1
+        ],
+        [
+          18.9,
+          39.35
+        ],
+        [
+          17.5,
+          38.2
+        ],
+        [
+          16,
+          37.65
+        ],
+        [
+          15.4,
+          37.85
+        ]
+      ]
+    },
+    {
+      "id": "rt-messina-naples",
+      "from": "messina",
+      "to": "naples",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 4,
+      "distanceKm": 366,
+      "cost": 134,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          15.6,
+          38.3
+        ],
+        [
+          15,
+          39.4
+        ],
+        [
+          14.15,
+          40.55
+        ]
+      ]
+    },
+    {
+      "id": "rt-rome-marseille",
+      "from": "rome",
+      "to": "marseille",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 8,
+      "distanceKm": 716,
+      "cost": 228,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          12.2,
+          41.65
+        ],
+        [
+          10.5,
+          42.25
+        ],
+        [
+          10,
+          43.25
+        ],
+        [
+          8.8,
+          43.35
+        ],
+        [
+          6.2,
+          42.8
+        ]
+      ]
+    },
+    {
+      "id": "rt-messina-tunis",
+      "from": "messina",
+      "to": "tunis",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 580,
+      "cost": 192,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          15.6,
+          38.3
+        ],
+        [
+          13.9,
+          38.6
+        ],
+        [
+          11.25,
+          38
+        ],
+        [
+          10.8,
+          37.15
+        ]
+      ]
+    },
+    {
+      "id": "rt-ragusa-constantinopolis",
+      "from": "ragusa",
+      "to": "constantinopolis",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 19,
+      "distanceKm": 1743,
+      "cost": 506,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          19,
+          40.3
+        ],
+        [
+          20.2,
+          37.5
+        ],
+        [
+          22.1,
+          36
+        ],
+        [
+          23.5,
+          36.2
+        ],
+        [
+          24.3,
+          37.7
+        ],
+        [
+          25.3,
+          38.5
+        ],
+        [
+          25.6,
+          39.85
+        ],
+        [
+          26.2,
+          40.05
+        ],
+        [
+          26.75,
+          40.37
+        ],
+        [
+          27.7,
+          40.72
+        ],
+        [
+          28.9,
+          40.9
+        ]
+      ]
+    },
+    {
+      "id": "rt-messina-alexandria",
+      "from": "messina",
+      "to": "alexandria",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 19,
+      "distanceKm": 1767,
+      "cost": 512,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          15.55,
+          37.5
+        ],
+        [
+          20,
+          34.1
+        ],
+        [
+          25.5,
+          33.8
+        ]
+      ]
+    },
+    {
+      "id": "rt-barcelona-bejaia",
+      "from": "barcelona",
+      "to": "bejaia",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 665,
+      "cost": 215,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-valencia-algiers",
+      "from": "valencia",
+      "to": "algiers",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 6,
+      "distanceKm": 491,
+      "cost": 168,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          0.3,
+          39.2
+        ],
+        [
+          1.05,
+          38.4
+        ]
+      ]
+    },
+    {
+      "id": "rt-seville-tangier",
+      "from": "seville",
+      "to": "tangier",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 3,
+      "distanceKm": 221,
+      "cost": 95,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          -6.4,
+          36.75
+        ],
+        [
+          -6.55,
+          36.4
+        ],
+        [
+          -6.25,
+          35.95
+        ]
+      ]
+    },
+    {
+      "id": "rt-lisbon-tangier",
+      "from": "lisbon",
+      "to": "tangier",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 6,
+      "distanceKm": 550,
+      "cost": 184,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          -9.5,
+          38.55
+        ],
+        [
+          -9.1,
+          36.8
+        ],
+        [
+          -8.1,
+          36.5
+        ]
+      ]
+    },
+    {
+      "id": "rt-naples-tunis",
+      "from": "naples",
+      "to": "tunis",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 665,
+      "cost": 215,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          13.5,
+          40.25
+        ],
+        [
+          11,
+          37.6
+        ],
+        [
+          10.85,
+          37.1
+        ]
+      ]
+    },
+    {
+      "id": "rt-marseille-tunis",
+      "from": "marseille",
+      "to": "tunis",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 11,
+      "distanceKm": 962,
+      "cost": 295,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-jeddah-aden",
+      "from": "jeddah",
+      "to": "aden",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 15,
+      "distanceKm": 1370,
+      "cost": 405,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          38.3,
+          20.1
+        ],
+        [
+          40.5,
+          16.3
+        ],
+        [
+          43.36,
+          12.6
+        ],
+        [
+          44.2,
+          12.39
+        ]
+      ]
+    },
+    {
+      "id": "rt-aden-zeila",
+      "from": "aden",
+      "to": "zeila",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 3,
+      "distanceKm": 269,
+      "cost": 108,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-berbera-mogadishu",
+      "from": "berbera",
+      "to": "mogadishu",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 24,
+      "distanceKm": 2193,
+      "cost": 627,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          45.45,
+          11.45
+        ],
+        [
+          49.5,
+          12.1
+        ],
+        [
+          51.7,
+          12.1
+        ],
+        [
+          51.8,
+          10.4
+        ],
+        [
+          49,
+          5.1
+        ]
+      ]
+    },
+    {
+      "id": "rt-mogadishu-malindi",
+      "from": "mogadishu",
+      "to": "malindi",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 11,
+      "distanceKm": 955,
+      "cost": 293,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          44.2,
+          0.25
+        ],
+        [
+          41.4,
+          -2.75
+        ]
+      ]
+    },
+    {
+      "id": "rt-mombasa-zanzibar",
+      "from": "mombasa",
+      "to": "zanzibar",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 3,
+      "distanceKm": 278,
+      "cost": 110,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          39.84,
+          -5.1
+        ],
+        [
+          39.08,
+          -5.87
+        ]
+      ]
+    },
+    {
+      "id": "rt-zanzibar-kilwa",
+      "from": "zanzibar",
+      "to": "kilwa",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 4,
+      "distanceKm": 363,
+      "cost": 133,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          39.49,
+          -7.12
+        ],
+        [
+          39.78,
+          -8.26
+        ]
+      ]
+    },
+    {
+      "id": "rt-kilwa-sofala",
+      "from": "kilwa",
+      "to": "sofala",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 18,
+      "distanceKm": 1658,
+      "cost": 483,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          40.85,
+          -10.7
+        ],
+        [
+          41.2,
+          -14.7
+        ],
+        [
+          40,
+          -17.2
+        ],
+        [
+          37,
+          -19.3
+        ],
+        [
+          34.9,
+          -20.3
+        ]
+      ]
+    },
+    {
+      "id": "rt-kannur-cranganore",
+      "from": "kannur",
+      "to": "cranganore",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 3,
+      "distanceKm": 237,
+      "cost": 99,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          75.52,
+          11.1
+        ],
+        [
+          75.95,
+          10.32
+        ]
+      ]
+    },
+    {
+      "id": "rt-colombo-coilum",
+      "from": "colombo",
+      "to": "coilum",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 6,
+      "distanceKm": 485,
+      "cost": 166,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          77.45,
+          7.48
+        ]
+      ]
+    },
+    {
+      "id": "rt-galle-maabar",
+      "from": "galle",
+      "to": "maabar",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 650,
+      "cost": 210,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          79.65,
+          5.78
+        ],
+        [
+          79.49,
+          8.5
+        ],
+        [
+          79.45,
+          9.11
+        ],
+        [
+          79.6,
+          9.45
+        ],
+        [
+          80.1,
+          10.4
+        ]
+      ]
+    },
+    {
+      "id": "rt-galle-chittagong",
+      "from": "galle",
+      "to": "chittagong",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 27,
+      "distanceKm": 2551,
+      "cost": 724,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          81.96,
+          5.72
+        ],
+        [
+          85,
+          10.2
+        ],
+        [
+          90.7,
+          20.8
+        ]
+      ]
+    },
+    {
+      "id": "rt-muscat-ormus",
+      "from": "muscat",
+      "to": "ormus",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 6,
+      "distanceKm": 513,
+      "cost": 174,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          56.85,
+          25.85
+        ],
+        [
+          56.7,
+          26.7
+        ]
+      ]
+    },
+    {
+      "id": "rt-socotra-aden",
+      "from": "socotra",
+      "to": "aden",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 12,
+      "distanceKm": 1131,
+      "cost": 340,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-socotra-muscat",
+      "from": "socotra",
+      "to": "muscat",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 17,
+      "distanceKm": 1521,
+      "cost": 446,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          57.3,
+          16.2
+        ],
+        [
+          60.25,
+          21.7
+        ],
+        [
+          59.9,
+          22.9
+        ]
+      ]
+    },
+    {
+      "id": "rt-bharuch-tana",
+      "from": "bharuch",
+      "to": "tana",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 4,
+      "distanceKm": 353,
+      "cost": 130,
+      "risk": 1,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          72.39,
+          21.45
+        ],
+        [
+          72.45,
+          19.45
+        ]
+      ]
+    },
+    {
+      "id": "rt-melibar-colombo",
+      "from": "melibar",
+      "to": "colombo",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 9,
+      "distanceKm": 761,
+      "cost": 240,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          75.8,
+          9.35
+        ],
+        [
+          77.52,
+          7.47
+        ]
+      ]
+    },
+    {
+      "id": "rt-galle-maldive",
+      "from": "galle",
+      "to": "maldive",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 10,
+      "distanceKm": 893,
+      "cost": 276,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-jeddah-zeila",
+      "from": "jeddah",
+      "to": "zeila",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 15,
+      "distanceKm": 1410,
+      "cost": 416,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          38.3,
+          20.1
+        ],
+        [
+          40.5,
+          16.3
+        ],
+        [
+          43.36,
+          12.6
+        ]
+      ]
+    },
+    {
+      "id": "rt-mombasa-kilwa",
+      "from": "mombasa",
+      "to": "kilwa",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 7,
+      "distanceKm": 632,
+      "cost": 206,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          40,
+          -6.4
+        ],
+        [
+          39.85,
+          -8.2
+        ]
+      ]
+    },
+    {
+      "id": "rt-genoa-barcelona",
+      "from": "genoa",
+      "to": "barcelona",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 8,
+      "distanceKm": 748,
+      "cost": 237,
+      "risk": 2,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          8.5,
+          43.6
+        ],
+        [
+          6.5,
+          42.75
+        ],
+        [
+          4.2,
+          42.7
+        ]
+      ]
+    },
+    {
+      "id": "rt-venice-messina",
+      "from": "venice",
+      "to": "messina",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 15,
+      "distanceKm": 1341,
+      "cost": 397,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          13,
+          44.6
+        ],
+        [
+          16,
+          42.35
+        ],
+        [
+          18.9,
+          41
+        ],
+        [
+          18.9,
+          39.35
+        ],
+        [
+          17.5,
+          38.2
+        ],
+        [
+          16,
+          37.65
+        ],
+        [
+          15.4,
+          37.85
+        ]
+      ]
+    },
+    {
+      "id": "rt-mogadishu-socotra",
+      "from": "mogadishu",
+      "to": "socotra",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 19,
+      "distanceKm": 1762,
+      "cost": 511,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          49,
+          5.1
+        ],
+        [
+          51.8,
+          10.4
+        ]
+      ]
+    },
+    {
+      "id": "rt-socotra-melibar",
+      "from": "socotra",
+      "to": "melibar",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 29,
+      "distanceKm": 2751,
+      "cost": 778,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-muscat-bharuch",
+      "from": "muscat",
+      "to": "bharuch",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 19,
+      "distanceKm": 1731,
+      "cost": 502,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          59.8,
+          22.94
+        ],
+        [
+          70,
+          19.8
+        ],
+        [
+          72,
+          20.4
+        ],
+        [
+          72.4,
+          21.45
+        ]
+      ]
+    },
+    {
+      "id": "rt-socotra-berbera",
+      "from": "socotra",
+      "to": "berbera",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 13,
+      "distanceKm": 1173,
+      "cost": 352,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          51.9,
+          12.22
+        ],
+        [
+          49.5,
+          12.1
+        ],
+        [
+          45.45,
+          11.45
+        ]
+      ]
+    },
+    {
+      "id": "rt-galle-samara",
+      "from": "galle",
+      "to": "samara",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 21,
+      "distanceKm": 1939,
+      "cost": 559,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          81.1,
+          5.71
+        ]
+      ]
+    },
+    {
+      "id": "rt-chittagong-samara",
+      "from": "chittagong",
+      "to": "samara",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 24,
+      "distanceKm": 2207,
+      "cost": 631,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          91.2,
+          20.65
+        ],
+        [
+          94.1,
+          15
+        ],
+        [
+          94.7,
+          8.8
+        ]
+      ]
+    },
+    {
+      "id": "rt-malindi-kannur",
+      "from": "malindi",
+      "to": "kannur",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 52,
+      "distanceKm": 4921,
+      "cost": 1364,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-zanzibar-maldive",
+      "from": "zanzibar",
+      "to": "maldive",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 49,
+      "distanceKm": 4619,
+      "cost": 1282,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "rt-muscat-goa",
+      "from": "muscat",
+      "to": "goa",
+      "reverse": true,
+      "kind": "sea",
+      "modes": [
+        "ship"
+      ],
+      "days": 23,
+      "distanceKm": 2136,
+      "cost": 612,
+      "risk": 3,
+      "season": {
+        "open": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "bonus": []
+      },
+      "hazards": [
+        "storm"
+      ],
+      "encounters": [],
+      "lore": {
+        "origin": "authored"
+      },
+      "via": [
+        [
+          59.8,
+          22.94
+        ]
+      ]
+    }
+  ]
+}

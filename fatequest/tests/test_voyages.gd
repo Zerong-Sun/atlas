@@ -81,6 +81,6 @@ func _init() -> void:
 					check(arrived, scene.id + " no usable transport")
 					if not arrived:
 						break
-	check(cities.size() == 103 and visited.size() == 264 and endings.size() == 96, "coverage")
+	check(cities.size() == db.cities().size() and visited.size() == 396 and endings.size() == 144, "coverage")
 	print("VOYAGES cities=", cities.size(), " scenes=", visited.size(), " endings=", endings.size(), " failures=", failures)
 	quit(1 if failures else 0)

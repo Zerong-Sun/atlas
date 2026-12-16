@@ -27,7 +27,7 @@ func _init() -> void:
 		quit(1)
 		return
 	await process_frame
-	for ending in PLANS:
+	for ending in _targets():
 		main = load("res://game/screens/main.tscn").instantiate()
 		root.add_child(main)
 		await process_frame
@@ -44,6 +44,9 @@ func _init() -> void:
 			await RenderingServer.frame_post_draw
 	print("PLAY_ENDINGS OK")
 	quit(0)
+
+func _targets() -> Array:
+	return PLANS.keys()
 
 func _play(target: String) -> bool:
 	# Equivalent to --seed= at the desk. No changes to the journey RNG.
@@ -69,11 +72,16 @@ func _play(target: String) -> bool:
 	for city in PLANS[target].split(" "):
 		if not await _go(city):
 			return false
+	if not main.state.flags.has("fl-reached-cambaluc"):
+		return false
+	return await _finish(target)
+
+func _finish(target: String) -> bool:
 	var s = main.state
 	var e: Dictionary = main._ending.best(s)
 	print("FINISH ", e.id, " ", s.start_city, " -> ", s.city, " visited=", s.visited.size(),
 		" roads=", _roads(), " days=", s.days_elapsed, " coins=", s.coins, " flags=", s.flags.has("fl-reached-cambaluc"))
-	if e.id != target or not s.flags.has("fl-reached-cambaluc") or e.sticker in s.stickers:
+	if e.id != target or e.sticker in s.stickers:
 		return false
 	main._open_ending()
 	var ui: Dictionary = main._ending_ui
@@ -171,12 +179,13 @@ func _go(dest: String) -> bool:
 		var open: Array = route.season.open
 		if s.coins < 4000 or (not open.is_empty() and month not in open):
 			var months := 3 if s.coins < 4000 else 1
-			var quote := Life.work_quote(s, "copying", months)
+			var job := String(Life.jobs(s)[0].id)
+			var quote := Life.work_quote(s, job, months)
 			if not quote.ok:
 				return false
-			print(" WORK ", s.city, " copying ", months)
+			print(" WORK ", s.city, " ", job, " ", months)
 			main._open_city_life()
-			main._city_life_view.action_requested.emit("city_work", {"city":s.city,"job":"copying","months":months})
+			main._city_life_view.action_requested.emit("city_work", {"city":s.city,"job":job,"months":months})
 			main._city_life_view.closed.emit()
 			if is_instance_valid(main._walk) and main._walk.visible:
 				main._show_city_menu()
@@ -188,7 +197,7 @@ func _go(dest: String) -> bool:
 			main._seek_care()
 			await process_frame
 			continue
-		var mode := "foot"
+		var mode := "ship" if route.kind == "sea" else "foot"
 		var av: Dictionary = main.travel.availability(route, s, month, mode)
 		if not av.ok:
 			printerr("Blocked ", route.id, av)

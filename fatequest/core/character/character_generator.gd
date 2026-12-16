@@ -49,6 +49,14 @@ static func generate_slate(archetypes: Array, eras: Array, names: Array, rng: Rn
 		return []
 	var era: Dictionary = rng.fork("era").pick(viable_eras)
 	var pool := rng.fork("archetype-order").shuffle(archetypes)
+	# Keep the historical vignettes intact. On the ordinary three-card desk,
+	# offer a second itinerary for these trades without doubling their odds.
+	if count == 3:
+		pool = pool.duplicate()
+		for i in pool.size():
+			var role: Dictionary = pool[i]
+			if role.has("regionalStart") and rng.fork("itinerary:" + role.id).next_int(3) != 0:
+				pool[i] = regional_role(role)
 	var out: Array = []
 	var used_cultures := {}
 	var used_names := {}
@@ -87,6 +95,13 @@ static func generate_slate(archetypes: Array, eras: Array, names: Array, rng: Rn
 		used_cultures[culture] = true
 		used_names[String(person.get("name", ""))] = true
 	return out if out.size() == count else []
+
+
+static func regional_role(role: Dictionary) -> Dictionary:
+	var variant := role.duplicate(true)
+	variant.merge(role.get("regionalStart", {}), true)
+	variant["regional"] = true
+	return variant
 
 
 static func generate_candidate(archetype: Dictionary, era: Dictionary, rng: Rng,
@@ -138,6 +153,8 @@ static func generate_candidate(archetype: Dictionary, era: Dictionary, rng: Rng,
 		fate.travel, fate.rapport, fate.wealth]
 	if not past.is_empty():
 		fingerprint += ":" + String(past.id)
+	if candidate.get("regional", false):
+		fingerprint += ":" + String(candidate.start)
 	candidate["candidate_id"] = "%s:%s:%08x" % [String(era.get("id", "era")),
 		String(archetype.get("id", "traveller")), Rng.hash_seed(fingerprint)]
 	candidate["era_id"] = String(era.get("id", ""))

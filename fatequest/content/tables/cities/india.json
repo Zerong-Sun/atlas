@@ -28,13 +28,19 @@
         "ev-aden-b",
         "ev-aden-letter",
         "ev-leaf-02-24136",
-        "ev-leaf-03-925"
+        "ev-leaf-03-925",
+        "ev-voyage-coast7-1",
+        "ev-voyage-coast12-2a",
+        "ev-voyage-coast12-2b"
       ],
       "exits": [
         "rt-aden-axuma",
         "rt-aden-cambaet",
         "rt-aden-dufar",
-        "rt-esher-aden"
+        "rt-esher-aden",
+        "rt-jeddah-aden",
+        "rt-aden-zeila",
+        "rt-socotra-aden"
       ],
       "lore": {
         "placeId": "aden",
@@ -222,7 +228,8 @@
       ],
       "exits": [
         "rt-calatu-dufar",
-        "rt-ormus-calatu"
+        "rt-ormus-calatu",
+        "rt-muscat-calatu"
       ],
       "lore": {
         "placeId": "gulf-of-calatu",
@@ -288,7 +295,8 @@
         "rt-aden-cambaet",
         "rt-cambaet-semenat",
         "rt-cambaet-tana",
-        "rt-delli-cambaet"
+        "rt-delli-cambaet",
+        "rt-bharuch-cambaet"
       ],
       "lore": {
         "placeId": "kingdom-of-cambaet",
@@ -340,12 +348,18 @@
         "ev-thread-coilum-view",
         "ev-thread-p0-065",
         "ev-coilum-baker",
-        "ev-leaf-02-20646"
+        "ev-leaf-02-20646",
+        "ev-voyage-coast11-5aa",
+        "ev-voyage-coast11-5ab",
+        "ev-voyage-coast11-5ba",
+        "ev-voyage-coast11-5bb"
       ],
       "exits": [
         "rt-cail-coilum",
         "rt-coilum-maabar",
-        "rt-coilum-melibar"
+        "rt-coilum-melibar",
+        "rt-cranganore-coilum",
+        "rt-colombo-coilum"
       ],
       "lore": {
         "placeId": "coilum",
@@ -578,7 +592,8 @@
       "exits": [
         "rt-coilum-maabar",
         "rt-maabar-cail",
-        "rt-melibar-maabar"
+        "rt-melibar-maabar",
+        "rt-galle-maabar"
       ],
       "lore": {
         "placeId": "great-province-of-maabar",
@@ -645,7 +660,8 @@
       ],
       "exits": [
         "rt-axuma-mecha",
-        "rt-mecha-medina"
+        "rt-mecha-medina",
+        "rt-jeddah-mecha"
       ],
       "lore": {
         "placeId": "ibn-jubayr:jubayr-m006",
@@ -711,7 +727,8 @@
       "exits": [
         "rt-mecha-medina",
         "rt-medina-bethleem",
-        "rt-medina-petra"
+        "rt-medina-petra",
+        "rt-jeddah-medina"
       ],
       "lore": {
         "placeId": "ibn-jubayr:jubayr-m014",
@@ -761,7 +778,11 @@
         "rt-cail-melibar",
         "rt-coilum-melibar",
         "rt-melibar-maabar",
-        "rt-tana-melibar"
+        "rt-tana-melibar",
+        "rt-kannur-melibar",
+        "rt-melibar-cranganore",
+        "rt-melibar-colombo",
+        "rt-socotra-melibar"
       ],
       "lore": {
         "placeId": "kingdom-of-melibar",
@@ -891,7 +912,10 @@
       "exits": [
         "rt-cambaet-tana",
         "rt-semenat-tana",
-        "rt-tana-melibar"
+        "rt-tana-melibar",
+        "rt-tana-goa",
+        "rt-mangalore-tana",
+        "rt-bharuch-tana"
       ],
       "lore": {
         "placeId": "kingdom-of-tana",
@@ -946,7 +970,9 @@
       ],
       "exits": [
         "rt-cail-maldive",
-        "rt-maldive-melibar"
+        "rt-maldive-melibar",
+        "rt-galle-maldive",
+        "rt-zanzibar-maldive"
       ],
       "lore": {
         "placeId": "ibn-battuta:battuta-c019",

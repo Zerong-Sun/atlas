@@ -205,6 +205,15 @@ for (const a of byTable.archetypes ?? []) {
   for (const g of a.startKit?.goods ?? []) ref(goodIds.has(g), "G2", f, `${a.id}.startKit.goods -> "${g}" not found`);
   for (const c of a.knownCities ?? []) ref(cityIds.has(c), "G2", f, `${a.id}.knownCities -> "${c}" not found`);
   for (const r of a.knownRoutes ?? []) ref(routeIds.has(r), "G2", f, `${a.id}.knownRoutes -> "${r}" not found`);
+  if (a.regionalStart) {
+    const alt = a.regionalStart;
+    for (const id of [alt.start, alt.goal.target, ...alt.knownCities])
+      ref(cityIds.has(id), "G2", f, a.id + " regional start unknown city " + id);
+    for (const id of alt.knownRoutes) {
+      const road = (byTable.routes ?? []).find((r) => r.id === id);
+      ref(road && (road.from === alt.start || (road.reverse && road.to === alt.start)), "G2", f, a.id + " invalid opening road " + id);
+    }
+  }
   const knownCities = a.knownCities ?? [];
   if (knownCities.length < 2 || knownCities.length > 3)
     err("G1", f, `${a.id}: knownCities must contain 2–3 cities`);
@@ -255,7 +264,7 @@ for (const g of byTable.goods ?? []) {
 
 // --------------------------------- G10: every effect carries a reason
 const CONDITION_KEYS = new Set(["any","all","not","cities","bands","modes","routes","faiths","season","years",
-  "return_after","flags","not_flags","has_item","lacks_item","learned_divination","language",
+  "return_after","flags","not_flags","has_item","has_good","lacks_item","learned_divination","language",
   "min_reputation","fate","coins","etiquette","has_retainer"]);
 const OPS = new Set(["coins","days","goods","item","remove_item","cargo_slots","reputation",
   "faith","language","etiquette","fate","unlock_route","reveal_map","reveal_city","reveal_route",
@@ -292,6 +301,8 @@ function checkCondition(cond, f, where) {
       else for (const routeId of cond[k])
         ref(routeIds.has(routeId), "G2", f, `${where}.routes -> "${routeId}" not found`);
     }
+    if (k === "has_good" && !goodIds.has(cond[k]))
+      err("G2", f, where + " requires unknown cargo " + cond[k]);
     if (k === "any" || k === "all") for (const [i, c] of cond[k].entries()) checkCondition(c, f, `${where}.${k}[${i}]`);
     if (k === "not") checkCondition(cond[k], f, `${where}.not`);
   }
@@ -819,11 +830,11 @@ if (existsSync(MAP)) {
     x.geometry?.coordinates,
   ]));
   for (const c of byTable.cities ?? []) {
-    if (!medieval.has(c.id)) {
+    if (!medieval.has(c.atlasId ?? c.id)) {
       err("G12", recordFile.get(c.id), `${c.id}: no matching name_medieval in worldmap/data/cities.geojson`);
       continue;
     }
-    const coord = medieval.get(c.id);
+    const coord = medieval.get(c.atlasId ?? c.id);
     if (!Array.isArray(c.coord) || !Array.isArray(coord) || coord.length !== 2 ||
         coord.some((v, i) => !Number.isFinite(v) || Math.abs(v - c.coord[i]) > 0.01))
       err("G12", recordFile.get(c.id), `${c.id}: coord differs from worldmap/data/cities.geojson`);
@@ -1306,7 +1317,7 @@ for (const e of byTable.events ?? [])
   }
 }
 
-// -------------------------------------- G31: 21 city-tier site deepening
+// -------------------------------------- G31: city-tier site deepening
 // Every city-tier node must deepen at least one site into a multi-round
 // follow-up (TEXT_REQUIREMENTS §4.2 / PLAN P5). Hub cities by route degree
 // (chamba, badashan, tanpiju) must deepen both sites.
@@ -1324,8 +1335,8 @@ for (const e of byTable.events ?? [])
     choice.lessonFailEffects,
   ].flatMap((list) => list ?? []).find((effect) => effect.op === "queue_event");
   const cityTier = (byTable.cities ?? []).filter((c) => c.tier === "city");
-  if (cityTier.length !== 21) {
-    err("G31", "cities", `expected 21 city-tier nodes, found ${cityTier.length}`);
+  if (cityTier.length !== 73) {
+    err("G31", "cities", `expected 73 city-tier nodes, found ${cityTier.length}`);
   }
   const cityIdSet = new Set((byTable.cities ?? []).map((c) => c.id));
   const routeIdSet = new Set((byTable.routes ?? []).map((r) => r.id));

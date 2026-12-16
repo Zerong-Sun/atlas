@@ -62,6 +62,10 @@ func _scan() -> void:
 					match String(eff.get("op", "")):
 						"codex": cod[String(eff.get("value", ""))] = true
 						"sticker": stk[String(eff.get("value", ""))] = true
+	for ending in db.get_table("endings"):
+		var stamp := String(ending.get("sticker", ""))
+		if not stamp.is_empty() and I18n.has("sticker." + stamp + ".name"):
+			stk[stamp] = true
 	_all_codex = cod.keys()
 	_all_codex.sort()
 	_all_stickers = stk.keys()

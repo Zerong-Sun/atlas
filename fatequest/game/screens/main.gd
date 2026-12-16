@@ -341,6 +341,21 @@ func _build_desk() -> void:
 				_show_desk_load_error(slot))
 		opening_leaf.add_child(cont)
 
+	var departures := MenuButton.new()
+	departures.name = "RegionalDepartures"
+	departures.text = I18n.t("port.select")
+	departures.add_theme_color_override("font_color", Palette.ink())
+	departures.add_theme_font_size_override("font_size", UiScale.body())
+	var menu := departures.get_popup()
+	for role_id in ["polo", "healer", "merchant", "battuta", "cartographer", "pilgrim-scholar", "translator", "steppe"]:
+		var role := db.get_record(role_id)
+		var start := String(role.regionalStart.start)
+		menu.add_item(_city_name(start) + "  ·  " + I18n.t(role.name))
+		menu.set_item_metadata(menu.item_count - 1, role_id)
+	menu.index_pressed.connect(func(index: int):
+		_begin_region(String(menu.get_item_metadata(index))))
+	opening_leaf.add_child(departures)
+
 	var walk_start := Panels.primary_button(I18n.t("walk.start"), _begin_kinsay)
 	walk_start.name = "BeginKinsayButton"
 	opening_leaf.add_child(walk_start)
@@ -663,6 +678,17 @@ func _confirm_character_draw() -> void:
 	_begin(_drawn_archetype)
 
 
+func _begin_region(role_id: String) -> void:
+	var role := db.get_record(role_id)
+	if not role.has("regionalStart") or state != null:
+		return
+	var candidates := CharacterGeneratorCore.generate_slate(
+		[CharacterGeneratorCore.regional_role(role)], [db.get_record("era-1325")],
+		db.get_table("character_names"), _draw_rng.fork("regional:" + role_id), 1)
+	if not candidates.is_empty():
+		_begin(candidates[0])
+
+
 func _begin_zayton() -> void:
 	# Start this vignette on arrival. Keep the standard merchant origin intact.
 	var candidates := CharacterGeneratorCore.generate_slate([db.get_record("merchant")],
@@ -734,6 +760,7 @@ func _begin(archetype: Dictionary) -> void:
 		"background": String(archetype.get("culture", "latin")),
 		"faith": String(archetype.get("faith", "latin")),
 		"start_city": String(state.city),
+		"goal": archetype.get("goal", {}).duplicate(true),
 		"era_id": String(archetype.get("era_id", "era-1292")),
 		"age_at_start": int(birth.get("age", int(start_date.get("year", START_JDN_Y)) - birth_year)),
 		"birth_year": birth_year,
@@ -2901,7 +2928,7 @@ func _on_walk_changed() -> void:
 
 func _journey_guide_text(city: Dictionary, include_goal: bool = true) -> String:
 	var archetype := db.get_record(String(state.character.get("archetype_id", _archetype_id)))
-	var goal: Dictionary = archetype.get("goal", {})
+	var goal: Dictionary = state.character.get("goal", archetype.get("goal", {}))
 	var target := String(goal.get("target", ""))
 	var long_goal := ""
 	if not target.is_empty():
@@ -3192,6 +3219,10 @@ func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
 			plate = "scene-voyage-sea"
 		elif road.get("kind", "") == "river":
 			plate = "scene-band-china-canal" if city.get("band", "") == "china" else "scene-band-west-riverport"
+		elif city.get("band", "") == "europe":
+			plate = "scene-region-chr"
+		elif city.get("band", "") == "india":
+			plate = "scene-band-india-bazaar"
 		elif city.get("band", "") == "steppe":
 			plate = "scene-band-steppe-yamroad"
 		elif city.get("band", "") == "china":

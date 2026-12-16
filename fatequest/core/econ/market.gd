@@ -12,6 +12,8 @@ const FEN := 100
 ## across the Silk Road bleeds a few percent at every money-changer.
 const CURRENCY_BY_BAND := {
 	"europe": "ducat",
+	"maghreb": "dinar",
+	"swahili": "dinar",
 	"west_asia": "dinar",
 	"central_asia": "dirham",
 	"steppe": "silver-ingot",
@@ -37,7 +39,8 @@ func _init(p_db: ContentDb) -> void:
 func demand_tier(good: Dictionary, city: Dictionary) -> int:
 	var band := String(city.get("band", ""))
 	var origin: Array = good.get("origin", [])
-	if band in origin or String(city.get("id", "")) in origin:
+	if band in origin or String(city.get("id", "")) in origin \
+			or good.id in city.get("market", {}).get("supply", []):
 		return 0
 	if band in (good.get("hot", {}).get("bands", []) as Array):
 		return 2

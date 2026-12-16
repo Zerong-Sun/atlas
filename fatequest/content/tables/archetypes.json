@@ -4,6 +4,7 @@
   "records": [
     {
       "id": "polo",
+      "regionalStart": {"start": "venice", "knownCities": ["venice", "milan"], "knownRoutes": ["rt-venice-milan"], "goal": {"type": "reach", "target": "florence"}, "description": "port.start.polo", "obsession": "port.goal.polo"},
       "name": "arch.polo.name",
       "availableEras": ["era-1292", "era-1325"],
       "description": "arch.polo.description",
@@ -42,6 +43,7 @@
     },
     {
       "id": "steppe",
+      "regionalStart": {"start": "bharuch", "knownCities": ["bharuch", "multan"], "knownRoutes": ["rt-bharuch-multan"], "goal": {"type": "reach", "target": "varanasi"}, "description": "port.start.steppe", "obsession": "port.goal.steppe"},
       "name": "arch.steppe.name",
       "availableEras": ["era-1253", "era-1292", "era-1325"],
       "description": "arch.steppe.description",
@@ -78,6 +80,7 @@
     },
     {
       "id": "merchant",
+      "regionalStart": {"start": "malindi", "knownCities": ["malindi", "mombasa"], "knownRoutes": ["rt-malindi-mombasa"], "goal": {"type": "reach", "target": "sofala"}, "description": "port.start.merchant", "obsession": "port.goal.merchant"},
       "name": "arch.merchant.name",
       "description": "arch.merchant.description",
       "obsession": "arch.merchant.obsession",
@@ -113,6 +116,7 @@
     },
     {
       "id": "cartographer",
+      "regionalStart": {"start": "lisbon", "knownCities": ["lisbon", "seville"], "knownRoutes": ["rt-lisbon-seville"], "goal": {"type": "reach", "target": "barcelona"}, "description": "port.start.cartographer", "obsession": "port.goal.cartographer"},
       "name": "arch.cartographer.name",
       "description": "arch.cartographer.description",
       "obsession": "arch.cartographer.obsession",
@@ -135,6 +139,7 @@
     },
     {
       "id": "pilgrim-scholar",
+      "regionalStart": {"start": "algiers", "knownCities": ["algiers", "bejaia"], "knownRoutes": ["rt-algiers-bejaia"], "goal": {"type": "reach", "target": "tripoli-libya"}, "description": "port.start.pilgrim-scholar", "obsession": "port.goal.pilgrim-scholar"},
       "name": "arch.pilgrim.name",
       "description": "arch.pilgrim.description",
       "obsession": "arch.pilgrim.obsession",
@@ -157,6 +162,7 @@
     },
     {
       "id": "translator",
+      "regionalStart": {"start": "satgaon", "knownCities": ["satgaon", "chittagong"], "knownRoutes": ["rt-satgaon-chittagong"], "goal": {"type": "reach", "target": "coilum"}, "description": "port.start.translator", "obsession": "port.goal.translator"},
       "name": "arch.translator.name",
       "description": "arch.translator.description",
       "obsession": "arch.translator.obsession",
@@ -179,6 +185,7 @@
     },
     {
       "id": "healer",
+      "regionalStart": {"start": "goa", "knownCities": ["goa", "honnavar"], "knownRoutes": ["rt-goa-honnavar"], "goal": {"type": "reach", "target": "cranganore"}, "description": "port.start.healer", "obsession": "port.goal.healer"},
       "name": "arch.healer.name",
       "description": "arch.healer.description",
       "obsession": "arch.healer.obsession",
@@ -225,6 +232,7 @@
 ,
     {
       "id": "battuta",
+      "regionalStart": {"start": "tangier", "knownCities": ["tangier", "fez"], "knownRoutes": ["rt-tangier-fez"], "goal": {"type": "reach", "target": "tlemcen"}, "description": "port.start.battuta", "obsession": "port.goal.battuta"},
       "name": "arch.battuta.name",
       "description": "arch.battuta.description",
       "obsession": "arch.battuta.obsession",

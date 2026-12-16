@@ -5,7 +5,7 @@
  "crs": "EPSG:4326 (WGS84 lon/lat)",
  "bbox": {
   "west": -20,
-  "south": -8,
+  "south": -23,
   "east": 122,
   "north": 66
  },
@@ -15,7 +15,7 @@
   "lon": 35.235
  },
  "counts": {
-  "cities": 158,
+  "cities": 192,
   "mountains": 26,
   "rivers": 27,
   "seas": 20,

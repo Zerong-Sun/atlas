@@ -76,7 +76,7 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 				break
 	if not best_ready.is_empty():
 		if current_distance < 9999 and best_ready_score >= current_distance * 2 \
-				and best_prepare_score < current_distance * 2:
+				and best_prepare_score <= current_distance * 2 and best_prepare_score < best_ready_score:
 			return {"kind": "prepare", "destination": best_prepare}
 		return {"kind": "depart", "destination": best_ready}
 	if not best_prepare.is_empty():
@@ -86,7 +86,7 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 
 static func _goal_distances(db: ContentDb, state: WorldState) -> Dictionary:
 	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
-	var goal: Dictionary = archetype.get("goal", {})
+	var goal: Dictionary = state.character.get("goal", archetype.get("goal", {}))
 	var target := String(goal.get("target", ""))
 	if target.is_empty() or (String(goal.get("type", "")) == "reach"
 			and target in state.visited):
