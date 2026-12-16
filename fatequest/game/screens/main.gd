@@ -2116,7 +2116,15 @@ func _build_bag() -> void:
 ## ending they would get, so the choice is made with the outcome visible rather
 ## than as a gamble on a button labelled "停笔".
 func _build_ending() -> void:
-	_ending_ui = Panels.overlay(self, Vector2(660, 480))
+	_ending_ui = Panels.overlay(self, Vector2(680, 460))
+	var scene := TextureRect.new()
+	scene.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	scene.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	scene.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	scene.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_ending_ui.layer.add_child(scene)
+	_ending_ui.layer.move_child(scene, 0)
+	_ending_ui["scene"] = scene
 	var box: VBoxContainer = _ending_ui["box"]
 	var title := Panels.translated_label("ui.ending", UiScale.title(), Palette.ink())
 	box.add_child(title)
@@ -2154,7 +2162,31 @@ func _build_ending() -> void:
 	_ending_ui["successor"] = successor
 
 
+func _style_last_page() -> void:
+	var panel: PanelContainer = _ending_ui.panel
+	var body: RichTextLabel = _ending_ui.body
+	var viewport := get_viewport_rect().size
+	panel.custom_minimum_size = Vector2(minf(700, viewport.x - 36), minf(488, viewport.y - 48))
+	_ending_ui.scene.texture = MapArt.city_scene(db.get_record(state.city))
+	var surface := StyleBoxFlat.new()
+	surface.bg_color = Color.WHITE if UiScale.high_contrast else Color("f7f1df")
+	surface.set_corner_radius_all(5)
+	surface.border_width_top = 4
+	surface.border_color = Color("15534d")
+	surface.shadow_size = 20
+	surface.shadow_color = Color(0.02, 0.05, 0.05, 0.34)
+	surface.set_content_margin_all(26)
+	panel.add_theme_stylebox_override("panel", surface)
+	panel.get_node("ReadingOrnament").hide()
+	body.add_theme_font_size_override("normal_font_size", UiScale.body() + 2)
+	body.add_theme_constant_override("line_separation", roundi(UiScale.body() * 0.4))
+	body.add_theme_color_override("default_color", Palette.ink())
+	_ending_ui.title.add_theme_color_override("font_color", Color("15534d"))
+	_ending_ui.title.add_theme_font_size_override("font_size", UiScale.title())
+
+
 func _open_ending() -> void:
+	_style_last_page()
 	var e := _ending.best(state)
 	var body: RichTextLabel = _ending_ui["body"]
 	_ending_ui["title"].text = I18n.t("ui.ending.title")
@@ -2212,8 +2244,8 @@ func _confirm_ending() -> void:
 	_ending_ui["title"].text = I18n.t(String(e.get("name", "")))
 	_ending_ui["confirm"].visible = false
 	var text := _ending.epilogue(state, e, clock)
-	_ending_ui["body"].text = "%s\n\n[color=#6a5a48]——%s[/color]" % [
-		text, I18n.t(String(e.get("name", "")))]
+	_ending_ui["body"].text = text
+	(_ending_ui.body.get_parent() as ScrollContainer).scroll_vertical = 0
 
 	# The sticker is earned by reaching the ending, so it is recorded like any
 	# other change to the world: through the executor, with a reason.
@@ -2245,6 +2277,9 @@ func _open_death() -> void:
 		})
 		_game_context.set("pending_heirloom", "")
 
+	_style_last_page()
+	if is_instance_valid(_ending_ui.get("sticker_preview")):
+		_ending_ui.sticker_preview.hide()
 	_ending_ui["title"].text = I18n.t("ui.death.title")
 	_ending_ui["confirm"].visible = false
 	_ending_ui["keep"].visible = false
@@ -3095,6 +3130,8 @@ func _restyle_all() -> void:
 	for ui in [_bag, _party, _ending_ui, _settings]:
 		if ui is Dictionary and ui.has("layer") and is_instance_valid(ui["layer"]):
 			Panels.restyle_tree(ui["layer"])
+	if state != null and _ending_ui.has("scene") and _ending_ui.layer.visible:
+		_style_last_page()
 	if _hire_ui != null and _hire_ui.has_method("restyle"):
 		_hire_ui.restyle()
 	_refresh_controls()
