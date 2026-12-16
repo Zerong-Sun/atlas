@@ -2,7 +2,7 @@
 unit: battuta
 lang: zh
 source: en
-source_rev: 0e64efa9cf48
+source_rev: 2387a758fff2
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -80,7 +80,7 @@ stamps:
   ev.ev_maldive_battuta_a.choice_1_result: 4a9e98041ce7
   ev.ev_maldive_battuta_a.choice_2_result: 54a894dfd392
   ev.ev_maldive_battuta_a.choice_3_result: b42a0c074c47
-  arch.battuta.name: 39a6401ac763
+  arch.battuta.name: 8cd454af9cee
   arch.battuta.obsession: 58b4c7f41c69
   ev.melibar.battuta_a.title: e4a96eddd48c
   ev.melibar.battuta_a.body: 28342828084c
@@ -427,7 +427,7 @@ stamps:
 
 ## arch.battuta.name
 
-伊本·白图泰
+朝觐旅人
 
 ## arch.battuta.obsession
 

@@ -2,7 +2,7 @@
 unit: codex_legends
 lang: zh
 source: en
-source_rev: 3092a40f6761
+source_rev: 9ecd954717bd
 status: translated
 translator: 人工校译
 notes: >
@@ -23,6 +23,12 @@ stamps:
   codex.chr-changchun-audience.body: 3daad0c6a63a
   codex.chr-yelu-xiyou.name: e605afe1fe5e
   codex.chr-yelu-xiyou.body: 2e631243579f
+  ev.codex_legend_seed.title: 6b55a059f3a7
+  ev.codex_legend_seed.body: 7d0e13563d79
+  ev.codex_legend_seed.choice_1: 5472a6e39a43
+  ev.codex_legend_seed.choice_1_result: 56003c7a2a72
+  ev.codex_legend_seed.choice_2: ad06236d1745
+  ev.codex_legend_seed.choice_2_result: fc1009d4f26e
 ---
 
 ## codex.leg-prester-john.name
@@ -79,3 +85,27 @@ stamps:
 ## codex.chr-yelu-xiyou.body
 
 耶律楚材从太祖西征，恐后世无闻，作录记城郭物产。文笔简奥，可与《长春真人西游记》参看。
+
+## ev.codex_legend_seed.title
+
+传说与行纪残叶
+
+## ev.codex_legend_seed.body
+
+学者摊开两张纸。一张画了乐园的门，另一张密密麻麻记着沿海的港口。“一个说自己进过天堂，一个连哪儿能打水都记着。你信谁？”
+
+## ev.codex_legend_seed.choice_1
+
+抄下传说与行纪
+
+## ev.codex_legend_seed.choice_1_result
+
+你两张都要。学者腾出半张桌子，又从匣里翻出几页西行见闻。等墨干的工夫，你在乐园门边添了行小字。“此处可有井？”
+
+## ev.codex_legend_seed.choice_2
+
+放下不取
+
+## ev.codex_legend_seed.choice_2_result
+
+你把纸推还给他。“我信卖水的。”学者合上匣子，替你添满了茶。

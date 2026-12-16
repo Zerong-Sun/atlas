@@ -2,7 +2,7 @@
 unit: zayton
 lang: zh
 source: en
-source_rev: d6b8da06342b
+source_rev: d21185657462
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -114,7 +114,7 @@ stamps:
   ev.ev_zayton_fanfang_followup.choice_3: 76cfe387c9bb
   ev.ev_zayton_fanfang_followup.choice_3_result: 50f89a2c0034
   ev.ev_zayton_fanfang_followup.choice_4: 831ba8a73d50
-  ev.ev_zayton_fanfang_followup.choice_4_result: 47abcbeaf458
+  ev.ev_zayton_fanfang_followup.choice_4_result: c6a1503ee373
   ev.ev_zayton_mazu_followup.title: 7cc9201e6c57
   ev.ev_zayton_mazu_followup.body: 93051ef3c151
   ev.ev_zayton_mazu_followup.choice_1: 189e26c14569
@@ -608,7 +608,7 @@ stamps:
 
 ## ev.ev_zayton_fanfang_followup.choice_4_result
 
-到第二天晚饭，两人总算说定了一件事，法里德往后只肯留客吃饭，绝不留宿。
+到第二天晚饭，法里德总算拿定了主意。“往后我请客吃饭，谁也别想在我家过夜。”隔桌的学者笑出了声，招呼你过去看他抄的几桩奇事。
 
 ## ev.ev_zayton_mazu_followup.title
 

@@ -2063,7 +2063,7 @@ func _on_event_dismissed() -> void:
 	# Journey completion and advancing the queue save their own checkpoints.
 	if was_reading and state.active_journey.is_empty():
 		_autosave()
-	# “先不动手” pauses a committed consequence instead of silently hiding a
+	# “稍后再说” pauses a committed consequence instead of silently hiding a
 	# durable active_event with no way back to it.
 	if state != null and not state.active_event.is_empty() \
 			and state.active_event == String(_current_event.get("id", "")):
@@ -3139,6 +3139,20 @@ func _show_event(ev: Dictionary) -> void:
 
 func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
 	var shot := preload("res://game/zayton/port.gd").shot(String(ev.id))
+	if not state.active_journey.is_empty():
+		var road := db.get_record(String(state.active_journey.get("route", "")))
+		var plate := "scene-band-west-caravan"
+		if road.get("kind", "") in ["coastal", "sea"]:
+			plate = "scene-voyage-sea"
+		elif road.get("kind", "") == "river":
+			plate = "scene-band-china-canal" if city.get("band", "") == "china" else "scene-band-west-riverport"
+		elif city.get("band", "") == "steppe":
+			plate = "scene-band-steppe-yamroad"
+		elif city.get("band", "") == "china":
+			plate = "scene-band-china-bridge"
+		elif city.get("band", "") == "central_asia":
+			plate = "scene-band-central-yam"
+		shot = MapArt.tex(plate)
 	if shot == null:
 		shot = MapArt.event_scene(ev, city)
 	_port_shot.visible = shot != null
@@ -3150,13 +3164,18 @@ func _present_result(key: String, ev: Dictionary, index: int) -> void:
 	var city := db.get_record(state.city)
 	_story_backdrop(ev, city)
 	_dialog_layer.visible = true
-	_dialog.show_result(key, ev, index)
+	var portrait: Texture2D = null
+	if not String(ev.get("id", "")).begins_with("ev-zayton-"):
+		portrait = MapArt.event_portrait(ev, String(city.get("culture", "latin")))
+	_dialog.show_result(key, ev, index, portrait)
 
 
 func _pending_context() -> String:
 	if _pending_pages_in_sequence <= 0 or state == null or state.active_event.is_empty():
 		return ""
 	var remaining := maxi(state.pending_events.size() - 1, 0)
+	if remaining == 0:
+		return I18n.t("ui.story.scene") % _pending_pages_in_sequence
 	return I18n.t("ui.chain.progress_fmt") % [_pending_pages_in_sequence, remaining]
 
 

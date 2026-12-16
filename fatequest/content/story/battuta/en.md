@@ -310,7 +310,7 @@ Hina pays you and maps the China route.
 
 ## arch.battuta.name
 
-A Traveller from Tangier
+Pilgrim Traveller
 
 ## arch.battuta.obsession
 

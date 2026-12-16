@@ -9229,412 +9229,412 @@ Draw the two peaks facing off at Formentera
 
 ## ev.thread.arrival.accon
 
-Investigate · No recipient
+Deliver a letter to the gatekeeper
 
 ## ev.thread.arrival.aden
 
-Investigate · Salih’s debt
+Check the water carrier’s bill
 
 ## ev.thread.arrival.alexandria
 
-Investigate · After you, Your Honour
+Call the scholar in before the gates close
 
 ## ev.thread.arrival.antiochia
 
-Investigate · Scent overland
+Help the porter find two missing bundles of incense
 
 ## ev.thread.arrival.axuma
 
-Investigate · Royal pilgrim
+Deliver the pilgrim’s baggage to the palace
 
 ## ev.thread.arrival.babylonia_cairus
 
-Investigate · South of Qus
+Test a saddle for the Red Sea caravan
 
 ## ev.thread.arrival.badashan
 
-Investigate · Mina’s red drop
+Watch Mina match two earrings
 
 ## ev.thread.arrival.balc
 
-Investigate · Ferry receipts
+Check the receipts at the ferry
 
 ## ev.thread.arrival.baldacum
 
-Investigate · Mustard seed
+Squeeze into the cobbler’s to hear about a mountain
 
 ## ev.thread.arrival.basora
 
-Investigate · Small change eastward
+Sort cargo for a ship going east
 
 ## ev.thread.arrival.berrhoea
 
-Investigate · Hana’s Soap Mould
+Inspect a paw print in a bar of soap
 
 ## ev.thread.arrival.bethleem
 
-Investigate · Elias and His Reed Pipe
+Follow the shepherd’s flute
 
 ## ev.thread.arrival.bochara
 
-Investigate · The third year
+Listen to two Venetians bargain at the inn
 
 ## ev.thread.arrival.cabul
 
-Investigate · Jamal’s stool
+Help an old messenger mount
 
 ## ev.thread.arrival.cacanfu
 
-Investigate · Bells behind
+Follow the bells onto the bridge
 
 ## ev.thread.arrival.cachanfu
 
-Investigate · Guest from Taiyuan
+Ask why the hounds must be called back
 
 ## ev.thread.arrival.caffa
 
-Investigate · The way back
+Hear a storyteller trace the Black Sea route
 
 ## ev.thread.arrival.caiju
 
-Investigate · Mancang’s Flute
+Find the flute player on the grain boat
 
 ## ev.thread.arrival.cail
 
-Investigate · Pillar of smoke
+Look at the smoke rising out at sea
 
 ## ev.thread.arrival.calatu
 
-Investigate · Marin’s voice
+Help a girl hail the pilot
 
 ## ev.thread.arrival.camadi
 
-Investigate · Banu’s Door Ring
+Examine the knocker hanging from a tree
 
 ## ev.thread.arrival.cambaet
 
-Investigate · Dipa’s beads
+Kneel beside the bead driller to look for red beads
 
 ## ev.thread.arrival.cambaluc
 
-Investigate · An envoy’s ears
+See what the young envoy packs for the road
 
 ## ev.thread.arrival.campichu
 
-Investigate · Ansheng’s Half Wick
+Ask why the last wick was cut in two
 
 ## ev.thread.arrival.camul
 
-Investigate · Ay’s stall
+Taste a melon from the new grower’s field
 
 ## ev.thread.arrival.caracoron
 
-Investigate · A refused marriage
+Listen to a herder sing of a marriage proposal
 
 ## ev.thread.arrival.cascar
 
-Investigate · Yusuf’s bells
+Count the animals with the grower’s son
 
 ## ev.thread.arrival.chamba
 
-Investigate · Embroidery
+Ask what bird the stranger wants drawn
 
 ## ev.thread.arrival.chandu
 
-Investigate · First audience
+Watch a teller set a banquet with walnuts
 
 ## ev.thread.arrival.charchan
 
-Investigate · Sulan’s door
+Help find a door buried in sand
 
 ## ev.thread.arrival.chinangli
 
-Investigate · Xiaoman’s Nose
+Join a spice tester at work
 
 ## ev.thread.arrival.chinghianfu
 
-Investigate · Xiang’s Two-Sided Fish
+See the weaver’s pattern for a bride
 
 ## ev.thread.arrival.chinginju
 
-Investigate · Tao’s Cold Hearth
+Try a food stall with a cold stove
 
 ## ev.thread.arrival.cobinan
 
-Investigate · Rashid’s Reading Stone
+Look through a craftsman’s polished stone
 
 ## ev.thread.arrival.coigangiu
 
-Investigate · Pu’s Straw Sandals
+Ask why everyone aboard must take off their shoes
 
 ## ev.thread.arrival.coiganju
 
-Investigate · Shuangxi’s Silent Bid
+Hear how a boat clerk landed his first job
 
 ## ev.thread.arrival.coilum
 
-Investigate · Prince’s cart
+Play a coachman in the children’s play
 
 ## ev.thread.arrival.constantinopolis
 
-Investigate · Pocket cargo
+See whom the jeweller seeks aboard
 
 ## ev.thread.arrival.cotan
 
-Investigate · Aman’s pebble
+Read a note from the mill hand
 
 ## ev.thread.arrival.ctesiphon
 
-Investigate · White at dawn
+Join the guide by the river at dawn
 
 ## ev.thread.arrival.damascus
 
-Investigate · The bridal basin
+Watch a play about turning copper into gold
 
 ## ev.thread.arrival.delli
 
-Investigate · After the drums
+Ask why a crowd has gathered around a widow
 
 ## ev.thread.arrival.dongola
 
-Investigate · Pay with a wall
+Watch a visitor build a town out of salt
 
 ## ev.thread.arrival.dufar
 
-Investigate · Hana’s tears
+Visit an incense tree left to a daughter
 
 ## ev.thread.arrival.edessa
 
-Investigate · Sarah’s Silver Ring
+Help look for a lost wedding ring
 
 ## ev.thread.arrival.egrigaia
 
-Investigate · Bai’s Summer Coat
+Hear an old woman’s complaint about her new clothes
 
 ## ev.thread.arrival.ephesus
 
-Investigate · Theo’s Mooring Post
+Examine an iron ring dug up in a field
 
 ## ev.thread.arrival.esher
 
-Investigate · Omar’s dried fish
+Check the cattle trough with Omar
 
 ## ev.thread.arrival.etzina
 
-Investigate · Sari’s Shadow
+Look up for the herder’s falcon
 
 ## ev.thread.arrival.fuju
 
-Investigate · Uncle San’s Floating Scales
+Ask why the scale maker threw away a weight
 
 ## ev.thread.arrival.hierusalem
 
-Investigate · Mariam’s Empty Flask
+See the lamp ordered by a pilgrim
 
 ## ev.thread.arrival.ispahan
 
-Investigate · Uncle’s invitation
+See whom the chiefs are waiting for
 
 ## ev.thread.arrival.java_major
 
-Investigate · Suri’s rice
+Try a ship’s cook’s first meal ashore
 
 ## ev.thread.arrival.kenjanfu
 
-Investigate · Spring Snow
+Ask why the silkworm yard is closed
 
 ## ev.thread.arrival.kerman
 
-Investigate · Absent heir
+Ask who needs fresh horses at the post
 
 ## ev.thread.arrival.keshimur
 
-Investigate · Nur’s shawl
+Look for a missing row in the weave
 
 ## ev.thread.arrival.kinsay
 
-Investigate · Hundred eyes
+Take the boatwoman’s riddle
 
 ## ev.thread.arrival.kiovia
 
-Investigate · Two petitioners
+Hear two young men plead for their father
 
 ## ev.thread.arrival.linju
 
-Investigate · Qiu’s Bench
+Try the carpenter’s creaking stool
 
 ## ev.thread.arrival.lop
 
-Investigate · Ashan in the sand
+Ask the camel driver what he heard last night
 
 ## ev.thread.arrival.maabar
 
-Investigate · Large pearl
+Hear a pearl merchant’s quiet proposal
 
 ## ev.thread.arrival.mecha
 
-Investigate · Underfoot
+Walk beside a pilgrim with poor eyesight
 
 ## ev.thread.arrival.medina
 
-Investigate · Midnight departure
+Join the caravan packing at midnight
 
 ## ev.thread.arrival.melibar
 
-Investigate · Thirteen junks
+Find the ship carrying the envoys’ gifts
 
 ## ev.thread.arrival.merva
 
-Investigate · Lost feet
+Try the guide’s puzzle in a tray of flour
 
 ## ev.thread.arrival.mien
 
-Investigate · The driver leaves
+See the elephant keeper off tonight
 
 ## ev.thread.arrival.moscovia
 
-Investigate · The hand in the hill
+Get a front seat at the mountain puppet show
 
 ## ev.thread.arrival.nanghin
 
-Investigate · Willow’s Two Pots
+Ask the rice seller about her days as a cook
 
 ## ev.thread.arrival.nicaea
 
-Investigate · Anna’s bean poles
+Inspect the bare bean poles with Anna
 
 ## ev.thread.arrival.ninive
 
-Investigate · Hamid’s dye vat
+Follow the blue water to the dye works
 
 ## ev.thread.arrival.novogardia
 
-Investigate · Riders in red
+Look where the children point at dusk
 
 ## ev.thread.arrival.ormus
 
-Investigate · The late wedding
+Go ashore for news of the bridegroom
 
 ## ev.thread.arrival.paukin
 
-Investigate · Guisheng’s Toll
+Ask why the driver refuses to back up
 
 ## ev.thread.arrival.pein
 
-Investigate · Shana’s cocoons
+Examine a gift of cocoons
 
 ## ev.thread.arrival.pentam
 
-Investigate · The queen’s pen
+Play the foreign visitor in a sailor’s tale
 
 ## ev.thread.arrival.petra
 
-Investigate · Hala’s bell
+Count sheep by the sound of their bells
 
 ## ev.thread.arrival.sachiu
 
-Investigate · Shi’s boots
+Watch an apprentice mix colours for a mural
 
 ## ev.thread.arrival.saianfu
 
-Investigate · Mistress Shi’s Old Hearth
+Hear about a cooking pot borrowed during the siege
 
 ## ev.thread.arrival.samara
 
-Investigate · Five months
+Find out where the crew gets its wine
 
 ## ev.thread.arrival.samarcanda
 
-Investigate · Family border
+Ask why the caravan waits outside the border
 
 ## ev.thread.arrival.sapurgan
 
-Investigate · Bibi’s racks
+Count the slices on a string of dried melon
 
 ## ev.thread.arrival.semenat
 
-Investigate · Devi’s short garland
+Help measure a garland for a boat
 
 ## ev.thread.arrival.siju
 
-Investigate · Cheap grain
+Ask what the granary pays after a good harvest
 
 ## ev.thread.arrival.sindafu
 
-Investigate · Red in the hills
+Show your wares to a customer bound for Tibet
 
 ## ev.thread.arrival.sinju
 
-Investigate · A Camel on the Quay
+Help a porter identify a bundle
 
 ## ev.thread.arrival.sinjumatu
 
-Investigate · A Lost Voice at the Lock
+Take a turn leading the boatmen’s chant
 
 ## ev.thread.arrival.smyrna
 
-Investigate · Leon’s drying mats
+Hear what a cook promised his crew
 
 ## ev.thread.arrival.suju
 
-Investigate · Jinniang’s Reversed Flowers
+Examine the bird in the embroidery
 
 ## ev.thread.arrival.taican
 
-Investigate · Qurban’s shoulder
+Test an old porter’s load
 
 ## ev.thread.arrival.tana_azov
 
-Investigate · Three days
+Hear why Berke asks everyone to wait three days
 
 ## ev.thread.arrival.tana
 
-Investigate · Vijay’s sneeze
+Rehearse a wedding song with the storekeeper
 
 ## ev.thread.arrival.tanpiju
 
-Investigate · Sun’s Odd Shoes
+Pick a left shoe from the riverbank
 
 ## ev.thread.arrival.tarsus
 
-Investigate · Dawud’s empty cart
+Find the rattle in a secondhand cart
 
 ## ev.thread.arrival.tauris
 
-Investigate · Outside the garden
+Hear the tale of a hidden garden over tea
 
 ## ev.thread.arrival.tenduc
 
-Investigate · Two stalks
+Watch the singer read the odds in two grass stems
 
 ## ev.thread.arrival.tiju
 
-Investigate · Zhou’s Cold Hearth
+Bring a live coal quietly to the salt pans
 
 ## ev.thread.arrival.trapezus
 
-Investigate · Kosma’s shell
+See what the caravan leader packed for his first voyage
 
 ## ev.thread.arrival.tripolis
 
-Investigate · Nadim’s sugar tower
+Try a sugar porter’s wedding treat
 
 ## ev.thread.arrival.tyrus
 
-Investigate · Salim’s glass fish
+See if the glassblower’s fish is crooked
 
 ## ev.thread.arrival.yarcan
 
-Investigate · Guli’s vine
+Inspect a grapevine growing over a wall
 
 ## ev.thread.arrival.yasdi
 
-Investigate · Gift in a well
+Hear of a box brought back by three kings
 
 ## ev.thread.arrival.maldive
 
-Investigate · Three months
+Look at a sailor’s sketch of two islands
 
 ## ev.thread.arrival.zayton
 
-Investigate · A job going home
+Ask who is needed aboard a bridal ship

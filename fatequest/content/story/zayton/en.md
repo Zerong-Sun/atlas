@@ -505,7 +505,7 @@ Stay a day to hear the rules of surety
 
 ## ev.ev_zayton_fanfang_followup.choice_4_result
 
-By supper the next day they agree on one thing. Farid will feed a guest, but never again offer a bed.
+By supper the next day Farid has decided. “I’ll feed a guest, but nobody gets a bed.” A scholar at the next table laughs and waves you over to see his collection of tall tales.
 
 ## ev.ev_zayton_mazu_followup.title
 

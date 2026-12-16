@@ -200,7 +200,7 @@ net %s silver each
 
 ## ui.chain.paused
 
-The event chain has been paused so a long run does not block free action. Continue to handle the next item.
+Your place is saved. Continue when you’re ready.
 
 ## ui.choice.rejected
 
@@ -702,10 +702,6 @@ Can hire here:
 
 Departing → %s (%d days, %d coins)
 
-## ui.route.tooltip
-
-%s: %d days · %d silver fare
-
 ## ui.route.unknown
 
 Of that place you still know nothing.
@@ -741,10 +737,6 @@ From the records
 ## ui.travel.confirm
 
 Set out · %s →
-
-## ui.travel.facts
-
-%s · %d days · %d silver · risk %d/5
 
 ## ui.travel.intro_unknown
 
@@ -1112,7 +1104,7 @@ Next step: %s
 
 ## ui.choice.cost_hint
 
-Cost: %s
+Cost %s
 
 ## ui.market.margin
 

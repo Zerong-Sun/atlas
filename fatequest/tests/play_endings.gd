@@ -38,6 +38,10 @@ func _init() -> void:
 			return
 		main.queue_free()
 		await process_frame
+	# Let the renderer drain deferred texture frees after the last scene.
+	if DisplayServer.get_name() != "headless":
+		for frame in 3:
+			await RenderingServer.frame_post_draw
 	print("PLAY_ENDINGS OK")
 	quit(0)
 

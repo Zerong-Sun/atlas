@@ -2,7 +2,7 @@
 unit: threads
 lang: zh
 source: en
-source_rev: e15e417265ee
+source_rev: 46999f190f75
 status: draft
 
 stamps:
@@ -2112,109 +2112,109 @@ stamps:
   ev.thread.p3_014.body: 7907095c3cbc
   ev.thread.p3_014.c0: 96cdefdbb58e
   ev.thread.p3_014.c0.end: 16ab8acd7077
-  ev.thread.arrival.accon: 0c061c782138
-  ev.thread.arrival.aden: 87d0316507f1
-  ev.thread.arrival.alexandria: 3d8a345edb5d
-  ev.thread.arrival.antiochia: 1db71afc6627
-  ev.thread.arrival.axuma: d87317145aab
-  ev.thread.arrival.babylonia_cairus: 77f04c3795a5
-  ev.thread.arrival.badashan: 5b5d33901ebf
-  ev.thread.arrival.balc: 033d5862ab10
-  ev.thread.arrival.baldacum: 7e038e04fe06
-  ev.thread.arrival.basora: 97df0acef417
-  ev.thread.arrival.berrhoea: fbfaffe18878
-  ev.thread.arrival.bethleem: 2177d6715593
-  ev.thread.arrival.bochara: 6a02ddf886c3
-  ev.thread.arrival.cabul: 8befc0a5a612
-  ev.thread.arrival.cacanfu: 0ed1f2526856
-  ev.thread.arrival.cachanfu: 875757dd4cef
-  ev.thread.arrival.caffa: 1cec50f5aef4
-  ev.thread.arrival.caiju: 82fa5ed5656e
-  ev.thread.arrival.cail: 829785d302cd
-  ev.thread.arrival.calatu: c0b7408226fe
-  ev.thread.arrival.camadi: 6e8f52fea970
-  ev.thread.arrival.cambaet: c455037ed18d
-  ev.thread.arrival.cambaluc: 9b193da3ae28
-  ev.thread.arrival.campichu: de6277ec1538
-  ev.thread.arrival.camul: 4a663860d3e9
-  ev.thread.arrival.caracoron: 9862efdfe1eb
-  ev.thread.arrival.cascar: b9637893c87b
-  ev.thread.arrival.chamba: 9d93d168068a
-  ev.thread.arrival.chandu: 400f39c6bef7
-  ev.thread.arrival.charchan: 2350b3c7b3c1
-  ev.thread.arrival.chinangli: 3540daee5c02
-  ev.thread.arrival.chinghianfu: 4ad132c88fe5
-  ev.thread.arrival.chinginju: d948474f6f35
-  ev.thread.arrival.cobinan: 712d2fec8735
-  ev.thread.arrival.coigangiu: 3931a40ad3e5
-  ev.thread.arrival.coiganju: 626391424f7f
-  ev.thread.arrival.coilum: 96a02bb1044e
-  ev.thread.arrival.constantinopolis: 023d9b547f1b
-  ev.thread.arrival.cotan: a869b9451bf3
-  ev.thread.arrival.ctesiphon: 31c3ff31ae1d
-  ev.thread.arrival.damascus: 5970e03a387e
-  ev.thread.arrival.delli: 18c4ada6f8ef
-  ev.thread.arrival.dongola: bb014654074a
-  ev.thread.arrival.dufar: 62ea1adb2892
-  ev.thread.arrival.edessa: 13d41abb488f
-  ev.thread.arrival.egrigaia: 78e2c6e06d05
-  ev.thread.arrival.ephesus: e4cc2e5a1013
-  ev.thread.arrival.esher: 72fc675af12d
-  ev.thread.arrival.etzina: 41f310199de6
-  ev.thread.arrival.fuju: 59a86ddec950
-  ev.thread.arrival.hierusalem: b8b01bdc9993
-  ev.thread.arrival.ispahan: b07bcbf2f162
-  ev.thread.arrival.java_major: 24c5d4e8ea3c
-  ev.thread.arrival.kenjanfu: b41704ac6291
-  ev.thread.arrival.kerman: 0f6580f30a40
-  ev.thread.arrival.keshimur: e27df9af2234
-  ev.thread.arrival.kinsay: 066f8c457608
-  ev.thread.arrival.kiovia: 4dd958da8b14
-  ev.thread.arrival.linju: 25bcc4392ef7
-  ev.thread.arrival.lop: b679cb389805
-  ev.thread.arrival.maabar: 7c635ea066ba
-  ev.thread.arrival.mecha: 473537ae6cac
-  ev.thread.arrival.medina: be8b5720f46a
-  ev.thread.arrival.melibar: 7c05258f4219
-  ev.thread.arrival.merva: 81656a4443c9
-  ev.thread.arrival.mien: 42e749f96665
-  ev.thread.arrival.moscovia: 7ecfb2746e24
-  ev.thread.arrival.nanghin: fca40123896d
-  ev.thread.arrival.nicaea: 8cfea89cf9e4
-  ev.thread.arrival.ninive: 3165b9e5c34f
-  ev.thread.arrival.novogardia: 632024048edf
-  ev.thread.arrival.ormus: 7dfc99863e1a
-  ev.thread.arrival.paukin: 1b04e011c3f3
-  ev.thread.arrival.pein: 69600b111150
-  ev.thread.arrival.pentam: b2819ea0b1ac
-  ev.thread.arrival.petra: e320bec14aba
-  ev.thread.arrival.sachiu: 7807650e649b
-  ev.thread.arrival.saianfu: a95c2fbf5e8c
-  ev.thread.arrival.samara: 5ae406499909
-  ev.thread.arrival.samarcanda: a3ec5075d189
-  ev.thread.arrival.sapurgan: 6a06ee52842a
-  ev.thread.arrival.semenat: 5eadb8fcebc9
-  ev.thread.arrival.siju: fbfd76fbf79a
-  ev.thread.arrival.sindafu: d9562112b34e
-  ev.thread.arrival.sinju: d51a450d801d
-  ev.thread.arrival.sinjumatu: ed7c03f44054
-  ev.thread.arrival.smyrna: 30872eb5cf9b
-  ev.thread.arrival.suju: 5db61481b580
-  ev.thread.arrival.taican: fa815ad9beff
-  ev.thread.arrival.tana_azov: c622c7dd01e3
-  ev.thread.arrival.tana: 4a424b4b1dc6
-  ev.thread.arrival.tanpiju: c9450999f69b
-  ev.thread.arrival.tarsus: 6f2d152d6994
-  ev.thread.arrival.tauris: ed1836dac146
-  ev.thread.arrival.tenduc: df46a1ce037c
-  ev.thread.arrival.tiju: 241a908b8c44
-  ev.thread.arrival.trapezus: 1507269ddd38
-  ev.thread.arrival.tripolis: d594746ba05e
-  ev.thread.arrival.tyrus: 30234d97c739
-  ev.thread.arrival.yarcan: 1cf13fb7010a
-  ev.thread.arrival.yasdi: 98bb74b9d04e
-  ev.thread.arrival.maldive: 455d1910552e
-  ev.thread.arrival.zayton: f7be4f18c1b1
+  ev.thread.arrival.accon: 9c8223a7fad5
+  ev.thread.arrival.aden: 89781b32b4f0
+  ev.thread.arrival.alexandria: 9b2f1f3882df
+  ev.thread.arrival.antiochia: bb438b887c21
+  ev.thread.arrival.axuma: de853fdd6759
+  ev.thread.arrival.babylonia_cairus: 49ed97129719
+  ev.thread.arrival.badashan: db4ae1247d1c
+  ev.thread.arrival.balc: 3a03c5aa0d19
+  ev.thread.arrival.baldacum: 474fd3288b5b
+  ev.thread.arrival.basora: 91b18ef4b574
+  ev.thread.arrival.berrhoea: b64fb07c27a8
+  ev.thread.arrival.bethleem: 87fc885495e0
+  ev.thread.arrival.bochara: 3082591250f7
+  ev.thread.arrival.cabul: e51a961ac15d
+  ev.thread.arrival.cacanfu: 4db9a8248a52
+  ev.thread.arrival.cachanfu: 63ca549a347f
+  ev.thread.arrival.caffa: df26a56dc395
+  ev.thread.arrival.caiju: 1b7849cf6ebe
+  ev.thread.arrival.cail: 9e0548db6220
+  ev.thread.arrival.calatu: b7c5725e9983
+  ev.thread.arrival.camadi: 3f29f5616860
+  ev.thread.arrival.cambaet: efb06d4b4b2d
+  ev.thread.arrival.cambaluc: 1e973f8888f4
+  ev.thread.arrival.campichu: 30ca9775f6e1
+  ev.thread.arrival.camul: 69f1c90e697a
+  ev.thread.arrival.caracoron: bf5506972461
+  ev.thread.arrival.cascar: 3993ec8b8150
+  ev.thread.arrival.chamba: fb87b64796aa
+  ev.thread.arrival.chandu: 3c5eadc32577
+  ev.thread.arrival.charchan: d18d442fe730
+  ev.thread.arrival.chinangli: db50f1d4876c
+  ev.thread.arrival.chinghianfu: 2915420abbb8
+  ev.thread.arrival.chinginju: 45ee4e8ee6d7
+  ev.thread.arrival.cobinan: ef690c1ceaec
+  ev.thread.arrival.coigangiu: 47eb154177a2
+  ev.thread.arrival.coiganju: 68d19144c6fd
+  ev.thread.arrival.coilum: 9ca1f207d89b
+  ev.thread.arrival.constantinopolis: 822cdc8cb8e5
+  ev.thread.arrival.cotan: 4a8296210eee
+  ev.thread.arrival.ctesiphon: 8dd431f8d1c8
+  ev.thread.arrival.damascus: 1d13d87720c7
+  ev.thread.arrival.delli: 1339900386a6
+  ev.thread.arrival.dongola: b77d809e79c7
+  ev.thread.arrival.dufar: 85a4e2a1dc25
+  ev.thread.arrival.edessa: 81df953a4286
+  ev.thread.arrival.egrigaia: 0089f015190d
+  ev.thread.arrival.ephesus: ed9c9f7e29b3
+  ev.thread.arrival.esher: 305a10c05ad1
+  ev.thread.arrival.etzina: e83d4fe3bc76
+  ev.thread.arrival.fuju: 011baa3ca1c7
+  ev.thread.arrival.hierusalem: 2709f4605896
+  ev.thread.arrival.ispahan: c31e158053dc
+  ev.thread.arrival.java_major: fd5a88e1540f
+  ev.thread.arrival.kenjanfu: c6f9d6c7f3b5
+  ev.thread.arrival.kerman: ef8ac48d42a1
+  ev.thread.arrival.keshimur: b2539e4a57ab
+  ev.thread.arrival.kinsay: a0d663f8a8a1
+  ev.thread.arrival.kiovia: c5e61737bc01
+  ev.thread.arrival.linju: 911804e5171c
+  ev.thread.arrival.lop: ccf03d825c68
+  ev.thread.arrival.maabar: e8381eff7899
+  ev.thread.arrival.mecha: 113a78cbe735
+  ev.thread.arrival.medina: 60a653734f07
+  ev.thread.arrival.melibar: b36bc2fd66e9
+  ev.thread.arrival.merva: beb20a19a9d0
+  ev.thread.arrival.mien: 99e6dee98b41
+  ev.thread.arrival.moscovia: b90ce439d588
+  ev.thread.arrival.nanghin: faeadb923789
+  ev.thread.arrival.nicaea: f18d38205c0b
+  ev.thread.arrival.ninive: cca787b7ba86
+  ev.thread.arrival.novogardia: c382465c4126
+  ev.thread.arrival.ormus: a5985d014343
+  ev.thread.arrival.paukin: f720a26c7f9a
+  ev.thread.arrival.pein: d9538e87e4c6
+  ev.thread.arrival.pentam: bc593d0f9dec
+  ev.thread.arrival.petra: 3cb77faff479
+  ev.thread.arrival.sachiu: ac2129841b58
+  ev.thread.arrival.saianfu: a78d8e5b0b50
+  ev.thread.arrival.samara: 58c3f5ec45f9
+  ev.thread.arrival.samarcanda: f36626079683
+  ev.thread.arrival.sapurgan: dfaf5b8396db
+  ev.thread.arrival.semenat: 86a9d9356f35
+  ev.thread.arrival.siju: af312be8fb20
+  ev.thread.arrival.sindafu: 41fe9fd7bf70
+  ev.thread.arrival.sinju: eaa256b7960d
+  ev.thread.arrival.sinjumatu: cfc9b5a4c5b4
+  ev.thread.arrival.smyrna: 600f1db88124
+  ev.thread.arrival.suju: ff60831c5635
+  ev.thread.arrival.taican: ecdfe6f9dbea
+  ev.thread.arrival.tana_azov: bafd1191e882
+  ev.thread.arrival.tana: cb8a301288f5
+  ev.thread.arrival.tanpiju: 17486fc13d9f
+  ev.thread.arrival.tarsus: bd719752cf3f
+  ev.thread.arrival.tauris: e57fba5f7f6e
+  ev.thread.arrival.tenduc: c7a1abc21ed6
+  ev.thread.arrival.tiju: b5e160e8ab9c
+  ev.thread.arrival.trapezus: 30f15d04ddd0
+  ev.thread.arrival.tripolis: 8770cce6e243
+  ev.thread.arrival.tyrus: bbed3ebb6a8f
+  ev.thread.arrival.yarcan: 73ef1838f297
+  ev.thread.arrival.yasdi: 1806592b12e8
+  ev.thread.arrival.maldive: 01d12901cb20
+  ev.thread.arrival.zayton: 871dcd1ab583
 ---
 
 ## ev.thread.cacanfu_return.title
@@ -11441,412 +11441,412 @@ stamps:
 
 ## ev.thread.arrival.accon
 
-去看看 · 无人收信
+替人往门房递封信
 
 ## ev.thread.arrival.aden
 
-去看看 · 萨利赫的水债
+替挑水人核一笔账
 
 ## ev.thread.arrival.alexandria
 
-去看看 · 请进，法官大人
+叫城门外的书生一起进城
 
 ## ev.thread.arrival.antiochia
 
-去看看 · 香气走陆路
+帮挑夫找两包失踪的香料
 
 ## ev.thread.arrival.axuma
 
-去看看 · 替国王远行
+把朝圣的行囊送进王宫
 
 ## ev.thread.arrival.babylonia_cairus
 
-去看看 · 古斯以南
+试试红海驼队的鞍子
 
 ## ev.thread.arrival.badashan
 
-去看看 · 米娜的红耳坠
+看米娜怎么配一对耳坠
 
 ## ev.thread.arrival.balc
 
-去看看 · 河东的回执
+去渡口查一查过河的回执
 
 ## ev.thread.arrival.baldacum
 
-去看看 · 芥子
+挤进鞋铺听移山的故事
 
 ## ev.thread.arrival.basora
 
-去看看 · 一路往东的零钱
+帮人分拣东去的船货
 
 ## ev.thread.arrival.berrhoea
 
-去看看 · 哈娜的肥皂模
+看看香皂上的猫爪印
 
 ## ev.thread.arrival.bethleem
 
-去看看 · 牧童伊利亚的笛子
+跟着笛声去找放羊人
 
 ## ev.thread.arrival.bochara
 
-去看看 · 第三年
+听听客舍里那两个威尼斯人怎么还价
 
 ## ev.thread.arrival.cabul
 
-去看看 · 贾马尔的矮凳
+扶老信使上马
 
 ## ev.thread.arrival.cacanfu
 
-去看看 · 铃从背后来
+循着铃声上桥问路
 
 ## ev.thread.arrival.cachanfu
 
-去看看 · 太原来的客人
+问太原客人为何要收起猎犬
 
 ## ev.thread.arrival.caffa
 
-去看看 · 回头路
+听说书人讲黑海那条商路
 
 ## ev.thread.arrival.caiju
 
-去看看 · 满仓的笛子
+上粮船找吹笛子的满仓
 
 ## ev.thread.arrival.cail
 
-去看看 · 烟柱那头
+到船头看看海上的烟柱
 
 ## ev.thread.arrival.calatu
 
-去看看 · 玛琳的嗓子
+帮岸上的姑娘招呼领港人
 
 ## ev.thread.arrival.camadi
 
-去看看 · 巴努的门环
+去废院看看树上的门环
 
 ## ev.thread.arrival.cambaet
 
-去看看 · 迪帕的珠盘
+蹲下来帮钻珠匠找红珠
 
 ## ev.thread.arrival.cambaluc
 
-去看看 · 使者的耳朵
+看看年轻的使者随身带了什么
 
 ## ev.thread.arrival.campichu
 
-去看看 · 安生的半截灯芯
+问安生为何把灯芯剪成两截
 
 ## ev.thread.arrival.camul
 
-去看看 · 阿依的瓜棚
+尝尝阿依家的瓜
 
 ## ev.thread.arrival.caracoron
 
-去看看 · 退回的婚事
+听牧人唱一场求亲
 
 ## ev.thread.arrival.cascar
 
-去看看 · 玉素甫的双铃
+陪果农的儿子数一遍牲口
 
 ## ev.thread.arrival.chamba
 
-去看看 · 身上的绣样
+问那位客人想画只什么鸟
 
 ## ev.thread.arrival.chandu
 
-去看看 · 头一回觐见
+看说书人用胡桃摆一场大宴
 
 ## ev.thread.arrival.charchan
 
-去看看 · 苏兰的门
+帮苏兰找被沙埋住的门
 
 ## ev.thread.arrival.chinangli
 
-去看看 · 小满的鼻子
+陪小满辨一辨香料
 
 ## ev.thread.arrival.chinghianfu
 
-去看看 · 阿缃的双面鱼
+看织娘替新娘挑的花样
 
 ## ev.thread.arrival.chinginju
 
-去看看 · 陶娘的冷灶
+去尝尝没生火的食摊卖什么
 
 ## ev.thread.arrival.cobinan
 
-去看看 · 炉匠拉希德的眼镜石
+借老匠人的透石看细纹
 
 ## ev.thread.arrival.coigangiu
 
-去看看 · 阿蒲的草鞋
+问掌船的为何要大伙脱鞋
 
 ## ev.thread.arrival.coiganju
 
-去看看 · 双喜的哑价
+听跑船的小伙讲头一单生意
 
 ## ev.thread.arrival.coilum
 
-去看看 · 王子的车
+陪船上的孩子演一回赶车人
 
 ## ev.thread.arrival.constantinopolis
 
-去看看 · 两个人的行李
+看珠宝商上船找谁
 
 ## ev.thread.arrival.cotan
 
-去看看 · 阿满的白石
+接过磨坊伙计递来的字条
 
 ## ev.thread.arrival.ctesiphon
 
-去看看 · 白得晃眼
+跟向导到河边看天色
 
 ## ev.thread.arrival.damascus
 
-去看看 · 铜盆作嫁
+去果园看点铜成金的戏
 
 ## ev.thread.arrival.delli
 
-去看看 · 鼓声过去以后
+问路旁的人为何围着那位寡妇
 
 ## ev.thread.arrival.dongola
 
-去看看 · 拿墙付账
+看客人用盐块搭一座城
 
 ## ev.thread.arrival.dufar
 
-去看看 · 哈娜的香泪
+陪哈娜去看母亲留下的香树
 
 ## ev.thread.arrival.edessa
 
-去看看 · 菜贩莎拉的银环
+替莎拉找成亲时的银环
 
 ## ev.thread.arrival.egrigaia
 
-去看看 · 白婆婆的夏衣
+听白婆婆跟驼队抱怨那件衣裳
 
 ## ev.thread.arrival.ephesus
 
-去看看 · 狄奥的船桩
+凑近看地里挖出的铁环
 
 ## ev.thread.arrival.esher
 
-去看看 · 奥马尔的干鱼
+帮奥马尔看看牛槽
 
 ## ev.thread.arrival.etzina
 
-去看看 · 萨日的影子
+抬头找萨日的鹰
 
 ## ev.thread.arrival.fuju
 
-去看看 · 三叔的浮秤
+问秤匠为什么把秤砣扔进河里
 
 ## ev.thread.arrival.hierusalem
 
-去看看 · 灯匠玛丽安的空瓶
+去灯铺看看香客订的灯
 
 ## ev.thread.arrival.ispahan
 
-去看看 · 叔父的请帖
+掀帘看看首领们在等谁
 
 ## ev.thread.arrival.java_major
 
-去看看 · 苏里的一锅饭
+尝尝船厨上岸后的手艺
 
 ## ev.thread.arrival.kenjanfu
 
-去看看 · 春嫂的雪
+问春嫂为何关了蚕院
 
 ## ev.thread.arrival.kerman
 
-去看看 · 等不到的继承人
+去驿站问备好的马在等谁
 
 ## ev.thread.arrival.keshimur
 
-去看看 · 努尔的披肩
+替努尔找织物上漏掉的那一行
 
 ## ev.thread.arrival.kinsay
 
-去看看 · 百眼
+坐上船娘的船，猜她的谜
 
 ## ev.thread.arrival.kiovia
 
-去看看 · 两兄弟告状
+听两个年轻人替父亲申冤
 
 ## ev.thread.arrival.linju
 
-去看看 · 邱伯的长凳
+替老木匠试试那张响凳子
 
 ## ev.thread.arrival.lop
 
-去看看 · 沙里的阿山
+听驼夫讲昨夜沙里的声音
 
 ## ev.thread.arrival.maabar
 
-去看看 · 大珠
+听珠商悄悄交代一桩差事
 
 ## ev.thread.arrival.mecha
 
-去看看 · 石上的脚步
+陪眼神不好的朝客走一段
 
 ## ev.thread.arrival.medina
 
-去看看 · 午夜起身
+去看半夜整装的驼队
 
 ## ev.thread.arrival.melibar
 
-去看看 · 十三条大船
+到港口找装着使团礼物的船
 
 ## ev.thread.arrival.merva
 
-去看看 · 雪里丢的脚
+试试向导那盘面粉出的难题
 
 ## ev.thread.arrival.mien
 
-去看看 · 象夫要走
+去给今夜出门的象夫送行
 
 ## ev.thread.arrival.moscovia
 
-去看看 · 山里的手
+到台前看雪山木偶戏
 
 ## ev.thread.arrival.nanghin
 
-去看看 · 柳婆婆的两锅饭
+听卖米的婆婆讲从前掌勺的事
 
 ## ev.thread.arrival.nicaea
 
-去看看 · 安娜的豆架
+陪安娜查一查空了的豆架
 
 ## ev.thread.arrival.ninive
 
-去看看 · 哈米德的染缸
+顺着蓝水找到染坊
 
 ## ev.thread.arrival.novogardia
 
-去看看 · 红天里的骑手
+看孩子指给你看的晚霞
 
 ## ev.thread.arrival.ormus
 
-去看看 · 迟到的婚船
+上岸替送亲船打听消息
 
 ## ev.thread.arrival.paukin
 
-去看看 · 桂生的倒车钱
+问车夫为什么不肯倒车
 
 ## ev.thread.arrival.pein
 
-去看看 · 莎娜的茧
+看看莎娜娘家送来的蚕茧
 
 ## ev.thread.arrival.pentam
 
-去看看 · 女王的笔
+在船客的戏里扮一回远客
 
 ## ev.thread.arrival.petra
 
-去看看 · 哈拉的羊铃
+陪老哈拉听铃声数羊
 
 ## ev.thread.arrival.sachiu
 
-去看看 · 石郎的靴子
+看画师徒弟给壁画调色
 
 ## ev.thread.arrival.saianfu
 
-去看看 · 石嫂的旧灶
+听石嫂讲围城时借来的锅
 
 ## ev.thread.arrival.samara
 
-去看看 · 困风五月
+弄清船上喝的酒是哪里来的
 
 ## ev.thread.arrival.samarcanda
 
-去看看 · 亲戚的地界
+去问驼队为何停在界外
 
 ## ev.thread.arrival.sapurgan
 
-去看看 · 比比的晾架
+帮比比数一串瓜干
 
 ## ev.thread.arrival.semenat
 
-去看看 · 德维的短花环
+帮德维量量花环要多长
 
 ## ev.thread.arrival.siju
 
-去看看 · 便宜的谷子
+问问谷贱时粮仓还收不收粮
 
 ## ev.thread.arrival.sindafu
 
-去看看 · 山里的红
+给往吐蕃去的客人开箱看货
 
 ## ev.thread.arrival.sinju
 
-去看看 · 岸脚的骆驼
+帮背夫认一认包袱
 
 ## ev.thread.arrival.sinjumatu
 
-去看看 · 闸下的哑嗓子
+替老韩领一段号子
 
 ## ev.thread.arrival.smyrna
 
-去看看 · 莱翁的果席
+听厨子讲他对船员许的诺
 
 ## ev.thread.arrival.suju
 
-去看看 · 锦娘的反花
+凑近看绣样上的飞鸟
 
 ## ev.thread.arrival.taican
 
-去看看 · 库尔班的肩印
+帮老脚夫试试担子的分量
 
 ## ev.thread.arrival.tana_azov
 
-去看看 · 三日之约
+听别儿哥为何要众人等三天
 
 ## ev.thread.arrival.tana
 
-去看看 · 维贾的喷嚏
+陪守仓人试唱女儿的婚歌
 
 ## ev.thread.arrival.tanpiju
 
-去看看 · 阿笋的独脚鞋摊
+去滩头挑一只左脚鞋
 
 ## ev.thread.arrival.tarsus
 
-去看看 · 达乌德的空车
+帮达乌德找车上哪儿在响
 
 ## ev.thread.arrival.tauris
 
-去看看 · 园外人
+在茶桌旁听山中花园的传说
 
 ## ev.thread.arrival.tenduc
 
-去看看 · 两根草茎
+看歌者用两根草茎占胜负
 
 ## ev.thread.arrival.tiju
 
-去看看 · 周姑的冷灶
+悄声给盐灶送个火种
 
 ## ev.thread.arrival.trapezus
 
-去看看 · 科斯马的海螺
+问头一回下海的领队带了什么
 
 ## ev.thread.arrival.tripolis
 
-去看看 · 纳迪姆的糖塔
+尝尝搬糖人给喜宴备的甜食
 
 ## ev.thread.arrival.tyrus
 
-去看看 · 萨利姆的玻璃鱼
+替玻璃匠看看那条鱼歪不歪
 
 ## ev.thread.arrival.yarcan
 
-去看看 · 古丽的藤
+看看跨过院墙的葡萄藤
 
 ## ev.thread.arrival.yasdi
 
-去看看 · 投进井里的礼物
+听香客讲三个国王带回的盒子
 
 ## ev.thread.arrival.maldive
 
-去看看 · 一年三个月
+看船客画的两座岛
 
 ## ev.thread.arrival.zayton
 
-去看看 · 回家的差事
+打听送亲船还缺什么人

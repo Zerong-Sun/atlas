@@ -161,15 +161,15 @@ func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null
 	call_deferred("_fit_scroll")
 
 
-func show_result(result_key: String, ev: Dictionary = {}, index: int = -1) -> void:
+func show_result(result_key: String, ev: Dictionary = {}, index: int = -1, portrait: Texture2D = null) -> void:
 	_chosen = index
 	_submitted = false
 	_result_key = result_key
 	_event = ev
 	_states = []
 	_chain_context = ""
-	_portrait.texture = null
-	_portrait.visible = false
+	_portrait.texture = portrait
+	_portrait.visible = portrait != null
 	restyle()
 	_scroll.scroll_vertical = 0
 	_choice_scroll.scroll_vertical = 0
@@ -419,6 +419,8 @@ func _origin_note(ev: Dictionary) -> String:
 ## has no blank-line breaks and runs long, split it at sentence ends so each
 ## paragraph stays within a comfortable reading length.
 static func _auto_paragraphs(text: String, max_chars: int = 120) -> String:
+	if not text.contains("\n") and text.length() > 46 and text.contains("。“"):
+		text = text.replace("。“", "。\n\n“")
 	if text.is_empty() or text.contains("\n\n") or text.length() <= max_chars:
 		return text
 	var out := ""

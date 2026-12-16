@@ -6,7 +6,7 @@ notes: Game-authored openings for alternate journeys, not quotations or historic
 
 ## arch.polo.name
 
-A Venetian Merchant
+Eastbound Merchant
 
 ## arch.polo.description
 
@@ -14,4 +14,4 @@ Your letter names a caravan leader. At the Tabriz gate three drivers know him. E
 
 ## arch.battuta.description
 
-In Alexandria pilgrims are filling their skins. You unfold your letter. “Which line for Mecca?”
+Pilgrims crowd around a well in Alexandria. A young traveller holds up a letter. “Which line for Mecca?”

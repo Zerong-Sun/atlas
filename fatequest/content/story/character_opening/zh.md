@@ -3,14 +3,14 @@ status: draft
 voice: authored
 
 stamps:
-  arch.polo.name: ddcaa31cb905
+  arch.polo.name: 87431c7263c2
   arch.polo.description: 69f1dc95ef07
-  arch.battuta.description: 99b65eeefde9
+  arch.battuta.description: 664df7a5cc6f
 ---
 
 ## arch.polo.name
 
-威尼斯商旅
+东行商旅
 
 ## arch.polo.description
 
@@ -18,4 +18,4 @@ stamps:
 
 ## arch.battuta.description
 
-亚历山大港，朝觐的人都在灌水。你掏出介绍信，问旁边的人：“往麦加去的，排哪一队？”
+亚历山大港，朝觐的人围着井台灌水。一个手拿介绍信的年轻人挤到跟前。“往麦加去的，排哪一队？”

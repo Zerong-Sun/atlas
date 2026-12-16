@@ -80,3 +80,27 @@ Yelü Chucai · Record of a Journey West
 Yelü Chucai followed the Khan into the lands beyond the Altai and wrote a short
 geography of cities and products, fearing later ages would forget what the
 campaign had seen. His prose is spare; it pairs with Changchun's longer road.
+
+## ev.codex_legend_seed.title
+
+Leaves of Wonder and Chronicle
+
+## ev.codex_legend_seed.body
+
+The scholar unfolds two sheets. A gate to paradise on one, a list of ports on the other. “One fellow claims he got into heaven. The other even tells you where to draw water. Which would you trust?”
+
+## ev.codex_legend_seed.choice_1
+
+Copy the legends and travel accounts
+
+## ev.codex_legend_seed.choice_1_result
+
+You want both. He clears half the table and adds a handful of accounts of journeys west. While the ink dries you write by the gate of paradise, “Is there a well here?”
+
+## ev.codex_legend_seed.choice_2
+
+Leave the papers
+
+## ev.codex_legend_seed.choice_2_result
+
+You slide the papers back. “I trust the water seller.” The scholar closes his case and tops up your tea.

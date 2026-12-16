@@ -30,7 +30,7 @@ for (const unit of readdirSync(story)) {
     units.add(unit);
   }
 }
-for (const unit of ["return_visits", "t2-div-wire", "alexandria_welcome", "alexandria_market", "zayton-bowl", "endings", "character_opening", "threads", "voyages", "supplement"]) {
+for (const unit of ["return_visits", "t2-div-wire", "alexandria_welcome", "alexandria_market", "zayton-bowl", "endings", "character_opening", "threads", "voyages", "supplement", "codex_legends"]) {
   units.add(unit);
 }
 

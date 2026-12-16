@@ -56,7 +56,7 @@ stamps:
   ui.cargo.empty_hands: 6ac42f479dad
   ui.cargo.purse_line: 630f570ee35d
   ui.cargo.sell_here: 8d920075794c
-  ui.chain.paused: c72600fe6e90
+  ui.chain.paused: 83f9f8e1040b
   ui.choice.rejected: 3c2117c32912
   ui.choice.stale: b6ab017446e6
   ui.city.intel: 49824fc59a1c
@@ -182,7 +182,6 @@ stamps:
   ui.party.wage_line: 67457723f97e
   ui.route.cannot: 1eb3329351f0
   ui.route.departed: bd8a235de209
-  ui.route.tooltip: 968713093ef5
   ui.route.unknown: 33b2eac5c87f
   ui.save.load_failed: a59431df6e19
   ui.save.read_failed: 379f3c9df5e5
@@ -192,7 +191,6 @@ stamps:
   ui.save.save_failed: 9bbaf8aa56a1
   ui.source_record: 50c351bfb390
   ui.travel.confirm: 9f819dbd6e55
-  ui.travel.facts: 4b7e0da19fe2
   ui.travel.intro_unknown: 6b472425874e
   ui.travel.title: 26377611f2ad
   ui.reading.complete: 0513f4e733f3
@@ -271,6 +269,8 @@ stamps:
   ui.stay.one_year: 91647badc37b
   ui.route.need_fare: 5a8387955b2b
   ui.route_button_fmt: e68ff017028e
+  ui.route.tooltip: 968713093ef5
+  ui.travel.facts: 4b7e0da19fe2
   ui.guide.goal_reach: 2f8cb6769f72
   ui.guide.goal_network: 77bc8362e10c
   ui.guide.goal_arrived: 05a4fa21c43c
@@ -282,7 +282,7 @@ stamps:
   ui.guide.next_only: f0e70d206279
   ui.choice.cost_coins: f4f5ef934dee
   ui.choice.cost_days: 3e2e10815b59
-  ui.choice.cost_hint: cf68a3a95331
+  ui.choice.cost_hint: 0e347e5903e0
   ui.market.margin: b6beee92b173
   ui.market.short: ebfdf86f3b7d
   ui.market.left: 2377b750fdfb
@@ -481,7 +481,7 @@ The Book of Far Roads
 
 ## ui.chain.paused
 
-连续事件已暂停，避免长链阻断自由操作。继续后将处理下一项。
+故事停在这里。准备好了就接着读。
 
 ## ui.choice.rejected
 
@@ -983,10 +983,6 @@ The Book of Far Roads
 
 启程 → %s（%d 日，%d 银）
 
-## ui.route.tooltip
-
-%s：%d 日 · 船脚 %d 银
-
 ## ui.route.unknown
 
 那里的消息还没打听到。
@@ -1022,10 +1018,6 @@ The Book of Far Roads
 ## ui.travel.confirm
 
 启程 · %s →
-
-## ui.travel.facts
-
-%s · %d 日 · %d 银 · 凶险 %d/5
 
 ## ui.travel.intro_unknown
 
@@ -1393,7 +1385,7 @@ The Book of Far Roads
 
 ## ui.choice.cost_hint
 
-代价：%s
+花费 %s
 
 ## ui.market.margin
 

@@ -62,7 +62,7 @@ func _init() -> void:
     await process_frame
     var paused_ok: bool = (not main._dialog_layer.visible
         and main.state.active_event == "ev-road-fadlan-25-followup"
-        and _has_button(main._panel, "继续处理", "Continue"))
+        and _has_button(main._panel, I18n.t("ui.continue_pending"), "Continue"))
 
     # Reload the exact checkpoint and verify the active follow-up is restored.
     var load_ok: bool = main._load("auto")
