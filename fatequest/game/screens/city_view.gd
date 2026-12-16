@@ -1,5 +1,7 @@
 extends Control
 
+const Trades = preload("res://core/character/trade_stories.gd")
+
 ## Spatial city exploration: isolated landmarks occupy the left side of the city.
 ## Only the scene scrolls on short windows; navigation remains reachable.
 signal visit_requested(place: String)
@@ -168,11 +170,14 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 			ids.append(site_id)
 	if city.has("mentorEvent") and city["mentorEvent"] not in ids:
 		ids.append(city["mentorEvent"])
+	var trade := Trades.offer(state)
+	if not trade.is_empty():
+		ids.push_front(trade.id)
 	_scene_slots = ids.size()
 	var offered := 0
 	for slot in ids.size():
 		var sid = ids[slot]
-		var ev := db.get_record(String(sid))
+		var ev := trade if sid == trade.get("id", "") else db.get_record(String(sid))
 		if ev.is_empty():
 			continue
 		var done: bool = ev.get("once", false) and state.once_fired.get(ev["id"], false)
@@ -347,6 +352,8 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	labels.add_child(title)
 	var status_key := "ui.city.card_done" if done else ("ui.city.card_repeat" if not bool(ev.get("once", false)) else "ui.city.card_ready")
+	if ev.has("trade_role"):
+		status_key = String(db.get_record(ev.trade_role).get("name", status_key))
 	var status := Panels.label(I18n.t(status_key), maxi(UiScale.ui() - 2, 12), Palette.ink_soft())
 	status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	status.mouse_filter = Control.MOUSE_FILTER_IGNORE

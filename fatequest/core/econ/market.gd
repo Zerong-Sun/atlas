@@ -247,6 +247,8 @@ func travel_losses(state: WorldState, route: Dictionary, days: int, rng: Rng) ->
 			continue
 		var r: Dictionary = g.get("risk", {})
 		var spoil := float(r.get("spoil", 0.0)) * (float(days) / 30.0)
+		if state.flags.has("trade.skill.merchant"):
+			spoil *= 0.5
 		var theft := float(r.get("theft", 0.0)) * (1.0 + 0.25 * float(risk))
 		var lot := int(state.goods[gid])
 		for i in lot:

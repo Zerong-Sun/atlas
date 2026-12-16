@@ -55,6 +55,8 @@ static func shot_path(id: String) -> String:
 static func site(ev: Dictionary, done: bool, callback: Callable) -> Button:
 	var id := String(ev.id)
 	var place: Array = PLACES.get(id.trim_prefix("ev-zayton-"), ["港口", "Port", .5, .5])
+	if id.begins_with("ev-trade:"):
+		place = ["同行", "Trade", .74, .33]
 	if id.begins_with("ev-voyage-"):
 		place = ["行旅客栈", "Travellers’ inn", .20, .23]
 	var title := I18n.t(ev.title)

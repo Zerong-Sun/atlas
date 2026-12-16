@@ -109,7 +109,8 @@ func _fit_description() -> void:
 		return
 	# A long cultural introduction must remain readable without consuming all
 	# of the shopping area on a short window or at the largest text size.
-	var limit := clampf(get_viewport_rect().size.y * 0.12, 48, 100)
+	var height := get_viewport_rect().size.y
+	var limit := 48.0 if height <= 500 else clampf(height * 0.12, 48, 100)
 	_description_scroll.custom_minimum_size.y = minf(_description.get_minimum_size().y, limit)
 
 

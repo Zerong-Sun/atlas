@@ -44,7 +44,7 @@ func _init() -> void:
         # The caption is intentionally a passive child inside the Button.
         # This proves the visible label cannot intercept the click or become a
         # dead-looking button of its own.
-        var event: Dictionary = main.db.get_record(String(figure.get_meta("event_id", "")))
+        var event: Dictionary = main.events.site(String(figure.get_meta("event_id", "")), main.state)
         var caption := _find_caption(figure, I18n.t(String(event.get("title", ""))))
         caption_ok = caption != null and figure.mouse_filter != Control.MOUSE_FILTER_IGNORE
         var ancestor: Node = caption

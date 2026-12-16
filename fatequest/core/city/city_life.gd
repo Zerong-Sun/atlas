@@ -34,7 +34,13 @@ static func jobs(state: WorldState) -> Array:
 	var background := String(state.character.get("archetype_id", ""))
 	for job in JOBS:
 		if job.backgrounds.is_empty() or background in job.backgrounds:
-			out.append(job.duplicate(true))
+			var offer: Dictionary = job.duplicate(true)
+			if (background == "battuta" and job.id == "inn") \
+					or (background == "pilgrim-scholar" and job.id == "teaching") \
+					or (background == "scribe" and job.id == "copying"):
+				if state.flags.has("trade.skill." + background):
+					offer.pay += 2000 if job.id == "inn" else 600
+			out.append(offer)
 	# Put the familiar trade first without hiding ordinary local work.
 	out.sort_custom(func(a: Dictionary, b: Dictionary): return a.pay > b.pay)
 	return out

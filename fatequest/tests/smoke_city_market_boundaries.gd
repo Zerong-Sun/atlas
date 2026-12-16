@@ -164,7 +164,9 @@ func _init() -> void:
 	no_sites.sites = []
 	no_sites.erase("mentorEvent")
 	no_sites.erase("market")
-	city.show_city(no_sites, main.state, main.conditions, main._ctx())
+	var no_trade: WorldState = main.state.duplicate_state()
+	no_trade.character = {}
+	city.show_city(no_sites, no_trade, main.conditions, main._ctx())
 	await frames()
 	check(city._figures.get_child_count() == 0 and not city._market_btn.visible, "empty city hides unavailable exploration and market")
 	check(city._settings_btn.is_visible_in_tree() and city._foot.get_global_rect().end.y <= city.size.y + 1, "empty city retains reachable navigation")

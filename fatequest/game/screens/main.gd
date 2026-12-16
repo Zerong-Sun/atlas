@@ -1,5 +1,7 @@
 extends Control
 
+const Trades = preload("res://core/character/trade_stories.gd")
+
 const CityLifeCore = preload("res://core/city/city_life.gd")
 const CharacterGeneratorCore = preload("res://core/character/character_generator.gd")
 const MortalityCore = preload("res://core/life/mortality.gd")
@@ -556,6 +558,12 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 		UiScale.body(), Palette.ink())
 	role.name = "CharacterRole"
 	box.add_child(role)
+	var trade_role := String(candidate.get("id", ""))
+	if Trades.JOBS.has(trade_role):
+		var trade := Panels.label(I18n.t("trade." + trade_role + ".preview"), UiScale.ui(), Palette.ink())
+		trade.name = "TradePreview"
+		trade.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		box.add_child(trade)
 	var past: Dictionary = candidate.get("opening_past", {})
 	if not past.is_empty():
 		var advantage := absi(int(past.cargo)) if int(past.cargo) != 0 else int(past.travel)
@@ -2037,7 +2045,7 @@ func _reset_panel_scroll_after_layout() -> void:
 
 
 func _on_site_chosen(event_id: String) -> void:
-	var ev := db.get_record(event_id)
+	var ev := events.site(event_id, state)
 	if not ev.is_empty():
 		_show_event(ev)
 
@@ -3057,7 +3065,8 @@ func _resume_reading(page: Variant) -> bool:
 		_reading_checkpoint = page
 		_show_event(entry)
 		return true
-	var ev := db.get_record(String(page.get("event", "")))
+	var event_id := String(page.get("event", ""))
+	var ev := Trades.page(event_id, state) if event_id.begins_with(Trades.PREFIX) else db.get_record(event_id)
 	var index := int(page.get("choice", -1))
 	var choices: Array = ev.get("choices", [])
 	if index < 0 or index >= choices.size():
@@ -3665,13 +3674,16 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			_prepare_legacy))
 
 	var here_sites: Array = []
+	var commission := Trades.offer(state)
+	if not commission.is_empty():
+		here_sites.append(commission.id)
 	for site_id in here.get("sites", []):
 		if site_id not in here_sites:
 			here_sites.append(site_id)
 	if here.has("mentorEvent") and here["mentorEvent"] not in here_sites:
 		here_sites.append(here["mentorEvent"])
 	for sid in here_sites:
-		var sev := db.get_record(String(sid))
+		var sev := commission if sid == commission.get("id", "") else db.get_record(String(sid))
 		if sev.is_empty() or (sev.get("once", false) and state.once_fired.get(sev["id"], false)):
 			continue
 		if not conditions.evaluate(sev.get("when", {}), state, _ctx()):

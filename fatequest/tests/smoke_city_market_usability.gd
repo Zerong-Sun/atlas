@@ -58,7 +58,7 @@ func _init() -> void:
 			var event_id := String(card.get_meta("event_id", ""))
 			_check(not event_id.is_empty() and not card.text.is_empty(), "port stop has a name and destination")
 			if event_id.begins_with("ev-"):
-				var ev: Dictionary = n.db.get_record(event_id)
+				var ev: Dictionary = n.events.site(event_id, n.state)
 				_check(card.text.contains(I18n.t(ev.title)), "port event shows the current title")
 				var status := "ui.city.card_done" if card.disabled else ("ui.city.card_ready" if ev.get("once", false) else "ui.city.card_repeat")
 				_check(card.tooltip_text == I18n.t(status), "port event shows availability")

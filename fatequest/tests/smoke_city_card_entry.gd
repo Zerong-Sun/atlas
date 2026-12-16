@@ -116,9 +116,15 @@ func _init() -> void:
 	# Keep this a market-only layout fixture even as authored city sites expand.
 	var market_only := cairo.duplicate(true)
 	market_only["sites"] = []
-	main._city_view.show_city(market_only, main.state, main.conditions, main._ctx())
+	var no_trade: WorldState = main.state.duplicate_state()
+	no_trade.character = {}
+	main._city_view.show_city(market_only, no_trade, main.conditions, main._ctx())
 	check(main._city_view._market_btn.visible and main._city_view._figures.get_child_count() == 0,
 		"market remains available without exploration sites")
+	main._city_view.show_city(market_only, main.state, main.conditions, main._ctx())
+	check(main._city_view._market_btn.visible and main._city_view._figures.get_child_count() == 1
+		and String(main._city_view._figures.get_child(0).get_meta("event_id")).begins_with("ev-trade:"),
+		"commission and market coexist without local sites")
 	await press(main._city_view, "ui.market")
 	check(main._market_layer.visible, "Cairo market opens")
 	await press(main._market_view, "ui.leave_market")

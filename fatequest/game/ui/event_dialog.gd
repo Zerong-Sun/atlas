@@ -195,6 +195,12 @@ func _render_page() -> void:
 	_context.visible = not _chain_context.is_empty() and not is_result
 	var body_key := _result_key if is_result else String(_event.get("body", ""))
 	var text := I18n.t(body_key)
+	if is_result and _chosen >= 0 and _chosen < _event.get("choices", []).size():
+		var next_key := String(_event.choices[_chosen].get("next", ""))
+		if not next_key.is_empty():
+			text += "\n\n" + I18n.t(next_key)
+	elif not is_result and _event.has("trade_role") and body_key.ends_with(".work.body"):
+		text += "\n\n" + I18n.t("trade." + String(_event.trade_role) + ".preview")
 	_body.text = _auto_paragraphs(text if text != body_key else "")
 	_footer.visible = not is_result
 	if is_result:
@@ -298,6 +304,13 @@ func _disable_actions() -> void:
 
 func _make_choice(s: Dictionary, index: int) -> Button:
 	var btn := Panels.styled_button(I18n.t(s["choice"].get("label", "")), Callable())
+	if s.choice.has("fee"):
+		if s.choice.has("benefit"):
+			btn.text += "  ·  " + I18n.t(s.choice.benefit)
+		if s.choice.fee > 0:
+			btn.text += I18n.t("trade.fee") % Panels.money(s.choice.fee)
+		if s.choice.standing > 0:
+			btn.text += I18n.t("trade.rep") % s.choice.standing
 	btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 	btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
