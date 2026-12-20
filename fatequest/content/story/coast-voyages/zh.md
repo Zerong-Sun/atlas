@@ -2,7 +2,7 @@
 unit: coast-voyages
 lang: zh
 source: en
-source_rev: 143b4c7d89cd
+source_rev: 776185ee23fc
 status: translated
 stamps:
   port.coast1.1.0: 40abbbbafe9c
@@ -505,9 +505,9 @@ stamps:
   port.coast7.5bb.close: 9034a5f48635
   port.coast7.5bb.close.result: 7832fe0a10fd
   port.coast7.5bb.title: dd3149fb6776
-  port.coast8.1.0: c39e553342da
+  port.coast8.1.0: 34316e85b145
   port.coast8.1.0.result: 7c67f9535e7b
-  port.coast8.1.1: a5a82ffd07f9
+  port.coast8.1.1: 491a3af212a1
   port.coast8.1.1.result: f7e56ed79447
   port.coast8.1.body: a288f2197f6b
   port.coast8.1.title: 7ca18370a4f6

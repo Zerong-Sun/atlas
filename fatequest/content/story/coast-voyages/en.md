@@ -2207,7 +2207,7 @@ The captain adds a stitch for every sailor who pays. When the seam comes full ci
 
 ## port.coast8.1.0
 
-Sit forward with Musa and listen for water colours
+Hear Musa call out the colours
 
 ## port.coast8.1.0.result
 
@@ -2217,7 +2217,7 @@ Next stop · Mombasa. Look for “Footprints in the tide” in town.  →  2/5 �
 
 ## port.coast8.1.1
 
-Stay aft with Asha and log each change of course
+Log each turn with Asha
 
 ## port.coast8.1.1.result
 
