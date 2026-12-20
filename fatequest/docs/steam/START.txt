@@ -1,0 +1,10 @@
+远行之书  |  Playtest 01
+在本地单人游玩。试玩存档与正式版分开。完整退出再开始第二次体验。
+首轮请从杭州出发。找一则「远行」，想办法抵达下一城。
+第二次继续这份存档。记录你什么时候因路费、等船或忘记线索而停下。
+想回看线索时可翻行囊。过不去也请告诉我们卡在哪里。
+结束后用浏览器打开 feedback.html，保存反馈。无需上传存档，无需提供联系方式。
+有剧透请标记。反馈只在你自行分享时提交。任何时候都可以停止。
+Windows 存档位置  %APPDATA%\Godot\app_userdata\FateQuest Playtest\saves
+macOS 存档位置  ~/Library/Application Support/Godot/app_userdata/FateQuest Playtest/saves
+本次测试不保证进度会继承至正式版。感谢你的时间！

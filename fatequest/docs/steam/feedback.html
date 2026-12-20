@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<title>远行之书 · 归来手记</title>
+<style>
+body{background:#f7f0df;color:#332f27;max-width:680px;margin:4vh auto;padding:1em;font:17px/1.6 system-ui}h1,h2{color:#82432b;font-family:serif}h1{border-bottom:2px solid}small,p{color:#665b48}fieldset{border:1px solid #beb094;margin:1em 0;padding:1.2em}label{display:block;margin:.65em 0}select,input,textarea,button{box-sizing:border-box;width:100%;padding:.6em;font:inherit;color:inherit;background:#fffcf4;border:1px solid #aa9d85;border-radius:5px}button{cursor:pointer;background:#32554e;color:white}button+button{margin-top:.5em}textarea{min-height:5em}#result{min-height:16em}
+</style>
+<small>FATEQUEST　/　STEAM PLAYTEST　01</small><h1>归来手记</h1>
+<p>走不下去、没玩完也欢迎填写。请勿写入真名、联系方式或账号。本页只在本机运行，不会自动上传。关闭页面前请保存结果。</p>
+<form id="report">
+<fieldset><legend>一　路上花了多久</legend>
+<label>试玩代号（自选 4 至 12 位字母或数字，第二次沿用）<input name="code" pattern="[a-zA-Z0-9]{4,12}" required></label>
+<label>这是第几次坐下来玩<select name="session"><option>第一次</option><option>第二次</option><option>第三次或更多</option></select></label>
+<label>这次实际游玩分钟数（扣掉离开电脑的时间）<input required name="minutes" type="number" min="0" max="1440"></label>
+<label>第一次接下的远行故事或城市<input name="story" maxlength="80" required></label>
+<label>能自己找到故事第二城吗<select name="second" required><option value="">请选择</option><option>独立到达</option><option>需要提示</option><option>没找到</option><option>没接下故事</option><option>时间不够</option></select></label>
+<label>读档后能想起下一步吗<select name="resume"><option>没读档</option><option>能</option><option>翻行囊后能</option><option>仍然不清楚</option><option>读档出错</option></select></label></fieldset>
+<fieldset><legend>二　哪一段最想停下来</legend>
+<label>路费与生计<select name="cost" required><option value="">请选择</option><option>钱太多了</option><option>正合适</option><option>需要绕路赚钱</option><option>缺钱无法继续</option><option>没体验到</option></select></label>
+<label>在哪一城、哪个选择之后？你当时想做什么？<textarea name="block" maxlength="650"></textarea></label>
+<label>你记得谁？做过的哪件事后来有了回音？没有也请直说。<textarea name="memory" maxlength="650"></textarea></label>
+<label>最像套话、最不自然的一句，或最该删的一段<textarea name="voice" maxlength="650"></textarea></label>
+<label>若有完整版，你愿意为它付多少？请注明币种，也可写不购买。<input name="price" maxlength="50"></label></fieldset>
+<fieldset><legend>三　选填的进度摘要</legend>
+<p>可选取试玩版的 .fqsave 存档，只提取当前游戏天数、余额、行程段数和远行结局数。存档本身不会附带。无需提交完整存档。</p>
+<input id="save" type="file" accept=".fqsave"><p id="summary">未附进度</p>
+<button type="button" id="clear">移除进度</button></fieldset>
+<button>生成可检查的反馈文本</button></form>
+<section hidden id="preview"><h2>核对后再分享</h2><p>复制下方内容回复试玩讨论帖。剧透请标记，发帖会显示你的社区昵称。也可以仅下载到本机。</p>
+<textarea id="result" readonly></textarea><button id="download">下载反馈文件</button></section>
+<script>
+const el=id=>document.getElementById(id);let progress=null,revision=0;
+function reset(){revision++;progress=null;el('summary').textContent='未附进度';el('preview').hidden=true}
+el('report').oninput=()=>el('preview').hidden=true;
+el('clear').onclick=()=>{reset();el('save').value=''};
+el('save').onchange=async e=>{
+ reset();let id=revision,f=e.target.files[0];if(!f)return;
+ try{if(f.size>12000000)throw Error();const s=JSON.parse(await f.text()).state;
+ if(id!==revision)return;
+ if(!Number.isFinite(s.days_elapsed)||!Number.isFinite(s.coins)||!Array.isArray(s.journey_legs))throw Error();
+ progress={days:s.days_elapsed,silver:s.coins/100,legs:s.journey_legs.length,endings:Object.keys(s.once_fired).filter(k=>/^ev-voyage-\w+-5[ab][cd]$/.test(k)&&s.once_fired[k]).length};
+ el('summary').textContent=progress.days+' 天 · '+progress.silver+' 银 · '+progress.legs+' 段路 · '+progress.endings+' 个远行结局';
+ }catch{if(id===revision)el('summary').textContent='无法读取，请检查存档。可直接继续填写。'}
+};
+el('report').onsubmit=e=>{e.preventDefault();let data={build:'PT1',...Object.fromEntries(new FormData(e.target)),progress};el('result').value=JSON.stringify(data,null,2);el('preview').hidden=false;el('result').focus()};
+el('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([el('result').value],{type:'application/json'}));a.download='PT1-'+el('report').elements.code.value+'-'+el('report').elements.session.selectedIndex+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+</script></html>
