@@ -1129,3 +1129,11 @@ You would be short of fare to all available markets
 ## ui.market.buyer
 
 %s today · Net %s · Fare %s · One-way gain/loss %s
+
+## ui.guide.goal_connected
+
+A wish fulfilled. You made a friend in %s.
+
+## ui.boot.import_p1
+
+Copy my P1 autosave and continue

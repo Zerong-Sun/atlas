@@ -1,11 +1,15 @@
 extends SceneTree
 var main
+var failures := 0
+const OUTPUT := "res://build/p2-20261220/screens/"
 
 func frame(label: String) -> void:
 	await create_timer(1.6).timeout
-	await RenderingServer.frame_post_draw
+	RenderingServer.force_draw()
 	var img := root.get_texture().get_image()
-	var err := img.save_png("res://build/steam-test/screens/" + label + ".png")
+	var err := img.save_png(OUTPUT + label + ".png")
+	if err != OK or img.get_size() != Vector2i(1920, 1080):
+		failures += 1
 	print(label, " ", img.get_size(), " ", err)
 
 func _initialize() -> void:
@@ -13,7 +17,10 @@ func _initialize() -> void:
 		quit(2)
 		return
 	await process_frame
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(OUTPUT))
 	root.size = Vector2i(1920,1080)
+	root.content_scale_size = root.size
+	I18n.load_lang("zh")
 	main = load("res://game/screens/main.tscn").instantiate()
 	root.add_child(main)
 	await process_frame
@@ -50,4 +57,4 @@ func _initialize() -> void:
 	await frame("09-port")
 	main._city_view._chart_btn.pressed.emit()
 	await frame("10-docks")
-	quit()
+	quit(1 if failures else 0)

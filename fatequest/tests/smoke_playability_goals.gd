@@ -1,7 +1,7 @@
 extends SceneTree
 
 ## A reached destination can complete a reach goal. A network goal stays
-## visible until the game has an actual relationship completion condition.
+## visible until there is evidence of a meeting at the destination.
 var failures: Array[String] = []
 var elapsed := 0.0
 

@@ -350,8 +350,9 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 	st.etiquette = (src.get("etiquette", {}) as Dictionary).duplicate(true)
 	st.active_journey = (src.get("active_journey", {}) as Dictionary).duplicate(true)
 	st.recovery = (src.get("recovery", {}) as Dictionary).duplicate(true)
-	if src.get("city_life", {}) is Dictionary:
-		st.city_life = src.get("city_life", {}).duplicate(true)
+	# Pre-livelihood saves have no such dictionary. Keep defaults for absent keys.
+	if src.get("city_life") is Dictionary:
+		st.city_life.merge(src.city_life.duplicate(true), true)
 	st.life = (src.get("life", MortalityCore.default_life()) as Dictionary).duplicate(true)
 	st.legacy = (src.get("legacy", {
 		"generation": 1, "lineage_id": "", "volumes": [], "pending_heirloom": ""}) \
@@ -556,6 +557,19 @@ static func write(slot: String, state: WorldState, clock: WorldClock,
 	# menu fall back to a deep inspection on the next listing.
 	_write_header(slot, doc)
 	return true
+
+
+## Copy only a verified automatic save into a fresh profile. Leave the old
+## profile, any live slots and a recoverable backup untouched.
+static func import_previous_auto(path: String) -> bool:
+	if not list_slots().is_empty() or FileAccess.file_exists(backup_path("auto")):
+		return false
+	var doc := _read_path(path)
+	if int(doc.get("version", 0)) != VERSION or _document_status(doc).get("status") != "ok":
+		return false
+	var back := deserialize(doc)
+	return not back.is_empty() and write("auto", back.state, back.clock, back.extra,
+		String(doc.header.get("saved_at", "")))
 
 
 static func read(slot: String) -> Dictionary:

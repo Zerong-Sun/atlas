@@ -21,4 +21,4 @@
 
 ## 构建与后台
 
-在项目目录运行 `bash tools/steam/build_playtest.sh`。Windows 测试内容在 build/steam-test/windows，macOS 仅供内部核验。用分配给测试应用的两个实际编号运行 `python3 tools/steam/preview.py --playtest-app 应用编号 --windows-depot 仓库编号`。产物为 [SteamPipe 预览配置](https://partner.steamgames.com/doc/sdk/uploading)，Preview 固定为 1。只做预览，不会上传、切分支或发布。正式提交前在后台核对测试应用、仓库、启动文件与开发者权限。
+在项目目录运行 `FQ_EDITION=P2 bash tools/steam/build_playtest.sh`。Windows 测试内容在 build/steam-p2/windows，macOS 仅供内部核验。用分配给测试应用的两个实际编号运行 `python3 tools/steam/preview.py --playtest-app 应用编号 --windows-depot 仓库编号`。产物为 [SteamPipe 预览配置](https://partner.steamgames.com/doc/sdk/uploading)，Preview 固定为 1。只做预览，不会上传、切分支或发布。正式提交前在后台核对测试应用、仓库、启动文件与开发者权限。

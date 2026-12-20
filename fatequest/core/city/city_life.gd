@@ -76,3 +76,20 @@ static func debt_due(state: WorldState) -> int:
 
 static func work_history(state: WorldState) -> Array:
 	return state.city_life.get("work_history", [])
+
+
+## Casual work includes board. Use a fixed 30-day rate, round down once,
+## and reserve reputation gains for full employment contracts.
+static func day_quote(state: WorldState, days: int) -> Dictionary:
+	if days < 1 or days > 366 or not blocked_reason(state).is_empty():
+		return {}
+	var job: Dictionary = jobs(state)[0]
+	return {"city": state.city, "start_jdn": state.jdn, "job": job.id, "days": days,
+		"months": 0, "reputation": 0, "income": int(job.pay) * days / 30}
+
+
+static func days_to_earn(state: WorldState, amount: int) -> int:
+	if amount <= 0:
+		return 0
+	var pay := int(jobs(state)[0].pay)
+	return (amount * 30 + pay - 1) / pay

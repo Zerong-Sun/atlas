@@ -95,6 +95,7 @@ const required = [
   "content/tables/divination_lessons.json",
   "content/tables/cities/china.json",
   "content/tables/events/ports.json",
+  "assets/art/fatequest.png.import",
   "assets/art/voyage-plates.png.import",
   "assets/art/voyage-endings.png.import",
   "assets/art/trade-objects.png.import",
@@ -129,6 +130,10 @@ const excludePrefixes = [
   "content/story/", "docs/", "tests/", "tools/", "worldmap/",
   "assets/art/_archive/", "assets/art/_sheets/",
 ];
+if (process.argv.includes("--playtest")) {
+  excludePrefixes.push("assets/astrodice/", "assets/decks/lenormand/",
+    "assets/decks/tarot/_sources_rws/", "assets/decks/tarot/_legacy_cloud_ridge/");
+}
 const excludedLeak = names.filter((n) =>
   excludePrefixes.some((p) => n.startsWith(p)));
 const removed = files.filter((f) => (f.flags & 2) !== 0).length;

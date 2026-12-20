@@ -3,6 +3,32 @@ extends RefCounted
 
 const VoyageLog = preload("res://core/world/voyage_log.gd")
 
+## A meeting belongs to the city where it happened. Older saves already
+## identify local stories and the settlement where a favour was exchanged.
+static func goal_for(state: WorldState, db: ContentDb) -> Dictionary:
+	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
+	var goal: Variant = state.character.get("goal")
+	return goal if goal is Dictionary and not goal.is_empty() else archetype.get("goal", {})
+
+
+static func achieved(state: WorldState, goal: Dictionary) -> bool:
+	var target := String(goal.get("target", ""))
+	if target.is_empty():
+		return false
+	if goal.get("type") != "network":
+		return target in state.visited
+	var first := "ev-thread-" + target
+	if state.once_fired.get(first, false) or state.once_fired.get(first + "-return", false) \
+			or state.flags.get("fl-local-" + target, false) or state.flags.get("recruited." + target, false):
+		return true
+	if state.flags.get("trade.network", false):
+		var role := String(state.character.get("archetype_id", ""))
+		for stage in ["cash", "share"]:
+			if state.once_fired.get("ev-trade:%s:%s:%s" % [role, stage, target], false):
+				return true
+	return false
+
+
 ## A small, optional objective derived from the world the player has already
 ## changed. It needs no separate quest state, so loading a save cannot leave a
 ## stale instruction on screen.
@@ -13,6 +39,12 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 	for scene in active:
 		if conditions.evaluate(scene.when, state, ctx):
 			return {"kind": "explore", "site": scene.id}
+	# An unfinished meeting here should not be buried by a road recommendation.
+	var goal := goal_for(state, db)
+	if goal.get("type") == "network" and goal.get("target") == state.city and not achieved(state, goal):
+		var meeting := "ev-thread-" + state.city
+		if meeting in city.get("sites", []) and conditions.evaluate(db.get_record(meeting).get("when", {}), state, ctx):
+			return {"kind": "explore", "site": meeting}
 	if not active.is_empty():
 		var prepare := ""
 		for route in travel.routes_from(state.city):
@@ -85,11 +117,9 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 
 
 static func _goal_distances(db: ContentDb, state: WorldState) -> Dictionary:
-	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
-	var goal: Dictionary = state.character.get("goal", archetype.get("goal", {}))
+	var goal := goal_for(state, db)
 	var target := String(goal.get("target", ""))
-	if target.is_empty() or (String(goal.get("type", "")) == "reach"
-			and target in state.visited):
+	if target.is_empty() or achieved(state, goal):
 		return {}
 	var predecessors := {}
 	for route in db.get_table("routes"):

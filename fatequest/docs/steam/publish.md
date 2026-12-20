@@ -7,8 +7,8 @@
 建议由实际持有发行权的人或公司直接发行，第一轮用 Steam Playtest，首发先做 Windows 买断版。若个人持有发行权并符合平台要求，按 [Steamworks 入驻说明](https://partner.steamgames.com/doc/gettingstarted/onboarding?l=schinese) 填本人法定姓名和 Sole Proprietorship。若公司持有，则以公司作为签约及收款主体。商店展示名可以单独考虑，别把工作室昵称当法定姓名。请在官方站点亲自核实收款人、税务信息和协议。不要在聊天、版本库或脚本中保存密码、银行信息或密钥。
 
 1. 在 [Steam Direct](https://partner.steamgames.com/steamdirect) 开始入驻。每个产品的应用费为 100 美元或当地等值。按[费用说明](https://partner.steamgames.com/doc/gettingstarted/appfee)，费用不退款，达到 1,000 美元调整后总收入后随付款返还。首款正式发行要考虑缴费后 21 天等待期和至少两周公开即将推出页面，两项分别检查。另留出身份核验和审核周转时间。
-2. 建立基础游戏，准备中英文商店页与内容调查。候选截图取自 build/steam-test/screens 的 01、03、05、06、08、10，均为真实游戏画面。截图与更新过的文案在提交前复核。仍需完成独立标题美术和商店胶囊，参照[图像规格](https://partner.steamgames.com/doc/store/assets/standard)。建议先做 920×430、462×174、1232×706、748×896 像素四个版式，再按后台补齐库图与图标。
-3. 建立关联 [Steam Playtest](https://partner.steamgames.com/doc/features/playtest)。只把 PT1 上传到对应的测试应用。配置 Windows 64 位启动文件 FateQuest.exe，Mac 包仅供内部验证，未签名或公证。先由开发者用 Steam 客户端安装、检查中英文和读档，再启用有限报名。公开商店页与 Playtest 启用时间以审核和后台状态为准。没有现成社群时，放一条中文试玩公告，在公开开发日志附商店链接。Steam 自然流量不保证招满。
+2. 建立基础游戏，准备中英文商店页与内容调查。候选截图取自 build/p2-20261220/screens 的 01、02、03、05、06。[标题、胶囊和库图](art/README.md)已产出候选版。提交前复核当前文案、图片和审批状态。原计划参照[图像规格](https://partner.steamgames.com/doc/store/assets/standard)。建议先做 920×430、462×174、1232×706、748×896 像素四个版式，再按后台补齐库图与图标。
+3. 建立关联 [Steam Playtest](https://partner.steamgames.com/doc/features/playtest)。仅在批准后将选定试玩版本上传到对应的测试应用。配置 Windows 64 位启动文件 FateQuest.exe，Mac 包仅供内部验证，未签名或公证。先由开发者用 Steam 客户端安装、检查中英文和读档，再启用有限报名。公开商店页与 Playtest 启用时间以审核和后台状态为准。没有现成社群时，放一条中文试玩公告，在公开开发日志附商店链接。Steam 自然流量不保证招满。
 4. 单独建立正式版构建，重新核对评级、内容调查、商店图片、安装目录、授权、存档迁移和平台实测。测试构建不能直接当作正式版发行。
 
 ## 定价假设

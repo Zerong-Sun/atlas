@@ -13,6 +13,11 @@ stamps:
   ui.road_advice.fatal: 2b0dc33440de
   ui.road_advice.condition: 67c26c80152a
   ui.road_advice.passable: 361b7092ac11
+  ui.road_advice.days: 3e2e10815b59
+  ui.road_advice.work_fare: 28bc1a212a12
+  ui.road_advice.work_wait: bcfd25cdcb28
+  ui.road_advice.work_care: a7b85256dfce
+  ui.road_advice.earned: aa0d738c6378
 ---
 
 ## ui.road_advice.funds
@@ -58,3 +63,23 @@ stamps:
 ## ui.road_advice.passable
 
 当前可走 %d 条路
+
+## ui.road_advice.days
+
+%d 日
+
+## ui.road_advice.work_fare
+
+攒路费 · %s %d 日，得 %s 银
+
+## ui.road_advice.work_wait
+
+等开路 · %s %d 日，得 %s 银
+
+## ui.road_advice.work_care
+
+攒医费 · %s %d 日，得 %s 银
+
+## ui.road_advice.earned
+
+做了 %d 日短工，得 %s 银。

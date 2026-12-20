@@ -169,7 +169,7 @@ func _work_page() -> void:
 		for i in range(history.size() - 1, -1, -1):
 			var record: Dictionary = history[i]
 			if record.city != _state.city: continue
-			_content.add_child(_label("%s · %s · +%s" % [I18n.t("ui.stay.job." + record.job), duration(record.months), Panels.money(record.income)]))
+			_content.add_child(_label("%s · %s · +%s" % [I18n.t("ui.stay.job." + record.job), duration(record.months) if record.months else I18n.t("ui.road_advice.days") % record.days, Panels.money(record.income)]))
 			shown += 1
 			if shown >= 5: break
 

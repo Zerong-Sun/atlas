@@ -36,7 +36,7 @@ func run_scenarios(pasts: Array) -> void:
 		quit(1)
 		return
 	var roles := ["merchant", "scribe", "battuta"]
-	var policies := ["cash", "work", "trade", "care"]
+	var policies := ["cash", "work", "trade", "care", "passage"]
 	for arch in roles:
 		var a := db.get_record(arch)
 		var people := db.get_table("character_names").filter(func(p: Dictionary) -> bool:
@@ -116,7 +116,7 @@ func simulate(a: Dictionary, start: Dictionary) -> void:
 				break
 	if stats.status == "ok" and (stats.legs < 4 or stats.low < 0 or not s.active_journey.is_empty() or s.life.deceased):
 		fail("state invariant")
-	if policy == "care" and stats.status != "ok":
+	if policy in ["care", "passage"] and stats.status != "ok":
 		printerr("Recovery failed ", start.id, " ", a.id, " ", stats.status)
 		broken += 1
 	completed += 1
@@ -239,8 +239,8 @@ func leg(dest: String) -> void:
 		if s.life.deceased:
 			stats.status = "death"
 			return
-		if policy == "care" and s.life.stage != "stable" and s.coins < 1200:
-			if not work_month("medical"):
+		if policy in ["care", "passage"] and s.life.stage != "stable" and s.coins < 1200:
+			if not earn("medical", road):
 				return
 		if s.life.stage != "stable" and s.coins >= 1200:
 			var condition_id := "" if s.life.conditions.is_empty() else String(s.life.conditions[0].id)
@@ -265,7 +265,7 @@ func leg(dest: String) -> void:
 		if policy == "cash" or issue == "blocked" or attempt == 24:
 			stats.status = issue + " " + road.id
 			return
-		if not work_month(issue):
+		if not earn(issue, road):
 			return
 	if policy == "trade":
 		shop(road, mode, dest)
@@ -289,13 +289,23 @@ func leg(dest: String) -> void:
 		apply([{"op":"end_journey","value":true}])
 		arrival()
 
-func work_month(issue: String) -> bool:
+func earn(issue: String, road: Dictionary) -> bool:
 	var before := s.coins
-	apply([{"op":"city_work","value":{"city":s.city, "job":Life.jobs(s)[0].id, "months":1}}])
+	var start := s.jdn
+	if policy == "passage":
+		var days := Life.days_to_earn(s, 1200 - s.coins) if issue == "medical" else travel.preparation_days(road, s)
+		var offer := Life.day_quote(s, days)
+		apply([{"op": "day_work", "value": offer}])
+		if offer.is_empty() or s.jdn - start != days or s.coins - before != offer.income:
+			fail("incorrect shift " + road.id)
+			return false
+	else:
+		apply([{"op":"city_work","value":{"city":s.city, "job":Life.jobs(s)[0].id, "months":1}}])
+		stats.months += 1
 	if s.coins <= before:
 		fail("job unavailable")
 		return false
 	stats.wages += s.coins - before
-	stats.months += 1
+	stats.work_days = int(stats.get("work_days", 0)) + s.jdn - start
 	stats[issue] += 1
 	return true

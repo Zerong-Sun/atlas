@@ -289,6 +289,8 @@ stamps:
   ui.market.order: 642f7f00fedc
   ui.market.reserve: b6f3d864acc9
   ui.market.buyer: f442f6be316f
+  ui.guide.goal_connected: da95d3a0dcbb
+  ui.boot.import_p1: 2cd88b4f3542
 ---
 
 ## ui.astrodice.house.0
@@ -1410,3 +1412,11 @@ The Book of Far Roads
 ## ui.market.buyer
 
 %s 今日到手 %s · 路费 %s · 单件往程盈亏 %s
+
+## ui.guide.goal_connected
+
+心愿已成。你在%s有了相识。
+
+## ui.boot.import_p1
+
+复制 P1 自动存档，继续旅程

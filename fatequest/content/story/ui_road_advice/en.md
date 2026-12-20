@@ -45,3 +45,23 @@ Vitality %d · %s
 ## ui.road_advice.passable
 
 Routes open to you now · %d
+
+## ui.road_advice.days
+
+%d days
+
+## ui.road_advice.work_fare
+
+Earn the fare · %s for %d days, gain %s silver
+
+## ui.road_advice.work_wait
+
+Work until passage opens · %s for %d days, gain %s silver
+
+## ui.road_advice.work_care
+
+Earn treatment money · %s for %d days, gain %s silver
+
+## ui.road_advice.earned
+
+Worked %d days and earned %s silver.

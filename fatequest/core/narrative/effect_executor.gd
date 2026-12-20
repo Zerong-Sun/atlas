@@ -85,11 +85,17 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 	if CityLifeCore.retired(state):
 		return false
 	match op:
-		"city_work":
+		"city_work", "day_work":
 			if typeof(val) != TYPE_DICTIONARY or String(val.get("city", "")) != state.city:
 				return false
-			var quote := CityLifeCore.work_quote(state, String(val.get("job", "")), int(val.get("months", 0)))
-			if not quote.get("ok", false): return false
+			var quote: Dictionary
+			if op == "day_work":
+				quote = CityLifeCore.day_quote(state, int(val.get("days", 0)))
+				if quote.is_empty() or quote != val or state.coins > COIN_MAX - int(quote.income):
+					return false
+			else:
+				quote = CityLifeCore.work_quote(state, String(val.get("job", "")), int(val.get("months", 0)))
+				if not quote.get("ok", false): return false
 			var record := quote.duplicate(true)
 			record.erase("ok")
 			record["city"] = state.city
@@ -377,6 +383,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 			for m in state.retainers:
 				if String(m.get("id", "")) == rid:
 					return false          # already travelling with you
+			if not state.city.is_empty() and not rid.is_empty():
+				state.flags["recruited." + state.city] = true
 			state.retainers.append({
 				"id": rid,
 				"joined_jdn": state.jdn,

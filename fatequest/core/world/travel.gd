@@ -3,6 +3,8 @@ extends RefCounted
 
 ## Resolves moving along a route: cost, time, hazards, arrival.
 
+const Stay = preload("res://core/city/city_life.gd")
+
 var db: ContentDb
 var executor: EffectExecutor
 var conditions: ConditionEvaluator
@@ -348,3 +350,44 @@ func _passable(route: Dictionary, state: WorldState, month: int) -> bool:
 		if ok:
 			return true
 	return false
+
+
+static func next_open_month(route: Dictionary, month: int) -> int:
+	var months: Array = route.get("season", {}).get("open", [])
+	if not months.is_empty() and month not in months:
+		for offset in range(1, 12):
+			var candidate := (month + offset - 1) % 12 + 1
+			if candidate in months:
+				return candidate
+	return 0
+
+
+## Offer exactly one shift per blocked route. Only fares and closed seasons
+## can be solved this way. A permit, cargo or story gate still needs its own action.
+func preparation_days(route: Dictionary, state: WorldState) -> int:
+	if not Stay.blocked_reason(state).is_empty():
+		return 0
+	var now := WorldClock.new(state.jdn)
+	var best := -1
+	for mode in route.modes:
+		var quote := availability(route, state, now.month(), mode)
+		if quote.ok:
+			return 0
+		var possible := true
+		for reason in quote.reasons:
+			if reason != "travel.closed_season" and not reason.begins_with("travel.cannot_afford:"):
+				possible = false
+				break
+		if possible and (best < 0 or quote.cost < best):
+			best = quote.cost
+	if best < 0:
+		return 0
+	var days := Stay.days_to_earn(state, best - state.coins)
+	if days > 366:
+		return 0
+	var ready := WorldClock.new(state.jdn + days)
+	var month := next_open_month(route, ready.month())
+	if month > 0:
+		var year := ready.year() + int(month < ready.month())
+		days = GameDate.from_gregorian(year, month, 1).jdn - state.jdn
+	return days if days <= 366 else 0

@@ -339,6 +339,16 @@ func _build_desk() -> void:
 			else:
 				_show_desk_load_error(slot))
 		opening_leaf.add_child(cont)
+	elif OS.get_user_data_dir().get_file() == "FateQuest P2":
+		var prior := OS.get_user_data_dir().get_base_dir().path_join("FateQuest P1/saves/auto.fqsave")
+		if FileAccess.file_exists(prior) and SaveGame.list_slots().is_empty() \
+				and not FileAccess.file_exists(SaveGame.backup_path("auto")):
+			var resume_old := Panels.styled_button(I18n.t("ui.boot.import_p1"), func():
+				if SaveGame.import_previous_auto(prior) and _begin_loaded("auto"):
+					_desk.queue_free()
+				else:
+					_show_desk_load_error("P1"))
+			opening_leaf.add_child(resume_old)
 
 	var departures := MenuButton.new()
 	departures.name = "RegionalDepartures"
@@ -2058,6 +2068,7 @@ func _ctx() -> Dictionary:
 
 
 func _clear_panel() -> void:
+	_panel.remove_meta("roads_origin")
 	_reset_panel_scroll()
 	for ch in _panel.get_children():
 		ch.queue_free()
@@ -2413,6 +2424,9 @@ func _on_hire_confirmed(rec: Dictionary) -> void:
 		{"rng": rng, "event_id": "hire"})
 	_log_effects(res)
 	_refresh_hud()
+	if not res.applied.is_empty():
+		_sync_city_status()
+		_autosave()
 	_open_party()
 
 
@@ -2662,6 +2676,7 @@ func _add_voyage_starts(list: VBoxContainer) -> void:
 func _open_bag() -> void:
 	var list: VBoxContainer = _bag["list"]
 	for c in list.get_children():
+		list.remove_child(c)
 		c.queue_free()
 	var person_name := String(state.character.get("person_name", ""))
 	if not person_name.is_empty():
@@ -2670,6 +2685,12 @@ func _open_bag() -> void:
 			I18n.t(person_name), I18n.t(String(role.get("name", "")))],
 			UiScale.body(), Palette.ink()))
 
+	var goal := _goal_text()
+	if not goal.is_empty():
+		var line := Panels.label(goal, UiScale.ui(), Palette.ink_soft())
+		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		line.name = "TravelGoal"
+		list.add_child(line)
 	_add_voyage_log(list, false)
 	var here := db.get_record(state.city)
 	var rows := 0
@@ -2946,20 +2967,20 @@ func _on_walk_changed() -> void:
 		_walk.warn_save()
 
 
-func _journey_guide_text(city: Dictionary, include_goal: bool = true) -> String:
-	var archetype := db.get_record(String(state.character.get("archetype_id", _archetype_id)))
-	var goal: Dictionary = state.character.get("goal", archetype.get("goal", {}))
+func _goal_text() -> String:
+	var goal := JourneyGuideCore.goal_for(state, db)
 	var target := String(goal.get("target", ""))
-	var long_goal := ""
-	if not target.is_empty():
-		var network_goal := String(goal.get("type", "")) == "network"
-		var goal_key := "ui.guide.goal_network" if network_goal \
-			else "ui.guide.goal_reach"
-		long_goal = I18n.t(goal_key) % _city_name(target)
-		# A network asks for a relationship, not just a visit. No relationship
-		# completion state exists yet, so keep its objective visible on arrival.
-		if not network_goal and target in state.visited:
-			long_goal = I18n.t("ui.guide.goal_arrived") % _city_name(target)
+	if target.is_empty():
+		return ""
+	var network: bool = goal.get("type") == "network"
+	var key := "ui.guide.goal_network" if network else "ui.guide.goal_reach"
+	if JourneyGuideCore.achieved(state, goal):
+		key = "ui.guide.goal_connected" if network else "ui.guide.goal_arrived"
+	return I18n.t(key) % _city_name(target)
+
+
+func _journey_guide_text(city: Dictionary, include_goal: bool = true) -> String:
+	var long_goal := _goal_text()
 	var step: Dictionary = JourneyGuideCore.next_step(state, city, db, conditions,
 		travel, _ctx(), clock.month())
 	var next_text := ""
@@ -3017,7 +3038,9 @@ func _restore_document(doc: Dictionary) -> bool:
 		_walk.hide()
 		_city_view.set_walking(false)
 	clock = back["clock"]
-	_archetype_id = String((back["extra"] as Dictionary).get("archetype", _archetype_id))
+	_archetype_id = String(state.character.get("archetype_id", back.extra.get("archetype", "")))
+	if not _archetype_id.is_empty() and not state.character.has("archetype_id"):
+		state.character["archetype_id"] = _archetype_id
 	# The RNG is reseeded from the saved seed, so a loaded world continues
 	# deterministically rather than diverging from the run that produced it.
 	_run_rng_seed = String(back.extra.get("run_rng_seed", state.seed))
@@ -3192,10 +3215,12 @@ func _restyle_all() -> void:
 	_refresh_controls()
 	if state != null:
 		_sync_city_status()
-		if _panel != null:
-			for child in _panel.get_children():
-				if child is Label and child.has_meta("journey_guide"):
-					child.text = _journey_guide_text(db.get_record(state.city), false)
+		if _panel != null and _panel.has_meta("roads_origin") and not _city_view.visible:
+			_show_roads(_panel.get_meta("roads_origin"))
+		if _bag.has("list") and _bag.layer.visible:
+			var goal_line := (_bag.list as VBoxContainer).get_node_or_null("TravelGoal") as Label
+			if goal_line:
+				goal_line.text = _goal_text()
 	# The docks grew or shrank, so the map has more or less room than it did.
 	_resize_docks()
 	_apply_projection()
@@ -3624,13 +3649,41 @@ func _road_budget(routes: Array) -> String:
 
 
 static func _next_open_month(route: Dictionary, month: int) -> int:
-	var months: Array = route.get("season", {}).get("open", [])
-	if not months.is_empty() and month not in months:
-		for offset in range(1, 12):
-			var candidate := (month + offset - 1) % 12 + 1
-			if candidate in months:
-				return candidate
-	return 0
+	return Travel.next_open_month(route, month)
+
+
+func _add_work_button(route: Dictionary, days: int, label: String) -> void:
+	var offer := CityLifeCore.day_quote(state, days)
+	if offer.is_empty():
+		return
+	var text := I18n.t(label) % [I18n.t("ui.stay.job." + String(offer.job)), days, Panels.money(offer.income)]
+	if not route.is_empty():
+		text = _city_name(travel.other_end(route, state.city)) + I18n.gap() + text
+	var button := Panels.styled_button(text, Callable())
+	button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	button.set_meta("day_work", route.get("id", "care"))
+	button.pressed.connect(func():
+		if button.disabled or button.is_queued_for_deletion():
+			return
+		button.disabled = true
+		var current_days := _care_work_days() if route.is_empty() else travel.preparation_days(route, state)
+		if days == current_days:
+			var result := executor.execute(state, [{"op": "day_work", "value": offer, "reason": "earn-passage"}])
+			if not result.applied.is_empty():
+				clock = WorldClock.new(state.jdn)
+				_refresh_hud()
+				if _audio_ready():
+					_audio.set_jdn(state.jdn)
+				_autosave()
+				_say(I18n.t("ui.road_advice.earned") % [days, Panels.money(offer.income)])
+		_show_roads(RoadPanelOrigin.CITY))
+	_panel.add_child(button)
+
+
+func _care_work_days() -> int:
+	if state.life.stage == MortalityCore.STABLE:
+		return 0
+	return CityLifeCore.days_to_earn(state, TREATMENT_COST - state.coins)
 
 
 func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
@@ -3639,6 +3692,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		return
 	_city_view.visible = false
 	_clear_panel()
+	_panel.set_meta("roads_origin", origin)
 	var here := db.get_record(state.city)
 	if origin == RoadPanelOrigin.CITY:
 		_panel.add_child(Panels.translated_button("ui.back_to_city", _open_city))
@@ -3672,6 +3726,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		care.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		care.disabled = state.coins < TREATMENT_COST
 		_panel.add_child(care)
+		if care.disabled:
+			_add_work_button({}, _care_work_days(), "ui.road_advice.work_care")
 	# Put unfamiliar destinations first so the route list suggests a clear way on.
 	known_routes.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
 		var a_dest := travel.other_end(a, state.city)
@@ -3714,6 +3770,10 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 				Panels.tag_button(btn, I18n.t("ui.route.new_badge"))
 			_panel.add_child(btn)
 			any = true
+		var days_needed := travel.preparation_days(r, state)
+		if days_needed > 0 and _care_work_days() == 0:
+			var closed := Travel.next_open_month(r, clock.month()) > 0
+			_add_work_button(r, days_needed, "ui.road_advice.work_wait" if closed else "ui.road_advice.work_fare")
 	if not any:
 		_panel.add_child(Panels.translated_label("ui.no_routes", UiScale.ui(), Palette.ink_faint()))
 		_panel.add_child(Panels.translated_label("ui.no_routes_hint", UiScale.ui(), Palette.ink_soft()))
@@ -3855,7 +3915,8 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 
 
 func _seek_care() -> void:
-	if state == null or state.coins < TREATMENT_COST \
+	if state == null or state.coins < TREATMENT_COST or state.life.stage == MortalityCore.STABLE \
+			or not CityLifeCore.blocked_reason(state).is_empty() \
 			or bool(state.life.get("deceased", false)):
 		return
 	var condition_id := ""

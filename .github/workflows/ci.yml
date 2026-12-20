@@ -128,6 +128,7 @@ jobs:
           FQ_VOYAGE_BATCH=11 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
           python3 tools/validate/playtest_local.py tests/smoke_voyage_score.gd tests/test_trade_stories.gd
           node tools/test/run_isolated_godot.mjs tests/test_threads.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_p2.gd
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-
@@ -171,3 +172,37 @@ jobs:
       - name: Market trade order (GDLC ratchet)
         working-directory: fatequest
         run: godot --headless --script tests/audit_market_trades.gd
+
+  windows-journey:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: fatequest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Run bilingual input and save migration checks in native Windows Godot
+        run: |
+          $ErrorActionPreference = "Stop"
+          $release = "4.7.1-stable"
+          $base = "Godot_v${release}_win64"
+          $zip = Join-Path $env:RUNNER_TEMP "godot.zip"
+          $url = "https://github.com/godotengine/godot/releases/download/$release/$base.exe.zip"
+          Invoke-WebRequest -Uri $url -OutFile $zip
+          Expand-Archive -LiteralPath $zip -DestinationPath "$env:RUNNER_TEMP/godot"
+          $godot = "$env:RUNNER_TEMP/godot/${base}_console.exe"
+          # The runner has a disposable checkout. Avoid symlinks and any player slots.
+          $project = Get-Content -Raw project.godot
+          $config = $project -replace '(?m)^config/name="[^"]+"', 'config/name="Windows-FateQuest-UI-Audit"'
+          Set-Content project.godot -Value $config -Encoding utf8NoBOM
+          & $godot --headless --import
+          if ($LASTEXITCODE -ne 0) { throw "Windows import failed" }
+          $log = & $godot --headless --script tests/smoke_p2.gd 2>&1
+          $result = $LASTEXITCODE
+          $log | Write-Output
+          if ($result -ne 0 -or ($log -match 'ERROR:|^FAIL ') -or !($log -match 'P2 checks=\d+ failures=0')) {
+            throw "Windows journey regression"
+          }
