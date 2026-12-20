@@ -26,8 +26,13 @@ var actor := -1
 static func index_for(art: Texture2D) -> int:
 	if not art is AtlasTexture or not art.atlas or art.atlas.resource_path != "res://assets/art/voyage-plates.png":
 		return -1
-	var cell: Vector2i = Vector2i(art.region.get_center() * 3 / art.atlas.get_size())
-	return cell.y * 2 + cell.x if cell.x < 2 and cell.y < 3 else -1
+	# A crop's centre alone cannot distinguish a person from a large region
+	# spanning several cells, or an unset AtlasTexture region at the origin.
+	const ACTOR_CELLS := [0, 1, 3, 4, 6, 7]
+	for i in ACTOR_CELLS.size():
+		if art.region.is_equal_approx(MapArt.grid_region(art.atlas, ACTOR_CELLS[i], 3, 3)):
+			return i
+	return -1
 
 
 func bind(target: TextureRect) -> void:

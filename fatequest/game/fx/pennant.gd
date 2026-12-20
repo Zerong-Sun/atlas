@@ -1,5 +1,19 @@
 extends "res://game/fx/ambient_layer.gd"
 ## The pole and hit target never move. Waves travel outwards along the cloth.
+# Maximum extent of the moving hem, finial and pole around the anchor.
+const BOUNDS := Rect2(-4, -40, 39, 41)
+
+
+func fits(area: Rect2, exclusions: Array[Rect2]) -> bool:
+	var bounds := Rect2(position + BOUNDS.position, BOUNDS.size)
+	if not area.encloses(bounds):
+		return false
+	for rect in exclusions:
+		if bounds.intersects(rect):
+			return false
+	return true
+
+
 func _draw() -> void:
 	var gold := Color("ffd883")
 	draw_line(Vector2.ZERO, Vector2(0, -35), Color("502816"), 3, true)

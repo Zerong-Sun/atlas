@@ -129,17 +129,23 @@ func cargo_used(state: WorldState) -> int:
 	return total
 
 
+## A coastal link can be sailed or walked. Cargo, route ink, scenery and
+## ambience must agree on the transport selected for this particular leg.
+static func movement_kind(route: Dictionary, transport: Dictionary) -> String:
+	var kind := String(route.get("kind", "land"))
+	var kinds: Array = transport.get("kinds", [])
+	if kind == "coastal":
+		if "sea" in kinds:
+			return "sea"
+		if "land" in kinds:
+			return "land"
+	return kind
+
+
 func cargo_capacity(state: WorldState, transport: Dictionary, route: Dictionary) -> int:
 	var capacity := maxi(state.cargo_slots, int(transport.get("cargo", 0)))
-	var route_kind := String(route.get("kind", "land"))
-	var kinds: Array = transport.get("kinds", [])
-	var movement_kind := route_kind
-	if route_kind == "coastal":
-		if "sea" in kinds:
-			movement_kind = "sea"
-		elif "land" in kinds:
-			movement_kind = "land"
-	if movement_kind == "land" and state.flags.has("trade.skill.steppe"):
+	var movement := movement_kind(route, transport)
+	if movement == "land" and state.flags.has("trade.skill.steppe"):
 		capacity += 2
 	for member in state.retainers:
 		if not bool(member.get("present", true)):
@@ -147,9 +153,9 @@ func cargo_capacity(state: WorldState, transport: Dictionary, route: Dictionary)
 		var rec := db.get_record(String(member.get("id", "")))
 		var cargo: Dictionary = rec.get("cargo", {})
 		var condition := String(cargo.get("condition", "always"))
-		if condition == "land_only" and movement_kind != "land":
+		if condition == "land_only" and movement != "land":
 			continue
-		if condition == "sea_only" and movement_kind != "sea":
+		if condition == "sea_only" and movement != "sea":
 			continue
 		capacity += int(cargo.get("slots", 0))
 	return capacity

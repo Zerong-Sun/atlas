@@ -1177,7 +1177,7 @@ func _build_map() -> void:
 	_build_transit()
 	# The travel countdown and campaign continue beneath a story page.
 	# Only the decorative layers behind an opaque plate need to sleep.
-	for fx in [_city_view._air, _map._flag]:
+	for fx in [_city_view, _map._flag]:
 		fx.rest_behind(_port_shot)
 		fx.rest_behind(_transit_tex)
 	_travel_air.rest_behind(_port_shot)
@@ -2067,7 +2067,6 @@ func _arrive() -> void:
 	if not ev.is_empty():
 		_reading_checkpoint = {"entry": ev.id}
 	_autosave()
-	if _audio_ready(): _audio.set_place(city, ev if not ev.is_empty() else {})
 	if ev.is_empty():
 		_open_city()
 	else:
@@ -3095,8 +3094,7 @@ func _restore_document(doc: Dictionary) -> bool:
 		if not state.active_journey.is_empty():
 			var origin := db.get_record(String(state.active_journey.get("origin", state.city)))
 			_audio.set_place(origin)
-			var journey_route := db.get_record(String(state.active_journey.get("route", "")))
-			_audio.set_travel(journey_route if not journey_route.is_empty() else state.active_journey)
+			_audio.set_travel(_journey_scene())
 		else:
 			_audio.set_place(db.get_record(state.city))
 	_dialog_layer.visible = false
@@ -3163,7 +3161,7 @@ func _resume_reading(page: Variant) -> bool:
 	_reading_checkpoint = page
 	_current_event = ev
 	_result_then_chain = not state.pending_events.is_empty()
-	_present_result(key, ev, index)
+	_present_result(key, ev, index, true)
 	return true
 
 
@@ -3252,17 +3250,7 @@ func _show_event(ev: Dictionary) -> void:
 	var art: Texture2D = null
 	var c := db.get_record(state.city)
 	var culture := String(c.get("culture", "latin")) if not c.is_empty() else "latin"
-	# Site and consequence events can be opened without going through _arrive.
-	# Refresh the scene audio from the actual event so a shrine/court/market
-	# does not keep the previous city's generic bed. Road encounters keep the
-	# journey arrangement even though WorldState already points at the destination.
-	if _audio_ready():
-		if not state.active_journey.is_empty():
-			var route := db.get_record(String(state.active_journey.get("route", "")))
-			_audio.set_travel(route if not route.is_empty() else state.active_journey, ev)
-		else:
-			_audio.set_place(c, ev)
-	_story_backdrop(ev, c)
+	_apply_story_scene(ev, c)
 	art = MapArt.event_portrait(ev, culture) if not String(ev.id).begins_with("ev-zayton-") else null
 	_dialog_layer.visible = true
 	_dialog.show_event(ev, states, art, _pending_context(), events.prior_response(ev, state))
@@ -3273,16 +3261,29 @@ func _show_event(ev: Dictionary) -> void:
 		_audio.play_voyage_cue(ev.id)
 
 
-func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
+## Keep the authored route immutable. During departure it may be a locally
+## supplied route, while a resumed leg must look it up by its saved ID.
+func _journey_scene(route: Dictionary = {}) -> Dictionary:
+	var leg := state.active_journey
+	if route.is_empty():
+		route = db.get_record(String(leg.get("route", "")))
+	var transport := db.get_record(String(leg.get("mode", "")))
+	if route.is_empty():
+		# Even if a route disappeared from the tables, the save knows its mode.
+		var kinds: Array = transport.get("kinds", [])
+		route = leg.merged({"kind": kinds[0] if not kinds.is_empty() else "land"})
+	return route.merged({"kind": Travel.movement_kind(route, transport)}, true)
+
+
+func _apply_story_scene(ev: Dictionary, city: Dictionary, sync_audio := true) -> void:
 	var shot := preload("res://game/zayton/port.gd").shot(String(ev.id))
 	var place := city
 	if not state.active_journey.is_empty():
-		var road := db.get_record(String(state.active_journey.get("route", "")))
-		place = road if not road.is_empty() else state.active_journey
+		place = _journey_scene()
 		var plate := "scene-band-west-caravan"
-		if road.get("kind", "") in ["coastal", "sea"]:
+		if place.kind == "sea":
 			plate = "scene-voyage-sea"
-		elif road.get("kind", "") == "river":
+		elif place.kind == "river":
 			plate = "scene-band-china-canal" if city.get("band", "") == "china" else "scene-band-west-riverport"
 		elif city.get("band", "") == "europe":
 			plate = "scene-region-chr"
@@ -3299,13 +3300,23 @@ func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
 		shot = MapArt.event_scene(ev, city)
 	_port_shot.visible = shot != null
 	_port_shot.texture = shot
-	_story_air.bind(shot, SceneDensity.weather(place, ev), str(city.get("band", "")))
+	# A city view can stand in for a sheltered scene. Keep the painting but
+	# suppress all outdoor movement, including dry wind and birds.
+	_story_air.bind(null if SceneDensity.sheltered(ev) else shot,
+		SceneDensity.weather(place, ev), str(city.get("band", "")))
+	if sync_audio and _audio_ready():
+		if state.active_journey.is_empty():
+			_audio.set_place(city, ev)
+		else:
+			_audio.set_travel(place, ev)
 	_dialog.location_key = String(city.get("name", "")) if state.active_journey.is_empty() else "ui.story.road"
 
 
-func _present_result(key: String, ev: Dictionary, index: int) -> void:
+func _present_result(key: String, ev: Dictionary, index: int, restoring := false) -> void:
 	var city := db.get_record(state.city)
-	_story_backdrop(ev, city)
+	# Live choices already mixed their result. Restored pages skip both the
+	# choice and its audio callback, so they need to rebuild the ambience.
+	_apply_story_scene(SceneDensity.result_scene(ev, key), city, restoring)
 	_dialog_layer.visible = true
 	var portrait := MapArt.voyage_result(str(ev.get("id", "")))
 	if portrait == null and not String(ev.get("id", "")).begins_with("ev-zayton-"):
@@ -3490,7 +3501,9 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 		result_text_key = String((choices[index] as Dictionary).get("resultText", ""))
 		if not result_text_key.is_empty():
 			_say("  · %s" % I18n.t(result_text_key))
-	if _audio_ready(): _audio.on_effect_result(res, {}, db.get_record(state.city), coins_before)
+	if _audio_ready():
+		_audio.on_effect_result(res, {}, db.get_record(state.city), coins_before,
+			SceneDensity.result_scene(ev, result_text_key))
 	_log_effects(res)
 	if not res.reading.is_empty():
 		_say("")
@@ -3550,7 +3563,10 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 		_present_result(result_text_key, ev, index)
 		return
 	if _city_view.visible:
-		_city_view.show_city(db.get_record(state.city), state, conditions, _ctx())
+		var city := db.get_record(state.city)
+		if _audio_ready():
+			_audio.set_place(city)
+		_city_view.show_city(city, state, conditions, _ctx())
 		_sync_city_status()
 	else:
 		_open_city()
@@ -3846,12 +3862,6 @@ func _on_depart(route: Dictionary, mode: String) -> void:
 
 func _perform_depart(route: Dictionary, mode: String) -> void:
 	_travel_confirm_layer.visible = false
-	# The hold on THIS road decides whether the cargo travels. A porter's mules
-	# do not help at sea, so the party's contribution is computed per leg.
-	var t_rec := db.get_record(mode)
-	var kinds: Array = t_rec.get("kinds", ["land"])
-	var mode_kind := String(kinds[0]) if not kinds.is_empty() else "land"
-
 	# Capture origin before depart moves WorldState (goto + reveal_map).
 	var origin_id := String(state.city)
 	var trip := travel.depart(route, mode, state, rng)
@@ -3880,16 +3890,17 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 				"reason": "journey-ended-by-death"}], {"rng": rng, "event_id": "death"})
 			_open_death()
 			return
+	var scene_route := _journey_scene(route)
 	if _audio_ready():
 		_audio.on_depart(route)
-		_audio.set_travel(route)
+		_audio.set_travel(scene_route)
 	# If the road holds an encounter, keep the transit plate on screen for the
 	# whole passage: the beat it used to show was swallowed by the event dialog
 	# opening instantly on top, which read as "the return trip had no animation".
 	# With no encounter the plate runs its countdown, then arrival completes.
 	var has_pending := not state.pending_events.is_empty()
 	var transit_seconds := clampf(float(int(trip["days"])) * 0.09, 1.8, 3.6)
-	_show_transit(route, mode, String(trip["destination"]), int(trip["days"]),
+	_show_transit(scene_route, mode, String(trip["destination"]), int(trip["days"]),
 		has_pending, _complete_journey if not has_pending else Callable())
 
 	# N2 M2 — stroke the road as a fire-and-forget visual. Must not await:
@@ -3897,7 +3908,7 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 	# The stroke length is the countdown's own, so the ink keeps pace with the
 	# day counter instead of finishing in the first half-second.
 	_map.animate_route(origin_id, String(trip["destination"]), int(trip["days"]),
-		String(route.get("kind", mode_kind)), bool(route.get("trunk", false)),
+		String(scene_route.kind), bool(route.get("trunk", false)),
 		transit_seconds)
 
 	# Wages fall due on the road (GDD §11). Unpaid means goodwill, not debt.

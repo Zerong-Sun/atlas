@@ -247,19 +247,11 @@ func set_place(city: Dictionary, event: Dictionary = {}, blend: Dictionary = {})
 	var next_city := str(city.get("id", ""))
 	var changed_city := next_city != _city_id
 	_city_id = next_city
-	_context = {}
-	_context["weather"] = SceneDensity.weather(city, event)
+	_context = {"weather": SceneDensity.weather(city, event)}
 	if city.has("water") or event.has("water"):
 		_context["water"] = event.get("water", city.get("water", ""))
-	var bg := ""
-	if event.has("scene"):
-		var sc: Variant = event["scene"]
-		if typeof(sc) == TYPE_DICTIONARY:
-			bg = String(sc.get("bg", ""))
-		else:
-			bg = String(sc)
-	_scene_bg = bg
-	_scene_class = SceneDensity.classify(bg) if not bg.is_empty() else SceneDensity.TOWN
+	_scene_bg = SceneDensity.background(event)
+	_scene_class = SceneDensity.classify(_scene_bg)
 
 	if not blend.is_empty():
 		_culture_mix = blend.duplicate()
@@ -296,7 +288,10 @@ func set_route_context(route: Dictionary) -> void:
 		_apply_mix(4.0)
 
 
-func on_effect_result(res: Variant, route: Dictionary, city: Dictionary, coins_before: int = -1) -> void:
+func on_effect_result(res: Variant, route: Dictionary, city: Dictionary, coins_before: int = -1,
+		page: Dictionary = {}) -> void:
+	# Keep the choice's mood and music position when the scene changes.
+	_context["weather"] = SceneDensity.weather(_context, page)
 	if coins_before >= 0:
 		_mood = AudioMood.derive_with_coins(res, route, city, _scene_class, _prev_route_risk, coins_before)
 	else:
@@ -556,7 +551,8 @@ func ambient_plan() -> PackedStringArray:
 			sacred_culture = "latin"
 		var sacred := "sacred_blur_%s" % sacred_culture
 		if names.size() >= 4:
-			names.resize(3)
+			# Make room for the sacred layer without dropping observed rain.
+			names.remove_at(2 if names[3] == "rain" else 3)
 		names.append(sacred)
 	return names
 

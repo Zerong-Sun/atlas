@@ -339,6 +339,12 @@ static func _voyage_plate(id: String, result := false) -> Texture2D:
 	return _grid(path, index, columns, rows)
 
 
+static func grid_region(atlas: Texture2D, index: int, columns: int, rows: int) -> Rect2:
+	var cell := atlas.get_size() / Vector2(columns, rows)
+	var origin := Vector2(index % columns, floori(float(index) / columns)) * cell
+	return Rect2(origin, cell).grow(-4)
+
+
 static func _grid(path: String, index: int, columns: int, rows: int) -> Texture2D:
 	if index < 0 or index >= columns * rows:
 		return null
@@ -350,9 +356,7 @@ static func _grid(path: String, index: int, columns: int, rows: int) -> Texture2
 		plate.atlas = load(path)
 		if plate.atlas == null:
 			return null
-		var cell := plate.atlas.get_size() / Vector2(columns, rows)
-		var origin := Vector2(index % columns, floori(float(index) / columns)) * cell
-		plate.region = Rect2(origin, cell).grow(-4)
+		plate.region = grid_region(plate.atlas, index, columns, rows)
 		plate.filter_clip = true
 		_plates[cache_key] = plate
 	return _plates[cache_key]

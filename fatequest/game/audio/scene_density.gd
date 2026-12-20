@@ -43,10 +43,42 @@ const RAIN_SCENES := [
 ]
 
 
-static func weather(place: Dictionary, event: Dictionary = {}) -> String:
+# Branches can change the weather or move indoors. Use stable translation
+# keys, never localized sentences or the order of the choices.
+const CLEAR_RESULTS := [
+	"ev.kinsay.umbrellastall.result.deliver", "port.road.9.1.end",
+	"ev.ev_road_fadlan_30.choice_2_result",
+]
+const INDOOR_RESULTS := [
+	"port.road.9.0.end", "ev.ev_dufar_entry.choice_1_result",
+	"ev.ev_dufar_entry.choice_2_result", "ev.ev_melibar_entry.choice_1_result",
+	"ev.ev_melibar_entry.choice_2_result",
+]
+
+
+static func result_scene(event: Dictionary, key: String) -> Dictionary:
+	if key in CLEAR_RESULTS:
+		return event.merged({"weather": "clear"}, true)
+	if key in INDOOR_RESULTS:
+		return event.merged({"sheltered": true}, true)
+	if key == "ev.ev_samarcanda_c_followup.choice_1_result":
+		return event.merged({"weather": "rain"}, true)
+	return event
+
+
+static func background(event: Dictionary) -> String:
 	var scene: Variant = event.get("scene", "")
-	var bg := str(scene.get("bg", "")) if scene is Dictionary else str(scene)
-	if classify(bg) in [INN, SHRINE, COURT]:
+	return str(scene.get("bg", "")) if scene is Dictionary else str(scene)
+
+
+static func sheltered(event: Dictionary) -> bool:
+	# These two plates borrow an outdoor city view for a warehouse and a cabin.
+	return event.get("sheltered", false) or event.get("id", "") in [
+		"ev-voyage-south2-4a", "ev-voyage-coast11-2b"] or classify(background(event)) in [INN, SHRINE, COURT]
+
+
+static func weather(place: Dictionary, event: Dictionary = {}) -> String:
+	if sheltered(event):
 		return ""
 	if event.has("weather"):
 		return str(event.weather)

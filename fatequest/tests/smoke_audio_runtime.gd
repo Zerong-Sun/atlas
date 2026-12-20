@@ -51,6 +51,7 @@ func run() -> void:
 	check(audio._music_mix() == {"east_asia": 0.5, "islamic": 0.5}, "Fanfang keeps both arrangements")
 	audio._mood = AudioMood.REVERENCE
 	check(audio.ambient_plan().size() == 4 and audio.ambient_plan()[3].begins_with("sacred_blur_"), "sacred displaces last of four slots")
+	check("rain" in audio.ambient_plan(), "sacred layer keeps observed rain audible")
 	var offset: float = audio._start_offset
 	var variant: int = audio._music_variant
 	audio.set_place({"id": "port", "culture": "east_asia"}, {"scene": {"bg": "temple-interior"}})

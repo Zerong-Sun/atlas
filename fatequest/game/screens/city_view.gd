@@ -28,8 +28,10 @@ var _cond: ConditionEvaluator
 var _ctx: Dictionary = {}
 var _status_values: Array = []
 const Cast = preload("res://game/fx/cast.gd")
-var _bg: TextureRect
 const Atmosphere = preload("res://game/fx/atmosphere.gd")
+const AmbientLayer = preload("res://game/fx/ambient_layer.gd")
+var _covers: Array[CanvasItem] = []
+var _bg: TextureRect
 var _air: Atmosphere
 var _figures: Control
 var _figure_scroll: ScrollContainer
@@ -306,6 +308,19 @@ func set_journey_guide(text: String) -> void:
 	_guide.text = text
 
 
+# Covers are registered when the screen is built. Cards are recreated
+# whenever a choice changes which sites are available.
+func rest_behind(cover: CanvasItem) -> void:
+	_covers.append(cover)
+	_air.rest_behind(cover)
+
+
+func _add_decoration(target: TextureRect, decoration: AmbientLayer) -> void:
+	target.add_child(decoration)
+	for cover in _covers:
+		decoration.rest_behind(cover)
+
+
 func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Control:
 	var btn := Button.new()
 	btn.set_meta("event_id", String(ev.get("id", "")))
@@ -339,11 +354,11 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 		content.add_child(tr)
 		if Cast.index_for(art) >= 0:
 			var cutout := Cast.new()
-			tr.add_child(cutout)
+			_add_decoration(tr, cutout)
 			cutout.bind(tr)
 		elif not done:
 			var flag := preload("res://game/fx/pennant.gd").new()
-			tr.add_child(flag)
+			_add_decoration(tr, flag)
 			flag.set_anchors_preset(PRESET_CENTER)
 			flag.position = tr.size / 2 + Vector2(44, -14)
 			flag.hide()
