@@ -1,0 +1,27 @@
+{
+  "download_date": "2026-10-25",
+  "recordings": [
+    {
+      "file": "guqin_jiu_kuang.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiu_Kuang.ogg",
+      "work": "Jiu Kuang (酒狂)",
+      "score_source": "Shenqi Mipu (神奇秘譜), 1425",
+      "performer": "Charlie Huang",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "sha256": "deec3190afc86ff2098a7d5fce13e81785b325cbcd0920a25596cf9c79c08760",
+      "uses": {"town": [21.9, 42.5], "road": [72.4, 91.9]}
+    },
+    {
+      "file": "guqin_pingsha_luoyan.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingsha_Luoyan.ogg",
+      "work": "Pingsha Luoyan (平沙落雁)",
+      "score_source": "Jiao'an Qinpu (蕉庵琴譜), 1868",
+      "performer": "Charlie Huang",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "sha256": "72889f90b043d30fff9b4b4d0d5dd57caef39a6e71d4c04c2e8c363bf7e89284",
+      "uses": {"quiet": [144.0, 169.7]}
+    }
+  ]
+}

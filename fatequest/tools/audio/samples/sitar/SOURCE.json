@@ -1,0 +1,86 @@
+{
+  "source": "Discord SFZ GM Bank / 105-Sitar",
+  "contributor": "Dr. Narayan Bhagawan Raikar",
+  "license": "CC0",
+  "commit": "7a9c478fe331f94f246d33332f0adedb25bbbe27",
+  "files": [
+    {
+      "file": "readme.md",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/readme.md",
+      "sha256": "e8c33e9354e5ff750bdd2b8808ffd3742a3aac85cff8d6c3c5f79576af818769",
+      "bytes": 118
+    },
+    {
+      "file": "Sitar.sfz",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Sitar.sfz",
+      "sha256": "5175c1d1adf24d76316ffa2f166f65bf58f0d58d3aff7bd13688f8fefee00658",
+      "bytes": 5999
+    },
+    {
+      "file": "Str16.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str16.flac",
+      "sha256": "5edc7199491b2dfa533f23dc3b01abb7f13cade9de5e59f647965d9be3480c4e",
+      "bytes": 182870
+    },
+    {
+      "file": "Str17.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str17.flac",
+      "sha256": "f94920dad32e644389498aad8d2785917cfbff0d98b23636f6f6fffecbdbd1f2",
+      "bytes": 160534
+    },
+    {
+      "file": "Str18.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str18.flac",
+      "sha256": "38ad30ef0405e5833d9263a965f914443601ca8e6673493d4680e5c92f3a1a42",
+      "bytes": 298597
+    },
+    {
+      "file": "Str19.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str19.flac",
+      "sha256": "9906014c36531f7839fd44e9a0b7c7284ed5a5be82bf26db76bad332ad4bc8ea",
+      "bytes": 266643
+    },
+    {
+      "file": "Str20.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str20.flac",
+      "sha256": "4436af34735a77785bd1315227657973342e7f7b7dc7a818a34c2ab76fd3876f",
+      "bytes": 257697
+    },
+    {
+      "file": "Str21.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str21.flac",
+      "sha256": "f8ad2cf28073f5106e96d8224b84882d214ad75450273bb5ce6680b27d3e0a88",
+      "bytes": 218350
+    },
+    {
+      "file": "Str22.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str22.flac",
+      "sha256": "493e26f53691f38089a2299a6203c099fa918ddad46cff9f01ebe40a8b1fe526",
+      "bytes": 260985
+    },
+    {
+      "file": "Str23.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str23.flac",
+      "sha256": "97e6c4cb7e16037f971005d827d6275584321b375e0fa871ad90f6376701e719",
+      "bytes": 219450
+    },
+    {
+      "file": "Str24.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str24.flac",
+      "sha256": "e35e75dde4d6bbc0acf6a7dd922647bd45a5bd2a33f1d62f4cd987d54cde0e6b",
+      "bytes": 198580
+    },
+    {
+      "file": "Str25.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str25.flac",
+      "sha256": "1936c2e5361ae7b431cef9ec423d01a4dd1a59640b04780bbdc3974c220fb89e",
+      "bytes": 193258
+    },
+    {
+      "file": "Str26.flac",
+      "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/Str26.flac",
+      "sha256": "9035ccd41ce891430ad0359c89474d73969d463a1024037b0b69f7fe139bc0dd",
+      "bytes": 174431
+    }
+  ]
+}

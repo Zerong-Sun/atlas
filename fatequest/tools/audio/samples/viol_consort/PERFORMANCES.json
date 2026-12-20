@@ -1,0 +1,20 @@
+{
+  "download_date": "2026-10-25",
+  "recordings": [
+    {
+      "file": "mainerio_saltarello.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:Saltarello_-_Giorgio_Mainerio_(c.1535-1582)_-_viol_consort_%26_organ.webm",
+      "work": "Saltarello from Giorgio Mainerio's Il Primo Libro di Balli (1578)",
+      "instrument": "viol consort and Hauptwerk organ",
+      "performer": "Ernst Stolz / Ernst's Early Music Project",
+      "period_note": "Late Renaissance Italian music; later than FateQuest's main medieval period",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "license_review": "Wikimedia Commons reviewer Daphne Lantier confirmed YouTube CC BY on 2017-05-19",
+      "source_webm_sha256": "b1758f44fd76aedd2b0dac9daac787039823e682e2ec0511bce3af072a760ccd",
+      "extraction": "ffmpeg 7.1: audio only, mono, 44100 Hz, PCM 16-bit",
+      "sha256": "84b70a9cbf07c3f9f82580cc5cfcf26fee660a9f214f876d0c737652177ef778",
+      "uses": {"town": [3.0, 24.1], "road": [46.5, 68.0], "quiet": [92.8, 112.0]}
+    }
+  ]
+}

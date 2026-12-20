@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "instrument": "guzheng",
+      "file": "guzheng_nanliu.mp3",
+      "page": "https://freesound.org/people/nanliu_music/sounds/847157/",
+      "preview": "https://cdn.freesound.org/previews/847/847157_18537710-hq.mp3",
+      "creator": "nanliu_music",
+      "license": "CC0 1.0",
+      "description": "Creator describes a clean recording of a traditional Chinese guzheng; two isolated plucks are used.",
+      "sha256": "5e0204e3f110922f9dc19b0f24d029406ec0bc0e0ae2eaa80e27682952eacacf"
+    },
+    {
+      "instrument": "pipa",
+      "file": "pipa_commons.ogg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pipa_-_sound.ogg",
+      "creator": "Francesc Fort",
+      "license": "CC BY-SA 4.0",
+      "description": "Original 48 kHz Ogg recording labelled pipa; first isolated attacks sampled; derivative songbook audio shared under CC BY-SA 4.0",
+      "sha256": "284dd9cbf70a273ebab540fe8cf2a2893ab8ce33bc6844dc04c608349dff2b3c"
+    }
+  ]
+}

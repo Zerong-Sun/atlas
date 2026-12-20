@@ -1,0 +1,97 @@
+[
+  {
+    "file": "sitar_raga_sri.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:RagaSri_%2C_Ranjit_Makkuni.ogg",
+    "source_name": "RagaSri , Ranjit Makkuni.ogg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/RagaSri_%2C_Ranjit_Makkuni.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "sha256": "470676faac97bedecb1c2f4e72952c3afd15cdfbf283bd3075de2e83c5eddd1e",
+    "bytes": 243924,
+    "status": "candidate only; not used in runtime"
+  },
+  {
+    "file": "steppe_long_song.webm",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Long_song.webm",
+    "source_name": "Long song.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Long_song.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "sha256": "69e3c7c778d31675fb439555d590dca61a24ac1bf23bd3a49f760a04b2c1d4d1",
+    "bytes": 2733084,
+    "status": "candidate only; not used in runtime"
+  },
+  {
+    "file": "sitar_toni_preview.mp3",
+    "source_page": "https://freesound.org/people/Toni_Quiroga/sounds/339970/",
+    "download_url": "https://cdn.freesound.org/previews/339/339970_5302138-hq.mp3",
+    "author": "Toni_Quiroga",
+    "description": "recorded a friend playing the sitar in his room",
+    "license": "CC0",
+    "sha256": "bbdf82cc12f74c851007ae3247837986c52b476f39df8d1b0256ac0aac3b5cb2",
+    "bytes": 926593,
+    "status": "public high-quality preview only; candidate not used in runtime"
+  },
+  {
+    "file": "sitar_yaman.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sitar_sample_yaman.ogg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "839b9f67166b0f1d6509c0b84d9041f26af0066583c0af82f18d3f703acf4735",
+    "bytes": 369996,
+    "status": "candidate only; 8 kHz, performer rights and quality need review"
+  },
+  {
+    "file": "tovshuur_sabardang.webm",
+    "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D0%B3_%D0%A1%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B0%D2%A3_-_Paidang_Sabardang_-_traditional_mongolian_music_on_Dombra_-_Tovshuur.webm",
+    "author": "ojutan",
+    "license": "CC BY 3.0",
+    "sha256": "61250b5f23a8043482ad297ec71144a05dcd958d1cb69369a554ac5b5d008418",
+    "bytes": 14384806,
+    "status": "accepted; audio extracted and rendered to steppe loops"
+  },
+  {
+    "file": "tovshuur_sabardang.wav",
+    "derived_from": "tovshuur_sabardang.webm",
+    "sha256": "cc8a969a7799ff27655a8e4ef707556449b2a83c0cf50d5b8d5e720cf1b9d0a3",
+    "bytes": 5097216,
+    "status": "audio-only intermediate copied to samples/tovshuur"
+  },
+  {
+    "file": "oud_maqam_saba.webm",
+    "source_page": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B2%D9%81_%D9%85%D9%82%D8%A7%D9%85_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7.webm",
+    "license": "CC BY 3.0",
+    "sha256": "45523d40f2a72a0f08ba483ad1c4b3d6e9f2008bb17e20524c1583a7a825ff18",
+    "bytes": 26658709,
+    "status": "accepted; audio extracted and rendered to West Asian loops"
+  },
+  {
+    "file": "oud_maqam_saba.wav",
+    "source_page": "derived from oud_maqam_saba.webm",
+    "license": "CC BY 3.0",
+    "sha256": "07048e148be28b30d829d21732ec97ecf0ecc64e5ef5f6da7843a719152518be",
+    "bytes": 5268558,
+    "status": "audio-only intermediate copied to samples/oud"
+  },
+  {
+    "file": "sitar_sohini_1904.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sohini_Qawwali.ogg",
+    "license": "Public domain",
+    "sha256": "0b344c0f3b2be8170d7854b2b2a852edcaf7aa3d8b77f2f468984cc870773c22",
+    "bytes": 2998267,
+    "status": "accepted; rendered to Indian Ocean loops"
+  },
+  {
+    "file": "latin_mainerio_saltarello.webm",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Saltarello_-_Giorgio_Mainerio_(c.1535-1582)_-_viol_consort_%26_organ.webm",
+    "license": "CC BY 3.0",
+    "sha256": "b1758f44fd76aedd2b0dac9daac787039823e682e2ec0511bce3af072a760ccd",
+    "bytes": 16595614,
+    "status": "accepted; 1578 Italian dance rendered to Latin loops"
+  },
+  {
+    "file": "latin_mainerio_saltarello.wav",
+    "source_page": "derived from latin_mainerio_saltarello.webm",
+    "license": "CC BY 3.0",
+    "sha256": "84b70a9cbf07c3f9f82580cc5cfcf26fee660a9f214f876d0c737652177ef778",
+    "bytes": 10481358,
+    "status": "audio-only intermediate copied to samples/viol_consort"
+  }
+]

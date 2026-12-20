@@ -38,3 +38,13 @@ fatequest/.godot/
 
 # GDLC feedback drafts (transient recovery files, never committed)
 .gdlc/feedback-drafts/
+
+# Local Expo session code and audition / recording inputs (track source manifests).
+/atlas/docs/testing/expo-lan-qr.png
+/fatequest/tools/audio/candidates/*.*
+!/fatequest/tools/audio/candidates/.gdignore
+!/fatequest/tools/audio/candidates/*.md
+!/fatequest/tools/audio/candidates/*.json
+/fatequest/tools/audio/samples/**/*.*
+!/fatequest/tools/audio/samples/**/*.json
+!/fatequest/tools/audio/samples/.gdignore

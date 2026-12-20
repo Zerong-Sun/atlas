@@ -1,0 +1,16 @@
+{
+  "download_date": "2026-10-25",
+  "recordings": [
+    {
+      "file": "sohini_qawwali_1904.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sohini_Qawwali.ogg",
+      "work": "Raga Sohini, sitar solo recorded in 1904",
+      "performer": "Imdad Khan (died 1920)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sha256": "0b344c0f3b2be8170d7854b2b2a852edcaf7aa3d8b77f2f468984cc870773c22",
+      "lowpass_hz": 4500,
+      "uses": {"town": [30.0, 50.9], "road": [88.2, 108.9], "quiet": [134.0, 155.7]}
+    }
+  ]
+}

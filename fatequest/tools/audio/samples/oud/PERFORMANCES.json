@@ -1,0 +1,20 @@
+{
+  "download_date": "2026-10-25",
+  "recordings": [
+    {
+      "file": "maqam_saba.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B2%D9%81_%D9%85%D9%82%D8%A7%D9%85_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7.webm",
+      "work": "Oud improvisation in maqam Saba (modern performance of a traditional mode)",
+      "instrument": "oud with percussion",
+      "performer": "Abdulrahim (as named in the uploader's Arabic description)",
+      "uploader": "Faisal Al Otaibi (فيصل العتيبي)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "license_review": "Wikimedia Commons reviewer Dyolf77 confirmed YouTube CC BY on 2025-06-03",
+      "source_webm_sha256": "45523d40f2a72a0f08ba483ad1c4b3d6e9f2008bb17e20524c1583a7a825ff18",
+      "extraction": "ffmpeg 7.1: audio only, mono, 44100 Hz, PCM 16-bit",
+      "sha256": "07048e148be28b30d829d21732ec97ecf0ecc64e5ef5f6da7843a719152518be",
+      "uses": {"town": [0.0, 18.4], "road": [18.4, 38.5], "quiet": [38.5, 57.5]}
+    }
+  ]
+}

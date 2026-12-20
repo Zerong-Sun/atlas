@@ -1,0 +1,172 @@
+{
+  "sources": [
+    {
+      "file": "darbuka_dum.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded darbuka low strike",
+      "sha256": "9775c01e17a2713c239c552b63c3b6e9068f782c70128737390f8508f14cffb0"
+    },
+    {
+      "file": "darbuka_tak.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded darbuka rim strike",
+      "sha256": "ba755558fc30e112808a57543c8ae5d25bc09b1db3244d789fa898ff1eda0cb5"
+    },
+    {
+      "file": "frame_hit.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded frame drum open strike",
+      "sha256": "ee6c1a45edae6466ae806084a8f7502f8e47bc6b8540baafe55716049a70a67f"
+    },
+    {
+      "file": "frame_muted.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded frame drum muted strike",
+      "sha256": "e13d6fb8f9bd089f134957c8532aafaa789fba8fbfe8bf829d224e0fa3c9d29e"
+    },
+    {
+      "file": "finger_cymbal.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded finger cymbals",
+      "sha256": "6d39abaeff2a09fc8dcd366664ebad47f570c95b0e0440fde1bb6b7dbd33be32"
+    },
+    {
+      "file": "psaltery_c5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded plucked psaltery; currently unused",
+      "sha256": "d3edff4b6808e1f1319356cd5115c5740861b3435514abe32c46a5d98320ff14"
+    },
+    {
+      "file": "recorder_c5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded recorder; currently unused",
+      "sha256": "7f52cfd817d81285539eed7b1cb25121373dd2794707f987cecb8cef90bda0df"
+    },
+    {
+      "file": "tabla_dha.wav",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC BY 4.0",
+      "description": "Subodh Deolekar recorded tabla stroke dha; redistributed by tabla_app",
+      "sha256": "9cdecd49318d98d5e2d7a5cd778c45bed192febf3e789310c10f6923896c63df"
+    },
+    {
+      "file": "tabla_tin.wav",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC BY 4.0",
+      "description": "Subodh Deolekar recorded tabla stroke tin; redistributed by tabla_app",
+      "sha256": "0222277e57cf37506a953e05807c030955236437fa91e51f432197e2390b909b"
+    },
+    {
+      "file": "tabla_ta.wav",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC BY 4.0",
+      "description": "Subodh Deolekar recorded tabla stroke ta; redistributed by tabla_app",
+      "sha256": "892b73f44acc80de1a6ce8fe7248ca41283fc0827acb9f6eb9a3945c8fe8043c"
+    },
+    {
+      "file": "tabla_ge.wav",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC BY 4.0",
+      "description": "Subodh Deolekar recorded tabla stroke ge; redistributed by tabla_app",
+      "sha256": "f4bd5e8f999512145f46d68e792931226838b9fd11bf9801b65c3465e3e46f7d"
+    },
+    {
+      "file": "tabla_na.wav",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC BY 4.0",
+      "description": "Subodh Deolekar recorded tabla stroke na; redistributed by tabla_app",
+      "sha256": "797c5d27ac55ff1e3d1cd7e53f7c50d925059243b70e4d46303074ad070aac8d"
+    },
+    {
+      "file": "tanpura_sa.mp3",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC0 1.0",
+      "description": "luckylittleraven tanpura string sa; Swar Sangam hybrid, tanpura strings only",
+      "sha256": "f64bdfd46ba791eebb6459d40444417ab58fd11efa6aca28d5c446a132523edf"
+    },
+    {
+      "file": "tanpura_sa_low.mp3",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC0 1.0",
+      "description": "luckylittleraven tanpura string sa_low; Swar Sangam hybrid, tanpura strings only",
+      "sha256": "8442d32eac5e622d08cd7739bc87bb6aaa6692e804e734f8362eb5097e63f80d"
+    },
+    {
+      "file": "tanpura_pa.mp3",
+      "source": "https://github.com/SimardeepSG/tabla_app/blob/main/ATTRIBUTIONS.md",
+      "license": "CC0 1.0",
+      "description": "luckylittleraven tanpura string pa; Swar Sangam hybrid, tanpura strings only",
+      "sha256": "a3499392419eadaafe3819270bf7b7bede684dd28f6ccd0d360bb3e9419149b7"
+    },
+    {
+      "file": "jaw_harp24.wav",
+      "source": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html",
+      "license": "CC0 1.0",
+      "description": "Recorded by Eugene Vlaskin with Nivkh musician Michail Chayka and N. K. Chayka on Sakhalin; real jaw harp, not a Mongolian morin khuur or identity claim",
+      "sha256": "3a26a17f926886030eefe6986f215f0a18ef9fb4856958643f6be4a28f5846aa"
+    },
+    {
+      "file": "recorder_sustain_c5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded Baroque alto recorder C5 sustained note, for opening theme",
+      "sha256": "cfc9e251d2ad1f2febf20f7d08e732a8ffa596122840f172f5ffd1fc72b4c81b"
+    },
+    {
+      "file": "recorder_sustain_bb4.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded Baroque alto recorder pitch sample for opening theme",
+      "sha256": "a95ce4629a1415eb82a0e207df50e75f7f2a5a8aa6f4abf105b36371d99a2418"
+    },
+    {
+      "file": "recorder_sustain_d5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded Baroque alto recorder pitch sample for opening theme",
+      "sha256": "8f01762923e63e44a11aeccf2dc15692eadae7e3f57d40f4deecb65bc6341c81"
+    },
+    {
+      "file": "recorder_sustain_e5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded Baroque alto recorder pitch sample for opening theme",
+      "sha256": "8018db6c7cdbd7d85511d9d3a010a9ed8b9b06f4aa69f747c516cd288d6f9152"
+    },
+    {
+      "file": "recorder_sustain_fs4.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded Baroque alto recorder pitch sample for opening theme",
+      "sha256": "c06e6de1961371bdaec39bf63c32eff13e4405872e25f6ee60fdbb7a9592d7ad"
+    },
+    {
+      "file": "psaltery_bb4.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded plucked psaltery pitch sample for opening theme",
+      "sha256": "196517ca0961232e8264623ee3786cfa104695f063425c034d4cca61c6dd276e"
+    },
+    {
+      "file": "psaltery_d5.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded plucked psaltery pitch sample for opening theme",
+      "sha256": "7ff1e40a19ad16a5a23ada877af8113aeaf7939e25d5bcae7e801b69ad47bf9f"
+    },
+    {
+      "file": "psaltery_fs4.wav",
+      "source": "https://github.com/sgossner/VCSL",
+      "license": "CC0 1.0",
+      "description": "VCSL recorded plucked psaltery pitch sample for opening theme",
+      "sha256": "747b40dbd3a5ef04ea9d629e32564bdb84d15d86cc0d9b786e61fe48e76850d3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "download_date": "2026-10-25",
+  "recordings": [
+    {
+      "file": "paidang_sabardang.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D0%B3_%D0%A1%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B0%D2%A3_-_Paidang_Sabardang_-_traditional_mongolian_music_on_Dombra_-_Tovshuur.webm",
+      "work": "Paidang Sabardang, traditional Oirat/Torgut dance melody",
+      "instrument": "dombra / tovshuur (plucked); not morin khuur",
+      "performer": "ojutan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_webm_sha256": "61250b5f23a8043482ad297ec71144a05dcd958d1cb69369a554ac5b5d008418",
+      "extraction": "ffmpeg 7.1: audio only, mono, 44100 Hz, PCM 16-bit; source Vorbis 48000 Hz stereo",
+      "sha256": "cc8a969a7799ff27655a8e4ef707556449b2a83c0cf50d5b8d5e720cf1b9d0a3",
+      "uses": {"town": [2.5, 19.6], "road": [19.6, 36.7], "quiet": [36.7, 52.5]}
+    }
+  ]
+}
