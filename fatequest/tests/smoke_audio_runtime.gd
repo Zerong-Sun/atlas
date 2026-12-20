@@ -61,8 +61,22 @@ func run() -> void:
 	audio._on_song_turn()
 	check(audio._music_variant == 1 - latin_variant, "remaining regional songbook advances to its other tune")
 	check(AudioMood.params(AudioMood.NEUTRAL)["cutoff"] >= 19000.0 and AudioMood.params(AudioMood.LOSS)["pitch"] == 1.0, "music bus preserves presence and pitch")
+	# Only the short WAV player uses the dummy backend in this check.
+	var playback: bool = audio._playback_available
+	audio._playback_available = true
+	audio.play_voyage_cue("ev-voyage-east6-1")
+	var voice: AudioStreamPlayer = audio._voyage_player
+	check(voice.playing and voice.bus == "SFX", "story motif uses the effects bus")
+	audio.play_voyage_cue("ev-voyage-inner6-4a")
+	check(not voice.playing, "new page clears previous motif")
+	audio.play_voyage_cue("ev-voyage-inner6-4a", 1)
+	check(voice.playing and voice.stream.resource_path.ends_with("/reed.wav"), "branch-specific whistle")
 	audio.volume_db = -23.0
 	audio.muted = true
+	check(not voice.playing, "mute stops the current cue")
+	audio.play_voyage_cue("ev-voyage-coast8-2a")
+	check(not voice.playing, "muted pages stay silent")
+	audio._playback_available = playback
 	audio.load_settings()
 	check(audio.volume_db == -23.0 and audio.muted, "saved preferences load")
 	audio.volume_db = 100

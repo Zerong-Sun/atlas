@@ -398,7 +398,10 @@ func _fit_scroll() -> void:
 		centre.anchor_left = maxf(0.0, 1.0 - (width + 2 * clampf(vp.x * 0.055, 20, 104)) / vp.x)
 	var height := vp.y - 42
 	_root.add_theme_constant_override("separation", 7 if compact else 12)
-	_portrait.custom_minimum_size = Vector2(50, 64) if compact else Vector2(66, 84)
+	if _portrait.texture is AtlasTexture:
+		_portrait.custom_minimum_size = Vector2.ONE * (96 if compact else 144)
+	else:
+		_portrait.custom_minimum_size = Vector2(50, 64) if compact else Vector2(66, 84)
 	_keyboard_hint.visible = vp.x >= 780 and not _numbers.is_empty()
 	custom_minimum_size.x = width
 	var padding := get_theme_stylebox("panel").get_minimum_size().y

@@ -31,6 +31,8 @@ signal mute_changed(muted: bool)
 var muted: bool = false:
 	set(v):
 		muted = v
+		if v:
+			stop_voyage_cue()
 		var idx := AudioServer.get_bus_index(BUS_MASTER)
 		if idx >= 0:
 			AudioServer.set_bus_mute(idx, v)
@@ -60,6 +62,7 @@ var _intro_tween: Tween
 var _intro_active := false
 var _song_timer: Timer
 var _sfx: AudioSfx
+var _voyage_player: AudioStreamPlayer
 var _lp: AudioEffectLowPassFilter
 var _tweens: Array[Tween] = []
 var _playback_available := true
@@ -169,6 +172,49 @@ func sfx(kind: String) -> void:
 	if muted or not _playback_available:
 		return
 	_sfx.play(kind)
+
+
+# The text on each page carries the same information when sound is off.
+# Some sounds belong to the consequence, only after the player has acted.
+static func voyage_cue(event_id: String, result_index := -1) -> String:
+	if result_index >= 0:
+		match event_id:
+			"ev-voyage-inner6-4a": return "last_verse" if result_index == 0 else "reed"
+			"ev-voyage-east6-5bc": return "across_water"
+			"ev-voyage-coast8-5ab": return "mooring"
+		return ""
+	match event_id:
+		"ev-voyage-east6-1", "ev-voyage-east6-2b", "ev-voyage-east6-4b": return "ninth_line"
+		"ev-voyage-east6-3b": return "across_water"
+		"ev-voyage-inner6-1": return "caravan_tail"
+		"ev-voyage-inner6-5ac": return "last_verse"
+		"ev-voyage-coast8-2a": return "hull"
+		"ev-voyage-coast8-3a": return "still_water"
+	return ""
+
+
+func stop_voyage_cue() -> void:
+	if _voyage_player:
+		_voyage_player.stop()
+
+
+func play_voyage_cue(event_id: String, result_index := -1) -> void:
+	stop_voyage_cue()
+	if muted or not _playback_available:
+		return
+	var cue := voyage_cue(event_id, result_index)
+	if cue.is_empty():
+		return
+	var path := "res://assets/audio/voyage/%s.wav" % cue
+	if not ResourceLoader.exists(path):
+		return
+	if not _voyage_player:
+		_voyage_player = AudioStreamPlayer.new()
+		_voyage_player.bus = BUS_SFX
+		_voyage_player.volume_db = -5.0
+		add_child(_voyage_player)
+	_voyage_player.stream = load(path)
+	_voyage_player.play()
 
 
 static func music_rng(city_id: String, jdn: int) -> Rng:

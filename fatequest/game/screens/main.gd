@@ -1099,6 +1099,9 @@ func _build_map() -> void:
 	centre.add_child(_dialog)
 	_dialog.choice_taken.connect(_on_dialog_choice)
 	_dialog.dismissed.connect(_on_event_dismissed)
+	_dialog_layer.hidden.connect(func() -> void:
+		if _audio_ready():
+			_audio.stop_voyage_cue())
 
 	# --- market -------------------------------------------------------------
 	_market_layer = Control.new()
@@ -3202,7 +3205,9 @@ func _show_event(ev: Dictionary) -> void:
 	_dialog.show_event(ev, states, art, _pending_context())
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
-	if _audio_ready(): _audio.sfx("page")
+	if _audio_ready():
+		_audio.sfx("page")
+		_audio.play_voyage_cue(ev.id)
 
 
 func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
@@ -3240,6 +3245,8 @@ func _present_result(key: String, ev: Dictionary, index: int) -> void:
 	if not String(ev.get("id", "")).begins_with("ev-zayton-"):
 		portrait = MapArt.event_portrait(ev, String(city.get("culture", "latin")))
 	_dialog.show_result(key, ev, index, portrait)
+	if _audio_ready():
+		_audio.play_voyage_cue(String(ev.get("id", "")), index)
 
 
 func _pending_context() -> String:

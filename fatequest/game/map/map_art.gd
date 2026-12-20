@@ -304,9 +304,41 @@ static func job_portrait(job_id: String, culture: String) -> Texture2D:
 
 ## An event describes an encounter, not necessarily a person. Stable ids or
 ## explicit authored bindings decide its face; localized title/slot never do.
+# Rows are stories, columns are two characters and a clue. Never reveal an
+# object on the city card until the previous page has introduced it.
+const VOYAGE_PLATES := {
+	"east6": {"1":0, "2a":1, "2b":0, "3a":2, "3b":1, "4a":1, "4b":0, "5ac":1, "5ad":0, "5bc":1, "5bd":1},
+	"inner6": {"1":3, "2a":4, "2b":4, "3a":4, "3b":4, "4a":5, "4b":4, "5ac":4, "5ad":3, "5bc":4, "5bd":4},
+	"coast8": {"1":6, "2a":7, "2b":6, "3a":7, "3b":6, "4a":7, "4b":6, "5aa":8, "5ab":8, "5ba":6, "5bb":7},
+}
+static var _plates := {}
+
+
+static func _voyage_plate(id: String) -> Texture2D:
+	var row: Dictionary = VOYAGE_PLATES.get(id.get_slice("-", 2), {})
+	var index: int = row.get(id.get_slice("-", 3), -1)
+	if index < 0:
+		return null
+	if not _plates.has(index):
+		const PATH := "res://assets/art/voyage-plates.png"
+		if not ResourceLoader.exists(PATH):
+			return null
+		var plate := AtlasTexture.new()
+		plate.atlas = load(PATH)
+		if plate.atlas == null:
+			return null
+		var side := plate.atlas.get_width() / 3.0
+		var origin := Vector2(index % 3, floori(index / 3.0)) * side
+		plate.region = Rect2(origin, Vector2.ONE * side).grow(-3)
+		plate.filter_clip = true
+		_plates[index] = plate
+	return _plates[index]
+
+
 static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> Texture2D:
 	_ensure_portrait_map()
-	var binding := _portrait_entry("events", _art_text(ev.get("id", "")))
+	var id := _art_text(ev.get("id", ""))
+	var binding := _portrait_entry("events", id)
 	var art: Variant = ev.get("art", {})
 	var character_id := _art_text(ev.get("characterId", ev.get("retainerId", "")))
 	var character := _art_dict(_retainers.get(character_id, {}))
@@ -323,6 +355,8 @@ static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> 
 	if not job.is_empty():
 		var jobs := _portrait_entry("jobs", culture)
 		return _audited_portrait(_art_text(jobs.get(job, "")), _art_text(ev.get("gender", "")))
+	if id.begins_with("ev-voyage-") and id.get_slice_count("-") == 4:
+		return _voyage_plate(id)
 	return null
 
 
