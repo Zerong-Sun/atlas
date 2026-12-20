@@ -37,11 +37,11 @@ for (const [id, events] of [...arcs].sort(([a],[b]) => a.localeCompare(b, "en", 
       return dict[key(e)];
     })).size));
   const title = zh[events.get("1").title].replace(/^远行 · /,"");
-  const shared = counts.some(([body,action]) => body === 1 && action === 1);
+  const shared = counts.some(([body,action,result]) => [body,action,result].some(n => n !== 4));
   lines.push([id,title,stops.join(" → "),...counts.map(c => c.join(" / ")),shared ? "改写末幕" : "通读"]);
-  if (shared) for (const e of ends) {
+  if (id.startsWith("coast")) for (const e of ends) {
     const c = e.choices[0];
-    queue.push([e.id,zh[c.label],zh[c.resultText].replace(/\n+/g," "),e.body,c.label]);
+    queue.push([e.id,zh[e.body],zh[c.label],zh[c.resultText].replace(/\n+/g," ")]);
   }
 }
 function table(headers,rows) {
@@ -52,6 +52,6 @@ function table(headers,rows) {
 console.log("# 五城远行逐线复核\n");
 console.log("含剧透。每列数字依次为同一条线四个末幕中，正文、行动按钮、结果各有几种不同写法。逐字比较只筛查重复，仍需核对人物与因果。\n");
 table(["编号","首幕","路线","中文","英文","下一步"],lines);
-console.log("\n## 共用末幕正文和行动的分支（"+queue.length+" 场）\n");
-console.log("保留已写好的结果。依据第一城和第四城的决定，补出与结果衔接的现场和动作。双语键在 [coast-voyages](../content/story/coast-voyages/)。\n");
-table(["事件","当前行动","已有结果","待改正文键","待改行动键"],queue);
+console.log("\n## 沿海末幕（"+queue.length+" 场）\n");
+console.log("首个字母对应第一城的选择，第二个字母对应第四城的选择，a 为第一项，b 为第二项。对照[中文](../content/story/coast-voyages/zh.md)与[英文](../content/story/coast-voyages/en.md)。\n");
+table(["事件","现场","行动","回应"],queue);

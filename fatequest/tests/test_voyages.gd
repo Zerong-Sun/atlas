@@ -60,9 +60,14 @@ func _init() -> void:
 						check(active.is_empty(), scene.id)
 						check(Logbook.entries(s, db, true) == [scene], scene.id + " finished")
 						if scene.id.begins_with("ev-voyage-coast"):
+							var suffix: String = "5" + ["a", "b"][first] + ["a", "b"][turn]
+							check(scene.id == String(start.id).trim_suffix("1") + suffix, scene.id + " branch after reload")
 							var expected := _coast_ending(String(scene.id).get_slice("-", 2))
 							check(ending.best(s).id == expected, scene.id + " regional ending")
 							coast_outcomes += 1
+						var paid := s.coins
+						check(scene not in machine.candidates("site", s), scene.id + " once after reload")
+						check(not machine.choose(scene, 0, s, rng).resolved and s.coins == paid, scene.id + " duplicate payout")
 						endings[scene.id] = true
 						break
 					check(active.size() == 1, scene.id + " journal")

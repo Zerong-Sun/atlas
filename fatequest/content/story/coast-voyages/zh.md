@@ -2,607 +2,607 @@
 unit: coast-voyages
 lang: zh
 source: en
-source_rev: aba4a6555fc0
-status: draft
+source_rev: 3e02b2ce9b85
+status: translated
 stamps:
   port.coast1.1.0: 40abbbbafe9c
-  port.coast1.1.0.result: 4f6102d3b547
+  port.coast1.1.0.result: 5e7fe9c30a33
   port.coast1.1.1: dac33be8eb99
-  port.coast1.1.1.result: 4f6102d3b547
+  port.coast1.1.1.result: a6925b3d1606
   port.coast1.1.body: 93b0ac984c11
   port.coast1.1.title: a59a9ce83921
   port.coast1.2a.0: a15f17ff912d
-  port.coast1.2a.0.result: 3ee6b831149d
+  port.coast1.2a.0.result: 2d590a8d8376
   port.coast1.2a.body: 5852ed719d4d
   port.coast1.2a.title: 1bd591200a07
   port.coast1.2b.0: 33facda69208
-  port.coast1.2b.0.result: 3ee6b831149d
+  port.coast1.2b.0.result: 63b4d9cb0bcd
   port.coast1.2b.body: 15a705525a82
   port.coast1.2b.title: 1bd591200a07
   port.coast1.3a.0: 8541252e4fdd
-  port.coast1.3a.0.result: ce2ffaea2bf4
+  port.coast1.3a.0.result: ffcf9f9274c7
   port.coast1.3a.body: 1ec4f54365e9
   port.coast1.3a.title: 517fe09e646a
   port.coast1.3b.0: d69093459721
-  port.coast1.3b.0.result: ce2ffaea2bf4
+  port.coast1.3b.0.result: 829cae111e29
   port.coast1.3b.body: e8426d028e4d
   port.coast1.3b.title: 517fe09e646a
   port.coast1.4a.0: 800f28eaebed
-  port.coast1.4a.0.result: 4e8d78f42af4
+  port.coast1.4a.0.result: c42835632b2b
   port.coast1.4a.1: 75c69d408ae7
-  port.coast1.4a.1.result: 4e8d78f42af4
+  port.coast1.4a.1.result: eef3f110114c
   port.coast1.4a.body: 8dee46ab3b71
   port.coast1.4a.title: e7a1701bf2c5
   port.coast1.4b.0: 800f28eaebed
-  port.coast1.4b.0.result: 4e8d78f42af4
+  port.coast1.4b.0.result: 628dc3dfddbf
   port.coast1.4b.1: 75c69d408ae7
-  port.coast1.4b.1.result: 4e8d78f42af4
+  port.coast1.4b.1.result: c778aa479509
   port.coast1.4b.body: accf24b0df97
   port.coast1.4b.title: e7a1701bf2c5
-  port.coast1.5aa.body: b6f5dafe9ad7
-  port.coast1.5aa.close: f5bf62e242de
+  port.coast1.5aa.body: 4eb6d8a62484
+  port.coast1.5aa.close: bcf6c2c622c2
   port.coast1.5aa.close.result: da867929610e
   port.coast1.5aa.title: a52c83b6bd6d
-  port.coast1.5ab.body: b6f5dafe9ad7
-  port.coast1.5ab.close: f5bf62e242de
+  port.coast1.5ab.body: e1433eca90b6
+  port.coast1.5ab.close: 7c19c7c0ee8d
   port.coast1.5ab.close.result: 7d98c8f4e2a0
   port.coast1.5ab.title: a52c83b6bd6d
-  port.coast1.5ba.body: b6f5dafe9ad7
-  port.coast1.5ba.close: f5bf62e242de
+  port.coast1.5ba.body: e938d7961efe
+  port.coast1.5ba.close: b7528a45f96b
   port.coast1.5ba.close.result: 80d46afce513
   port.coast1.5ba.title: a52c83b6bd6d
-  port.coast1.5bb.body: b6f5dafe9ad7
-  port.coast1.5bb.close: f5bf62e242de
+  port.coast1.5bb.body: b3040b4bc477
+  port.coast1.5bb.close: 56f2102917d1
   port.coast1.5bb.close.result: 8e880ce3909b
   port.coast1.5bb.title: a52c83b6bd6d
   port.coast10.1.0: efd55e1479f5
-  port.coast10.1.0.result: d8c2f8b9fa3e
+  port.coast10.1.0.result: 0e146bbc813e
   port.coast10.1.1: 0ab8ff2b672a
-  port.coast10.1.1.result: d8c2f8b9fa3e
+  port.coast10.1.1.result: c032919ad0d7
   port.coast10.1.body: c160f2c13d1b
   port.coast10.1.title: 54740ce00a3e
   port.coast10.2a.0: 3a0c88169927
-  port.coast10.2a.0.result: d3b13db07e56
+  port.coast10.2a.0.result: b1a8a9e9bf8f
   port.coast10.2a.body: 77af0278ebfe
   port.coast10.2a.title: 80cc0d5432c0
   port.coast10.2b.0: c8455a271837
-  port.coast10.2b.0.result: d3b13db07e56
+  port.coast10.2b.0.result: 520ac9aa9d16
   port.coast10.2b.body: 145b2e1cd4a4
   port.coast10.2b.title: 80cc0d5432c0
   port.coast10.3a.0: 7418150e9ef9
-  port.coast10.3a.0.result: e22023638e10
+  port.coast10.3a.0.result: 8c15995e239a
   port.coast10.3a.body: a9ce196ffad5
   port.coast10.3a.title: 7b9ae521a3be
   port.coast10.3b.0: 2591f6d65835
-  port.coast10.3b.0.result: e22023638e10
+  port.coast10.3b.0.result: f591438a3b8b
   port.coast10.3b.body: 53f766d7d2d3
   port.coast10.3b.title: 7b9ae521a3be
   port.coast10.4a.0: 49c25fd3cd72
-  port.coast10.4a.0.result: e65149b1ccca
+  port.coast10.4a.0.result: e264e3689211
   port.coast10.4a.1: 0aae8883e37c
-  port.coast10.4a.1.result: e65149b1ccca
+  port.coast10.4a.1.result: 56ae2bbc92fe
   port.coast10.4a.body: e0c539cc73b3
   port.coast10.4a.title: fc0f4317f6c1
   port.coast10.4b.0: 49c25fd3cd72
-  port.coast10.4b.0.result: e65149b1ccca
+  port.coast10.4b.0.result: 39dedacda3aa
   port.coast10.4b.1: 0aae8883e37c
-  port.coast10.4b.1.result: e65149b1ccca
+  port.coast10.4b.1.result: c8f39df0fa61
   port.coast10.4b.body: d3e77b58c04f
   port.coast10.4b.title: fc0f4317f6c1
-  port.coast10.5aa.body: 133b65d60693
-  port.coast10.5aa.close: f5bf62e242de
+  port.coast10.5aa.body: 7995360211cd
+  port.coast10.5aa.close: 763f01cdd465
   port.coast10.5aa.close.result: f9d637b2f4ae
   port.coast10.5aa.title: 86af1b0193b1
-  port.coast10.5ab.body: 133b65d60693
-  port.coast10.5ab.close: f5bf62e242de
+  port.coast10.5ab.body: a010c688ac59
+  port.coast10.5ab.close: 7d539789c2e8
   port.coast10.5ab.close.result: 6868063ce725
   port.coast10.5ab.title: 86af1b0193b1
-  port.coast10.5ba.body: 133b65d60693
-  port.coast10.5ba.close: f5bf62e242de
+  port.coast10.5ba.body: 453c9794e6d1
+  port.coast10.5ba.close: 1e3b43a21baa
   port.coast10.5ba.close.result: 43900273aff5
   port.coast10.5ba.title: 86af1b0193b1
-  port.coast10.5bb.body: 133b65d60693
-  port.coast10.5bb.close: f5bf62e242de
+  port.coast10.5bb.body: 735863f67c13
+  port.coast10.5bb.close: 9e214575af04
   port.coast10.5bb.close.result: 52253ea38727
   port.coast10.5bb.title: 86af1b0193b1
   port.coast11.1.0: 6b89532d53dc
-  port.coast11.1.0.result: 2602bdbcc2fa
+  port.coast11.1.0.result: 7f546ee5f82f
   port.coast11.1.1: 2fc9745d111d
-  port.coast11.1.1.result: 2602bdbcc2fa
+  port.coast11.1.1.result: 7fee66c47a50
   port.coast11.1.body: 09a28ea3291c
   port.coast11.1.title: 3775a2e887b9
   port.coast11.2a.0: 0feec87a359d
-  port.coast11.2a.0.result: b55561891a59
+  port.coast11.2a.0.result: 78ed773ee868
   port.coast11.2a.body: 29ddba9ee7d6
   port.coast11.2a.title: 157d13049b87
   port.coast11.2b.0: 6800c9be6e91
-  port.coast11.2b.0.result: b55561891a59
+  port.coast11.2b.0.result: 9ef9d51f56a5
   port.coast11.2b.body: 98a51b43e04a
   port.coast11.2b.title: 157d13049b87
   port.coast11.3a.0: b4a3d7b445dd
-  port.coast11.3a.0.result: e138716a3db6
+  port.coast11.3a.0.result: 522dddcd7b25
   port.coast11.3a.body: c698b1ba778d
   port.coast11.3a.title: 842697852f1f
   port.coast11.3b.0: 93aa7d821394
-  port.coast11.3b.0.result: e138716a3db6
+  port.coast11.3b.0.result: 4fc58a38b07c
   port.coast11.3b.body: 3b79637252db
   port.coast11.3b.title: 842697852f1f
   port.coast11.4a.0: 6e1cddcb206e
-  port.coast11.4a.0.result: 00c60b78791b
+  port.coast11.4a.0.result: 13d67320d550
   port.coast11.4a.1: cf5b762bca1e
-  port.coast11.4a.1.result: 00c60b78791b
+  port.coast11.4a.1.result: 0c882e6c4268
   port.coast11.4a.body: 33ad2d403988
   port.coast11.4a.title: 26906182cfbb
   port.coast11.4b.0: 6e1cddcb206e
-  port.coast11.4b.0.result: 00c60b78791b
+  port.coast11.4b.0.result: bf0a2b99c080
   port.coast11.4b.1: cf5b762bca1e
-  port.coast11.4b.1.result: 00c60b78791b
+  port.coast11.4b.1.result: d78a8bef4717
   port.coast11.4b.body: 2babc5c7980e
   port.coast11.4b.title: 26906182cfbb
-  port.coast11.5aa.body: cfa9beb9d86e
-  port.coast11.5aa.close: f5bf62e242de
+  port.coast11.5aa.body: c540e658c666
+  port.coast11.5aa.close: d14188bee3fe
   port.coast11.5aa.close.result: 1900d6c9091e
   port.coast11.5aa.title: 9b6d81cca2c5
-  port.coast11.5ab.body: cfa9beb9d86e
-  port.coast11.5ab.close: f5bf62e242de
+  port.coast11.5ab.body: 64b32ff20749
+  port.coast11.5ab.close: bfd3936aa244
   port.coast11.5ab.close.result: ba2a4e812892
   port.coast11.5ab.title: 9b6d81cca2c5
-  port.coast11.5ba.body: cfa9beb9d86e
-  port.coast11.5ba.close: f5bf62e242de
+  port.coast11.5ba.body: 2b10190b2ec1
+  port.coast11.5ba.close: e5cce42fe4ed
   port.coast11.5ba.close.result: a84afaf8054d
   port.coast11.5ba.title: 9b6d81cca2c5
-  port.coast11.5bb.body: cfa9beb9d86e
-  port.coast11.5bb.close: f5bf62e242de
+  port.coast11.5bb.body: 880e6c354d64
+  port.coast11.5bb.close: 8882ba84f498
   port.coast11.5bb.close.result: 2f0e41bc60b4
   port.coast11.5bb.title: 9b6d81cca2c5
   port.coast12.1.0: 27931f889cc0
-  port.coast12.1.0.result: c74d2fff9604
+  port.coast12.1.0.result: fe8a83b8de2e
   port.coast12.1.1: 539d9e7387a9
-  port.coast12.1.1.result: c74d2fff9604
+  port.coast12.1.1.result: fc703d92afc3
   port.coast12.1.body: 6fa7f5b78288
   port.coast12.1.title: 52f0e4383d84
   port.coast12.2a.0: bb3c7b175e4a
-  port.coast12.2a.0.result: e4d87fd909ff
+  port.coast12.2a.0.result: b6f017ac9223
   port.coast12.2a.body: aef636af22ea
   port.coast12.2a.title: a22c0451520d
   port.coast12.2b.0: 2bcd9e8bcbed
-  port.coast12.2b.0.result: e4d87fd909ff
+  port.coast12.2b.0.result: 784f2221ba9f
   port.coast12.2b.body: 410477eaf68a
   port.coast12.2b.title: a22c0451520d
   port.coast12.3a.0: 79ec9f2a2c83
-  port.coast12.3a.0.result: baf7e9be8835
+  port.coast12.3a.0.result: 3c9e7a8522f1
   port.coast12.3a.body: ae13e9a093aa
   port.coast12.3a.title: f13010275a35
   port.coast12.3b.0: 7609bfbcbb41
-  port.coast12.3b.0.result: baf7e9be8835
+  port.coast12.3b.0.result: 67ecb4eecc19
   port.coast12.3b.body: 70094e1ac138
   port.coast12.3b.title: f13010275a35
   port.coast12.4a.0: b7f842095ab7
-  port.coast12.4a.0.result: 3acf94f253bd
+  port.coast12.4a.0.result: 506fc051bec0
   port.coast12.4a.1: f52a38a25922
-  port.coast12.4a.1.result: 3acf94f253bd
+  port.coast12.4a.1.result: 8d4028f05e63
   port.coast12.4a.body: 83955e1dd54c
   port.coast12.4a.title: 0f1c4553007e
   port.coast12.4b.0: b7f842095ab7
-  port.coast12.4b.0.result: 3acf94f253bd
+  port.coast12.4b.0.result: f62c0a1bb016
   port.coast12.4b.1: f52a38a25922
-  port.coast12.4b.1.result: 3acf94f253bd
+  port.coast12.4b.1.result: 25260b88a86a
   port.coast12.4b.body: 7dad104c9093
   port.coast12.4b.title: 0f1c4553007e
-  port.coast12.5aa.body: 3ec7ae7aab21
-  port.coast12.5aa.close: f5bf62e242de
+  port.coast12.5aa.body: a374e8da3a9b
+  port.coast12.5aa.close: 5fa342f3f523
   port.coast12.5aa.close.result: d6e70b98996d
   port.coast12.5aa.title: 3e9c57d4e279
-  port.coast12.5ab.body: 3ec7ae7aab21
-  port.coast12.5ab.close: f5bf62e242de
+  port.coast12.5ab.body: 2b8be3eed644
+  port.coast12.5ab.close: e74f93813733
   port.coast12.5ab.close.result: f111e40a8bf4
   port.coast12.5ab.title: 3e9c57d4e279
-  port.coast12.5ba.body: 3ec7ae7aab21
-  port.coast12.5ba.close: f5bf62e242de
+  port.coast12.5ba.body: 383cd733207c
+  port.coast12.5ba.close: 0ab3f2894dd4
   port.coast12.5ba.close.result: 0e3388b2af5b
   port.coast12.5ba.title: 3e9c57d4e279
-  port.coast12.5bb.body: 3ec7ae7aab21
-  port.coast12.5bb.close: f5bf62e242de
+  port.coast12.5bb.body: 1c0307297a9f
+  port.coast12.5bb.close: 4dec529e520a
   port.coast12.5bb.close.result: 49da2686ff3c
   port.coast12.5bb.title: 3e9c57d4e279
   port.coast2.1.0: d83c441517ca
-  port.coast2.1.0.result: 5ecf8fde77b3
+  port.coast2.1.0.result: 929a64d2905b
   port.coast2.1.1: 8f3700294e14
-  port.coast2.1.1.result: 5ecf8fde77b3
+  port.coast2.1.1.result: aeaa6efc31ae
   port.coast2.1.body: 90dfa5832c66
   port.coast2.1.title: 258d1c059c00
   port.coast2.2a.0: b5d682d389e5
-  port.coast2.2a.0.result: 0aec0241c907
+  port.coast2.2a.0.result: 2763e770ec10
   port.coast2.2a.body: 989392ba2ab5
   port.coast2.2a.title: 596bcd18f545
   port.coast2.2b.0: b5dad98ef33c
-  port.coast2.2b.0.result: 0aec0241c907
+  port.coast2.2b.0.result: dce97ce5c9d8
   port.coast2.2b.body: 6f46fd9aa9b6
   port.coast2.2b.title: 596bcd18f545
   port.coast2.3a.0: cacdeb299945
-  port.coast2.3a.0.result: b5192c84a1e1
+  port.coast2.3a.0.result: fe37d08769fd
   port.coast2.3a.body: f6b599e10a93
   port.coast2.3a.title: d55ff2ea0b23
   port.coast2.3b.0: 1b0feef7cf22
-  port.coast2.3b.0.result: b5192c84a1e1
+  port.coast2.3b.0.result: bad31fbf811a
   port.coast2.3b.body: 624a059a7fcb
   port.coast2.3b.title: d55ff2ea0b23
   port.coast2.4a.0: 92beb4815cda
-  port.coast2.4a.0.result: 02d72882678a
+  port.coast2.4a.0.result: 9e14df44acb7
   port.coast2.4a.1: d5ba8a7b7af6
-  port.coast2.4a.1.result: 02d72882678a
+  port.coast2.4a.1.result: b034e594d6eb
   port.coast2.4a.body: 2287a0182477
   port.coast2.4a.title: f590a4e92998
   port.coast2.4b.0: 92beb4815cda
-  port.coast2.4b.0.result: 02d72882678a
+  port.coast2.4b.0.result: 5b5962fcaaea
   port.coast2.4b.1: d5ba8a7b7af6
-  port.coast2.4b.1.result: 02d72882678a
+  port.coast2.4b.1.result: 7d3cff83b35c
   port.coast2.4b.body: 0d55e04f1e1b
   port.coast2.4b.title: f590a4e92998
-  port.coast2.5aa.body: 675f199c1dc8
-  port.coast2.5aa.close: f5bf62e242de
+  port.coast2.5aa.body: 31430f693106
+  port.coast2.5aa.close: c54cb4f91075
   port.coast2.5aa.close.result: 09b5054036cc
   port.coast2.5aa.title: e5f163ce849a
-  port.coast2.5ab.body: 675f199c1dc8
-  port.coast2.5ab.close: f5bf62e242de
+  port.coast2.5ab.body: cbb882749e04
+  port.coast2.5ab.close: e133d0dbb2e3
   port.coast2.5ab.close.result: c8ed38017fd0
   port.coast2.5ab.title: e5f163ce849a
-  port.coast2.5ba.body: 675f199c1dc8
-  port.coast2.5ba.close: f5bf62e242de
+  port.coast2.5ba.body: a5579cd1bdcd
+  port.coast2.5ba.close: 1eac710c9b9e
   port.coast2.5ba.close.result: fa178b98b60a
   port.coast2.5ba.title: e5f163ce849a
-  port.coast2.5bb.body: 675f199c1dc8
-  port.coast2.5bb.close: f5bf62e242de
+  port.coast2.5bb.body: 247ca95dac17
+  port.coast2.5bb.close: 8e6523717da9
   port.coast2.5bb.close.result: 86922d557bd5
   port.coast2.5bb.title: e5f163ce849a
   port.coast3.1.0: ec726e391dad
-  port.coast3.1.0.result: 254f2a29485b
+  port.coast3.1.0.result: b35ce6b32864
   port.coast3.1.1: 9cc6619e6c31
-  port.coast3.1.1.result: 254f2a29485b
+  port.coast3.1.1.result: 809a9bb92aeb
   port.coast3.1.body: 9b5d3352f0b1
   port.coast3.1.title: 00d5c52f89b5
   port.coast3.2a.0: 5e2e3270eb13
-  port.coast3.2a.0.result: 2091e65afdb7
+  port.coast3.2a.0.result: e353d6c95751
   port.coast3.2a.body: f33ac1acba0a
   port.coast3.2a.title: 0d22e6aa3639
   port.coast3.2b.0: 745ecbf2766b
-  port.coast3.2b.0.result: 2091e65afdb7
+  port.coast3.2b.0.result: 5c433e1eb6f8
   port.coast3.2b.body: 83913ac4f381
   port.coast3.2b.title: 0d22e6aa3639
   port.coast3.3a.0: 0cb1dfaaa821
-  port.coast3.3a.0.result: 06af178644ec
+  port.coast3.3a.0.result: 4a2d007adcb3
   port.coast3.3a.body: efaf0796943d
   port.coast3.3a.title: 0ee81429fcaa
   port.coast3.3b.0: 9449b4b6ecaa
-  port.coast3.3b.0.result: 06af178644ec
+  port.coast3.3b.0.result: aa5e044e0530
   port.coast3.3b.body: ecd6679fd597
   port.coast3.3b.title: 0ee81429fcaa
   port.coast3.4a.0: 885d55191031
-  port.coast3.4a.0.result: ea626618bd52
+  port.coast3.4a.0.result: 2bc71c845c4a
   port.coast3.4a.1: fe1c1ba02ddb
-  port.coast3.4a.1.result: ea626618bd52
+  port.coast3.4a.1.result: 41e65bf19b9b
   port.coast3.4a.body: 0ed0b4b35ef7
   port.coast3.4a.title: b0e099cc7704
   port.coast3.4b.0: 885d55191031
-  port.coast3.4b.0.result: ea626618bd52
+  port.coast3.4b.0.result: f76d1771a368
   port.coast3.4b.1: fe1c1ba02ddb
-  port.coast3.4b.1.result: ea626618bd52
+  port.coast3.4b.1.result: f4b2e4176730
   port.coast3.4b.body: 63e9129c6cb0
   port.coast3.4b.title: b0e099cc7704
-  port.coast3.5aa.body: ebe58d0ff923
-  port.coast3.5aa.close: f5bf62e242de
+  port.coast3.5aa.body: 2effd56a66eb
+  port.coast3.5aa.close: 3f71dc9223d5
   port.coast3.5aa.close.result: 85f24e6ceada
   port.coast3.5aa.title: 198a3680bd16
-  port.coast3.5ab.body: ebe58d0ff923
-  port.coast3.5ab.close: f5bf62e242de
+  port.coast3.5ab.body: e636a5771d43
+  port.coast3.5ab.close: 563d0f9fb76c
   port.coast3.5ab.close.result: 76b8af7c4fb3
   port.coast3.5ab.title: 198a3680bd16
-  port.coast3.5ba.body: ebe58d0ff923
-  port.coast3.5ba.close: f5bf62e242de
+  port.coast3.5ba.body: eca492c78e15
+  port.coast3.5ba.close: 1754750c55c2
   port.coast3.5ba.close.result: 3be76b87f9f6
   port.coast3.5ba.title: 198a3680bd16
-  port.coast3.5bb.body: ebe58d0ff923
-  port.coast3.5bb.close: f5bf62e242de
+  port.coast3.5bb.body: e0151a0ad993
+  port.coast3.5bb.close: fb385b5c3c2f
   port.coast3.5bb.close.result: cb513e31a2c7
   port.coast3.5bb.title: 198a3680bd16
   port.coast4.1.0: 48de56fe7e29
-  port.coast4.1.0.result: 13e9a725a174
+  port.coast4.1.0.result: ee401ee30454
   port.coast4.1.1: 4072fa0f3968
-  port.coast4.1.1.result: 13e9a725a174
+  port.coast4.1.1.result: 6f4ac31bbdec
   port.coast4.1.body: f68e28f3ea33
   port.coast4.1.title: f33b512a06bd
   port.coast4.2a.0: 83b09a25e58d
-  port.coast4.2a.0.result: e994c596b3fc
+  port.coast4.2a.0.result: b697db04df49
   port.coast4.2a.body: 20bd6f0d6006
   port.coast4.2a.title: 6e7803f418f9
   port.coast4.2b.0: c793b91c614b
-  port.coast4.2b.0.result: e994c596b3fc
+  port.coast4.2b.0.result: c50f66949284
   port.coast4.2b.body: c79b479413ea
   port.coast4.2b.title: 6e7803f418f9
   port.coast4.3a.0: c3e2a02539a7
-  port.coast4.3a.0.result: e022f7409426
+  port.coast4.3a.0.result: 2a01ffb82d59
   port.coast4.3a.body: 4efddd82c240
   port.coast4.3a.title: c30d76f2578c
   port.coast4.3b.0: 8018ddbc3bc2
-  port.coast4.3b.0.result: e022f7409426
+  port.coast4.3b.0.result: a3198a036ac7
   port.coast4.3b.body: 4abed3d65e95
   port.coast4.3b.title: c30d76f2578c
   port.coast4.4a.0: f4cfda73474d
-  port.coast4.4a.0.result: 25af3a2f1de0
+  port.coast4.4a.0.result: 1123802454fd
   port.coast4.4a.1: 154d1cdfe761
-  port.coast4.4a.1.result: 25af3a2f1de0
+  port.coast4.4a.1.result: 37dfe430114f
   port.coast4.4a.body: 66cadcd68947
   port.coast4.4a.title: cfe842bf0018
   port.coast4.4b.0: f4cfda73474d
-  port.coast4.4b.0.result: 25af3a2f1de0
+  port.coast4.4b.0.result: 023c3f0d9236
   port.coast4.4b.1: 154d1cdfe761
-  port.coast4.4b.1.result: 25af3a2f1de0
+  port.coast4.4b.1.result: f3a154b6601f
   port.coast4.4b.body: 3dcdb2d284d6
   port.coast4.4b.title: cfe842bf0018
-  port.coast4.5aa.body: 77d8248edada
-  port.coast4.5aa.close: f5bf62e242de
+  port.coast4.5aa.body: ad3638f6f322
+  port.coast4.5aa.close: 6a8db66ffc74
   port.coast4.5aa.close.result: 14be66bcf70e
   port.coast4.5aa.title: f3f1fe5dc015
-  port.coast4.5ab.body: 77d8248edada
-  port.coast4.5ab.close: f5bf62e242de
+  port.coast4.5ab.body: 7e71a119fe1d
+  port.coast4.5ab.close: 17aeeaec3d02
   port.coast4.5ab.close.result: a759fdc1dbd3
   port.coast4.5ab.title: f3f1fe5dc015
-  port.coast4.5ba.body: 77d8248edada
-  port.coast4.5ba.close: f5bf62e242de
+  port.coast4.5ba.body: 35e0695091aa
+  port.coast4.5ba.close: 1de5fa00ff4d
   port.coast4.5ba.close.result: 488dd66e2466
   port.coast4.5ba.title: f3f1fe5dc015
-  port.coast4.5bb.body: 77d8248edada
-  port.coast4.5bb.close: f5bf62e242de
+  port.coast4.5bb.body: 14b62a07e5e9
+  port.coast4.5bb.close: a6a24da02eee
   port.coast4.5bb.close.result: b4f5056b68e7
   port.coast4.5bb.title: f3f1fe5dc015
   port.coast5.1.0: f6d5a7c3c690
-  port.coast5.1.0.result: 8a0aa4405111
+  port.coast5.1.0.result: 09c127a7c6d2
   port.coast5.1.1: c03199848c25
-  port.coast5.1.1.result: 8a0aa4405111
+  port.coast5.1.1.result: 7079398477ad
   port.coast5.1.body: 49f5187e9896
   port.coast5.1.title: 3f5894a347b2
   port.coast5.2a.0: 097f241c92e1
-  port.coast5.2a.0.result: 8da8125a0d3f
+  port.coast5.2a.0.result: 47b3d4109f7e
   port.coast5.2a.body: 6822bf0484ff
   port.coast5.2a.title: 2bf31f56b3e0
   port.coast5.2b.0: cd2273e8add9
-  port.coast5.2b.0.result: 8da8125a0d3f
+  port.coast5.2b.0.result: b9b10dfe8927
   port.coast5.2b.body: 240f59d69bd5
   port.coast5.2b.title: 2bf31f56b3e0
   port.coast5.3a.0: 6580379ca181
-  port.coast5.3a.0.result: b7bcbb15317b
+  port.coast5.3a.0.result: fc02018b00cd
   port.coast5.3a.body: 2b9b86b227db
   port.coast5.3a.title: 3584efcc23e1
   port.coast5.3b.0: 4fbe28b1f723
-  port.coast5.3b.0.result: b7bcbb15317b
+  port.coast5.3b.0.result: 64aaa4a15f80
   port.coast5.3b.body: c29ee06ffe43
   port.coast5.3b.title: 3584efcc23e1
   port.coast5.4a.0: 34f2d5dd6402
-  port.coast5.4a.0.result: b815e6a7787b
+  port.coast5.4a.0.result: bba6c3c73a45
   port.coast5.4a.1: 05f616323e27
-  port.coast5.4a.1.result: b815e6a7787b
+  port.coast5.4a.1.result: eecb45598d9b
   port.coast5.4a.body: b079ad22f12c
   port.coast5.4a.title: 50e8388ba528
   port.coast5.4b.0: 34f2d5dd6402
-  port.coast5.4b.0.result: b815e6a7787b
+  port.coast5.4b.0.result: 069b15745102
   port.coast5.4b.1: 05f616323e27
-  port.coast5.4b.1.result: b815e6a7787b
+  port.coast5.4b.1.result: d2b6992fce6f
   port.coast5.4b.body: 0081b2cab72d
   port.coast5.4b.title: 50e8388ba528
-  port.coast5.5aa.body: 25032cfce747
-  port.coast5.5aa.close: f5bf62e242de
+  port.coast5.5aa.body: 7d6ea9da4ec7
+  port.coast5.5aa.close: 2d870995fd47
   port.coast5.5aa.close.result: e6b65a6a183e
   port.coast5.5aa.title: 0b34a2bda4b3
-  port.coast5.5ab.body: 25032cfce747
-  port.coast5.5ab.close: f5bf62e242de
+  port.coast5.5ab.body: 05c2e7942898
+  port.coast5.5ab.close: 893198bc74a3
   port.coast5.5ab.close.result: 1be4934d7eb3
   port.coast5.5ab.title: 0b34a2bda4b3
-  port.coast5.5ba.body: 25032cfce747
-  port.coast5.5ba.close: f5bf62e242de
+  port.coast5.5ba.body: 1002a0fcd538
+  port.coast5.5ba.close: 9bff90b5f619
   port.coast5.5ba.close.result: 9b278e6653e4
   port.coast5.5ba.title: 0b34a2bda4b3
-  port.coast5.5bb.body: 25032cfce747
-  port.coast5.5bb.close: f5bf62e242de
+  port.coast5.5bb.body: 5d3715459e56
+  port.coast5.5bb.close: 2617bf229e3c
   port.coast5.5bb.close.result: 5bc838ef13d5
   port.coast5.5bb.title: 0b34a2bda4b3
   port.coast6.1.0: 90423c2407b6
-  port.coast6.1.0.result: 64583b0807f4
+  port.coast6.1.0.result: b5c130aa9361
   port.coast6.1.1: b89fbd8ab0ff
-  port.coast6.1.1.result: 64583b0807f4
+  port.coast6.1.1.result: 0e013c22e4ca
   port.coast6.1.body: 44505b9f286c
   port.coast6.1.title: 5b5dc7b6cec8
   port.coast6.2a.0: dc243d2ed478
-  port.coast6.2a.0.result: b19904329337
+  port.coast6.2a.0.result: 1327d01b63af
   port.coast6.2a.body: 295e5d696663
   port.coast6.2a.title: a9d81931e957
   port.coast6.2b.0: 8ed604cb5037
-  port.coast6.2b.0.result: b19904329337
+  port.coast6.2b.0.result: bec55c64455a
   port.coast6.2b.body: 61563f96b351
   port.coast6.2b.title: a9d81931e957
   port.coast6.3a.0: 729d829dc9dd
-  port.coast6.3a.0.result: 3520bb8cdc04
+  port.coast6.3a.0.result: 9540adad90bf
   port.coast6.3a.body: d40b6c01ee7c
   port.coast6.3a.title: 7700601b0bc2
   port.coast6.3b.0: e938e7b6698b
-  port.coast6.3b.0.result: 3520bb8cdc04
+  port.coast6.3b.0.result: 7cedd90c0d1b
   port.coast6.3b.body: 086f67f8203c
   port.coast6.3b.title: 7700601b0bc2
   port.coast6.4a.0: ed00ba4cbce0
-  port.coast6.4a.0.result: 8dbfeb609112
+  port.coast6.4a.0.result: 90648043a051
   port.coast6.4a.1: 85718ce28ddb
-  port.coast6.4a.1.result: 8dbfeb609112
+  port.coast6.4a.1.result: 51b6dabfae49
   port.coast6.4a.body: fc459bd5158a
   port.coast6.4a.title: ddf94d44c0dd
   port.coast6.4b.0: ed00ba4cbce0
-  port.coast6.4b.0.result: 8dbfeb609112
+  port.coast6.4b.0.result: 2429fa97dd8f
   port.coast6.4b.1: 85718ce28ddb
-  port.coast6.4b.1.result: 8dbfeb609112
+  port.coast6.4b.1.result: 13a7f472bc83
   port.coast6.4b.body: 61e2435a724f
   port.coast6.4b.title: ddf94d44c0dd
-  port.coast6.5aa.body: e58e73f11d40
-  port.coast6.5aa.close: f5bf62e242de
+  port.coast6.5aa.body: 236c930779ed
+  port.coast6.5aa.close: d1531f483435
   port.coast6.5aa.close.result: d2e8ec82d61e
   port.coast6.5aa.title: b889c643940b
-  port.coast6.5ab.body: e58e73f11d40
-  port.coast6.5ab.close: f5bf62e242de
+  port.coast6.5ab.body: d511e17b24dc
+  port.coast6.5ab.close: 6c84735037e2
   port.coast6.5ab.close.result: 0941f18d60b3
   port.coast6.5ab.title: b889c643940b
-  port.coast6.5ba.body: e58e73f11d40
-  port.coast6.5ba.close: f5bf62e242de
+  port.coast6.5ba.body: 2f25217f89e9
+  port.coast6.5ba.close: ebb42bbc9a06
   port.coast6.5ba.close.result: e19082901d62
   port.coast6.5ba.title: b889c643940b
-  port.coast6.5bb.body: e58e73f11d40
-  port.coast6.5bb.close: f5bf62e242de
+  port.coast6.5bb.body: 6f5ab58754c9
+  port.coast6.5bb.close: b41c26e3df78
   port.coast6.5bb.close.result: b564e28065da
   port.coast6.5bb.title: b889c643940b
   port.coast7.1.0: 227f5d0d8f96
-  port.coast7.1.0.result: 33a9ba7069f5
+  port.coast7.1.0.result: 3b04b9657b5c
   port.coast7.1.1: 6a3c4dfdff49
-  port.coast7.1.1.result: 33a9ba7069f5
+  port.coast7.1.1.result: e7e542b7a82a
   port.coast7.1.body: c961bba6a253
   port.coast7.1.title: bb1ae4d91889
   port.coast7.2a.0: 7c036ebcb28e
-  port.coast7.2a.0.result: a7a51c762fa1
+  port.coast7.2a.0.result: cbd4100844f3
   port.coast7.2a.body: 7b88a1ed73b0
   port.coast7.2a.title: e1b0ab57e8ff
   port.coast7.2b.0: b3b7f6bee77c
-  port.coast7.2b.0.result: a7a51c762fa1
+  port.coast7.2b.0.result: a9a0569b470e
   port.coast7.2b.body: b96bef7967bb
   port.coast7.2b.title: e1b0ab57e8ff
   port.coast7.3a.0: dd034cdaeb17
-  port.coast7.3a.0.result: e72f1acde14c
+  port.coast7.3a.0.result: fd84a7301c14
   port.coast7.3a.body: 0d53a62352de
   port.coast7.3a.title: 8cc7ce978ce0
   port.coast7.3b.0: d65560818c81
-  port.coast7.3b.0.result: e72f1acde14c
+  port.coast7.3b.0.result: cb00f3fb39fd
   port.coast7.3b.body: 3c0a29b3dafa
   port.coast7.3b.title: 8cc7ce978ce0
   port.coast7.4a.0: 17cef1de8847
-  port.coast7.4a.0.result: bc4c14e4dd14
+  port.coast7.4a.0.result: d4017b35deb5
   port.coast7.4a.1: 252c0a5509bf
-  port.coast7.4a.1.result: bc4c14e4dd14
+  port.coast7.4a.1.result: 84fe27377e5b
   port.coast7.4a.body: 3af4ec1c6ef9
   port.coast7.4a.title: 21a3e4f3acb3
   port.coast7.4b.0: 17cef1de8847
-  port.coast7.4b.0.result: bc4c14e4dd14
+  port.coast7.4b.0.result: 9d4557caadf7
   port.coast7.4b.1: 252c0a5509bf
-  port.coast7.4b.1.result: bc4c14e4dd14
+  port.coast7.4b.1.result: dc1164334592
   port.coast7.4b.body: 5d22b6f2d5ec
   port.coast7.4b.title: 21a3e4f3acb3
-  port.coast7.5aa.body: 211565d58f59
-  port.coast7.5aa.close: f5bf62e242de
+  port.coast7.5aa.body: 7ff8a4a12bc1
+  port.coast7.5aa.close: 625b2ea4bcb9
   port.coast7.5aa.close.result: 9739501d82d1
   port.coast7.5aa.title: dd3149fb6776
-  port.coast7.5ab.body: 211565d58f59
-  port.coast7.5ab.close: f5bf62e242de
+  port.coast7.5ab.body: d69007ab9abb
+  port.coast7.5ab.close: a7a7770fd80e
   port.coast7.5ab.close.result: 9fe76f0f6b54
   port.coast7.5ab.title: dd3149fb6776
-  port.coast7.5ba.body: 211565d58f59
-  port.coast7.5ba.close: f5bf62e242de
+  port.coast7.5ba.body: 3dc1e8cc247a
+  port.coast7.5ba.close: 3fc7d209d24e
   port.coast7.5ba.close.result: ce4280e9ad0b
   port.coast7.5ba.title: dd3149fb6776
-  port.coast7.5bb.body: 211565d58f59
-  port.coast7.5bb.close: f5bf62e242de
+  port.coast7.5bb.body: a9db2c0b8e81
+  port.coast7.5bb.close: 9034a5f48635
   port.coast7.5bb.close.result: 7832fe0a10fd
   port.coast7.5bb.title: dd3149fb6776
   port.coast8.1.0: ac62e4cd5b47
-  port.coast8.1.0.result: e88d00b269ef
+  port.coast8.1.0.result: 08e94fc5a1a4
   port.coast8.1.1: de0d25f00140
-  port.coast8.1.1.result: e88d00b269ef
+  port.coast8.1.1.result: 23a827c1f92f
   port.coast8.1.body: 3304aa6591c5
   port.coast8.1.title: 7ca18370a4f6
   port.coast8.2a.0: 22e319a48a27
-  port.coast8.2a.0.result: 8368797c346b
+  port.coast8.2a.0.result: 939cd7ed3948
   port.coast8.2a.body: 2a17af80d9f6
   port.coast8.2a.title: fac7dcd8a7c1
   port.coast8.2b.0: 3327d13c9f3c
-  port.coast8.2b.0.result: 8368797c346b
+  port.coast8.2b.0.result: 1b2917589f7b
   port.coast8.2b.body: b9180981f4b7
   port.coast8.2b.title: fac7dcd8a7c1
   port.coast8.3a.0: cc09fe0cd2b7
-  port.coast8.3a.0.result: b7f727407750
+  port.coast8.3a.0.result: e5db916d8cfd
   port.coast8.3a.body: cff04a304589
   port.coast8.3a.title: bfe4cd29fabb
   port.coast8.3b.0: 26a14f0999ba
-  port.coast8.3b.0.result: b7f727407750
+  port.coast8.3b.0.result: 218592dcad25
   port.coast8.3b.body: 85d54dc572b3
   port.coast8.3b.title: bfe4cd29fabb
   port.coast8.4a.0: 3475576abcda
-  port.coast8.4a.0.result: 4e43aa29c8c6
+  port.coast8.4a.0.result: d8bed635927d
   port.coast8.4a.1: 6b9dac9a70d8
-  port.coast8.4a.1.result: 4e43aa29c8c6
+  port.coast8.4a.1.result: a63d5a806525
   port.coast8.4a.body: 711b10336afc
   port.coast8.4a.title: 912c7a49ef9a
   port.coast8.4b.0: 3475576abcda
-  port.coast8.4b.0.result: 4e43aa29c8c6
+  port.coast8.4b.0.result: d82eec9e2d8c
   port.coast8.4b.1: 6b9dac9a70d8
-  port.coast8.4b.1.result: 4e43aa29c8c6
+  port.coast8.4b.1.result: 8f2b4a0cbee6
   port.coast8.4b.body: 1edd61233326
   port.coast8.4b.title: 912c7a49ef9a
-  port.coast8.5aa.body: 1e27fc4f0812
-  port.coast8.5aa.close: f5bf62e242de
+  port.coast8.5aa.body: 6a01ec149246
+  port.coast8.5aa.close: 8fb1a5cad26e
   port.coast8.5aa.close.result: 9989456607a0
   port.coast8.5aa.title: 65e69692d849
-  port.coast8.5ab.body: 1e27fc4f0812
-  port.coast8.5ab.close: f5bf62e242de
+  port.coast8.5ab.body: 30aae97b575d
+  port.coast8.5ab.close: 1ea9ccda35bb
   port.coast8.5ab.close.result: 27c1200ef1b5
   port.coast8.5ab.title: 65e69692d849
-  port.coast8.5ba.body: 1e27fc4f0812
-  port.coast8.5ba.close: f5bf62e242de
+  port.coast8.5ba.body: 0863fdc75bfc
+  port.coast8.5ba.close: 393616edddcd
   port.coast8.5ba.close.result: 6afe80a69692
   port.coast8.5ba.title: 65e69692d849
-  port.coast8.5bb.body: 1e27fc4f0812
-  port.coast8.5bb.close: f5bf62e242de
+  port.coast8.5bb.body: 291c5ffe4e44
+  port.coast8.5bb.close: a4c1427abed8
   port.coast8.5bb.close.result: 686ceef95d3a
   port.coast8.5bb.title: 65e69692d849
   port.coast9.1.0: 6a3ebb54585f
-  port.coast9.1.0.result: 1577dc31683e
+  port.coast9.1.0.result: f2ceb4676085
   port.coast9.1.1: 229d8283db51
-  port.coast9.1.1.result: 1577dc31683e
+  port.coast9.1.1.result: 492a1f949ac6
   port.coast9.1.body: cfdfd89edc17
   port.coast9.1.title: e686d2644bc3
   port.coast9.2a.0: e5e290a2b089
-  port.coast9.2a.0.result: cdadc79d2510
+  port.coast9.2a.0.result: 9949ed7697f0
   port.coast9.2a.body: 4620b129f02d
   port.coast9.2a.title: 508c335084cf
   port.coast9.2b.0: 4d19044641ea
-  port.coast9.2b.0.result: cdadc79d2510
+  port.coast9.2b.0.result: 4982d92dd08c
   port.coast9.2b.body: 083953e55732
   port.coast9.2b.title: 508c335084cf
   port.coast9.3a.0: c9050851c2d2
-  port.coast9.3a.0.result: 3755dc16f8cc
+  port.coast9.3a.0.result: 4f362a2b3fe0
   port.coast9.3a.body: 7e26b11ad84a
   port.coast9.3a.title: 710f6fea3217
   port.coast9.3b.0: b49cde04bf02
-  port.coast9.3b.0.result: 3755dc16f8cc
+  port.coast9.3b.0.result: f516df2f45a2
   port.coast9.3b.body: cfae10f6ea8b
   port.coast9.3b.title: 710f6fea3217
   port.coast9.4a.0: fff6d4ad6990
-  port.coast9.4a.0.result: c1d0b43ccfa0
+  port.coast9.4a.0.result: c1f15370b58f
   port.coast9.4a.1: c2e5cf4c5be2
-  port.coast9.4a.1.result: c1d0b43ccfa0
+  port.coast9.4a.1.result: 7e17f7db4fa5
   port.coast9.4a.body: 503c2f0172ec
   port.coast9.4a.title: 93bcc1d553ab
   port.coast9.4b.0: fff6d4ad6990
-  port.coast9.4b.0.result: c1d0b43ccfa0
+  port.coast9.4b.0.result: 74dc69962f49
   port.coast9.4b.1: c2e5cf4c5be2
-  port.coast9.4b.1.result: c1d0b43ccfa0
+  port.coast9.4b.1.result: 10071e02243d
   port.coast9.4b.body: be2bfcd4fddc
   port.coast9.4b.title: 93bcc1d553ab
-  port.coast9.5aa.body: 826be5295374
-  port.coast9.5aa.close: f5bf62e242de
+  port.coast9.5aa.body: 9de004c5d905
+  port.coast9.5aa.close: 969e54928c4b
   port.coast9.5aa.close.result: 794f7070098c
   port.coast9.5aa.title: eaca2b888ef2
-  port.coast9.5ab.body: 826be5295374
-  port.coast9.5ab.close: f5bf62e242de
+  port.coast9.5ab.body: 030ecfe0489a
+  port.coast9.5ab.close: 1e434ceeb292
   port.coast9.5ab.close.result: 1ce27305abec
   port.coast9.5ab.title: eaca2b888ef2
-  port.coast9.5ba.body: 826be5295374
-  port.coast9.5ba.close: f5bf62e242de
+  port.coast9.5ba.body: 49b3570eaeb4
+  port.coast9.5ba.close: 173e0704a998
   port.coast9.5ba.close.result: 5101a6233529
   port.coast9.5ba.title: eaca2b888ef2
-  port.coast9.5bb.body: 826be5295374
-  port.coast9.5bb.close: f5bf62e242de
+  port.coast9.5bb.body: ce02b8cf527b
+  port.coast9.5bb.close: 6b2f938906a7
   port.coast9.5bb.close.result: 3ea6cd243e45
   port.coast9.5bb.title: eaca2b888ef2
 ---
@@ -613,6 +613,8 @@ stamps:
 
 ## port.coast1.1.0.result
 
+信封鼓起小小一块。露琪娅用拇指按了按，还是没按平。
+
 下一站 · 米兰。到了城里，找《一颗歪珠子》。
 
 ## port.coast1.1.1
@@ -620,6 +622,8 @@ stamps:
 把扁珠穿在匣子的封绳上
 
 ## port.coast1.1.1.result
+
+露琪娅把匣子转了半圈，好让那颗珠子朝外。
 
 下一站 · 米兰。到了城里，找《一颗歪珠子》。
 
@@ -637,6 +641,8 @@ stamps:
 
 ## port.coast1.2a.0.result
 
+纸一折，炭粉印出另一颗一模一样的扁珠。
+
 下一站 · 热那亚。到了城里，找《一颗歪珠子》。
 
 ## port.coast1.2a.body
@@ -652,6 +658,8 @@ stamps:
 把封绳绕在手腕上
 
 ## port.coast1.2b.0.result
+
+绣娘伸出手来，同你比了比手腕的粗细。
 
 下一站 · 热那亚。到了城里，找《一颗歪珠子》。
 
@@ -669,6 +677,8 @@ stamps:
 
 ## port.coast1.3a.0.result
 
+姑母塞给你一小卷线。“用这根。别叫她挑粗的。”
+
 下一站 · 比萨。到了城里，找《一颗歪珠子》。
 
 ## port.coast1.3a.body
@@ -684,6 +694,8 @@ stamps:
 问问薄绸经不经穿
 
 ## port.coast1.3b.0.result
+
+姑母屈起胳膊，让你看看铜扣磨白的那一圈。
 
 下一站 · 比萨。到了城里，找《一颗歪珠子》。
 
@@ -701,6 +713,8 @@ stamps:
 
 ## port.coast1.4a.0.result
 
+墨干了，表亲把木扣扣在名字正上方。
+
 下一站 · 佛罗伦萨。到了城里，找《一颗歪珠子》。
 
 ## port.coast1.4a.1
@@ -708,6 +722,8 @@ stamps:
 只留回信地址，让她自己决定署名
 
 ## port.coast1.4a.1.result
+
+表亲抄了一份地址，压在裁剩的绸子下面。
 
 下一站 · 佛罗伦萨。到了城里，找《一颗歪珠子》。
 
@@ -725,6 +741,8 @@ stamps:
 
 ## port.coast1.4b.0.result
 
+隔着薄绸，露琪娅的名字从两面都看得见。
+
 下一站 · 佛罗伦萨。到了城里，找《一颗歪珠子》。
 
 ## port.coast1.4b.1
@@ -732,6 +750,8 @@ stamps:
 只留回信地址，让她自己决定署名
 
 ## port.coast1.4b.1.result
+
+表亲把纸条缝在袖里，扁珠底下空空的。
 
 下一站 · 佛罗伦萨。到了城里，找《一颗歪珠子》。
 
@@ -745,11 +765,11 @@ stamps:
 
 ## port.coast1.5aa.body
 
-佛罗伦萨。一颗歪珠子的最后一页。
+佛罗伦萨的裁缝扯了扯袖线。这回线没断。他提笔蘸墨，指着木扣问：“我该找谁订货？”
 
 ## port.coast1.5aa.close
 
-翻到末页
+把样袖上露琪娅的名字指给他看
 
 ## port.coast1.5aa.close.result
 
@@ -761,11 +781,11 @@ stamps:
 
 ## port.coast1.5ab.body
 
-佛罗伦萨。一颗歪珠子的最后一页。
+裁缝摸着磨圆的扣眼，把样袖翻了个遍。袖里只有一个回信地址。“这是谁家的手艺？”
 
 ## port.coast1.5ab.close
 
-翻到末页
+请他照地址寄去两片同样的绸子
 
 ## port.coast1.5ab.close.result
 
@@ -777,11 +797,11 @@ stamps:
 
 ## port.coast1.5ba.body
 
-佛罗伦萨。一颗歪珠子的最后一页。
+佛罗伦萨的裁缝扣好袖口，在桌上写了半页账。手腕底下那颗扁珠，他一次也没挪过。
 
 ## port.coast1.5ba.close
 
-翻到末页
+请他在订单上照抄袖口的署名
 
 ## port.coast1.5ba.close.result
 
@@ -793,11 +813,11 @@ stamps:
 
 ## port.coast1.5bb.body
 
-佛罗伦萨。一颗歪珠子的最后一页。
+裁缝把那颗玻璃扣翻过来，背面光溜溜的。“日后要是跟别家的混在一起，凭什么认呢？”
 
 ## port.coast1.5bb.close
 
-翻到末页
+把这个问题寄回给露琪娅
 
 ## port.coast1.5bb.close.result
 
@@ -813,6 +833,8 @@ stamps:
 
 ## port.coast10.1.0.result
 
+萨米洗净了手才肯卷布，白格上连个指印也没留下。
+
 下一站 · 木尔坦。到了城里，找《蓝布上的空格》。
 
 ## port.coast10.1.1
@@ -820,6 +842,8 @@ stamps:
 请萨米在白边绣上他的铺记
 
 ## port.coast10.1.1.result
+
+萨米在白边上缝了三针，蓝线头藏在最后一针底下。
 
 下一站 · 木尔坦。到了城里，找《蓝布上的空格》。
 
@@ -837,6 +861,8 @@ stamps:
 
 ## port.coast10.2a.0.result
 
+行商把圆印往手心里一按。歪的地方还真像个月牙。
+
 下一站 · 拉合尔。到了城里，找《蓝布上的空格》。
 
 ## port.coast10.2a.body
@@ -852,6 +878,8 @@ stamps:
 和他一起往东走
 
 ## port.coast10.2b.0.result
+
+少年抢着背布卷，每过一道桥都要停下来摸一摸那三针。
 
 下一站 · 拉合尔。到了城里，找《蓝布上的空格》。
 
@@ -869,6 +897,8 @@ stamps:
 
 ## port.coast10.3a.0.result
 
+刻工把船印塞给你，说用完还给那位老人就行。
+
 下一站 · 德列（德里）。到了城里，找《蓝布上的空格》。
 
 ## port.coast10.3a.body
@@ -884,6 +914,8 @@ stamps:
 沿着旧本子上的图往下找
 
 ## port.coast10.3b.0.result
+
+少年把走过的地方一页页折起，井和树渐渐少了。
 
 下一站 · 德列（德里）。到了城里，找《蓝布上的空格》。
 
@@ -901,6 +933,8 @@ stamps:
 
 ## port.coast10.4a.0.result
 
+老人拿圆印试了试大小，又往旁边让出半格。
+
 下一站 · 迦尸（瓦拉纳西）。到了城里，找《蓝布上的空格》。
 
 ## port.coast10.4a.1
@@ -908,6 +942,8 @@ stamps:
 在格子里画出染工的双手
 
 ## port.coast10.4a.1.result
+
+老人问你还记不记得萨米哪几根指头染得最深。
 
 下一站 · 迦尸（瓦拉纳西）。到了城里，找《蓝布上的空格》。
 
@@ -925,6 +961,8 @@ stamps:
 
 ## port.coast10.4b.0.result
 
+少年蘸足了墨，等着看头一条渡船靠岸。
+
 下一站 · 迦尸（瓦拉纳西）。到了城里，找《蓝布上的空格》。
 
 ## port.coast10.4b.1
@@ -932,6 +970,8 @@ stamps:
 在格子里画出染工的双手
 
 ## port.coast10.4b.1.result
+
+少年把笔留给你，自己去找一块能铺开长布的地方。
 
 下一站 · 迦尸（瓦拉纳西）。到了城里，找《蓝布上的空格》。
 
@@ -945,11 +985,11 @@ stamps:
 
 ## port.coast10.5aa.body
 
-迦尸（瓦拉纳西）。蓝布上的空格的最后一页。
+恒河边，老人从袋里摸出那枚歪圆印，在蓝布上比来比去。白格刚够并排按下两枚印。
 
 ## port.coast10.5aa.close
 
-翻到末页
+把拉合尔的船印按在格子一侧
 
 ## port.coast10.5aa.close.result
 
@@ -961,11 +1001,11 @@ stamps:
 
 ## port.coast10.5ab.body
 
-迦尸（瓦拉纳西）。蓝布上的空格的最后一页。
+蓝布在石阶上铺开。老人把小船印藏回掌心。“这回要刻个什么路标？”你想起萨米摊布时指缝里的蓝。
 
 ## port.coast10.5ab.close
 
-翻到末页
+在白格里勾出萨米的两只手
 
 ## port.coast10.5ab.close.result
 
@@ -977,11 +1017,11 @@ stamps:
 
 ## port.coast10.5ba.body
 
-迦尸（瓦拉纳西）。蓝布上的空格的最后一页。
+少年在铺记旁画了条船，举起来同渡口那条真船比。掌船的人在岸下伸长脖子，越看越皱眉。
 
 ## port.coast10.5ba.close
 
-翻到末页
+把布递下去，借船家一支笔
 
 ## port.coast10.5ba.close.result
 
@@ -993,11 +1033,11 @@ stamps:
 
 ## port.coast10.5bb.body
 
-迦尸（瓦拉纳西）。蓝布上的空格的最后一页。
+少年把旧本子翻到最后一页。爷爷画的井、树和渡口已经挤满了布，只有铺记边上还空着一小块。
 
 ## port.coast10.5bb.close
 
-翻到末页
+沿着铺记画下染工的十根手指
 
 ## port.coast10.5bb.close.result
 
@@ -1013,6 +1053,8 @@ stamps:
 
 ## port.coast11.1.0.result
 
+玛娅拽了拽鼓带。小袋晃了两下，没掉。
+
 下一站 · 吉大港。到了城里，找《雨落在鼓里》。
 
 ## port.coast11.1.1
@@ -1020,6 +1062,8 @@ stamps:
 照原样封鼓，试试它的声音
 
 ## port.coast11.1.1.result
+
+鼓皮刚绷紧，玛娅就把耳朵贴了上来。
 
 下一站 · 吉大港。到了城里，找《雨落在鼓里》。
 
@@ -1037,6 +1081,8 @@ stamps:
 
 ## port.coast11.2a.0.result
 
+你用一角软布垫住碗沿，又把陶人放回袋底。
+
 下一站 · 加勒。到了城里，找《雨落在鼓里》。
 
 ## port.coast11.2a.body
@@ -1052,6 +1098,8 @@ stamps:
 请她再哼一次
 
 ## port.coast11.2b.0.result
+
+唱到最后，她抬手敲了一下舱板。
 
 下一站 · 加勒。到了城里，找《雨落在鼓里》。
 
@@ -1069,6 +1117,8 @@ stamps:
 
 ## port.coast11.3a.0.result
 
+孩子试着往碗里倒了点水。这回一滴也没漏。
+
 下一站 · 科伦坡。到了城里，找《雨落在鼓里》。
 
 ## port.coast11.3a.body
@@ -1084,6 +1134,8 @@ stamps:
 听清曲子停下时那一响
 
 ## port.coast11.3b.0.result
+
+你把鼓翻了个面。那一声也跟着换了地方。
 
 下一站 · 科伦坡。到了城里，找《雨落在鼓里》。
 
@@ -1101,6 +1153,8 @@ stamps:
 
 ## port.coast11.4a.0.result
 
+陶工塞来一张厚纸。包到最后，还能摸出小碗的轮廓。
+
 下一站 · 俱蓝（奎隆）。到了城里，找《雨落在鼓里》。
 
 ## port.coast11.4a.1
@@ -1108,6 +1162,8 @@ stamps:
 把陶人系到外侧，让碗轻敲鼓框
 
 ## port.coast11.4a.1.result
+
+你把绳结往上提了一点，免得小碗碰个不停。
 
 下一站 · 俱蓝（奎隆）。到了城里，找《雨落在鼓里》。
 
@@ -1125,6 +1181,8 @@ stamps:
 
 ## port.coast11.4b.0.result
 
+鼓师重新绷紧鼓皮。雨又下起来，这回停得干干净净。
+
 下一站 · 俱蓝（奎隆）。到了城里，找《雨落在鼓里》。
 
 ## port.coast11.4b.1
@@ -1132,6 +1190,8 @@ stamps:
 把陶人系到外侧，让碗轻敲鼓框
 
 ## port.coast11.4b.1.result
+
+鼓师系好最后一个结，腾出一根手指让你试试碗沿。
 
 下一站 · 俱蓝（奎隆）。到了城里，找《雨落在鼓里》。
 
@@ -1145,11 +1205,11 @@ stamps:
 
 ## port.coast11.5aa.body
 
-俱蓝（奎隆）。雨落在鼓里的最后一页。
+俱蓝的屋檐下，妹妹接过小包，先问那袋种子还在不在。你把袋口一松，几颗种子沿着陶人脚底的刻痕滚过去。
 
 ## port.coast11.5aa.close
 
-翻到末页
+把陶人翻过来，请她认一认长短刻痕
 
 ## port.coast11.5aa.close.result
 
@@ -1161,11 +1221,11 @@ stamps:
 
 ## port.coast11.5ab.body
 
-俱蓝（奎隆）。雨落在鼓里的最后一页。
+鼓带里的种子沙沙作响。妹妹摸到外面系着的陶人，轻轻摇了一下。小碗离鼓框只差一指。
 
 ## port.coast11.5ab.close
 
-翻到末页
+放松一截绳，让碗沿碰到鼓框
 
 ## port.coast11.5ab.close.result
 
@@ -1177,11 +1237,11 @@ stamps:
 
 ## port.coast11.5ba.body
 
-俱蓝（奎隆）。雨落在鼓里的最后一页。
+妹妹把鼓斜过来。种子滚了一阵，她却一直侧着头。“雨停了，后头还该有一声呀。”小纸包就在你手里。
 
 ## port.coast11.5ba.close
 
-翻到末页
+把纸包搁在她摊开的手心
 
 ## port.coast11.5ba.close.result
 
@@ -1193,11 +1253,11 @@ stamps:
 
 ## port.coast11.5bb.body
 
-俱蓝（奎隆）。雨落在鼓里的最后一页。
+屋外晴得晃眼。妹妹只把鼓翻了个面，门口就有个孩子伸出手去接雨。小陶碗在鼓框边晃着。
 
 ## port.coast11.5bb.close
 
-翻到末页
+等种子滚完，再让小碗碰响最后一下
 
 ## port.coast11.5bb.close.result
 
@@ -1213,6 +1273,8 @@ stamps:
 
 ## port.coast12.1.0.result
 
+老人把瓢柄转过来，让你握住磨得最亮的那一段。
+
 下一站 · 亚丁。到了城里，找《一瓢水的债》。
 
 ## port.coast12.1.1
@@ -1220,6 +1282,8 @@ stamps:
 请他把当时的情景原原本本讲一遍
 
 ## port.coast12.1.1.result
+
+老人讲到一半，脱下鞋来，比画那点水能浸到哪里。
 
 下一站 · 亚丁。到了城里，找《一瓢水的债》。
 
@@ -1237,6 +1301,8 @@ stamps:
 
 ## port.coast12.2a.0.result
 
+铜匠嫌你画得太小，抢过笔把鱼尾添到了下一页。
+
 下一站 · 索科特拉岛。到了城里，找《一瓢水的债》。
 
 ## port.coast12.2a.body
@@ -1252,6 +1318,8 @@ stamps:
 沿路打听那位把鞋泡进水里的哈桑
 
 ## port.coast12.2b.0.result
+
+老水手指了指脚底。“见着他，替我问问那双鞋走了多远。”
 
 下一站 · 索科特拉岛。到了城里，找《一瓢水的债》。
 
@@ -1269,6 +1337,8 @@ stamps:
 
 ## port.coast12.3a.0.result
 
+鱼商翻到送货那页，指给你看收货人画的小船。
+
 下一站 · 马斯喀特。到了城里，找《一瓢水的债》。
 
 ## port.coast12.3a.body
@@ -1284,6 +1354,8 @@ stamps:
 到港口去找小船长
 
 ## port.coast12.3b.0.result
+
+老妇人把鞋底拍干净，叫你认准鞋尖那两道红线。
 
 下一站 · 马斯喀特。到了城里，找《一瓢水的债》。
 
@@ -1301,6 +1373,8 @@ stamps:
 
 ## port.coast12.4a.0.result
 
+船长把瓢递回来。“头一瓢你舀。爹要是问起我，就说船还在路上。”
+
 下一站 · 忽鲁谟斯。到了城里，找《一瓢水的债》。
 
 ## port.coast12.4a.1
@@ -1308,6 +1382,8 @@ stamps:
 在码头给刚上岸的人备一缸水，请哈桑来分
 
 ## port.coast12.4a.1.result
+
+船长替你量了一截绳，正好够从缸沿垂到缸底。
 
 下一站 · 忽鲁谟斯。到了城里，找《一瓢水的债》。
 
@@ -1325,6 +1401,8 @@ stamps:
 
 ## port.coast12.4b.0.result
 
+你应了他，连那双鞋也留在栈房里。
+
 下一站 · 忽鲁谟斯。到了城里，找《一瓢水的债》。
 
 ## port.coast12.4b.1
@@ -1332,6 +1410,8 @@ stamps:
 在码头给刚上岸的人备一缸水，请哈桑来分
 
 ## port.coast12.4b.1.result
+
+船长问清了摆水缸的地方，赶在潮水转向前回了船上。
 
 下一站 · 忽鲁谟斯。到了城里，找《一瓢水的债》。
 
@@ -1345,11 +1425,11 @@ stamps:
 
 ## port.coast12.5aa.body
 
-忽鲁谟斯。一瓢水的债的最后一页。
+忽鲁谟斯的哈桑摸了摸耳边的缺口，又摸摸瓢底的三枚钉。“三十年了，这瓢还盛得住水？”
 
 ## port.coast12.5aa.close
 
-翻到末页
+把铜瓢盛得满满的，双手递过去
 
 ## port.coast12.5aa.close.result
 
@@ -1361,11 +1441,11 @@ stamps:
 
 ## port.coast12.5ab.body
 
-忽鲁谟斯。一瓢水的债的最后一页。
+缸里的水才挑满，头一批客人已经下船。哈桑捞起旧铜瓢左右看了看，问有没有一截结实的绳。
 
 ## port.coast12.5ab.close
 
-翻到末页
+把绳子穿过瓢柄，另一头递给哈桑
 
 ## port.coast12.5ab.close.result
 
@@ -1377,11 +1457,11 @@ stamps:
 
 ## port.coast12.5ba.body
 
-忽鲁谟斯。一瓢水的债的最后一页。
+哈桑听完吉达老人托你讲的往事，低下头去看你的鞋。你把那双小皮鞋的事咽了回去。
 
 ## port.coast12.5ba.close
 
-翻到末页
+舀一瓢水给他，替老人道谢
 
 ## port.coast12.5ba.close.result
 
@@ -1393,11 +1473,11 @@ stamps:
 
 ## port.coast12.5bb.body
 
-忽鲁谟斯。一瓢水的债的最后一页。
+哈桑在栈桥边摆好水缸。远处驶来的船上，船长正是那个求你保密的人。哈桑招手叫你来帮忙。
 
 ## port.coast12.5bb.close
 
-翻到末页
+同哈桑一道，给上岸的人分水
 
 ## port.coast12.5bb.close.result
 
@@ -1413,6 +1493,8 @@ stamps:
 
 ## port.coast2.1.0.result
 
+六人各在袋口打了一个结。年纪最小的那个使劲又拉了一把。
+
 下一站 · 布鲁日。到了城里，找《第七个歌手》。
 
 ## port.coast2.1.1
@@ -1420,6 +1502,8 @@ stamps:
 让六个人各唱一句，把新编的歌词带给老师
 
 ## port.coast2.1.1.result
+
+第五个人忘了词。等他想起来，第六个已经替他编好了。
 
 下一站 · 布鲁日。到了城里，找《第七个歌手》。
 
@@ -1437,6 +1521,8 @@ stamps:
 
 ## port.coast2.2a.0.result
 
+锡钱掉在桌上，响得比别的钱都轻。
+
 下一站 · 巴黎。到了城里，找《第七个歌手》。
 
 ## port.coast2.2a.body
@@ -1452,6 +1538,8 @@ stamps:
 记下两个版本的歌词
 
 ## port.coast2.2b.0.result
+
+你把“潮”和“酒”挤在一处，笔尖差点戳破了纸。
 
 下一站 · 巴黎。到了城里，找《第七个歌手》。
 
@@ -1469,6 +1557,8 @@ stamps:
 
 ## port.coast2.3a.0.result
 
+唱的人都停了，你的手还想再敲一下。
+
 下一站 · 米兰。到了城里，找《第七个歌手》。
 
 ## port.coast2.3a.body
@@ -1484,6 +1574,8 @@ stamps:
 收好院门的草图
 
 ## port.coast2.3b.0.result
+
+小个子追出一条街，给门上添了一排钉子。
 
 下一站 · 米兰。到了城里，找《第七个歌手》。
 
@@ -1501,6 +1593,8 @@ stamps:
 
 ## port.coast2.4a.0.result
 
+阿涅丝要你到了酒馆，先把最靠前的一桌空出来。
+
 下一站 · 威尼斯。到了城里，找《第七个歌手》。
 
 ## port.coast2.4a.1
@@ -1508,6 +1602,8 @@ stamps:
 请她独自唱完最早的调子
 
 ## port.coast2.4a.1.result
+
+阿涅丝问你借了根细线，一圈圈绕在锡钱上。
 
 下一站 · 威尼斯。到了城里，找《第七个歌手》。
 
@@ -1525,6 +1621,8 @@ stamps:
 
 ## port.coast2.4b.0.result
 
+阿涅丝把第三句圈起来。“就从这儿放他们进来。”
+
 下一站 · 威尼斯。到了城里，找《第七个歌手》。
 
 ## port.coast2.4b.1
@@ -1532,6 +1630,8 @@ stamps:
 请她独自唱完最早的调子
 
 ## port.coast2.4b.1.result
+
+她把六张纸收好。“怕我忘了原词？我可还记得头一场雨。”
 
 下一站 · 威尼斯。到了城里，找《第七个歌手》。
 
@@ -1545,11 +1645,11 @@ stamps:
 
 ## port.coast2.5aa.body
 
-威尼斯。第七个歌手的最后一页。
+威尼斯的酒馆里，阿涅丝用锡钱在桌上敲了六下。水手们等着第七下，她却朝你眨了眨眼。
 
 ## port.coast2.5aa.close
 
-翻到末页
+敲一下杯沿，把尾句让给水手
 
 ## port.coast2.5aa.close.result
 
@@ -1561,11 +1661,11 @@ stamps:
 
 ## port.coast2.5ab.body
 
-威尼斯。第七个歌手的最后一页。
+临开唱，阿涅丝从钱袋里抽出那根细线。窗边风正好，她摸了摸窗框上的旧钉子。
 
 ## port.coast2.5ab.close
 
-翻到末页
+把锡钱穿好，退到台下听她独唱
 
 ## port.coast2.5ab.close.result
 
@@ -1577,11 +1677,11 @@ stamps:
 
 ## port.coast2.5ba.body
 
-威尼斯。第七个歌手的最后一页。
+唱到第三句，阿涅丝把“水”字拖得老长。靠门那桌已经为前一个字吵了起来。
 
 ## port.coast2.5ba.close
 
-翻到末页
+请两桌各唱一遍自己的词
 
 ## port.coast2.5ba.close.result
 
@@ -1593,11 +1693,11 @@ stamps:
 
 ## port.coast2.5bb.body
 
-威尼斯。第七个歌手的最后一页。
+六句新词摆在琴凳上，阿涅丝一张张翻过去，白面朝上。“想听我头一回教他们唱的那支吗？”
 
 ## port.coast2.5bb.close
 
-翻到末页
+把六张纸收起来，听她唱完
 
 ## port.coast2.5bb.close.result
 
@@ -1613,6 +1713,8 @@ stamps:
 
 ## port.coast3.1.0.result
 
+蜡还温着，伊内丝就把罐口朝下翻了一回。一滴没漏。
+
 下一站 · 塞维利亚。到了城里，找《海水能走多远》。
 
 ## port.coast3.1.1
@@ -1620,6 +1722,8 @@ stamps:
 请盐工从海水晒出的盐里挑一块最透亮的
 
 ## port.coast3.1.1.result
+
+伊内丝隔着盐晶看了看你。“到了那边，得叫他这么看海。”
 
 下一站 · 塞维利亚。到了城里，找《海水能走多远》。
 
@@ -1637,6 +1741,8 @@ stamps:
 
 ## port.coast3.2a.0.result
 
+补锅匠把耳朵贴到罐上，叫你一寸寸转给他听。
+
 下一站 · 格拉纳达。到了城里，找《海水能走多远》。
 
 ## port.coast3.2a.body
@@ -1652,6 +1758,8 @@ stamps:
 合上画着鱼的盒盖
 
 ## port.coast3.2b.0.result
+
+厨子把那一点碎盐扫进纸包。“这也算海。”
 
 下一站 · 格拉纳达。到了城里，找《海水能走多远》。
 
@@ -1669,6 +1777,8 @@ stamps:
 
 ## port.coast3.3a.0.result
 
+绕过两堵墙，罐里总算响了一小声。
+
 下一站 · 瓦伦西亚。到了城里，找《海水能走多远》。
 
 ## port.coast3.3a.body
@@ -1684,6 +1794,8 @@ stamps:
 把花瓣和盐分开装好
 
 ## port.coast3.3b.0.result
+
+伊内丝数了数纸包。“他要一件礼物，倒收了好几件。”
 
 下一站 · 瓦伦西亚。到了城里，找《海水能走多远》。
 
@@ -1701,6 +1813,8 @@ stamps:
 
 ## port.coast3.4a.0.result
 
+写到塞维利亚，伊内丝用沾水的指头在纸上点了一下。
+
 下一站 · 巴塞罗那。到了城里，找《海水能走多远》。
 
 ## port.coast3.4a.1
@@ -1708,6 +1822,8 @@ stamps:
 让孩子自己猜罐子或盒子经历了什么
 
 ## port.coast3.4a.1.result
+
+伊内丝把半杯水看得紧紧的，偏不肯把罐口再封上。
 
 下一站 · 巴塞罗那。到了城里，找《海水能走多远》。
 
@@ -1725,6 +1841,8 @@ stamps:
 
 ## port.coast3.4b.0.result
 
+你在信上画了一条小鱼，让孩子从这里读起。
+
 下一站 · 巴塞罗那。到了城里，找《海水能走多远》。
 
 ## port.coast3.4b.1
@@ -1732,6 +1850,8 @@ stamps:
 让孩子自己猜罐子或盒子经历了什么
 
 ## port.coast3.4b.1.result
+
+伊内丝把花瓣藏到盒底，只露出盐晶缺掉的那个角。
 
 下一站 · 巴塞罗那。到了城里，找《海水能走多远》。
 
@@ -1745,11 +1865,11 @@ stamps:
 
 ## port.coast3.5aa.body
 
-巴塞罗那。海水能走多远的最后一页。
+巴塞罗那的孩子读信读到塞维利亚，把半杯海水搁在膝头。“姨妈，能在罐子上指给我看吗？”
 
 ## port.coast3.5aa.close
 
-翻到末页
+把补过的那面转向他
 
 ## port.coast3.5aa.close.result
 
@@ -1761,11 +1881,11 @@ stamps:
 
 ## port.coast3.5ab.body
 
-巴塞罗那。海水能走多远的最后一页。
+孩子贴着陶罐听了好一会儿，忽然捂住罐口。“这里面原来装得下多大的东西？”伊内丝忍住了笑。
 
 ## port.coast3.5ab.close
 
-翻到末页
+让他比画一下裂缝是怎么来的
 
 ## port.coast3.5ab.close.result
 
@@ -1777,11 +1897,11 @@ stamps:
 
 ## port.coast3.5ba.body
 
-巴塞罗那。海水能走多远的最后一页。
+孩子把信摊在地上，从画着鱼的盒里拈出一片花瓣。“它也从里斯本一直跟到这儿？”
 
 ## port.coast3.5ba.close
 
-翻到末页
+从信里找出花瓣上路的那一段
 
 ## port.coast3.5ba.close.result
 
@@ -1793,11 +1913,11 @@ stamps:
 
 ## port.coast3.5bb.body
 
-巴塞罗那。海水能走多远的最后一页。
+鱼盒一打开，孩子就把盐晶举到光里。他转了两圈，手指停在那个缺角上。
 
 ## port.coast3.5bb.close
 
-翻到末页
+问他盒盖上的鱼见过什么
 
 ## port.coast3.5bb.close.result
 
@@ -1813,6 +1933,8 @@ stamps:
 
 ## port.coast4.1.0.result
 
+邻居只许你折一次。玛拉把纸接过去，折痕正好避开了尼科的名字。
+
 下一站 · 墨西拿。到了城里，找《归船的人数》。
 
 ## port.coast4.1.1
@@ -1820,6 +1942,8 @@ stamps:
 请玛拉教你认出小儿子尼科的手艺
 
 ## port.coast4.1.1.result
+
+玛拉拿起一截麻绳，闭着眼打了两道结，放到你掌心。
 
 下一站 · 墨西拿。到了城里，找《归船的人数》。
 
@@ -1837,6 +1961,8 @@ stamps:
 
 ## port.coast4.2a.0.result
 
+船工在面粉袋上拍了拍。“这趟还多带了个坐着的。”
+
 下一站 · 那不勒斯。到了城里，找《归船的人数》。
 
 ## port.coast4.2a.body
@@ -1852,6 +1978,8 @@ stamps:
 打听那个跛脚的伙伴
 
 ## port.coast4.2b.0.result
+
+有人递来一根拐杖。“他走得急，把这个都忘了。”
 
 下一站 · 那不勒斯。到了城里，找《归船的人数》。
 
@@ -1869,6 +1997,8 @@ stamps:
 
 ## port.coast4.3a.0.result
 
+师傅掰开一块面包，好让你记住那股酸香。
+
 下一站 · 罗马。到了城里，找《归船的人数》。
 
 ## port.coast4.3a.body
@@ -1884,6 +2014,8 @@ stamps:
 问烤饼人认不认识尼科
 
 ## port.coast4.3b.0.result
+
+烤饼人往案上一指。剩下那团面还拧着两道弯。
 
 下一站 · 罗马。到了城里，找《归船的人数》。
 
@@ -1901,6 +2033,8 @@ stamps:
 
 ## port.coast4.4a.0.result
 
+尼科问你借笔，试写了好几个“娘”。
+
 下一站 · 马赛。到了城里，找《归船的人数》。
 
 ## port.coast4.4a.1
@@ -1908,6 +2042,8 @@ stamps:
 托回航的人捎一份能放很久的船饼
 
 ## port.coast4.4a.1.result
+
+尼科拿名单比了比船饼的宽窄。
 
 下一站 · 马赛。到了城里，找《归船的人数》。
 
@@ -1925,6 +2061,8 @@ stamps:
 
 ## port.coast4.4b.0.result
 
+尼科把散开的面团捏成双结。“信封上得有这个。”
+
 下一站 · 马赛。到了城里，找《归船的人数》。
 
 ## port.coast4.4b.1
@@ -1932,6 +2070,8 @@ stamps:
 托回航的人捎一份能放很久的船饼
 
 ## port.coast4.4b.1.result
+
+他拣出一根干净的麻绳，先在自己腰上绕了一圈。
 
 下一站 · 马赛。到了城里，找《归船的人数》。
 
@@ -1945,11 +2085,11 @@ stamps:
 
 ## port.coast4.5aa.body
 
-马赛。归船的人数的最后一页。
+马赛的面包铺里，尼科写完“娘，我好好的”，迟迟没折信。下船人的名单还摊在桌边，他的名字底下沾了一点面粉。
 
 ## port.coast4.5aa.close
 
-翻到末页
+拂去面粉，把名单和家书叠在一起
 
 ## port.coast4.5aa.close.result
 
@@ -1961,11 +2101,11 @@ stamps:
 
 ## port.coast4.5ab.body
 
-马赛。归船的人数的最后一页。
+炉边晾着一摞船饼。尼科拿指尖试了试最上面那块，问你有没有一张够大的纸。
 
 ## port.coast4.5ab.close
 
-翻到末页
+把下船名单翻到空白的一面
 
 ## port.coast4.5ab.close.result
 
@@ -1977,11 +2117,11 @@ stamps:
 
 ## port.coast4.5ba.body
 
-马赛。归船的人数的最后一页。
+尼科在信头画了个双结，接下来只写了“马赛”两个字。“娘没见过我在岸上过日子。”
 
 ## port.coast4.5ba.close
 
-翻到末页
+把炭笔递回去，请他画画这间铺子
 
 ## port.coast4.5ba.close.result
 
@@ -1993,11 +2133,11 @@ stamps:
 
 ## port.coast4.5bb.body
 
-马赛。归船的人数的最后一页。
+回拉古萨的船催着解缆。尼科给每块船饼都留了个孔，穿好麻绳，两头递给了你。
 
 ## port.coast4.5bb.close
 
-翻到末页
+把绳头交还给最会打结的人
 
 ## port.coast4.5bb.close.result
 
@@ -2013,6 +2153,8 @@ stamps:
 
 ## port.coast5.1.0.result
 
+祖拉把没绣完的袖子叠在最上头。
+
 下一站 · 非斯。到了城里，找《一件没做完的嫁衣》。
 
 ## port.coast5.1.1
@@ -2020,6 +2162,8 @@ stamps:
 只带一缕绣线，请她认颜色
 
 ## port.coast5.1.1.result
+
+祖拉剪下一缕线。衣袖上留了个小小的缺口。
 
 下一站 · 非斯。到了城里，找《一件没做完的嫁衣》。
 
@@ -2037,6 +2181,8 @@ stamps:
 
 ## port.coast5.2a.0.result
 
+你一路护着那幅画，到了园门前，炭粉已经蹭了一手。
+
 下一站 · 马拉喀什。到了城里，找《一件没做完的嫁衣》。
 
 ## port.coast5.2a.body
@@ -2052,6 +2198,8 @@ stamps:
 去染草园里问她的下落
 
 ## port.coast5.2b.0.result
+
+染匠用那根沾青的手指，朝南边一指。
 
 下一站 · 马拉喀什。到了城里，找《一件没做完的嫁衣》。
 
@@ -2069,6 +2217,8 @@ stamps:
 
 ## port.coast5.3a.0.result
 
+写完最后一笔，园丁又添了一行。“这是她教徒弟的钱。”
+
 下一站 · 锡吉勒马萨。到了城里，找《一件没做完的嫁衣》。
 
 ## port.coast5.3a.body
@@ -2084,6 +2234,8 @@ stamps:
 把线团捎给师父
 
 ## port.coast5.3b.0.result
+
+线团里还夹着三截晒白的旧线，正好拿来比色。
 
 下一站 · 锡吉勒马萨。到了城里，找《一件没做完的嫁衣》。
 
@@ -2101,6 +2253,8 @@ stamps:
 
 ## port.coast5.4a.0.result
 
+蕾拉把袋口的绳打了个活结。“当着娘的面解。”
+
 下一站 · 特莱姆森。到了城里，找《一件没做完的嫁衣》。
 
 ## port.coast5.4a.1
@@ -2108,6 +2262,8 @@ stamps:
 让她自己去谈，我陪她进铺子
 
 ## port.coast5.4a.1.result
+
+蕾拉拎起衣裳，把窄了的那一边搭在自己肩上。
 
 下一站 · 特莱姆森。到了城里，找《一件没做完的嫁衣》。
 
@@ -2125,6 +2281,8 @@ stamps:
 
 ## port.coast5.4b.0.result
 
+蕾拉连试线的碗也让你带上。“得叫娘看清碗底。”
+
 下一站 · 特莱姆森。到了城里，找《一件没做完的嫁衣》。
 
 ## port.coast5.4b.1
@@ -2132,6 +2290,8 @@ stamps:
 让她自己去谈，我陪她进铺子
 
 ## port.coast5.4b.1.result
+
+蕾拉把新旧两缕线绞在一起，走到铺前才分开。
 
 下一站 · 特莱姆森。到了城里，找《一件没做完的嫁衣》。
 
@@ -2145,11 +2305,11 @@ stamps:
 
 ## port.coast5.5aa.body
 
-特莱姆森。一件没做完的嫁衣的最后一页。
+特莱姆森的布摊上，祖拉把钱袋掂了掂。“赎一件衣裳，用得着这么重？”她把多出来的那半袋推了回来。
 
 ## port.coast5.5aa.close
 
-翻到末页
+按住钱袋，替蕾拉问半间铺子的价
 
 ## port.coast5.5aa.close.result
 
@@ -2161,11 +2321,11 @@ stamps:
 
 ## port.coast5.5ab.body
 
-特莱姆森。一件没做完的嫁衣的最后一页。
+蕾拉进了铺子，把七年工钱放在桌上。祖拉瞥了一眼女儿的肩膀。“先让我看看那件衣裳还合不合身。”
 
 ## port.coast5.5ab.close
 
-翻到末页
+替蕾拉撑开那只绣了一半的袖子
 
 ## port.coast5.5ab.close.result
 
@@ -2177,11 +2337,11 @@ stamps:
 
 ## port.coast5.5ba.body
 
-特莱姆森。一件没做完的嫁衣的最后一页。
+祖拉认得那缕掉色的旧线。看见旁边那团新线和一袋钱，她伸手去拿秤。铺门边有一缸清水。
 
 ## port.coast5.5ba.close
 
-翻到末页
+当面洗线，替蕾拉开口谈供货
 
 ## port.coast5.5ba.close.result
 
@@ -2193,11 +2353,11 @@ stamps:
 
 ## port.coast5.5bb.body
 
-特莱姆森。一件没做完的嫁衣的最后一页。
+蕾拉把两缕青线摆在母亲面前。祖拉捻了捻，报出一个价。蕾拉拉过一把凳子，示意你也坐。
 
 ## port.coast5.5bb.close
 
-翻到末页
+挪开布匹，给母女俩腾张桌子算账
 
 ## port.coast5.5bb.close.result
 
@@ -2213,6 +2373,8 @@ stamps:
 
 ## port.coast6.1.0.result
 
+尤素福听你唱了三遍，第三遍终于没伸手拦你。
+
 下一站 · 贝贾亚。到了城里，找《窗下那支调子》。
 
 ## port.coast6.1.1
@@ -2220,6 +2382,8 @@ stamps:
 借走弟弟留下的小鼓
 
 ## port.coast6.1.1.result
+
+尤素福摸着鼓沿，把背带放长了一截。“他比你矮。”
 
 下一站 · 贝贾亚。到了城里，找《窗下那支调子》。
 
@@ -2237,6 +2401,8 @@ stamps:
 
 ## port.coast6.2a.0.result
 
+唱到嗓子发哑，你总算能跟他们同时松手了。
+
 下一站 · 突尼斯城。到了城里，找《窗下那支调子》。
 
 ## port.coast6.2a.body
@@ -2252,6 +2418,8 @@ stamps:
 查查那条船捎了谁
 
 ## port.coast6.2b.0.result
+
+船家记不住人名，倒记得有个人一路拿船帮当鼓敲。
 
 下一站 · 突尼斯城。到了城里，找《窗下那支调子》。
 
@@ -2269,6 +2437,8 @@ stamps:
 
 ## port.coast6.3a.0.result
 
+这回你在抬箱前吸足了一口气。
+
 下一站 · 凯鲁万。到了城里，找《窗下那支调子》。
 
 ## port.coast6.3a.body
@@ -2284,6 +2454,8 @@ stamps:
 去打听那笔旧账
 
 ## port.coast6.3b.0.result
+
+小贩把钱往你手边推了推。“要是找着他，替我问问还雇不雇人。”
 
 下一站 · 凯鲁万。到了城里，找《窗下那支调子》。
 
@@ -2301,6 +2473,8 @@ stamps:
 
 ## port.coast6.4a.0.result
 
+捎信的人怕忘词，让你把那句走调的也教给他。
+
 下一站 · 西的黎波里。到了城里，找《窗下那支调子》。
 
 ## port.coast6.4a.1
@@ -2308,6 +2482,8 @@ stamps:
 请弟弟先把曲子教给当地船工
 
 ## port.coast6.4a.1.result
+
+弟弟挑了两副好嗓子，叫他们明早带只空箱来。
 
 下一站 · 西的黎波里。到了城里，找《窗下那支调子》。
 
@@ -2325,6 +2501,8 @@ stamps:
 
 ## port.coast6.4b.0.result
 
+弟弟用鼓槌在信尾点了一点。“他摸得着。”
+
 下一站 · 西的黎波里。到了城里，找《窗下那支调子》。
 
 ## port.coast6.4b.1
@@ -2332,6 +2510,8 @@ stamps:
 请弟弟先把曲子教给当地船工
 
 ## port.coast6.4b.1.result
+
+弟弟把鼓递给船工，自己走到缆桩那头去听。
 
 下一站 · 西的黎波里。到了城里，找《窗下那支调子》。
 
@@ -2345,11 +2525,11 @@ stamps:
 
 ## port.coast6.5aa.body
 
-西的黎波里。窗下那支调子的最后一页。
+西的黎波里，弟弟每见西来的船，就唱起你学过的那一段。窗边那张凳子已经空了好几天。
 
 ## port.coast6.5aa.close
 
-翻到末页
+把靠窗的两张凳子并到一起
 
 ## port.coast6.5aa.close.result
 
@@ -2361,11 +2541,11 @@ stamps:
 
 ## port.coast6.5ab.body
 
-西的黎波里。窗下那支调子的最后一页。
+船工们围着木箱练唱。唱到走调的那一句，领头的非要改，后排却说改了就使不上劲。
 
 ## port.coast6.5ab.close
 
-翻到末页
+站到箱子另一头，照原调领一回
 
 ## port.coast6.5ab.close.result
 
@@ -2377,11 +2557,11 @@ stamps:
 
 ## port.coast6.5ba.body
 
-西的黎波里。窗下那支调子的最后一页。
+尤素福循着小鼓的声音走到窗下。弟弟替他摆好琴，自己却把鼓抱得紧紧的，旧船绳露在外头。
 
 ## port.coast6.5ba.close
 
-翻到末页
+在鼓边敲出兄弟俩约好的停拍
 
 ## port.coast6.5ba.close.result
 
@@ -2393,11 +2573,11 @@ stamps:
 
 ## port.coast6.5bb.body
 
-西的黎波里。窗下那支调子的最后一页。
+船工学会了弟弟那一下短拍。可码头这么长，站在缆桩那头的人说，鼓声还没传到就该抬箱子了。
 
 ## port.coast6.5bb.close
 
-翻到末页
+把空桶沿着码头排开，请他们接拍
 
 ## port.coast6.5bb.close.result
 
@@ -2413,6 +2593,8 @@ stamps:
 
 ## port.coast7.1.0.result
 
+萨利姆拿指甲刮了刮旧墨。“这一下，他是蘸了两回才画成的。”
+
 下一站 · 泽拉。到了城里，找《一口水的价钱》。
 
 ## port.coast7.1.1
@@ -2420,6 +2602,8 @@ stamps:
 借一只旧水囊，沿途讨水喝
 
 ## port.coast7.1.1.result
+
+萨利姆替你紧了紧塞子，嘱咐你挂在背阴那一边。
 
 下一站 · 泽拉。到了城里，找《一口水的价钱》。
 
@@ -2437,6 +2621,8 @@ stamps:
 
 ## port.coast7.2a.0.result
 
+老人撕下一条皮边。“见着这针脚，就找对人了。”
+
 下一站 · 柏培拉。到了城里，找《一口水的价钱》。
 
 ## port.coast7.2a.body
@@ -2452,6 +2638,8 @@ stamps:
 提上漏水的皮囊
 
 ## port.coast7.2b.0.result
+
+走出鱼市，身后那行水点就断了。
 
 下一站 · 柏培拉。到了城里，找《一口水的价钱》。
 
@@ -2469,6 +2657,8 @@ stamps:
 
 ## port.coast7.3a.0.result
 
+女匠挑出最早的那根皮条，让你连同欠条一道收好。
+
 下一站 · 摩加迪沙。到了城里，找《一口水的价钱》。
 
 ## port.coast7.3a.body
@@ -2484,6 +2674,8 @@ stamps:
 去找那位水手
 
 ## port.coast7.3b.0.result
+
+女匠握住自己的手，藏起一根指头。“这么认，准没错。”
 
 下一站 · 摩加迪沙。到了城里，找《一口水的价钱》。
 
@@ -2501,6 +2693,8 @@ stamps:
 
 ## port.coast7.4a.0.result
 
+主人把账借给你。每页下头都留着一块空白。
+
 下一站 · 马林迪。到了城里，找《一口水的价钱》。
 
 ## port.coast7.4a.1
@@ -2508,6 +2702,8 @@ stamps:
 让受惠的水手继续轮流出钱
 
 ## port.coast7.4a.1.result
+
+主人带头在欠条背面画了一笔。
 
 下一站 · 马林迪。到了城里，找《一口水的价钱》。
 
@@ -2525,6 +2721,8 @@ stamps:
 
 ## port.coast7.4b.0.result
 
+主人把新换来的水囊灌满。囊口也是那三道针脚。
+
 下一站 · 马林迪。到了城里，找《一口水的价钱》。
 
 ## port.coast7.4b.1
@@ -2532,6 +2730,8 @@ stamps:
 让受惠的水手继续轮流出钱
 
 ## port.coast7.4b.1.result
+
+主人把补囊的针线塞进你手里。“到井边准用得上。”
 
 下一站 · 马林迪。到了城里，找《一口水的价钱》。
 
@@ -2545,11 +2745,11 @@ stamps:
 
 ## port.coast7.5aa.body
 
-马林迪。一口水的价钱的最后一页。
+马林迪的老船长把欠条贴近眼睛。“这笔账，水手们替我还了多少？”账上尽是别人的名字，独独没有他的。
 
 ## port.coast7.5aa.close
 
-翻到末页
+把欠条上他亲手画的押翻给他看
 
 ## port.coast7.5aa.close.result
 
@@ -2561,11 +2761,11 @@ stamps:
 
 ## port.coast7.5ab.body
 
-马林迪。一口水的价钱的最后一页。
+水手们在井台边凑钱。一个新来的把钱攥在手心，问老船长：“这一轮从谁算起？”
 
 ## port.coast7.5ab.close
 
-翻到末页
+把欠条翻到背面，借支笔给船长
 
 ## port.coast7.5ab.close.result
 
@@ -2577,11 +2777,11 @@ stamps:
 
 ## port.coast7.5ba.body
 
-马林迪。一口水的价钱的最后一页。
+老船长一摸囊口就认出了那三道针脚。“他还惦记着那口水？”水囊沉甸甸的，塞子还没拔。
 
 ## port.coast7.5ba.close
 
-翻到末页
+替缝水囊的人问完那句话，递上水囊
 
 ## port.coast7.5ba.close.result
 
@@ -2593,11 +2793,11 @@ stamps:
 
 ## port.coast7.5bb.body
 
-马林迪。一口水的价钱的最后一页。
+旧水囊挂在井架上。今天出钱的水手明早就走，接班的人怕记混了，扯着囊口问该在哪儿做记号。
 
 ## port.coast7.5bb.close
 
-翻到末页
+从补囊的针线里挑一根粗线递过去
 
 ## port.coast7.5bb.close.result
 
@@ -2613,6 +2813,8 @@ stamps:
 
 ## port.coast8.1.0.result
 
+学徒往旁边挪了半尺。第一道浪打过来，你俩同时眯起了眼。
+
 下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。
 
 ## port.coast8.1.1
@@ -2620,6 +2822,8 @@ stamps:
 跟船尾的阿莎记下每次改向
 
 ## port.coast8.1.1.result
+
+阿莎拿炭笔在纸上划了一道。“这一笔算我的。往后由你记。”
 
 下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。
 
@@ -2637,6 +2841,8 @@ stamps:
 
 ## port.coast8.2a.0.result
 
+学徒从水里捞起一根，顺着草叶伏倒的方向描了一笔。
+
 下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。
 
 ## port.coast8.2a.body
@@ -2652,6 +2858,8 @@ stamps:
 让学徒先说自己的走法
 
 ## port.coast8.2b.0.result
+
+学徒用脚趾在沙上划了个弯，却没把它抹直。
 
 下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。
 
@@ -2669,6 +2877,8 @@ stamps:
 
 ## port.coast8.3a.0.result
 
+两团绿墨还没干，学徒就给其中一团添了几道斜线。
+
 下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。
 
 ## port.coast8.3a.body
@@ -2684,6 +2894,8 @@ stamps:
 请他们标出沉船的位置
 
 ## port.coast8.3b.0.result
+
+阿莎把两张纸叠起来，对着太阳看了好一会儿。
 
 下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。
 
@@ -2701,6 +2913,8 @@ stamps:
 
 ## port.coast8.4a.0.result
 
+阿莎把手从舵上拿开，坐到了你身旁。“今天我也看他。”
+
 下一站 · 索法拉。到了城里，找《潮水里的脚印》。
 
 ## port.coast8.4a.1
@@ -2708,6 +2922,8 @@ stamps:
 请两人各领半程，过浅滩时换手
 
 ## port.coast8.4a.1.result
+
+阿莎答应先掌舵。学徒把碎珊瑚收进怀里，腾出双手。
 
 下一站 · 索法拉。到了城里，找《潮水里的脚印》。
 
@@ -2725,6 +2941,8 @@ stamps:
 
 ## port.coast8.4b.0.result
 
+阿莎只交出舵柄，旧记录却留在你手里。
+
 下一站 · 索法拉。到了城里，找《潮水里的脚印》。
 
 ## port.coast8.4b.1
@@ -2732,6 +2950,8 @@ stamps:
 请两人各领半程，过浅滩时换手
 
 ## port.coast8.4b.1.result
+
+两人在记录上各按了个指印，中间空出浅滩那一段。
 
 下一站 · 索法拉。到了城里，找《潮水里的脚印》。
 
@@ -2745,11 +2965,11 @@ stamps:
 
 ## port.coast8.5aa.body
 
-索法拉。潮水里的脚印的最后一页。
+学徒把那块碎珊瑚贴在船沿。河水浑得连自己的手指也看不清了。岸边有人正在补网。
 
 ## port.coast8.5aa.close
 
-翻到末页
+提醒学徒，岸上有人在补网
 
 ## port.coast8.5aa.close.result
 
@@ -2761,11 +2981,11 @@ stamps:
 
 ## port.coast8.5ab.body
 
-索法拉。潮水里的脚印的最后一页。
+浅滩近了，水底一片绿。学徒俯身看了片刻，伸出手去。阿莎的手还握在舵上。
 
 ## port.coast8.5ab.close
 
-翻到末页
+提醒阿莎，到了约好换手的地方
 
 ## port.coast8.5ab.close.result
 
@@ -2777,11 +2997,11 @@ stamps:
 
 ## port.coast8.5ba.body
 
-索法拉。潮水里的脚印的最后一页。
+学徒报了个新方向。旧记录上，这一段只画了一条直线。阿莎站在你身后，没出声。
 
 ## port.coast8.5ba.close
 
-翻到末页
+在旧线旁描出今天的弯道
 
 ## port.coast8.5ba.close.result
 
@@ -2793,11 +3013,11 @@ stamps:
 
 ## port.coast8.5bb.body
 
-索法拉。潮水里的脚印的最后一页。
+到了交舵的地方，旧图上那片空白处露出一道白边。两人一起站了起来。
 
 ## port.coast8.5bb.close
 
-翻到末页
+摊开记录，等两人报方向
 
 ## port.coast8.5bb.close.result
 
@@ -2813,6 +3033,8 @@ stamps:
 
 ## port.coast9.1.0.result
 
+阿南替你按住纸角，等第五根手指也显了出来。
+
 下一站 · 霍纳瓦尔。到了城里，找《船底的红手印》。
 
 ## port.coast9.1.1
@@ -2820,6 +3042,8 @@ stamps:
 问船长借把小刀，在印边刻一道浅痕
 
 ## port.coast9.1.1.result
+
+阿南伸手去拦，刀尖已经离开了船板。
 
 下一站 · 霍纳瓦尔。到了城里，找《船底的红手印》。
 
@@ -2837,6 +3061,8 @@ stamps:
 
 ## port.coast9.2a.0.result
 
+莉拉叫你在旁边添上四个字。“用我的手。”
+
 下一站 · 芒格洛尔。到了城里，找《船底的红手印》。
 
 ## port.coast9.2a.body
@@ -2852,6 +3078,8 @@ stamps:
 把锈钉包起来
 
 ## port.coast9.2b.0.result
+
+纸上沁出一点铁锈，正好落在刀痕的位置。
 
 下一站 · 芒格洛尔。到了城里，找《船底的红手印》。
 
@@ -2869,6 +3097,8 @@ stamps:
 
 ## port.coast9.3a.0.result
 
+一滴水从小指尖冒出来。莉拉已经把撬棍插进了板缝。
+
 下一站 · 坎努尔。到了城里，找《船底的红手印》。
 
 ## port.coast9.3a.body
@@ -2884,6 +3114,8 @@ stamps:
 帮她谈下船上的铺位
 
 ## port.coast9.3b.0.result
+
+船长指了个空铺。莉拉把装钉子的碗搁上去占了座。
 
 下一站 · 坎努尔。到了城里，找《船底的红手印》。
 
@@ -2901,6 +3133,8 @@ stamps:
 
 ## port.coast9.4a.0.result
 
+莉拉把自己的名字写在拓纸背面，交给你照着抄。
+
 下一站 · 柯东伽卢尔。到了城里，找《船底的红手印》。
 
 ## port.coast9.4a.1
@@ -2908,6 +3142,8 @@ stamps:
 替父女留两个按手印的地方
 
 ## port.coast9.4a.1.result
+
+莉拉比了比两只手的宽窄。“爹的大，得给他多留一指。”
 
 下一站 · 柯东伽卢尔。到了城里，找《船底的红手印》。
 
@@ -2925,6 +3161,8 @@ stamps:
 
 ## port.coast9.4b.0.result
 
+船主答应给她刻一块木牌。莉拉问钉牌子的钉子归谁出。
+
 下一站 · 柯东伽卢尔。到了城里，找《船底的红手印》。
 
 ## port.coast9.4b.1
@@ -2932,6 +3170,8 @@ stamps:
 替父女留两个按手印的地方
 
 ## port.coast9.4b.1.result
+
+莉拉在两处空白之间划了一道。“可得先说清楚，哪一边归谁。”
 
 下一站 · 柯东伽卢尔。到了城里，找《船底的红手印》。
 
@@ -2945,11 +3185,11 @@ stamps:
 
 ## port.coast9.5aa.body
 
-柯东伽卢尔。船底的红手印的最后一页。
+柯东伽卢尔的账房摊开契纸。莉拉的名字倒是写对了，工钱却还压在绣着父亲名字的袋子底下。
 
 ## port.coast9.5aa.close
 
-翻到末页
+把手印拓纸铺在莉拉面前，等账房点钱
 
 ## port.coast9.5aa.close.result
 
@@ -2961,11 +3201,11 @@ stamps:
 
 ## port.coast9.5ab.body
 
-柯东伽卢尔。船底的红手印的最后一页。
+船坞要做一块新招牌。木匠照着拓纸描完阿南的大手，指着空出的半边问：“这儿还写字吗？”
 
 ## port.coast9.5ab.close
 
-翻到末页
+请莉拉把手按在父亲的手印旁
 
 ## port.coast9.5ab.close.result
 
@@ -2977,11 +3217,11 @@ stamps:
 
 ## port.coast9.5ba.body
 
-柯东伽卢尔。船底的红手印的最后一页。
+船主把一块写着莉拉名字的木牌交给她，又朝那碗旧钉努努嘴。莉拉挑起一根，锈屑直往下掉。
 
 ## port.coast9.5ba.close
 
-翻到末页
+拿着木牌陪她去领新钉
 
 ## port.coast9.5ba.close.result
 
@@ -2993,11 +3233,11 @@ stamps:
 
 ## port.coast9.5bb.body
 
-柯东伽卢尔。船底的红手印的最后一页。
+两处手印的位置都留好了。船主数了数舱里的铺板，问莉拉：“那你们夜里谁睡哪儿？”
 
 ## port.coast9.5bb.close
 
-翻到末页
+把船和船坞画在两只手印下面
 
 ## port.coast9.5bb.close.result
 
