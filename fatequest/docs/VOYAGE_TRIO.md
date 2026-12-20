@@ -42,6 +42,7 @@
 | 已修复 | 高负载时地图淡入仍在进行，固定墙钟等待已结束 | [地图测试](../tests/smoke_map_display.gd)按游戏时间等待并保留真实超时，转场未退出时明确判失败 |
 | 已修复 | 首次 Linux CI 把罗卜可选地点限于 `ev-lop-` 前缀，误拒使用其他编号的在地故事 | [行程测试](../tests/test_journey.gd)核对实际候选与城市条件，并单独断言《沙里喊你的人》开头和商队驿站都可以进入 |
 | 已修复 | 批量导出期间，图形测试等候截图超时，旧图容易混入验收 | 每条路径记录进度，截屏时主动绘制，检查写入结果。复跑后核对 12 张不同截图 |
+| 已修复 | Linux 在 640 × 480 大字号下部分城市的市场列表未通过高度检查 | [市场](../game/screens/market_view.gd)在短窗口缩减边距和间隔，给货品和行囊列表留足 90 像素。[逐城检查](../tests/smoke_city_market_boundaries.gd)提高最低高度要求，记录四边坐标和列表高度 |
 | 已处理 | 同时导出两版 macOS 包时，第二份压缩包只有 22 字节 | 丢弃坏包，分开导出，在解包后检查资源、实际启动和压缩包校验值。后续在同一机器上串行导出 |
 
 ## 六方面验证
@@ -68,6 +69,7 @@ node tests/test_story_generator_ownership.mjs
 node tests/test_i18n_lines.mjs
 node tools/validate/validate.mjs
 node tools/test/run_isolated_godot.mjs tests/run_tests.gd
+node tools/test/run_isolated_godot.mjs tests/smoke_city_market_boundaries.gd
 node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_score.gd
 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
@@ -77,7 +79,7 @@ node tools/test/run_isolated_godot.mjs --gui tests/smoke_voyage_trio.gd
 
 ### 本地运行记录
 
-2026-12-20 在 macOS 使用 Godot 4.7.1。试玩包对应游戏代码 `2be12cd`，使用独立的 FateQuest Trio 存档目录。下列结果区分首次运行和修复后的复验。
+2026-12-20 在 macOS 使用 Godot 4.7.1。试玩包包含本轮剧情与短窗口修复，使用独立的 FateQuest Trio 存档目录。下列结果区分首次运行和修复后的复验。
 
 - 内容编译、编辑工具、原稿归属、视角、文案、双语换行和静态检查均通过。11,873 个键与原稿版本一致，缺失与过期均为零。[制作清单](STORY_PRODUCTION.md)另列全项目尚待人工判断的术语和旧事件。
 - 71 个本地 Godot 脚本首轮通过 68 个。地图淡入、音乐恢复和三线界面三个脚本逐项修复并单独复测通过。首次远端检查另发现罗卜断言问题，修正后本地内核重跑通过，罗卜至沙州走了 23 天，合计花费 1,270。

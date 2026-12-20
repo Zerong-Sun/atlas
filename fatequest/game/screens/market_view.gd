@@ -24,6 +24,7 @@ var _title: Label
 var _description: Label
 var _description_scroll: ScrollContainer
 var _hold_label: Label
+var _layout: VBoxContainer
 var _tabs: TabContainer
 var _close: Button
 var _feedback: Label
@@ -42,12 +43,11 @@ func setup(p_db: ContentDb, p_market: Market) -> void:
 
 func _build() -> void:
 	Panels.apply_card(self, "ledger")
-	var root := VBoxContainer.new()
-	root.add_theme_constant_override("separation", 12)
-	add_child(root)
+	_layout = VBoxContainer.new()
+	add_child(_layout)
 	var head := HBoxContainer.new()
 	head.add_theme_constant_override("separation", 16)
-	root.add_child(head)
+	_layout.add_child(head)
 	_title = Panels.label("", UiScale.title(), Palette.ink())
 	_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -57,7 +57,7 @@ func _build() -> void:
 	head.add_child(_close)
 	var metrics := HFlowContainer.new()
 	metrics.add_theme_constant_override("h_separation", 24)
-	root.add_child(metrics)
+	_layout.add_child(metrics)
 	_purse = Panels.label("", UiScale.hud(), Palette.ink())
 	metrics.add_child(_purse)
 	_hold_label = Panels.label("", UiScale.hud(), Palette.ink())
@@ -65,7 +65,7 @@ func _build() -> void:
 	_description_scroll = ScrollContainer.new()
 	_description_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_description_scroll.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
-	root.add_child(_description_scroll)
+	_layout.add_child(_description_scroll)
 	_description = Panels.label("", UiScale.ui(), Palette.ink_soft())
 	_description.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_description.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -73,15 +73,15 @@ func _build() -> void:
 	_description.minimum_size_changed.connect(_fit_description)
 	_tabs = TabContainer.new()
 	_tabs.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	root.add_child(_tabs)
+	_layout.add_child(_tabs)
 	_tabs.add_child(_column(true))
 	_tabs.add_child(_column(false))
 	_tabs.tab_alignment = TabBar.ALIGNMENT_LEFT
-	root.add_child(Panels.reading_hint(_stock_box.get_parent()))
-	root.add_child(Panels.reading_hint(_hold_box.get_parent()))
+	_layout.add_child(Panels.reading_hint(_stock_box.get_parent()))
+	_layout.add_child(Panels.reading_hint(_hold_box.get_parent()))
 	_feedback = Panels.label("", UiScale.ui(), Palette.ink_soft())
 	_feedback.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	root.add_child(_feedback)
+	_layout.add_child(_feedback)
 	restyle()
 
 
@@ -98,7 +98,12 @@ func _fit_window() -> void:
 	# multi-line title consuming the entire stock list at the large type step.
 	var title_size := mini(UiScale.title(), UiScale.ui() + 6) if viewport_size.x < 760 else UiScale.title()
 	_title.add_theme_font_size_override("font_size", title_size)
-	custom_minimum_size = Vector2(minf(1020, viewport_size.x - 48), minf(740, viewport_size.y - 48))
+	# Wrapped titles and the first-use reading hint vary with font metrics.
+	# Spend the outer margin and vertical gaps before shrinking the goods list.
+	var short_window := viewport_size.y <= 520
+	var margin := 16.0 if short_window else 48.0
+	_layout.add_theme_constant_override("separation", 5 if short_window else 12)
+	custom_minimum_size = Vector2(minf(1020, viewport_size.x - margin), minf(740, viewport_size.y - margin))
 	# CenterContainer respects minimum size; reset stale sizes on a smaller window.
 	size = custom_minimum_size
 	_fit_description.call_deferred()
@@ -143,6 +148,7 @@ func _trade_control_at(node: Node, point: Vector2) -> bool:
 func _column(is_stock: bool) -> Control:
 	var scroll := ScrollContainer.new()
 	scroll.name = "Stock" if is_stock else "Hold"
+	scroll.custom_minimum_size.y = 90
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	scroll.follow_focus = true
 	var box := VBoxContainer.new()

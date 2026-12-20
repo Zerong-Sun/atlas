@@ -131,8 +131,10 @@ func _init() -> void:
 		view.open(place, main.state, main.state.jdn)
 		await frames(4)
 		markets_checked += 1
-		check(view.get_global_rect().end.y <= 481 and view._stock_box.get_parent().size.y >= 60,
-			"short-window catalogue layout: " + String(place.id))
+		var bounds: Rect2 = view.get_global_rect()
+		var stock_height: float = view._stock_box.get_parent().size.y
+		check(Rect2(-1, -1, 642, 482).encloses(bounds) and stock_height >= 90,
+			"short-window catalogue layout: %s bounds=%s stock=%s" % [place.id, bounds, stock_height])
 	check(markets_checked > 50 and I18n.missing_keys().is_empty(), "all market optional prose preserves clean translation diagnostics")
 	root.content_scale_size = Vector2i(960, 640)
 	root.size = Vector2i(960, 640)
