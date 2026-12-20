@@ -2,7 +2,7 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: 81a7c4ba33e0
+source_rev: cd4d5cde4653
 status: draft
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
@@ -255,56 +255,56 @@ stamps:
   ev.voyage.east5_5bd.after0: eba5b9f86d17
   ev.voyage.east5_5bd.title: a90b4a39c32b
   ev.voyage.east5_5bd.body: 1c1e8e30176e
-  ev.voyage.east6_1.act0: eb0624b48a71
-  ev.voyage.east6_1.after0: f5ab33b01d88
-  ev.voyage.east6_1.act1: 03110cd9c3c7
-  ev.voyage.east6_1.after1: 014345dbe714
+  ev.voyage.east6_1.act0: 774c3aff8960
+  ev.voyage.east6_1.after0: 0e540e80c170
+  ev.voyage.east6_1.act1: 7700e231e752
+  ev.voyage.east6_1.after1: 572a969f4201
   ev.voyage.east6_1.title: 2d51a5acd90b
-  ev.voyage.east6_1.body: b63aa57f36d9
-  ev.voyage.east6_2a.act0: 8df3b74132e0
-  ev.voyage.east6_2a.after0: a7abd0d4b319
-  ev.voyage.east6_2a.title: 6551d934cbb7
-  ev.voyage.east6_2a.body: a6ab8dd082e1
-  ev.voyage.east6_3a.act0: 8a955abe8718
-  ev.voyage.east6_3a.after0: 7abe2513c543
+  ev.voyage.east6_1.body: 32d24c464069
+  ev.voyage.east6_2a.act0: 042ecdb21cb6
+  ev.voyage.east6_2a.after0: 57d4dc4d8923
+  ev.voyage.east6_2a.title: 11d954444a65
+  ev.voyage.east6_2a.body: 5225b438729c
+  ev.voyage.east6_3a.act0: 1ea2ea2c3ed7
+  ev.voyage.east6_3a.after0: 836b3dba71d6
   ev.voyage.east6_3a.title: 2dc8e5bdcf71
-  ev.voyage.east6_3a.body: 5e9959bf060c
-  ev.voyage.east6_4a.act0: 870928212e96
-  ev.voyage.east6_4a.after0: 5d64ed4d8372
-  ev.voyage.east6_4a.act1: c359a703a65f
-  ev.voyage.east6_4a.after1: 829f341688a5
+  ev.voyage.east6_3a.body: ba5958007d9a
+  ev.voyage.east6_4a.act0: 9680b44813b4
+  ev.voyage.east6_4a.after0: bf278cb557de
+  ev.voyage.east6_4a.act1: e536ae092ff8
+  ev.voyage.east6_4a.after1: f686fc3f05bc
   ev.voyage.east6_4a.title: f1c2c47a53d4
-  ev.voyage.east6_4a.body: 8513a7c57b61
-  ev.voyage.east6_5ac.act0: 09e62f1e2bb7
-  ev.voyage.east6_5ac.after0: b829636c07f1
-  ev.voyage.east6_5ac.title: 0355d0fdab99
-  ev.voyage.east6_5ac.body: 1b538658d8f2
-  ev.voyage.east6_5ad.act0: dde30afe1b1f
-  ev.voyage.east6_5ad.after0: c05384be3b4c
-  ev.voyage.east6_5ad.title: 0355d0fdab99
-  ev.voyage.east6_5ad.body: c73a84ad69a7
-  ev.voyage.east6_2b.act0: 11feabc70b77
-  ev.voyage.east6_2b.after0: af09d272e27c
-  ev.voyage.east6_2b.title: bde3ebc239e4
-  ev.voyage.east6_2b.body: ce9b0d50c8ac
-  ev.voyage.east6_3b.act0: 68fe556aff90
-  ev.voyage.east6_3b.after0: 8aa4566d4511
-  ev.voyage.east6_3b.title: b41ab3a96334
-  ev.voyage.east6_3b.body: 18711d047d54
-  ev.voyage.east6_4b.act0: 38886abe9ff5
-  ev.voyage.east6_4b.after0: b0a960d88e38
-  ev.voyage.east6_4b.act1: f182f908215e
-  ev.voyage.east6_4b.after1: fcd3a243de87
-  ev.voyage.east6_4b.title: 8879cad3434b
-  ev.voyage.east6_4b.body: c02aa34883ff
-  ev.voyage.east6_5bc.act0: 8e8839ed3ea7
-  ev.voyage.east6_5bc.after0: 5df2c8f4c1eb
-  ev.voyage.east6_5bc.title: 034ce4657e68
-  ev.voyage.east6_5bc.body: 705f6fe92902
-  ev.voyage.east6_5bd.act0: b8ceca29bdad
-  ev.voyage.east6_5bd.after0: ce5057c87146
-  ev.voyage.east6_5bd.title: 034ce4657e68
-  ev.voyage.east6_5bd.body: 25c80693110f
+  ev.voyage.east6_4a.body: cf8f11772e27
+  ev.voyage.east6_5ac.act0: 9256c76c1a34
+  ev.voyage.east6_5ac.after0: 0af3b186d35c
+  ev.voyage.east6_5ac.title: 135a2930cf9f
+  ev.voyage.east6_5ac.body: 3d2a6b57d184
+  ev.voyage.east6_5ad.act0: dacb6c57a95c
+  ev.voyage.east6_5ad.after0: 1e249942fc3a
+  ev.voyage.east6_5ad.title: 135a2930cf9f
+  ev.voyage.east6_5ad.body: abdccc83563b
+  ev.voyage.east6_2b.act0: 58d839ee2974
+  ev.voyage.east6_2b.after0: 82262b2ff6e6
+  ev.voyage.east6_2b.title: 12ace709f37e
+  ev.voyage.east6_2b.body: 7a84dcc8cc09
+  ev.voyage.east6_3b.act0: 9f8fff5c24d6
+  ev.voyage.east6_3b.after0: de1a7f874fc5
+  ev.voyage.east6_3b.title: 5c13608cf383
+  ev.voyage.east6_3b.body: 8653621c0ca5
+  ev.voyage.east6_4b.act0: 0e986debf5cd
+  ev.voyage.east6_4b.after0: c2e7384abfc1
+  ev.voyage.east6_4b.act1: b68a295861a6
+  ev.voyage.east6_4b.after1: df4aecdb66a9
+  ev.voyage.east6_4b.title: 57dd247860d7
+  ev.voyage.east6_4b.body: 76d9cc847457
+  ev.voyage.east6_5bc.act0: b8f270c9f930
+  ev.voyage.east6_5bc.after0: 53ec47244c13
+  ev.voyage.east6_5bc.title: 17381ef4ab8b
+  ev.voyage.east6_5bc.body: 54fafe4a2513
+  ev.voyage.east6_5bd.act0: 508efe190ea9
+  ev.voyage.east6_5bd.after0: 1899dafca527
+  ev.voyage.east6_5bd.title: 17381ef4ab8b
+  ev.voyage.east6_5bd.body: dbc71673eb38
   ev.voyage.south1_1.act0: 8082cea028ad
   ev.voyage.south1_1.after0: 9bbc1ccb87be
   ev.voyage.south1_1.act1: 2b0bc2aea5ad
@@ -1105,56 +1105,56 @@ stamps:
   ev.voyage.inner5_5bd.after0: 82f56eee1b67
   ev.voyage.inner5_5bd.title: 1c45d3dcd040
   ev.voyage.inner5_5bd.body: 23c91289a131
-  ev.voyage.inner6_1.act0: 5ab6e751eac8
-  ev.voyage.inner6_1.after0: 51040546fa37
-  ev.voyage.inner6_1.act1: 392e929ec3c4
-  ev.voyage.inner6_1.after1: 51854e93ba3a
-  ev.voyage.inner6_1.title: c7c78977d516
-  ev.voyage.inner6_1.body: eddad5382f77
-  ev.voyage.inner6_2a.act0: d33202a51626
-  ev.voyage.inner6_2a.after0: 22d7bfa6c91c
-  ev.voyage.inner6_2a.title: a0e1ac809c8f
-  ev.voyage.inner6_2a.body: b254e7c6b446
-  ev.voyage.inner6_3a.act0: d53162104e04
-  ev.voyage.inner6_3a.after0: b56312f5f6de
-  ev.voyage.inner6_3a.title: 4646f31da9c4
-  ev.voyage.inner6_3a.body: bdb96f1088d2
-  ev.voyage.inner6_4a.act0: 4602cc24ab57
-  ev.voyage.inner6_4a.after0: 484f86f1878f
-  ev.voyage.inner6_4a.act1: a81cd09ee399
-  ev.voyage.inner6_4a.after1: 39a7a179514b
-  ev.voyage.inner6_4a.title: 9ba5c69d5729
-  ev.voyage.inner6_4a.body: 9632c04626d3
-  ev.voyage.inner6_5ac.act0: 1f5ffdf020af
-  ev.voyage.inner6_5ac.after0: bb5fe8c8b4e0
+  ev.voyage.inner6_1.act0: 5c085d8378bf
+  ev.voyage.inner6_1.after0: 494d5aecd918
+  ev.voyage.inner6_1.act1: cc9a40ff77ad
+  ev.voyage.inner6_1.after1: 266ad3bcbad3
+  ev.voyage.inner6_1.title: d416a2cb0067
+  ev.voyage.inner6_1.body: 2abb5db735da
+  ev.voyage.inner6_2a.act0: 4b1256f3396e
+  ev.voyage.inner6_2a.after0: 8379bd99008b
+  ev.voyage.inner6_2a.title: e9daaebdfd82
+  ev.voyage.inner6_2a.body: 5aa16cc01ac3
+  ev.voyage.inner6_3a.act0: c404b055f1ce
+  ev.voyage.inner6_3a.after0: ef3123a48fa9
+  ev.voyage.inner6_3a.title: 48d6a16c0dc9
+  ev.voyage.inner6_3a.body: 93bb018c0cb1
+  ev.voyage.inner6_4a.act0: 43646a76a561
+  ev.voyage.inner6_4a.after0: 48bd0cdb2588
+  ev.voyage.inner6_4a.act1: 24dd7c137ade
+  ev.voyage.inner6_4a.after1: f6a2fcd5b667
+  ev.voyage.inner6_4a.title: f68f686ca53d
+  ev.voyage.inner6_4a.body: 2ac7ba50514d
+  ev.voyage.inner6_5ac.act0: e12c53c9e264
+  ev.voyage.inner6_5ac.after0: 07589d64997c
   ev.voyage.inner6_5ac.title: 52b0371a2035
-  ev.voyage.inner6_5ac.body: c6c11117d31e
-  ev.voyage.inner6_5ad.act0: 0cfe579172ff
-  ev.voyage.inner6_5ad.after0: 7a7492a1b994
+  ev.voyage.inner6_5ac.body: 600ef885da1f
+  ev.voyage.inner6_5ad.act0: a8501633ad53
+  ev.voyage.inner6_5ad.after0: 0254f61f1372
   ev.voyage.inner6_5ad.title: 52b0371a2035
-  ev.voyage.inner6_5ad.body: 31428b708931
-  ev.voyage.inner6_2b.act0: 6bf120eb58c4
-  ev.voyage.inner6_2b.after0: 3e04aca867fe
+  ev.voyage.inner6_5ad.body: 1848f4d40c48
+  ev.voyage.inner6_2b.act0: 95c5e872768c
+  ev.voyage.inner6_2b.after0: a39d3a72b958
   ev.voyage.inner6_2b.title: 4037f1845b5e
-  ev.voyage.inner6_2b.body: bfafc5d1a0bc
-  ev.voyage.inner6_3b.act0: b513385c3027
-  ev.voyage.inner6_3b.after0: 3e6dc3cb53a1
-  ev.voyage.inner6_3b.title: db14738dd253
-  ev.voyage.inner6_3b.body: 0662cc8e3914
-  ev.voyage.inner6_4b.act0: 9a7f1f02e2a5
-  ev.voyage.inner6_4b.after0: db907f8b2bed
-  ev.voyage.inner6_4b.act1: 3a2c31f67e4b
-  ev.voyage.inner6_4b.after1: e002433a6a2b
-  ev.voyage.inner6_4b.title: 2ae8aced0bae
-  ev.voyage.inner6_4b.body: 3a384480e6c6
-  ev.voyage.inner6_5bc.act0: 9ddf1a59654d
-  ev.voyage.inner6_5bc.after0: 2bfdd4b49a99
-  ev.voyage.inner6_5bc.title: 83de7757ee00
-  ev.voyage.inner6_5bc.body: 6aa349661dec
-  ev.voyage.inner6_5bd.act0: 622be2c44ef2
-  ev.voyage.inner6_5bd.after0: 262cb7e2ca57
-  ev.voyage.inner6_5bd.title: 83de7757ee00
-  ev.voyage.inner6_5bd.body: 871b9044189e
+  ev.voyage.inner6_2b.body: 8533fc4a7647
+  ev.voyage.inner6_3b.act0: 469a8de36de5
+  ev.voyage.inner6_3b.after0: 461f5ba55b15
+  ev.voyage.inner6_3b.title: 9b111a954ccc
+  ev.voyage.inner6_3b.body: 71e86a9c2cc5
+  ev.voyage.inner6_4b.act0: 535556d48037
+  ev.voyage.inner6_4b.after0: 52ce8194186e
+  ev.voyage.inner6_4b.act1: 6afb14562cbd
+  ev.voyage.inner6_4b.after1: 08d8bf027337
+  ev.voyage.inner6_4b.title: cd5d71a3b0a7
+  ev.voyage.inner6_4b.body: 0d19a756e0ca
+  ev.voyage.inner6_5bc.act0: 2d9ac5c7d221
+  ev.voyage.inner6_5bc.after0: 60cf1b8c0bd2
+  ev.voyage.inner6_5bc.title: 136ab06e255e
+  ev.voyage.inner6_5bc.body: ea92d764c925
+  ev.voyage.inner6_5bd.act0: fbd579d9c12f
+  ev.voyage.inner6_5bd.after0: e8350843c5bc
+  ev.voyage.inner6_5bd.title: 136ab06e255e
+  ev.voyage.inner6_5bd.body: 900e706767a1
   ev.voyage.inner7_1.act0: 0afd1360c2ce
   ev.voyage.inner7_1.after0: 8cc63814f186
   ev.voyage.inner7_1.act1: 5287cbb650ff
@@ -2309,21 +2309,21 @@ stamps:
 
 ## ev.voyage.east6_1.act0
 
-替水手请阿萝认这门亲
+请两人各说一件小时候的事
 
 ## ev.voyage.east6_1.after0
 
-阿萝摘下耳坠给他看。“你娘也戴这个？”他摇头，手还抓着船舷。
+他说自家屋子是歪的。她说她家也是。两个人抢着比画歪向哪边，差点把你挤下水。
 
-→ 通州（桐庐） · 竹筏上的乳名
+→ 通州（桐庐） · 竹筏上的歪屋
 
 ## ev.voyage.east6_1.act1
 
-请阿萝先教你听懂那九句话
+接过桨，跟阿萝学那九句话
 
 ## ev.voyage.east6_1.after1
 
-她让你划船，自己报拍子。九句话里竟有八句在骂你划得慢。
+你划了八桨才听明白，前八句都在嫌你慢。第九桨落空了。水手在船尾轻轻答了一声。
 
 → 通州（桐庐） · 换一头划
 
@@ -2333,33 +2333,33 @@ stamps:
 
 ## ev.voyage.east6_1.body
 
-杭州湖上，通事阿萝教船娘说占城话。第九句一出口，一个南来的水手忽然哭了。“我娘在船上就这么叫我。”他求你带阿萝去寻她。
+杭州湖上，通事阿萝敲着船舷教船娘说占城话。前八句，南来的水手都跟着笑。第九句，她空了半拍，他忽然背过身去。“我娘就这么叫我。我走了十三年，连她住的那条船都找不着了。”阿萝收起桨。“我也在找一个人。小时候偷我晚饭的。”
 
 ## ev.voyage.east6_2a.act0
 
-让两人背靠背画出小时候的住处
+让两人背靠背，各画一幅家门
 
 ## ev.voyage.east6_2a.after0
 
-两张图都有一座歪屋，也都有水。屋子下面，一张画桩，一张画船。
+两张图连缺了角的窗都一样。你把纸对着天一照，屋底却多出两样东西。一排木桩，一条船。
 
 → 刺桐（泉州） · 从水上看家
 
 ## ev.voyage.east6_2a.title
 
-竹筏上的乳名
+竹筏上的歪屋
 
 ## ev.voyage.east6_2a.body
 
-桐庐筏上，阿萝问水手小时候叫什么。他说了三个名字，她全都听过。
+桐庐的筏子窄，阿萝和水手还在争屋顶往哪边斜。你拿出两张纸，水手立刻去瞄她那张。
 
 ## ev.voyage.east6_3a.act0
 
-从舷窗朝岸上比对两幅画
+把两张画沿窗台拼起来
 
 ## ev.voyage.east6_3a.after0
 
-船一靠桩，画里的两座歪屋正好挨在一起。水手低声说：“邻居？”
+“从这儿够得着她家的碗。”他把手缩了回去。阿萝盯着他。“原来你有自己的碗啊？”
 
 → 福州 · 邻船的晚饭
 
@@ -2369,25 +2369,25 @@ stamps:
 
 ## ev.voyage.east6_3a.body
 
-刺桐港里，阿萝领你钻进一艘高舷船。她幼时就是在这样的船上长大的。
+刺桐港里，阿萝带你钻进一条高舷船。船贴着桩屋停下，舷窗刚好框住岸上那扇歪窗。水手忽然伸手去够窗台。
 
 ## ev.voyage.east6_4a.act0
 
-带他去尝一口新榨的蔗汁
+买一杯新榨的蔗汁让他尝
 
 ## ev.voyage.east6_4a.after0
 
-他吐出第一口，脱口而出：“还是烤过的香。”阿萝一下抓住了他。
+他尝了一口就皱眉。“还是埋在热灰里香。”阿萝笑得直拍桌子。“这回你可别抢我的。”
 
 → 占城 · 歪屋里的女人
 
 ## ev.voyage.east6_4a.act1
 
-把两张画缝成一张，请他带回去认
+把两幅画缝起来，让他带回去问
 
 ## ev.voyage.east6_4a.after1
 
-针脚穿过歪屋，他说若认错人，宁可自己去敲门。
+他沿着当年的窗台缝完最后一针，把画折好。“到了那儿，让我先进去。要是认错了，就笑话我一个。”
 
 → 占城 · 歪屋里的女人
 
@@ -2397,15 +2397,15 @@ stamps:
 
 ## ev.voyage.east6_4a.body
 
-福州修船时，阿萝想起隔船有个常来蹭饭的男孩。他最爱嚼甘蔗渣。水手说自己从小就没吃过糖。
+福州船坞飘来蔗糖香。阿萝说，隔窗偷饭的孩子最爱嚼烤过的甘蔗。水手摇头。“我家穷，哪吃过糖。”明早就往占城开船了，他怕再认错一扇窗。
 
 ## ev.voyage.east6_5ac.act0
 
-替两人讨一截烤蔗
+替两个人讨一截烤蔗
 
 ## ev.voyage.east6_5ac.after0
 
-女人掰成三段。“你们俩长这么大，还得叫外人来讨吃的？”水手蹲下来，头抵住她的膝盖。
+妇人把长的那截掰开。“你俩又只带一只碗来了？”他把头埋进她膝头。阿萝分给你一截蔗，悄悄说：“他头一回没抢。”
 
 ## ev.voyage.east6_5ac.title
 
@@ -2413,15 +2413,15 @@ stamps:
 
 ## ev.voyage.east6_5ac.body
 
-占城岸边的歪屋下，一个女人正把甘蔗埋进热灰。阿萝推推你的手肘。
+占城那扇缺角的窗下，一位妇人从灰里扒出两截甘蔗。水手蹲下来，跟小时候一样伸手去够。阿萝拿胳膊肘捅你。
 
 ## ev.voyage.east6_5ad.act0
 
-把船靠到窗下，让阿萝看看
+让船挨着桩屋，轻敲那扇窗
 
 ## ev.voyage.east6_5ad.after0
 
-窗里伸出一只手，稳稳接住阿萝。水手给她挪了个座。“娘说你小时候也不肯走门。”
+窗里伸出一只手，稳稳接住阿萝。水手给她挪了座。“娘说你小时候也不肯走门。”她进屋头一件事，是把那两张纸上的线拆了。家找着了，各人可以各带一张。
 
 ## ev.voyage.east6_5ad.title
 
@@ -2429,17 +2429,17 @@ stamps:
 
 ## ev.voyage.east6_5ad.body
 
-占城桩屋的门开了。水手独自进去，很久没人出来。阿萝在船上来回走。
+占城的桩屋门关了很久。水手带着画进去了，阿萝还在船上。那幅缝起来的画忽然贴上窗口，针脚正好压住窗台。
 
 ## ev.voyage.east6_2b.act0
 
-转过身对着筏尾应她
+转过身，替筏尾应她一声
 
 ## ev.voyage.east6_2b.after0
 
-筏头摆正。水手脸色变了。“我娘只在靠岸时唱它。”
+筏尾的桨一齐入水。水手把手里的绳结解开又系上。“娘只在靠岸时唱。她唱完，我才敢松手。”
 
-→ 刺桐（泉州） · 港里人人有个娘
+→ 刺桐（泉州） · 一港的应声
 
 ## ev.voyage.east6_2b.title
 
@@ -2447,43 +2447,43 @@ stamps:
 
 ## ev.voyage.east6_2b.body
 
-桐庐水急，你照湖上的调子划，筏子直打横。阿萝突然改唱第九句。
+桐庐水急，筏子横过来了。阿萝在筏头唱到第九句，留出那半拍。水手张了张嘴，又咬住嘴唇。
 
 ## ev.voyage.east6_3b.act0
 
-把三船应声的人请到一处
+请三条船上的人各唱一遍尾音
 
 ## ev.voyage.east6_3b.after0
 
-最老的舵工说，这句在他们船上专叫收尾缆的孩子。水手低下了头。
+三个尾音一样长。只有水手多等了半拍。老舵工把绳递给他。“小子，你还在等谁喊船名？”
 
 → 福州 · 第十句
 
 ## ev.voyage.east6_3b.title
 
-港里人人有个娘
+一港的应声
 
 ## ev.voyage.east6_3b.body
 
-刺桐卸货时，你唱出第九句。三条海船上同时有人回你。
+刺桐卸货，你试着唱出那句靠岸的调子。三条船同时有人答。水手攥紧了缆绳。“那我怎么知道，哪一声是叫我的？”
 
 ## ev.voyage.east6_4b.act0
 
-让阿萝把领唱交给他
+让水手领唱，替他打稳拍子
 
 ## ev.voyage.east6_4b.after0
 
-他唱出一个女人的名字。阿萝摇头。“那是条船的名字。”
+头一回他唱到船名就哑了。第三回，连隔壁船上的人都替他敲起了船板。
 
 → 占城 · 缆绳落地
 
 ## ev.voyage.east6_4b.act1
 
-叫孩子们故意慢半拍再答
+把应声拖迟半拍，给母亲留个空
 
 ## ev.voyage.east6_4b.after1
 
-孩子们慢了半拍，他脱口喊出另一句，连自己也愣了。
+阿萝故意忍着不答。水手终于把剩下半句喊了出来。“娘，我在这头！”他愣住了。
 
 → 占城 · 缆绳落地
 
@@ -2493,7 +2493,7 @@ stamps:
 
 ## ev.voyage.east6_4b.body
 
-福州船坞招孩子收缆。阿萝唱到第九句，水手忽然哼出一个尾音。船期将近，你们只够排演一遍。
+福州船坞里，阿萝把尾音拖长。水手趁那半拍哼出两个字。阿萝说那是条旧船的名字。他却说是个女人。占城的码头那么吵，怎么叫她听见？
 
 ## ev.voyage.east6_5bc.act0
 
@@ -2501,7 +2501,7 @@ stamps:
 
 ## ev.voyage.east6_5bc.after0
 
-桥下补网的人纷纷接唱。最后响起一道哑嗓：“你倒舍得回来。”水手趴在桥上，伸手够她的脸。
+桥下补网的人纷纷接唱。最后响起一道哑嗓。“你倒舍得回来。”水手趴下去够母亲的脸。“阿萝，逮着偷饭的了吧？”她喊。阿萝摸摸刻在板上的名字。“船真是跟您叫的！”
 
 ## ev.voyage.east6_5bc.title
 
@@ -2509,15 +2509,15 @@ stamps:
 
 ## ev.voyage.east6_5bc.body
 
-占城港里，船名还在，船已拆成了栈桥。水手站在刻字的那块木板上，不知该往哪儿唱。
+占城的旧船拆成了栈桥。水手在一块刻着船名的木板上站定，第一声怎么也唱不出来。阿萝朝你抬了抬脚跟。
 
 ## ev.voyage.east6_5bd.act0
 
-把缆头故意递迟半拍
+把缆头在手里多留半拍
 
 ## ev.voyage.east6_5bd.after0
 
-“娘，我在这头！”这回你听懂了。岸上一个女人放下筐子，隔着水喊：“我知道。拴好再来。”
+“娘，我在这头！”妇人放下筐。“我知道。拴好再来。”水手把缆结打了两遍才上岸。他把头巾搭在筐上，顺手摸了块饼。阿萝一把攥住他。“十三年了，还偷我的饼！”
 
 ## ev.voyage.east6_5bd.title
 
@@ -2525,7 +2525,7 @@ stamps:
 
 ## ev.voyage.east6_5bd.body
 
-占城码头忙得没人理你们。水手攥着尾缆，等你再慢一次。
+占城岸上，一位妇人接过阿萝递来的饼筐，边走边唱，唱过八句。第九句才起，水手就要把尾缆抛过去。你听见阿萝倒吸了一口气。
 
 ## ev.voyage.south1_1.act0
 
@@ -6049,21 +6049,21 @@ stamps:
 
 ## ev.voyage.inner6_1.act0
 
-请阿山领唱，每人接一句
+请阿山领唱，让每人接一句
 
 ## ev.voyage.inner6_1.after0
 
-最后一句多了个童声。没人承认带了孩子。
+唱到队尾，多出个清亮的童声。阿山数了两遍，执意往回走。沙里留着一圈鼓沿的印子，往沙州去了。
 
 → 沙州（敦煌） · 多出的一句
 
 ## ev.voyage.inner6_1.act1
 
-把哨子裹住，跟脚印点人
+裹好竹哨，挨个核对脚印
 
 ## ev.voyage.inner6_1.after1
 
-数出一串赤脚印，脚趾细得只有你半根指头宽。
+最后一双脚印从这里分开。大脚往井边跑，小脚一深一浅，跟着去沙州的车辙走。阿山把哨子塞进怀里。
 
 → 沙州（敦煌） · 两只左鞋
 
@@ -6073,15 +6073,15 @@ stamps:
 
 ## ev.voyage.inner6_1.body
 
-罗卜，阿山把母亲留下的竹哨挂上领驼。夜里风一吹，队尾也响了一声。向导说沙里有东西会学亲人喊你。
+罗卜的夜风吹响领驼颈上的竹哨。队尾也响了一声，末了岔成两声咳。向导阿山立刻捂住哨眼。“娘在时，教我拿它点人。她走后，有一回我把风声也算进去了。那夜我们少了一个人。”
 
 ## ev.voyage.inner6_2a.act0
 
-蹲下来接她的调子
+蹲下去，把两声咳也唱出来
 
 ## ev.voyage.inner6_2a.after0
 
-她唱完钻了出来，背着只破鼓。她说哥哥在下一处集市等她。
+一个背破鼓的女孩钻了出来。“昨晚哥哥去打水，两支商队都唱这支歌。我跟错了。”阿山接过鼓。“咱们去甘州，挨队问。”
 
 → 甘州 · 空鼓肚
 
@@ -6091,15 +6091,15 @@ stamps:
 
 ## ev.voyage.inner6_2a.body
 
-沙州的窟前，画工听你哼完尾声，伸手往脚手架底下一指。那个童声又响了。“我就想跟着会唱这首的人走。”
+沙州窟前，阿山怕又数错人，不肯再唱。你哼起队尾多出的那一句，脚手架底下立刻有人纠正你。“末了还得咳两声。哥哥跑快了就那样。”
 
 ## ev.voyage.inner6_3a.act0
 
-举起木片向驼夫们打听
+让她举着木牌再敲一回
 
 ## ev.voyage.inner6_3a.after0
 
-有人认得。哥哥去了亦集乃，走前挨个问谁见过背鼓的妹妹。
+有个驼夫掉头跑回来。“这牌子昨天还有人拿着另一半问我，见没见过他妹妹。他说要去亦集乃守着井，这回可不走了。”
 
 → 亦集乃（黑水城） · 两支队伍
 
@@ -6109,25 +6109,25 @@ stamps:
 
 ## ev.voyage.inner6_3a.body
 
-甘州集上没有哥哥。补鼓人从鼓肚里摸出一片薄木，上面烙着驼队的花押。
+甘州的两支商队都说没见过背鼓的女孩。“那就叫他们都认认我。”她一敲鼓，鼓肚里哒哒地应了两下。阿山把手伸进破口，摸出一片烙着花押的木牌。
 
 ## ev.voyage.inner6_4a.act0
 
-陪她给整支队伍唱完那一段
+让两队齐唱，独留最后一拍
 
 ## ev.voyage.inner6_4a.after0
 
-离井最远的帐里，伸出来一只打拍子的手。
+一片寂静里，最远那顶帐传来两声咳。女孩跑过去。两半木牌合拢时只响了一声。阿山站在原地，一直数到兄妹俩牵着手回来。
 
 → 哈剌和林 · 风也得排队
 
 ## ev.voyage.inner6_4a.act1
 
-借阿山的竹哨吹那句尾音
+借阿山的哨吹出哥哥的尾音
 
 ## ev.voyage.inner6_4a.after1
 
-听见回声，阿山脸都白了。第二声却吹岔了气，有人边跑边咳。
+哨音还没散，一个少年就跑到了井边。两声咳，跟罗卜那夜一模一样。阿山把水递给他。“那晚追在后面喊的，是你呀。”
 
 → 哈剌和林 · 风也得排队
 
@@ -6137,15 +6137,15 @@ stamps:
 
 ## ev.voyage.inner6_4a.body
 
-亦集乃的井边，有人听见哥哥喊她的乳名，也有人说听见的是风。女孩捏着鼓槌看你。
+亦集乃的井旁扎着两排帐。女孩举起鼓槌，又放下。“两边都接唱，我再走错怎么办？”阿山解下竹哨递过来，自己站到两排帐之间。
 
 ## ev.voyage.inner6_5ac.act0
 
-把最后一句留给妹妹
+把最后一拍交给妹妹
 
 ## ev.voyage.inner6_5ac.after0
 
-她冲着风来的方向一摆手。“等我唱完才轮到你。”草原上第一次没人抢她的拍子。
+妹妹一抬鼓槌。“等我唱完才轮到你。”风停了。哥哥笑着接上两声咳。阿山一个个点过人，最后把自己也唱了进去。
 
 ## ev.voyage.inner6_5ac.title
 
@@ -6153,15 +6153,15 @@ stamps:
 
 ## ev.voyage.inner6_5ac.body
 
-和林人围着兄妹听他们唱失散那一夜。唱到尾声，观众都在等。
+和林人围着兄妹听那首走岔了路的歌。又到空出的最后一拍，风抢先吹响领驼的哨子。阿山这回没捂。
 
 ## ev.voyage.inner6_5ad.act0
 
-请哥哥重演他跑岔气的那一声
+请哥哥把那夜最后一声学给大家听
 
 ## ev.voyage.inner6_5ad.after0
 
-孩子们笑倒了一片。阿山把哨子挂回驼颈，往后再听到它响，总有人跟着咳两声。
+他憋红了脸，响亮地咳了两声。阿山笑弯了腰，把哨子挂回驼颈。往后点到队尾，他总要多等一会儿，等人喘匀了再答。
 
 ## ev.voyage.inner6_5ad.title
 
@@ -6169,15 +6169,15 @@ stamps:
 
 ## ev.voyage.inner6_5ad.body
 
-和林的孩子缠着阿山吹那管救过人的哨。认回妹妹的哥哥偷偷朝你摇头。
+和林的孩子们争着要试那管救人的哨。阿山刚解开绳，哥哥就拽了拽你的袖子。“那夜我都快跑断气了，他们就记得一管哨。”
 
 ## ev.voyage.inner6_2b.act0
 
-把自己的脚印画给她看
+先画下自己的鞋印给她看
 
 ## ev.voyage.inner6_2b.after0
 
-她笑出声来。“从罗卜跟到这儿，你总走在我前头。”她拿出了哥哥画的路。
+“一路踩我前头的就是你！”她笑了。昨夜兄妹俩把鞋脱在井边，沙一起来，她抓错了鞋，跟错了队。哥哥给她描的路上，下一座是甘州。
 
 → 甘州 · 画反的城
 
@@ -6187,15 +6187,15 @@ stamps:
 
 ## ev.voyage.inner6_2b.body
 
-沙州的鞋铺里，小女孩拿着两只左鞋换右鞋。鞋尖沾的沙跟你包里的一个颜色。
+沙州鞋铺里，小姑娘正拿两只左鞋换右鞋，一大一小。阿山在门外量了量鞋底。“沙里那两行脚印，你认得吗？”她把鞋藏到身后。
 
 ## ev.voyage.inner6_3b.act0
 
-对着铺里铜镜展开图
+抹平皱褶，把城门映进镜子
 
 ## ev.voyage.inner6_3b.after0
 
-图是从背面描的。她在镜里认出了下一处水井上的歪脖子树。
+她在镜里认出亦集乃井边那棵歪脖子树。“我俩走散了，谁先到井边，就把鞋尖朝着要去的地方摆。”
 
 → 亦集乃（黑水城） · 认路的法子
 
@@ -6205,25 +6205,25 @@ stamps:
 
 ## ev.voyage.inner6_3b.body
 
-甘州城门在画上朝南，站在路上看却朝北。女孩把哥哥的图团成一团。
+甘州城门在纸上朝南，抬头看却朝北。女孩把图揉成一团。“爹让他照着窗上那张描，他准又站到窗外去了。”阿山从铺里借来一面铜镜。
 
 ## ev.voyage.inner6_4b.act0
 
-让她穿上小的，把大的挂上井架
+挂起配好的大鞋，叫主人来领
 
 ## ev.voyage.inner6_4b.after0
 
-有人大喊：“那是我的鞋！”一个光脚少年跌跌撞撞跑来。
+“别挂那么高！”一个光脚少年从井台下钻出来。妹妹把那张反图扣在他脸上。阿山蹲下来，替他系好鞋带。
 
 → 哈剌和林 · 鞋尖朝哪儿
 
 ## ev.voyage.inner6_4b.act1
 
-把两双鞋尖都朝向和林
+把两双鞋一齐摆向和林
 
 ## ev.voyage.inner6_4b.after1
 
-到夜里有人挪动了鞋子。大的跟着小的，走进你们帐里。
+阿山守在鞋边。队伍刚起身，就听见身后有人咳了两声。“朝北走也得让我先穿上吧！”女孩提着大鞋往回跑。
 
 → 哈剌和林 · 鞋尖朝哪儿
 
@@ -6233,15 +6233,15 @@ stamps:
 
 ## ev.voyage.inner6_4b.body
 
-亦集乃井上的树已经倒了。女孩发现树根下有两双小鞋，一双大，一双小。
+亦集乃井边只剩个树桩，上面摆着两只右鞋，鞋尖朝北。女孩把两只左鞋放到旁边。“往北是和林。可他要是还在附近等我呢？”
 
 ## ev.voyage.inner6_5bc.act0
 
-把图钉在窗上透着光看
+把图举到帐口，让阳光透过纸背
 
 ## ev.voyage.inner6_5bc.after0
 
-从帐里看，城门终于对了。妹妹答应替哥哥描图，条件是她走前头。
+城门终于朝对了方向。兄妹俩隔着纸描到同一棵树，两个指头碰在一起。“我替你描，”妹妹说，“往后我走前头。”阿山把头一程交给了她。
 
 ## ev.voyage.inner6_5bc.title
 
@@ -6249,15 +6249,15 @@ stamps:
 
 ## ev.voyage.inner6_5bc.body
 
-和林，哥哥想给驼队带路，妹妹听了直撇嘴。“他连城门都画反。”
+和林，哥哥要替商队带路。妹妹撇嘴。“连甘州城门都画反了。”他委屈地把图翻过来，帐里的光太暗，什么也看不清。
 
 ## ev.voyage.inner6_5bd.act0
 
-让孩子们排一条回家的路
+让孩子把鞋一路排到家门口
 
 ## ev.voyage.inner6_5bd.after0
 
-一路排到最后一顶帐，还有个孩子抱着鞋没动。“我到家了。”他把鞋搁在门口。
+队尾还有个孩子抱着鞋。“我到家了呀。”他把鞋尖朝里摆好。阿山转过自己的靴子，跟着坐下。这一晚，他点完人也没急着走。
 
 ## ev.voyage.inner6_5bd.title
 
@@ -6265,7 +6265,7 @@ stamps:
 
 ## ev.voyage.inner6_5bd.body
 
-和林帐外多了好些小鞋。兄妹俩教孩子用鞋尖给晚归的人指路。
+和林的帐外多了一堆小鞋。兄妹俩教孩子给晚归的人指路。阿山低头数了好几遍，总比人头少一双。
 
 ## ev.voyage.inner7_1.act0
 

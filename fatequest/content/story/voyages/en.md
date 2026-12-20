@@ -1107,23 +1107,23 @@ The pilot reads the confession in Hangzhou market. “Which regulars?”
 
 ## ev.voyage.east6_1.act0
 
-Ask Luo about kinship
+Ask each for a childhood memory
 
 ## ev.voyage.east6_1.after0
 
-“Did she wear these?” Luo shows an earring. He shakes his head but grips the rail.
+His house leaned to one side. So did hers. Demonstrating which way, they nearly push you overboard.
 
-→ Tanpiju · Raft names
+→ Tanpiju · Two crooked houses
 
 ## ev.voyage.east6_1.act1
 
-Learn the nine lines first
+Take an oar and learn the nine lines
 
 ## ev.voyage.east6_1.after1
 
-You row to her beat. Eight lines scold you for rowing slowly.
+Eight strokes in, you realise all eight lines mean you’re too slow. You miss the ninth stroke. From the stern comes his quiet answer.
 
-→ Tanpiju · Turn about
+→ Tanpiju · Change ends
 
 ## ev.voyage.east6_1.title
 
@@ -1131,33 +1131,33 @@ Voyage · Nine lines afloat
 
 ## ev.voyage.east6_1.body
 
-On Hangzhou lake an interpreter teaches Cham phrases. A sailor weeps at the ninth. “Mother called me that aboard ship.” He begs you to take Luo in search of her.
+On Hangzhou lake, Luo taps the rail as she teaches the boatwomen nine lines in Cham. A sailor laughs through eight. At the half-beat rest in the ninth he turns away. “Mother used to call me like that. Thirteen years gone and I can’t even find her boat.” Luo lays down her oar. “I’m looking for someone too. A boy who stole my supper.”
 
 ## ev.voyage.east6_2a.act0
 
-Have them draw home back to back
+Sit them back to back to draw their homes
 
 ## ev.voyage.east6_2a.after0
 
-Two leaning houses over water. One stands on posts. One floats.
+Even the chipped corner of the window matches. Held to the sky the drawings sprout two different foundations. A row of piles and a boat.
 
 → Zayton · Home from the water
 
 ## ev.voyage.east6_2a.title
 
-Raft names
+Two crooked houses
 
 ## ev.voyage.east6_2a.body
 
-On a Tonglu raft the sailor gives three childhood names. Luo knows all three.
+On a narrow raft at Tonglu they’re still arguing about the roof. You find two sheets of paper. The sailor immediately peeks at Luo’s.
 
 ## ev.voyage.east6_3a.act0
 
-Compare both sketches from a port
+Join the drawings along the sill
 
 ## ev.voyage.east6_3a.after0
 
-As you dock the leaning houses meet. “Neighbours?” whispers the sailor.
+“I could reach her bowl from here.” He snatches his hand back. Luo stares. “You mean you had a bowl of your own?”
 
 → Fuju · Supper next door
 
@@ -1167,27 +1167,27 @@ Home from the water
 
 ## ev.voyage.east6_3a.body
 
-In Zayton Luo takes you aboard a deep ship like her childhood home.
+In Zayton, Luo takes you aboard a high-sided boat. It comes snug against a stilt house. The porthole frames a crooked window. The sailor reaches for the sill.
 
 ## ev.voyage.east6_4a.act0
 
-Take him to fresh cane juice
+Buy him a cup of freshly pressed cane juice
 
 ## ev.voyage.east6_4a.after0
 
-He spits. “Better roasted.” Luo grabs his arm.
+He tastes it and frowns. “Better buried in hot ash.” Luo slaps the table laughing. “Keep your hands off mine this time.”
 
-→ Chamba · Woman in the leaning house
+→ Chamba · The woman in the crooked house
 
 ## ev.voyage.east6_4a.act1
 
-Sew the drawings together for him
+Stitch the drawings together for him to take home
 
 ## ev.voyage.east6_4a.after1
 
-Stitches cross the houses. “If we’re wrong, let me knock alone.”
+He finishes the seam along the sill. “Let me go in alone first. If I’ve got it wrong they can laugh at just one fool.”
 
-→ Chamba · Woman in the leaning house
+→ Chamba · The woman in the crooked house
 
 ## ev.voyage.east6_4a.title
 
@@ -1195,135 +1195,135 @@ Supper next door
 
 ## ev.voyage.east6_4a.body
 
-In Fuzhou Luo recalls a neighbour boy chewing cane pulp aboard. The sailor claims he never tasted sugar.
+Cane syrup scents the Fuzhou yard. The supper thief loved roast cane, says Luo. “We were too poor for sugar,” he protests. Tomorrow you sail for Champa. He dreads knocking at another wrong window.
 
 ## ev.voyage.east6_5ac.act0
 
-Ask for roasted cane for both
+Ask for a piece of roast cane for them both
 
 ## ev.voyage.east6_5ac.after0
 
-She breaks three pieces. “Still sending strangers to beg treats for you?” He rests his head against her knees.
+She snaps the long piece in two. “One bowl between you again?” He buries his face in her lap. Luo slips you some cane. “First time he hasn’t grabbed it.”
 
 ## ev.voyage.east6_5ac.title
 
-Woman in the leaning house
+The woman in the crooked house
 
 ## ev.voyage.east6_5ac.body
 
-Under the house in Champa a woman buries cane in hot ash. Luo elbows you.
+Beneath the chipped window in Champa a woman rakes two lengths of cane from the ashes. He crouches and reaches up like a boy. Luo nudges you.
 
 ## ev.voyage.east6_5ad.act0
 
-Bring the boat alongside the window
+Bring the boat alongside and tap the window
 
 ## ev.voyage.east6_5ad.after0
 
-A hand reaches out to steady Luo. He makes room. “Mother says you never used the door either.”
+A hand reaches out and catches Luo. The sailor makes room. “Mother says you never used the door.” First thing inside, Luo unpicks the seam. Now they know the way home they can take a picture each.
 
 ## ev.voyage.east6_5ad.title
 
-Woman in the leaning house
+The woman in the crooked house
 
 ## ev.voyage.east6_5ad.body
 
-The sailor disappears inside the stilt house. Luo paces aboard.
+He went inside alone. Luo is still aboard when the stitched drawing appears in the window, its seam exactly level with the sill.
 
 ## ev.voyage.east6_2b.act0
 
-Turn and answer facing aft
+Turn and answer from the stern
 
 ## ev.voyage.east6_2b.after0
 
-The raft straightens. “Mother sang that only coming into port,” says the sailor.
+The stern oars bite together. The sailor ties and unties a knot. “Mother only sang it coming in. I never let go until she finished.”
 
-→ Zayton · Mother in every port
+→ Zayton · A harbour answers
 
 ## ev.voyage.east6_2b.title
 
-Turn about
+Change ends
 
 ## ev.voyage.east6_2b.body
 
-Your lake rhythm swings the Tonglu raft sideways. Luo sings line nine.
+The current at Tonglu swings the raft broadside. At the bow Luo leaves that half beat open. The sailor starts to sing, then bites his lip.
 
 ## ev.voyage.east6_3b.act0
 
-Gather the answering voices
+Ask each crew to sing the ending alone
 
 ## ev.voyage.east6_3b.after0
 
-An old helmsman says his crew calls that to children taking stern lines. The sailor looks down.
+Three endings, all the same length. Only the sailor waits an extra half beat. An old helmsman offers him the line. “Whose boat name are you waiting for, lad?”
 
-→ Fuju · Line ten
+→ Fuju · A tenth line
 
 ## ev.voyage.east6_3b.title
 
-Mother in every port
+A harbour answers
 
 ## ev.voyage.east6_3b.body
 
-You sing the ninth line unloading in Zayton. Three ships reply.
+You sing the landing call in Zayton. Three crews answer. The sailor grips the rope. “How do I know which call is mine?”
 
 ## ev.voyage.east6_4b.act0
 
-Let him lead
+Have him lead and keep time for him
 
 ## ev.voyage.east6_4b.after0
 
-He sings a woman’s name. “That’s a ship,” says Luo.
+His voice breaks at the name. By the third try even the next crew beats time on the planks.
 
-→ Chamba · Line ashore
+→ Chamba · The line comes down
 
 ## ev.voyage.east6_4b.act1
 
-Have the boys answer late
+Delay the reply so his mother can answer
 
 ## ev.voyage.east6_4b.after1
 
-Half a beat late. He cries another line, startling even himself.
+Luo holds back her answer. Out comes the rest of his line. “Mother, I’m on this end!” He looks startled.
 
-→ Chamba · Line ashore
+→ Chamba · The line comes down
 
 ## ev.voyage.east6_4b.title
 
-Line ten
+A tenth line
 
 ## ev.voyage.east6_4b.body
 
-Fuzhou rope boys answer Luo. The sailor hums an ending. Time for one rehearsal before sailing.
+In Fuzhou the sailor fits two syllables into the rest. Luo knows the name of an old boat. He insists it’s a woman’s name. How will she hear him over the din in Champa?
 
 ## ev.voyage.east6_5bc.act0
 
-Stamp the beat on the old planks
+Beat time on the old planks with your heels
 
 ## ev.voyage.east6_5bc.after0
 
-Net menders join in below. One hoarse voice last. “So you came back.” He lies flat on the pier to touch her face.
+Net menders sing back from under the pier. Last comes a hoarse voice. “So you did come back.” He lies flat to reach his mother’s face. “Luo, caught your supper thief?” she calls. Luo traces the letters. “They named the boat after you!”
 
 ## ev.voyage.east6_5bc.title
 
-Line ashore
+The line comes down
 
 ## ev.voyage.east6_5bc.body
 
-In Champa the ship survives as pier planks. The sailor stands on her name with nowhere to sing.
+The old boat is a pier in Champa now. He stands on a plank bearing its name, unable to start. Luo raises her heel at you.
 
 ## ev.voyage.east6_5bd.act0
 
-Delay the throw half a beat
+Keep the end of the rope another half beat
 
 ## ev.voyage.east6_5bd.after0
 
-“Mother, this end!” You understand now. A woman sets down her basket. “I know. Tie up first.”
+“Mother, I’m on this end!” She sets down her basket. “I know. Tie up first.” He ties the knot twice before going ashore. He drapes his headcloth on the basket and steals a cake. Luo catches his wrist. “Thirteen years and you’re still stealing my cakes!”
 
 ## ev.voyage.east6_5bd.title
 
-Line ashore
+The line comes down
 
 ## ev.voyage.east6_5bd.body
 
-On a crowded Champa quay the sailor holds the stern rope, waiting for you to be late again.
+On the quay in Champa a woman takes Luo’s basket of cakes and sings eight lines as she walks. The ninth has barely begun when the sailor makes to throw the stern line. Luo catches her breath.
 
 ## ev.voyage.south1_1.act0
 
@@ -4847,103 +4847,103 @@ Before the show in Lop a mottled cat tugs the kitten’s tail.
 
 ## ev.voyage.inner6_1.act0
 
-Have everyone sing a line
+Have Ashan lead a song and each person answer
 
 ## ev.voyage.inner6_1.after0
 
-A child adds a verse. Nobody brought one.
+One clear child’s voice too many. Ashan counts twice and insists on going back. A drum rim has left circles in the sand towards Shazhou.
 
-→ Sachiu · Extra verse
+→ Sachiu · One extra voice
 
 ## ev.voyage.inner6_1.act1
 
-Muffle it and count tracks
+Wrap the whistle and count tracks instead
 
 ## ev.voyage.inner6_1.after1
 
-A barefoot trail. Toes half a finger wide.
+The last tracks split. Big feet run towards the well. Small uneven steps follow the wheel ruts to Shazhou. Ashan pockets the whistle.
 
 → Sachiu · Two left shoes
 
 ## ev.voyage.inner6_1.title
 
-Voyage · A voice in sand
+Voyage · Who calls you in the sand
 
 ## ev.voyage.inner6_1.body
 
-Ashan hangs his mother’s whistle on the lead camel in Lop. An echo comes from the rear. The guide warns that the sand imitates loved ones.
+At Lop the wind sounds a bamboo whistle on the lead camel. A second note from the rear breaks into two coughs. Ashan, your guide, cups the whistle. “Mother taught me to count people with this. Once after she died I counted the wind. We left someone behind.”
 
 ## ev.voyage.inner6_2a.act0
 
-Crouch and answer in tune
+Crouch and sing the coughs too
 
 ## ev.voyage.inner6_2a.after0
 
-A girl emerges carrying a broken drum. Her brother awaits at the next fair.
+A girl crawls out with a torn drum. “He went for water. Both parties sang that song last night. I followed the wrong one.” Ashan takes the drum. “We’ll ask every caravan in Ganzhou.”
 
-→ Campichu · Hollow drum
+→ Campichu · The hollow drum
 
 ## ev.voyage.inner6_2a.title
 
-Extra verse
+One extra voice
 
 ## ev.voyage.inner6_2a.body
 
-By the caves of Shazhou a painter points below the scaffold. “I wanted to follow someone who knew that song.”
+At the caves of Shazhou, Ashan fears another miscount and won’t sing. You hum the extra line. Under the scaffolding someone corrects you. “Two coughs at the end. My brother does that when he runs.”
 
 ## ev.voyage.inner6_3a.act0
 
-Show it to the drivers
+Have her beat the drum with the tally held high
 
 ## ev.voyage.inner6_3a.after0
 
-Her brother went to Etzina after asking every driver about a girl with a drum.
+A driver runs back. “A boy with the other half asked about his sister yesterday. He’s going to wait at the well in Edzina. Says this time he’s staying put.”
 
-→ Etzina · Two caravans
+→ Etzina · Two camps
 
 ## ev.voyage.inner6_3a.title
 
-Hollow drum
+The hollow drum
 
 ## ev.voyage.inner6_3a.body
 
-No brother at Ganzhou fair. A mender finds a carved caravan mark inside the drum.
+Neither caravan in Ganzhou knows a girl with a drum. “Then I’ll make sure they know me.” She strikes the drum. Something rattles twice inside. Ashan reaches through the tear and finds a wooden tally bearing a caravan brand.
 
 ## ev.voyage.inner6_4a.act0
 
-Sing the whole verse together
+Have both camps sing but leave the last beat empty
 
 ## ev.voyage.inner6_4a.after0
 
-A hand marks time from the farthest tent.
+Two coughs from the farthest tent. She runs. The halves of the tally click together once. Ashan keeps counting until two children come back hand in hand.
 
 → Caracoron · Even wind must wait
 
 ## ev.voyage.inner6_4a.act1
 
-Borrow Ashan’s whistle for the ending
+Whistle the end of her brother’s call
 
 ## ev.voyage.inner6_4a.after1
 
-Ashan goes pale. The second answer breaks into a running cough.
+Before the note dies a boy comes running. Two coughs, just like that night in Lop. Ashan hands him water. “So it was you calling behind us.”
 
 → Caracoron · Even wind must wait
 
 ## ev.voyage.inner6_4a.title
 
-Two caravans
+Two camps
 
 ## ev.voyage.inner6_4a.body
 
-At Etzina well some heard her pet name. Others heard wind. She grips the drumstick.
+Two rows of tents by the well in Edzina. The girl lowers her drumstick. “If both sides sing, what if I choose wrong again?” Ashan offers the whistle and stands between the rows.
 
 ## ev.voyage.inner6_5ac.act0
 
-Leave the line to her
+Give the last beat to the girl
 
 ## ev.voyage.inner6_5ac.after0
 
-“Wait your turn,” she tells the wind. For once nobody steals her beat.
+She lifts her drumstick. “Wait till I’m done.” The wind drops. Her brother adds two laughing coughs. Ashan sings the roll call and puts himself in it last.
 
 ## ev.voyage.inner6_5ac.title
 
@@ -4951,15 +4951,15 @@ Even wind must wait
 
 ## ev.voyage.inner6_5ac.body
 
-In Karakorum a crowd awaits the last verse of the siblings’ song.
+In Qaraqorum the children sing how they parted. On the beat they left empty, the wind gets to the whistle first. This time Ashan lets it.
 
 ## ev.voyage.inner6_5ad.act0
 
-Ask for the brother’s breathless answer
+Let her brother demonstrate that last note
 
 ## ev.voyage.inner6_5ad.after0
 
-Children roll laughing. From then on somebody always coughs twice when the whistle sounds.
+He goes scarlet and coughs twice with gusto. Ashan doubles up and ties the whistle back on the camel. Ever after, at the end of the line, he gives people time to catch their breath and answer.
 
 ## ev.voyage.inner6_5ad.title
 
@@ -4967,17 +4967,17 @@ Even wind must wait
 
 ## ev.voyage.inner6_5ad.body
 
-Children beg for the whistle that saved them. Her brother shakes his head.
+Children clamour to try the whistle that saved a life. The boy tugs your sleeve. “I ran my lungs out that night and all they remember is a whistle.”
 
 ## ev.voyage.inner6_2b.act0
 
-Draw your own tracks
+Draw your own boot print for her first
 
 ## ev.voyage.inner6_2b.after0
 
-“I followed those from Lop!” She shows the way her brother drew.
+“So those were your feet in front of mine!” Last night they took off their shoes by the well. In blowing sand she grabbed the wrong shoes and followed the wrong party. Her brother’s tracing shows Ganzhou next.
 
-→ Campichu · Backwards gate
+→ Campichu · A gate in reverse
 
 ## ev.voyage.inner6_2b.title
 
@@ -4985,85 +4985,85 @@ Two left shoes
 
 ## ev.voyage.inner6_2b.body
 
-In Shazhou a girl tries to trade two left shoes for a right. The sand matches yours.
+In a Shazhou shop a girl is trying to trade two left shoes, one large and one small, for right ones. Ashan measures the soles. “Know those tracks in the sand?” She hides the shoes.
 
 ## ev.voyage.inner6_3b.act0
 
-Spread it before a mirror
+Smooth out the creases and reflect the gate
 
 ## ev.voyage.inner6_3b.after0
 
-Traced from behind. In reflection she knows the crooked tree by the next well.
+In the mirror she knows the bent tree by the well in Edzina. “If we get lost, the first one there points our shoes where we’re headed.”
 
-→ Etzina · Landmarks
+→ Etzina · Which way to go
 
 ## ev.voyage.inner6_3b.title
 
-Backwards gate
+A gate in reverse
 
 ## ev.voyage.inner6_3b.body
 
-Ganzhou’s gate faces the wrong way on the drawing. The girl crumples it.
+The gate faces south on paper and north in Ganzhou. The girl crumples the sheet. “Father told him to trace the map on the window. Bet he stood outside again.” Ashan borrows a bronze mirror.
 
 ## ev.voyage.inner6_4b.act0
 
-Hang the larger pair on the well
+Hang up the bigger pair and call for the owner
 
 ## ev.voyage.inner6_4b.after0
 
-“My shoes!” A barefoot boy comes stumbling.
+“Not so high!” A barefoot boy scrambles up from below the well platform. His sister plants the backwards map on his face. Ashan kneels to tie his laces.
 
-→ Caracoron · Where toes point
+→ Caracoron · Where the toes point
 
 ## ev.voyage.inner6_4b.act1
 
-Point both pairs towards Karakorum
+Point both pairs towards Qaraqorum
 
 ## ev.voyage.inner6_4b.after1
 
-At night the shoes move. Big ones follow small ones into your tent.
+Ashan waits beside the shoes. As the party sets off, two coughs behind you. “Can I at least put them on first?” She runs back with the bigger pair.
 
-→ Caracoron · Where toes point
+→ Caracoron · Where the toes point
 
 ## ev.voyage.inner6_4b.title
 
-Landmarks
+Which way to go
 
 ## ev.voyage.inner6_4b.body
 
-The Etzina tree is down. Two pairs of shoes lie beneath the roots, one larger.
+Only a stump remains by the well at Edzina. Two right shoes point north. The girl puts down the two left ones. “North to Qaraqorum. What if he’s still waiting here?”
 
 ## ev.voyage.inner6_5bc.act0
 
-Pin the map against the light
+Hold the tracing up to the sunlight
 
 ## ev.voyage.inner6_5bc.after0
 
-From inside the gate faces right. She will trace his maps if she gets to lead.
+The gate faces the right way. Two fingers meet at the tree through the paper. “I’ll trace for you,” she says, “if I go first.” Ashan lets her lead the first leg.
 
 ## ev.voyage.inner6_5bc.title
 
-Where toes point
+Where the toes point
 
 ## ev.voyage.inner6_5bc.body
 
-In Karakorum her brother wants to guide caravans. “He drew the gate backwards!”
+The boy offers to guide the caravan in Qaraqorum. “You got the gate backwards,” his sister objects. He turns the map over. Inside the tent it’s too dark to see.
 
 ## ev.voyage.inner6_5bd.act0
 
-Have the children mark the way home
+Let the children lay a trail right to their doors
 
 ## ev.voyage.inner6_5bd.after0
 
-One child still holds his shoes. “I’m home.” He puts them at the door.
+One child still holds his shoes. “I’m home.” He sets them facing in. Ashan turns his boots the same way and sits down. For once, after counting everyone, he stays.
 
 ## ev.voyage.inner6_5bd.title
 
-Where toes point
+Where the toes point
 
 ## ev.voyage.inner6_5bd.body
 
-Outside a Karakorum tent the two teach children to point the way with shoes.
+The siblings teach children to point the way home with their shoes. Outside the tents of Qaraqorum Ashan counts again. One pair short.
 
 ## ev.voyage.inner7_1.act0
 

@@ -2207,27 +2207,27 @@ The captain adds a stitch for every sailor who pays. When the seam comes full ci
 
 ## port.coast8.1.0
 
-Sit forward and hear him call the colours of the water
+Sit forward with Musa and listen for water colours
 
 ## port.coast8.1.0.result
 
-The apprentice shifts along the bow. You both squint as the first wave bursts over you.
+Musa gives you the dry half of the seat. “If you see green, give me a chance before you call a halt.”
 
-Next stop · Mombasa. Look for “Footprints in the tide” in town.
+Next stop · Mombasa. Look for “Footprints in the tide” in town.  →  2/5 · A brush beneath the hull
 
 ## port.coast8.1.1
 
-Stay aft with Asha and record each change of course
+Stay aft with Asha and log each change of course
 
 ## port.coast8.1.1.result
 
-Asha draws a charcoal line. “That one’s mine. You keep the rest.”
+Asha draws a straight line. “That’s how I went. Take a different pen for his course.”
 
-Next stop · Mombasa. Look for “Footprints in the tide” in town.
+Next stop · Mombasa. Look for “Footprints in the tide” in town.  →  2/5 · The extra turn
 
 ## port.coast8.1.body
 
-In Malindi a pilot named Asha asks her apprentice to follow their footprints back. Three steps and the sea wipes them out. “He’s taking a boat to Sofala. Will you witness his trial?”
+In Malindi, Asha the pilot tells her apprentice Musa to retrace his steps. A wave erases them. “My master did that before I took my first boat into Sofala.” She hands you a scroll. “You’re my witness this time. When he’s done, tell me what made him change his mind.”
 
 ## port.coast8.1.title
 
@@ -2235,195 +2235,195 @@ Voyage · Footprints in the tide
 
 ## port.coast8.2a.0
 
-Note the weed astern
+Lay a blade of grass beside the log
 
 ## port.coast8.2a.0.result
 
-The apprentice fishes out a strand and draws a line the way the blade bends.
+He dips it back in. “See the tips bend together? Put that scrape in too. Don’t spare me.”
 
-Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.
+Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.  →  3/5 · Green that holds still
 
 ## port.coast8.2a.body
 
-Off Mombasa the boy chooses dark water. A soft scrape turns him pale until a tuft of weed floats up astern.
+Off Mombasa, Musa calls dark green water safe. Something rasps beneath the hull. His hand is halfway up when a long tuft of grass surfaces astern.
 
 ## port.coast8.2a.title
 
-2/5 · Footprints in the tide
+2/5 · A brush beneath the hull
 
 ## port.coast8.2b.0
 
-Hear the apprentice out first
+Cover both lines and ask Musa to draw from memory
 
 ## port.coast8.2b.0.result
 
-He traces a bend in the sand with his toe and leaves it there.
+Even the bend falls in the same place. “Half a mast showed above water. A swell would hide it from you at the stern.”
 
-Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.
+Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.  →  3/5 · Half a mast
 
 ## port.coast8.2b.body
 
-In Mombasa Asha counts your marks three times. “He took the long way round. Don’t tell him just yet.”
+In Mombasa, Asha counts three times. One turn more than hers. She reaches to correct it, then hands the pen back. “Hear him out first.”
 
 ## port.coast8.2b.title
 
-2/5 · Footprints in the tide
+2/5 · The extra turn
 
 ## port.coast8.3a.0
 
-Sketch both patches of green
+Sketch both patches on one sheet
 
 ## port.coast8.3a.0.result
 
-Before the two green patches dry he adds slanting strokes to one.
+He hatches the grass, leaves the middle blank and sends a small boat around to sound it. Until the boat returns he never once calls for the oars.
 
-Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.
+Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.  →  4/5 · Green brought ashore
 
 ## port.coast8.3a.body
 
-At Zanzibar the green looks just as it did before. The boy calls a halt. “Last time the weed leaned with the current. That green patch hasn’t moved.”
+Green water off Zanzibar. This time Musa calls a halt. The oars lift and the water goes quiet. “The grass at the edges is moving. What about that patch in the middle?”
 
 ## port.coast8.3a.title
 
-3/5 · Footprints in the tide
+3/5 · Green that holds still
 
 ## port.coast8.3b.0
 
-Ask them to mark the wreck
+Ask him to mark the wreck on the old course
 
 ## port.coast8.3b.0.result
 
-Asha holds the two sheets together against the sun for a long time.
+Asha moves her hand. “Ten years I sailed that line.” She sharpens her pen and asks for the date the mast broke.
 
-Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.
+Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.  →  4/5 · End of the old course
 
 ## port.coast8.3b.body
 
-A Zanzibar boatman recognises one turn. “The lad avoided a wreck. Went down last month. Didn’t his teacher know?” Asha says nothing.
+A boatman in Zanzibar knows that bend. “A ship went down there last month. The mast broke off yesterday.” Asha’s finger covers her straight line.
 
 ## port.coast8.3b.title
 
-3/5 · Footprints in the tide
+3/5 · Half a mast
 
 ## port.coast8.4a.0
 
-Ask the teacher to hand over the helm
+Ask Asha to give Musa the whole last leg
 
 ## port.coast8.4a.0.result
 
-Asha lets go of the tiller and sits beside you. “Today I’ll watch him too.”
+Musa takes the tiller and asks you to stay forward. “If I raise my hand again, look to the bank for me.”
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.
+Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Ask the bank
 
 ## port.coast8.4a.1
 
-Have them change hands at the bar
+Have Asha hand over at the shoal
 
 ## port.coast8.4a.1.result
 
-Asha agrees to steer first. He tucks the coral inside his shirt to leave both hands free.
+She lets him choose the handover point. He picks the shoal that looks most like the water off Mombasa.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.
+Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Two trails
 
 ## port.coast8.4a.body
 
-At Kilwa the apprentice brings coral from under the green patch. “I want to take her into the estuary myself at Sofala. Will you tell my teacher?”
+At Kilwa, Musa sets a piece of coral from the sounding boat on the blank patch. “May I take us into Sofala?” Asha turns to you. “Who steers where you can’t see the bottom?”
 
 ## port.coast8.4a.title
 
-4/5 · Footprints in the tide
+4/5 · Green brought ashore
 
 ## port.coast8.4b.0
 
-Ask the teacher to hand over the helm
+Let Musa steer while Asha watches
 
 ## port.coast8.4b.0.result
 
-Asha hands over the tiller but leaves her old notes with you.
+Asha gives him the helm and asks you for the pen that drew the straight line.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.
+Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Who changed course
 
 ## port.coast8.4b.1
 
-Have them change hands at the bar
+Give them half each, changing at the shoal
 
 ## port.coast8.4b.1.result
 
-They each leave a thumbprint on the chart, with the shoal between them.
+They leave a thumbprint each, with the shoal right between. “Whose stretch is that?” Neither answers.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.
+Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Between two thumbprints
 
 ## port.coast8.4b.body
 
-In Kilwa Asha gives you her old notes. “By this reckoning I should have gone the long way too. Who should lead the last stretch into Sofala?”
+In Kilwa, Asha unrolls the last section of the chart. “The mouth at Sofala shifts every year. If I’m wrong again, whose hand do you want on the tiller?” Musa lays both pens side by side.
 
 ## port.coast8.4b.title
 
-4/5 · Footprints in the tide
+4/5 · End of the old course
 
 ## port.coast8.5aa.body
 
-The apprentice holds his piece of coral against the rail. He can’t see his own fingers under the muddy water. Someone is mending a net ashore.
+At Sofala the water runs brown. Musa rests the coral on the rail and raises his hand. Now you see the signal to ship oars. A man mends a net on the bank.
 
 ## port.coast8.5aa.close
 
-Point out the net mender on shore
+Point out the net mender to Musa
 
 ## port.coast8.5aa.close.result
 
-The estuary runs brown. The boy pockets his coral and asks where boats grounded yesterday. Asha adds four words to your testimony. “Knows when to ask.”
+“Where did boats run aground yesterday?” The man points his shuttle dead ahead. Musa eases the boat around. On your report, beneath the scrape, Asha adds four words. “Knows when to ask.”
 
 ## port.coast8.5aa.title
 
-5/5 · Footprints in the tide
+5/5 · Ask the bank
 
 ## port.coast8.5ab.body
 
-Green shows through the water as the shoal draws near. The apprentice studies it and reaches out. Asha still has her hand on the tiller.
+Green fills the shoal at Sofala. Musa waits until the tips bend together before reaching out. Asha still has the tiller.
 
 ## port.coast8.5ab.close
 
-Remind Asha where they agreed to change hands
+Remind Asha where she promised to hand over
 
 ## port.coast8.5ab.close.result
 
-Asha lets go at the bar. Her apprentice docks and returns to ferry the fishers across. At dusk two sets of prints follow one another up the bank.
+Asha lets go. Musa makes port and turns back for fishermen stranded on the bar. At dusk they walk back along the beach. Whenever the surf erases one set of prints, the other stops to wait.
 
 ## port.coast8.5ab.title
 
-5/5 · Footprints in the tide
+5/5 · Two trails
 
 ## port.coast8.5ba.body
 
-The apprentice calls a new heading. A single straight line marks this stretch in the old log. Asha watches over your shoulder in silence.
+At Sofala, Musa calls a new bearing. The old line runs straight ahead. Pen poised, Asha asks you, “Did he see another mast?”
 
 ## port.coast8.5ba.close
 
-Trace today’s curve beside the old course
+Trace his curve around the breaking water
 
 ## port.coast8.5ba.close.result
 
-The apprentice takes a wide arc. Asha asks for your record, crosses out her old line in front of the crew and draws his course in its place.
+Musa points to the breakers. “Something underneath. Too late if we wait to see it.” Asha crosses out her line and copies your curve. “Remember my question in Malindi? I’m the one who changed my mind.”
 
 ## port.coast8.5ba.title
 
-5/5 · Footprints in the tide
+5/5 · Who changed course
 
 ## port.coast8.5bb.body
 
-Where they agreed to trade places, a white rim breaks the surface in a stretch left blank on the old chart. Both pilots stand up.
+At the handover in Sofala a white rim appears where the chart is blank. Musa and Asha spring up together. The two pens roll against each other.
 
 ## port.coast8.5bb.close
 
-Open the log and wait for both bearings
+Smooth the chart between the prints and wait
 
 ## port.coast8.5bb.close.result
 
-At the change both point to a fresh sandbank. You enter the turn under both names. The next vessel sends someone to buy the page.
+“Half a turn out.” Even their voices coincide. You mark the new bar under both names. The next crew offers to buy the chart. Asha lets them buy a copy. “Copy the date too. Next year, look at the water first.”
 
 ## port.coast8.5bb.title
 
-5/5 · Footprints in the tide
+5/5 · Between two thumbprints
 
 ## port.coast9.1.0
 

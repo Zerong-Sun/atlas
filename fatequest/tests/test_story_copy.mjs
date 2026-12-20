@@ -48,7 +48,8 @@ for (const [lang, dict] of languages) {
   const actions = new Set();
   const bodies = new Set();
   for (const [id, ev] of scenes) {
-    const title = dict[ev.title].split(" · ").slice(1).join(" · ");
+    const opening = scenes.get(id.replace(/-[1-5][ab]*$/, "-1"));
+    const title = dict[opening.title].split(" · ").slice(1).join(" · ");
     assert(title, id);
     for (const choice of ev.choices) {
       const where = lang + " " + id + " " + choice.label;
@@ -66,6 +67,7 @@ for (const [lang, dict] of languages) {
       const [reaction, hint] = dict[choice.resultText].split("\n\n");
       assert(reaction && !beats.has(reaction), where + " missing or repeated reaction");
       beats.add(reaction);
+      if (id.startsWith("ev-voyage-coast8-")) assert(hint?.endsWith(dict[next.title]), where + " next scene");
       assert(hint?.includes(dict[cities.get(destination)]) && hint.includes(title), where + " directions");
     }
   }

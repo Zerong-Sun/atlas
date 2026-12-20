@@ -2,7 +2,7 @@
 unit: coast-voyages
 lang: zh
 source: en
-source_rev: 3e02b2ce9b85
+source_rev: 143b4c7d89cd
 status: translated
 stamps:
   port.coast1.1.0: 40abbbbafe9c
@@ -505,56 +505,56 @@ stamps:
   port.coast7.5bb.close: 9034a5f48635
   port.coast7.5bb.close.result: 7832fe0a10fd
   port.coast7.5bb.title: dd3149fb6776
-  port.coast8.1.0: ac62e4cd5b47
-  port.coast8.1.0.result: 08e94fc5a1a4
-  port.coast8.1.1: de0d25f00140
-  port.coast8.1.1.result: 23a827c1f92f
-  port.coast8.1.body: 3304aa6591c5
+  port.coast8.1.0: c39e553342da
+  port.coast8.1.0.result: 7c67f9535e7b
+  port.coast8.1.1: a5a82ffd07f9
+  port.coast8.1.1.result: f7e56ed79447
+  port.coast8.1.body: a288f2197f6b
   port.coast8.1.title: 7ca18370a4f6
-  port.coast8.2a.0: 22e319a48a27
-  port.coast8.2a.0.result: 939cd7ed3948
-  port.coast8.2a.body: 2a17af80d9f6
-  port.coast8.2a.title: fac7dcd8a7c1
-  port.coast8.2b.0: 3327d13c9f3c
-  port.coast8.2b.0.result: 1b2917589f7b
-  port.coast8.2b.body: b9180981f4b7
-  port.coast8.2b.title: fac7dcd8a7c1
-  port.coast8.3a.0: cc09fe0cd2b7
-  port.coast8.3a.0.result: e5db916d8cfd
-  port.coast8.3a.body: cff04a304589
-  port.coast8.3a.title: bfe4cd29fabb
-  port.coast8.3b.0: 26a14f0999ba
-  port.coast8.3b.0.result: 218592dcad25
-  port.coast8.3b.body: 85d54dc572b3
-  port.coast8.3b.title: bfe4cd29fabb
-  port.coast8.4a.0: 3475576abcda
-  port.coast8.4a.0.result: d8bed635927d
-  port.coast8.4a.1: 6b9dac9a70d8
-  port.coast8.4a.1.result: a63d5a806525
-  port.coast8.4a.body: 711b10336afc
-  port.coast8.4a.title: 912c7a49ef9a
-  port.coast8.4b.0: 3475576abcda
-  port.coast8.4b.0.result: d82eec9e2d8c
-  port.coast8.4b.1: 6b9dac9a70d8
-  port.coast8.4b.1.result: 8f2b4a0cbee6
-  port.coast8.4b.body: 1edd61233326
-  port.coast8.4b.title: 912c7a49ef9a
-  port.coast8.5aa.body: 6a01ec149246
-  port.coast8.5aa.close: 8fb1a5cad26e
-  port.coast8.5aa.close.result: 9989456607a0
-  port.coast8.5aa.title: 65e69692d849
-  port.coast8.5ab.body: 30aae97b575d
-  port.coast8.5ab.close: 1ea9ccda35bb
-  port.coast8.5ab.close.result: 27c1200ef1b5
-  port.coast8.5ab.title: 65e69692d849
-  port.coast8.5ba.body: 0863fdc75bfc
-  port.coast8.5ba.close: 393616edddcd
-  port.coast8.5ba.close.result: 6afe80a69692
-  port.coast8.5ba.title: 65e69692d849
-  port.coast8.5bb.body: 291c5ffe4e44
-  port.coast8.5bb.close: a4c1427abed8
-  port.coast8.5bb.close.result: 686ceef95d3a
-  port.coast8.5bb.title: 65e69692d849
+  port.coast8.2a.0: 56cdb095041c
+  port.coast8.2a.0.result: 0d8d42c8c5b3
+  port.coast8.2a.body: ff2e7e8a4d11
+  port.coast8.2a.title: 65f7add882c9
+  port.coast8.2b.0: a03978926c03
+  port.coast8.2b.0.result: 6e0a05d1974a
+  port.coast8.2b.body: cf9feba5abd0
+  port.coast8.2b.title: a7efb98f3a0a
+  port.coast8.3a.0: 751c48ba9a50
+  port.coast8.3a.0.result: 2ae1365a56ca
+  port.coast8.3a.body: 746373edf293
+  port.coast8.3a.title: 918e74c39a3a
+  port.coast8.3b.0: b34da82d298d
+  port.coast8.3b.0.result: 34384b8aa3d6
+  port.coast8.3b.body: 9f420cf477e3
+  port.coast8.3b.title: 532511f134ab
+  port.coast8.4a.0: fac951ab8f2e
+  port.coast8.4a.0.result: 9205db848f03
+  port.coast8.4a.1: d2d09ed60d05
+  port.coast8.4a.1.result: 147e6a2e435b
+  port.coast8.4a.body: 1e4300f51afb
+  port.coast8.4a.title: 76c0c8708cd1
+  port.coast8.4b.0: ce31fc4a12a7
+  port.coast8.4b.0.result: 8c8dd78e3161
+  port.coast8.4b.1: 3377940f273b
+  port.coast8.4b.1.result: 2e22af593260
+  port.coast8.4b.body: 4bd9ec27eed8
+  port.coast8.4b.title: d311fec233ab
+  port.coast8.5aa.body: 643cffdd17eb
+  port.coast8.5aa.close: c2e6f994687e
+  port.coast8.5aa.close.result: e44d0d104eda
+  port.coast8.5aa.title: 2f2bb49803ee
+  port.coast8.5ab.body: 8f984685774f
+  port.coast8.5ab.close: 5ee4f1eca799
+  port.coast8.5ab.close.result: 1458d31542b0
+  port.coast8.5ab.title: fb0c599e9722
+  port.coast8.5ba.body: a5906306d375
+  port.coast8.5ba.close: eb651352a610
+  port.coast8.5ba.close.result: 1374b38c2807
+  port.coast8.5ba.title: 7a9e6fd4e1b6
+  port.coast8.5bb.body: efdc8ffa4b7d
+  port.coast8.5bb.close: 06b7afe54a14
+  port.coast8.5bb.close.result: d45ef37f81a7
+  port.coast8.5bb.title: 9a708304dd70
   port.coast9.1.0: 6a3ebb54585f
   port.coast9.1.0.result: f2ceb4676085
   port.coast9.1.1: 229d8283db51
@@ -2809,27 +2809,27 @@ stamps:
 
 ## port.coast8.1.0
 
-跟学徒坐在船头，听他报水色
+坐到穆萨身边，听他报水色
 
 ## port.coast8.1.0.result
 
-学徒往旁边挪了半尺。第一道浪打过来，你俩同时眯起了眼。
+穆萨把干的那半块坐板让给你。“见着绿色的水，先别替我喊停。”
 
-下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。
+下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。  →  2/5 · 船底那一响
 
 ## port.coast8.1.1
 
-跟船尾的阿莎记下每次改向
+留在船尾，跟阿莎记下每次改向
 
 ## port.coast8.1.1.result
 
-阿莎拿炭笔在纸上划了一道。“这一笔算我的。往后由你记。”
+阿莎在纸上划了条直线。“这是我当年的走法。你用另一支笔，记他的。”
 
-下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。
+下一站 · 蒙巴萨。到了城里，找《潮水里的脚印》。  →  2/5 · 多出来的弯
 
 ## port.coast8.1.body
 
-马林迪，领航人阿莎踩在湿沙上，叫学徒往回走。学徒才迈出三步，浪就抹平了来路。“我要他领一趟船去索法拉。你肯替他作个见证吗？”
+马林迪，领航人阿莎叫学徒穆萨循着自己的脚印往回走。才三步，浪就抹平了来路。“我第一次带船进索法拉，师父就这么考我。”她把一卷纸交给你。“这回换你作证。等他领完这趟船，告诉我，他什么时候肯改主意。”
 
 ## port.coast8.1.title
 
@@ -2837,151 +2837,151 @@ stamps:
 
 ## port.coast8.2a.0
 
-记下船尾浮起的海草
+捞一根海草放在记录旁
 
 ## port.coast8.2a.0.result
 
-学徒从水里捞起一根，顺着草叶伏倒的方向描了一笔。
+他把草叶浸回水里。“瞧，叶尖都往一边伏。刚才那一响也记上，别替我省。”
 
-下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。
+下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。  →  3/5 · 不动的绿影
 
 ## port.coast8.2a.body
 
-蒙巴萨外，学徒指着一片暗水说能走。船下擦过一阵轻响。他脸都白了，直到一把海草从船尾浮上来。
+蒙巴萨外，穆萨指着暗绿色的水说能走。船底沙沙响了几下。他的手往上抬了一半，船尾浮起一把长长的海草。
 
 ## port.coast8.2a.title
 
-2/5 · 潮水里的脚印
+2/5 · 船底那一响
 
 ## port.coast8.2b.0
 
-让学徒先说自己的走法
+把两条线遮住，请穆萨重画
 
 ## port.coast8.2b.0.result
 
-学徒用脚趾在沙上划了个弯，却没把它抹直。
+他连弯的位置都画得一样。“有半根桅杆露出水面。浪一高，你们在后头就看不见了。”
 
-下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。
+下一站 · 桑给巴尔岛。到了城里，找《潮水里的脚印》。  →  3/5 · 露出水面的桅杆
 
 ## port.coast8.2b.body
 
-阿莎在蒙巴萨把你的记号数了三遍。“他绕远了。等他下船，先别急着告诉他。”
+蒙巴萨，阿莎数了三遍。穆萨比她多转了一次向。她抽出笔要替他改，又把笔塞回你手里。“先听听他怎么说。”
 
 ## port.coast8.2b.title
 
-2/5 · 潮水里的脚印
+2/5 · 多出来的弯
 
 ## port.coast8.3a.0
 
-把两次见到的绿影画下来
+把两处绿影画在同一张纸上
 
 ## port.coast8.3a.0.result
 
-两团绿墨还没干，学徒就给其中一团添了几道斜线。
+他给草添了斜线，中间留白，叫小艇绕过去探底。直到小艇回来，他都没催过一桨。
 
-下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。
+下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。  →  4/5 · 带上岸的绿影
 
 ## port.coast8.3a.body
 
-到了桑给巴尔岛，船头那片绿水和上一程几乎一样。学徒却叫人停桨。“上回海草朝一边倒。这回那块绿的一动没动。”
+桑给巴尔岛外又是一片绿。穆萨这回先喊了停。桨叶提起，水声渐小。“旁边的草还在动。中间那一块，你看呢？”
 
 ## port.coast8.3a.title
 
-3/5 · 潮水里的脚印
+3/5 · 不动的绿影
 
 ## port.coast8.3b.0
 
-请他们标出沉船的位置
+请船家在旧线上标出沉船
 
 ## port.coast8.3b.0.result
 
-阿莎把两张纸叠起来，对着太阳看了好一会儿。
+阿莎把手移开。“我这条线走了十年。”她把笔尖削细，问船家是哪一天断的。
 
-下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。
+下一站 · 基尔瓦岛。到了城里，找《潮水里的脚印》。  →  4/5 · 旧线的末端
 
 ## port.coast8.3b.body
 
-桑给巴尔岛的船家认出一处转弯。“这小子在躲一条旧沉船。上个月才沉的，你师父还不知道吧？”阿莎一声没吭。
+桑给巴尔岛的船家一看那个弯就认出来了。“上个月有条船沉在这儿。桅杆昨天也断了。”阿莎用指头按住自己的直线。
 
 ## port.coast8.3b.title
 
-3/5 · 潮水里的脚印
+3/5 · 露出水面的桅杆
 
 ## port.coast8.4a.0
 
-请师父把舵交给学徒
+请阿莎把最后一程交给穆萨
 
 ## port.coast8.4a.0.result
 
-阿莎把手从舵上拿开，坐到了你身旁。“今天我也看他。”
+穆萨接过舵，仍把你留在船头。“要是我再抬手，替我看看岸上。”
 
-下一站 · 索法拉。到了城里，找《潮水里的脚印》。
+下一站 · 索法拉。到了城里，找《潮水里的脚印》。  →  5/5 · 问岸上的人
 
 ## port.coast8.4a.1
 
-请两人各领半程，过浅滩时换手
+阿莎先领，过浅滩时交舵
 
 ## port.coast8.4a.1.result
 
-阿莎答应先掌舵。学徒把碎珊瑚收进怀里，腾出双手。
+阿莎让他挑换手的地方。他选了水色最像蒙巴萨的那片浅滩。
 
-下一站 · 索法拉。到了城里，找《潮水里的脚印》。
+下一站 · 索法拉。到了城里，找《潮水里的脚印》。  →  5/5 · 两行脚印
 
 ## port.coast8.4a.body
 
-基尔瓦，学徒捧来一块从绿水底下捞起的碎珊瑚。“到了索法拉，我想自己带船进河口。你肯替我跟师父说吗？”
+基尔瓦岛，穆萨把小艇捞来的碎珊瑚搁在那片留白上。“索法拉的河口归我领，成吗？”阿莎问你：“到了看不见底的地方，谁拿舵？”
 
 ## port.coast8.4a.title
 
-4/5 · 潮水里的脚印
+4/5 · 带上岸的绿影
 
 ## port.coast8.4b.0
 
-请师父把舵交给学徒
+让穆萨领完全程，阿莎在旁看
 
 ## port.coast8.4b.0.result
 
-阿莎只交出舵柄，旧记录却留在你手里。
+阿莎把舵交出去，问你借回那支画直线的笔。
 
-下一站 · 索法拉。到了城里，找《潮水里的脚印》。
+下一站 · 索法拉。到了城里，找《潮水里的脚印》。  →  5/5 · 谁改了主意
 
 ## port.coast8.4b.1
 
-请两人各领半程，过浅滩时换手
+两人各领半程，到浅滩换手
 
 ## port.coast8.4b.1.result
 
-两人在记录上各按了个指印，中间空出浅滩那一段。
+两人在记录上各按了个指印，把浅滩那一段留在正中。“这一截听谁的？”你问。他们都没答。
 
-下一站 · 索法拉。到了城里，找《潮水里的脚印》。
+下一站 · 索法拉。到了城里，找《潮水里的脚印》。  →  5/5 · 两枚指印之间
 
 ## port.coast8.4b.body
 
-基尔瓦，阿莎把旧记录交给你。“照这张纸，我才是该绕远的人。前头就是索法拉，你觉得最后一程谁来领？”
+基尔瓦岛，阿莎把记着沉船的那张纸翻到末段。“索法拉的河口年年变。我这条线要是又错了，你肯把舵交给谁？”穆萨把两支笔并排放好。
 
 ## port.coast8.4b.title
 
-4/5 · 潮水里的脚印
+4/5 · 旧线的末端
 
 ## port.coast8.5aa.body
 
-学徒把那块碎珊瑚贴在船沿。河水浑得连自己的手指也看不清了。岸边有人正在补网。
+索法拉河口一片泥黄。穆萨把碎珊瑚贴在船沿，抬起手。这回你看清了，他在叫人收桨。岸边有个补网人。
 
 ## port.coast8.5aa.close
 
-提醒学徒，岸上有人在补网
+把补网人指给穆萨看
 
 ## port.coast8.5aa.close.result
 
-索法拉河口一片泥黄。学徒收起碎珊瑚，先问当地渔人昨日哪里搁过船。阿莎在你的见证词下添了四个字。“知道问人。”
+“昨天哪儿搁过船？”穆萨喊。补网人拿梭子指了指你们正前方。船慢慢转过去。阿莎接过你的见证词，在那一声擦响下面添了四个字。“知道问人。”
 
 ## port.coast8.5aa.title
 
-5/5 · 潮水里的脚印
+5/5 · 问岸上的人
 
 ## port.coast8.5ab.body
 
-浅滩近了，水底一片绿。学徒俯身看了片刻，伸出手去。阿莎的手还握在舵上。
+到了索法拉的浅滩，水底一片绿。穆萨等到草尖一齐弯下去，才把手伸过来。阿莎还握着舵。
 
 ## port.coast8.5ab.close
 
@@ -2989,43 +2989,43 @@ stamps:
 
 ## port.coast8.5ab.close.result
 
-阿莎在浅滩边松了手。学徒领船进港，又折回来接岸边的渔人。傍晚你在岸边看见两双脚印，这回一前一后。
+阿莎松手。穆萨进了港，又折回去接落在浅滩上的渔人。傍晚，师徒俩沿滩往回走。浪抹掉一双脚印，另一双就停下来等。
 
 ## port.coast8.5ab.title
 
-5/5 · 潮水里的脚印
+5/5 · 两行脚印
 
 ## port.coast8.5ba.body
 
-学徒报了个新方向。旧记录上，这一段只画了一条直线。阿莎站在你身后，没出声。
+索法拉河口，穆萨报出新方向。旧记录上那条直线还在。阿莎举着笔，问你：“这一回，他也看见桅杆了？”
 
 ## port.coast8.5ba.close
 
-在旧线旁描出今天的弯道
+沿他绕开的白浪，描出今天的弯道
 
 ## port.coast8.5ba.close.result
 
-学徒带船绕了一大圈。阿莎伸手要你的记录，当着众人的面把自己的旧线划去，照他的走法重画。
+穆萨指着那道碎浪。“水底有东西。等看清就晚了。”阿莎划掉自己的旧线，照你的弯道重画。“马林迪那一问，你记得吧？改主意的是我。”
 
 ## port.coast8.5ba.title
 
-5/5 · 潮水里的脚印
+5/5 · 谁改了主意
 
 ## port.coast8.5bb.body
 
-到了交舵的地方，旧图上那片空白处露出一道白边。两人一起站了起来。
+到索法拉换手的地方，旧图空白处露出一道白边。穆萨和阿莎同时站了起来。两支笔在桌上滚到一起。
 
 ## port.coast8.5bb.close
 
-摊开记录，等两人报方向
+在两枚指印中间摊平纸，等两人报方向
 
 ## port.coast8.5bb.close.result
 
-换手时，两人同时指向河口一块新沙洲。你把这次转向记在两人名下。下一艘进港的船派人来买了这页记录。
+“往外半舵。”两个人连声音都叠在了一起。你把新沙洲记在两人名下。后船来买这张图，阿莎只许他们抄一份。“把日子也抄上。明年再来，先看水。”
 
 ## port.coast8.5bb.title
 
-5/5 · 潮水里的脚印
+5/5 · 两枚指印之间
 
 ## port.coast9.1.0
 
