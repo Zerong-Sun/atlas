@@ -59,9 +59,11 @@ func _init() -> void:
 					if stage == 4:
 						check(active.is_empty(), scene.id)
 						check(Logbook.entries(s, db, true) == [scene], scene.id + " finished")
-						if scene.id.begins_with("ev-voyage-coast"):
-							var suffix: String = "5" + ["a", "b"][first] + ["a", "b"][turn]
-							check(scene.id == String(start.id).trim_suffix("1") + suffix, scene.id + " branch after reload")
+						var coastal: bool = scene.id.begins_with("ev-voyage-coast")
+						var options := ["a", "b"] if coastal else ["c", "d"]
+						var suffix: String = "5" + ["a", "b"][first] + options[turn]
+						check(scene.id == String(start.id).trim_suffix("1") + suffix, scene.id + " branch after reload")
+						if coastal:
 							var expected := _coast_ending(String(scene.id).get_slice("-", 2))
 							check(ending.best(s).id == expected, scene.id + " regional ending")
 							coast_outcomes += 1

@@ -420,7 +420,10 @@ func _load_loop(path: String) -> AudioStream:
 
 func _load_stream(path: String, loop: bool = false) -> AudioStream:
 	if _loop_cache.has(path):
-		return _loop_cache[path]
+		var cached: AudioStream = _loop_cache[path]
+		if loop:
+			_enable_loop(cached)
+		return cached
 	if not ResourceLoader.exists(path) and not FileAccess.file_exists(path):
 		push_warning("AudioDirector: missing %s" % path)
 		return null
@@ -432,12 +435,21 @@ func _load_stream(path: String, loop: bool = false) -> AudioStream:
 	if stream == null:
 		push_warning("AudioDirector: failed to load %s" % path)
 		return null
-	if loop and stream is AudioStreamOggVorbis:
-		(stream as AudioStreamOggVorbis).loop = true
-	if loop and stream is AudioStreamWAV:
-		(stream as AudioStreamWAV).loop_mode = AudioStreamWAV.LOOP_FORWARD
+	if loop:
+		_enable_loop(stream)
 	_loop_cache[path] = stream
 	return stream
+
+
+static func _enable_loop(stream: AudioStream) -> void:
+	if stream is AudioStreamOggVorbis:
+		stream.loop = true
+	elif stream is AudioStreamWAV:
+		# Godot imports non-looping WAVs with an empty loop range. Enabling
+		# looping without setting an end can retire the voice on its first mix.
+		if stream.loop_end <= stream.loop_begin:
+			stream.loop_end = roundi(stream.get_length() * stream.mix_rate)
+		stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 
 
 func intro_available() -> bool:
@@ -453,13 +465,9 @@ func play_intro() -> void:
 	if not intro_available() or _intro_player == null:
 		push_warning("AudioDirector: intro theme is unavailable")
 		return
-	var stream := _load_stream(INTRO_PATH)
+	var stream := _load_loop(INTRO_PATH)
 	if stream == null:
 		return
-	# The opening desk can stay up indefinitely while the player reads.
-	# Repeating the composed theme keeps a melody present until New Game/Load.
-	if stream is AudioStreamWAV:
-		(stream as AudioStreamWAV).loop_mode = AudioStreamWAV.LOOP_FORWARD
 	_intro_player.stream = stream
 	_intro_active = true
 	_kill_intro_tween()
@@ -523,7 +531,7 @@ func _apply_mix(fade: float) -> void:
 				if weight > 0.0 and target_lin > 0.001:
 					if p.stream == null:
 						p.stream = _load_loop(_stem_path(c, layer, variant))
-					if p.stream and not p.playing:
+					if p.stream and not p.playing and not p.stream_paused:
 						p.play(0.0)
 						p.stream_paused = _port_performing or _voyage_score.playing
 					p.pitch_scale = float(mood_p.get("pitch", 1.0))

@@ -25,31 +25,33 @@ func _process(d: float) -> bool:
 	return false
 
 
-## Await `cond` until it returns true, or give up after a wall-clock budget.
-## Headless Godot can advance frames much faster than real time while timers
-## still use elapsed seconds; a frame-only budget made this smoke flaky when
-## several Godot processes were running together.
-func _wait_until(cond: Callable, max_frames: int) -> bool:
-	var deadline := Time.get_ticks_msec() + maxi(1000, int(float(max_frames) * 1000.0 / 60.0))
-	while Time.get_ticks_msec() < deadline:
-		if cond.call():
-			return true
+## Transitions advance in simulated time. Under heavy load Godot clamps a
+## long frame, so a wall deadline alone can expire before the fade runs.
+## Keep an independent wall limit for a genuinely stuck transition.
+func _wait_until(cond: Callable, seconds: float) -> bool:
+	var until := _t + seconds
+	var deadline := Time.get_ticks_msec() + 20000
+	while not cond.call():
+		if _t >= until or Time.get_ticks_msec() >= deadline:
+			return false
 		await process_frame
-	return false
+	return true
 
 
 ## Dismiss whatever arrival UI is up and land on the standing map.
-func _settle_to_map() -> void:
+func _settle_to_map() -> bool:
 	var n := _n
 	if n._transit_layer != null and n._transit_layer.visible:
-		if not await _wait_until(func(): return n._transit_layer.visible == false, 300):
+		if not await _wait_until(func(): return n._transit_layer.visible == false, 5.0):
 			printerr("  FAIL: entry-art transit layer never hid")
+			return false
 	if n._dialog_layer != null and n._dialog_layer.visible:
 		n._on_event_dismissed()
 		await process_frame
 	if n._city_view != null and n._city_view.visible:
 		n._close_city()
 		await process_frame
+	return true
 
 
 func _init() -> void:
@@ -60,7 +62,7 @@ func _init() -> void:
 	# _ready defers _finish_boot (call_deferred), which builds the desk.
 	await process_frame
 	await process_frame
-	var desk_ready := await _wait_until(func(): return n._desk != null, 60)
+	var desk_ready := await _wait_until(func(): return n._desk != null, 1.0)
 	if not desk_ready:
 		printerr("  FAIL: boot desk never built")
 		quit(1)
@@ -82,7 +84,7 @@ func _init() -> void:
 
 	# The parchment expand is transitional, not a bug: wait for full opacity.
 	var fade_ok := await _wait_until(
-		func(): return map.visible and map.modulate.a >= 0.99, 300)
+		func(): return map.visible and map.modulate.a >= 0.99, 5.0)
 	if not fade_ok:
 		printerr("  FAIL: world_map never reached full opacity (modulate.a=%.2f)"
 			% map.modulate.a)
@@ -123,10 +125,10 @@ func _init() -> void:
 			printerr("  FAIL: fog rect is 0×0 (%.0f×%.0f)" % [fog.size.x, fog.size.y])
 
 	# Reach the standing map: entry-art plate, arrival dialog, city view.
-	await _settle_to_map()
+	var settled := await _settle_to_map()
 
 	# 4. no full-rect cover left over the standing map
-	var covers_ok := _covers_clear()
+	var covers_ok := _covers_clear() and settled
 
 	# 5. a drawn frame must produce a non-zero canvas rect (nothing drawn = blank)
 	var draw_ok := true
@@ -231,7 +233,8 @@ func _phase_travel_roundtrip() -> bool:
 		printerr("  FAIL: map not visible/opaque after arrival (a=%.2f city=%s)"
 			% [map.modulate.a, n.state.city])
 		ok = false
-	await _settle_to_map()
+	if not await _settle_to_map():
+		return false
 	if not _covers_clear():
 		ok = false
 	return ok

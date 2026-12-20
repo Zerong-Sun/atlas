@@ -33,11 +33,16 @@ try {
     ? ["--path", temp, "--quit-after", "180"]
     : [...(guiRun ? [] : ["--headless"]), "--path", temp, "--script", script];
   const result = spawnSync(godot, args, {
-    stdio: "inherit",
-    timeout: 180_000,
+    // Godot can log a script error, skip an assertion and still exit zero.
+    // Preserve stdout for the Markdown audits and replay diagnostics on stderr.
+    stdio: ["inherit", "inherit", "pipe"],
+    encoding: "utf8",
+    maxBuffer: 16 * 1024 * 1024,
+    timeout: guiRun ? 300_000 : 180_000,
   });
+  if (result.stderr) process.stderr.write(result.stderr);
   if (result.error) throw result.error;
-  process.exitCode = result.status ?? 1;
+  process.exitCode = /^SCRIPT ERROR:/m.test(result.stderr ?? "") ? 1 : (result.status ?? 1);
 } finally {
   rmSync(temp, { recursive: true, force: true });
   const userDataBase = process.platform === "darwin"
