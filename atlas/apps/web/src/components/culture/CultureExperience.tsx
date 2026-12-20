@@ -11,7 +11,7 @@ export function CultureExperience({methodId}:{methodId:string}) {
  if(!lesson)return null;
  const save=()=>{try{localStorage.setItem(`atlas.culture.v1.${methodId}`,JSON.stringify({version:1,completed:true,note,updatedAt:new Date().toISOString()}));setSaved(true);setMessage("已保存在此浏览器。");}catch{setMessage("保存失败，请检查浏览器存储设置。");}};
  return <section className="culture-card" aria-label="文明小课">
-  <button className="culture-card__toggle" aria-expanded={open} onClick={()=>setOpen(!open)}><img src={ART[lesson.scene]} width="88" height="88" alt={`${lesson.concept}主题插画`} loading="lazy"/><span><small>文明小课 · {saved?"已学习":"约 3 分钟"}</small><strong>{lesson.title}</strong><span>{open?"收起课程 −":"看见 · 读懂 · 带走 ＋"}</span></span></button>
+  <button className="culture-card__toggle" aria-expanded={open} onClick={()=>setOpen(!open)}><img src={ART[lesson.scene]} width="148" height="148" alt={`${lesson.concept}主题插画`} /><span><small>文明小课 · {saved?"已学习":"约 3 分钟"}</small><strong>{lesson.title}</strong><span>{lesson.observe}</span><span>{open?"收起课程 −":"打开图文教学：看见 · 读懂 · 带走 ＋"}</span></span></button>
   {open&&<div className="culture-card__body"><div className="culture-tabs" role="group" aria-label="课程步骤">{["看见","读懂","带走"].map((label,i)=><button key={label} aria-pressed={step===i} onClick={()=>setStep(i)}>{i+1} {label}</button>)}</div>
   {!(methodId==="iching"&&step===1)&&<div className="culture-stage" role="img" aria-label={`操作示意：${lesson.stages[step]}`}><div className={`culture-tokens culture-tokens--${lesson.kind}`} key={`${step}-${tick}`}>{lesson.symbols.map((s,i)=><span key={i} style={{"--i":i} as CSSProperties}>{s}</span>)}</div><strong>{lesson.stages[step]}</strong><small>文化操作示意 · 不生成或改变占卜结果</small></div>}
   {methodId==="iching"&&step===1&&<PrincipleScene/>}

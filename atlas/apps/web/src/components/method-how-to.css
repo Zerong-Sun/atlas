@@ -1,0 +1,6 @@
+.method-how-to{margin:0 0 22px;padding:20px;border:1px solid #6e7259;border-radius:14px;background:linear-gradient(135deg,#233532,#172827);color:#ece9dc}
+.method-how-to h2{margin:0 0 14px;font-size:19px;color:#efd7a5}
+.method-how-to ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0}
+.method-how-to li{display:grid;align-content:start;gap:8px;padding:14px;background:#142320;border:1px solid #52635f;border-radius:10px;line-height:1.7}
+.method-how-to b{color:#e8c786;font-size:14px}
+@media(max-width:760px){.method-how-to ol{grid-template-columns:1fr}.method-how-to{padding:14px}}

@@ -44,4 +44,4 @@ export {
 } from "./methodCopilotPrompts.ts";
 
 export { createRequestGate } from "./requestGate.ts";
-export { COMPASS_MOUNTAINS, normalizeBearing, sittingFromFacing, bearingFromPoint, bearingDetails, absoluteHeading, luopanSvg, coinSvg } from './instruments.ts';
+export { COMPASS_MOUNTAINS, COMPASS_DIRECTION_COLORS, normalizeBearing, sittingFromFacing, bearingFromPoint, bearingDetails, absoluteHeading, luopanSvg, coinSvg } from './instruments.ts';

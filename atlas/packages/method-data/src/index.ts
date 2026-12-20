@@ -93,6 +93,7 @@ export function getReadyMethods() {
 }
 export { CULTURE_LESSONS, getCultureLesson, SPAIN_CULTURE, type CultureLesson, type RitualKind } from "./cultureLessons.ts";
 export { METHOD_STORIES, getHexagramStory } from "./readingStories.ts";
+export { METHOD_HOW_TO } from "./methodHowTo.ts";
 export { getTarotCardStory, buildTarotSpreadStory } from "./tarotStories.ts";
 export {
   CULTURE_RESEARCH, CULTURE_SOURCES, CULTURE_EVIDENCE_LABELS, CULTURE_RESEARCH_VERSION,

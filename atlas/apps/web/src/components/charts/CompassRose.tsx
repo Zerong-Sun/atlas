@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { absoluteHeading, bearingDetails, bearingFromPoint, luopanSvg, normalizeBearing, sittingFromFacing } from "@atlas/method-core";
+import { COMPASS_DIRECTION_COLORS, absoluteHeading, bearingDetails, bearingFromPoint, luopanSvg, normalizeBearing, sittingFromFacing } from "@atlas/method-core";
 import "./compass.css";
 
 interface CompassRoseProps {
@@ -42,7 +42,7 @@ export function CompassRose({ degree, onDegreeChange, size = 380 }: CompassRoseP
     cleanup.current();
     cleanup.current = () => {};
     if (!window.isSecureContext || typeof DeviceOrientationEvent === "undefined") {
-      setStatus("此设备无法提供磁北方向。请用实体指南针读数，再输入坐向；桌面拖动不是实测。");
+      setStatus("这台设备暂时读不到磁北。用实体指南针量好朝向，再输入相反的坐向即可。");
       return;
     }
 
@@ -118,6 +118,7 @@ export function CompassRose({ degree, onDegreeChange, size = 380 }: CompassRoseP
       <img src={`data:image/svg+xml,${encodeURIComponent(luopanSvg(degree))}`} alt={`罗盘坐向${details.degree}度，${details.direction}，${details.mountain}山`} draggable={false} />
     </div>
     <p><strong>坐 {details.degree.toFixed(0)}° · {details.direction} · {details.mountain}山</strong><br />向 {details.facing.toFixed(0)}° · {bearingDetails(details.facing).mountain}山</p>
+    <div className="luopan__legend" aria-label="罗盘八方颜色">{["北", "东北", "东", "东南", "南", "西南", "西", "西北"].map((label, index) => <span key={label}><i style={{ backgroundColor: COMPASS_DIRECTION_COLORS[index] }} />{label}</span>)}</div>
     {onDegreeChange && <>
       <label>坐向角度（从北顺时针）<input aria-label="坐向角度" type="range" min="0" max="359" value={Math.round(details.degree)} onChange={(event) => {
         if (measuring) stop();
@@ -136,6 +137,6 @@ export function CompassRose({ degree, onDegreeChange, size = 380 }: CompassRoseP
       <button type="button" onClick={() => measuring ? stop() : void measure()}>{measuring ? "停止设备测量" : "用手机测朝向"}</button>
     </>}
     <small role="status">{status}</small>
-    <p className="luopan__lesson">先确定房屋朝外的一面，站稳并让指南针水平。例：朝向正东 90°，相反的坐向就是 270°，应填“坐 270°”，而不是 90°。盘面红针表示你选定的坐向；每格 15°，临近分界时应多测几次。</p>
+    <p className="luopan__lesson">找出房屋朝外的一面，平放指南针。若它朝东 90°，就在盘上选西 270°作为坐向。红针会指向你选定的山位；每格 15°，靠近分界时换个位置再量一次。</p>
   </section>;
 }

@@ -35,6 +35,7 @@ const assert = require('node:assert/strict');
     await win.loadURL('atlas://app' + route);
     await waitFor('!!document.querySelector(".culture-card")');
     await waitFor('!!document.querySelector(".method-teaching-story")');
+    assert.equal(await evaluate('document.querySelectorAll(".method-how-to li").length'), 3, route + ' missing direct instructions');
     const state = await evaluate(`({ title: document.querySelector('h1')?.textContent, overflow: document.documentElement.scrollWidth > innerWidth + 1, storage: localStorage.getItem('atlas.desktop.persistence') })`);
     assert.equal(state.storage, 'retained');
     assert.equal(state.overflow, false, route + ' overflows');
@@ -55,6 +56,8 @@ const assert = require('node:assert/strict');
   console.log('Smoke: 24 routes complete; checking tarot assets');
   await win.loadURL('atlas://app/methods/tarot');
   await waitFor('document.querySelectorAll(".tarot-library-grid article").length === 78');
+  assert.equal(await evaluate('document.querySelectorAll(".deck-toggle button")[1].classList.contains("active")'), true, 'full deck should be selected by default');
+  await waitFor('document.querySelectorAll(".tarot-art-preview__cards img").length === 6 && [...document.querySelectorAll(".tarot-art-preview__cards img")].every(image => image.complete && image.naturalWidth > 0)');
   const tarotAssets = await evaluate(`(async () => {
     const images = [...document.querySelectorAll('.tarot-library-grid article img')];
     const checks = await Promise.all(images.map(async image => {

@@ -1,4 +1,5 @@
 export const COMPASS_MOUNTAINS = ['子','癸','丑','艮','寅','甲','卯','乙','辰','巽','巳','丙','午','丁','未','坤','申','庚','酉','辛','戌','乾','亥','壬'];
+export const COMPASS_DIRECTION_COLORS = ['#345e64','#716a42','#37655a','#416c60','#923e32','#796b43','#e2d2a8','#d0c29b'] as const;
 export function normalizeBearing(value: number) { return Number.isFinite(value) ? ((value % 360) + 360) % 360 : 0; }
 /** Round a measured facing to a whole-degree sitting direction without returning 360. */
 export function sittingFromFacing(facing: number) { return normalizeBearing(Math.round(facing + 180)); }
@@ -18,7 +19,7 @@ const text = (r:number,a:number,label:string,color='#f4e1b3',size=13) => `<text 
 /** A deterministic instrument, not an illustration: north=0, east=90, clockwise bearings. */
 export function luopanSvg(value:number) {
   const d=normalizeBearing(value);
-  const sectors=['#345e64','#716a42','#37655a','#416c60','#923e32','#796b43','#e2d2a8','#d0c29b'];
+  const sectors=COMPASS_DIRECTION_COLORS;
   const ring=COMPASS_MOUNTAINS.map((name,i)=>{
     const a=i*15-7.5,b=a+15,c=sectors[Math.floor((i+1)/3)%8];
     return `<path d="M${point(172,a)} A172 172 0 0 1 ${point(172,b)} L${point(126,b)} A126 126 0 0 0 ${point(126,a)}Z" fill="${c}" stroke="#b29a65"/>${text(151,i*15,name,i>=17&&i<=22?'#292c2a':'#fff1d2',17)}`;

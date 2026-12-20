@@ -12,5 +12,8 @@
 .culture-research__boundary { padding: 12px; background: #101b20; border-radius: 8px; }
 .culture-research li { margin-bottom: 12px; }
 .culture-research li small { display: block; }
+.culture-card__toggle>img{width:148px;height:148px;object-fit:cover;box-shadow:0 5px 18px #07131166}
+.culture-card__toggle>span>span{line-height:1.65}
+@media(max-width:480px){.culture-card__toggle>img{width:108px;height:108px}.culture-card__toggle{gap:12px!important;padding:12px!important}}
 .method-copilot__sources { padding: 12px; font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; }
 .method-copilot__sources a { color: inherit; }

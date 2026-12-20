@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import * as Location from 'expo-location';
 import { SvgXml } from 'react-native-svg';
-import { bearingDetails, bearingFromPoint, luopanSvg, normalizeBearing, sittingFromFacing } from '@atlas/method-core';
+import { COMPASS_DIRECTION_COLORS, bearingDetails, bearingFromPoint, luopanSvg, normalizeBearing, sittingFromFacing } from '@atlas/method-core';
 import { Text } from '@/components/ui/Text';
 export function Luopan({degree,onChange,manualRevision=0}:{degree:number;onChange:(value:number)=>void;manualRevision?:number}) {
  const [width,setWidth]=useState(300);const d=bearingDetails(degree);
@@ -41,10 +41,11 @@ export function Luopan({degree,onChange,manualRevision=0}:{degree:number;onChang
  return <View style={{gap:12}}>
   <Pressable accessibilityRole="adjustable" accessibilityLabel={`罗盘坐向${d.degree}度`} accessibilityValue={{min:0,max:359,now:Math.round(d.degree)}} accessibilityActions={[{name:'increment'},{name:'decrement'}]} onAccessibilityAction={e=>setManual(normalizeBearing(degree+(e.nativeEvent.actionName==='increment'?1:-1)))} onLayout={e=>setWidth(e.nativeEvent.layout.width)} onPress={e=>{const x=e.nativeEvent.locationX-width/2,y=e.nativeEvent.locationY-width/2;if(Math.hypot(x,y)>20)setManual(Math.round(bearingFromPoint(x,y)));}} style={{width:'100%',aspectRatio:1}}><View pointerEvents="none"><SvgXml xml={luopanSvg(degree)} width={width} height={width}/></View></Pressable>
   <Text gold>坐 {d.degree.toFixed(0)}° · {d.direction} · {d.mountain}山；向 {d.facing.toFixed(0)}° · {bearingDetails(d.facing).mountain}山</Text>
+  <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>{['北','东北','东','东南','南','西南','西','西北'].map((label,index)=><View key={label} style={{width:'22%',flexDirection:'row',alignItems:'center',gap:4}}><View style={{width:12,height:12,backgroundColor:COMPASS_DIRECTION_COLORS[index],borderWidth:1,borderColor:'#d6c08a'}}/><Text variant="caption">{label}</Text></View>)}</View>
   <View style={{flexDirection:'row',gap:8}}>{[0,90,180,270].map((v,i)=><Pressable key={v} onPress={()=>setManual(v)} accessibilityRole="button" style={{flex:1,minHeight:44,justifyContent:'center',alignItems:'center',backgroundColor:'#263e3a',borderRadius:8}}><Text gold>{['北','东','南','西'][i]} {v}°</Text></Pressable>)}</View>
   <Pressable onPress={()=>void measure()} accessibilityRole="button" style={{minHeight:44,justifyContent:'center',alignItems:'center',backgroundColor:'#263e3a',borderRadius:8,borderWidth:1,borderColor:'#9e8656'}}><Text gold>{measuring?'停止手机测量':'用手机测朝向'}</Text></Pressable>
   <Text variant="caption" muted>{status}</Text>
   <Text>手动方位盘：点击盘面或输入指南针读数。站在房屋内朝外测量，若朝向为东 90°，坐向应填 270°。红针表示选定的坐向，每格 15°；靠近分界时多测几次。</Text>
-  <Text variant="caption" muted>手动转盘不是实测。手机测量使用磁北与设备传感器；金属、磁场和校准状态会影响读数。精度不足时请使用实体罗盘复核。</Text>
+  <Text variant="caption" muted>手动转盘适合录入已有读数。手机测朝向时，请平放设备并远离金属；读数跳动的话，换个位置，用实体罗盘再量一次。</Text>
  </View>;
 }

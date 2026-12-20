@@ -29,10 +29,10 @@ export function CoinCastPanel({lines,onCast}:{lines:number[];onCast:(value:numbe
   <View style={styles.coins} accessibilityLabel={busy?"三枚铜钱投掷中":`三钱示意 ${faces.join("、")}`}>
    {faces.map((face,i)=><Animated.View key={i} style={[styles.coin,{width:coinSize,height:coinSize+24,transform:[{translateY:progress.interpolate({inputRange:[0,.45,1],outputRange:[0,-22-i*3,0]})},{rotate:progress.interpolate({inputRange:[0,1],outputRange:[`${i%2?-220:220}deg`,"0deg"]})},{scale:progress.interpolate({inputRange:[0,.5,1],outputRange:[1,.8,1]})}]}]}><SvgXml xml={coinSvg(face)} width={coinSize} height={coinSize}/><Text variant="caption">{busy?"投掷中":face===2?"字 · 2":"背 · 3"}</Text></Animated.View>)}
   </View>
-  <Text variant="caption" muted>字面记 2，背面记 3；三枚独立投掷。从初爻向上记录。</Text>
+  <Text variant="caption" muted>看看三枚钱落在哪一面：字面记 2，背面记 3。三个数相加得一爻；六次投掷，从初爻往上记。</Text>
   <View style={styles.lines}>{Array.from({length:6},(_,j)=>5-j).map(i=>{const v=lines[i];const yang=v%2===1;return <View style={styles.lineRow} key={i}><Text variant="caption" style={styles.position}>{i===0?"初":i===5?"上":i+1}爻</Text><View style={styles.barRow}>{v?<><View style={styles.bar}/>{!yang&&<View style={{width:10}}/>}<View style={styles.bar}/></>:<View style={styles.empty}/>}</View><Text variant="caption" gold style={styles.label}>{v?`${v} ${YAO_LABELS[v as YaoValue]}`:"待掷"}</Text></View>;})}</View>
   <Button title={lines.length===6?"六爻已成":busy?"铜钱落定中…":`掷第 ${lines.length+1} 爻`} onPress={cast} disabled={busy||lines.length>=6}/>
-  <Text variant="caption" muted>也可录入实体铜钱结果（用于核对）：</Text>
+  <Text variant="caption" muted>手边有实体铜钱？把投出的数记在这里：</Text>
   <View style={styles.manual}>{([6,7,8,9] as const).map(v=><Pressable key={v} accessibilityRole="button" disabled={busy||lines.length>=6} accessibilityLabel={`录入${v}${YAO_LABELS[v]}`} style={[styles.choice,(busy||lines.length>=6)&&{opacity:.4}]} onPress={()=>onCast(v)}><Text variant="caption">{v} {YAO_LABELS[v]}</Text></Pressable>)}</View>
  </View>;
 }

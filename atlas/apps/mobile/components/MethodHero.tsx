@@ -2,7 +2,7 @@ import { MethodActivity } from "./culture/MethodActivity";
 import { CultureExperience } from "./culture/CultureExperience";
 import { StyleSheet, View } from "react-native";
 import type { ReactNode } from "react";
-import { getMethodExperience, METHOD_STORIES } from "@atlas/method-data";
+import { getMethodExperience, METHOD_HOW_TO, METHOD_STORIES } from "@atlas/method-data";
 import { Text } from "@/components/ui/Text";
 import { colors, radius, spacing } from "@/constants/theme";
 
@@ -35,8 +35,9 @@ export function MethodHero({ methodId, kicker, title, description, activityKey }
         ) : null}
       </View>
     </View>
-    {METHOD_STORIES[methodId] ? <View style={styles.story}><Text variant="label" gold>先听一个小故事</Text><Text variant="body">{METHOD_STORIES[methodId]}</Text></View> : null}
     <CultureExperience methodId={methodId} />
+    {METHOD_STORIES[methodId] ? <View style={styles.story}><Text variant="label" gold>看个例子</Text><Text variant="body">{METHOD_STORIES[methodId]}</Text></View> : null}
+    {METHOD_HOW_TO[methodId] ? <View style={styles.story}><Text variant="label" gold>试着做一次</Text>{METHOD_HOW_TO[methodId].map((step, index) => <View key={step} style={styles.guideRow}><Text variant="caption" gold style={styles.guideNumber}>{index + 1}</Text><Text variant="body" style={styles.guideText}>{step}</Text></View>)}</View> : null}
     <MethodActivity methodId={methodId} activityKey={activityKey} />
     </>
   );
@@ -57,4 +58,7 @@ const styles = StyleSheet.create({
   kicker: { letterSpacing: 1 },
   desc: { marginTop: spacing.xs },
   story: { padding: spacing.md, marginBottom: spacing.md, gap: spacing.xs, borderRadius: radius.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  guideRow: { flexDirection: "row", alignItems: "flex-start", gap: spacing.sm, paddingTop: spacing.sm },
+  guideNumber: { width: 22, textAlign: "center" },
+  guideText: { flex: 1 },
 });

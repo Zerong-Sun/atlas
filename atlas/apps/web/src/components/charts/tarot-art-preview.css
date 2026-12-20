@@ -1,0 +1,3 @@
+.tarot-art-preview{display:grid;gap:14px;margin:0 0 24px;padding:18px;border:1px solid #6d6b59;border-radius:14px;background:#1a2928;color:#eae3d0}
+.tarot-art-preview strong{color:#e8ca8f;font-size:18px}.tarot-art-preview p{margin:6px 0 0}.tarot-art-preview__cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.tarot-art-preview figure{margin:0;text-align:center;min-width:0}.tarot-art-preview img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border:3px solid #a88959;border-radius:5px}.tarot-art-preview figcaption{margin-top:6px;font-size:13px}.tarot-art-preview a{color:#e8ca8f}
+@media(max-width:680px){.tarot-art-preview__cards{grid-template-columns:repeat(3,minmax(0,1fr))}}

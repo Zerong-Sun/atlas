@@ -1,7 +1,7 @@
 import { TAROT_IMAGES } from "@/lib/tarotAssets";
 import { buildTarotSpreadStory, getTarotCardStory } from "@atlas/method-data";
 import { useMemo, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, View } from "react-native";
+import { Image, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import {
   drawTarotSpread,
   interpretTarot,
@@ -21,7 +21,7 @@ import { useCardDrawPhase } from "@/hooks/useCardDrawPhase";
 import { usePersistMethodReading } from "@/hooks/usePersistMethodReading";
 import { useUiPrefs } from "@/hooks/useUiPrefs";
 import { buildMethodReadingEntryId } from "@/lib/methodReadings";
-import { buildTarotCombination, resolveTarotCard, type TarotCard } from "@/lib/tarotDeck";
+import { TAROT_DECK, buildTarotCombination, resolveTarotCard, type TarotCard } from "@/lib/tarotDeck";
 import { colors, radius, spacing } from "@/constants/theme";
 
 type DeckMode = "major" | "full";
@@ -38,7 +38,7 @@ type PlaceholderCard = {
 
 export function TarotScreen() {
   const [question, setQuestion] = useState("");
-  const [deckMode, setDeckMode] = useState<DeckMode>("major");
+  const [deckMode, setDeckMode] = useState<DeckMode>("full");
   const [spreadId, setSpreadId] = useState("three-timeline");
   const [cards, setCards] = useState<DrawnCard[]>([]);
   const [spreadResult, setSpreadResult] = useState<TarotSpreadResult | null>(null);
@@ -144,6 +144,17 @@ export function TarotScreen() {
         title="塔罗抽卡"
         description="可选一牌、三牌与多种主题牌阵，使用大阿卡那或完整 78 张牌。先明确问题，再看牌面与位置，最后核对现实线索。"
       />
+
+      <View style={styles.artPreview}>
+        <Text variant="label" gold>翻翻这副 78 张牌</Text>
+        <Text variant="caption" muted>挑一张图看看。抽牌时，牌面和它的故事会一起出现。</Text>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.artPreviewRow}>
+          {["fool", "high-priestess", "wands-ace", "cups-two", "swords-six", "pentacles-ten"].map(id => {
+            const card = TAROT_DECK.find(item => item.id === id)!;
+            return <View key={id} style={styles.artPreviewCard}><Image source={TAROT_IMAGES[id]} style={styles.artPreviewImage} resizeMode="cover" accessibilityLabel={`${card.name}牌面`} /><Text variant="caption">{card.name}</Text></View>;
+          })}
+        </ScrollView>
+      </View>
 
       <View style={styles.workbench}>
         <View style={styles.field}>
@@ -337,4 +348,8 @@ const styles = StyleSheet.create({
   },
   section: { gap: spacing.xs },
   cardRow: { gap: 2, paddingVertical: spacing.xs },
+  artPreview: { gap: spacing.sm, padding: spacing.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  artPreviewRow: { gap: spacing.sm },
+  artPreviewCard: { width: 82, alignItems: "center", gap: spacing.xs },
+  artPreviewImage: { width: 82, height: 123, borderWidth: 2, borderColor: colors.gold, borderRadius: 4 },
 });

@@ -99,7 +99,7 @@ export function CultureExperience({methodId}:{methodId:string}) {
   return <View style={styles.card}>
     <Pressable onPress={()=>setExpanded(v=>!v)} accessibilityRole="button" accessibilityState={{expanded}} style={styles.header}>
       <Image source={ART[lesson.scene]} style={styles.thumb} resizeMode="cover" accessibilityLabel={`${lesson.concept}文化主题插画`} />
-      <View style={styles.heading}><Text variant="caption" gold>文明小课 · {saved?"已学习":"约 3 分钟"}</Text><Text variant="body">{lesson.title}</Text><Text variant="caption" muted>{expanded?"收起课程 −":"看见 · 读懂 · 带走 ＋"}</Text></View>
+      <View style={styles.heading}><Text variant="caption" gold>文明小课 · {saved?"已学习":"约 3 分钟"}</Text><Text variant="body">{lesson.title}</Text><Text variant="caption" muted>{lesson.observe}</Text><Text variant="caption" gold>{expanded?"收起课程 −":"打开图文教学 ＋"}</Text></View>
     </Pressable>
     {expanded&&<View style={styles.body}>
       <View style={styles.tabs}>{TABS.map((title,i)=><Pressable key={title} accessibilityRole="tab" accessibilityState={{selected:step===i}} onPress={()=>setStep(i)} style={[styles.tab,step===i&&styles.selected]}><Text gold={step===i}>{i+1} {title}</Text></Pressable>)}</View>
@@ -122,7 +122,7 @@ export function SpainCultureCard(){
 }
 const styles=StyleSheet.create({
  card:{borderWidth:1,borderColor:colors.border,borderRadius:radius.lg,backgroundColor:colors.surface,marginBottom:spacing.lg,overflow:"hidden"},
- header:{flexDirection:"row",gap:12,padding:12,alignItems:"center",minHeight:108},thumb:{width:88,height:88,borderRadius:8},heading:{flex:1,gap:5},
+ header:{flexDirection:"row",gap:12,padding:12,alignItems:"center",minHeight:132},thumb:{width:112,height:112,borderRadius:8},heading:{flex:1,gap:5},
  body:{padding:16,gap:16},tabs:{flexDirection:"row",gap:6},tab:{flex:1,minHeight:44,alignItems:"center",justifyContent:"center",borderRadius:8,borderWidth:1,borderColor:colors.border},selected:{backgroundColor:colors.surfaceElevated,borderColor:colors.gold},
  stage:{minHeight:170,padding:12,alignItems:"center",justifyContent:"center",gap:12,borderRadius:12,backgroundColor:colors.ink},tokens:{flexDirection:"row",flexWrap:"wrap",gap:8,alignItems:"center",justifyContent:"center",maxWidth:292},grid:{maxWidth:180},
  token:{minWidth:38,height:44,paddingHorizontal:6,borderWidth:1,borderColor:colors.gold,borderRadius:8,alignItems:"center",justifyContent:"center",backgroundColor:colors.surface},tall:{height:70,minWidth:44},round:{borderRadius:32,minWidth:44},trace:{borderWidth:0,borderBottomWidth:2,borderRadius:0},symbol:{fontSize:16},

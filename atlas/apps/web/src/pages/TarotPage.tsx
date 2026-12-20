@@ -32,6 +32,7 @@ import { playMethodSound } from "@/lib/methodSounds";
 import { CardDrawTable } from "@/components/charts/CardDrawTable";
 import { FlipCard } from "@/components/charts/FlipCard";
 import { useCardDrawPhase } from "@/hooks/useCardDrawPhase";
+import "@/components/charts/tarot-art-preview.css";
 
 type DeckMode = "major" | "full";
 
@@ -53,7 +54,7 @@ const SPREAD_MAP = Object.fromEntries(TAROT_SPREAD_LIBRARY.map((s) => [s.id, s])
 
 export function TarotPage() {
   const [question, setQuestion] = useState("");
-  const [mode, setMode] = useState<DeckMode>("major");
+  const [mode, setMode] = useState<DeckMode>("full");
   const [spreadId, setSpreadId] = useState("three-timeline");
   const [cards, setCards] = useState<DrawnCard[]>([]);
   const [interpretation, setInterpretation] = useState<ReturnType<typeof interpretTarot> | null>(null);
@@ -183,7 +184,7 @@ export function TarotPage() {
             <h2>今日一牌 · {dailyCard.name}</h2>
             <p>{dailyCard.upright}</p>
           </div>
-          <img src={dailyCard.image} alt={`今日一牌 ${dailyCard.name}`} loading="lazy" />
+          <img src={dailyCard.image} alt={`今日一牌 ${dailyCard.name}`} />
         </article>
         <article className="tarot-history-panel">
           <div className="section-heading">
@@ -220,6 +221,15 @@ export function TarotPage() {
           </> : <p>记录中的牌名无法识别，暂时不能完整回放。</p>}
         </section>
       )}
+
+      <section className="tarot-art-preview" aria-label="塔罗牌面预览">
+        <div><strong>翻翻这副 78 张牌</strong><p>挑一张喜欢的图看看，读读它的故事。下方可以抽牌，也能逐张浏览。</p></div>
+        <div className="tarot-art-preview__cards">{["fool", "high-priestess", "wands-ace", "cups-two", "swords-six", "pentacles-ten"].map(id => {
+          const card = TAROT_DECK.find(item => item.id === id)!;
+          return <figure key={id}><img src={card.image} alt={`${card.name}牌面`} /><figcaption>{card.name}</figcaption></figure>;
+        })}</div>
+        <a href="#tarot-full-library">查看全部 78 张牌与逐张故事 ↓</a>
+      </section>
 
       <section className="tarot-console">
         <div className="tarot-controls">
@@ -364,7 +374,7 @@ export function TarotPage() {
         </section>
       )}
 
-      <section className="tarot-library-browser" aria-label="塔罗牌库检索">
+      <section id="tarot-full-library" className="tarot-library-browser" aria-label="塔罗牌库检索">
         <div className="section-heading">
           <p>CARD LIBRARY</p>
           <h2>塔罗牌库检索</h2>
