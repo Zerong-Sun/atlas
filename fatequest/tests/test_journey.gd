@@ -48,12 +48,17 @@ func run() -> bool:
 
 	# ---------------------------------------------------- explore a site
 	var site := events.pick("site", st, rng, ctx)
-	_ok(site.get("id", "").begins_with("ev-lop-"), "a Lop site is offered")
+	# Local voyage openings share the site pool with city-specific events.
+	# Their IDs start with ev-voyage, so check the actual city condition.
+	var sites := events.candidates("site", st, ctx)
+	_ok(site in sites and st.city in site.get("when", {}).get("cities", []),
+		"a Lop site is offered: %s" % site.get("id", "<none>"))
+	_ok(db.get_record("ev-voyage-inner6-1") in sites, "the desert voyage can start at Lop")
 
 	# The caravanserai is what opens the desert road (GDD §5.2: you must do at
 	# least one thing in a city before you know how to leave it).
 	var serai := db.get_record("ev-lop-caravanserai")
-	_ok(not serai.is_empty(), "caravanserai event exists")
+	_ok(serai in sites, "the caravanserai can be visited at Lop")
 	var before_coins := st.coins
 	var r2 := events.choose(serai, 0, st, rng, ctx)
 	_ok(st.coins < before_coins, "hiring the guide costs money")
