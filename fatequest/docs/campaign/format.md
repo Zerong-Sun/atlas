@@ -1,6 +1,8 @@
 # 五城故事编辑说明
 
-每条线在 routes.txt 中占一行。分组名和组内顺序决定存档编号，发布后仅在各组末尾追加。每一组的同名 psv 为双语源稿。修改源稿后从 fatequest 目录运行下列命令。
+本页脚本仅处理原有 24 条远行。新增 12 条线的事件在 `content/tables/events/ports.json`，中英文稿件在 [coast-voyages](../../content/story/coast-voyages/)。[完整路线索引](../STORY_ROUTES.md)列出全部 36 条。
+
+原有每条线在 routes.txt 中占一行。分组名和组内顺序决定存档编号，发布后仅在各组末尾追加。每一组的同名 psv 为双语源稿。修改源稿后从 fatequest 目录运行下列命令。
 
 ```sh
 python3 tools/lore/campaign.py

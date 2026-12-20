@@ -13,6 +13,10 @@
 
 ## FateQuest（主 · Godot）
 
+**当前开发方向是二维剧情。** 从杭州开局，点「远行 · 水上的九句话」开始第一条五城线。当前有 155 个地点、301 条路线和 36 条五城故事。3D 原型在独立分支 `codex/fatequest-3d`。
+
+[制作清单](fatequest/docs/STORY_PRODUCTION.md) · [末幕改稿表](fatequest/docs/STORY_ROUTES.md) · [地点图乐对照](fatequest/docs/STORY_CITY_ASSETS.md) · [提交、分支和恢复方式](fatequest/docs/REPOSITORY_2026-12-20.md)
+
 用 **Godot 4.7.1** 打开 [`fatequest/`](fatequest/)（存在 `project.godot`），F5 运行。
 无头测试与门禁：
 

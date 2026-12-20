@@ -1,10 +1,12 @@
 # 需求与交付索引
 
-**当前基线：2026-10-20 · Godot 4.7.1 · FateQuest v3.0**
+**2026-12-20 · Godot 4.7.1 · 二维剧情开发版**
+
+从[制作清单](STORY_PRODUCTION.md)开始，按[逐线复核](STORY_ROUTES.md)与[地点素材](STORY_CITY_ASSETS.md)分配工作。提交和分支见[整理记录](REPOSITORY_2026-12-20.md)。
 
 本文是工作区整理后的入口页，用来区分“当前可执行文档”和“历史记录”，避免把旧计划误当成待办。
 
-## 当前权威文档
+## 设计规格与历史验收参考
 
 | 需要回答的问题 | 文档 | 维护规则 |
 |---|---|---|
@@ -21,7 +23,7 @@
 | 六维验收与修复清单 | [`SIX_DIMENSION_REVIEW_2026-10-20.md`](SIX_DIMENSION_REVIEW_2026-10-20.md) | 需求、逻辑、边界、代码、测试与实际运行复核 |
 | 入城与身份称呼修复 | [`CITY_ENTRY_IDENTITY_FIX_2026-10-20.md`](CITY_ENTRY_IDENTITY_FIX_2026-10-20.md) | 当前城市进入交互、丹吉尔式旅人及回归记录 |
 
-## 当前核对事实
+## 历史库存快照 · 2026-10-20
 
 - 103城、206路线、431事件、61商品、54随从；24种占法注册。结构接线完成不等于全部内容已审。
 - 美术根目录674 WebP、注册索引674条；生产候选共849图像（含1测试图），不能称674张逐项运行验收通过。明确缺文件56；易经34为占位，另有编号错配待修。
@@ -41,7 +43,7 @@ python3 tools/art/audit.py --unused
 node tools/test/run_isolated_godot.mjs tests/run_tests.gd
 ```
 
-`story.mjs check` 当前 5762 current/0 stale/0 missing；结果只证明源文版本对应，质量限制见[文本审计](library_audit/TEXT_AUDIT_2026-10-20.md)。旧美术审计 USED 包含注册引用，不能等同实际使用。
+`story.mjs check` 本轮 11873 current/0 stale/0 missing；结果只证明源文版本对应，质量限制见[文本审计](library_audit/TEXT_AUDIT_2026-10-20.md)。旧美术审计 USED 包含注册引用，不能等同实际使用。
 
 `validate.mjs` 的 G28 会检查 12 主城的无反馈选择、队列断链、双语 key 和至少两页的后果链。
 

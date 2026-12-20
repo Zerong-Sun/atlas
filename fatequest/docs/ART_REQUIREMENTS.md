@@ -1,5 +1,8 @@
 # 美术素材需求 · ART REQUIREMENTS
 
+**2026-12-20 · 二维剧情主线**　155 个地点、301 条路线、1,796 个静态事件，36 条五城故事。见[当前制作清单](STORY_PRODUCTION.md)、[逐线改稿表](STORY_ROUTES.md)和[地点素材表](STORY_CITY_ASSETS.md)。以下为过往批次的规格和记录，数量与优先级以新清单为准。
+
+
 
 2026-10-25 中文剧情生产补充：103 座城市专属入城背景、缺图状态和人物肖像需求见 [`CHINESE_NARRATIVE_ART_PRODUCTION.md`](CHINESE_NARRATIVE_ART_PRODUCTION.md)。城市图按 `MapArt.city_entry()` 资源接线核算；总索引数不能代表逐城覆盖。
 

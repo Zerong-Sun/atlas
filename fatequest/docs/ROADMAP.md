@@ -1,5 +1,8 @@
 # 技术路线图 · ROADMAP
 
+**2026-12-20 · 二维剧情主线**　155 个地点、301 条路线、1,796 个静态事件，36 条五城故事。见[当前制作清单](STORY_PRODUCTION.md)、[逐线改稿表](STORY_ROUTES.md)和[地点素材表](STORY_CITY_ASSETS.md)。以下为过往批次的规格和记录，数量与优先级以新清单为准。
+
+
 `ARCHITECTURE.md` 定架构，`CODE_PLAN.md` 定接口，`DATA_MODEL.md` 定校验，**本文定阶段顺序**。每阶段以可玩为验收，不以「代码写完」为验收。
 
 素材缺口不在本文，另见 `ART_REQUIREMENTS.md`；当前文本缺口与生产规格见 `TEXT_REQUIREMENTS.md`。
