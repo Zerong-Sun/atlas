@@ -1,0 +1,90 @@
+---
+unit: satgaon
+lang: en
+role: source
+status: draft
+---
+
+## city.satgaon.market.desc
+
+The Saraswati bends among the waterways of Bengal. First-time skippers who sail straight on often double back to ask for Satgaon.
+
+## city.satgaon.market.name
+
+Satgaon market
+
+## city.satgaon.name
+
+Satgaon
+
+## port.satgaon.act0
+
+Lead a towing crew for a fee per boat
+
+## port.satgaon.act0.result
+
+Past the eddy the boatman coils the towline at your feet. Your pay rests on the top loop.
+
+## port.satgaon.act1
+
+Mark the edge of the eddy with leafy twigs
+
+## port.satgaon.act1.result
+
+By closing time vendors are directing strangers along your row of twigs.
+
+## port.satgaon.ask
+
+Ask the way to Varanasi
+
+## port.satgaon.ask.result
+
+You mark Varanasi on the map.
+
+## port.satgaon.finish
+
+Pay the ant's fare with a grain of rice
+
+## port.satgaon.finish.result
+
+The ant disembarks carrying the rice. He studies the empty boat. “Walked off with the change too.”
+
+## port.satgaon.labor
+
+Tend the scales for 1 silver
+
+## port.satgaon.labor.result
+
+Your pay sits on the scales at closing.
+
+## port.satgaon.later
+
+The boatman has folded a leaf into a boat. An ant rides inside. He asks in earnest what the passenger owes.
+
+## port.satgaon.order
+
+Wanted · Cotton Cloth
+
+## port.satgaon.return
+
+A ticket under a leaf
+
+## port.satgaon.scene
+
+A boatman drops a leaf in the river. It makes a circle and comes back. “See? I've been rowing here all morning.”
+
+## port.satgaon.sell
+
+Deliver one lot for 29 silver
+
+## port.satgaon.sell.result
+
+The buyer crosses the order off the list.
+
+## port.satgaon.story
+
+Which way is the bow pointing?
+
+## port.satgaon.terms
+
+One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

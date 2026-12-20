@@ -86,14 +86,25 @@ for group,paths in groups.items():
     assert len(lines)==len(paths)*9,(group,len(lines))
     for i,path in enumerate(paths):
         compile_arc(group+str(i+1),path,lines[i*9:i*9+9])
-assert {ev['when']['cities'][0] for ev in events} == cities.keys()
+# The original campaign owns only voyages.json. Ports and their crossovers
+# into older cities are maintained separately, including their site ordering.
+ports = {c['id'] for c in read(tables/'cities/ports.json')['records']}
+assert {ev['when']['cities'][0] for ev in events} == cities.keys() - ports
+owned = {e['id'] for e in read(tables/'events/voyages.json')['records']} | {e['id'] for e in events}
 for file in (tables/'cities').glob('*.json'):
     data=read(file)
+    changed = False
     for c in data['records']:
-        prior=[s for s in c['sites'] if not s.startswith('ev-voyage-')]
-        new=[e['id'] for e in events if c['id'] in e['when']['cities']]
-        c['sites']=prior[:1]+new+prior[1:]
-    save(file,data)
+        sites = c['sites']
+        new = [e['id'] for e in events if c['id'] in e['when']['cities']]
+        if [s for s in sites if s in owned] == new:
+            continue
+        pos = next((i for i, s in enumerate(sites) if s in owned), 1)
+        other = [s for s in sites if s not in owned]
+        c['sites'] = other[:pos] + new + other[pos:]
+        changed = True
+    if changed:
+        save(file,data)
 save(tables/'events/voyages.json',dict(contentVersion=1,table='events',records=events))
 unit.mkdir(exist_ok=True)
 for n,lang in enumerate(languages):

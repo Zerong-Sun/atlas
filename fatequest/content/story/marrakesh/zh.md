@@ -1,0 +1,113 @@
+---
+unit: marrakesh
+lang: zh
+source: en
+source_rev: cd9695aad5b0
+status: draft
+stamps:
+  city.marrakesh.market.desc: b3d08eea817c
+  city.marrakesh.market.name: 4ad9268be883
+  city.marrakesh.name: ebe89515ff7c
+  port.marrakesh.act0: a1e5c4f839a4
+  port.marrakesh.act0.result: d475a0d12f69
+  port.marrakesh.act1: 9f368eb55f9d
+  port.marrakesh.act1.result: 12f496b10909
+  port.marrakesh.ask: ef1d77db2ff8
+  port.marrakesh.ask.result: 9bee5fa3f369
+  port.marrakesh.finish: a9ff27e08c0d
+  port.marrakesh.finish.result: 4c6a8d93103d
+  port.marrakesh.labor: f260ca61b998
+  port.marrakesh.labor.result: 20b9bd59f382
+  port.marrakesh.later: c2e48acf1317
+  port.marrakesh.order: 1f3b48a43285
+  port.marrakesh.return: deed68709de5
+  port.marrakesh.scene: ea5f0745edf7
+  port.marrakesh.sell: 6465c24cf763
+  port.marrakesh.sell.result: c61f1c463b60
+  port.marrakesh.story: 8e41070c0259
+  port.marrakesh.terms: ee61509ab981
+---
+
+## city.marrakesh.market.desc
+
+城外雪峰照着棕榈园，水从地下送进沟渠。客人尽可在树荫下歇脚，别随手拨动分水口的石头。
+
+## city.marrakesh.market.name
+
+马拉喀什市集
+
+## city.marrakesh.name
+
+马拉喀什
+
+## port.marrakesh.act0
+
+受雇在两园之间搬水救苗
+
+## port.marrakesh.act0.result
+
+最后一桶倒完，泥水里映出两枚刚交到你手里的银钱。
+
+## port.marrakesh.act1
+
+借根长杆，陪两家重定分水时辰
+
+## port.marrakesh.act1.result
+
+两家孩子抢着在地上画线。园丁说谁要是改了你定下的记号，这些小眼睛都看得见。
+
+## port.marrakesh.ask
+
+打听去非斯的路
+
+## port.marrakesh.ask.result
+
+你在图上标出了非斯。
+
+## port.marrakesh.finish
+
+在两园交界处给嫩枝支根小棍
+
+## port.marrakesh.finish.result
+
+两人一人扶枝，一人拢土。你走远了，他们还在争谁先浇第一瓢水。
+
+## port.marrakesh.labor
+
+替铺子看秤，收 1 银
+
+## port.marrakesh.labor.result
+
+打烊时，秤盘上放着你的工钱。
+
+## port.marrakesh.later
+
+园丁们蹲在树桩旁。嫩枝刚冒头，两人已经在争它长大后会把影子投向哪家。
+
+## port.marrakesh.order
+
+收购单 · 橄榄油
+
+## port.marrakesh.return
+
+树桩发芽了
+
+## port.marrakesh.scene
+
+一棵老树昨夜倒了。两个园丁原本等树影碰到石头就换水，如今只剩半截树桩。
+
+## port.marrakesh.sell
+
+交一份橄榄油，收 14 银
+
+## port.marrakesh.sell.result
+
+掌柜划掉了这笔订单。
+
+## port.marrakesh.story
+
+影子过了石头
+
+## port.marrakesh.terms
+
+只收一份橄榄油，验过货，当面付 14 银。若没带货，替铺子看一天秤也能领 1 银。

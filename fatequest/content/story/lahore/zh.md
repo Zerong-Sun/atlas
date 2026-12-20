@@ -1,0 +1,113 @@
+---
+unit: lahore
+lang: zh
+source: en
+source_rev: 612be628169f
+status: draft
+stamps:
+  city.lahore.market.desc: 1030f832a86c
+  city.lahore.market.name: 2ebe413f57f9
+  city.lahore.name: 3048eb5bfe95
+  port.lahore.act0: bbe28775e6e4
+  port.lahore.act0.result: 1550f83436b6
+  port.lahore.act1: 5a802b3dea4b
+  port.lahore.act1.result: 2315a4cbc308
+  port.lahore.ask: 1b1bfd052674
+  port.lahore.ask.result: f3f481693a43
+  port.lahore.finish: cdfc429fcec5
+  port.lahore.finish.result: b5212aa6c584
+  port.lahore.labor: f260ca61b998
+  port.lahore.labor.result: 20b9bd59f382
+  port.lahore.later: e897ca0d56de
+  port.lahore.order: 4794dd906f6a
+  port.lahore.return: 8f1c5801bff1
+  port.lahore.scene: d0abc4d80c61
+  port.lahore.sell: e8c31c2c9513
+  port.lahore.sell.result: c61f1c463b60
+  port.lahore.story: 293f1a15d135
+  port.lahore.terms: 3ed63c9fde1e
+---
+
+## city.lahore.market.desc
+
+旁遮普的道路在拉合尔交会。车队带来好几处渡口的消息，城门口的旅人只肯信今天过河的人。
+
+## city.lahore.market.name
+
+拉合尔市集
+
+## city.lahore.name
+
+拉合尔
+
+## port.lahore.act0
+
+替车行重测水深，刻在竹竿上
+
+## port.lahore.act0.result
+
+日落时水线比早上高了一指。车行老板付钱时，把两道刻痕都描黑了。
+
+## port.lahore.act1
+
+请过河的人把湿衣挂在路口作提醒
+
+## port.lahore.act1.result
+
+后来者纷纷掉头去找渡船。车夫光着膀子守到衣干，替你拦下最后一辆车。
+
+## port.lahore.ask
+
+打听去木尔坦的路
+
+## port.lahore.ask.result
+
+你在图上标出了木尔坦。
+
+## port.lahore.finish
+
+在旁边画只蹚水的鸭子
+
+## port.lahore.finish.result
+
+赶车人笑弯了腰。“下回谁再问水深，就说鸭子刚好不用走路。”
+
+## port.lahore.labor
+
+替铺子看秤，收 1 银
+
+## port.lahore.labor.result
+
+打烊时，秤盘上放着你的工钱。
+
+## port.lahore.later
+
+摊主在旧路牌上画了两条长腿。赶车人添了两条短腿，两人等你来评哪双画得好。
+
+## port.lahore.order
+
+收购单 · 毛呢
+
+## port.lahore.return
+
+谁的膝盖
+
+## port.lahore.scene
+
+一名赶车人拿湿衣裳往路牌上拧水。“谁写的齐膝深？”摊主看看他的腰，又看看自己长过他一截的腿。
+
+## port.lahore.sell
+
+交一份毛呢，收 38 银
+
+## port.lahore.sell.result
+
+掌柜划掉了这笔订单。
+
+## port.lahore.story
+
+昨日的浅滩
+
+## port.lahore.terms
+
+只收一份毛呢，验过货，当面付 38 银。若没带货，替铺子看一天秤也能领 1 银。

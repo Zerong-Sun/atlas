@@ -2,7 +2,7 @@
 unit: melibar
 lang: zh
 source: en
-source_rev: 5d44e2fab680
+source_rev: 25e993351754
 status: translated
 translator: 人工校译
 notes: >
@@ -11,12 +11,12 @@ notes: >
   地域名词用音译+源语对照（tamghā、bājgāh、masjid 等）。
 
 stamps:
-  city.melibar.name: 6bd3f900b455
+  city.melibar.name: c3e0d041e9a8
   ev.melibar.entry.choice.market: 38730f4be8fd
   ev.melibar.entry.choice.pass: 8f0a3cc36e31
   ev.melibar.entry.choice.shrine: b66cce389fe8
   ev.melibar.entry.body: 747aa371c40f
-  ev.melibar.entry.title: a02b5c07e87d
+  ev.melibar.entry.title: efd22811fdb8
   ev.melibar.a.title: 3c214a49f9ae
   ev.melibar.a.body: c927da54c678
   ev.melibar.a.choice.watch: da0a637cffb0
@@ -54,7 +54,7 @@ stamps:
 
 ## city.melibar.name
 
-没来（马拉巴尔）
+古里（马拉巴尔）
 
 ## ev.melibar.entry.choice.market
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.melibar.entry.title
 
-没来（马拉巴尔）初见
+古里（马拉巴尔）初见
 
 ## ev.melibar.a.title
 

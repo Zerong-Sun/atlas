@@ -33,7 +33,8 @@ func _run() -> void:
 	main._dialog_layer.visible = false
 	main.state.active_event = ""
 	main.state.pending_events.clear()
-	var original_visits: Array[String] = main.state.visited.duplicate()
+	# Legacy saves use the archetype. New saves carry a specific itinerary.
+	main.state.character.erase("goal")
 	for lang in ["zh", "en"]:
 		I18n.load_lang(lang)
 		for archetype in main.db.get_table("archetypes"):
@@ -41,7 +42,7 @@ func _run() -> void:
 			if target.is_empty():
 				continue
 			main.state.character["archetype_id"] = String(archetype.get("id", ""))
-			main.state.visited = original_visits.duplicate()
+			main.state.visited.clear()
 			var before: String = main._journey_guide_text(main.db.get_record(main.state.city))
 			main.state.visited.append(target)
 			var after: String = main._journey_guide_text(main.db.get_record(main.state.city))
@@ -54,6 +55,19 @@ func _run() -> void:
 			else:
 				_check(after.contains(I18n.t("ui.guide.goal_arrived") % name),
 					"%s %s acknowledges reaching target" % [lang, archetype.id])
+			if archetype.has("regionalStart"):
+				var regional: Dictionary = archetype.regionalStart.goal
+				main.state.character["goal"] = regional.duplicate()
+				main.state.visited.clear()
+				var region_name: String = main._city_name(regional.target)
+				var guide: String = main._journey_guide_text(main.db.get_record(main.state.city))
+				_check(guide.contains(I18n.t("ui.guide.goal_reach") % region_name),
+					"%s %s saved itinerary overrides default" % [lang, archetype.id])
+				main.state.visited.append(regional.target)
+				guide = main._journey_guide_text(main.db.get_record(main.state.city))
+				_check(guide.contains(I18n.t("ui.guide.goal_arrived") % region_name),
+					"%s %s acknowledges regional arrival" % [lang, archetype.id])
+				main.state.character.erase("goal")
 	# Verify the player's city screen uses the same message after reaching a
 	# network target, including when the language changes while it is open.
 	main.state.character["archetype_id"] = "merchant"

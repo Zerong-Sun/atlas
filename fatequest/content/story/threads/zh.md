@@ -2,7 +2,7 @@
 unit: threads
 lang: zh
 source: en
-source_rev: 46999f190f75
+source_rev: 0c39200f77b0
 status: draft
 
 stamps:
@@ -1360,7 +1360,7 @@ stamps:
   ev.thread.melibar.c0.end: 0b30f34c40ac
   ev.thread.melibar.c1: 8deee31c9410
   ev.thread.melibar.c1.end: 5d6d6a938f0b
-  ev.thread.melibar_view.title: 34b786ac6d41
+  ev.thread.melibar_view.title: e0e5be9bcaa6
   ev.thread.melibar_view.body: 747aa371c40f
   ev.thread.melibar_view.c0: 54a3a077f4c9
   ev.thread.melibar_view.c0.end: 88019349c52e
@@ -8217,7 +8217,7 @@ stamps:
 
 ## ev.thread.melibar_view.title
 
-没来（马拉巴尔）街谈
+古里（马拉巴尔）街谈
 
 ## ev.thread.melibar_view.body
 

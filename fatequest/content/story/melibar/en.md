@@ -11,7 +11,7 @@ notes: >
 
 ## city.melibar.name
 
-Melibar
+Calicut (Malabar)
 
 ## ev.melibar.entry.body
 
@@ -31,7 +31,7 @@ Bring in the drying mats
 
 ## ev.melibar.entry.title
 
-Melibar · Arrival
+Calicut (Malabar) · Arrival
 
 ## ev.melibar.a.title
 

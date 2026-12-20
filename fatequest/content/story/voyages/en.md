@@ -1599,7 +1599,7 @@ Set Maya’s stool beside the nurse
 
 They start with Anan’s first tooth. Maya has nothing to add.
 
-→ Melibar · After seven
+→ Calicut (Malabar) · After seven
 
 ## ev.voyage.south2_3a.title
 
@@ -1695,7 +1695,7 @@ Compare the hidden strand
 
 She catches your wrist. Both lack the same blue shell. She wants an explanation.
 
-→ Melibar · The bride keeps quiet
+→ Calicut (Malabar) · The bride keeps quiet
 
 ## ev.voyage.south2_3b.title
 
@@ -1773,7 +1773,7 @@ Take his badge and tell him why
 
 Maha tosses Kira the badge. “Fine. Take me to see her win.”
 
-→ Melibar · Apprentice at the scales
+→ Calicut (Malabar) · Apprentice at the scales
 
 ## ev.voyage.south3_1.act1
 
@@ -1783,7 +1783,7 @@ Smell for him and let him call
 
 Kira slams ginger on the scales. “A deal between you two. Count me out.”
 
-→ Melibar · Two sneezes
+→ Calicut (Malabar) · Two sneezes
 
 ## ev.voyage.south3_1.title
 

@@ -6005,7 +6005,7 @@ Next stop — Rafter hoard.
 
 ## ev.thread.melibar_view.title
 
-Melibar · Street life
+Calicut (Malabar) · Street life
 
 ## ev.thread.melibar_view.body
 

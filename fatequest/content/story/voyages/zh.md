@@ -2,9 +2,8 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: b860c50b69fc
+source_rev: 81a7c4ba33e0
 status: draft
-
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
   ev.voyage.east1_1.after0: 38656c908430
@@ -367,7 +366,7 @@ stamps:
   ev.voyage.south2_2a.title: d69b0b1ee314
   ev.voyage.south2_2a.body: fb05126c426d
   ev.voyage.south2_3a.act0: eb2cfb84626f
-  ev.voyage.south2_3a.after0: 8419e2f95e5b
+  ev.voyage.south2_3a.after0: dac65a4526e1
   ev.voyage.south2_3a.title: 227a5bb2ffdd
   ev.voyage.south2_3a.body: ce56f6fb39c7
   ev.voyage.south2_4a.act0: ae52c7c3b8ae
@@ -389,7 +388,7 @@ stamps:
   ev.voyage.south2_2b.title: d252b7726170
   ev.voyage.south2_2b.body: 041f7fd55596
   ev.voyage.south2_3b.act0: 212ec6f06741
-  ev.voyage.south2_3b.after0: 7a929351de1a
+  ev.voyage.south2_3b.after0: 9d112b88dab1
   ev.voyage.south2_3b.title: 241ddee8e443
   ev.voyage.south2_3b.body: f4d9ee6b3c91
   ev.voyage.south2_4b.act0: c30c5d58bca5
@@ -407,9 +406,9 @@ stamps:
   ev.voyage.south2_5bd.title: 2cce4860d323
   ev.voyage.south2_5bd.body: 20322c87f693
   ev.voyage.south3_1.act0: bd0cbd135e6c
-  ev.voyage.south3_1.after0: b0c1ed2b837b
+  ev.voyage.south3_1.after0: 1f25f167f150
   ev.voyage.south3_1.act1: bf5ee9a4b4e1
-  ev.voyage.south3_1.after1: d24f9d64654a
+  ev.voyage.south3_1.after1: 3d4c587857b4
   ev.voyage.south3_1.title: 0a7246566154
   ev.voyage.south3_1.body: 36fd9367e9fd
   ev.voyage.south3_2a.act0: 2b24f5362fcf
@@ -2802,7 +2801,7 @@ stamps:
 
 两人从阿南第一颗牙说起。玛雅听了半天，没插上一句。
 
-→ 没来（马拉巴尔） · 七岁以后的事
+→ 古里（马拉巴尔） · 七岁以后的事
 
 ## ev.voyage.south2_3a.title
 
@@ -2898,7 +2897,7 @@ stamps:
 
 新娘抓住你的手。两串都缺了同一处的蓝贝，她要你说清来历。
 
-→ 没来（马拉巴尔） · 新娘守口如瓶
+→ 古里（马拉巴尔） · 新娘守口如瓶
 
 ## ev.voyage.south2_3b.title
 
@@ -2976,7 +2975,7 @@ stamps:
 
 摩诃把牌扔给琪拉。“好，你带我去看她赢。”
 
-→ 没来（马拉巴尔） · 徒弟掌秤
+→ 古里（马拉巴尔） · 徒弟掌秤
 
 ## ev.voyage.south3_1.act1
 
@@ -2986,7 +2985,7 @@ stamps:
 
 琪拉把姜摔上秤盘。“你俩商量好了？我可没答应。”
 
-→ 没来（马拉巴尔） · 两个喷嚏
+→ 古里（马拉巴尔） · 两个喷嚏
 
 ## ev.voyage.south3_1.title
 

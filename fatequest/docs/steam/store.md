@@ -10,9 +10,9 @@
 
 《远行之书》是一款单人旅行叙事游戏。翻开行囊，看看还欠谁一个答复。上路前，把手里的银钱和船期再算一遍。如果等不到顺风，也许可以换条陆路，或先在城里做点小买卖。
 
-- 103 座城与 203 条路线。陆路和水路各有时间、运费与通行条件。
-- 24 条跨越五座城的故事。一条线有四种收尾，一趟旅程只能见到其中一种。
-- 在杭州走街，在刺桐看港区图，在罗卜听风里多出来的那句歌。各地采用不同的探索方式。
+- 155 个地点与 301 条路线。陆路和水路各有时间、运费与通行条件。
+- 36 条跨越五座城的故事。一条线有四种收尾，一趟旅程只能见到其中一种。
+- 在杭州翻阅《行在手记》，在刺桐看港区图，在罗卜听风里多出来的那句歌。各地采用不同的探索方式。
 - 中世纪旅行记给故事提供了见闻与传说。人物、对白、相遇和不同年代的故事经过创作与重组。
 
 ## English short description
@@ -25,9 +25,9 @@ Spend the morning looking for passage in Hangzhou, or linger to hear a message c
 
 Open your bag to see who still expects an answer. Count your silver and check the sailing season before you go. If the wind turns, try the overland road or earn your passage in town.
 
-- Explore 103 cities connected by 203 routes with different fares, travel times and conditions.
-- Follow 24 stories across five cities each. Your decisions lead to one of four endings per story.
-- Walk the streets in Hangzhou, browse the port chart at Zayton and listen for a stray voice in the sands of Lop. Exploration varies by location.
+- Explore 155 locations connected by 301 routes with different fares, travel times and conditions.
+- Follow 36 stories across five cities each. Your decisions lead to one of four endings per story.
+- Follow leads in the Hangzhou field notes, browse the port chart at Zayton and listen for a stray voice in the sands of Lop. Exploration varies by location.
 - Inspired by medieval travel accounts. Encounters and dialogue are fictionalised and events from different periods have been brought together.
 
 ## 供内容调查复核的 AI 使用说明
