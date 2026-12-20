@@ -60,7 +60,12 @@ func _run() -> void:
 	audio.play_voyage_cue("ev-voyage-inner6-1")
 	audio.play_voyage_cue("ev-voyage-inner6-5ac-invalid", 0)
 	check(not score.playing and not cad.playing and not city.stream_paused, "unknown page")
+	# Retire the test-owned looping voice and let the mixer release queued WAVs.
+	audio.close_voyage()
+	city.stop()
+	city.stream = null
 	audio._playback_available = previous
+	await create_timer(0.25).timeout
 	check(themes.size() == 3 and codas.size() == 12, "unique tracks")
 	print("VOYAGE SCORE themes=", themes.size(), " codas=", codas.size(), " failures=", failures)
 	quit(1 if failures else 0)

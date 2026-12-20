@@ -44,6 +44,21 @@ class ReadingCardAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, "book mismatch"):
             audit.validate_card(self.cards[0], events, self.corpora)
 
+    def test_hybrid_requires_explicit_origin_and_adaptation(self):
+        for field, error in [("eventOrigin", "source origin mismatch"),
+                             ("adaptation", "unreviewed adaptation")]:
+            card = copy.deepcopy(self.cards[0])
+            del card[field]
+            with self.subTest(field=field), self.assertRaisesRegex(AssertionError, error):
+                audit.validate_card(card, self.events, self.corpora)
+
+    def test_unreviewed_adaptation_cannot_claim_a_source(self):
+        card = self.cards[0]
+        events = copy.deepcopy(self.events)
+        events[card["eventIds"][0]]["lore"]["reviewed"] = False
+        with self.assertRaisesRegex(AssertionError, "unreviewed adaptation"):
+            audit.validate_card(card, events, self.corpora)
+
     def test_normalization_is_documented(self):
         card = copy.deepcopy(self.cards[1])
         card.pop("normalizationNote", None)

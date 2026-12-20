@@ -60,7 +60,12 @@ def validate_card(card, events, book_corpora):
         event = events[event_id]
         lore = event.get("lore", {})
         if source:
-            assert lore.get("origin") == "source", event_id + ": source origin mismatch"
+            expected = card.get("eventOrigin", "source")
+            assert expected in {"source", "hybrid"} and lore.get("origin") == expected, \
+                event_id + ": source origin mismatch"
+            if expected == "hybrid":
+                assert lore.get("reviewed") is True and card.get("adaptation", "").strip(), \
+                    event_id + ": undocumented or unreviewed adaptation"
             ref = lore.get("ref", {})
             assert ref.get("book") == source["book"], event_id + ": book mismatch"
             assert ref.get("chapterId") == source["chapterId"], event_id + ": chapter mismatch"

@@ -45,6 +45,8 @@
 | 已修复 | Linux 在 640 × 480 大字号下部分城市的市场列表未通过高度检查 | [市场](../game/screens/market_view.gd)在短窗口缩减边距和间隔，给货品和行囊列表留足 90 像素。[逐城检查](../tests/smoke_city_market_boundaries.gd)提高最低高度要求，记录四边坐标和列表高度 |
 | 已修复 | Linux 英文大字模式下，马林迪开场有一个选项超出可见区，四种走法都触发 | 缩短两项英文按钮，保留向穆萨听水色和跟阿莎记转向的区别。仍逐个检查按钮外框，不放宽显示范围 |
 | 已修复 | Linux 音频断言通过后，退出日志仍报告三份资源占用 | 退出时关闭远行主题和尾奏，短音效停止后解除资源引用。[运行测试](../tests/smoke_audio_runtime.gd)检查三路释放并等待混音器处理停止请求，仍将退出错误计入失败 |
+| 已修复 | 配乐专项检查结束时，测试创建的城镇播放器仍在循环 | 停止并释放测试音轨，等待混音器处理。CI 用同样检查退出日志的运行器执行配乐测试 |
+| 已修复 | 两张亚历山大阅读卡有原文出处和改编分支，旧校验一律要求纯原书事件 | 标记两处改编和实际可选动作，继续核对原文、章节及故事。加测未声明改编、缺说明和未审阅情形 |
 | 已处理 | 同时导出两版 macOS 包时，第二份压缩包只有 22 字节 | 丢弃坏包，分开导出，在解包后检查资源、实际启动和压缩包校验值。后续在同一机器上串行导出 |
 
 ## 六方面验证
@@ -73,7 +75,9 @@ node tools/validate/validate.mjs
 node tools/test/run_isolated_godot.mjs tests/run_tests.gd
 node tools/test/run_isolated_godot.mjs tests/smoke_city_market_boundaries.gd
 node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
-node tools/test/run_isolated_godot.mjs tests/smoke_voyage_score.gd
+python3 tools/validate/playtest_local.py tests/smoke_voyage_score.gd
+python3 tools/lore/audit_reading_cards.py
+python3 tests/test_reading_cards_audit.py
 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
 mkdir -p build
 node tools/test/run_isolated_godot.mjs --gui tests/smoke_voyage_trio.gd

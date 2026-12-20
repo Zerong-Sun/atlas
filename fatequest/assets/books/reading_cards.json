@@ -5,6 +5,7 @@
     {
       "id": "battuta-alexandria-judge",
       "status": "wired",
+      "eventOrigin": "hybrid",
       "source": {
         "book": "ibn-battuta",
         "edition": "Samuel Lee 1829 abridgement",
@@ -31,16 +32,16 @@
         "发生在突尼斯",
         "因落泪获得宴请"
       ],
-      "adaptation": "玩家旁观或听取学者经历，选择询问、观察或记住征兆。",
+      "adaptation": "守门人称穷学生为法官见于原书。玩家替班、认路和代提书是游戏改编。",
       "conditions": {
         "cities": [
           "alexandria"
         ]
       },
       "actions": [
-        "观察",
-        "询问",
-        "记住征兆"
+        "帮守门人值班",
+        "跟脚夫认开罗的路",
+        "替学生提书找学舍"
       ],
       "consequences": [
         "时间",
@@ -58,6 +59,7 @@
     {
       "id": "battuta-alexandria-greetings",
       "status": "wired",
+      "eventOrigin": "hybrid",
       "source": {
         "book": "ibn-battuta",
         "edition": "Samuel Lee 1829 abridgement",
@@ -83,16 +85,16 @@
       "notSupported": [
         "当前游戏已经实现跨三地送信的完整人物关系链"
       ],
-      "adaptation": "现有事件只提供当场选择，后续人物网络待扩展。",
+      "adaptation": "托人向三位兄弟问安见于原书。玩家背名字、问路和转托朝客是游戏改编。",
       "conditions": {
         "cities": [
           "alexandria"
         ]
       },
       "actions": [
-        "答应",
-        "询问",
-        "告辞"
+        "背熟三个名字",
+        "问去开罗的路",
+        "转托东行朝客"
       ],
       "consequences": [
         "时间",

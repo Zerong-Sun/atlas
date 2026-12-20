@@ -125,7 +125,7 @@ jobs:
           node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_voyage_finales.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
-          node tools/test/run_isolated_godot.mjs tests/smoke_voyage_score.gd
+          python3 tools/validate/playtest_local.py tests/smoke_voyage_score.gd
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-
