@@ -2,7 +2,7 @@ extends SceneTree
 ## Drive all four paths per story, including the real autosave written by a button.
 const Journal = preload("res://core/world/voyage_log.gd")
 const Media = preload("res://game/voyage_media.gd")
-const ROUTES := ["east6", "inner6", "coast8"]
+const PILOTS := ["east6", "inner6", "coast8"]
 var failures := 0
 var plates := {}
 var pages := 0
@@ -32,7 +32,7 @@ func inspect_page(dialog, tag: String) -> void:
 	else:
 		check(dialog._portrait.visible, tag + " missing inline image")
 	for button in dialog._choices.get_children():
-		check(dialog._choice_scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " clipped option")
+		check(dialog._choice_scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " clipped option " + button.text + str(button.get_global_rect()) + str(dialog._choice_scroll.get_global_rect()))
 	check(dialog._scroll.size.y >= UiScale.body() * 2, tag + " reading area")
 
 
@@ -50,7 +50,7 @@ func _run() -> void:
 	main.state.active_event = ""
 	main.state.pending_events.clear()
 	var start: WorldState = main.state.duplicate_state()
-	for bad in ["", "ev-voyage-inner6-5aa", "ev-voyage-east6-5ac-extra", "ev-voyage-coast8-5ac", "ev-voyage-west1-5ac"]:
+	for bad in ["", "ev-voyage-inner6-5aa", "ev-voyage-east6-5ac-extra", "ev-voyage-coast8-5ac", "ev-voyage-west7-5ac"]:
 		check(Media.arc(bad).is_empty() and MapArt.voyage_result(bad) == null, "reject " + bad)
 	var unread: Dictionary = main.db.get_record("ev-voyage-coast8-5aa")
 	check(not main._resume_reading({"event": unread.id, "choice": 0, "result": unread.choices[0].resultText}), "stale checkpoint")
@@ -65,12 +65,18 @@ func _run() -> void:
 	root.size = root.content_scale_size
 	await settle()
 	check(dialog._folio.visible and not dialog._portrait.visible, "wider layout")
+	var routes: Array = PILOTS.duplicate()
+	var batch := OS.get_environment("FQ_VOYAGE_BATCH")
+	if not batch.is_empty():
+		check(batch.is_valid_int() and int(batch) in range(1, 12), "invalid batch")
+		var offset := (int(batch) - 1) * 3
+		routes = Media.STORIES.keys().slice(offset, offset + 3)
 	for lang in ["zh", "en"]:
 		I18n.load_lang(lang)
 		main._restyle_all()
-		for route in ROUTES:
+		for route in routes:
 			var prefix: String = "ev-voyage-" + route + "-"
-			for branch in (["aa", "ab", "ba", "bb"] if route == "coast8" else ["ac", "ad", "bc", "bd"]):
+			for branch in (["aa", "ab", "ba", "bb"] if route.begins_with("coast") else ["ac", "ad", "bc", "bd"]):
 				main.state = start.duplicate_state()
 				var path := ["1", "2"+branch[0], "3"+branch[0], "4"+branch[0], "5"+branch]
 				for step in path:
@@ -113,7 +119,7 @@ func _run() -> void:
 						var image := MapArt.voyage_result(ev.id) as AtlasTexture
 						check(image != null and image == dialog._portrait.texture, tag + " ending art")
 						if image:
-							plates[image.region] = true
+							plates[[image.atlas.resource_path, image.region]] = true
 						if DisplayServer.get_name() != "headless" and lang == "zh":
 							# A covered macOS window may skip the next draw indefinitely.
 							RenderingServer.force_draw()

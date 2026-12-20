@@ -35,6 +35,8 @@ func _case(role: String, branch: int, settle: int) -> bool:
 	s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state
 	executor.execute(s, [{"op":"goto","value":"baldacum","reason":"test"}])
 	var follow := Trades.offer(s)
+	check(events.prior_response(follow, s) == start.choices[branch].resultText, role + " recall")
+	check(MapArt.event_portrait(follow, "") is AtlasTexture, role + " object")
 	check(follow.title == "trade." + role + [".cash.title",".share.title"][branch], "terms carried")
 	if branch == 1 and settle == 0:
 		check(_exchange(s.duplicate_state(), follow, role), "exchange " + role)
@@ -154,6 +156,18 @@ func _scene() -> bool:
 	check(main.state.coins == before + 100, "advance applied")
 	check(main._load("auto"), "restore")
 	check(main._dialog._result_key == offer.choices[1].resultText and main.state.coins == before + 100, "response restored once")
+	main._on_event_dismissed()
+	main.state.city = "tauris" if main.state.city != "tauris" else "baldacum"
+	var follow := Trades.offer(main.state)
+	main._show_event(follow)
+	for lang in ["zh", "en"]:
+		I18n.load_lang(lang)
+		main._dialog.restyle()
+		var expected := I18n.t(offer.choices[1].resultText).get_slice("\n\n", 0)
+		check(main._dialog._body.text.contains(expected), lang + " recalled promise")
+		check(main._dialog._portrait.texture is AtlasTexture, lang + " trade object on screen")
+	main._show_event(main.db.get_record("ev-voyage-east1-1"))
+	check(main._dialog._previous_response.is_empty(), "no memory leaking into another story")
 	main.queue_free()
 	await process_frame
 	return true

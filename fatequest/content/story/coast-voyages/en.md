@@ -7,27 +7,27 @@ status: draft
 
 ## port.coast1.1.0
 
-Tuck it inside the private letter to her brother
+Hide it in the family letter
 
 ## port.coast1.1.0.result
 
 A little bump rises in the letter. Lucia tries in vain to smooth it with her thumb.
 
-Next stop · Milan. Look for “One crooked bead” in town.
+Next stop · Milan. Look for “One crooked bead” in town.  →  2/5 · On his knee
 
 ## port.coast1.1.1
 
-Thread it onto the cord that seals the cases
+Thread it on the seal cord
 
 ## port.coast1.1.1.result
 
 Lucia turns the case so the bead faces out.
 
-Next stop · Milan. Look for “One crooked bead” in town.
+Next stop · Milan. Look for “One crooked bead” in town.  →  2/5 · A buyer for the cord
 
 ## port.coast1.1.body
 
-Lucia from Murano entrusts you with two cases of glass beads for her brother in Milan. Then she produces a flat bead. “I fired this one myself. If he dares show it to anyone…” She trails off.
+Lucia from Murano entrusts you with two cases of glass beads for her brother in Milan. Then she produces a flat bead. “I fired this one myself. If he dares show it to anyone…” She trails off. She lays her cuff over the bead and slowly turns her wrist.
 
 ## port.coast1.1.title
 
@@ -41,7 +41,7 @@ Wrap the charcoal sketch
 
 When you fold the paper the charcoal leaves a perfect second bead.
 
-Next stop · Genoa. Look for “One crooked bead” in town.
+Next stop · Genoa. Look for “One crooked bead” in town.  →  3/5 · By touch alone
 
 ## port.coast1.2a.body
 
@@ -49,7 +49,7 @@ In a Milan workshop the bead falls into her brother's lap. “Sneaking turns at 
 
 ## port.coast1.2a.title
 
-2/5 · One crooked bead
+2/5 · On his knee
 
 ## port.coast1.2b.0
 
@@ -59,7 +59,7 @@ Wind the cord round your wrist
 
 The embroiderer holds her wrist against yours to compare.
 
-Next stop · Genoa. Look for “One crooked bead” in town.
+Next stop · Genoa. Look for “One crooked bead” in town.  →  3/5 · Off with the brass
 
 ## port.coast1.2b.body
 
@@ -67,7 +67,7 @@ Before the cases open, a Milan embroiderer seizes the cord. “That one. Round o
 
 ## port.coast1.2b.title
 
-2/5 · One crooked bead
+2/5 · A buyer for the cord
 
 ## port.coast1.3a.0
 
@@ -77,7 +77,7 @@ Borrow cloth for a trial
 
 His aunt slips you a spool. “Use this thread. Don’t let her choose a thicker one.”
 
-Next stop · Pisa. Look for “One crooked bead” in town.
+Next stop · Pisa. Look for “One crooked bead” in town.  →  4/5 · The broken thread
 
 ## port.coast1.3a.body
 
@@ -85,7 +85,7 @@ The aunt carves a wooden model from the drawing. “Close?” she asks you to fe
 
 ## port.coast1.3a.title
 
-3/5 · One crooked bead
+3/5 · By touch alone
 
 ## port.coast1.3b.0
 
@@ -95,7 +95,7 @@ Ask how the silk will hold up
 
 She bends her arm to show you the pale ring worn by the brass button.
 
-Next stop · Pisa. Look for “One crooked bead” in town.
+Next stop · Pisa. Look for “One crooked bead” in town.  →  4/5 · A note in silk
 
 ## port.coast1.3b.body
 
@@ -103,27 +103,27 @@ The aunt replaces a brass cuff button with the bead. Every customer watches her 
 
 ## port.coast1.3b.title
 
-3/5 · One crooked bead
+3/5 · Off with the brass
 
 ## port.coast1.4a.0
 
-Write Lucia's name on the sample sleeve
+Put Lucia’s name by the model
 
 ## port.coast1.4a.0.result
 
 When the ink dries, the cousin fastens the wooden button just above the name.
 
-Next stop · Florence. Look for “One crooked bead” in town.
+Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · An order for wood
 
 ## port.coast1.4a.1
 
-Leave a return address and let her sign for herself
+Let her send her own sample
 
 ## port.coast1.4a.1.result
 
 The cousin copies the address and tucks it under the scraps of silk.
 
-Next stop · Florence. Look for “One crooked bead” in town.
+Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Two samples
 
 ## port.coast1.4a.body
 
@@ -131,27 +131,27 @@ The cousin unpicks an old gown. The thread snaps the moment she attaches the mod
 
 ## port.coast1.4a.title
 
-4/5 · One crooked bead
+4/5 · The broken thread
 
 ## port.coast1.4b.0
 
-Write Lucia's name on the sample sleeve
+Credit Lucia for the glass
 
 ## port.coast1.4b.0.result
 
 Through the fine silk you can read Lucia’s name from either side.
 
-Next stop · Florence. Look for “One crooked bead” in town.
+Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Cuff pieces
 
 ## port.coast1.4b.1
 
-Leave a return address and let her sign for herself
+Send it back for her mark
 
 ## port.coast1.4b.1.result
 
 The cousin stitches the address inside the cuff, leaving the space under the bead blank.
 
-Next stop · Florence. Look for “One crooked bead” in town.
+Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Roll up a sleeve
 
 ## port.coast1.4b.body
 
@@ -159,7 +159,7 @@ The bead clings to silk like a drop of water. The cousin stitches a note into th
 
 ## port.coast1.4b.title
 
-4/5 · One crooked bead
+4/5 · A note in silk
 
 ## port.coast1.5aa.body
 
@@ -175,7 +175,7 @@ The Florentine tailors send an order for wooden buttons. Lucia replies, “I fir
 
 ## port.coast1.5aa.title
 
-5/5 · One crooked bead
+5/5 · An order for wood
 
 ## port.coast1.5ab.body
 
@@ -191,7 +191,7 @@ Two signed samples reach the tailor. Wooden buttons from the aunt and glass ones
 
 ## port.coast1.5ab.title
 
-5/5 · One crooked bead
+5/5 · Two samples
 
 ## port.coast1.5ba.body
 
@@ -207,7 +207,7 @@ Lucia gets her first order by name. Every bead in the case arrives round. A sepa
 
 ## port.coast1.5ba.title
 
-5/5 · One crooked bead
+5/5 · Cuff pieces
 
 ## port.coast1.5bb.body
 
@@ -219,35 +219,35 @@ Send the question back to Lucia
 
 ## port.coast1.5bb.close.result
 
-Lucia puts her name on the back of each new bead. A curious Florentine greeting follows. Friends turn back a cuff and show each other the undersides of their buttons.
+Lucia puts her name on the back of each new bead. A curious Florentine greeting follows. Friends turn back a cuff and show each other the undersides of their buttons. You saw that little turn of the wrist back in Murano.
 
 ## port.coast1.5bb.title
 
-5/5 · One crooked bead
+5/5 · Roll up a sleeve
 
 ## port.coast10.1.0
 
-Carry the cloth untouched
+Take the cloth as it is
 
 ## port.coast10.1.0.result
 
 Sami washes his hands before rolling up the cloth. The square is spotless.
 
-Next stop · Multan. Look for “The blank in the blue” in town.
+Next stop · Multan. Look for “The blank in the blue” in town.  →  2/5 · A lopsided circle
 
 ## port.coast10.1.1
 
-Have Sami stitch his shop mark along the edge
+Ask for the dyer’s mark
 
 ## port.coast10.1.1.result
 
 Sami sews three stitches along the hem and hides the blue end under the last.
 
-Next stop · Multan. Look for “The blank in the blue” in town.
+Next stop · Multan. Look for “The blank in the blue” in town.  →  2/5 · Walking back
 
 ## port.coast10.1.body
 
-Sami the dyer spreads blue cloth in Bharuch. A palm-sized square stays white. “A man paid me to spare that bit. Bound for the Ganges. Forgot to say who it was for.”
+Sami the dyer spreads blue cloth in Bharuch. A palm-sized square stays white. “A man paid me to spare that bit. Bound for the Ganges. Forgot to say who it was for.” Sami hates leaving a patch bare. Even his cuffs are blue to the last thread.
 
 ## port.coast10.1.title
 
@@ -261,7 +261,7 @@ Show the stamp to a carver
 
 The merchant stamps his palm. The crooked edge does look a little like a crescent.
 
-Next stop · Lahore. Look for “The blank in the blue” in town.
+Next stop · Lahore. Look for “The blank in the blue” in town.  →  3/5 · The hidden boat
 
 ## port.coast10.2a.body
 
@@ -269,7 +269,7 @@ A trader in Multan produces a block. “The old fellow who ordered this wanted a
 
 ## port.coast10.2a.title
 
-2/5 · The blank in the blue
+2/5 · A lopsided circle
 
 ## port.coast10.2b.0
 
@@ -279,7 +279,7 @@ Travel east with him
 
 The boy insists on carrying the roll. At every bridge he stops to feel the three stitches.
 
-Next stop · Lahore. Look for “The blank in the blue” in town.
+Next stop · Lahore. Look for “The blank in the blue” in town.  →  3/5 · A map without words
 
 ## port.coast10.2b.body
 
@@ -287,7 +287,7 @@ A boy in Multan knows the mark. “Grandfather sent me back to find the dyer bef
 
 ## port.coast10.2b.title
 
-2/5 · The blank in the blue
+2/5 · Walking back
 
 ## port.coast10.3a.0
 
@@ -297,7 +297,7 @@ Take an impression of the little boat
 
 The carver slips you the boat stamp. “Give it back to the old man when you’re done.”
 
-Next stop · Delli. Look for “The blank in the blue” in town.
+Next stop · Delli. Look for “The blank in the blue” in town.  →  4/5 · One mark short
 
 ## port.coast10.3a.body
 
@@ -305,7 +305,7 @@ A Lahore carver turns the block. “Moon? Wheel? I cut a whole set for that man.
 
 ## port.coast10.3a.title
 
-3/5 · The blank in the blue
+3/5 · The hidden boat
 
 ## port.coast10.3b.0
 
@@ -315,7 +315,7 @@ Follow the drawings in the old book
 
 The boy folds down each page as you pass the places on it. The wells and trees grow fewer.
 
-Next stop · Delli. Look for “The blank in the blue” in town.
+Next stop · Delli. Look for “The blank in the blue” in town.  →  4/5 · The people on the road
 
 ## port.coast10.3b.body
 
@@ -323,27 +323,27 @@ On the Lahore ferry the boy shows you a book of boats, wells and trees. His gran
 
 ## port.coast10.3b.title
 
-3/5 · The blank in the blue
+3/5 · A map without words
 
 ## port.coast10.4a.0
 
-Save the square for the Ganges ferry
+Save the stamp for the ferry
 
 ## port.coast10.4a.0.result
 
 The old man tries the round stamp for size and moves it half a square to one side.
 
-Next stop · Varanasi. Look for “The blank in the blue” in town.
+Next stop · Varanasi. Look for “The blank in the blue” in town.  →  5/5 · After the ferry
 
 ## port.coast10.4a.1
 
-Draw the dyer's hands in the square
+Draw the blue hands
 
 ## port.coast10.4a.1.result
 
 The old man asks which of Sami’s fingers took the deepest stain.
 
-Next stop · Varanasi. Look for “The blank in the blue” in town.
+Next stop · Varanasi. Look for “The blank in the blue” in town.  →  5/5 · Leave a space
 
 ## port.coast10.4a.body
 
@@ -351,27 +351,27 @@ In Delhi you learn the old man is making a map home for his grandson's first jou
 
 ## port.coast10.4a.title
 
-4/5 · The blank in the blue
+4/5 · One mark short
 
 ## port.coast10.4b.0
 
-Save the square for the Ganges ferry
+Let the boy draw the boat
 
 ## port.coast10.4b.0.result
 
 The boy loads his brush and waits for the first ferry to land.
 
-Next stop · Varanasi. Look for “The blank in the blue” in town.
+Next stop · Varanasi. Look for “The blank in the blue” in town.  →  5/5 · The short bow
 
 ## port.coast10.4b.1
 
-Draw the dyer's hands in the square
+Begin with Sami’s hands
 
 ## port.coast10.4b.1.result
 
 The boy leaves you the brush and goes to find a place to spread out the cloth.
 
-Next stop · Varanasi. Look for “The blank in the blue” in town.
+Next stop · Varanasi. Look for “The blank in the blue” in town.  →  5/5 · Turn it over
 
 ## port.coast10.4b.body
 
@@ -379,7 +379,7 @@ In a Delhi inn the boy points to the mark. “I'd like to keep the people we met
 
 ## port.coast10.4b.title
 
-4/5 · The blank in the blue
+4/5 · The people on the road
 
 ## port.coast10.5aa.body
 
@@ -395,7 +395,7 @@ The old man recognises the boat and stamps the circle alongside it. “Wheel. Ca
 
 ## port.coast10.5aa.title
 
-5/5 · The blank in the blue
+5/5 · After the ferry
 
 ## port.coast10.5ab.body
 
@@ -411,7 +411,7 @@ The old man presses an indigo thumb beside the drawing. “That man made room fo
 
 ## port.coast10.5ab.title
 
-5/5 · The blank in the blue
+5/5 · Leave a space
 
 ## port.coast10.5ba.body
 
@@ -427,7 +427,7 @@ A Varanasi ferryman finds the boy's bow too short and lengthens it himself. “T
 
 ## port.coast10.5ba.title
 
-5/5 · The blank in the blue
+5/5 · The short bow
 
 ## port.coast10.5bb.body
 
@@ -439,35 +439,35 @@ Draw the dyer’s ten fingers beside his mark
 
 ## port.coast10.5bb.close.result
 
-In Varanasi they turn the cloth over. Roads home on one face, the people who pointed the way on the other. The first ten fingers are blue.
+In Varanasi they turn the cloth over. Roads home on one face, the people who pointed the way on the other. The first ten fingers are blue. A white line crosses each wrist. That, the boy explains, is where the cuffs rolled up.
 
 ## port.coast10.5bb.title
 
-5/5 · The blank in the blue
+5/5 · Turn it over
 
 ## port.coast11.1.0
 
-Sew the seeds into a pouch in the strap
+Sew a pouch for the seeds
 
 ## port.coast11.1.0.result
 
 Maya tugs the strap. The pouch swings twice and holds.
 
-Next stop · Chittagong. Look for “Rain in the drum” in town.
+Next stop · Chittagong. Look for “Rain in the drum” in town.  →  2/5 · The empty bowl
 
 ## port.coast11.1.1
 
-Reseal the drum and try its sound
+Seal it and try the sound
 
 ## port.coast11.1.1.result
 
 As soon as the hide is taut Maya puts her ear to it.
 
-Next stop · Chittagong. Look for “Rain in the drum” in town.
+Next stop · Chittagong. Look for “Rain in the drum” in town.  →  2/5 · Rain below deck
 
 ## port.coast11.1.body
 
-At Satgaon Maya lifts a drumskin. Seeds pour out. “This drum goes overseas to my sister. Who used it for grain?”
+At Satgaon Maya lifts a drumskin. Seeds pour out. “This drum goes overseas to my sister. Who used it for grain?” She cups the seeds. Her other hand keeps tapping out the sound they made.
 
 ## port.coast11.1.title
 
@@ -481,7 +481,7 @@ Pack the figure’s bowl carefully
 
 You pad the rim with a corner of soft cloth and put the doll back in the pouch.
 
-Next stop · Galle. Look for “Rain in the drum” in town.
+Next stop · Galle. Look for “Rain in the drum” in town.  →  3/5 · A hole in the bowl
 
 ## port.coast11.2a.body
 
@@ -489,7 +489,7 @@ At Chittagong a loader feels a clay doll in the pouch. It holds an empty bowl. A
 
 ## port.coast11.2a.title
 
-2/5 · Rain in the drum
+2/5 · The empty bowl
 
 ## port.coast11.2b.0
 
@@ -499,7 +499,7 @@ Ask her to hum it again
 
 At the end she raises a hand and taps the planking once.
 
-Next stop · Galle. Look for “Rain in the drum” in town.
+Next stop · Galle. Look for “Rain in the drum” in town.  →  3/5 · After the rain
 
 ## port.coast11.2b.body
 
@@ -507,7 +507,7 @@ You tilt the drum at Chittagong. Seed against skin brings rain into the hold. An
 
 ## port.coast11.2b.title
 
-2/5 · Rain in the drum
+2/5 · Rain below deck
 
 ## port.coast11.3a.0
 
@@ -517,7 +517,7 @@ Fit the seed into the bowl
 
 The child pours in a little water. This time not a drop leaks out.
 
-Next stop · Colombo. Look for “Rain in the drum” in town.
+Next stop · Colombo. Look for “Rain in the drum” in town.  →  4/5 · Notches in clay
 
 ## port.coast11.3a.body
 
@@ -525,7 +525,7 @@ Wind tears the pouch at Galle. The doll falls on the sand. A child fits a seed i
 
 ## port.coast11.3a.title
 
-3/5 · Rain in the drum
+3/5 · A hole in the bowl
 
 ## port.coast11.3b.0
 
@@ -535,7 +535,7 @@ Listen for the sound after the tune
 
 You turn the drum over. The little knock changes sides too.
 
-Next stop · Colombo. Look for “Rain in the drum” in town.
+Next stop · Colombo. Look for “Rain in the drum” in town.  →  4/5 · The thinning skin
 
 ## port.coast11.3b.body
 
@@ -543,27 +543,27 @@ Sheltering at Galle, children pass the drum around. Each time the rain stops, so
 
 ## port.coast11.3b.title
 
-3/5 · Rain in the drum
+3/5 · After the rain
 
 ## port.coast11.4a.0
 
-Wrap the doll separately for her sister
+Wrap the marks in cloth
 
 ## port.coast11.4a.0.result
 
 The potter hands you thick paper. You can still feel the outline of the bowl through the wrapping.
 
-Next stop · Coilum. Look for “Rain in the drum” in town.
+Next stop · Coilum. Look for “Rain in the drum” in town.  →  5/5 · Play the notches
 
 ## port.coast11.4a.1
 
-Tie the doll outside so the bowl taps the rim
+Let the rim tap the frame
 
 ## port.coast11.4a.1.result
 
 You slide the knot up a little to keep the bowl from rattling all the way.
 
-Next stop · Coilum. Look for “Rain in the drum” in town.
+Next stop · Coilum. Look for “Rain in the drum” in town.  →  5/5 · The next verse
 
 ## port.coast11.4a.body
 
@@ -571,27 +571,27 @@ A Colombo potter turns the doll over. A dozen cuts of different lengths run alon
 
 ## port.coast11.4a.title
 
-4/5 · Rain in the drum
+4/5 · Notches in clay
 
 ## port.coast11.4b.0
 
-Wrap the doll separately for her sister
+Deliver the figure apart
 
 ## port.coast11.4b.0.result
 
 The drummer tightens the skin. The rain starts up again and this time ends in perfect silence.
 
-Next stop · Coilum. Look for “Rain in the drum” in town.
+Next stop · Coilum. Look for “Rain in the drum” in town.  →  5/5 · A bowl in the palm
 
 ## port.coast11.4b.1
 
-Tie the doll outside so the bowl taps the rim
+Tie the last sound outside
 
 ## port.coast11.4b.1.result
 
 The drummer ties the last knot and holds out a finger for you to test the rim against.
 
-Next stop · Coilum. Look for “Rain in the drum” in town.
+Next stop · Coilum. Look for “Rain in the drum” in town.  →  5/5 · The rain arrived
 
 ## port.coast11.4b.body
 
@@ -599,7 +599,7 @@ A Colombo drummer pulls a clay doll with a bowl from the drum. “That'll wear t
 
 ## port.coast11.4b.title
 
-4/5 · Rain in the drum
+4/5 · The thinning skin
 
 ## port.coast11.5aa.body
 
@@ -615,7 +615,7 @@ In Quilon the sister taps a welcome from the cuts. “Mother made these marks at
 
 ## port.coast11.5aa.title
 
-5/5 · Rain in the drum
+5/5 · Play the notches
 
 ## port.coast11.5ab.body
 
@@ -631,7 +631,7 @@ At Quilon's riverside she shakes the drum after each phrase. The bowl taps. She 
 
 ## port.coast11.5ab.title
 
-5/5 · Rain in the drum
+5/5 · The next verse
 
 ## port.coast11.5ba.body
 
@@ -643,11 +643,11 @@ Set the little parcel in her open palm
 
 ## port.coast11.5ba.close.result
 
-In Quilon she laughs, then weeps. “We used to tap our palms with this bowl so Mother could sleep.” She keeps time while you drum.
+In Quilon she laughs, then weeps. “We used to tap our palms with this bowl so Mother could sleep.” She keeps time while you drum. Her free hand keeps exactly the beat her sister tapped in Satgaon.
 
 ## port.coast11.5ba.title
 
-5/5 · Rain in the drum
+5/5 · A bowl in the palm
 
 ## port.coast11.5bb.body
 
@@ -663,31 +663,31 @@ Children crowd the doorway in Quilon to hear rain. The sister sends word to Satg
 
 ## port.coast11.5bb.title
 
-5/5 · Rain in the drum
+5/5 · The rain arrived
 
 ## port.coast12.1.0
 
-Take the old man's treasured copper dipper
+Carry the copper dipper
 
 ## port.coast12.1.0.result
 
 The old man turns the handle so you can grip the brightest patch of worn copper.
 
-Next stop · Aden. Look for “A dipper of water” in town.
+Next stop · Aden. Look for “A dipper of water” in town.  →  2/5 · Paid in fish
 
 ## port.coast12.1.1
 
-Ask him for every detail of that day
+Learn the whole story
 
 ## port.coast12.1.1.result
 
 Halfway through the story he slips off a shoe to show you how far up the water came.
 
-Next stop · Aden. Look for “A dipper of water” in town.
+Next stop · Aden. Look for “A dipper of water” in town.  →  2/5 · Thirsty soles
 
 ## port.coast12.1.body
 
-In Jeddah an old man asks you to repay a debt. “Thirty years ago Hasan the sailor shared a dipper of water. A notch in his ear. He used to sail for Aden.”
+In Jeddah an old man asks you to repay a debt. “Thirty years ago Hasan the sailor shared a dipper of water. A notch in his ear. He used to sail for Aden.” He smooths the cloth over his knees again and again. It is quite dry.
 
 ## port.coast12.1.title
 
@@ -701,7 +701,7 @@ Note the fish that paid the debt
 
 The smith thinks your fish too small and extends its tail onto the next page.
 
-Next stop · Socotra. Look for “A dipper of water” in town.
+Next stop · Socotra. Look for “A dipper of water” in town.  →  3/5 · A year of fish
 
 ## port.coast12.2a.body
 
@@ -709,7 +709,7 @@ Aden's coppersmith spots the patch. “Father set those three rivets. Hasan sett
 
 ## port.coast12.2a.title
 
-2/5 · A dipper of water
+2/5 · Paid in fish
 
 ## port.coast12.2b.0
 
@@ -719,7 +719,7 @@ Ask after Hasan and the shoes
 
 The sailor points to his soles. “Ask him how far those shoes took him.”
 
-Next stop · Socotra. Look for “A dipper of water” in town.
+Next stop · Socotra. Look for “A dipper of water” in town.  →  3/5 · The captain’s small shoes
 
 ## port.coast12.2b.body
 
@@ -727,7 +727,7 @@ Old sailors in Aden laugh at the part about soaking shoes. “Hasan all right. S
 
 ## port.coast12.2b.title
 
-2/5 · A dipper of water
+2/5 · Thirsty soles
 
 ## port.coast12.3a.0
 
@@ -737,7 +737,7 @@ Trace the dried fish delivery
 
 The fish seller finds the delivery and shows you a little ship drawn by the recipient.
 
-Next stop · Muscat. Look for “A dipper of water” in town.
+Next stop · Muscat. Look for “A dipper of water” in town.  →  4/5 · Three rivets
 
 ## port.coast12.3a.body
 
@@ -745,7 +745,7 @@ On Socotra a fish seller dips salt with the scoop and remembers the sailor. “H
 
 ## port.coast12.3a.title
 
-3/5 · A dipper of water
+3/5 · A year of fish
 
 ## port.coast12.3b.0
 
@@ -755,7 +755,7 @@ Seek the young captain at the port
 
 The woman dusts off the soles and tells you to look for two red stitches on the toes.
 
-Next stop · Muscat. Look for “A dipper of water” in town.
+Next stop · Muscat. Look for “A dipper of water” in town.  →  4/5 · Don’t tell Father
 
 ## port.coast12.3b.body
 
@@ -763,27 +763,27 @@ A woman on Socotra brings out a pair of tiny shoes. “Hasan's boy left these be
 
 ## port.coast12.3b.title
 
-3/5 · A dipper of water
+3/5 · The captain’s small shoes
 
 ## port.coast12.4a.0
 
-Find Hasan and hand him a dipper of water
+Offer him his old dipper
 
 ## port.coast12.4a.0.result
 
 The captain hands back the dipper. “You take the first scoop. If Father asks, I’m still at sea.”
 
-Next stop · Ormus. Look for “A dipper of water” in town.
+Next stop · Ormus. Look for “A dipper of water” in town.  →  5/5 · Wet knees
 
 ## port.coast12.4a.1
 
-Set out water on the quay and ask Hasan to serve it
+Set it by the public jar
 
 ## port.coast12.4a.1.result
 
 The captain measures out a cord just long enough to reach the bottom of the jar.
 
-Next stop · Ormus. Look for “A dipper of water” in town.
+Next stop · Ormus. Look for “A dipper of water” in town.  →  5/5 · Polished by hands
 
 ## port.coast12.4a.body
 
@@ -791,27 +791,27 @@ The captain in Muscat traces the rivets. “Father lives in Hormuz. This'll set 
 
 ## port.coast12.4a.title
 
-4/5 · A dipper of water
+4/5 · Three rivets
 
 ## port.coast12.4b.0
 
-Find Hasan and hand him a dipper of water
+Serve Hasan in person
 
 ## port.coast12.4b.0.result
 
 You give your word and leave the little shoes in the storehouse.
 
-Next stop · Ormus. Look for “A dipper of water” in town.
+Next stop · Ormus. Look for “A dipper of water” in town.  →  5/5 · Do they fit
 
 ## port.coast12.4b.1
 
-Set out water on the quay and ask Hasan to serve it
+Ask them to serve the quay
 
 ## port.coast12.4b.1.result
 
 The captain asks where the jar will stand and gets aboard before the tide turns.
 
-Next stop · Ormus. Look for “A dipper of water” in town.
+Next stop · Ormus. Look for “A dipper of water” in town.  →  5/5 · The second jar
 
 ## port.coast12.4b.body
 
@@ -819,7 +819,7 @@ The captain sets the shoes in his Muscat store. “Father retired to Hormuz. Don
 
 ## port.coast12.4b.title
 
-4/5 · A dipper of water
+4/5 · Don’t tell Father
 
 ## port.coast12.5aa.body
 
@@ -831,11 +831,11 @@ Fill the copper dipper to the brim and offer it
 
 ## port.coast12.5aa.close.result
 
-In Hormuz Hasan drains it and taps his knee. “Still leaks!” You laugh until your sides ache, knees dripping.
+In Hormuz Hasan drains it and taps his knee. “Still leaks!” You laugh until your sides ache, knees dripping. Now you know why the old man kept smoothing his robe.
 
 ## port.coast12.5aa.title
 
-5/5 · A dipper of water
+5/5 · Wet knees
 
 ## port.coast12.5ab.body
 
@@ -851,7 +851,7 @@ Hasan ties the old dipper to the jar. By dusk dozens of hands have polished the 
 
 ## port.coast12.5ab.title
 
-5/5 · A dipper of water
+5/5 · Polished by hands
 
 ## port.coast12.5ba.body
 
@@ -867,7 +867,7 @@ In Hormuz Hasan sips and asks how your shoes fit. As you leave he whispers, “I
 
 ## port.coast12.5ba.title
 
-5/5 · A dipper of water
+5/5 · Do they fit
 
 ## port.coast12.5bb.body
 
@@ -883,31 +883,31 @@ As the jar empties Hasan smiles at an incoming ship. His son jumps ashore carryi
 
 ## port.coast12.5bb.title
 
-5/5 · A dipper of water
+5/5 · The second jar
 
 ## port.coast2.1.0
 
-Seal the seventh share and seek the teacher
+Take the seventh share
 
 ## port.coast2.1.0.result
 
 Each singer ties a knot in the purse string. The youngest pulls his tight.
 
-Next stop · Bruges. Look for “The seventh singer” in town.
+Next stop · Bruges. Look for “The seventh singer” in town.  →  2/5 · The patterned purse
 
 ## port.coast2.1.1
 
-Take a verse from each singer as a gift instead
+Take a line from each singer
 
 ## port.coast2.1.1.result
 
 The fifth singer forgets his line. By the time it comes back to him the sixth has made one up.
 
-Next stop · Bruges. Look for “The seventh singer” in town.
+Next stop · Bruges. Look for “The seventh singer” in town.  →  2/5 · Tide or wine
 
 ## port.coast2.1.body
 
-In a London tavern six singers divide their takings. The keeper counts out a seventh share. “For the one who taught you.” Their teacher sailed to Bruges with the wool.
+In a London tavern six singers divide their takings. The keeper counts out a seventh share. “For the one who taught you.” Their teacher sailed to Bruges with the wool. Six mugs knock together. The seventh stands upside down.
 
 ## port.coast2.1.title
 
@@ -921,7 +921,7 @@ Set the tin coin apart
 
 The tin coin makes the faintest sound of all when it hits the table.
 
-Next stop · Paris. Look for “The seventh singer” in town.
+Next stop · Paris. Look for “The seventh singer” in town.  →  3/5 · A beat at the window
 
 ## port.coast2.2a.body
 
@@ -929,7 +929,7 @@ A dockhand in Bruges knows the purse. “Agnès made us kneepads from that print
 
 ## port.coast2.2a.title
 
-2/5 · The seventh singer
+2/5 · The patterned purse
 
 ## port.coast2.2b.0
 
@@ -939,7 +939,7 @@ Write down both versions
 
 You squeeze both words into the same spot and nearly put the pen through the page.
 
-Next stop · Paris. Look for “The seventh singer” in town.
+Next stop · Paris. Look for “The seventh singer” in town.  →  3/5 · A fourth version
 
 ## port.coast2.2b.body
 
@@ -947,7 +947,7 @@ At the third line a Bruges dockhand drops his wool pack. “That's wrong. Agnès
 
 ## port.coast2.2b.title
 
-2/5 · The seventh singer
+2/5 · Tide or wine
 
 ## port.coast2.3a.0
 
@@ -957,7 +957,7 @@ Beat time with the tin coin
 
 The singers stop. Your hand wants one more beat.
 
-Next stop · Milan. Look for “The seventh singer” in town.
+Next stop · Milan. Look for “The seventh singer” in town.  →  4/5 · Her first fee
 
 ## port.coast2.3a.body
 
@@ -965,7 +965,7 @@ A Paris student hangs the tin coin on a thread at the window. It ticks against t
 
 ## port.coast2.3a.title
 
-3/5 · The seventh singer
+3/5 · A beat at the window
 
 ## port.coast2.3b.0
 
@@ -975,7 +975,7 @@ Keep the sketch of the gate
 
 The boy runs a whole street after you to add a row of studs to the door.
 
-Next stop · Milan. Look for “The seventh singer” in town.
+Next stop · Milan. Look for “The seventh singer” in town.  →  4/5 · A debt in verse
 
 ## port.coast2.3b.body
 
@@ -983,27 +983,27 @@ Students sing four versions at once. A little fellow from Milan sings of tears t
 
 ## port.coast2.3b.title
 
-3/5 · The seventh singer
+3/5 · A fourth version
 
 ## port.coast2.4a.0
 
-Let the listeners supply the last line
+Beat time for the crowd
 
 ## port.coast2.4a.0.result
 
 Agnès asks you to save the front table at the tavern.
 
-Next stop · Venice. Look for “The seventh singer” in town.
+Next stop · Venice. Look for “The seventh singer” in town.  →  5/5 · One penny short
 
 ## port.coast2.4a.1
 
-Ask her to sing the earliest version alone
+Hear her alone with the coin
 
 ## port.coast2.4a.1.result
 
 Agnès borrows a fine thread and winds it round the tin coin.
 
-Next stop · Venice. Look for “The seventh singer” in town.
+Next stop · Venice. Look for “The seventh singer” in town.  →  5/5 · Seven beats of wind
 
 ## port.coast2.4a.body
 
@@ -1011,27 +1011,27 @@ Tin discs hang all over the Milan yard. Agnès picks the tin coin from the purse
 
 ## port.coast2.4a.title
 
-4/5 · The seventh singer
+4/5 · Her first fee
 
 ## port.coast2.4b.0
 
-Let the listeners supply the last line
+Let them sing line seven
 
 ## port.coast2.4b.0.result
 
 Agnès circles the third line. “Here’s where we let them in.”
 
-Next stop · Venice. Look for “The seventh singer” in town.
+Next stop · Venice. Look for “The seventh singer” in town.  →  5/5 · The next table sings
 
 ## port.coast2.4b.1
 
-Ask her to sing the earliest version alone
+Ask for her original words
 
 ## port.coast2.4b.1.result
 
 She gathers up the six slips. “Forgotten the words? I still remember the first rain.”
 
-Next stop · Venice. Look for “The seventh singer” in town.
+Next stop · Venice. Look for “The seventh singer” in town.  →  5/5 · A word of rain
 
 ## port.coast2.4b.body
 
@@ -1039,7 +1039,7 @@ In Milan Agnès doubles over laughing at the six new lines. “The rogues even s
 
 ## port.coast2.4b.title
 
-4/5 · The seventh singer
+4/5 · A debt in verse
 
 ## port.coast2.5aa.body
 
@@ -1051,11 +1051,11 @@ Tap a cup and let the sailors take the last line
 
 ## port.coast2.5aa.close.result
 
-Venetian sailors tap coins against cups and sing “One penny short.” Agnès holds up her tin piece. Silence falls, then everyone searches their pockets.
+Venetian sailors tap coins against cups and sing “One penny short.” Agnès holds up her tin piece. Silence falls, then everyone searches their pockets. Agnes turns her mug upright. In a moment it is full of coppers.
 
 ## port.coast2.5aa.title
 
-5/5 · The seventh singer
+5/5 · One penny short
 
 ## port.coast2.5ab.body
 
@@ -1071,7 +1071,7 @@ Agnès hangs the tin coin by the window. It taps seven times after she stops. Yo
 
 ## port.coast2.5ab.title
 
-5/5 · The seventh singer
+5/5 · Seven beats of wind
 
 ## port.coast2.5ba.body
 
@@ -1087,7 +1087,7 @@ One table sings of seawater. The next insists on bathwater. Agnès sends the lou
 
 ## port.coast2.5ba.title
 
-5/5 · The seventh singer
+5/5 · The next table sings
 
 ## port.coast2.5bb.body
 
@@ -1103,31 +1103,31 @@ Agnès sings to the end alone. The word is rain. Six listeners corner you afterw
 
 ## port.coast2.5bb.title
 
-5/5 · The seventh singer
+5/5 · A word of rain
 
 ## port.coast3.1.0
 
-Fill a small jar before the tide ebbs and seal it
+Seal a jar of sea water
 
 ## port.coast3.1.0.result
 
 While the wax is still warm Inês turns the jar upside down. Not a drop escapes.
 
-Next stop · Seville. Look for “How far can the sea travel?” in town.
+Next stop · Seville. Look for “How far can the sea travel?” in town.  →  2/5 · A damp corner
 
 ## port.coast3.1.1
 
-Ask the salter for the clearest crystal of sea salt
+Pick a clear salt crystal
 
 ## port.coast3.1.1.result
 
 Inês peers at you through the salt. “This is how he’ll have to look at the sea.”
 
-Next stop · Seville. Look for “How far can the sea travel?” in town.
+Next stop · Seville. Look for “How far can the sea travel?” in town.  →  2/5 · The cook’s apology
 
 ## port.coast3.1.body
 
-Inês, a Lisbon potter, is bound for her sister in Barcelona. Her nephew has never seen the Atlantic and asks for a jarful. She lifts a pot. “How do I carry it all that way?”
+Inês, a Lisbon potter, is bound for her sister in Barcelona. Her nephew has never seen the Atlantic and asks for a jarful. She lifts a pot. “How do I carry it all that way?” The rim brushes her ear. “He thinks whales live in jars.”
 
 ## port.coast3.1.title
 
@@ -1141,7 +1141,7 @@ Look for a tinker with her
 
 The tinker presses an ear to the jar and has you turn it an inch at a time.
 
-Next stop · Granada. Look for “How far can the sea travel?” in town.
+Next stop · Granada. Look for “How far can the sea travel?” in town.  →  3/5 · Above the fountain
 
 ## port.coast3.2a.body
 
@@ -1149,7 +1149,7 @@ In Seville the jar clicks at every step. Inês unwraps it and finds a damp strea
 
 ## port.coast3.2a.title
 
-2/5 · How far can the sea travel?
+2/5 · A damp corner
 
 ## port.coast3.2b.0
 
@@ -1159,7 +1159,7 @@ Close the lid with the fish on it
 
 The cook sweeps the crumbs into a twist of paper. “This counts as sea too.”
 
-Next stop · Granada. Look for “How far can the sea travel?” in town.
+Next stop · Granada. Look for “How far can the sea travel?” in town.  →  3/5 · Salt for flowers
 
 ## port.coast3.2b.body
 
@@ -1167,7 +1167,7 @@ A cook in Seville chips the crystal by mistake. To make amends he finds a lidded
 
 ## port.coast3.2b.title
 
-2/5 · How far can the sea travel?
+2/5 · The cook’s apology
 
 ## port.coast3.3a.0
 
@@ -1177,7 +1177,7 @@ Step away and listen again
 
 Two walls away from the fountain you finally hear a little slosh.
 
-Next stop · Valencia. Look for “How far can the sea travel?” in town.
+Next stop · Valencia. Look for “How far can the sea travel?” in town.  →  4/5 · Half a cup
 
 ## port.coast3.3a.body
 
@@ -1185,7 +1185,7 @@ Only in Granada does the mended jar stop leaking. Inês shakes it by her ear. Th
 
 ## port.coast3.3a.title
 
-3/5 · How far can the sea travel?
+3/5 · Above the fountain
 
 ## port.coast3.3b.0
 
@@ -1195,7 +1195,7 @@ Pack the petals apart from the salt
 
 Inês counts the packets. “He asked for one present and now he’s getting a whole collection.”
 
-Next stop · Valencia. Look for “How far can the sea travel?” in town.
+Next stop · Valencia. Look for “How far can the sea travel?” in town.  →  4/5 · The grower’s idea
 
 ## port.coast3.3b.body
 
@@ -1203,27 +1203,27 @@ Children in Granada recognise the fish and offer trades. Inês swaps the chipped
 
 ## port.coast3.3b.title
 
-3/5 · How far can the sea travel?
+3/5 · Salt for flowers
 
 ## port.coast3.4a.0
 
-Write the child a full account to go with his gift
+Tell him how we fixed the jar
 
 ## port.coast3.4a.0.result
 
 At Seville, Inês dots the letter with a wet fingertip.
 
-Next stop · Barcelona. Look for “How far can the sea travel?” in town.
+Next stop · Barcelona. Look for “How far can the sea travel?” in town.  →  5/5 · A landing on the seam
 
 ## port.coast3.4a.1
 
-Let the child guess what happened to the container
+Let him guess why it cracked
 
 ## port.coast3.4a.1.result
 
 Inês guards the half cup carefully but leaves the mouth of the jar open.
 
-Next stop · Barcelona. Look for “How far can the sea travel?” in town.
+Next stop · Barcelona. Look for “How far can the sea travel?” in town.  →  5/5 · The runaway whale
 
 ## port.coast3.4a.body
 
@@ -1231,27 +1231,27 @@ In a Valencia orchard Inês pours out the water. Half a cup. She presses the emp
 
 ## port.coast3.4a.title
 
-4/5 · How far can the sea travel?
+4/5 · Half a cup
 
 ## port.coast3.4b.0
 
-Write the child a full account to go with his gift
+Explain the fish and petals
 
 ## port.coast3.4b.0.result
 
 You draw a little fish in the letter to show the boy where to start.
 
-Next stop · Barcelona. Look for “How far can the sea travel?” in town.
+Next stop · Barcelona. Look for “How far can the sea travel?” in town.  →  5/5 · A road of petals
 
 ## port.coast3.4b.1
 
-Let the child guess what happened to the container
+Let him puzzle over the chip
 
 ## port.coast3.4b.1.result
 
 Inês tucks the petals underneath and leaves the chipped corner of the crystal in plain sight.
 
-Next stop · Barcelona. Look for “How far can the sea travel?” in town.
+Next stop · Barcelona. Look for “How far can the sea travel?” in town.  →  5/5 · Fish can cry
 
 ## port.coast3.4b.body
 
@@ -1259,7 +1259,7 @@ An orchard keeper in Valencia suggests burying the salt in petals. “He'll smel
 
 ## port.coast3.4b.title
 
-4/5 · How far can the sea travel?
+4/5 · The grower’s idea
 
 ## port.coast3.5aa.body
 
@@ -1275,7 +1275,7 @@ In Barcelona the boy pours the half cup back and follows the seam to Seville. �
 
 ## port.coast3.5aa.title
 
-5/5 · How far can the sea travel?
+5/5 · A landing on the seam
 
 ## port.coast3.5ab.body
 
@@ -1287,11 +1287,11 @@ Ask him to show how the crack got there
 
 ## port.coast3.5ab.close.result
 
-He guesses a whale cracked the jar to escape. Inês fires a tiny clay whale whose back just breaks the surface of the remaining sea.
+He guesses a whale cracked the jar to escape. Inês fires a tiny clay whale whose back just breaks the surface of the remaining sea. “A smaller one next time.” He shows her the width of the neck.
 
 ## port.coast3.5ab.title
 
-5/5 · How far can the sea travel?
+5/5 · The runaway whale
 
 ## port.coast3.5ba.body
 
@@ -1307,7 +1307,7 @@ Following the letter, the boy lays out a road of fish box, petals and salt. That
 
 ## port.coast3.5ba.title
 
-5/5 · How far can the sea travel?
+5/5 · A road of petals
 
 ## port.coast3.5bb.body
 
@@ -1323,31 +1323,31 @@ Ask what the fish on the lid might have seen
 
 ## port.coast3.5bb.title
 
-5/5 · How far can the sea travel?
+5/5 · Fish can cry
 
 ## port.coast4.1.0
 
-Borrow the neighbour's list of those who went ashore
+Borrow the landing list
 
 ## port.coast4.1.0.result
 
 The neighbour allows one fold. Mara makes it well clear of Niko’s name.
 
-Next stop · Messina. Look for “Counting them home” in town.
+Next stop · Messina. Look for “Counting them home” in town.  →  2/5 · The other bed
 
 ## port.coast4.1.1
 
-Ask Mara how to recognise young Niko's handiwork
+Learn to spot Niko’s work
 
 ## port.coast4.1.1.result
 
 With her eyes closed Mara ties a double knot in a length of hemp and lays it in your palm.
 
-Next stop · Messina. Look for “Counting them home” in town.
+Next stop · Messina. Look for “Counting them home” in town.  →  2/5 · The lowest rung
 
 ## port.coast4.1.body
 
-At the quay in Ragusa, Mara cuts a notch in a board for each son and speaks his name. A neighbour stops her at the third. “He left the ship in Messina.”
+At the quay in Ragusa, Mara cuts a notch in a board for each son and speaks his name. A neighbour stops her at the third. “He left the ship in Messina.” The third cut is shallow. “Niko hates pain.” Her neighbour smiles. “It’s wood, Mara.”
 
 ## port.coast4.1.title
 
@@ -1361,7 +1361,7 @@ Ask the flour crew about the lodging money
 
 A deckhand pats a flour sack. “We had a passenger who sat here all the way.”
 
-Next stop · Naples. Look for “Counting them home” in town.
+Next stop · Naples. Look for “Counting them home” in town.  →  3/5 · The flour boat
 
 ## port.coast4.2a.body
 
@@ -1369,7 +1369,7 @@ An innkeeper in Messina points to small writing beside Niko's name. “A bed he 
 
 ## port.coast4.2a.title
 
-2/5 · Counting them home
+2/5 · The other bed
 
 ## port.coast4.2b.0
 
@@ -1379,7 +1379,7 @@ Ask about the limping companion
 
 Someone hands you a walking stick. “He left in such a hurry he forgot this.”
 
-Next stop · Naples. Look for “Counting them home” in town.
+Next stop · Naples. Look for “Counting them home” in town.  →  3/5 · The double knot
 
 ## port.coast4.2b.body
 
@@ -1387,7 +1387,7 @@ On a rope ladder in Messina you find Mara's double knot on the lowest rung. “T
 
 ## port.coast4.2b.title
 
-2/5 · Counting them home
+2/5 · The lowest rung
 
 ## port.coast4.3a.0
 
@@ -1397,7 +1397,7 @@ Follow the trail of the starter to Nico
 
 The baker breaks open a loaf so you’ll remember the tang.
 
-Next stop · Rome. Look for “Counting them home” in town.
+Next stop · Rome. Look for “Counting them home” in town.  →  4/5 · Names by the oven
 
 ## port.coast4.3a.body
 
@@ -1405,7 +1405,7 @@ A Naples baker knows the hand on the list. He rolls up a trouser leg to show a c
 
 ## port.coast4.3a.title
 
-3/5 · Counting them home
+3/5 · The flour boat
 
 ## port.coast4.3b.0
 
@@ -1415,7 +1415,7 @@ Ask the bakers about Nico
 
 The baker points to a scrap of dough on the board. It still has two twists.
 
-Next stop · Rome. Look for “Counting them home” in town.
+Next stop · Rome. Look for “Counting them home” in town.  →  4/5 · Unravelling dough
 
 ## port.coast4.3b.body
 
@@ -1423,27 +1423,27 @@ The same knot hangs outside a Naples bakery. A limping baker pulls himself up by
 
 ## port.coast4.3b.title
 
-3/5 · Counting them home
+3/5 · The double knot
 
 ## port.coast4.4a.0
 
-Persuade Niko to write home in Marseille
+Send the list with a letter
 
 ## port.coast4.4a.0.result
 
 Niko borrows your pen and tries writing “Mother” several times.
 
-Next stop · Marseille. Look for “Counting them home” in town.
+Next stop · Marseille. Look for “Counting them home” in town.  →  5/5 · A notch for a letter
 
 ## port.coast4.4a.1
 
-Send home hard ship's bread with a returning crew
+Wrap a biscuit in the list
 
 ## port.coast4.4a.1.result
 
 Niko holds the list against a ship’s biscuit to see how much it will cover.
 
-Next stop · Marseille. Look for “Counting them home” in town.
+Next stop · Marseille. Look for “Counting them home” in town.  →  5/5 · Three dimples
 
 ## port.coast4.4a.body
 
@@ -1451,27 +1451,27 @@ Beside a Roman oven Niko recognises the list. “Mother fears I died at sea. I f
 
 ## port.coast4.4a.title
 
-4/5 · Counting them home
+4/5 · Names by the oven
 
 ## port.coast4.4b.0
 
-Persuade Niko to write home in Marseille
+Ask for a sketch of the oven
 
 ## port.coast4.4b.0.result
 
 Niko knots the loose strand of dough again. “I’ll put that on the envelope.”
 
-Next stop · Marseille. Look for “Counting them home” in town.
+Next stop · Marseille. Look for “Counting them home” in town.  →  5/5 · The empty chair
 
 ## port.coast4.4b.1
 
-Send home hard ship's bread with a returning crew
+Tie the biscuits his old way
 
 ## port.coast4.4b.1.result
 
 He picks out a clean length of hemp and loops it round his waist for the journey.
 
-Next stop · Marseille. Look for “Counting them home” in town.
+Next stop · Marseille. Look for “Counting them home” in town.  →  5/5 · A flick of the thumb
 
 ## port.coast4.4b.body
 
@@ -1479,7 +1479,7 @@ Outside a Roman shop Niko loops dough twice. At Mara's name his knot unravels. �
 
 ## port.coast4.4b.title
 
-4/5 · Counting them home
+4/5 · Unravelling dough
 
 ## port.coast4.5aa.body
 
@@ -1491,11 +1491,11 @@ Brush off the flour and fold the list into the letter
 
 ## port.coast4.5aa.close.result
 
-Mara receives her son's letter and the list. She widens the third notch in her board just enough to hold the folded letter.
+Mara receives her son's letter and the list. She widens the third notch in her board just enough to hold the folded letter. Even now she cannot bring herself to cut any deeper.
 
 ## port.coast4.5aa.title
 
-5/5 · Counting them home
+5/5 · A notch for a letter
 
 ## port.coast4.5ab.body
 
@@ -1511,7 +1511,7 @@ The bread arrives wrapped in the list. Mara finds her son's name, then three dim
 
 ## port.coast4.5ab.title
 
-5/5 · Counting them home
+5/5 · Three dimples
 
 ## port.coast4.5ba.body
 
@@ -1527,7 +1527,7 @@ Niko draws his new Marseille oven and a chair beside it. Mara sends word back. �
 
 ## port.coast4.5ba.title
 
-5/5 · Counting them home
+5/5 · The empty chair
 
 ## port.coast4.5bb.body
 
@@ -1543,31 +1543,31 @@ Mara receives ship's bread strung on a double knot. Both elder sons struggle to 
 
 ## port.coast4.5bb.title
 
-5/5 · Counting them home
+5/5 · A flick of the thumb
 
 ## port.coast5.1.0
 
-Take the coat and look for her
+Take the dress to Layla
 
 ## port.coast5.1.0.result
 
 Zohra folds the unfinished sleeve over the top of the bundle.
 
-Next stop · Fez. Look for “An unfinished wedding coat” in town.
+Next stop · Fez. Look for “An unfinished wedding coat” in town.  →  2/5 · The crooked stitch
 
 ## port.coast5.1.1
 
-Take a thread she might recognise
+Take a single old thread
 
 ## port.coast5.1.1.result
 
 Zohra snips off a thread. A tiny gap opens in the stitching.
 
-Next stop · Fez. Look for “An unfinished wedding coat” in town.
+Next stop · Fez. Look for “An unfinished wedding coat” in town.  →  2/5 · Blue on a finger
 
 ## port.coast5.1.body
 
-In Tangier, Zohra spreads a coat across her lap. Only half a sleeve is embroidered. “My daughter said she’d earn enough to buy it back. Seven years ago now. Are you going to Fez?”
+In Tangier, Zohra spreads a coat across her lap. Only half a sleeve is embroidered. “My daughter said she’d earn enough to buy it back. Seven years ago now. Are you going to Fez?” Zohra keeps the stool on her right free.
 
 ## port.coast5.1.title
 
@@ -1581,7 +1581,7 @@ Look for the garden gate in the sketch
 
 By the time you reach the gate, your palm is black from protecting the sketch.
 
-Next stop · Marrakesh. Look for “An unfinished wedding coat” in town.
+Next stop · Marrakesh. Look for “An unfinished wedding coat” in town.  →  3/5 · Sleeves on the wall
 
 ## port.coast5.2a.body
 
@@ -1589,7 +1589,7 @@ A dyer in Fez turns the sleeve inside out. “I know that crooked seam. Little L
 
 ## port.coast5.2a.title
 
-2/5 · An unfinished wedding coat
+2/5 · The crooked stitch
 
 ## port.coast5.2b.0
 
@@ -1599,7 +1599,7 @@ Seek her among the dye plants
 
 The dyer points south with his blue fingertip.
 
-Next stop · Marrakesh. Look for “An unfinished wedding coat” in town.
+Next stop · Marrakesh. Look for “An unfinished wedding coat” in town.  →  3/5 · Three washes
 
 ## port.coast5.2b.body
 
@@ -1607,7 +1607,7 @@ The dyer wets the thread. Blue stains his finger. “Comes out in the wash. Layl
 
 ## port.coast5.2b.title
 
-2/5 · An unfinished wedding coat
+2/5 · Blue on a finger
 
 ## port.coast5.3a.0
 
@@ -1617,7 +1617,7 @@ Note what she earns
 
 The gardener adds another line. “That’s what she earns for teaching.”
 
-Next stop · Sijilmasa. Look for “An unfinished wedding coat” in town.
+Next stop · Sijilmasa. Look for “An unfinished wedding coat” in town.  →  4/5 · Three fingers short
 
 ## port.coast5.3a.body
 
@@ -1625,7 +1625,7 @@ A gardener shows you drying sleeves, their stitches matching the coat. Layla has
 
 ## port.coast5.3a.title
 
-3/5 · An unfinished wedding coat
+3/5 · Sleeves on the wall
 
 ## port.coast5.3b.0
 
@@ -1635,7 +1635,7 @@ Carry the bundle to the master
 
 Three sun-bleached lengths of old thread lie inside the skein for comparison.
 
-Next stop · Sijilmasa. Look for “An unfinished wedding coat” in town.
+Next stop · Sijilmasa. Look for “An unfinished wedding coat” in town.  →  4/5 · A clear bowl
 
 ## port.coast5.3b.body
 
@@ -1643,27 +1643,27 @@ A girl at the vats lays out a new thread, darker even after three washes. She ha
 
 ## port.coast5.3b.title
 
-3/5 · An unfinished wedding coat
+3/5 · Three washes
 
 ## port.coast5.4a.0
 
-Take the purse and Layla’s terms
+Offer to buy half the shop
 
 ## port.coast5.4a.0.result
 
 Layla ties a slipknot in the purse string. “Undo it in front of Mother.”
 
-Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.
+Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.  →  5/5 · The price of a key
 
 ## port.coast5.4a.1
 
-Accompany her and let her bargain
+Take her in with the dress
 
 ## port.coast5.4a.1.result
 
 Layla takes the coat and drapes the tight side over her shoulder.
 
-Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.
+Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.  →  5/5 · Their first joint stitch
 
 ## port.coast5.4a.body
 
@@ -1671,27 +1671,27 @@ The coat is three fingers too narrow. Layla sets aside a purse for her mother’
 
 ## port.coast5.4a.title
 
-4/5 · An unfinished wedding coat
+4/5 · Three fingers short
 
 ## port.coast5.4b.0
 
-Take the purse and Layla’s terms
+Bring her thread and capital
 
 ## port.coast5.4b.0.result
 
 Layla packs the bowl as well. “Make sure Mother can see the bottom.”
 
-Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.
+Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.  →  5/5 · An order in the bowl
 
 ## port.coast5.4b.1
 
-Accompany her and let her bargain
+Go with her to price the yarn
 
 ## port.coast5.4b.1.result
 
 Layla twists old and new thread together and separates them only at the shop door.
 
-Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.
+Next stop · Tlemcen. Look for “An unfinished wedding coat” in town.  →  5/5 · The vats come in
 
 ## port.coast5.4b.body
 
@@ -1699,7 +1699,7 @@ The water stays clear when Layla dips the new thread. “Mother’s in Tlemcen n
 
 ## port.coast5.4b.title
 
-4/5 · An unfinished wedding coat
+4/5 · A clear bowl
 
 ## port.coast5.5aa.body
 
@@ -1715,7 +1715,7 @@ Zohra counts twice and drops a shop key into the empty purse. The coat stays unf
 
 ## port.coast5.5aa.title
 
-5/5 · An unfinished wedding coat
+5/5 · The price of a key
 
 ## port.coast5.5ab.body
 
@@ -1727,11 +1727,11 @@ Hold the half-embroidered sleeve open for Layla
 
 ## port.coast5.5ab.close.result
 
-Layla pushes into the tight sleeve. Cloth rips. Her mother laughs and makes room. “First job as partners. You widen the shoulders. I’ll finish the sleeve.”
+Layla pushes into the tight sleeve. Cloth rips. Her mother laughs and makes room. “First job as partners. You widen the shoulders. I’ll finish the sleeve.” Four pale spots show where the stool stood for seven years.
 
 ## port.coast5.5ab.title
 
-5/5 · An unfinished wedding coat
+5/5 · Their first joint stitch
 
 ## port.coast5.5ba.body
 
@@ -1747,7 +1747,7 @@ Zohra takes the thread and returns the money. “I’m buying her work. Why shou
 
 ## port.coast5.5ba.title
 
-5/5 · An unfinished wedding coat
+5/5 · An order in the bowl
 
 ## port.coast5.5bb.body
 
@@ -1763,31 +1763,31 @@ They argue over a length of thread until dark. You think the deal is off until y
 
 ## port.coast5.5bb.title
 
-5/5 · An unfinished wedding coat
+5/5 · The vats come in
 
 ## port.coast6.1.0
 
-Learn the part that goes flat
+Learn the wayward phrase
 
 ## port.coast6.1.0.result
 
 Yusuf hears you out three times. On the third try he lets you finish.
 
-Next stop · Béjaïa. Look for “A tune beneath the window” in town.
+Next stop · Béjaïa. Look for “A tune beneath the window” in town.  →  2/5 · Down with the load
 
 ## port.coast6.1.1
 
-Borrow the brother’s little drum
+Take his brother’s drum
 
 ## port.coast6.1.1.result
 
 Yusuf feels along the rim and lengthens the strap. “He’s shorter than you.”
 
-Next stop · Béjaïa. Look for “A tune beneath the window” in town.
+Next stop · Béjaïa. Look for “A tune beneath the window” in town.  →  2/5 · The cost of a repair
 
 ## port.coast6.1.body
 
-In Algiers, Yusuf stills the strings with his palm. “My brother always came in early here. They say he sailed east. Find him for me. He took the rest of the tune.”
+In Algiers, Yusuf stills the strings with his palm. “My brother always came in early here. They say he sailed east. Find him for me. He took the rest of the tune.” Half his mat is empty. The lute still faces that way.
 
 ## port.coast6.1.title
 
@@ -1801,7 +1801,7 @@ Learn the tune from the dockers
 
 By the time you’re hoarse, you can let go of the load when they do.
 
-Next stop · Tunis. Look for “A tune beneath the window” in town.
+Next stop · Tunis. Look for “A tune beneath the window” in town.  →  3/5 · One beat out
 
 ## port.coast6.2a.body
 
@@ -1809,7 +1809,7 @@ At Béjaïa the porters roar the next line as their bales hit the ground. “Try
 
 ## port.coast6.2a.title
 
-2/5 · A tune beneath the window
+2/5 · Down with the load
 
 ## port.coast6.2b.0
 
@@ -1819,7 +1819,7 @@ Find out who sailed aboard
 
 The boatman forgets the name but remembers someone drumming on the gunwale all the way.
 
-Next stop · Tunis. Look for “A tune beneath the window” in town.
+Next stop · Tunis. Look for “A tune beneath the window” in town.  →  3/5 · The guide’s fee
 
 ## port.coast6.2b.body
 
@@ -1827,7 +1827,7 @@ A drum maker recognises old rope inside the rim. “The younger one paid me in c
 
 ## port.coast6.2b.title
 
-2/5 · A tune beneath the window
+2/5 · The cost of a repair
 
 ## port.coast6.3a.0
 
@@ -1837,7 +1837,7 @@ Learn the song before seeking its teacher
 
 This time you fill your lungs before lifting the crate.
 
-Next stop · Kairouan. Look for “A tune beneath the window” in town.
+Next stop · Kairouan. Look for “A tune beneath the window” in town.  →  4/5 · A moment for breath
 
 ## port.coast6.3a.body
 
@@ -1845,7 +1845,7 @@ In Tunis a heavy chest rises with the chorus. You miss a beat. “Our teacher we
 
 ## port.coast6.3a.title
 
-3/5 · A tune beneath the window
+3/5 · One beat out
 
 ## port.coast6.3b.0
 
@@ -1855,7 +1855,7 @@ Ask about the old debt
 
 The hawker nudges the coins your way. “Ask him if he still needs a guide.”
 
-Next stop · Kairouan. Look for “A tune beneath the window” in town.
+Next stop · Kairouan. Look for “A tune beneath the window” in town.  →  4/5 · A short beat
 
 ## port.coast6.3b.body
 
@@ -1863,27 +1863,27 @@ A hawker taps the rim. “He left money for me to find a guide for his brother. 
 
 ## port.coast6.3b.title
 
-3/5 · A tune beneath the window
+3/5 · The guide’s fee
 
 ## port.coast6.4a.0
 
-Send a homebound ship to invite Yusuf
+Invite Yusuf to sing along
 
 ## port.coast6.4a.0.result
 
 Afraid he’ll forget the message, the courier learns the crooked line from you too.
 
-Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.
+Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.  →  5/5 · Too soon again
 
 ## port.coast6.4a.1
 
-Have the brother teach the local crews first
+Teach the quay to answer
 
 ## port.coast6.4a.1.result
 
 The younger brother picks two strong voices and asks them to bring an empty crate at dawn.
 
-Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.
+Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.  →  5/5 · Half a bay away
 
 ## port.coast6.4a.body
 
@@ -1891,27 +1891,27 @@ At the basins in Kairouan the brother teaches a chorus. “I came in early? He n
 
 ## port.coast6.4a.title
 
-4/5 · A tune beneath the window
+4/5 · A moment for breath
 
 ## port.coast6.4b.0
 
-Send a homebound ship to invite Yusuf
+Bring Yusuf to hear the beat
 
 ## port.coast6.4b.0.result
 
 His brother presses the tip of a drumstick into the end of the letter. “He’ll feel that.”
 
-Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.
+Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.  →  5/5 · The other end
 
 ## port.coast6.4b.1
 
-Have the brother teach the local crews first
+Teach the crew on barrels
 
 ## port.coast6.4b.1.result
 
 He hands the drum to a dockworker and walks to the far bollard to listen.
 
-Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.
+Next stop · Tripoli of the West. Look for “A tune beneath the window” in town.  →  5/5 · A rest on a barrel
 
 ## port.coast6.4b.body
 
@@ -1919,7 +1919,7 @@ His brother takes the drum and taps a short beat. “He knows to wait for me her
 
 ## port.coast6.4b.title
 
-4/5 · A tune beneath the window
+4/5 · A short beat
 
 ## port.coast6.5aa.body
 
@@ -1931,11 +1931,11 @@ Set two stools together by the window
 
 ## port.coast6.5aa.close.result
 
-With the next western arrivals the brothers finally play together. Yusuf waits a beat. His brother comes in early anyway. They laugh too hard to finish.
+With the next western arrivals the brothers finally play together. Yusuf waits a beat. His brother comes in early anyway. They laugh too hard to finish. Now the mat is too narrow. Their elbows keep knocking together.
 
 ## port.coast6.5aa.title
 
-5/5 · A tune beneath the window
+5/5 · Too soon again
 
 ## port.coast6.5ab.body
 
@@ -1951,7 +1951,7 @@ The whole quay learns the flat note. An old sailor says he could hear it across 
 
 ## port.coast6.5ab.title
 
-5/5 · A tune beneath the window
+5/5 · Half a bay away
 
 ## port.coast6.5ba.body
 
@@ -1967,7 +1967,7 @@ After the applause Yusuf finds the rope inside the drum and ties a knot. “Next
 
 ## port.coast6.5ba.title
 
-5/5 · A tune beneath the window
+5/5 · The other end
 
 ## port.coast6.5bb.body
 
@@ -1983,31 +1983,31 @@ The crews drum the pause on empty barrels and return the little drum. Its owner 
 
 ## port.coast6.5bb.title
 
-5/5 · A tune beneath the window
+5/5 · A rest on a barrel
 
 ## port.coast7.1.0
 
-Take the captain’s signed debt note
+Take the signed note
 
 ## port.coast7.1.0.result
 
 Salim runs a nail over the ink. “He had to dip his pen twice to finish that stroke.”
 
-Next stop · Zeila. Look for “The price of a drink” in town.
+Next stop · Zeila. Look for “The price of a drink” in town.  →  2/5 · The well account
 
 ## port.coast7.1.1
 
-Borrow a worn skin and ask for water
+Borrow a skin and ask for water
 
 ## port.coast7.1.1.result
 
 Salim tightens the stopper and tells you to carry the skin on your shaded side.
 
-Next stop · Zeila. Look for “The price of a drink” in town.
+Next stop · Zeila. Look for “The price of a drink” in town.  →  2/5 · A leaking seam
 
 ## port.coast7.1.body
 
-In Aden a water seller named Salim approaches with two skins. “A captain owes me money. Ten years ago he promised to leave water for poor sailors at every port. See if he remembers?”
+In Aden a water seller named Salim approaches with two skins. “A captain owes me money. Ten years ago he promised to leave water for poor sailors at every port. See if he remembers?” He rolls a coin between his fingers. “He used to make even the small change last.”
 
 ## port.coast7.1.title
 
@@ -2021,7 +2021,7 @@ Find the waterskin maker
 
 The old man tears off a strip of leather. “Look for this stitch and you’ll have found her.”
 
-Next stop · Berbera. Look for “The price of a drink” in town.
+Next stop · Berbera. Look for “The price of a drink” in town.  →  3/5 · Whose hand
 
 ## port.coast7.2a.body
 
@@ -2029,7 +2029,7 @@ At Zeila an elder sees the mark and offers shade. “He paid for two years. Ask 
 
 ## port.coast7.2a.title
 
-2/5 · The price of a drink
+2/5 · The well account
 
 ## port.coast7.2b.0
 
@@ -2039,7 +2039,7 @@ Take the leaking skin
 
 The trail of drops ends just outside the fish market.
 
-Next stop · Berbera. Look for “The price of a drink” in town.
+Next stop · Berbera. Look for “The price of a drink” in town.  →  3/5 · Three raised stitches
 
 ## port.coast7.2b.body
 
@@ -2047,7 +2047,7 @@ In Zeila a fish seller fills the skin halfway before the water escapes through s
 
 ## port.coast7.2b.title
 
-2/5 · The price of a drink
+2/5 · A leaking seam
 
 ## port.coast7.3a.0
 
@@ -2057,7 +2057,7 @@ Look for someone who knows the hand
 
 The mender picks out the oldest strip for you to keep with the note.
 
-Next stop · Mogadishu. Look for “The price of a drink” in town.
+Next stop · Mogadishu. Look for “The price of a drink” in town.  →  4/5 · A page of shares
 
 ## port.coast7.3a.body
 
@@ -2065,7 +2065,7 @@ In Berbera a craftswoman produces leather strips. “One for each skin mended. P
 
 ## port.coast7.3a.title
 
-3/5 · The price of a drink
+3/5 · Whose hand
 
 ## port.coast7.3b.0
 
@@ -2075,7 +2075,7 @@ Seek out the sailor
 
 The mender folds one finger out of sight. “You can’t miss him.”
 
-Next stop · Mogadishu. Look for “The price of a drink” in town.
+Next stop · Mogadishu. Look for “The price of a drink” in town.  →  4/5 · A sip in return
 
 ## port.coast7.3b.body
 
@@ -2083,27 +2083,27 @@ The stitcher feels three raised stitches at the neck. “I taught that seam to a
 
 ## port.coast7.3b.title
 
-3/5 · The price of a drink
+3/5 · Three raised stitches
 
 ## port.coast7.4a.0
 
-Ask the old captain to settle in person
+Collect against the note
 
 ## port.coast7.4a.0.result
 
 Your host lends you the ledger. There’s a blank space at the foot of every page.
 
-Next stop · Malindi. Look for “The price of a drink” in town.
+Next stop · Malindi. Look for “The price of a drink” in town.  →  5/5 · Worn change
 
 ## port.coast7.4a.1
 
-Keep the sailors paying in turns
+Let new donors sign the note
 
 ## port.coast7.4a.1.result
 
 Your host makes the first mark on the back of the note.
 
-Next stop · Malindi. Look for “The price of a drink” in town.
+Next stop · Malindi. Look for “The price of a drink” in town.  →  5/5 · The reverse side
 
 ## port.coast7.4a.body
 
@@ -2111,27 +2111,27 @@ In Mogadishu your host slides a ledger over with a finger missing. A different s
 
 ## port.coast7.4a.title
 
-4/5 · The price of a drink
+4/5 · A page of shares
 
 ## port.coast7.4b.0
 
-Ask the old captain to settle in person
+Ask him to pay for this skin
 
 ## port.coast7.4b.0.result
 
 Your host fills the skin he’s given you. Three familiar stitches stand out on its neck.
 
-Next stop · Malindi. Look for “The price of a drink” in town.
+Next stop · Malindi. Look for “The price of a drink” in town.  →  5/5 · The last of the sails
 
 ## port.coast7.4b.1
 
-Keep the sailors paying in turns
+Carry on stitch by stitch
 
 ## port.coast7.4b.1.result
 
 Your host presses a needle and thread into your palm. “You’ll need these at the well.”
 
-Next stop · Malindi. Look for “The price of a drink” in town.
+Next stop · Malindi. Look for “The price of a drink” in town.  →  5/5 · A ring of stitches
 
 ## port.coast7.4b.body
 
@@ -2139,7 +2139,7 @@ Your host takes the old skin and slings his own over your shoulder. “Ask the o
 
 ## port.coast7.4b.title
 
-4/5 · The price of a drink
+4/5 · A sip in return
 
 ## port.coast7.5aa.body
 
@@ -2151,11 +2151,11 @@ Show him his own mark on the note
 
 ## port.coast7.5aa.close.result
 
-The captain empties his savings. Among the coins Salim receives is one worn smooth, the very change he gave the captain years ago.
+The captain empties his savings. Among the coins Salim receives is one worn smooth, the very change he gave the captain years ago. Salim rolls it a while, then lays it beside his own.
 
 ## port.coast7.5aa.title
 
-5/5 · The price of a drink
+5/5 · Worn change
 
 ## port.coast7.5ab.body
 
@@ -2171,7 +2171,7 @@ Names for the next round cover the back of the note. Salim pins it up beside his
 
 ## port.coast7.5ab.title
 
-5/5 · The price of a drink
+5/5 · The reverse side
 
 ## port.coast7.5ba.body
 
@@ -2187,7 +2187,7 @@ The old captain sips. “His debt is paid. Mine’s a little short.” He sells 
 
 ## port.coast7.5ba.title
 
-5/5 · The price of a drink
+5/5 · The last of the sails
 
 ## port.coast7.5bb.body
 
@@ -2203,7 +2203,7 @@ The captain adds a stitch for every sailor who pays. When the seam comes full ci
 
 ## port.coast7.5bb.title
 
-5/5 · The price of a drink
+5/5 · A ring of stitches
 
 ## port.coast8.1.0
 
@@ -2427,27 +2427,27 @@ Smooth the chart between the prints and wait
 
 ## port.coast9.1.0
 
-Take a rubbing before the sea washes it off
+Make a paper rubbing
 
 ## port.coast9.1.0.result
 
 Anand holds the corner down until the fifth finger comes through.
 
-Next stop · Honnavar. Look for “The red palm on the hull” in town.
+Next stop · Honnavar. Look for “The red palm on the hull” in town.  →  2/5 · Three palms away
 
 ## port.coast9.1.1
 
-Borrow the captain's knife to score a line beside the print
+Cut a notch beside the print
 
 ## port.coast9.1.1.result
 
 Anand reaches out to stop you. The blade has already left the plank.
 
-Next stop · Honnavar. Look for “The red palm on the hull” in town.
+Next stop · Honnavar. Look for “The red palm on the hull” in town.  →  2/5 · A cut in sound wood
 
 ## port.coast9.1.body
 
-Anand the shipwright slaps a palmful of red clay on the hull. “My daughter wants work at the next port. Show her this boat. She'll know where to start.”
+Anand the shipwright slaps a palmful of red clay on the hull. “My daughter wants work at the next port. Show her this boat. She'll know where to start.” As Anand wipes his hands, five tiny old finger marks show on his cuff.
 
 ## port.coast9.1.title
 
@@ -2461,7 +2461,7 @@ Mark the three hand spans
 
 Lila has you add a note. “Use my hand.”
 
-Next stop · Mangalore. Look for “The red palm on the hull” in town.
+Next stop · Mangalore. Look for “The red palm on the hull” in town.  →  3/5 · Which finger leaks
 
 ## port.coast9.2a.body
 
@@ -2469,7 +2469,7 @@ At Honnavar Lila lays her hand on the rubbing. Half a finger short. “Three pal
 
 ## port.coast9.2a.title
 
-2/5 · The red palm on the hull
+2/5 · Three palms away
 
 ## port.coast9.2b.0
 
@@ -2479,7 +2479,7 @@ Wrap up the rusty nail
 
 A speck of rust seeps through the paper just where the cut was.
 
-Next stop · Mangalore. Look for “The red palm on the hull” in town.
+Next stop · Mangalore. Look for “The red palm on the hull” in town.  →  3/5 · Half a bowl of rust
 
 ## port.coast9.2b.body
 
@@ -2487,7 +2487,7 @@ Lila finds your cut at Honnavar. “Father worked on this boat? He hates a nick 
 
 ## port.coast9.2b.title
 
-2/5 · The red palm on the hull
+2/5 · A cut in sound wood
 
 ## port.coast9.3a.0
 
@@ -2497,7 +2497,7 @@ Check for leaks against the rubbing
 
 A drop beads on the little finger. Lila already has her lever between the planks.
 
-Next stop · Kannur. Look for “The red palm on the hull” in town.
+Next stop · Kannur. Look for “The red palm on the hull” in town.  →  4/5 · A name on the purse
 
 ## port.coast9.3a.body
 
@@ -2505,7 +2505,7 @@ Unloading ginger at Mangalore, Lila spots a trickle. She pastes your rubbing ins
 
 ## port.coast9.3a.title
 
-3/5 · The red palm on the hull
+3/5 · Which finger leaks
 
 ## port.coast9.3b.0
 
@@ -2515,7 +2515,7 @@ Negotiate a berth for her
 
 The captain points to an empty bunk. Lila puts the bowl of nails on it to stake her claim.
 
-Next stop · Kannur. Look for “The red palm on the hull” in town.
+Next stop · Kannur. Look for “The red palm on the hull” in town.  →  4/5 · A sign above the bunk
 
 ## port.coast9.3b.body
 
@@ -2523,27 +2523,27 @@ By Mangalore Lila has half a bowl of rusty nails. The captain can pay for iron o
 
 ## port.coast9.3b.title
 
-3/5 · The red palm on the hull
+3/5 · Half a bowl of rust
 
 ## port.coast9.4a.0
 
-Help her bargain for a contract in her own name
+Put Lila on the payroll
 
 ## port.coast9.4a.0.result
 
 Lila writes her name on the back of the impression for you to copy.
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.
+Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Wages sent home
 
 ## port.coast9.4a.1
 
-Leave space for two handprints
+Leave room for two prints
 
 ## port.coast9.4a.1.result
 
 Lila measures the two palms. “Father’s is bigger. Leave him an extra finger’s width.”
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.
+Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Two red hands
 
 ## port.coast9.4a.body
 
@@ -2551,27 +2551,27 @@ At Kannur the captain bags the fee under Anand's name. Lila seals the last seam.
 
 ## port.coast9.4a.title
 
-4/5 · The red palm on the hull
+4/5 · A name on the purse
 
 ## port.coast9.4b.0
 
-Help her bargain for a contract in her own name
+Claim a bunk in her own name
 
 ## port.coast9.4b.0.result
 
 The owner agrees to carve her a name board. Lila asks who will pay for the nails.
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.
+Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Four new nails
 
 ## port.coast9.4b.1
 
-Leave space for two handprints
+Ask for a bunk for each
 
 ## port.coast9.4b.1.result
 
 Lila draws a line between the spaces. “Let’s settle which side belongs to whom.”
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.
+Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · For the apprentice
 
 ## port.coast9.4b.body
 
@@ -2579,7 +2579,7 @@ A Kannur owner offers Lila a permanent berth under her father's sign. “Do I sl
 
 ## port.coast9.4b.title
 
-4/5 · The red palm on the hull
+4/5 · A sign above the bunk
 
 ## port.coast9.5aa.body
 
@@ -2591,11 +2591,11 @@ Lay the rubbing before Lila for the count
 
 ## port.coast9.5aa.close.result
 
-At Kodungallur Lila earns her first independent fee. She wraps a few coins for her father in the rubbing, adding her own red palm.
+At Kodungallur Lila earns her first independent fee. She wraps a few coins for her father in the rubbing, adding her own red palm. Anand holds up his cuff. Every finger has grown.
 
 ## port.coast9.5aa.title
 
-5/5 · The red palm on the hull
+5/5 · Wages sent home
 
 ## port.coast9.5ab.body
 
@@ -2611,7 +2611,7 @@ Two red palms hang at the river dock. Lila chalks a line under the smaller one f
 
 ## port.coast9.5ab.title
 
-5/5 · The red palm on the hull
+5/5 · Two red hands
 
 ## port.coast9.5ba.body
 
@@ -2627,7 +2627,7 @@ At Kodungallur Lila shows you her berth. Her own name hangs above it, held by fo
 
 ## port.coast9.5ba.title
 
-5/5 · The red palm on the hull
+5/5 · Four new nails
 
 ## port.coast9.5bb.body
 
@@ -2643,4 +2643,4 @@ One berth it is. Lila sails and her father keeps the yard. She sends the rusty n
 
 ## port.coast9.5bb.title
 
-5/5 · The red palm on the hull
+5/5 · For the apprentice

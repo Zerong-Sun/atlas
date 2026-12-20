@@ -48,7 +48,7 @@ func _init() -> void:
 	print("按 Godot 运行时查询。入城列表示可取到入城图，实际播放还取决于入城流程。曲组按地点默认文化统计，特殊混音与现场曲另计。远行场数含互斥分支。\n")
 	print("共 %d 处，%d 张不同城景，%d 处没有城景，%d 处有入城图。%d 场远行中，%d 场另配场景，%d 场配有人物或线索插图。\n" % [
 		rows.size(), shots.size() - int(shots.has("缺图")), missing, entries, scenes, overrides, portraits])
-	for group in ["shared","latin","indian_ocean"]:
+	for group in Music.MUSIC_CULTURES:
 		print("- %s 覆盖 %d 处" % [group,groups.get(group,0)])
 	print("\n|地点|编号|城景|入城|文化|曲组|远行场数|首幕|\n|---|---|---|---|---|---|---:|---|")
 	print("\n".join(rows))

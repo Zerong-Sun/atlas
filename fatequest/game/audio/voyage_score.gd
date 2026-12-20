@@ -37,20 +37,23 @@ func show_page(id: String, result_index: int, muted: bool) -> void:
 		return
 	if key != _arc or not playing:
 		close()
-		var path := ROOT + key + ".wav"
+		var path := ROOT + key + Media.extension(key)
 		if not ResourceLoader.exists(path):
 			return
-		var theme := load(path) as AudioStreamWAV
+		var theme := load(path) as AudioStream
 		if theme == null:
 			return
-		theme.loop_mode = AudioStreamWAV.LOOP_FORWARD
-		theme.loop_end = roundi(theme.get_length() * theme.mix_rate)
+		if theme is AudioStreamOggVorbis:
+			theme.loop = true
+		elif theme is AudioStreamWAV:
+			theme.loop_mode = AudioStreamWAV.LOOP_FORWARD
+			theme.loop_end = roundi(theme.get_length() * theme.mix_rate)
 		stream = theme
 		_arc = key
 		play()
 	if muted or result_index != 0 or Media.ending_index(id) < 0:
 		return
-	var coda := ROOT + id.trim_prefix("ev-voyage-") + ".wav"
+	var coda := ROOT + id.trim_prefix("ev-voyage-") + Media.extension(key)
 	if ResourceLoader.exists(coda):
 		_cadence.stream = load(coda)
 		if _cadence.stream:

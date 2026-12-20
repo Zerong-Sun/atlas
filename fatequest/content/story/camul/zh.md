@@ -138,7 +138,7 @@ stamps:
 
 ## ev.ev_camul_a.choice_3_result
 
-商人用瓜籽排出驼站。
+商人用瓜籽摆出驼队的歇脚处。
 
 ## ev.ev_camul_b.choice_1_result
 

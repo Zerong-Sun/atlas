@@ -23,21 +23,22 @@ func run() -> void:
 	audio.set_place({"id": "latin-test", "culture": "latin"}, {"scene": {"bg": "monsoon-port"}})
 	check(audio._culture_mix == {"latin": 1.0}, "explicit latin remains selectable")
 	check(audio.folk_layer(SceneDensity.TOWN) == "melody" and audio.folk_layer(SceneDensity.PORT) == "melody_road" and audio.folk_layer(SceneDensity.SHRINE) == "melody_quiet", "scene chooses its independently scored folk loop")
-	check(audio.LAYERS == audio.FOLK_LAYERS and audio._stem_players.size() == 18, "one shared cue and two regional songbooks have allocated players")
+	check(audio.LAYERS == audio.FOLK_LAYERS and audio._stem_players.size() == 18, "one player per distinct regional track")
 	for culture in audio.CULTURES:
 		for layer in audio.FOLK_LAYERS:
 			for variant in 2:
 				var path: String = audio._stem_path(culture, layer, variant)
 				var theme: AudioStream = audio._load_loop(path)
-				if culture in audio.SHARED_CULTURES:
-					check(path == audio.INTRO_PATH and theme is AudioStreamWAV and theme.get_length() >= 38.0 and theme.get_length() <= 42.0, "shared loop %s/%s/%d" % [culture, layer, variant])
-					check((theme as AudioStreamWAV).loop_mode == AudioStreamWAV.LOOP_FORWARD, "shared WAV loops in gameplay")
+				if culture in audio.REGIONAL_PAIRS:
+					var part := "road" if layer == "melody_road" else "town"
+					check(path.ends_with(culture + "-" + part + ".ogg"), "regional path " + path)
+					check(theme is AudioStreamOggVorbis and theme.loop and theme.get_length() > 40, "regional loop " + path)
 				else:
 					check(theme is AudioStreamOggVorbis and theme.get_length() >= 14.0 and theme.get_length() <= 28.0, "folk loop %s/%s/%d" % [culture, layer, variant])
 	check("seabirds" in audio.ambient_plan() and not "rain" in audio.ambient_plan(), "dry sea port has birds, no invented rain")
 	audio.set_place({"id": "caffa", "culture": "islamic"})
 	check(audio._culture_mix == {"latin": 0.7, "steppe": 0.3}, "Caffa can reach western and steppe melodies")
-	check(audio._music_mix() == {"latin": 0.7, "shared": 0.3}, "Caffa uses the shared cue once beside Latin")
+	check(audio._music_mix() == {"latin": 0.7, "steppe": 0.3}, "Caffa blends steppe and Latin music")
 	audio.set_travel({"kind": "sea", "hazards": ["storm"]})
 	check("waves" in audio.ambient_plan() and not "horse_hooves" in audio.ambient_plan(), "sea journey excludes hoofs")
 	check(not "rain" in audio.ambient_plan(), "risk is not observed weather")
@@ -47,7 +48,7 @@ func run() -> void:
 	check("horse_hooves" in audio.ambient_plan() and not "waves" in audio.ambient_plan(), "land journey")
 	audio.set_place({"id": "port", "culture": "east_asia", "weather": "rain"}, {"id": "ev-zayton-fanfang", "scene": {"bg": "monsoon-port"}})
 	check(audio._culture_mix == {"east_asia": 0.5, "islamic": 0.5}, "site culture blend")
-	check(audio._music_mix() == {"shared": 1.0}, "two shared cultures use one music voice")
+	check(audio._music_mix() == {"east_asia": 0.5, "islamic": 0.5}, "Fanfang keeps both arrangements")
 	audio._mood = AudioMood.REVERENCE
 	check(audio.ambient_plan().size() == 4 and audio.ambient_plan()[3].begins_with("sacred_blur_"), "sacred displaces last of four slots")
 	var offset: float = audio._start_offset
@@ -55,7 +56,7 @@ func run() -> void:
 	audio.set_place({"id": "port", "culture": "east_asia"}, {"scene": {"bg": "temple-interior"}})
 	check(audio._start_offset == offset and audio._music_variant == variant and audio.ambient_plan().size() == 1, "same city site preserves music choice, shrine resets bed")
 	audio._on_song_turn()
-	check(audio._music_variant == variant, "shared theme does not rotate to a removed regional cue")
+	check(audio._music_variant == variant, "single regional arrangement does not rotate")
 	audio.set_place({"id": "latin-test-2", "culture": "latin"})
 	var latin_variant: int = audio._music_variant
 	audio._on_song_turn()

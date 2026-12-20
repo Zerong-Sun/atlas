@@ -43,6 +43,14 @@ func _init() -> void:
 			check(machine.choose(db.get_record(first), option, s, rng).resolved, first)
 			s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
 			check(cond.evaluate(end.when, s, {}), last)
+			check(machine.prior_response(end, s) == db.get_record(first).choices[option].resultText, last)
+			var legacy := s.duplicate_state()
+			var prefix := "thread.choice.%s." % city.id
+			legacy.flags.erase(prefix + str(option))
+			check(machine.prior_response(end, legacy).is_empty(), last + " old save")
+			legacy.flags[prefix + "0"] = true
+			legacy.flags[prefix + "1"] = true
+			check(machine.prior_response(end, legacy).is_empty(), last + " ambiguous")
 			check(machine.choose(end, 0, s, rng).resolved, last)
 			check(s.once_fired.get(last, false), last)
 	var count := pending.size()

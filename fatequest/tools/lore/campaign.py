@@ -53,7 +53,12 @@ def compile_arc(stem,path,lines):
             nodes[str(stage)+branch] = rows[2*stage-3+i]
         end = rows[7+i]
         for j,side in enumerate('cd'):
-            nodes['5'+branch+side]=[end[0],end[1+j],end[3+j],end[5+j]]
+            # A legacy shared title remains valid. A slash between two titles
+            # names the two distinct final actions without changing save IDs.
+            titles = [item.split(' / ') for item in end[0]]
+            assert len(titles[0]) == len(titles[1]) in (1, 2), (stem, end[0])
+            heading = tuple(parts[j % len(parts)] for parts in titles)
+            nodes['5'+branch+side]=[heading,end[1+j],end[3+j],end[5+j]]
     for step,row in nodes.items():
         stage = int(step[0])
         city = path[stage-1]
@@ -109,7 +114,7 @@ save(tables/'events/voyages.json',dict(contentVersion=1,table='events',records=e
 unit.mkdir(exist_ok=True)
 for n,lang in enumerate(languages):
     meta = 'role: source' if lang=='en' else 'source: en\nsource_rev: pending'
-    header = f'---\nunit: voyages\nlang: {lang}\n{meta}\nstatus: draft\n---\n\n'
+    header = f'---\nunit: voyages\nlang: {lang}\n{meta}\nstatus: {"translated" if lang == "zh" else "draft"}\n---\n\n'
     (unit/(lang+'.md')).write_text(header+'\n\n'.join('## '+k+'\n\n'+pair[n] for k,pair in text.items())+'\n')
 (source/'index.md').write_text('\n'.join(toc)+'\n')
 print(len(events),'scenes in',len(events)//11,'voyages')

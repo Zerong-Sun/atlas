@@ -1420,7 +1420,7 @@ stamps:
 
 ## ev.leaf.01_23935.title
 
-火里养的虫
+火虫吐的丝
 
 ## ev.leaf.01_23935.body
 

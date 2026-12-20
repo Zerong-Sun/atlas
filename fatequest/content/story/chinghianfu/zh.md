@@ -54,7 +54,7 @@ stamps:
 
 ## ev.ev_chinghianfu_entry.choice_1_result
 
-你刚伸出手，臂上便搭满了五家的货。
+你刚伸出手，臂上便搭满了五家的绸子。
 
 ## ev.ev_chinghianfu_entry.choice_2_result
 

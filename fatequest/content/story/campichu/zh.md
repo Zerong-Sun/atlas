@@ -90,7 +90,7 @@ stamps:
 
 ## ev.campichu.a.choice.caravan
 
-买驼背上的茶
+买驼队带来的茶
 
 ## ev.campichu.a.choice.pass
 

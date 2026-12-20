@@ -48,7 +48,7 @@
     { "id": "bezant", "kind": "currency", "en": "bezant", "zh": "拜占庭金币" },
     { "id": "sommo", "kind": "currency", "en": "sommo of silver", "zh": "银锭（索莫）" },
     { "id": "paper-money", "kind": "currency", "en": "paper money of the Khan", "zh": "大汗钞币" },
-    { "id": "caravan", "kind": "good", "en": "caravan", "zh": "商队／车队／驮队／骑队／骡队", "note": "按运载方式选词：车队、驮队、骑队、骡队均可指结伴行商的队伍" },
+    { "id": "caravan", "kind": "good", "en": "caravan", "zh": "商队／车队／驮队／骑队／骡队／驼队", "note": "按运载方式选词：车队、驮队、骑队、骡队、驼队均可指结伴行商的队伍" },
     { "id": "yam", "kind": "title", "en": "yam / post-station", "zh": "站赤（驿站）" },
     { "id": "cathedral", "kind": "place", "en": "church / cathedral", "zh": "教堂" },
     { "id": "mosque", "kind": "place", "en": "mosque", "zh": "清真寺" },

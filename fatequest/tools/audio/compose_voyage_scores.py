@@ -82,7 +82,7 @@ class Mix:
         pos = np.arange(i, i+len(y)) % len(self.samples)
         self.samples[pos] += gain * y[:, None] * np.sqrt([1-pan, 1+pan])
 
-    def save(self, stem, loop):
+    def master(self, loop):
         y = self.samples
         for delay, gain in [(.041, .16), (.089, .11), (.232, .08), (.367, .06), (.51, .04)]:
             y += gain * np.roll(y[:, ::-1], round(delay * SR), axis=0)
@@ -90,6 +90,10 @@ class Mix:
             y[:480] *= np.linspace(0, 1, 480)[:, None]
             y[-7200:] *= np.linspace(1, 0, 7200)[:, None]
         y *= min(.74 / np.max(abs(y)), .102 / np.sqrt(np.mean(y**2)))
+        return y
+
+    def save(self, stem, loop):
+        y = self.master(loop)
         with wave.open(str(OUT / (stem + ".wav")), "wb") as out:
             out.setparams((2, 2, SR, 0, "NONE", ""))
             out.writeframes(np.rint(y * 32767).astype("<i2").tobytes())

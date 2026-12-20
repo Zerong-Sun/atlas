@@ -32,6 +32,7 @@ var _states: Array = []
 var _result_key := ""
 var location_key := ""
 var _chosen := -1
+var _previous_response := ""
 var _chain_context := ""
 
 
@@ -147,7 +148,8 @@ func _clear_choices() -> void:
 
 
 func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null,
-		chain_context: String = "") -> void:
+		chain_context: String = "", previous_response: String = "") -> void:
+	_previous_response = previous_response
 	_submitted = false
 	_event = ev
 	_chosen = -1
@@ -165,6 +167,7 @@ func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null
 
 func show_result(result_key: String, ev: Dictionary = {}, index: int = -1, portrait: Texture2D = null) -> void:
 	_chosen = index
+	_previous_response = ""
 	_submitted = false
 	_result_key = result_key
 	_event = ev
@@ -203,6 +206,10 @@ func _render_page() -> void:
 			text += "\n\n" + I18n.t(next_key)
 	elif not is_result and _event.has("trade_role") and body_key.ends_with(".work.body"):
 		text += "\n\n" + I18n.t("trade." + String(_event.trade_role) + ".preview")
+	if not is_result and not _previous_response.is_empty():
+		var previous := I18n.t(_previous_response).get_slice("\n\n", 0)
+		if not previous.is_empty() and previous != _previous_response:
+			text = "‹  " + previous + "\n\n" + text
 	_body.text = _auto_paragraphs(text if text != body_key else "")
 	_footer.visible = not is_result
 	if is_result:

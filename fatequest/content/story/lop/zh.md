@@ -153,7 +153,7 @@ stamps:
 
 向导伸手捏住湿透的吊带，挤出一股水。“要雇我去沙州，先把这批全换了。”
 
-门外，下一队的领头人竖起八根手指。他愿意等。
+门外，下一支商队的领头人竖起八根手指。他愿意等。
 
 ## ev.lop.caravanserai.choice.hire_guide
 
@@ -165,7 +165,7 @@ stamps:
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-付 1.2 银跟下一队，等八天
+付 1.2 银跟下一支商队，等八天
 
 ## ev.lop.caravanserai.title
 
@@ -217,7 +217,7 @@ stamps:
 
 ## ev.ev_lop_bazaar.choice_2_result
 
-“从于阗收的货，绕去过沙州。”她指给你看驼队的来路，拔腿就往下一队人跑。
+“从于阗收的玉，绕去过沙州。”她指给你看驼队的来路，拔腿就往下一队人跑。
 
 ## ev.ev_lop_caravanserai.choice_1_result
 
@@ -333,7 +333,7 @@ stamps:
 
 ## ev.ev_lop_consequence_b_resolution.choice_1
 
-把两种说法都带给下一队
+把两种说法都带给下一支商队
 
 ## ev.ev_lop_consequence_b_resolution.choice_1_result
 
@@ -525,7 +525,7 @@ stamps:
 
 ## codex.cx-desert-of-lop.body
 
-马可·波罗说，过罗布沙漠的人常在罗卜歇上七天，备一个月的人粮和草料。一路有甜水，也有咸水。最怕一大队人马挤到一眼小泉边。
+马可·波罗说，过罗布沙漠的人常在罗卜歇上七天，备一个月的人粮和草料。一路有甜水，也有咸水。最怕整支商队挤到一眼小泉边。
 
 ## codex.cx-jade-rivers.body
 

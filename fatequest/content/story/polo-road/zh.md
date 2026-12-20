@@ -1229,7 +1229,7 @@ stamps:
 
 ## ev.road.desert_voices.choice.divine
 
-起一卦再决定走不走（不顺时可能多等两天）
+用《易》起卦再决定走不走（不顺时可能多等两天）
 
 ## ev.ev_road_desert_voices.choice_1_result
 

@@ -2,15 +2,15 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: cd4d5cde4653
-status: draft
+source_rev: 83480b31cc32
+status: translated
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
   ev.voyage.east1_1.after0: 38656c908430
   ev.voyage.east1_1.act1: 05113aa075cd
   ev.voyage.east1_1.after1: ad1e66c1da13
   ev.voyage.east1_1.title: 572817e7c24b
-  ev.voyage.east1_1.body: 97e0c33592ee
+  ev.voyage.east1_1.body: ea1515db0006
   ev.voyage.east1_2a.act0: 13bbb6accf73
   ev.voyage.east1_2a.after0: 2998ecd2363e
   ev.voyage.east1_2a.title: f6ddce0dfe15
@@ -20,18 +20,18 @@ stamps:
   ev.voyage.east1_3a.title: dc263a4589b6
   ev.voyage.east1_3a.body: bcff11acfb39
   ev.voyage.east1_4a.act0: 818ce4827bef
-  ev.voyage.east1_4a.after0: 52cf51fc4a44
-  ev.voyage.east1_4a.act1: 70bfe60d0878
-  ev.voyage.east1_4a.after1: f20a57f44227
+  ev.voyage.east1_4a.after0: 764ce74bc566
+  ev.voyage.east1_4a.act1: 24bc7da05875
+  ev.voyage.east1_4a.after1: ded03876c4af
   ev.voyage.east1_4a.title: 8c33f30b4b1a
   ev.voyage.east1_4a.body: a3f5376f7581
   ev.voyage.east1_5ac.act0: 935a2562ac0f
   ev.voyage.east1_5ac.after0: 01a3201b0795
-  ev.voyage.east1_5ac.title: 1f304db743f1
+  ev.voyage.east1_5ac.title: 4a8eb7d39f37
   ev.voyage.east1_5ac.body: 994f7a82e54f
   ev.voyage.east1_5ad.act0: 843b661aae22
   ev.voyage.east1_5ad.after0: 8f34b154a4d0
-  ev.voyage.east1_5ad.title: 1f304db743f1
+  ev.voyage.east1_5ad.title: f211b9f79822
   ev.voyage.east1_5ad.body: 52c4dea37fa3
   ev.voyage.east1_2b.act0: e84eb15a42d5
   ev.voyage.east1_2b.after0: 971e51c06a45
@@ -42,25 +42,25 @@ stamps:
   ev.voyage.east1_3b.title: 7f5101e5f47f
   ev.voyage.east1_3b.body: e91bc5616a03
   ev.voyage.east1_4b.act0: 5045343339dd
-  ev.voyage.east1_4b.after0: e32a20347844
+  ev.voyage.east1_4b.after0: bbf310a1900f
   ev.voyage.east1_4b.act1: 273604f9eef2
-  ev.voyage.east1_4b.after1: 821dce18a692
+  ev.voyage.east1_4b.after1: 5a6283f0cb90
   ev.voyage.east1_4b.title: 96a191a46d54
   ev.voyage.east1_4b.body: 97d5962abcc4
   ev.voyage.east1_5bc.act0: 292d110b9d48
   ev.voyage.east1_5bc.after0: 3de1571ad89b
-  ev.voyage.east1_5bc.title: b2043eb1b9a3
+  ev.voyage.east1_5bc.title: 9f6e43d13ba3
   ev.voyage.east1_5bc.body: 7911b36aea18
   ev.voyage.east1_5bd.act0: c98e7a302905
-  ev.voyage.east1_5bd.after0: 92efae786817
-  ev.voyage.east1_5bd.title: b2043eb1b9a3
+  ev.voyage.east1_5bd.after0: 87421ea4aaea
+  ev.voyage.east1_5bd.title: 135c9502b7d7
   ev.voyage.east1_5bd.body: 6685e093a0d9
   ev.voyage.east2_1.act0: 54532da7322e
   ev.voyage.east2_1.after0: 113499dccec0
   ev.voyage.east2_1.act1: bc869f5de706
   ev.voyage.east2_1.after1: 27bd83847606
   ev.voyage.east2_1.title: 15b6802b675b
-  ev.voyage.east2_1.body: da11732a3530
+  ev.voyage.east2_1.body: 21a972a49d48
   ev.voyage.east2_2a.act0: d1c691933e39
   ev.voyage.east2_2a.after0: 0635f5dacd0a
   ev.voyage.east2_2a.title: c676183209a9
@@ -70,18 +70,18 @@ stamps:
   ev.voyage.east2_3a.title: 5ad677f07d5e
   ev.voyage.east2_3a.body: 56b9596cc6df
   ev.voyage.east2_4a.act0: dcbaf6b73248
-  ev.voyage.east2_4a.after0: f4c9e01b1abc
+  ev.voyage.east2_4a.after0: 846d6b2983cf
   ev.voyage.east2_4a.act1: c1eac8b5857d
-  ev.voyage.east2_4a.after1: 047626ad9647
+  ev.voyage.east2_4a.after1: b4872f6eddba
   ev.voyage.east2_4a.title: 966a3254b3aa
   ev.voyage.east2_4a.body: 661b7a85b25f
   ev.voyage.east2_5ac.act0: 8f6b0a142e71
-  ev.voyage.east2_5ac.after0: 330578a8f256
-  ev.voyage.east2_5ac.title: c91159c37142
+  ev.voyage.east2_5ac.after0: f2b9920b59de
+  ev.voyage.east2_5ac.title: c22de649513e
   ev.voyage.east2_5ac.body: f8a5f0580f49
   ev.voyage.east2_5ad.act0: e0d290964070
   ev.voyage.east2_5ad.after0: 7d44a40bc3a7
-  ev.voyage.east2_5ad.title: c91159c37142
+  ev.voyage.east2_5ad.title: 9517fdba9a38
   ev.voyage.east2_5ad.body: ba77c4d0d915
   ev.voyage.east2_2b.act0: 4f2610295a73
   ev.voyage.east2_2b.after0: 175aa0624d94
@@ -92,25 +92,25 @@ stamps:
   ev.voyage.east2_3b.title: 73a6d02fc340
   ev.voyage.east2_3b.body: 299ea4c86d0b
   ev.voyage.east2_4b.act0: 53a7f687e7f8
-  ev.voyage.east2_4b.after0: 13178c87fc43
+  ev.voyage.east2_4b.after0: 7e6a57280135
   ev.voyage.east2_4b.act1: ec42679c6930
-  ev.voyage.east2_4b.after1: bdd599e5bcef
+  ev.voyage.east2_4b.after1: 3f5e6a88b7ba
   ev.voyage.east2_4b.title: 61e0eaf851fe
   ev.voyage.east2_4b.body: c9a92192c455
   ev.voyage.east2_5bc.act0: c8d64ae5454a
   ev.voyage.east2_5bc.after0: f1c658edb9e8
-  ev.voyage.east2_5bc.title: b0ffb64c72da
+  ev.voyage.east2_5bc.title: a3fb31d83de3
   ev.voyage.east2_5bc.body: 2685b19e531a
   ev.voyage.east2_5bd.act0: 40449349b3bb
   ev.voyage.east2_5bd.after0: 2cfbb62d70c5
-  ev.voyage.east2_5bd.title: b0ffb64c72da
+  ev.voyage.east2_5bd.title: 5d9d6de5c2ae
   ev.voyage.east2_5bd.body: c42ac7728780
   ev.voyage.east3_1.act0: e00c21705705
   ev.voyage.east3_1.after0: a52bc5191c52
   ev.voyage.east3_1.act1: 0e6fee29ca26
   ev.voyage.east3_1.after1: 920d84a736d7
   ev.voyage.east3_1.title: 5cf872a38e14
-  ev.voyage.east3_1.body: a89aecf9ee24
+  ev.voyage.east3_1.body: b1e9d588159d
   ev.voyage.east3_2a.act0: d4d5f9e57b01
   ev.voyage.east3_2a.after0: eee1cb628dae
   ev.voyage.east3_2a.title: 2481170c7207
@@ -120,18 +120,18 @@ stamps:
   ev.voyage.east3_3a.title: 400b8bd0a74b
   ev.voyage.east3_3a.body: 23be1fe917c6
   ev.voyage.east3_4a.act0: f921360b6969
-  ev.voyage.east3_4a.after0: 32951b101ebd
+  ev.voyage.east3_4a.after0: f3b5f7dbf1fd
   ev.voyage.east3_4a.act1: e4c12fbad565
-  ev.voyage.east3_4a.after1: c1df9d603e04
+  ev.voyage.east3_4a.after1: be96700629db
   ev.voyage.east3_4a.title: 70e464a42055
   ev.voyage.east3_4a.body: ed672f55ea93
   ev.voyage.east3_5ac.act0: 7be3d2450bfc
   ev.voyage.east3_5ac.after0: ffaf8db05c3a
-  ev.voyage.east3_5ac.title: 5a37a1cb63b8
+  ev.voyage.east3_5ac.title: ec3285a70816
   ev.voyage.east3_5ac.body: 8e5b03bcfd1c
   ev.voyage.east3_5ad.act0: c2d0b1d5b416
   ev.voyage.east3_5ad.after0: 35340467f68e
-  ev.voyage.east3_5ad.title: 5a37a1cb63b8
+  ev.voyage.east3_5ad.title: 58181f7d6e2b
   ev.voyage.east3_5ad.body: 7edbe1bac3fe
   ev.voyage.east3_2b.act0: f260b03022d5
   ev.voyage.east3_2b.after0: e31ec66171f1
@@ -142,25 +142,25 @@ stamps:
   ev.voyage.east3_3b.title: 8399a6ecd8e0
   ev.voyage.east3_3b.body: 73820ac758e1
   ev.voyage.east3_4b.act0: 6b32a51dfd0c
-  ev.voyage.east3_4b.after0: e1979df31f40
+  ev.voyage.east3_4b.after0: c6924a712e98
   ev.voyage.east3_4b.act1: e3af1ed602ed
-  ev.voyage.east3_4b.after1: da4fec7f5bfa
+  ev.voyage.east3_4b.after1: 024a4f5ed071
   ev.voyage.east3_4b.title: d74ea5ea25d5
   ev.voyage.east3_4b.body: d14d2dc11330
   ev.voyage.east3_5bc.act0: 1ad443a476fe
-  ev.voyage.east3_5bc.after0: 89b8c628f433
-  ev.voyage.east3_5bc.title: 42bf056dd1ba
+  ev.voyage.east3_5bc.after0: b0722370e39c
+  ev.voyage.east3_5bc.title: ec977b88dc25
   ev.voyage.east3_5bc.body: 26cf3942a8bb
   ev.voyage.east3_5bd.act0: 3f54eedc01f8
   ev.voyage.east3_5bd.after0: 743eaed35661
-  ev.voyage.east3_5bd.title: 42bf056dd1ba
+  ev.voyage.east3_5bd.title: f604cd4e0b85
   ev.voyage.east3_5bd.body: bae9222fd2b4
   ev.voyage.east4_1.act0: c65eb83e09f8
   ev.voyage.east4_1.after0: 4f412808419b
   ev.voyage.east4_1.act1: f6d9f0d596f7
   ev.voyage.east4_1.after1: 82ed6aafe135
   ev.voyage.east4_1.title: d135fa9eafb3
-  ev.voyage.east4_1.body: 95d1d085a2e2
+  ev.voyage.east4_1.body: c718572c3bbc
   ev.voyage.east4_2a.act0: 73615ed4622d
   ev.voyage.east4_2a.after0: eb6e451d01c9
   ev.voyage.east4_2a.title: 288b247f4bc6
@@ -170,18 +170,18 @@ stamps:
   ev.voyage.east4_3a.title: 7ce3311e8fea
   ev.voyage.east4_3a.body: edcb2488eb7b
   ev.voyage.east4_4a.act0: edb43cda2784
-  ev.voyage.east4_4a.after0: e6b6eec715b0
+  ev.voyage.east4_4a.after0: bbe4d2efa5c8
   ev.voyage.east4_4a.act1: 6940c7a455fc
-  ev.voyage.east4_4a.after1: 39707bb266d8
+  ev.voyage.east4_4a.after1: 9f08aed3cbe7
   ev.voyage.east4_4a.title: adbe6b6f6d3f
   ev.voyage.east4_4a.body: d560a8028e0f
   ev.voyage.east4_5ac.act0: c2a5186e2177
   ev.voyage.east4_5ac.after0: f44db6fd6ab7
-  ev.voyage.east4_5ac.title: 4af6d908dafa
+  ev.voyage.east4_5ac.title: 715fcdc59ad7
   ev.voyage.east4_5ac.body: 1f0845930c2e
   ev.voyage.east4_5ad.act0: 0087e54fd9fc
-  ev.voyage.east4_5ad.after0: 08278e62a810
-  ev.voyage.east4_5ad.title: 4af6d908dafa
+  ev.voyage.east4_5ad.after0: 6278b6dfce5e
+  ev.voyage.east4_5ad.title: 6ed8365582ba
   ev.voyage.east4_5ad.body: 8a67b63f0a2c
   ev.voyage.east4_2b.act0: 3d0868cf2db6
   ev.voyage.east4_2b.after0: caf0d046b2a6
@@ -192,25 +192,25 @@ stamps:
   ev.voyage.east4_3b.title: ad1e35c2f3bd
   ev.voyage.east4_3b.body: 41f101d63358
   ev.voyage.east4_4b.act0: 899cfd38639c
-  ev.voyage.east4_4b.after0: 91512070d76b
+  ev.voyage.east4_4b.after0: b198bcf748be
   ev.voyage.east4_4b.act1: 23c99d178b64
-  ev.voyage.east4_4b.after1: d65806067c84
+  ev.voyage.east4_4b.after1: 46e45ce0cd34
   ev.voyage.east4_4b.title: 23441c808679
   ev.voyage.east4_4b.body: 83472ad2d120
   ev.voyage.east4_5bc.act0: 79d38b60e7af
   ev.voyage.east4_5bc.after0: 22b414f4f86a
-  ev.voyage.east4_5bc.title: e118c2df8a73
+  ev.voyage.east4_5bc.title: b66698c7716e
   ev.voyage.east4_5bc.body: 8fdfe67d7f08
   ev.voyage.east4_5bd.act0: 0f8e855fb657
   ev.voyage.east4_5bd.after0: 684a8f0dcb2d
-  ev.voyage.east4_5bd.title: e118c2df8a73
+  ev.voyage.east4_5bd.title: b248a434aa04
   ev.voyage.east4_5bd.body: 83e5dfa28076
   ev.voyage.east5_1.act0: 100c519206f7
   ev.voyage.east5_1.after0: 31269deedaa6
-  ev.voyage.east5_1.act1: ebde01dd5563
+  ev.voyage.east5_1.act1: 88d622df93d3
   ev.voyage.east5_1.after1: 0132256344c4
   ev.voyage.east5_1.title: 65f8d4c171be
-  ev.voyage.east5_1.body: 662c2278fdee
+  ev.voyage.east5_1.body: 1e3f09b25259
   ev.voyage.east5_2a.act0: 7866c1fc1d79
   ev.voyage.east5_2a.after0: 298500df92a6
   ev.voyage.east5_2a.title: bce87fe93dea
@@ -220,18 +220,18 @@ stamps:
   ev.voyage.east5_3a.title: 711447cf7a50
   ev.voyage.east5_3a.body: c68f12c6ddad
   ev.voyage.east5_4a.act0: dcd24c5ea35b
-  ev.voyage.east5_4a.after0: 0a3d7869c525
-  ev.voyage.east5_4a.act1: d4c27596fe0a
-  ev.voyage.east5_4a.after1: 36ce430b04e7
+  ev.voyage.east5_4a.after0: f65bebc9fa71
+  ev.voyage.east5_4a.act1: f2ac6d51e65c
+  ev.voyage.east5_4a.after1: bed39039c646
   ev.voyage.east5_4a.title: 7dd89ca7adbc
   ev.voyage.east5_4a.body: 0a9c82d087e4
   ev.voyage.east5_5ac.act0: 1a8881159f64
   ev.voyage.east5_5ac.after0: 623efcff3757
-  ev.voyage.east5_5ac.title: 02b810da1d6a
+  ev.voyage.east5_5ac.title: e7638c9bf76b
   ev.voyage.east5_5ac.body: ddef035c540e
   ev.voyage.east5_5ad.act0: e9de26aeb12d
-  ev.voyage.east5_5ad.after0: 86fd0ce2d885
-  ev.voyage.east5_5ad.title: 02b810da1d6a
+  ev.voyage.east5_5ad.after0: f55661f75e30
+  ev.voyage.east5_5ad.title: f168eb780fb7
   ev.voyage.east5_5ad.body: 7a954610d3e0
   ev.voyage.east5_2b.act0: 7c98b521848d
   ev.voyage.east5_2b.after0: f8b88f4dd2ac
@@ -242,18 +242,18 @@ stamps:
   ev.voyage.east5_3b.title: 66a626b8ce13
   ev.voyage.east5_3b.body: 62c9f25938a1
   ev.voyage.east5_4b.act0: f7e285e41cfe
-  ev.voyage.east5_4b.after0: 9a41988ddb31
+  ev.voyage.east5_4b.after0: 21e6d3cfd6cc
   ev.voyage.east5_4b.act1: b61f80cd4202
-  ev.voyage.east5_4b.after1: bf9c97560397
+  ev.voyage.east5_4b.after1: cccad9d5448f
   ev.voyage.east5_4b.title: d65771ccb3ab
   ev.voyage.east5_4b.body: 3e54fb874a4c
   ev.voyage.east5_5bc.act0: 42f66d3d3249
   ev.voyage.east5_5bc.after0: 9d6d8d1b7061
-  ev.voyage.east5_5bc.title: a90b4a39c32b
+  ev.voyage.east5_5bc.title: 0cbd2285b1f4
   ev.voyage.east5_5bc.body: 805322aae160
   ev.voyage.east5_5bd.act0: 5e2133876018
   ev.voyage.east5_5bd.after0: eba5b9f86d17
-  ev.voyage.east5_5bd.title: a90b4a39c32b
+  ev.voyage.east5_5bd.title: 9c2a1a91d621
   ev.voyage.east5_5bd.body: 1c1e8e30176e
   ev.voyage.east6_1.act0: 774c3aff8960
   ev.voyage.east6_1.after0: 0e540e80c170
@@ -310,7 +310,7 @@ stamps:
   ev.voyage.south1_1.act1: 2b0bc2aea5ad
   ev.voyage.south1_1.after1: f4ced2f5d6f1
   ev.voyage.south1_1.title: b75639e2f9fb
-  ev.voyage.south1_1.body: 9aef81d69cd4
+  ev.voyage.south1_1.body: 1207cb3a81ae
   ev.voyage.south1_2a.act0: 0038703624e2
   ev.voyage.south1_2a.after0: eb14b6cc02d0
   ev.voyage.south1_2a.title: 1fda41fd6755
@@ -320,18 +320,18 @@ stamps:
   ev.voyage.south1_3a.title: e411dd7250cb
   ev.voyage.south1_3a.body: da7d08496322
   ev.voyage.south1_4a.act0: 33dbdf69647e
-  ev.voyage.south1_4a.after0: d2b0922809c7
+  ev.voyage.south1_4a.after0: 44887a410499
   ev.voyage.south1_4a.act1: c4496e0a86df
-  ev.voyage.south1_4a.after1: e274c9dc0321
+  ev.voyage.south1_4a.after1: a81826aee347
   ev.voyage.south1_4a.title: f0623b6146a3
   ev.voyage.south1_4a.body: e83660f0af3f
   ev.voyage.south1_5ac.act0: f4bbd677acdd
   ev.voyage.south1_5ac.after0: 439d836d6fa5
-  ev.voyage.south1_5ac.title: c631c6aab589
+  ev.voyage.south1_5ac.title: 930cc024aba6
   ev.voyage.south1_5ac.body: 23a9269d1e09
   ev.voyage.south1_5ad.act0: 3a5422c7f87a
   ev.voyage.south1_5ad.after0: 18b07075e75f
-  ev.voyage.south1_5ad.title: c631c6aab589
+  ev.voyage.south1_5ad.title: f79515ca5878
   ev.voyage.south1_5ad.body: 11656dba837b
   ev.voyage.south1_2b.act0: 88997d0035ac
   ev.voyage.south1_2b.after0: c40187c9bf00
@@ -342,25 +342,25 @@ stamps:
   ev.voyage.south1_3b.title: 5a07d489705a
   ev.voyage.south1_3b.body: 4796cc46bc43
   ev.voyage.south1_4b.act0: 2a406077f743
-  ev.voyage.south1_4b.after0: f53e9c658fc5
+  ev.voyage.south1_4b.after0: 7a65c144e9d3
   ev.voyage.south1_4b.act1: b9395487eaa5
-  ev.voyage.south1_4b.after1: ddd562c052e6
+  ev.voyage.south1_4b.after1: edab2c071502
   ev.voyage.south1_4b.title: 2a1f4801f9b7
   ev.voyage.south1_4b.body: 02178dc5ef04
   ev.voyage.south1_5bc.act0: 79c30fa473a4
   ev.voyage.south1_5bc.after0: d9f854a89a7b
-  ev.voyage.south1_5bc.title: 61b72b527706
+  ev.voyage.south1_5bc.title: a21324d092a5
   ev.voyage.south1_5bc.body: 0cc156e16a86
   ev.voyage.south1_5bd.act0: ef7808823e6a
-  ev.voyage.south1_5bd.after0: e6f023e44cdc
-  ev.voyage.south1_5bd.title: 61b72b527706
+  ev.voyage.south1_5bd.after0: 4bea1e59bb26
+  ev.voyage.south1_5bd.title: 49ab5228a67c
   ev.voyage.south1_5bd.body: 795594ff10d7
   ev.voyage.south2_1.act0: f7b7732f1606
   ev.voyage.south2_1.after0: 239490f48daf
   ev.voyage.south2_1.act1: 1bbbe8253fa9
   ev.voyage.south2_1.after1: a186299afeb8
   ev.voyage.south2_1.title: 7c9e8994ce68
-  ev.voyage.south2_1.body: a39bdb1864a3
+  ev.voyage.south2_1.body: de110da3ffb6
   ev.voyage.south2_2a.act0: 1149f21640a9
   ev.voyage.south2_2a.after0: d35a47781acf
   ev.voyage.south2_2a.title: d69b0b1ee314
@@ -370,18 +370,18 @@ stamps:
   ev.voyage.south2_3a.title: 227a5bb2ffdd
   ev.voyage.south2_3a.body: ce56f6fb39c7
   ev.voyage.south2_4a.act0: ae52c7c3b8ae
-  ev.voyage.south2_4a.after0: fce0302fb3f1
+  ev.voyage.south2_4a.after0: 136c34cb7c60
   ev.voyage.south2_4a.act1: ff22ac99aa28
-  ev.voyage.south2_4a.after1: e977706460cc
+  ev.voyage.south2_4a.after1: 9b16d0dda316
   ev.voyage.south2_4a.title: 807ca18b32fb
   ev.voyage.south2_4a.body: 6d55238eff7d
   ev.voyage.south2_5ac.act0: 94d3a701eff4
   ev.voyage.south2_5ac.after0: 3939194749cd
-  ev.voyage.south2_5ac.title: d6db9d49f1ae
+  ev.voyage.south2_5ac.title: f8864ebc291c
   ev.voyage.south2_5ac.body: ad04405006dd
   ev.voyage.south2_5ad.act0: 04e75a8b7f3e
   ev.voyage.south2_5ad.after0: 1f03938ca13d
-  ev.voyage.south2_5ad.title: d6db9d49f1ae
+  ev.voyage.south2_5ad.title: 54e04ff01a42
   ev.voyage.south2_5ad.body: 5145ebec7713
   ev.voyage.south2_2b.act0: 07c3770572cb
   ev.voyage.south2_2b.after0: 8ea86df9cfcd
@@ -392,25 +392,25 @@ stamps:
   ev.voyage.south2_3b.title: 241ddee8e443
   ev.voyage.south2_3b.body: f4d9ee6b3c91
   ev.voyage.south2_4b.act0: c30c5d58bca5
-  ev.voyage.south2_4b.after0: e591d42dcfee
+  ev.voyage.south2_4b.after0: d793cf165cdb
   ev.voyage.south2_4b.act1: c38c32a3072c
-  ev.voyage.south2_4b.after1: 4be59cdb088c
+  ev.voyage.south2_4b.after1: 160e55e69caf
   ev.voyage.south2_4b.title: eb886fdcaa68
   ev.voyage.south2_4b.body: 371042125e52
   ev.voyage.south2_5bc.act0: bc203dde602f
-  ev.voyage.south2_5bc.after0: d5a59d22139a
-  ev.voyage.south2_5bc.title: 2cce4860d323
+  ev.voyage.south2_5bc.after0: 4f1accdccdc7
+  ev.voyage.south2_5bc.title: afbbff4b1f3f
   ev.voyage.south2_5bc.body: ad9d874f6b1d
   ev.voyage.south2_5bd.act0: a07bd2790a12
   ev.voyage.south2_5bd.after0: 2c70001e327d
-  ev.voyage.south2_5bd.title: 2cce4860d323
+  ev.voyage.south2_5bd.title: 945dbaeafbc5
   ev.voyage.south2_5bd.body: 20322c87f693
   ev.voyage.south3_1.act0: bd0cbd135e6c
   ev.voyage.south3_1.after0: 1f25f167f150
   ev.voyage.south3_1.act1: bf5ee9a4b4e1
   ev.voyage.south3_1.after1: 3d4c587857b4
   ev.voyage.south3_1.title: 0a7246566154
-  ev.voyage.south3_1.body: 36fd9367e9fd
+  ev.voyage.south3_1.body: 09deb2cb9764
   ev.voyage.south3_2a.act0: 2b24f5362fcf
   ev.voyage.south3_2a.after0: 89be6f7732de
   ev.voyage.south3_2a.title: 9f4fd2fbe3ce
@@ -420,18 +420,18 @@ stamps:
   ev.voyage.south3_3a.title: 669bcc3bb390
   ev.voyage.south3_3a.body: d0df7ecf574f
   ev.voyage.south3_4a.act0: ea96edd65ca7
-  ev.voyage.south3_4a.after0: 02cd166e6744
+  ev.voyage.south3_4a.after0: abbe7f71fbc4
   ev.voyage.south3_4a.act1: e3cfe266cc6c
-  ev.voyage.south3_4a.after1: a97cc75111ec
+  ev.voyage.south3_4a.after1: 6710606e2331
   ev.voyage.south3_4a.title: fad92283bc38
   ev.voyage.south3_4a.body: 4d75a17ee8d4
   ev.voyage.south3_5ac.act0: 21e5a68ce012
   ev.voyage.south3_5ac.after0: d05df61f90ba
-  ev.voyage.south3_5ac.title: e38fd3471031
+  ev.voyage.south3_5ac.title: 3442570c392c
   ev.voyage.south3_5ac.body: ec3d0d0c7767
   ev.voyage.south3_5ad.act0: 5080d2f3aa2a
   ev.voyage.south3_5ad.after0: 9f16255f7a9c
-  ev.voyage.south3_5ad.title: e38fd3471031
+  ev.voyage.south3_5ad.title: 321301d4a9a4
   ev.voyage.south3_5ad.body: a412597c6d1f
   ev.voyage.south3_2b.act0: 891d6e84984b
   ev.voyage.south3_2b.after0: 21946df7ea91
@@ -442,25 +442,25 @@ stamps:
   ev.voyage.south3_3b.title: a3732ed65615
   ev.voyage.south3_3b.body: 69144eb5e568
   ev.voyage.south3_4b.act0: 35c69f94b20d
-  ev.voyage.south3_4b.after0: 27a8ed41ac6a
+  ev.voyage.south3_4b.after0: 4408be5a9d1e
   ev.voyage.south3_4b.act1: 38684f0295b3
-  ev.voyage.south3_4b.after1: 6b8996baf6c0
+  ev.voyage.south3_4b.after1: ab8de92db282
   ev.voyage.south3_4b.title: 17c2be47467c
   ev.voyage.south3_4b.body: b752a19eac20
   ev.voyage.south3_5bc.act0: 47d3335aa045
-  ev.voyage.south3_5bc.after0: b70ea00f5e70
-  ev.voyage.south3_5bc.title: 23fa171a5cb8
+  ev.voyage.south3_5bc.after0: 9da2bd26ad66
+  ev.voyage.south3_5bc.title: 8dd0e159c6e0
   ev.voyage.south3_5bc.body: 25a28fca43e4
   ev.voyage.south3_5bd.act0: d3fe1f27aa5c
   ev.voyage.south3_5bd.after0: 363b543a8faf
-  ev.voyage.south3_5bd.title: 23fa171a5cb8
+  ev.voyage.south3_5bd.title: 706ff74b4157
   ev.voyage.south3_5bd.body: 67cc5825cd98
   ev.voyage.south4_1.act0: e107a341c5a9
   ev.voyage.south4_1.after0: 47cf144d5bae
   ev.voyage.south4_1.act1: 8d9fe0214315
   ev.voyage.south4_1.after1: 24dd5996cb16
   ev.voyage.south4_1.title: b575f457e640
-  ev.voyage.south4_1.body: cfb0facfdf45
+  ev.voyage.south4_1.body: 40acdb223e63
   ev.voyage.south4_2a.act0: b5c67d674ac5
   ev.voyage.south4_2a.after0: 4e7d9b2ba10c
   ev.voyage.south4_2a.title: 5860694b0e68
@@ -470,18 +470,18 @@ stamps:
   ev.voyage.south4_3a.title: 12b3fe136e18
   ev.voyage.south4_3a.body: bbe5d9cf0bc8
   ev.voyage.south4_4a.act0: 2ed0e26d6eb1
-  ev.voyage.south4_4a.after0: acf173a134ff
+  ev.voyage.south4_4a.after0: 9e51e8241034
   ev.voyage.south4_4a.act1: cd13d42b2916
-  ev.voyage.south4_4a.after1: 49e539acd9e1
+  ev.voyage.south4_4a.after1: f86b3f0b992d
   ev.voyage.south4_4a.title: 3d64aa2ad71f
   ev.voyage.south4_4a.body: 5534c8643f3a
   ev.voyage.south4_5ac.act0: 9bff3f9fb87d
   ev.voyage.south4_5ac.after0: 3663d1cc235c
-  ev.voyage.south4_5ac.title: 974c48399441
+  ev.voyage.south4_5ac.title: 44051ea80181
   ev.voyage.south4_5ac.body: e7a560a91660
   ev.voyage.south4_5ad.act0: 07f2adbd4830
-  ev.voyage.south4_5ad.after0: 64d0e282108c
-  ev.voyage.south4_5ad.title: 974c48399441
+  ev.voyage.south4_5ad.after0: c135bbb74119
+  ev.voyage.south4_5ad.title: 687d13dfa2df
   ev.voyage.south4_5ad.body: bcbb6fc68015
   ev.voyage.south4_2b.act0: 220a3d24de9a
   ev.voyage.south4_2b.after0: b2675afcbc9d
@@ -492,25 +492,25 @@ stamps:
   ev.voyage.south4_3b.title: a5a3169f0c21
   ev.voyage.south4_3b.body: 1c237403b2a7
   ev.voyage.south4_4b.act0: 63bffafea6de
-  ev.voyage.south4_4b.after0: 38b40118e1c1
+  ev.voyage.south4_4b.after0: 76d9a05242f0
   ev.voyage.south4_4b.act1: 4f3141dd3d51
-  ev.voyage.south4_4b.after1: 46e2b12011dc
+  ev.voyage.south4_4b.after1: f22299e203c2
   ev.voyage.south4_4b.title: f51ae5783151
   ev.voyage.south4_4b.body: 784336ac60ab
   ev.voyage.south4_5bc.act0: 1c66c048bf85
   ev.voyage.south4_5bc.after0: da9e3adaafca
-  ev.voyage.south4_5bc.title: 86559a3af2ef
+  ev.voyage.south4_5bc.title: a77cf4c4466e
   ev.voyage.south4_5bc.body: afbfdc0a4b60
   ev.voyage.south4_5bd.act0: 8699cf15bde7
   ev.voyage.south4_5bd.after0: 0965862e4c03
-  ev.voyage.south4_5bd.title: 86559a3af2ef
+  ev.voyage.south4_5bd.title: dc32b48c388a
   ev.voyage.south4_5bd.body: 630347d9eb72
   ev.voyage.south5_1.act0: f284a491b56e
   ev.voyage.south5_1.after0: 82482ea0cc50
-  ev.voyage.south5_1.act1: 9bd127504bac
+  ev.voyage.south5_1.act1: 271f0baf48f3
   ev.voyage.south5_1.after1: 495568c9e522
   ev.voyage.south5_1.title: e6afd52bb378
-  ev.voyage.south5_1.body: 47a0a3595cd6
+  ev.voyage.south5_1.body: 84766b60c69b
   ev.voyage.south5_2a.act0: 62e3bba24563
   ev.voyage.south5_2a.after0: 538b1072c571
   ev.voyage.south5_2a.title: 7419fb10d96a
@@ -520,18 +520,18 @@ stamps:
   ev.voyage.south5_3a.title: 4b35a9cc7b17
   ev.voyage.south5_3a.body: 8cc83d4059e3
   ev.voyage.south5_4a.act0: 8059f66eeb17
-  ev.voyage.south5_4a.after0: 14346fb83646
+  ev.voyage.south5_4a.after0: 466c76784d81
   ev.voyage.south5_4a.act1: 9a0a7a19322a
-  ev.voyage.south5_4a.after1: a55591049112
+  ev.voyage.south5_4a.after1: 26b8a89a4864
   ev.voyage.south5_4a.title: cb92d8590c86
   ev.voyage.south5_4a.body: 567b3c04d1c9
   ev.voyage.south5_5ac.act0: eb8cd635d9ad
   ev.voyage.south5_5ac.after0: 6a178db5e4be
-  ev.voyage.south5_5ac.title: 0891a3772b42
+  ev.voyage.south5_5ac.title: d5cf98a7cb98
   ev.voyage.south5_5ac.body: ac2d82e58b3a
   ev.voyage.south5_5ad.act0: 99f3d8a84288
   ev.voyage.south5_5ad.after0: 440b327b3241
-  ev.voyage.south5_5ad.title: 0891a3772b42
+  ev.voyage.south5_5ad.title: 9dee030b778f
   ev.voyage.south5_5ad.body: cf9c7a8df818
   ev.voyage.south5_2b.act0: af9a228da1e8
   ev.voyage.south5_2b.after0: b43c66c905e9
@@ -542,25 +542,25 @@ stamps:
   ev.voyage.south5_3b.title: 7d02c834ce10
   ev.voyage.south5_3b.body: bb2968502f64
   ev.voyage.south5_4b.act0: 09e66275b44b
-  ev.voyage.south5_4b.after0: 958aadaae325
+  ev.voyage.south5_4b.after0: aca925b5be93
   ev.voyage.south5_4b.act1: 5544d44c5ceb
-  ev.voyage.south5_4b.after1: 08bda5e22f3a
+  ev.voyage.south5_4b.after1: 31e38c85a72e
   ev.voyage.south5_4b.title: 9dca706390ee
   ev.voyage.south5_4b.body: 8ed799411a63
   ev.voyage.south5_5bc.act0: e2e06cd47f85
   ev.voyage.south5_5bc.after0: 206e28d731ff
-  ev.voyage.south5_5bc.title: c96716049e47
+  ev.voyage.south5_5bc.title: ef84790763ce
   ev.voyage.south5_5bc.body: 8083278351b2
   ev.voyage.south5_5bd.act0: fc9ea5fb11ad
-  ev.voyage.south5_5bd.after0: 65d18d847a46
-  ev.voyage.south5_5bd.title: c96716049e47
+  ev.voyage.south5_5bd.after0: 1007b1091e47
+  ev.voyage.south5_5bd.title: c4a6ceb16866
   ev.voyage.south5_5bd.body: 4ee565794228
-  ev.voyage.west1_1.act0: d61d9e754318
+  ev.voyage.west1_1.act0: 972a79f777ea
   ev.voyage.west1_1.after0: d7b9859aef77
-  ev.voyage.west1_1.act1: 8bd81e1f5704
+  ev.voyage.west1_1.act1: d4c03631acca
   ev.voyage.west1_1.after1: 470505e3b688
   ev.voyage.west1_1.title: 5cb65dd3cb9c
-  ev.voyage.west1_1.body: a5a1016ec52a
+  ev.voyage.west1_1.body: a5d2dc770e10
   ev.voyage.west1_2a.act0: 61bcbf06ab18
   ev.voyage.west1_2a.after0: f50b87d5e2ec
   ev.voyage.west1_2a.title: 33ae92d567f9
@@ -570,18 +570,18 @@ stamps:
   ev.voyage.west1_3a.title: eb57ccc0fb17
   ev.voyage.west1_3a.body: 14ab79a672d2
   ev.voyage.west1_4a.act0: e33d8534d939
-  ev.voyage.west1_4a.after0: 04f1cbd0d80a
+  ev.voyage.west1_4a.after0: 140193165090
   ev.voyage.west1_4a.act1: ff0d872abf88
-  ev.voyage.west1_4a.after1: 9643157f3b95
+  ev.voyage.west1_4a.after1: f5e7ad7ac926
   ev.voyage.west1_4a.title: 3db73ae94ff0
   ev.voyage.west1_4a.body: 10ee29a37c03
   ev.voyage.west1_5ac.act0: 6c5b29e528de
-  ev.voyage.west1_5ac.after0: 391b72c827bd
-  ev.voyage.west1_5ac.title: 59272be80dca
+  ev.voyage.west1_5ac.after0: cedc4f2094d5
+  ev.voyage.west1_5ac.title: 28c91c3ef2ce
   ev.voyage.west1_5ac.body: ff08315ca854
   ev.voyage.west1_5ad.act0: b71793e82af0
   ev.voyage.west1_5ad.after0: 94ff608d1983
-  ev.voyage.west1_5ad.title: 59272be80dca
+  ev.voyage.west1_5ad.title: f9fb6e08a5b4
   ev.voyage.west1_5ad.body: bc49201cd631
   ev.voyage.west1_2b.act0: a8632009b259
   ev.voyage.west1_2b.after0: 2f50f775b998
@@ -592,25 +592,25 @@ stamps:
   ev.voyage.west1_3b.title: 454d4bfd765a
   ev.voyage.west1_3b.body: 09cf3ce81a0c
   ev.voyage.west1_4b.act0: 08d5164792ff
-  ev.voyage.west1_4b.after0: f12f4c90621b
+  ev.voyage.west1_4b.after0: 3d394f6e8482
   ev.voyage.west1_4b.act1: 36950fe8a672
-  ev.voyage.west1_4b.after1: 14da19c9e0d7
+  ev.voyage.west1_4b.after1: 683272c52541
   ev.voyage.west1_4b.title: 12b3fe136e18
   ev.voyage.west1_4b.body: 08c000442e3d
   ev.voyage.west1_5bc.act0: c358b9119d03
   ev.voyage.west1_5bc.after0: 9f14c90469f6
-  ev.voyage.west1_5bc.title: da625c6b2f5f
+  ev.voyage.west1_5bc.title: c6fc00a0b510
   ev.voyage.west1_5bc.body: 2f4f8962da75
   ev.voyage.west1_5bd.act0: 3be159f4185a
   ev.voyage.west1_5bd.after0: 0faef4d5333e
-  ev.voyage.west1_5bd.title: da625c6b2f5f
+  ev.voyage.west1_5bd.title: 0747b22c681a
   ev.voyage.west1_5bd.body: 3874e7ae7e01
   ev.voyage.west2_1.act0: 68b826ef113d
   ev.voyage.west2_1.after0: f14ded9bdbeb
   ev.voyage.west2_1.act1: bdbcd28f6f25
   ev.voyage.west2_1.after1: c462b73095b0
   ev.voyage.west2_1.title: f5dc24655d75
-  ev.voyage.west2_1.body: 6f4852f9942c
+  ev.voyage.west2_1.body: 4177f4ddf33f
   ev.voyage.west2_2a.act0: 94dd4008128c
   ev.voyage.west2_2a.after0: 0ba656988aca
   ev.voyage.west2_2a.title: 9c6cb4e0986c
@@ -620,18 +620,18 @@ stamps:
   ev.voyage.west2_3a.title: 063362b90fe1
   ev.voyage.west2_3a.body: f1ed8415e083
   ev.voyage.west2_4a.act0: 3bb537dbe40c
-  ev.voyage.west2_4a.after0: d8e7209a85dd
-  ev.voyage.west2_4a.act1: 1b6609bbd95c
-  ev.voyage.west2_4a.after1: 5f3f896ebd9c
+  ev.voyage.west2_4a.after0: 3d2a83fe3351
+  ev.voyage.west2_4a.act1: 621fa91d3a3c
+  ev.voyage.west2_4a.after1: 1d9553cd6d35
   ev.voyage.west2_4a.title: 2275a70c3ed6
   ev.voyage.west2_4a.body: d8406f16af48
   ev.voyage.west2_5ac.act0: 2f0674d4700a
   ev.voyage.west2_5ac.after0: 28ab41d33462
-  ev.voyage.west2_5ac.title: b2dc78f6c18b
+  ev.voyage.west2_5ac.title: f8849f884387
   ev.voyage.west2_5ac.body: de614a843256
   ev.voyage.west2_5ad.act0: bad4eaeeae24
-  ev.voyage.west2_5ad.after0: 563dccf570d6
-  ev.voyage.west2_5ad.title: b2dc78f6c18b
+  ev.voyage.west2_5ad.after0: f147a4e82cdf
+  ev.voyage.west2_5ad.title: 34a437a82348
   ev.voyage.west2_5ad.body: 8db9d99278fd
   ev.voyage.west2_2b.act0: 6b7564614b74
   ev.voyage.west2_2b.after0: 6521c2993a54
@@ -642,25 +642,25 @@ stamps:
   ev.voyage.west2_3b.title: 82cbf7091983
   ev.voyage.west2_3b.body: 4d2420c2b83e
   ev.voyage.west2_4b.act0: 3c8ef6ebe48c
-  ev.voyage.west2_4b.after0: a4783c0ac33b
+  ev.voyage.west2_4b.after0: 41ff079732cf
   ev.voyage.west2_4b.act1: 5fb2f5d2568a
-  ev.voyage.west2_4b.after1: e840bf87f8c7
+  ev.voyage.west2_4b.after1: 7c83f07fc2b7
   ev.voyage.west2_4b.title: 3cb480ec71c4
   ev.voyage.west2_4b.body: aba941a682ac
   ev.voyage.west2_5bc.act0: 7eae5885df85
   ev.voyage.west2_5bc.after0: 4f85cb33b08e
-  ev.voyage.west2_5bc.title: 3513c01136ae
+  ev.voyage.west2_5bc.title: 87cd69eab2e1
   ev.voyage.west2_5bc.body: 7e67efe4d17e
   ev.voyage.west2_5bd.act0: 8b9c380239dc
   ev.voyage.west2_5bd.after0: 53d425027bfc
-  ev.voyage.west2_5bd.title: 3513c01136ae
+  ev.voyage.west2_5bd.title: c39101caba73
   ev.voyage.west2_5bd.body: ff6ad49adf04
   ev.voyage.west3_1.act0: c735f9cec874
   ev.voyage.west3_1.after0: 030bb91cd389
   ev.voyage.west3_1.act1: d920337b1379
   ev.voyage.west3_1.after1: 198df8f07433
   ev.voyage.west3_1.title: f464400a1811
-  ev.voyage.west3_1.body: e8d9b714409c
+  ev.voyage.west3_1.body: 6f800668a8fe
   ev.voyage.west3_2a.act0: 17f6824b7eee
   ev.voyage.west3_2a.after0: 084dc862a390
   ev.voyage.west3_2a.title: d982b0a8acfe
@@ -670,18 +670,18 @@ stamps:
   ev.voyage.west3_3a.title: b25449c7bcf3
   ev.voyage.west3_3a.body: 8eabaf3ee2c4
   ev.voyage.west3_4a.act0: 9bb72c3cc479
-  ev.voyage.west3_4a.after0: 98f0b91a50a3
+  ev.voyage.west3_4a.after0: ffff710af9b7
   ev.voyage.west3_4a.act1: 09d784cca653
-  ev.voyage.west3_4a.after1: 0e01b289cdc1
+  ev.voyage.west3_4a.after1: bdde8878418c
   ev.voyage.west3_4a.title: 90b799c15739
   ev.voyage.west3_4a.body: 40d9aa4832f5
   ev.voyage.west3_5ac.act0: efafacabfa9a
   ev.voyage.west3_5ac.after0: 2a2f4e40f43f
-  ev.voyage.west3_5ac.title: 38dc9e67d3e5
+  ev.voyage.west3_5ac.title: f0e268c549b0
   ev.voyage.west3_5ac.body: e0b43da759f1
   ev.voyage.west3_5ad.act0: ca28b3cbac6d
   ev.voyage.west3_5ad.after0: 1e568f5eda70
-  ev.voyage.west3_5ad.title: 38dc9e67d3e5
+  ev.voyage.west3_5ad.title: 8c2f54591af5
   ev.voyage.west3_5ad.body: 9eb1e73a81fb
   ev.voyage.west3_2b.act0: 801dfc73e10d
   ev.voyage.west3_2b.after0: 53e0529befdb
@@ -692,25 +692,25 @@ stamps:
   ev.voyage.west3_3b.title: fee55debcda9
   ev.voyage.west3_3b.body: 3e742a73b4c3
   ev.voyage.west3_4b.act0: ebf5c98352e7
-  ev.voyage.west3_4b.after0: 86e4bd3577b0
+  ev.voyage.west3_4b.after0: 9531412f0e3d
   ev.voyage.west3_4b.act1: 53e039702bcc
-  ev.voyage.west3_4b.after1: 362225c3c9f0
+  ev.voyage.west3_4b.after1: 058b9d783a68
   ev.voyage.west3_4b.title: 4ea3b17c67b9
   ev.voyage.west3_4b.body: 7abffb5ae7ef
   ev.voyage.west3_5bc.act0: 433313b89590
   ev.voyage.west3_5bc.after0: 51ccb35a456e
-  ev.voyage.west3_5bc.title: 0d431cfc54d3
+  ev.voyage.west3_5bc.title: 4ffe710e2fd2
   ev.voyage.west3_5bc.body: 0bebaea3fdce
   ev.voyage.west3_5bd.act0: 1275373dfe71
-  ev.voyage.west3_5bd.after0: 7b8b67e76cff
-  ev.voyage.west3_5bd.title: 0d431cfc54d3
+  ev.voyage.west3_5bd.after0: 69baf3799eb7
+  ev.voyage.west3_5bd.title: 91c91d8a33df
   ev.voyage.west3_5bd.body: b3c52cd26d85
   ev.voyage.west4_1.act0: 11f642613158
   ev.voyage.west4_1.after0: 2c2ca409eebf
   ev.voyage.west4_1.act1: 9ba80058afbc
   ev.voyage.west4_1.after1: aae318785b18
   ev.voyage.west4_1.title: b6c92338ba51
-  ev.voyage.west4_1.body: 0d54f11e471c
+  ev.voyage.west4_1.body: 58f075ccaef7
   ev.voyage.west4_2a.act0: 32cdb2a4607f
   ev.voyage.west4_2a.after0: 7e71c6845ccd
   ev.voyage.west4_2a.title: c298f72f6fdc
@@ -720,18 +720,18 @@ stamps:
   ev.voyage.west4_3a.title: 3eca88b555db
   ev.voyage.west4_3a.body: 6cf7a04f7936
   ev.voyage.west4_4a.act0: af2810b9e796
-  ev.voyage.west4_4a.after0: e13b6a7a8350
+  ev.voyage.west4_4a.after0: 67d16e8cdb38
   ev.voyage.west4_4a.act1: 8a0a22f7a578
-  ev.voyage.west4_4a.after1: 2163df720ee3
+  ev.voyage.west4_4a.after1: 9a0055358de1
   ev.voyage.west4_4a.title: c35ed40352ff
   ev.voyage.west4_4a.body: e431766469c6
   ev.voyage.west4_5ac.act0: eb875be84c9b
   ev.voyage.west4_5ac.after0: c123a8b9d05c
-  ev.voyage.west4_5ac.title: 06c21f438449
+  ev.voyage.west4_5ac.title: b69cda13fbf4
   ev.voyage.west4_5ac.body: 85517d16f8d4
   ev.voyage.west4_5ad.act0: 8cd516052647
-  ev.voyage.west4_5ad.after0: 5cdf426bcc6a
-  ev.voyage.west4_5ad.title: 06c21f438449
+  ev.voyage.west4_5ad.after0: 4519931f609c
+  ev.voyage.west4_5ad.title: a44a335a791b
   ev.voyage.west4_5ad.body: 901fb29ffbbd
   ev.voyage.west4_2b.act0: d2c514d61a9c
   ev.voyage.west4_2b.after0: ced9302521dd
@@ -742,25 +742,25 @@ stamps:
   ev.voyage.west4_3b.title: c02d1d292219
   ev.voyage.west4_3b.body: 8b82431a212c
   ev.voyage.west4_4b.act0: d13dd882158f
-  ev.voyage.west4_4b.after0: 58f6b65bec01
-  ev.voyage.west4_4b.act1: 24814dc179f0
-  ev.voyage.west4_4b.after1: 58a34206583e
+  ev.voyage.west4_4b.after0: 59ec21d36159
+  ev.voyage.west4_4b.act1: f15edbf0310f
+  ev.voyage.west4_4b.after1: f307d6c29757
   ev.voyage.west4_4b.title: ab38fd20979e
   ev.voyage.west4_4b.body: 5d95b33757f7
   ev.voyage.west4_5bc.act0: c18c7d7a5750
   ev.voyage.west4_5bc.after0: 998c59d3eb95
-  ev.voyage.west4_5bc.title: f189cba2432c
+  ev.voyage.west4_5bc.title: 34fa389566a3
   ev.voyage.west4_5bc.body: 22b7eab7b26c
   ev.voyage.west4_5bd.act0: 87b5dfb27787
   ev.voyage.west4_5bd.after0: 2dc2b2dfd337
-  ev.voyage.west4_5bd.title: f189cba2432c
+  ev.voyage.west4_5bd.title: e012c79e5acf
   ev.voyage.west4_5bd.body: 199a151c4e5c
   ev.voyage.west5_1.act0: 178e5a1a8cc1
   ev.voyage.west5_1.after0: d1fd103a52f7
   ev.voyage.west5_1.act1: 129e4a591402
   ev.voyage.west5_1.after1: d422ea06cd43
   ev.voyage.west5_1.title: 00955beb5333
-  ev.voyage.west5_1.body: ea54c826c2c9
+  ev.voyage.west5_1.body: a9d845bf02e3
   ev.voyage.west5_2a.act0: 633811bfc7a5
   ev.voyage.west5_2a.after0: aa0f926bf074
   ev.voyage.west5_2a.title: 7724b620b3f0
@@ -770,18 +770,18 @@ stamps:
   ev.voyage.west5_3a.title: 26ab58fde98d
   ev.voyage.west5_3a.body: 7f12c78aaaef
   ev.voyage.west5_4a.act0: c9dfee5c77a2
-  ev.voyage.west5_4a.after0: ef4c68aeaea1
+  ev.voyage.west5_4a.after0: b7ae5b69d460
   ev.voyage.west5_4a.act1: 9cce1c6580e8
-  ev.voyage.west5_4a.after1: 0459fa344005
+  ev.voyage.west5_4a.after1: e45ff1253196
   ev.voyage.west5_4a.title: d07f3444c45c
   ev.voyage.west5_4a.body: c813a66de6ce
   ev.voyage.west5_5ac.act0: ce25f10c11e7
   ev.voyage.west5_5ac.after0: 0447eebfe3ae
-  ev.voyage.west5_5ac.title: e18df40f736e
+  ev.voyage.west5_5ac.title: 6fc1aa61bdbf
   ev.voyage.west5_5ac.body: 41e0d7f1ac0f
   ev.voyage.west5_5ad.act0: dc97277a1e35
   ev.voyage.west5_5ad.after0: 290cd26c51c0
-  ev.voyage.west5_5ad.title: e18df40f736e
+  ev.voyage.west5_5ad.title: 81169650f3d1
   ev.voyage.west5_5ad.body: 06147eb382d2
   ev.voyage.west5_2b.act0: 6f42058a06db
   ev.voyage.west5_2b.after0: 220a61da8377
@@ -792,25 +792,25 @@ stamps:
   ev.voyage.west5_3b.title: e301a2fa59c3
   ev.voyage.west5_3b.body: 065b83b7b453
   ev.voyage.west5_4b.act0: 7156a258bab1
-  ev.voyage.west5_4b.after0: 5146ff29e2ec
+  ev.voyage.west5_4b.after0: 14fb928cd801
   ev.voyage.west5_4b.act1: f502d0cd8800
-  ev.voyage.west5_4b.after1: 40829d863d9d
+  ev.voyage.west5_4b.after1: 82cb8598a11e
   ev.voyage.west5_4b.title: c16868bfd4cd
   ev.voyage.west5_4b.body: 37ab5927b333
   ev.voyage.west5_5bc.act0: d8347dce1a53
   ev.voyage.west5_5bc.after0: 02f66b3e6372
-  ev.voyage.west5_5bc.title: 6576e4774a6f
+  ev.voyage.west5_5bc.title: a56b165e9429
   ev.voyage.west5_5bc.body: 811fb2d31424
   ev.voyage.west5_5bd.act0: 5f8617d7f2bf
-  ev.voyage.west5_5bd.after0: e032ccafb6f9
-  ev.voyage.west5_5bd.title: 6576e4774a6f
+  ev.voyage.west5_5bd.after0: dd5a534df636
+  ev.voyage.west5_5bd.title: 73fc40e19aad
   ev.voyage.west5_5bd.body: 1313c2d75f63
   ev.voyage.west6_1.act0: 866ccf1bb1f6
   ev.voyage.west6_1.after0: 5b76b49fafe2
   ev.voyage.west6_1.act1: 21448973596c
   ev.voyage.west6_1.after1: 0bcfb388cb2a
   ev.voyage.west6_1.title: f633d3d98ffb
-  ev.voyage.west6_1.body: e815c7130e60
+  ev.voyage.west6_1.body: a3c6fd6fc1ea
   ev.voyage.west6_2a.act0: 8d2b2fa429c2
   ev.voyage.west6_2a.after0: 9a34d08bdbc2
   ev.voyage.west6_2a.title: f45fd49aea12
@@ -820,18 +820,18 @@ stamps:
   ev.voyage.west6_3a.title: 1e962678e6c2
   ev.voyage.west6_3a.body: 5808e90df683
   ev.voyage.west6_4a.act0: fea0095e3a4f
-  ev.voyage.west6_4a.after0: fbcc9169e8c5
+  ev.voyage.west6_4a.after0: 809febdb9104
   ev.voyage.west6_4a.act1: bf0fefb6fbfb
-  ev.voyage.west6_4a.after1: bebde3ba6819
+  ev.voyage.west6_4a.after1: d9566e2af37e
   ev.voyage.west6_4a.title: 744062a63ce5
   ev.voyage.west6_4a.body: c4cf53f6efa7
   ev.voyage.west6_5ac.act0: 19a23857ad8a
   ev.voyage.west6_5ac.after0: 698d327d9174
-  ev.voyage.west6_5ac.title: b6041f627b0f
+  ev.voyage.west6_5ac.title: 66f204e7c3a8
   ev.voyage.west6_5ac.body: cd59eb635f57
   ev.voyage.west6_5ad.act0: 92b419848cc1
-  ev.voyage.west6_5ad.after0: c644312da287
-  ev.voyage.west6_5ad.title: b6041f627b0f
+  ev.voyage.west6_5ad.after0: 32d4193f2697
+  ev.voyage.west6_5ad.title: a88bdbcc715b
   ev.voyage.west6_5ad.body: 466fbb573ad1
   ev.voyage.west6_2b.act0: 59a38c4dbbc9
   ev.voyage.west6_2b.after0: dda2081f64bd
@@ -842,25 +842,25 @@ stamps:
   ev.voyage.west6_3b.title: bcf2a5a98d03
   ev.voyage.west6_3b.body: d2c9b09651b6
   ev.voyage.west6_4b.act0: 3a40226811f4
-  ev.voyage.west6_4b.after0: ad3e48081800
+  ev.voyage.west6_4b.after0: 7544f31552c7
   ev.voyage.west6_4b.act1: 70689095fcd6
-  ev.voyage.west6_4b.after1: 175ef3a54229
+  ev.voyage.west6_4b.after1: 24b31f8660a5
   ev.voyage.west6_4b.title: 6894c73a278e
   ev.voyage.west6_4b.body: 110568e950a4
   ev.voyage.west6_5bc.act0: 35957ed26514
   ev.voyage.west6_5bc.after0: 55e808afb6a9
-  ev.voyage.west6_5bc.title: ff0a175dfbfb
+  ev.voyage.west6_5bc.title: 8396a2038005
   ev.voyage.west6_5bc.body: e73aa8373092
   ev.voyage.west6_5bd.act0: 47b5b11ec6ff
   ev.voyage.west6_5bd.after0: 061203f814a6
-  ev.voyage.west6_5bd.title: ff0a175dfbfb
+  ev.voyage.west6_5bd.title: c8da5abb2fab
   ev.voyage.west6_5bd.body: e2ba71c0d1ed
   ev.voyage.inner1_1.act0: 371583eef44d
   ev.voyage.inner1_1.after0: 24fe76955960
   ev.voyage.inner1_1.act1: 51729615ee5a
   ev.voyage.inner1_1.after1: b3ea08e98e93
   ev.voyage.inner1_1.title: 7deb4afb12da
-  ev.voyage.inner1_1.body: 7d503ab2a669
+  ev.voyage.inner1_1.body: f73306edf2f1
   ev.voyage.inner1_2a.act0: 6bcb8fb55103
   ev.voyage.inner1_2a.after0: 7e489caebc37
   ev.voyage.inner1_2a.title: ba98b0f119d4
@@ -869,19 +869,19 @@ stamps:
   ev.voyage.inner1_3a.after0: e2ac69b0216b
   ev.voyage.inner1_3a.title: 8356ef099e8a
   ev.voyage.inner1_3a.body: ecba4cc33093
-  ev.voyage.inner1_4a.act0: 174025971058
-  ev.voyage.inner1_4a.after0: 60759aa1b4cf
-  ev.voyage.inner1_4a.act1: 78a760dc0d35
-  ev.voyage.inner1_4a.after1: b8a6f5a504a2
+  ev.voyage.inner1_4a.act0: 3aa054bab726
+  ev.voyage.inner1_4a.after0: d9e3e7a4ceac
+  ev.voyage.inner1_4a.act1: f57251576e71
+  ev.voyage.inner1_4a.after1: 040e19b6e359
   ev.voyage.inner1_4a.title: 211a5cab2e43
   ev.voyage.inner1_4a.body: dbbb6f09370e
   ev.voyage.inner1_5ac.act0: 659b7e27d921
   ev.voyage.inner1_5ac.after0: 3663047b2ba3
-  ev.voyage.inner1_5ac.title: f7d5625a355c
+  ev.voyage.inner1_5ac.title: 134733d68c15
   ev.voyage.inner1_5ac.body: 1f1fce1e47cb
   ev.voyage.inner1_5ad.act0: 566efe3cf75d
   ev.voyage.inner1_5ad.after0: 9b6bb85ecbb4
-  ev.voyage.inner1_5ad.title: f7d5625a355c
+  ev.voyage.inner1_5ad.title: be13675f9d30
   ev.voyage.inner1_5ad.body: 5d8610817163
   ev.voyage.inner1_2b.act0: 861fd49cc415
   ev.voyage.inner1_2b.after0: cea413df1305
@@ -892,25 +892,25 @@ stamps:
   ev.voyage.inner1_3b.title: 8df519f2669e
   ev.voyage.inner1_3b.body: 59c32549ce19
   ev.voyage.inner1_4b.act0: c823b0e2d8c0
-  ev.voyage.inner1_4b.after0: b43606e32ec5
+  ev.voyage.inner1_4b.after0: 5d1240ddbc88
   ev.voyage.inner1_4b.act1: d2df50fcb8d4
-  ev.voyage.inner1_4b.after1: 86f16ddbfaf1
+  ev.voyage.inner1_4b.after1: 427c0f7b6600
   ev.voyage.inner1_4b.title: 7dd89ca7adbc
   ev.voyage.inner1_4b.body: 40af3aabb9cd
   ev.voyage.inner1_5bc.act0: 0e6e3267f207
   ev.voyage.inner1_5bc.after0: 4ff0a38f2425
-  ev.voyage.inner1_5bc.title: 0702775bdf0d
+  ev.voyage.inner1_5bc.title: 9e7cc4f50795
   ev.voyage.inner1_5bc.body: adfa714a66ec
   ev.voyage.inner1_5bd.act0: a90e5b432f9b
-  ev.voyage.inner1_5bd.after0: d2c3dc212104
-  ev.voyage.inner1_5bd.title: 0702775bdf0d
+  ev.voyage.inner1_5bd.after0: 5b3b8cbcd138
+  ev.voyage.inner1_5bd.title: a27d5f0c120b
   ev.voyage.inner1_5bd.body: 07bbcb7f8e68
-  ev.voyage.inner2_1.act0: eb2b30a8fc52
+  ev.voyage.inner2_1.act0: 3ecb0f74e038
   ev.voyage.inner2_1.after0: fb3de6a6531f
   ev.voyage.inner2_1.act1: 28194bbe1a0b
   ev.voyage.inner2_1.after1: 63dff29bcc18
   ev.voyage.inner2_1.title: 683bb508cfca
-  ev.voyage.inner2_1.body: 35a1f4995e0e
+  ev.voyage.inner2_1.body: 423a3fdae62f
   ev.voyage.inner2_2a.act0: 0388d002e56f
   ev.voyage.inner2_2a.after0: abceac7e283e
   ev.voyage.inner2_2a.title: a75eea57ac93
@@ -920,18 +920,18 @@ stamps:
   ev.voyage.inner2_3a.title: ad213392a88d
   ev.voyage.inner2_3a.body: 931da6f3832b
   ev.voyage.inner2_4a.act0: c9d38e0d4575
-  ev.voyage.inner2_4a.after0: c6c61f8587f4
+  ev.voyage.inner2_4a.after0: 5ae8b8929c25
   ev.voyage.inner2_4a.act1: eb2edbb17add
-  ev.voyage.inner2_4a.after1: 3ae31a14d239
+  ev.voyage.inner2_4a.after1: c2428d205ef4
   ev.voyage.inner2_4a.title: 186ada79c29e
   ev.voyage.inner2_4a.body: fbec15ec77a8
   ev.voyage.inner2_5ac.act0: 8f4bfdb18e67
   ev.voyage.inner2_5ac.after0: 47ff80e98354
-  ev.voyage.inner2_5ac.title: b1dde1f11180
+  ev.voyage.inner2_5ac.title: ca46ac0ca652
   ev.voyage.inner2_5ac.body: b133e558ffba
   ev.voyage.inner2_5ad.act0: aeea35515306
   ev.voyage.inner2_5ad.after0: 4fc4ee290465
-  ev.voyage.inner2_5ad.title: b1dde1f11180
+  ev.voyage.inner2_5ad.title: 3bcda94f16ad
   ev.voyage.inner2_5ad.body: 12b72c4373d3
   ev.voyage.inner2_2b.act0: 5ad23d069fbb
   ev.voyage.inner2_2b.after0: b8b79a025ab4
@@ -942,25 +942,25 @@ stamps:
   ev.voyage.inner2_3b.title: af5f6019237e
   ev.voyage.inner2_3b.body: 3dc608e10b4e
   ev.voyage.inner2_4b.act0: 5d726788de92
-  ev.voyage.inner2_4b.after0: c39abee33e87
+  ev.voyage.inner2_4b.after0: 5b8b68a4c639
   ev.voyage.inner2_4b.act1: 5714669b408e
-  ev.voyage.inner2_4b.after1: 0bf4d4470149
+  ev.voyage.inner2_4b.after1: 54f26ad05794
   ev.voyage.inner2_4b.title: 7c4b5829d907
   ev.voyage.inner2_4b.body: 99fd12d75d25
   ev.voyage.inner2_5bc.act0: ed4ea8e115bc
   ev.voyage.inner2_5bc.after0: 913bdd68b999
-  ev.voyage.inner2_5bc.title: 034a994c80a6
+  ev.voyage.inner2_5bc.title: 5a29d4df5965
   ev.voyage.inner2_5bc.body: 98ca09a615b0
   ev.voyage.inner2_5bd.act0: a818a0f922f9
-  ev.voyage.inner2_5bd.after0: 365dbb1cda90
-  ev.voyage.inner2_5bd.title: 034a994c80a6
+  ev.voyage.inner2_5bd.after0: efe07b96e8ae
+  ev.voyage.inner2_5bd.title: c2602f8525e9
   ev.voyage.inner2_5bd.body: ab16d88c67ff
   ev.voyage.inner3_1.act0: 1d4ff030eb3e
   ev.voyage.inner3_1.after0: 039ed113f2c3
   ev.voyage.inner3_1.act1: 4ebf84a776be
   ev.voyage.inner3_1.after1: 9ef149a2288e
   ev.voyage.inner3_1.title: 59726037e2ac
-  ev.voyage.inner3_1.body: b5743115e351
+  ev.voyage.inner3_1.body: 0c8e3c8e959e
   ev.voyage.inner3_2a.act0: 9ebfbf4da33f
   ev.voyage.inner3_2a.after0: b24786dd10ff
   ev.voyage.inner3_2a.title: 2ea8a49467dd
@@ -970,18 +970,18 @@ stamps:
   ev.voyage.inner3_3a.title: e1c7d740215f
   ev.voyage.inner3_3a.body: 98959ccf6dec
   ev.voyage.inner3_4a.act0: b0644a0afe7b
-  ev.voyage.inner3_4a.after0: f07e674f19ee
+  ev.voyage.inner3_4a.after0: 9dd4b87613eb
   ev.voyage.inner3_4a.act1: 5409013dfbbd
-  ev.voyage.inner3_4a.after1: 9fb689401573
+  ev.voyage.inner3_4a.after1: 166a022d70f2
   ev.voyage.inner3_4a.title: 46c1a7cd2de0
   ev.voyage.inner3_4a.body: c10cc301575e
   ev.voyage.inner3_5ac.act0: 3b82a841c05d
   ev.voyage.inner3_5ac.after0: 4eb855c10ef2
-  ev.voyage.inner3_5ac.title: 703dba524901
+  ev.voyage.inner3_5ac.title: d844388cbfd9
   ev.voyage.inner3_5ac.body: b35fea3bd7c6
   ev.voyage.inner3_5ad.act0: 2763d2f548a7
   ev.voyage.inner3_5ad.after0: e3d2467fa92a
-  ev.voyage.inner3_5ad.title: 703dba524901
+  ev.voyage.inner3_5ad.title: 037b77717b95
   ev.voyage.inner3_5ad.body: 3d80a6a8dd96
   ev.voyage.inner3_2b.act0: beb4d7a724ee
   ev.voyage.inner3_2b.after0: bb15343393c4
@@ -992,25 +992,25 @@ stamps:
   ev.voyage.inner3_3b.title: bb700e1f5aff
   ev.voyage.inner3_3b.body: b1c577ae88b8
   ev.voyage.inner3_4b.act0: 2518ce4b94f6
-  ev.voyage.inner3_4b.after0: f7b9f0b76618
+  ev.voyage.inner3_4b.after0: e622fd233083
   ev.voyage.inner3_4b.act1: 273ea18ba242
-  ev.voyage.inner3_4b.after1: 2a248f24d3ba
+  ev.voyage.inner3_4b.after1: c6a1f1d30df3
   ev.voyage.inner3_4b.title: f174574313e3
   ev.voyage.inner3_4b.body: 5056fad94959
   ev.voyage.inner3_5bc.act0: 886d0819dfce
   ev.voyage.inner3_5bc.after0: 9aa748c0ea38
-  ev.voyage.inner3_5bc.title: 4f1464b3daa6
+  ev.voyage.inner3_5bc.title: d29d48ab7c96
   ev.voyage.inner3_5bc.body: 9824c43dca8f
   ev.voyage.inner3_5bd.act0: c0589be74e5f
-  ev.voyage.inner3_5bd.after0: 285896f40ae1
-  ev.voyage.inner3_5bd.title: 4f1464b3daa6
+  ev.voyage.inner3_5bd.after0: 449d9005691a
+  ev.voyage.inner3_5bd.title: bd370619530a
   ev.voyage.inner3_5bd.body: 3214059d86bd
   ev.voyage.inner4_1.act0: 75b44908cccd
   ev.voyage.inner4_1.after0: d7d5dc05f771
   ev.voyage.inner4_1.act1: 38330a51567d
   ev.voyage.inner4_1.after1: 9db0e120d018
   ev.voyage.inner4_1.title: 59433315bf11
-  ev.voyage.inner4_1.body: dbe5bb375f6d
+  ev.voyage.inner4_1.body: 85311ca9f883
   ev.voyage.inner4_2a.act0: 90cfa046c75d
   ev.voyage.inner4_2a.after0: c8de1a7db88c
   ev.voyage.inner4_2a.title: 8fd878c6bf18
@@ -1020,18 +1020,18 @@ stamps:
   ev.voyage.inner4_3a.title: c6c9a3e2b455
   ev.voyage.inner4_3a.body: 0374a3018ef2
   ev.voyage.inner4_4a.act0: 7025488d1fb4
-  ev.voyage.inner4_4a.after0: 6204ec4fefac
+  ev.voyage.inner4_4a.after0: d3c37e55295e
   ev.voyage.inner4_4a.act1: 68d41ad68422
-  ev.voyage.inner4_4a.after1: 20d729d0866b
+  ev.voyage.inner4_4a.after1: 0786f991d921
   ev.voyage.inner4_4a.title: 58b79fa3fd80
   ev.voyage.inner4_4a.body: cf77b86505e8
   ev.voyage.inner4_5ac.act0: 09b7d2083a9d
   ev.voyage.inner4_5ac.after0: d30369611135
-  ev.voyage.inner4_5ac.title: 41ffcabeca6c
+  ev.voyage.inner4_5ac.title: 1f12dbc9205d
   ev.voyage.inner4_5ac.body: b55f61435f4b
   ev.voyage.inner4_5ad.act0: 0bc2d641c642
   ev.voyage.inner4_5ad.after0: bf16a89dfd17
-  ev.voyage.inner4_5ad.title: 41ffcabeca6c
+  ev.voyage.inner4_5ad.title: bb495aa78c7a
   ev.voyage.inner4_5ad.body: 0663b5087921
   ev.voyage.inner4_2b.act0: 101ef3f382c7
   ev.voyage.inner4_2b.after0: c26aa97da070
@@ -1042,25 +1042,25 @@ stamps:
   ev.voyage.inner4_3b.title: 4c4a3338ba69
   ev.voyage.inner4_3b.body: 6403f75cddf1
   ev.voyage.inner4_4b.act0: e2aba57fa087
-  ev.voyage.inner4_4b.after0: 7b76a11ca9f5
+  ev.voyage.inner4_4b.after0: 9ac9e244b45c
   ev.voyage.inner4_4b.act1: f09d45bc5aeb
-  ev.voyage.inner4_4b.after1: 2f9a1a726624
+  ev.voyage.inner4_4b.after1: 1231db79edbb
   ev.voyage.inner4_4b.title: dea29306c88f
   ev.voyage.inner4_4b.body: 1a462dbab07d
   ev.voyage.inner4_5bc.act0: 865869a4f3f4
   ev.voyage.inner4_5bc.after0: 30f650bc06df
-  ev.voyage.inner4_5bc.title: b42012810d8d
+  ev.voyage.inner4_5bc.title: 25c054ba24c1
   ev.voyage.inner4_5bc.body: 477e996d0d7a
   ev.voyage.inner4_5bd.act0: 5f49d028dbcf
-  ev.voyage.inner4_5bd.after0: 46df7e39cf13
-  ev.voyage.inner4_5bd.title: b42012810d8d
+  ev.voyage.inner4_5bd.after0: 7287fc3abc20
+  ev.voyage.inner4_5bd.title: 1e34b32a6978
   ev.voyage.inner4_5bd.body: 0007eff4ba4e
   ev.voyage.inner5_1.act0: 3279e9517e77
   ev.voyage.inner5_1.after0: 5890c082c2d4
   ev.voyage.inner5_1.act1: 2d970dc496cc
   ev.voyage.inner5_1.after1: fa6b845ac932
   ev.voyage.inner5_1.title: 7c2d5f22bbbe
-  ev.voyage.inner5_1.body: 375a2382704f
+  ev.voyage.inner5_1.body: 1e15fd5974a6
   ev.voyage.inner5_2a.act0: b29061ebacdc
   ev.voyage.inner5_2a.after0: 276c0f385fd6
   ev.voyage.inner5_2a.title: 62b01634328f
@@ -1070,18 +1070,18 @@ stamps:
   ev.voyage.inner5_3a.title: c698a6bd3065
   ev.voyage.inner5_3a.body: 4c1d74f09b9e
   ev.voyage.inner5_4a.act0: 944c33faaeb0
-  ev.voyage.inner5_4a.after0: f7eba8136589
+  ev.voyage.inner5_4a.after0: 68d4c4896330
   ev.voyage.inner5_4a.act1: b46784e985cd
-  ev.voyage.inner5_4a.after1: 5404c1613b67
+  ev.voyage.inner5_4a.after1: f2eb6e87afd6
   ev.voyage.inner5_4a.title: 59b2122f61ec
   ev.voyage.inner5_4a.body: 3fc7782d3b51
   ev.voyage.inner5_5ac.act0: 43d47a598593
   ev.voyage.inner5_5ac.after0: 30e83e0f2a9a
-  ev.voyage.inner5_5ac.title: 22466b5a68ad
+  ev.voyage.inner5_5ac.title: 60a66aaddeb5
   ev.voyage.inner5_5ac.body: bac56d4e3bbb
   ev.voyage.inner5_5ad.act0: 82ec638b08d7
   ev.voyage.inner5_5ad.after0: ac3532d0b3aa
-  ev.voyage.inner5_5ad.title: 22466b5a68ad
+  ev.voyage.inner5_5ad.title: 2cc7e55d9b42
   ev.voyage.inner5_5ad.body: bc84cf58bc70
   ev.voyage.inner5_2b.act0: 08618c55b41c
   ev.voyage.inner5_2b.after0: 56d09c827a87
@@ -1092,18 +1092,18 @@ stamps:
   ev.voyage.inner5_3b.title: 589bdd71937b
   ev.voyage.inner5_3b.body: c78a8b00c402
   ev.voyage.inner5_4b.act0: 15756b444264
-  ev.voyage.inner5_4b.after0: efc88b75c093
+  ev.voyage.inner5_4b.after0: d80ee43bbd29
   ev.voyage.inner5_4b.act1: dd15ee807d08
-  ev.voyage.inner5_4b.after1: 780b8b9881bd
+  ev.voyage.inner5_4b.after1: 173eaa5d2a49
   ev.voyage.inner5_4b.title: ef0c6126800b
   ev.voyage.inner5_4b.body: e7fda87afe9b
   ev.voyage.inner5_5bc.act0: aa29b00e890c
-  ev.voyage.inner5_5bc.after0: 56427a2192b3
-  ev.voyage.inner5_5bc.title: 1c45d3dcd040
+  ev.voyage.inner5_5bc.after0: c175456f3592
+  ev.voyage.inner5_5bc.title: fae67ef1f416
   ev.voyage.inner5_5bc.body: 3b49730331c8
   ev.voyage.inner5_5bd.act0: f3df2a963a79
   ev.voyage.inner5_5bd.after0: 82f56eee1b67
-  ev.voyage.inner5_5bd.title: 1c45d3dcd040
+  ev.voyage.inner5_5bd.title: 84fa209e55c8
   ev.voyage.inner5_5bd.body: 23c91289a131
   ev.voyage.inner6_1.act0: 5c085d8378bf
   ev.voyage.inner6_1.after0: 494d5aecd918
@@ -1157,10 +1157,10 @@ stamps:
   ev.voyage.inner6_5bd.body: 900e706767a1
   ev.voyage.inner7_1.act0: 0afd1360c2ce
   ev.voyage.inner7_1.after0: 8cc63814f186
-  ev.voyage.inner7_1.act1: 5287cbb650ff
+  ev.voyage.inner7_1.act1: 7b14c17c85c8
   ev.voyage.inner7_1.after1: 62110fc25c14
   ev.voyage.inner7_1.title: cb204085aa63
-  ev.voyage.inner7_1.body: 5eb041aa4a6c
+  ev.voyage.inner7_1.body: 1aaa338003c3
   ev.voyage.inner7_2a.act0: 4287f4aee77d
   ev.voyage.inner7_2a.after0: 616d24020a7b
   ev.voyage.inner7_2a.title: 525b3597f94d
@@ -1170,18 +1170,18 @@ stamps:
   ev.voyage.inner7_3a.title: c7041b2dcf5b
   ev.voyage.inner7_3a.body: e6bb49f0237e
   ev.voyage.inner7_4a.act0: a70295023be1
-  ev.voyage.inner7_4a.after0: 464bb277ea38
+  ev.voyage.inner7_4a.after0: bbd5483cb6c9
   ev.voyage.inner7_4a.act1: 356883cfdf28
-  ev.voyage.inner7_4a.after1: 3e57e98db133
+  ev.voyage.inner7_4a.after1: 903ed1930509
   ev.voyage.inner7_4a.title: 22466b5a68ad
   ev.voyage.inner7_4a.body: 596ac43cff06
   ev.voyage.inner7_5ac.act0: 50c1ccd1c954
   ev.voyage.inner7_5ac.after0: 823ff1480826
-  ev.voyage.inner7_5ac.title: cdabac0ebfa9
+  ev.voyage.inner7_5ac.title: 69cd6199be56
   ev.voyage.inner7_5ac.body: 2a79bc2d14a0
   ev.voyage.inner7_5ad.act0: fcd035d78026
-  ev.voyage.inner7_5ad.after0: a1d9cbd3721d
-  ev.voyage.inner7_5ad.title: cdabac0ebfa9
+  ev.voyage.inner7_5ad.after0: 1f1ac6699e94
+  ev.voyage.inner7_5ad.title: d0080846e4dd
   ev.voyage.inner7_5ad.body: e827bbd2be75
   ev.voyage.inner7_2b.act0: aebed04dbfed
   ev.voyage.inner7_2b.after0: f96d5c9fead1
@@ -1191,19 +1191,19 @@ stamps:
   ev.voyage.inner7_3b.after0: bcddea539268
   ev.voyage.inner7_3b.title: 0252705a8ec6
   ev.voyage.inner7_3b.body: 5e798f1b9489
-  ev.voyage.inner7_4b.act0: 5b703d130695
-  ev.voyage.inner7_4b.after0: 263d7ae29b6a
-  ev.voyage.inner7_4b.act1: da09c20f0258
-  ev.voyage.inner7_4b.after1: de8d578d1195
+  ev.voyage.inner7_4b.act0: 6b38a6a3e3e5
+  ev.voyage.inner7_4b.after0: 4fbf37e02808
+  ev.voyage.inner7_4b.act1: 544a71b03a67
+  ev.voyage.inner7_4b.after1: 01b14164c8ff
   ev.voyage.inner7_4b.title: 28f2648306ad
   ev.voyage.inner7_4b.body: 8ca467d302d7
   ev.voyage.inner7_5bc.act0: 2bca5b396165
   ev.voyage.inner7_5bc.after0: cc76ada3d0b9
-  ev.voyage.inner7_5bc.title: 02fceb404f9e
+  ev.voyage.inner7_5bc.title: eb1c8d5186dd
   ev.voyage.inner7_5bc.body: e9459ecf02ee
   ev.voyage.inner7_5bd.act0: 76da805a7f20
   ev.voyage.inner7_5bd.after0: b8ae4c810e66
-  ev.voyage.inner7_5bd.title: 02fceb404f9e
+  ev.voyage.inner7_5bd.title: 39aaf255d612
   ev.voyage.inner7_5bd.body: 723eab5550cc
 ---
 
@@ -1233,7 +1233,7 @@ stamps:
 
 ## ev.voyage.east1_1.body
 
-上都撤夏帐，马戏班也该南下了。小满一学马驹叫，嗓子劈成了两半。班主扯过你的袖子。“今晚你俩谁上？”
+上都撤夏帐，马戏班也该南下了。小满一学马驹叫，嗓子劈成了两半。班主扯过你的袖子。“今晚你俩谁上？”小满摸摸喉头。“我长大了，马驹也准长大么？”
 
 ## ev.voyage.east1_2a.act0
 
@@ -1279,7 +1279,7 @@ stamps:
 
 你空出一双手鼓掌，第一声却被笑声淹了。他没下台。
 
-→ 陵州 · 马皮的两头
+→ 陵州 · 后排的孩子
 
 ## ev.voyage.east1_4a.act1
 
@@ -1289,7 +1289,7 @@ stamps:
 
 他试着拉线让你跪下。你跪了，他头一次用新嗓子唱完一折。
 
-→ 陵州 · 马皮的两头
+→ 陵州 · 两行戏单
 
 ## ev.voyage.east1_4a.title
 
@@ -1309,7 +1309,7 @@ stamps:
 
 ## ev.voyage.east1_5ac.title
 
-马皮的两头
+后排的孩子
 
 ## ev.voyage.east1_5ac.body
 
@@ -1325,7 +1325,7 @@ stamps:
 
 ## ev.voyage.east1_5ad.title
 
-马皮的两头
+两行戏单
 
 ## ev.voyage.east1_5ad.body
 
@@ -1375,7 +1375,7 @@ stamps:
 
 班主收走戏单。小满只好挨船去请观众。
 
-→ 陵州 · 卸鞍之后
+→ 陵州 · 给脚夫让座
 
 ## ev.voyage.east1_4b.act1
 
@@ -1385,7 +1385,7 @@ stamps:
 
 班主背起小满，台下大笑。第二圈他已经喘不上气。
 
-→ 陵州 · 卸鞍之后
+→ 陵州 · 班主的身高
 
 ## ev.voyage.east1_4b.title
 
@@ -1405,7 +1405,7 @@ stamps:
 
 ## ev.voyage.east1_5bc.title
 
-卸鞍之后
+给脚夫让座
 
 ## ev.voyage.east1_5bc.body
 
@@ -1417,11 +1417,11 @@ stamps:
 
 ## ev.voyage.east1_5bd.after0
 
-“我还想长高呢。”白胡子班主说。小满替他卸下鞍子，台下竟没人笑。
+“我还想长高呢。”白胡子班主说。小满替他卸下鞍子，台下竟没人笑。小满拿手比了比班主的个头。“那明年，咱俩都演大马。”
 
 ## ev.voyage.east1_5bd.title
 
-卸鞍之后
+班主的身高
 
 ## ev.voyage.east1_5bd.body
 
@@ -1453,7 +1453,7 @@ stamps:
 
 ## ev.voyage.east2_1.body
 
-成都桥市快散了。画像师辛婆的女儿想去大都认爹，手里只有娘年轻时偷画的一张睡脸。辛婆催你收摊，别给她看。
+成都桥市快散了。画像师辛婆的女儿想去大都认爹，手里只有娘年轻时偷画的一张睡脸。辛婆催你收摊，别给她看。姑娘叫辛禾。她记得爹笑时，左边的嘴角总先动。
 
 ## ev.voyage.east2_2a.act0
 
@@ -1499,7 +1499,7 @@ stamps:
 
 辛禾描完女人的眉毛，搁下了笔。“这回换我娘看画。”
 
-→ 燕京／大都（北京） · 睁眼的人
+→ 燕京／大都（北京） · 姨母的画匣
 
 ## ev.voyage.east2_4a.act1
 
@@ -1509,7 +1509,7 @@ stamps:
 
 看堂人递来大都匠人的住址。辛禾第一次把睡脸朝外卷。
 
-→ 燕京／大都（北京） · 睁眼的人
+→ 燕京／大都（北京） · 睁着眼画一回
 
 ## ev.voyage.east2_4a.title
 
@@ -1525,11 +1525,11 @@ stamps:
 
 ## ev.voyage.east2_5ac.after0
 
-“每年还画我一张。”女人翻出辛婆寄来的画。辛禾认出了姨母，也第一次见到娘画的全家。
+“每年还画我一张。”女人翻出辛婆寄来的画。辛禾认出了姨母，也第一次见到娘画的全家。她一张张翻过去。每张画里，先笑的都是左边。
 
 ## ev.voyage.east2_5ac.title
 
-睁眼的人
+姨母的画匣
 
 ## ev.voyage.east2_5ac.body
 
@@ -1545,7 +1545,7 @@ stamps:
 
 ## ev.voyage.east2_5ad.title
 
-睁眼的人
+睁着眼画一回
 
 ## ev.voyage.east2_5ad.body
 
@@ -1595,7 +1595,7 @@ stamps:
 
 画上的人秃了顶。辛禾犯了愁：“顶上要是戴帽呢？”
 
-→ 燕京／大都（北京） · 画像寻人
+→ 燕京／大都（北京） · 三颗光头
 
 ## ev.voyage.east2_4b.act1
 
@@ -1605,7 +1605,7 @@ stamps:
 
 两张脸笑起来，左嘴角一样高。老妇终于笑着点头。
 
-→ 燕京／大都（北京） · 画像寻人
+→ 燕京／大都（北京） · 落款留给谁
 
 ## ev.voyage.east2_4b.title
 
@@ -1625,7 +1625,7 @@ stamps:
 
 ## ev.voyage.east2_5bc.title
 
-画像寻人
+三颗光头
 
 ## ev.voyage.east2_5bc.body
 
@@ -1641,7 +1641,7 @@ stamps:
 
 ## ev.voyage.east2_5bd.title
 
-画像寻人
+落款留给谁
 
 ## ev.voyage.east2_5bd.body
 
@@ -1673,7 +1673,7 @@ stamps:
 
 ## ev.voyage.east3_1.body
 
-河中府渡船上，新娘阿荇从红盖头底下递出一双鞋。“我想去宝应赛船，可他们只肯送我去成亲。”岸上已有人点名。
+河中府渡船上，新娘阿荇从红盖头底下递出一双鞋。“我想去宝应赛船，可他们只肯送我去成亲。”岸上已有人点名。鞋底都湿了。她说天没亮就偷偷去试过船。
 
 ## ev.voyage.east3_2a.act0
 
@@ -1683,7 +1683,7 @@ stamps:
 
 上来一条鱼，八双筷子。她其实想说缺八个桨手。
 
-→ 济宁 · 盖头底下招人
+→ 济宁 · 绸盖头底下招人
 
 ## ev.voyage.east3_2a.title
 
@@ -1705,7 +1705,7 @@ stamps:
 
 ## ev.voyage.east3_3a.title
 
-盖头底下招人
+绸盖头底下招人
 
 ## ev.voyage.east3_3a.body
 
@@ -1719,7 +1719,7 @@ stamps:
 
 她没骂人，只摘了你头上的花。“我得先跟男家说。”
 
-→ 宝应 · 终点见新娘
+→ 宝应 · 先问名字
 
 ## ev.voyage.east3_4a.act1
 
@@ -1729,7 +1729,7 @@ stamps:
 
 她试敲糖罐，八把桨应声抬起。你还得扮到终点。
 
-→ 宝应 · 终点见新娘
+→ 宝应 · 谁来打鼓
 
 ## ev.voyage.east3_4a.title
 
@@ -1749,7 +1749,7 @@ stamps:
 
 ## ev.voyage.east3_5ac.title
 
-终点见新娘
+先问名字
 
 ## ev.voyage.east3_5ac.body
 
@@ -1765,7 +1765,7 @@ stamps:
 
 ## ev.voyage.east3_5ad.title
 
-终点见新娘
+谁来打鼓
 
 ## ev.voyage.east3_5ad.body
 
@@ -1815,7 +1815,7 @@ stamps:
 
 舅舅上了快船，怀里抱着红帖。阿荇只好自己赶夜路。
 
-→ 宝应 · 舅舅开口了
+→ 宝应 · 岸上的桨
 
 ## ev.voyage.east3_4b.act1
 
@@ -1825,7 +1825,7 @@ stamps:
 
 八个人先走了。舅舅把红帖折成小船放进水里。
 
-→ 宝应 · 舅舅开口了
+→ 宝应 · 隔岸议亲
 
 ## ev.voyage.east3_4b.title
 
@@ -1841,11 +1841,11 @@ stamps:
 
 ## ev.voyage.east3_5bc.after0
 
-“先让她睡。”舅舅终于开口。她醒时新郎坐在岸上，正学着给桨缠布。
+“先让她睡。”舅舅终于开口。她醒时新郎坐在岸上，正学着给桨缠布。阿荇那双湿鞋，正搁在他身旁晒太阳。
 
 ## ev.voyage.east3_5bc.title
 
-舅舅开口了
+岸上的桨
 
 ## ev.voyage.east3_5bc.body
 
@@ -1861,7 +1861,7 @@ stamps:
 
 ## ev.voyage.east3_5bd.title
 
-舅舅开口了
+隔岸议亲
 
 ## ev.voyage.east3_5bd.body
 
@@ -1893,7 +1893,7 @@ stamps:
 
 ## ev.voyage.east4_1.body
 
-淮阴水棚下，灶娘阿桂端出一锅鱼汤。船老大喝了一口就摔了碗。“这是我亡妻的手艺，谁准你挂自己的招牌？”
+淮阴水棚下，灶娘阿桂端出一锅鱼汤。船老大喝了一口就摔了碗。“这是我亡妻的手艺，谁准你挂自己的招牌？”阿桂看了看碎片，先问他掌心烫伤了没有。
 
 ## ev.voyage.east4_2a.act0
 
@@ -1939,7 +1939,7 @@ stamps:
 
 阿桂喝完，说师父以前也这样偷偷添水。他脸红到耳根。
 
-→ 安庆 · 开饭不喊名字
+→ 安庆 · 招牌翻面
 
 ## ev.voyage.east4_4a.act1
 
@@ -1949,7 +1949,7 @@ stamps:
 
 舱里的老人喝见了底。甲板上他仍喊自己的汤正宗。
 
-→ 安庆 · 开饭不喊名字
+→ 安庆 · 少一撮盐
 
 ## ev.voyage.east4_4a.title
 
@@ -1969,7 +1969,7 @@ stamps:
 
 ## ev.voyage.east4_5ac.title
 
-开饭不喊名字
+招牌翻面
 
 ## ev.voyage.east4_5ac.body
 
@@ -1981,11 +1981,11 @@ stamps:
 
 ## ev.voyage.east4_5ad.after0
 
-他默默坐下。阿桂递来一碗没加盐的，头一次叫他师丈。
+他默默坐下。阿桂递来一碗没加盐的，头一次叫他师丈。他把碗搁下，摊开手掌给她看。“那天没烫着。”
 
 ## ev.voyage.east4_5ad.title
 
-开饭不喊名字
+少一撮盐
 
 ## ev.voyage.east4_5ad.body
 
@@ -2035,7 +2035,7 @@ stamps:
 
 两人都抢着让对方先上岸开店。船老大低头数脚趾。
 
-→ 安庆 · 一面新招牌
+→ 安庆 · 旧刻痕
 
 ## ev.voyage.east4_4b.act1
 
@@ -2045,7 +2045,7 @@ stamps:
 
 她先盛清汤，再往锅里撒盐。“师父的那碗得先留。”
 
-→ 安庆 · 一面新招牌
+→ 安庆 · 第一课
 
 ## ev.voyage.east4_4b.title
 
@@ -2065,7 +2065,7 @@ stamps:
 
 ## ev.voyage.east4_5bc.title
 
-一面新招牌
+旧刻痕
 
 ## ev.voyage.east4_5bc.body
 
@@ -2081,7 +2081,7 @@ stamps:
 
 ## ev.voyage.east4_5bd.title
 
-一面新招牌
+第一课
 
 ## ev.voyage.east4_5bd.body
 
@@ -2113,7 +2113,7 @@ stamps:
 
 ## ev.voyage.east5_1.body
 
-瓜州渡口，刻工童九在新历上找不到自己的生日。两百本历书已经顺水去了杭州。“我师父要是知道……”
+瓜州渡口，刻工童九在新历上找不到自己的生日。两百本历书已经顺水去了杭州。“我师父要是知道……”他袖口沾着一粒糯米。今早师父还说要给他煮汤丸。
 
 ## ev.voyage.east5_2a.act0
 
@@ -2159,7 +2159,7 @@ stamps:
 
 童九写了三次才把九字写正。师父把他的刻刀收回了。
 
-→ 行在（杭州） · 多出来的笔画
+→ 行在（杭州） · 数到九
 
 ## ev.voyage.east5_4a.act1
 
@@ -2169,7 +2169,7 @@ stamps:
 
 师父摘下铺招，让刻工照着描。“往后这铺子有得赔了。”
 
-→ 行在（杭州） · 多出来的笔画
+→ 行在（杭州） · 空下来的格
 
 ## ev.voyage.east5_4a.title
 
@@ -2189,7 +2189,7 @@ stamps:
 
 ## ev.voyage.east5_5ac.title
 
-多出来的笔画
+数到九
 
 ## ev.voyage.east5_5ac.body
 
@@ -2201,11 +2201,11 @@ stamps:
 
 ## ev.voyage.east5_5ad.after0
 
-众人终于找到丢掉的那天。师父指着空位问童九：“今年生日想吃什么？”
+众人终于找到丢掉的那天。师父指着空位问童九：“今年生日想吃什么？”童九把袖子伸过去。“您早就买好米了。”
 
 ## ev.voyage.east5_5ad.title
 
-多出来的笔画
+空下来的格
 
 ## ev.voyage.east5_5ad.body
 
@@ -2255,7 +2255,7 @@ stamps:
 
 补页堆成小山，童九望着它。“咱们得再敲两百回门。”
 
-→ 行在（杭州） · 还给人间的一天
+→ 行在（杭州） · 错开一寸
 
 ## ev.voyage.east5_4b.act1
 
@@ -2265,7 +2265,7 @@ stamps:
 
 他把来龙去脉都刻上去，连你哄船家的话也没落下。
 
-→ 行在（杭州） · 还给人间的一天
+→ 行在（杭州） · 站得一样高
 
 ## ev.voyage.east5_4b.title
 
@@ -2285,7 +2285,7 @@ stamps:
 
 ## ev.voyage.east5_5bc.title
 
-还给人间的一天
+错开一寸
 
 ## ev.voyage.east5_5bc.body
 
@@ -2301,7 +2301,7 @@ stamps:
 
 ## ev.voyage.east5_5bd.title
 
-还给人间的一天
+站得一样高
 
 ## ev.voyage.east5_5bd.body
 
@@ -2553,7 +2553,7 @@ stamps:
 
 ## ev.voyage.south1_1.body
 
-蒲甘庙会刚散，木偶师敏把一头布象套到你头上。“搭档回乡种稻去了。海那头还有人等着看戏。”
+蒲甘庙会刚散，木偶师敏把一头布象套到你头上。“搭档回乡种稻去了。海那头还有人等着看戏。”布尾巴一甩，恰好扫过你的鼻尖。敏说这是全场最要紧的一句。
 
 ## ev.voyage.south1_2a.act0
 
@@ -2599,7 +2599,7 @@ stamps:
 
 小工坐稳，忽然用你俩都听不懂的话唱起歌来。
 
-→ 须文那（苏门答腊） · 谢幕时站直
+→ 须文那（苏门答腊） · 换肩的号子
 
 ## ev.voyage.south1_4a.act1
 
@@ -2609,7 +2609,7 @@ stamps:
 
 孩子领着象穿过米市，连敏都得听他号令。
 
-→ 须文那（苏门答腊） · 谢幕时站直
+→ 须文那（苏门答腊） · 长街谢幕
 
 ## ev.voyage.south1_4a.title
 
@@ -2629,7 +2629,7 @@ stamps:
 
 ## ev.voyage.south1_5ac.title
 
-谢幕时站直
+换肩的号子
 
 ## ev.voyage.south1_5ac.body
 
@@ -2645,7 +2645,7 @@ stamps:
 
 ## ev.voyage.south1_5ad.title
 
-谢幕时站直
+长街谢幕
 
 ## ev.voyage.south1_5ad.body
 
@@ -2695,7 +2695,7 @@ stamps:
 
 敏交给你全场唯一的笑料。你得等他唱到“国王”才动手。
 
-→ 须文那（苏门答腊） · 小象登岸
+→ 须文那（苏门答腊） · 王冠落地
 
 ## ev.voyage.south1_4b.act1
 
@@ -2705,7 +2705,7 @@ stamps:
 
 风停了，尾巴也停了。敏只好把戏搬到露天。
 
-→ 须文那（苏门答腊） · 小象登岸
+→ 须文那（苏门答腊） · 等他睡着
 
 ## ev.voyage.south1_4b.title
 
@@ -2725,7 +2725,7 @@ stamps:
 
 ## ev.voyage.south1_5bc.title
 
-小象登岸
+王冠落地
 
 ## ev.voyage.south1_5bc.body
 
@@ -2737,11 +2737,11 @@ stamps:
 
 ## ev.voyage.south1_5bd.after0
 
-一排小嘴吹得尾巴直抖。孩子醒来抱住木象，敏等他睡回去才收线。
+一排小嘴吹得尾巴直抖。孩子醒来抱住木象，敏等他睡回去才收线。收起尾巴那一刻，孩子在梦里皱了皱鼻子。
 
 ## ev.voyage.south1_5bd.title
 
-小象登岸
+等他睡着
 
 ## ev.voyage.south1_5bd.body
 
@@ -2773,7 +2773,7 @@ stamps:
 
 ## ev.voyage.south2_1.body
 
-须文那渡婆玛雅接到马八儿的口信。她二十年前留在珠场的儿子要成亲了。“我回去，他该叫我什么？”
+须文那渡婆玛雅接到马八儿的口信。她二十年前留在珠场的儿子要成亲了。“我回去，他该叫我什么？”她舀了两杯水，才想起船上只有你一个客人。
 
 ## ev.voyage.south2_2a.act0
 
@@ -2819,7 +2819,7 @@ stamps:
 
 你问起七岁那年的风灾，玛雅把欢喜的事也背得像在哭。
 
-→ 马八儿 · 第四杯水
+→ 马八儿 · 从八岁讲起
 
 ## ev.voyage.south2_4a.act1
 
@@ -2829,7 +2829,7 @@ stamps:
 
 奶娘答应了。玛雅问你：“到时候我坐哪儿？”
 
-→ 马八儿 · 第四杯水
+→ 马八儿 · 追来的水壶
 
 ## ev.voyage.south2_4a.title
 
@@ -2849,7 +2849,7 @@ stamps:
 
 ## ev.voyage.south2_5ac.title
 
-第四杯水
+从八岁讲起
 
 ## ev.voyage.south2_5ac.body
 
@@ -2865,7 +2865,7 @@ stamps:
 
 ## ev.voyage.south2_5ad.title
 
-第四杯水
+追来的水壶
 
 ## ev.voyage.south2_5ad.body
 
@@ -2915,7 +2915,7 @@ stamps:
 
 盒盖一扣，玛雅又成了只管撑船的人。
 
-→ 马八儿 · 最后一趟渡船
+→ 马八儿 · 让出半个座
 
 ## ev.voyage.south2_4b.act1
 
@@ -2925,7 +2925,7 @@ stamps:
 
 玛雅把贝串套上手腕，拿衣袖一遮，又露出来。
 
-→ 马八儿 · 最后一趟渡船
+→ 马八儿 · 解不开的结
 
 ## ev.voyage.south2_4b.title
 
@@ -2941,11 +2941,11 @@ stamps:
 
 ## ev.voyage.south2_5bc.after0
 
-船横过来。阿南涉水上船，只说想学划桨。玛雅往旁边挪了半个身位。
+船横过来。阿南涉水上船，只说想学划桨。玛雅往旁边挪了半个身位。这回玛雅舀了两杯水，一杯也没倒回去。
 
 ## ev.voyage.south2_5bc.title
 
-最后一趟渡船
+让出半个座
 
 ## ev.voyage.south2_5bc.body
 
@@ -2961,7 +2961,7 @@ stamps:
 
 ## ev.voyage.south2_5bd.title
 
-最后一趟渡船
+解不开的结
 
 ## ev.voyage.south2_5bd.body
 
@@ -2993,7 +2993,7 @@ stamps:
 
 ## ev.voyage.south3_1.body
 
-俱蓝验货师摩诃把姜当成了胡椒。徒弟琪拉悄声说：“热病退了，他的鼻子没回来。坎贝那场比试，谁敢带他去？”
+俱蓝验货师摩诃把姜当成了胡椒。徒弟琪拉悄声说：“热病退了，他的鼻子没回来。坎贝那场比试，谁敢带他去？”琪拉试着学师父拖长声报货，才喊半句，自己先红了脸。
 
 ## ev.voyage.south3_2a.act0
 
@@ -3039,7 +3039,7 @@ stamps:
 
 一晚上，她学会了师父拖长的腔调。连咳嗽都像。
 
-→ 坎巴叶（坎贝） · 闭着眼睛开价
+→ 坎巴叶（坎贝） · 两种叫价
 
 ## ev.voyage.south3_4a.act1
 
@@ -3049,7 +3049,7 @@ stamps:
 
 花贩让她在手背上试花汁。到晚间，她两只手都五颜六色。
 
-→ 坎巴叶（坎贝） · 闭着眼睛开价
+→ 坎巴叶（坎贝） · 干透的花汁
 
 ## ev.voyage.south3_4a.title
 
@@ -3069,7 +3069,7 @@ stamps:
 
 ## ev.voyage.south3_5ac.title
 
-闭着眼睛开价
+两种叫价
 
 ## ev.voyage.south3_5ac.body
 
@@ -3085,7 +3085,7 @@ stamps:
 
 ## ev.voyage.south3_5ad.title
 
-闭着眼睛开价
+干透的花汁
 
 ## ev.voyage.south3_5ad.body
 
@@ -3135,7 +3135,7 @@ stamps:
 
 摩诃给你戴上牌。“要说就说全，七个喷嚏，别少了。”
 
-→ 坎巴叶（坎贝） · 第八声
+→ 坎巴叶（坎贝） · 几粒的分量
 
 ## ev.voyage.south3_4b.act1
 
@@ -3145,7 +3145,7 @@ stamps:
 
 琪拉签完，把赛帖撕下半截给你。“别躲。”
 
-→ 坎巴叶（坎贝） · 第八声
+→ 坎巴叶（坎贝） · 帘后的一声
 
 ## ev.voyage.south3_4b.title
 
@@ -3161,11 +3161,11 @@ stamps:
 
 ## ev.voyage.south3_5bc.after0
 
-摩诃称出一把比另一把重了几粒。评判把秤推给他，这次只请他看分量。
+摩诃称出一把比另一把重了几粒。评判把秤推给他，这次只请他看分量。报分量的时候，他又把尾音拖得老长。琪拉在旁边接上了后半句。
 
 ## ev.voyage.south3_5bc.title
 
-第八声
+几粒的分量
 
 ## ev.voyage.south3_5bc.body
 
@@ -3181,7 +3181,7 @@ stamps:
 
 ## ev.voyage.south3_5bd.title
 
-第八声
+帘后的一声
 
 ## ev.voyage.south3_5bd.body
 
@@ -3213,7 +3213,7 @@ stamps:
 
 ## ev.voyage.south4_1.body
 
-坎贝退潮，一条老海船坐进泥里，再也拖不动。船主的两个女儿各扯住你一只袖子。长姐要把船名带回故港，妹妹只要船上的猫。
+坎贝退潮，一条老海船坐进泥里，再也拖不动。船主的两个女儿各扯住你一只袖子。长姐要把船名带回故港，妹妹只要船上的猫。妹妹努拉赤着脚。姐姐萨米拉提着两双鞋，一双都不肯先穿。
 
 ## ev.voyage.south4_2a.act0
 
@@ -3259,7 +3259,7 @@ stamps:
 
 萨米拉把锯痕磨平。“我俩吵了那么多年，总算知道少的是哪一块。”
 
-→ 哈剌图（盖勒哈特） · 故港的门楣
+→ 哈剌图（盖勒哈特） · 比脚的地方
 
 ## ev.voyage.south4_4a.act1
 
@@ -3269,7 +3269,7 @@ stamps:
 
 你们追到鱼商的棚下。努拉一脚踩上软泥，另一脚还赌气悬着。
 
-→ 哈剌图（盖勒哈特） · 故港的门楣
+→ 哈剌图（盖勒哈特） · 进一扇门
 
 ## ev.voyage.south4_4a.title
 
@@ -3289,7 +3289,7 @@ stamps:
 
 ## ev.voyage.south4_5ac.title
 
-故港的门楣
+比脚的地方
 
 ## ev.voyage.south4_5ac.body
 
@@ -3301,11 +3301,11 @@ stamps:
 
 ## ev.voyage.south4_5ad.after0
 
-门终于能开了。姐妹俩进门都费了好大劲，谁也舍不得踩对方的脚。
+门终于能开了。姐妹俩进门都费了好大劲，谁也舍不得踩对方的脚。门外，两双鞋倒是挨得好好的。
 
 ## ev.voyage.south4_5ad.title
 
-故港的门楣
+进一扇门
 
 ## ev.voyage.south4_5ad.body
 
@@ -3355,7 +3355,7 @@ stamps:
 
 萨米拉来了。见到妹妹，她先问猫生了几只。
 
-→ 哈剌图（盖勒哈特） · 顺风号的新主人
+→ 哈剌图（盖勒哈特） · 今夜满员
 
 ## ev.voyage.south4_4b.act1
 
@@ -3365,7 +3365,7 @@ stamps:
 
 努拉抱着拓样睡了一夜，纸上的脚趾蹭到了她脸上。
 
-→ 哈剌图（盖勒哈特） · 顺风号的新主人
+→ 哈剌图（盖勒哈特） · 袖口的炭灰
 
 ## ev.voyage.south4_4b.title
 
@@ -3385,7 +3385,7 @@ stamps:
 
 ## ev.voyage.south4_5bc.title
 
-顺风号的新主人
+今夜满员
 
 ## ev.voyage.south4_5bc.body
 
@@ -3401,7 +3401,7 @@ stamps:
 
 ## ev.voyage.south4_5bd.title
 
-顺风号的新主人
+袖口的炭灰
 
 ## ev.voyage.south4_5bd.body
 
@@ -3433,7 +3433,7 @@ stamps:
 
 ## ev.voyage.south5_1.body
 
-洞古剌河渡，老妇麦莱姆替往圣地去的朝客收口信。人太多，她只记得下半数。“你帮我记人名，还是记他们要说的话？”
+洞古剌河渡，老妇麦莱姆替往圣地去的朝客收口信。人太多，她只记得下半数。“你帮我记人名，还是记他们要说的话？”她收口信有个怪规矩，一声“娘”也得记清是谁喊的。
 
 ## ev.voyage.south5_2a.act0
 
@@ -3479,7 +3479,7 @@ stamps:
 
 他说：“娘，我学会爬枣树了。”你忍住没问他今年几岁。
 
-→ 佩特拉 · 会爬树的老人
+→ 佩特拉 · 树上的人
 
 ## ev.voyage.south5_4a.act1
 
@@ -3489,7 +3489,7 @@ stamps:
 
 女孩攀上父亲的肩，替他说出“娘”。老人把脸埋进她裙角。
 
-→ 佩特拉 · 会爬树的老人
+→ 佩特拉 · 姨婆的臂弯
 
 ## ev.voyage.south5_4a.title
 
@@ -3509,7 +3509,7 @@ stamps:
 
 ## ev.voyage.south5_5ac.title
 
-会爬树的老人
+树上的人
 
 ## ev.voyage.south5_5ac.body
 
@@ -3525,7 +3525,7 @@ stamps:
 
 ## ev.voyage.south5_5ad.title
 
-会爬树的老人
+姨婆的臂弯
 
 ## ev.voyage.south5_5ad.body
 
@@ -3575,7 +3575,7 @@ stamps:
 
 他把脚伸进鞋里。“那我就能安心去北边做工了。”
 
-→ 佩特拉 · 回程有人带话吗
+→ 佩特拉 · 两封回话
 
 ## ev.voyage.south5_4b.act1
 
@@ -3585,7 +3585,7 @@ stamps:
 
 他盯着你的嘴看了好久。“我想再问她一遍。到北边交完羊，我就往回走。”
 
-→ 佩特拉 · 回程有人带话吗
+→ 佩特拉 · 峡口的练习
 
 ## ev.voyage.south5_4b.title
 
@@ -3605,7 +3605,7 @@ stamps:
 
 ## ev.voyage.south5_5bc.title
 
-回程有人带话吗
+两封回话
 
 ## ev.voyage.south5_5bc.body
 
@@ -3617,11 +3617,11 @@ stamps:
 
 ## ev.voyage.south5_5bd.after0
 
-他挑了个同行的老头练习。峡口传来两声响亮的“娘”，你和麦莱姆都回了头。
+他挑了个同行的老头练习。峡口传来两声响亮的“娘”，你和麦莱姆都回了头。“坏了。”她说，“刚才哪声是谁的？”
 
 ## ev.voyage.south5_5bd.title
 
-回程有人带话吗
+峡口的练习
 
 ## ev.voyage.south5_5bd.body
 
@@ -3653,7 +3653,7 @@ stamps:
 
 ## ev.voyage.west1_1.body
 
-亚历山大港，露琪娅把一双空鞋摆上跳板。“父亲死在海上。他走了半辈子才走到这儿。”领队催你报人数。
+亚历山大港，露琪娅把一双空鞋摆上跳板。“父亲死在海上。他走了半辈子才走到这儿。”领队催你报人数。露琪娅把两只鞋尖摆齐，又挪歪了一只。“爹站着就这样。”
 
 ## ev.voyage.west1_2a.act0
 
@@ -3699,7 +3699,7 @@ stamps:
 
 她把木片留在墙上，空手回到你身边。
 
-→ 阿卡 · 回程的铺位
+→ 阿卡 · 只订一张铺
 
 ## ev.voyage.west1_4a.act1
 
@@ -3709,7 +3709,7 @@ stamps:
 
 洗衣妇、鞋匠、你和她。写到最后一行，木片只够画只歪十字。
 
-→ 阿卡 · 回程的铺位
+→ 阿卡 · 歪一点的手艺
 
 ## ev.voyage.west1_4a.title
 
@@ -3725,11 +3725,11 @@ stamps:
 
 ## ev.voyage.west1_5ac.after0
 
-船板摇晃，一双鞋轻轻相碰。这回露琪娅只要了一张铺。
+船板摇晃，一双鞋轻轻相碰。这回露琪娅只要了一张铺。临睡前，她伸出脚，把其中一只轻轻拨歪。
 
 ## ev.voyage.west1_5ac.title
 
-回程的铺位
+只订一张铺
 
 ## ev.voyage.west1_5ac.body
 
@@ -3745,7 +3745,7 @@ stamps:
 
 ## ev.voyage.west1_5ad.title
 
-回程的铺位
+歪一点的手艺
 
 ## ev.voyage.west1_5ad.body
 
@@ -3795,7 +3795,7 @@ stamps:
 
 她收起木楦，穿针时扎了两回手。
 
-→ 阿卡 · 鞋匠的女儿
+→ 阿卡 · 得留一点空
 
 ## ev.voyage.west1_4b.act1
 
@@ -3805,7 +3805,7 @@ stamps:
 
 小脚印被大脚印圈住。她把纸折起，正好垫平鞋跟。
 
-→ 阿卡 · 鞋匠的女儿
+→ 阿卡 · 鞋底的落款
 
 ## ev.voyage.west1_4b.title
 
@@ -3825,7 +3825,7 @@ stamps:
 
 ## ev.voyage.west1_5bc.title
 
-鞋匠的女儿
+得留一点空
 
 ## ev.voyage.west1_5bc.body
 
@@ -3841,7 +3841,7 @@ stamps:
 
 ## ev.voyage.west1_5bd.title
 
-鞋匠的女儿
+鞋底的落款
 
 ## ev.voyage.west1_5bd.body
 
@@ -3873,7 +3873,7 @@ stamps:
 
 ## ev.voyage.west2_1.body
 
-阿卡港有人退了一匹蓝布。“我要海的颜色。”染匠萨米娅把布塞给你。“哪天的海？什么时辰？”
+阿卡港有人退了一匹蓝布。“我要海的颜色。”染匠萨米娅把布塞给你。“哪天的海？什么时辰？”说着，她把布的一端举到日头底下，另一端藏进你的影子。
 
 ## ev.voyage.west2_2a.act0
 
@@ -3919,7 +3919,7 @@ stamps:
 
 框子比你俩的包袱还沉。她卸下自己的染锅，才空出背它的地方。
 
-→ 昂都城（安条克） · 山里的浪头
+→ 昂都城（安条克） · 蓝坡上的白羊
 
 ## ev.voyage.west2_4a.act1
 
@@ -3929,7 +3929,7 @@ stamps:
 
 颜色一洗就掉，白布上只留下一圈淡影。她把湿布覆到脸上，长长叹气。
 
-→ 昂都城（安条克） · 山里的浪头
+→ 昂都城（安条克） · 一院海水
 
 ## ev.voyage.west2_4a.title
 
@@ -3949,7 +3949,7 @@ stamps:
 
 ## ev.voyage.west2_5ac.title
 
-山里的浪头
+蓝坡上的白羊
 
 ## ev.voyage.west2_5ac.body
 
@@ -3961,11 +3961,11 @@ stamps:
 
 ## ev.voyage.west2_5ad.after0
 
-布鼓起来又落下，遮住整座院子。买主抹了把脸。“刚才那一下，我差点憋住气。”
+布鼓起来又落下，遮住整座院子。买主抹了把脸。“刚才那一下，我差点憋住气。”你站在原地没动，影子已经从海这边渡到了那边。
 
 ## ev.voyage.west2_5ad.title
 
-山里的浪头
+一院海水
 
 ## ev.voyage.west2_5ad.body
 
@@ -3987,7 +3987,7 @@ stamps:
 
 ## ev.voyage.west2_2b.body
 
-大马士革的染院里，十二条蓝布挂成了帘。萨米娅只肯再开一缸靛。
+大马士革的染院里，十二条蓝布挂成了帘。萨米娅只肯再开一缸蓝靛。
 
 ## ev.voyage.west2_3b.act0
 
@@ -4015,7 +4015,7 @@ stamps:
 
 她拆下自己的半条正午，塞给最后一个上船的小工。
 
-→ 昂都城（安条克） · 买主要的颜色
+→ 昂都城（安条克） · 学打活结
 
 ## ev.voyage.west2_4b.act1
 
@@ -4025,7 +4025,7 @@ stamps:
 
 正中少了两片。她从腕上解下一片补好，另一处仍透着亮。
 
-→ 昂都城（安条克） · 买主要的颜色
+→ 昂都城（安条克） · 正午的浪
 
 ## ev.voyage.west2_4b.title
 
@@ -4045,7 +4045,7 @@ stamps:
 
 ## ev.voyage.west2_5bc.title
 
-买主要的颜色
+学打活结
 
 ## ev.voyage.west2_5bc.body
 
@@ -4061,7 +4061,7 @@ stamps:
 
 ## ev.voyage.west2_5bd.title
 
-买主要的颜色
+正午的浪
 
 ## ev.voyage.west2_5bd.body
 
@@ -4093,7 +4093,7 @@ stamps:
 
 ## ev.voyage.west3_1.body
 
-的黎波里的穆萨把头骡的铃塞给你。“我耳朵坏了。东家听见我问第三遍，准把赶队的活收回去。”
+的黎波里的穆萨把头骡的铃塞给你。“我耳朵坏了。东家听见我问第三遍，准把赶队的活收回去。”骡子拿鼻尖拱拱他合起的两手，乖乖停住了。
 
 ## ev.voyage.west3_2a.act0
 
@@ -4129,7 +4129,7 @@ stamps:
 
 ## ev.voyage.west3_3a.body
 
-埃德萨池边，头骡朝左转耳。左边有群孩子正学赶队人吹哨。
+埃德萨池边，头骡朝左转耳。左边有群孩子正学骡队的赶队人吹哨。
 
 ## ev.voyage.west3_4a.act0
 
@@ -4139,7 +4139,7 @@ stamps:
 
 东家留下老骡，收回穆萨的领队杖。“到了海边再算你这笔账。”
 
-→ 特拉佩宗（特拉布宗） · 海浪盖过哨声
+→ 特拉佩宗（特拉布宗） · 回程的领队
 
 ## ev.voyage.west3_4a.act1
 
@@ -4149,7 +4149,7 @@ stamps:
 
 小骡跟着哨声跑，老骡被留在市集。穆萨一路没看你。
 
-→ 特拉佩宗（特拉布宗） · 海浪盖过哨声
+→ 特拉佩宗（特拉布宗） · 磨白的缰绳
 
 ## ev.voyage.west3_4a.title
 
@@ -4169,7 +4169,7 @@ stamps:
 
 ## ev.voyage.west3_5ac.title
 
-海浪盖过哨声
+回程的领队
 
 ## ev.voyage.west3_5ac.body
 
@@ -4185,7 +4185,7 @@ stamps:
 
 ## ev.voyage.west3_5ad.title
 
-海浪盖过哨声
+磨白的缰绳
 
 ## ev.voyage.west3_5ad.body
 
@@ -4235,7 +4235,7 @@ stamps:
 
 布一散开，整队头一次同时起步。你的肩头也多了两道红印。
 
-→ 特拉佩宗（特拉布宗） · 两手一合
+→ 特拉佩宗（特拉布宗） · 为谁拍手
 
 ## ev.voyage.west3_4b.act1
 
@@ -4245,7 +4245,7 @@ stamps:
 
 穆萨得爬上货堆发号。每过一道门，你都得叫他低头。
 
-→ 特拉佩宗（特拉布宗） · 两手一合
+→ 特拉佩宗（特拉布宗） · 码头收工
 
 ## ev.voyage.west3_4b.title
 
@@ -4265,7 +4265,7 @@ stamps:
 
 ## ev.voyage.west3_5bc.title
 
-两手一合
+为谁拍手
 
 ## ev.voyage.west3_5bc.body
 
@@ -4277,11 +4277,11 @@ stamps:
 
 ## ev.voyage.west3_5bd.after0
 
-他一落地就两手合拢。码头忽然空了一半，连别家的脚夫也收了工。
+他一落地就两手合拢。码头忽然空了一半，连别家的脚夫也收了工。头骡早把鼻子搁在他手上了。
 
 ## ev.voyage.west3_5bd.title
 
-两手一合
+码头收工
 
 ## ev.voyage.west3_5bd.body
 
@@ -4313,7 +4313,7 @@ stamps:
 
 ## ev.voyage.west4_1.body
 
-士麦那的画师黛芙妮替远嫁的妹妹画小像。画到一半，妹妹跑上了船。“她不愿叫素未谋面的丈夫挑相貌。”
+士麦那的画师黛芙妮替远嫁的妹妹画小像。画到一半，妹妹跑上了船。“她不愿叫素未谋面的丈夫挑相貌。”画角有颗小梨。妹妹走前，唯独叮嘱她别涂掉这个。
 
 ## ev.voyage.west4_2a.act0
 
@@ -4359,7 +4359,7 @@ stamps:
 
 “不会听话”写得最大。媒人捏着鼻子接下了。
 
-→ 喀法（费奥多西亚） · 门前那棵梨树
+→ 喀法（费奥多西亚） · 第二颗梨
 
 ## ev.voyage.west4_4a.act1
 
@@ -4369,7 +4369,7 @@ stamps:
 
 媒人甩袖走了。你们只好亲自带板上船。
 
-→ 喀法（费奥多西亚） · 门前那棵梨树
+→ 喀法（费奥多西亚） · 树后的账房
 
 ## ev.voyage.west4_4a.title
 
@@ -4389,7 +4389,7 @@ stamps:
 
 ## ev.voyage.west4_5ac.title
 
-门前那棵梨树
+第二颗梨
 
 ## ev.voyage.west4_5ac.body
 
@@ -4401,11 +4401,11 @@ stamps:
 
 ## ev.voyage.west4_5ad.after0
 
-新账房从树后探出头。“姐姐，这回能画我了吗？连树一起。”
+新账房从树后探出头。“姐姐，这回能画我了吗？连树一起。”黛芙妮先在纸角画了一颗小梨。
 
 ## ev.voyage.west4_5ad.title
 
-门前那棵梨树
+树后的账房
 
 ## ev.voyage.west4_5ad.body
 
@@ -4455,7 +4455,7 @@ stamps:
 
 她把行李拆了一遍，只带上自己的画箱。
 
-→ 喀法（费奥多西亚） · 先坐好，别笑
+→ 喀法（费奥多西亚） · 轮到你了
 
 ## ev.voyage.west4_4b.act1
 
@@ -4465,7 +4465,7 @@ stamps:
 
 颜色还湿，痣成了道黑泪。信使已经上船，追不回了。
 
-→ 喀法（费奥多西亚） · 先坐好，别笑
+→ 喀法（费奥多西亚） · 一颗真痣
 
 ## ev.voyage.west4_4b.title
 
@@ -4485,7 +4485,7 @@ stamps:
 
 ## ev.voyage.west4_5bc.title
 
-先坐好，别笑
+轮到你了
 
 ## ev.voyage.west4_5bc.body
 
@@ -4501,7 +4501,7 @@ stamps:
 
 ## ev.voyage.west4_5bd.title
 
-先坐好，别笑
+一颗真痣
 
 ## ev.voyage.west4_5bd.body
 
@@ -4533,7 +4533,7 @@ stamps:
 
 ## ev.voyage.west5_1.body
 
-特拉佩宗装船时，养蜂的瓦西里说蜂蜡筐里藏了窝活蜂。“女儿在北边等我教她分蜂。你听，已经先分了一窝。”
+特拉佩宗装船时，养蜂的瓦西里说蜂蜡筐里藏了窝活蜂。“女儿在北边等我教她分蜂。你听，已经先分了一窝。”他往箱盖上比了个歪歪的门洞。“她这么高时，老从这里往外瞧。”
 
 ## ev.voyage.west5_2a.act0
 
@@ -4579,7 +4579,7 @@ stamps:
 
 店主答应春天分蜂。瓦西里摘下空背带，揉了揉肩。
 
-→ 乞瓦（基辅） · 女儿的冬房
+→ 乞瓦（基辅） · 开春的约定
 
 ## ev.voyage.west5_4a.act1
 
@@ -4589,7 +4589,7 @@ stamps:
 
 你冻得直哆嗦。行笼里还响着沉沉的嗡声。
 
-→ 乞瓦（基辅） · 女儿的冬房
+→ 乞瓦（基辅） · 棉絮还给谁
 
 ## ev.voyage.west5_4a.title
 
@@ -4609,7 +4609,7 @@ stamps:
 
 ## ev.voyage.west5_5ac.title
 
-女儿的冬房
+开春的约定
 
 ## ev.voyage.west5_5ac.body
 
@@ -4625,7 +4625,7 @@ stamps:
 
 ## ev.voyage.west5_5ad.title
 
-女儿的冬房
+棉絮还给谁
 
 ## ev.voyage.west5_5ad.body
 
@@ -4675,7 +4675,7 @@ stamps:
 
 歪门越碰越歪，他把它护在两掌之间。
 
-→ 乞瓦（基辅） · 开课了，爹
+→ 乞瓦（基辅） · 桌子另一头
 
 ## ev.voyage.west5_4b.act1
 
@@ -4685,7 +4685,7 @@ stamps:
 
 蜡屋不见了。三根烛芯长短不齐，他修了一夜。
 
-→ 乞瓦（基辅） · 开课了，爹
+→ 乞瓦（基辅） · 蜂房的门
 
 ## ev.voyage.west5_4b.title
 
@@ -4705,7 +4705,7 @@ stamps:
 
 ## ev.voyage.west5_5bc.title
 
-开课了，爹
+桌子另一头
 
 ## ev.voyage.west5_5bc.body
 
@@ -4717,11 +4717,11 @@ stamps:
 
 ## ev.voyage.west5_5bd.after0
 
-女儿把笔递给他。“爹，咱家的蜂房怎么画？”烛光下，他先画了一扇歪门。
+女儿把笔递给他。“爹，咱家的蜂房怎么画？”烛光下，他先画了一扇歪门。门缝里，他又添了一双往外看的眼睛。
 
 ## ev.voyage.west5_5bd.title
 
-开课了，爹
+蜂房的门
 
 ## ev.voyage.west5_5bd.body
 
@@ -4753,7 +4753,7 @@ stamps:
 
 ## ev.voyage.west6_1.body
 
-大不里士客店，说笑话的哈桑张嘴只剩一口气。他在巴士拉跟老搭档约好，谁先逗笑对方，谁就给对方送终。他在桌上划字。“替我说。头一句，两个秃子上澡堂。”
+大不里士客店，说笑话的哈桑张嘴只剩一口气。他在巴士拉跟老搭档约好，谁先逗笑对方，谁就给对方送终。他在桌上划字。“替我说。头一句，两个秃子上澡堂。”他掏出一把梳子，往光脑门上郑重地梳了一下。
 
 ## ev.voyage.west6_2a.act0
 
@@ -4799,7 +4799,7 @@ stamps:
 
 墙外只有一群羊和一位没牙的牧人。牧人说，笑的那位刚往南走。
 
-→ 巴索拉（巴士拉） · 谁埋谁
+→ 巴索拉（巴士拉） · 梳子的归宿
 
 ## ev.voyage.west6_4a.act1
 
@@ -4809,7 +4809,7 @@ stamps:
 
 你对着拱顶也笑一声。哈桑听了半天，在约书上划去今天的日期。
 
-→ 巴索拉（巴士拉） · 谁埋谁
+→ 巴索拉（巴士拉） · 枣树下的坛子
 
 ## ev.voyage.west6_4a.title
 
@@ -4829,7 +4829,7 @@ stamps:
 
 ## ev.voyage.west6_5ac.title
 
-谁埋谁
+梳子的归宿
 
 ## ev.voyage.west6_5ac.body
 
@@ -4841,11 +4841,11 @@ stamps:
 
 ## ev.voyage.west6_5ad.after0
 
-回音断了。两个老头憋了一阵，同时破功。你把坛子埋进枣树下，算是送了终。
+回音断了。两个老头憋了一阵，同时破功。你把坛子埋进枣树下，算是送了终。临走，哈桑还把那把梳子插在土里，给坛子立了块碑。
 
 ## ev.voyage.west6_5ad.title
 
-谁埋谁
+枣树下的坛子
 
 ## ev.voyage.west6_5ad.body
 
@@ -4895,7 +4895,7 @@ stamps:
 
 剃完他只肯侧着脸见人，剩下半张脸一直在笑。
 
-→ 巴索拉（巴士拉） · 老搭档的另一边
+→ 巴索拉（巴士拉） · 水里那张脸
 
 ## ev.voyage.west6_4b.act1
 
@@ -4905,7 +4905,7 @@ stamps:
 
 切开的洋葱辣得你俩直哭。哈桑指着你的眼泪，连比了三个妙。
 
-→ 巴索拉（巴士拉） · 老搭档的另一边
+→ 巴索拉（巴士拉） · 半颗洋葱
 
 ## ev.voyage.west6_4b.title
 
@@ -4925,7 +4925,7 @@ stamps:
 
 ## ev.voyage.west6_5bc.title
 
-老搭档的另一边
+水里那张脸
 
 ## ev.voyage.west6_5bc.body
 
@@ -4941,7 +4941,7 @@ stamps:
 
 ## ev.voyage.west6_5bd.title
 
-老搭档的另一边
+半颗洋葱
 
 ## ev.voyage.west6_5bd.body
 
@@ -4973,7 +4973,7 @@ stamps:
 
 ## ev.voyage.inner1_1.body
 
-伊斯法罕，染工姊妹当街扯住一匹蓝布。姐姐要用它遮住妹妹出嫁的轿子，妹妹却说：“我要看路。”剪刀在你手上。
+伊斯法罕，染工姊妹当街扯住一匹蓝布。姐姐要用它遮住妹妹出嫁的轿子，妹妹却说：“我要看路。”剪刀在你手上。妹妹指尖一圈蓝。姐姐要给她擦，她却把手藏到了背后。
 
 ## ev.voyage.inner1_2a.act0
 
@@ -5019,7 +5019,7 @@ stamps:
 
 姐姐让你给海边的妹妹捎去第一份工样。
 
-→ 忽鲁谟斯 · 窗框的尺寸
+→ 忽鲁谟斯 · 歪窗留着
 
 ## ev.voyage.inner1_4a.act1
 
@@ -5029,7 +5029,7 @@ stamps:
 
 她们扭着手腕进了轿，一路争谁坐靠窗那边。
 
-→ 忽鲁谟斯 · 窗框的尺寸
+→ 忽鲁谟斯 · 哪一位新娘
 
 ## ev.voyage.inner1_4a.title
 
@@ -5049,7 +5049,7 @@ stamps:
 
 ## ev.voyage.inner1_5ac.title
 
-窗框的尺寸
+歪窗留着
 
 ## ev.voyage.inner1_5ac.body
 
@@ -5065,7 +5065,7 @@ stamps:
 
 ## ev.voyage.inner1_5ad.title
 
-窗框的尺寸
+哪一位新娘
 
 ## ev.voyage.inner1_5ad.body
 
@@ -5115,7 +5115,7 @@ stamps:
 
 她缝了整夜，给两个记号留了一样大的地方。
 
-→ 忽鲁谟斯 · 潮水洗过的山
+→ 忽鲁谟斯 · 两枚印纹
 
 ## ev.voyage.inner1_4b.act1
 
@@ -5125,7 +5125,7 @@ stamps:
 
 拇指刚抬起来，她就叫来人自己看清楚。
 
-→ 忽鲁谟斯 · 潮水洗过的山
+→ 忽鲁谟斯 · 棚外的客人
 
 ## ev.voyage.inner1_4b.title
 
@@ -5145,7 +5145,7 @@ stamps:
 
 ## ev.voyage.inner1_5bc.title
 
-潮水洗过的山
+两枚印纹
 
 ## ev.voyage.inner1_5bc.body
 
@@ -5157,11 +5157,11 @@ stamps:
 
 ## ev.voyage.inner1_5bd.after0
 
-棚里挤得转不开身。她退到街上，接了第一桩生意，替邻家小孩染一顶帽子。
+棚里挤得转不开身。她退到街上，接了第一桩生意，替邻家小孩染一顶帽子。孩子问蓝色牢不牢。她伸出那根手指。“洗了一路呢。”
 
 ## ev.voyage.inner1_5bd.title
 
-潮水洗过的山
+棚外的客人
 
 ## ev.voyage.inner1_5bd.body
 
@@ -5193,7 +5193,7 @@ stamps:
 
 ## ev.voyage.inner2_1.body
 
-科比南的磨镜人萨米把一块亮石塞给你。他父亲去世前嘱咐他拿它换一眼海。
+科比南的磨镜人萨米把一块亮石塞给你。他父亲去世前嘱咐他拿它换一眼海。“他连个海字都没见过，倒先学会了拿它哄我睡觉。”
 
 ## ev.voyage.inner2_2a.act0
 
@@ -5239,7 +5239,7 @@ stamps:
 
 孩子画了一大堆瓜，重得影子都沉下去了。
 
-→ 木鹿（梅尔夫） · 最后一排
+→ 木鹿（梅尔夫） · 末排收徒
 
 ## ev.voyage.inner2_4a.act1
 
@@ -5249,7 +5249,7 @@ stamps:
 
 卖瓜人说空船可没人看。萨米把镜子擦了三遍。
 
-→ 木鹿（梅尔夫） · 最后一排
+→ 木鹿（梅尔夫） · 门口看海
 
 ## ev.voyage.inner2_4a.title
 
@@ -5269,7 +5269,7 @@ stamps:
 
 ## ev.voyage.inner2_5ac.title
 
-最后一排
+末排收徒
 
 ## ev.voyage.inner2_5ac.body
 
@@ -5285,7 +5285,7 @@ stamps:
 
 ## ev.voyage.inner2_5ad.title
 
-最后一排
+门口看海
 
 ## ev.voyage.inner2_5ad.body
 
@@ -5335,7 +5335,7 @@ stamps:
 
 瓜农把最甜的一颗瓜剖给他，籽装了半壶。
 
-→ 木鹿（梅尔夫） · 留给井边的海
+→ 木鹿（梅尔夫） · 轮到海了
 
 ## ev.voyage.inner2_4b.act1
 
@@ -5345,7 +5345,7 @@ stamps:
 
 萨米把纸包夹进父亲的旧镜匣。
 
-→ 木鹿（梅尔夫） · 留给井边的海
+→ 木鹿（梅尔夫） · 掌心的颜色
 
 ## ev.voyage.inner2_4b.title
 
@@ -5365,7 +5365,7 @@ stamps:
 
 ## ev.voyage.inner2_5bc.title
 
-留给井边的海
+轮到海了
 
 ## ev.voyage.inner2_5bc.body
 
@@ -5377,11 +5377,11 @@ stamps:
 
 ## ev.voyage.inner2_5bd.after0
 
-掌中什么也没有。萨米把灰石往水里一放，一群孩子头一回看见了海的颜色。
+掌中什么也没有。萨米把灰石往水里一放，一群孩子头一回看见了海的颜色。有个孩子央他讲海有多大。萨米一开口，用的是父亲的腔调。
 
 ## ev.voyage.inner2_5bd.title
 
-留给井边的海
+掌心的颜色
 
 ## ev.voyage.inner2_5bd.body
 
@@ -5413,7 +5413,7 @@ stamps:
 
 ## ev.voyage.inner3_1.body
 
-木鹿的婚宴上，鼓手娜芝的左手总慢半拍。她瞧见你盯着，索性把鼓推过来。“我娘留下的曲子，你听得出少了什么？”
+木鹿的婚宴上，鼓手娜芝的左手总慢半拍。她瞧见你盯着，索性把鼓推过来。“我娘留下的曲子，你听得出少了什么？”她给左腕系了串小铃，却拿一绺羊毛堵着铃口。
 
 ## ev.voyage.inner3_2a.act0
 
@@ -5459,7 +5459,7 @@ stamps:
 
 徒弟约你们到下一个集市，看看踩出的第一卷毡。
 
-→ 鸦儿看（叶尔羌） · 圆圈合拢
+→ 鸦儿看（叶尔羌） · 歇脚的地方
 
 ## ev.voyage.inner3_4a.act1
 
@@ -5469,7 +5469,7 @@ stamps:
 
 老师傅把那张画着鞋圈的纸卷起来塞给你。“可别踩坏了脚。”
 
-→ 鸦儿看（叶尔羌） · 圆圈合拢
+→ 鸦儿看（叶尔羌） · 接住那只鞋
 
 ## ev.voyage.inner3_4a.title
 
@@ -5489,7 +5489,7 @@ stamps:
 
 ## ev.voyage.inner3_5ac.title
 
-圆圈合拢
+歇脚的地方
 
 ## ev.voyage.inner3_5ac.body
 
@@ -5505,7 +5505,7 @@ stamps:
 
 ## ev.voyage.inner3_5ad.title
 
-圆圈合拢
+接住那只鞋
 
 ## ev.voyage.inner3_5ad.body
 
@@ -5555,7 +5555,7 @@ stamps:
 
 娜芝借了件旧衣，试着学母亲当年的步子。
 
-→ 鸦儿看（叶尔羌） · 第四只手
+→ 鸦儿看（叶尔羌） · 给空位的礼
 
 ## ev.voyage.inner3_4b.act1
 
@@ -5565,7 +5565,7 @@ stamps:
 
 老妇人在旁边添了三个小字。“头一回。”
 
-→ 鸦儿看（叶尔羌） · 第四只手
+→ 鸦儿看（叶尔羌） · 整条街的拍子
 
 ## ev.voyage.inner3_4b.title
 
@@ -5585,7 +5585,7 @@ stamps:
 
 ## ev.voyage.inner3_5bc.title
 
-第四只手
+给空位的礼
 
 ## ev.voyage.inner3_5bc.body
 
@@ -5597,11 +5597,11 @@ stamps:
 
 ## ev.voyage.inner3_5bd.after0
 
-整条街响成一片。娜芝回喊：“怕呀！再来一回！”
+整条街响成一片。娜芝回喊：“怕呀！再来一回！”她咬着那绺羊毛，左腕的铃全响了。
 
 ## ev.voyage.inner3_5bd.title
 
-第四只手
+整条街的拍子
 
 ## ev.voyage.inner3_5bd.body
 
@@ -5633,7 +5633,7 @@ stamps:
 
 ## ev.voyage.inner4_1.body
 
-德里园丁哈桑要把女儿亲手栽的石榴送到她出嫁的山谷。驮架只有半人高。
+德里园丁哈桑要把女儿亲手栽的石榴送到她出嫁的山谷。驮架只有半人高。哈桑袖里还藏着一只空布袋。“她小时候，吃完总要数籽。”
 
 ## ev.voyage.inner4_2a.act0
 
@@ -5679,7 +5679,7 @@ stamps:
 
 哈桑拿剪刀的手这回没抖。
 
-→ 巴达哈伤 · 鞋带上的芽
+→ 巴达哈伤 · 窗边的房间
 
 ## ev.voyage.inner4_4a.act1
 
@@ -5689,7 +5689,7 @@ stamps:
 
 盐商借了个大背篓。哈桑给小树系紧了鞋带。
 
-→ 巴达哈伤 · 鞋带上的芽
+→ 巴达哈伤 · 鞋眼里的根
 
 ## ev.voyage.inner4_4a.title
 
@@ -5709,7 +5709,7 @@ stamps:
 
 ## ev.voyage.inner4_5ac.title
 
-鞋带上的芽
+窗边的房间
 
 ## ev.voyage.inner4_5ac.body
 
@@ -5725,7 +5725,7 @@ stamps:
 
 ## ev.voyage.inner4_5ad.title
 
-鞋带上的芽
+鞋眼里的根
 
 ## ev.voyage.inner4_5ad.body
 
@@ -5775,7 +5775,7 @@ stamps:
 
 盐商把小罐封严。“哪天想家，哪天再开。”
 
-→ 巴达哈伤 · 家里的味道
+→ 巴达哈伤 · 谁最想家
 
 ## ev.voyage.inner4_4b.act1
 
@@ -5785,7 +5785,7 @@ stamps:
 
 哈桑给自己留了一包。“我也得种点什么了。”
 
-→ 巴达哈伤 · 家里的味道
+→ 巴达哈伤 · 两行树
 
 ## ev.voyage.inner4_4b.title
 
@@ -5805,7 +5805,7 @@ stamps:
 
 ## ev.voyage.inner4_5bc.title
 
-家里的味道
+谁最想家
 
 ## ev.voyage.inner4_5bc.body
 
@@ -5817,11 +5817,11 @@ stamps:
 
 ## ev.voyage.inner4_5bd.after0
 
-父亲种下女儿那份，女儿种下父亲那份。以后谁来探望，都有一行树可看。
+父亲种下女儿那份，女儿种下父亲那份。以后谁来探望，都有一行树可看。旧布袋翻过来，袋角还缝着她头一回数对的数目。
 
 ## ev.voyage.inner4_5bd.title
 
-家里的味道
+两行树
 
 ## ev.voyage.inner4_5bd.body
 
@@ -5853,7 +5853,7 @@ stamps:
 
 ## ev.voyage.inner5_1.body
 
-喀什噶尔赶巴扎，旧帽摊上传来细细的哭声。掀起毡帽，里头一只还没睁眼的小猫。小贩阿梨认出是东去驼队那只花猫的崽。
+喀什噶尔赶巴扎，旧帽摊上传来细细的哭声。掀起毡帽，里头一只还没睁眼的小猫。小贩阿梨认出是东去驼队那只花猫的崽。阿梨翻过帽沿。“这块毡补了三回，倒头一回有客人住。”
 
 ## ev.voyage.inner5_2a.act0
 
@@ -5899,7 +5899,7 @@ stamps:
 
 她把白石放进毡帽，免得叫风吹走。
 
-→ 罗卜 · 谁认得谁
+→ 罗卜 · 先认帽子
 
 ## ev.voyage.inner5_4a.act1
 
@@ -5909,7 +5909,7 @@ stamps:
 
 驿卒借你一只破筐。“碰见它们，就说这里还缺个捉耗子的。”
 
-→ 罗卜 · 谁认得谁
+→ 罗卜 · 白班夜班
 
 ## ev.voyage.inner5_4a.title
 
@@ -5929,7 +5929,7 @@ stamps:
 
 ## ev.voyage.inner5_5ac.title
 
-谁认得谁
+先认帽子
 
 ## ev.voyage.inner5_5ac.body
 
@@ -5945,7 +5945,7 @@ stamps:
 
 ## ev.voyage.inner5_5ad.title
 
-谁认得谁
+白班夜班
 
 ## ev.voyage.inner5_5ad.body
 
@@ -5995,7 +5995,7 @@ stamps:
 
 孩子把杏核收回去，答应让你亲眼看粮囤。
 
-→ 罗卜 · 开场要等天黑
+→ 罗卜 · 轻一点脚步
 
 ## ev.voyage.inner5_4b.act1
 
@@ -6005,7 +6005,7 @@ stamps:
 
 姐姐纠正弟弟：“咱们是请角儿，哪有买角儿的。”
 
-→ 罗卜 · 开场要等天黑
+→ 罗卜 · 散戏洗脸
 
 ## ev.voyage.inner5_4b.title
 
@@ -6021,11 +6021,11 @@ stamps:
 
 ## ev.voyage.inner5_5bc.after0
 
-阿梨隔天来收帽钱，看见两颗脑袋挨着睡，又蹑手蹑脚地走了。
+阿梨隔天来收帽钱，看见两颗脑袋挨着睡，又蹑手蹑脚地走了。临走她在帽沿又添一块软毡。“两位客官，别嫌挤。”
 
 ## ev.voyage.inner5_5bc.title
 
-开场要等天黑
+轻一点脚步
 
 ## ev.voyage.inner5_5bc.body
 
@@ -6041,7 +6041,7 @@ stamps:
 
 ## ev.voyage.inner5_5bd.title
 
-开场要等天黑
+散戏洗脸
 
 ## ev.voyage.inner5_5bd.body
 
@@ -6293,7 +6293,7 @@ stamps:
 
 ## ev.voyage.inner7_1.body
 
-和林的赛马散了，老骑手巴图把马鞍放在地上，叫孙女乌云挑。她指向一匹连名次都没有的老白马。“它认得我娘出嫁那条路。”
+和林的赛马散了，老骑手巴图把马鞍放在地上，叫孙女乌云挑。她指向一匹连名次都没有的老白马。“它认得我娘出嫁那条路。”她长高了一头，偏要把去年的小袍穿在外面。“怕她认不出。”
 
 ## ev.voyage.inner7_2a.act0
 
@@ -6339,7 +6339,7 @@ stamps:
 
 女人收起画，顺着缰绳一直走到孩子面前。
 
-→ 燕京／大都（北京） · 比春天慢一点
+→ 燕京／大都（北京） · 画高一点
 
 ## ev.voyage.inner7_4a.act1
 
@@ -6349,7 +6349,7 @@ stamps:
 
 “它怕人碰耳朵。”乌云说。女人照着做了，过了许久才问能否同去大都。
 
-→ 燕京／大都（北京） · 比春天慢一点
+→ 燕京／大都（北京） · 最后一口草
 
 ## ev.voyage.inner7_4a.title
 
@@ -6369,7 +6369,7 @@ stamps:
 
 ## ev.voyage.inner7_5ac.title
 
-比春天慢一点
+画高一点
 
 ## ev.voyage.inner7_5ac.body
 
@@ -6381,11 +6381,11 @@ stamps:
 
 ## ev.voyage.inner7_5ad.after0
 
-她们挤在同一捆草上。白马慢慢嚼到最后，谁也没舍得起身去添。
+她们挤在同一捆草上。白马慢慢嚼到最后，谁也没舍得起身去添。母亲把小袍的袖口放长了一截，松针还别在膝头。
 
 ## ev.voyage.inner7_5ad.title
 
-比春天慢一点
+最后一口草
 
 ## ev.voyage.inner7_5ad.body
 
@@ -6435,7 +6435,7 @@ stamps:
 
 镜中老人先张了半天嘴。第一声对不起，台下掌声太响，谁也没听清。他又说了一遍。
 
-→ 燕京／大都（北京） · 第四句的唱法
+→ 燕京／大都（北京） · 灯留给谁
 
 ## ev.voyage.inner7_4b.act1
 
@@ -6445,7 +6445,7 @@ stamps:
 
 母亲先问乌云想不想上台。巴图在一边安安静静地把梳子递过去。
 
-→ 燕京／大都（北京） · 第四句的唱法
+→ 燕京／大都（北京） · 台沿上的一家人
 
 ## ev.voyage.inner7_4b.title
 
@@ -6465,7 +6465,7 @@ stamps:
 
 ## ev.voyage.inner7_5bc.title
 
-第四句的唱法
+灯留给谁
 
 ## ev.voyage.inner7_5bc.body
 
@@ -6481,7 +6481,7 @@ stamps:
 
 ## ev.voyage.inner7_5bd.title
 
-第四句的唱法
+台沿上的一家人
 
 ## ev.voyage.inner7_5bd.body
 

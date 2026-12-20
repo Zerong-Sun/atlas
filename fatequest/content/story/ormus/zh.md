@@ -426,7 +426,7 @@ stamps:
 
 ## ev.ev_ormus_b_followup.choice_2_result
 
-脚夫掀起另一道帘子。去科比南的领队就坐在后面喝茶，一句话也没漏听。
+脚夫掀起另一道帘子。去科比南的商队领队就坐在后面喝茶，一句话也没漏听。
 
 ## ev.ev_ormus_b_followup.choice_3
 

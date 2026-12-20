@@ -31,7 +31,7 @@ Voyage · The colt speaks
 
 ## ev.voyage.east1_1.body
 
-Summer tents come down in Shangdu. The horse troupe is heading south. Xiaoman’s voice cracks mid-whinny. “Which of you goes on tonight?”
+Summer tents come down in Shangdu. The horse troupe is heading south. Xiaoman’s voice cracks mid-whinny. “Which of you goes on tonight?” Xiaoman feels his throat. “If I grow up, can the foal grow up too?”
 
 ## ev.voyage.east1_2a.act0
 
@@ -77,17 +77,17 @@ Cut it and sit across the river
 
 Your first clap drowns in laughter. He stays on stage.
 
-→ Linju · Two ends of a horse
+→ Linju · Children at the back
 
 ## ev.voyage.east1_4a.act1
 
-Hand him the thread and wear the horse hide
+Give him the thread. Wear the hide
 
 ## ev.voyage.east1_4a.after1
 
 A tug brings you to your knees. For the first time he sings a whole scene in his new voice.
 
-→ Linju · Two ends of a horse
+→ Linju · Two lines on the bill
 
 ## ev.voyage.east1_4a.title
 
@@ -107,7 +107,7 @@ Applause breaks out behind you. The children ran to the back so he could hear th
 
 ## ev.voyage.east1_5ac.title
 
-Two ends of a horse
+Children at the back
 
 ## ev.voyage.east1_5ac.body
 
@@ -123,7 +123,7 @@ He pulls you into a bow. Head and tail each get a line on the bill.
 
 ## ev.voyage.east1_5ad.title
 
-Two ends of a horse
+Two lines on the bill
 
 ## ev.voyage.east1_5ad.body
 
@@ -173,7 +173,7 @@ Strike the joke from the bill
 
 He takes the bill away. Xiaoman rounds up an audience boat by boat.
 
-→ Linju · Saddle off
+→ Linju · A seat for the porter
 
 ## ev.voyage.east1_4b.act1
 
@@ -183,7 +183,7 @@ Make the master carry a load too
 
 The master carries Xiaoman to roars of laughter. By lap two he’s gasping.
 
-→ Linju · Saddle off
+→ Linju · How tall is the boss
 
 ## ev.voyage.east1_4b.title
 
@@ -203,7 +203,7 @@ Hands pass a stool all the way to the front, old porter and all. Xiaoman sings v
 
 ## ev.voyage.east1_5bc.title
 
-Saddle off
+A seat for the porter
 
 ## ev.voyage.east1_5bc.body
 
@@ -215,11 +215,11 @@ Stretch the master across two stools as the horse
 
 ## ev.voyage.east1_5bd.after0
 
-“I’m still growing,” says the greybeard. Xiaoman lifts his saddle. Nobody laughs.
+“I’m still growing,” says the greybeard. Xiaoman lifts his saddle. Nobody laughs. Xiaoman measures the old man with his palm. “Next year we can both play grown horses.”
 
 ## ev.voyage.east1_5bd.title
 
-Saddle off
+How tall is the boss
 
 ## ev.voyage.east1_5bd.body
 
@@ -251,7 +251,7 @@ Voyage · Last face on the bridge
 
 ## ev.voyage.east2_1.body
 
-Chengdu’s market closes. A portraitist’s daughter wants to find her father in the capital. Her only likeness is a sleeping sketch Mother wants hidden.
+Chengdu’s market closes. A portraitist’s daughter wants to find her father in the capital. Her only likeness is a sleeping sketch Mother wants hidden. Her name is Xin He. She remembers that the left corner of his mouth always moved first when he smiled.
 
 ## ev.voyage.east2_2a.act0
 
@@ -297,7 +297,7 @@ Copy the portrait too
 
 Xin He finishes the eyebrows. “Mother’s turn to look.”
 
-→ Yanjing / Dadu (Beijing) · Eyes open
+→ Yanjing / Dadu (Beijing) · Her aunt’s portfolio
 
 ## ev.voyage.east2_4a.act1
 
@@ -307,7 +307,7 @@ Lower the curtain and ask only for him
 
 The caretaker gives an address in the capital. Xin He rolls the sleeping face outwards.
 
-→ Yanjing / Dadu (Beijing) · Eyes open
+→ Yanjing / Dadu (Beijing) · Eyes open this time
 
 ## ev.voyage.east2_4a.title
 
@@ -323,11 +323,11 @@ Ask if her sister still draws
 
 ## ev.voyage.east2_5ac.after0
 
-“Me, every year.” Out come Mother’s drawings. Xin He meets her aunt and finally sees the whole family together on paper.
+“Me, every year.” Out come Mother’s drawings. Xin He meets her aunt and finally sees the whole family together on paper. She turns the sheets one by one. In every picture the smile begins on the left.
 
 ## ev.voyage.east2_5ac.title
 
-Eyes open
+Her aunt’s portfolio
 
 ## ev.voyage.east2_5ac.body
 
@@ -343,7 +343,7 @@ Ask what the child should call Xin He
 
 ## ev.voyage.east2_5ad.title
 
-Eyes open
+Eyes open this time
 
 ## ev.voyage.east2_5ad.body
 
@@ -393,7 +393,7 @@ Age the face as she remembers
 
 A bald crown. “What if he wears a hat?”
 
-→ Yanjing / Dadu (Beijing) · Wanted by portrait
+→ Yanjing / Dadu (Beijing) · Three bald heads
 
 ## ev.voyage.east2_4b.act1
 
@@ -403,7 +403,7 @@ Have Xin He add herself beside him
 
 Both left corners rise in the same smile. The elder smiles back.
 
-→ Yanjing / Dadu (Beijing) · Wanted by portrait
+→ Yanjing / Dadu (Beijing) · Room for a signature
 
 ## ev.voyage.east2_4b.title
 
@@ -423,7 +423,7 @@ Three bald heads. Xin He doubles up. The shortest laughs too, left corner rising
 
 ## ev.voyage.east2_5bc.title
 
-Wanted by portrait
+Three bald heads
 
 ## ev.voyage.east2_5bc.body
 
@@ -439,7 +439,7 @@ Bring the model forward
 
 ## ev.voyage.east2_5bd.title
 
-Wanted by portrait
+Room for a signature
 
 ## ev.voyage.east2_5bd.body
 
@@ -471,7 +471,7 @@ Voyage · Bride at the ferry
 
 ## ev.voyage.east3_1.body
 
-A bride slips shoes under her veil. “I want to race at Baoying. They’ll only take me there to marry.” Roll call ashore.
+A bride slips shoes under her veil. “I want to race at Baoying. They’ll only take me there to marry.” Roll call ashore. Both soles are wet. She tried the boat in secret before dawn.
 
 ## ev.voyage.east3_2a.act0
 
@@ -517,7 +517,7 @@ Unveil and confess
 
 She removes your flowers. “I must tell the groom’s family.”
 
-→ Paukin · Bride at the finish
+→ Paukin · Ask her name
 
 ## ev.voyage.east3_4a.act1
 
@@ -527,7 +527,7 @@ Recruit her on drum
 
 A tap on the sugar jar. Eight oars rise. You’re bride until the finish.
 
-→ Paukin · Bride at the finish
+→ Paukin · Who has the sticks
 
 ## ev.voyage.east3_4a.title
 
@@ -547,7 +547,7 @@ He wades in to push. “Ask my name before you board!” she calls.
 
 ## ev.voyage.east3_5ac.title
 
-Bride at the finish
+Ask her name
 
 ## ev.voyage.east3_5ac.body
 
@@ -563,7 +563,7 @@ Red silk flies. Cheers turn her way. The matchmaker hands you sticks. “Your tu
 
 ## ev.voyage.east3_5ad.title
 
-Bride at the finish
+Who has the sticks
 
 ## ev.voyage.east3_5ad.body
 
@@ -613,7 +613,7 @@ Send family ahead to explain
 
 Uncle leaves clutching the invitation. The bride faces a night journey.
 
-→ Paukin · Uncle speaks
+→ Paukin · An oar on the bank
 
 ## ev.voyage.east3_4b.act1
 
@@ -623,7 +623,7 @@ Send rowers to claim a lane
 
 Eight leave. Uncle folds the invitation into a boat and sets it afloat.
 
-→ Paukin · Uncle speaks
+→ Paukin · Terms across the water
 
 ## ev.voyage.east3_4b.title
 
@@ -639,11 +639,11 @@ Help the exhausted pilot ashore
 
 ## ev.voyage.east3_5bc.after0
 
-“Let her sleep,” says Uncle at last. She wakes to the groom learning to wrap oars on shore.
+“Let her sleep,” says Uncle at last. She wakes to the groom learning to wrap oars on shore. Xing’s wet shoes are drying in the sun beside him.
 
 ## ev.voyage.east3_5bc.title
 
-Uncle speaks
+An oar on the bank
 
 ## ev.voyage.east3_5bc.body
 
@@ -659,7 +659,7 @@ Fish it out and read aloud
 
 ## ev.voyage.east3_5bd.title
 
-Uncle speaks
+Terms across the water
 
 ## ev.voyage.east3_5bd.body
 
@@ -691,7 +691,7 @@ Voyage · A bowl owed
 
 ## ev.voyage.east4_1.body
 
-At Huaiyin a skipper tastes Gui’s fish soup and smashes his bowl. “My late wife’s recipe. How dare you put your name on it?”
+At Huaiyin a skipper tastes Gui’s fish soup and smashes his bowl. “My late wife’s recipe. How dare you put your name on it?” Gui looks at the pieces. Her first question is whether he burnt his palm.
 
 ## ev.voyage.east4_2a.act0
 
@@ -737,7 +737,7 @@ Have them swap in public
 
 Gui says her teacher secretly added water too. He blushes.
 
-→ Nanghin (Anqing) · No names at dinner
+→ Nanghin (Anqing) · The other side of the signs
 
 ## ev.voyage.east4_4a.act1
 
@@ -747,7 +747,7 @@ Keep quiet and take mild soup aft
 
 Elders drain their bowls below. Above he still claims the true recipe.
 
-→ Nanghin (Anqing) · No names at dinner
+→ Nanghin (Anqing) · A pinch less salt
 
 ## ev.voyage.east4_4a.title
 
@@ -767,7 +767,7 @@ Neither cook wins. The backs of the signs together spell Soup.
 
 ## ev.voyage.east4_5ac.title
 
-No names at dinner
+The other side of the signs
 
 ## ev.voyage.east4_5ac.body
 
@@ -779,11 +779,11 @@ Add a chair for him
 
 ## ev.voyage.east4_5ad.after0
 
-He sits. Gui hands him unsalted broth and calls him her teacher’s husband for the first time.
+He sits. Gui hands him unsalted broth and calls him her teacher’s husband for the first time. He sets down the bowl and shows her his palm. “I didn’t burn it that day.”
 
 ## ev.voyage.east4_5ad.title
 
-No names at dinner
+A pinch less salt
 
 ## ev.voyage.east4_5ad.body
 
@@ -833,7 +833,7 @@ Ask for the whole argument
 
 Each wanted the other to open shop first. He studies his toes.
 
-→ Nanghin (Anqing) · New sign
+→ Nanghin (Anqing) · An old carving
 
 ## ev.voyage.east4_4b.act1
 
@@ -843,7 +843,7 @@ Have Gui recreate the soup
 
 She saves a clear bowl before salting. “Teacher’s comes out first.”
 
-→ Nanghin (Anqing) · New sign
+→ Nanghin (Anqing) · The first lesson
 
 ## ev.voyage.east4_4b.title
 
@@ -863,7 +863,7 @@ He hangs them flush. The childhood carving of Gui is whole again.
 
 ## ev.voyage.east4_5bc.title
 
-New sign
+An old carving
 
 ## ev.voyage.east4_5bc.body
 
@@ -879,7 +879,7 @@ Set her bowl before the new apprentice
 
 ## ev.voyage.east4_5bd.title
 
-New sign
+The first lesson
 
 ## ev.voyage.east4_5bd.body
 
@@ -897,7 +897,7 @@ Every passenger checks. Tong Jiu chokes out his shop name.
 
 ## ev.voyage.east5_1.act1
 
-Peel off the proof and pursue the books quietly
+Take the proof and follow quietly
 
 ## ev.voyage.east5_1.after1
 
@@ -911,7 +911,7 @@ Voyage · A missing day
 
 ## ev.voyage.east5_1.body
 
-At Guazhou a carver can’t find his birthday in the new almanac. Two hundred copies have sailed for Hangzhou. “If Master hears…”
+At Guazhou a carver can’t find his birthday in the new almanac. Two hundred copies have sailed for Hangzhou. “If Master hears…” A grain of sticky rice clings to his cuff. Only this morning his master promised him rice dumplings.
 
 ## ev.voyage.east5_2a.act0
 
@@ -957,17 +957,17 @@ Have Tong sign a clean copy
 
 Tong tries three times. Master takes back his carving tools.
 
-→ Kinsay · One extra stroke
+→ Kinsay · Count to nine
 
 ## ev.voyage.east5_4a.act1
 
-Ask Master to head it with the shop name
+Ask for the shop name on top
 
 ## ev.voyage.east5_4a.after1
 
 Master takes the sign down for tracing. “We’ll be answering for this a while.”
 
-→ Kinsay · One extra stroke
+→ Kinsay · The empty square
 
 ## ev.voyage.east5_4a.title
 
@@ -987,7 +987,7 @@ Tong draws nine dumplings and laughs. Master returns his tools. “Carve the bow
 
 ## ev.voyage.east5_5ac.title
 
-One extra stroke
+Count to nine
 
 ## ev.voyage.east5_5ac.body
 
@@ -999,11 +999,11 @@ Hang both calendars together
 
 ## ev.voyage.east5_5ad.after0
 
-The crowd finds the lost day. Master points. “What do you want for your birthday?”
+The crowd finds the lost day. Master points. “What do you want for your birthday?” Tong holds out his cuff. “You’ve bought the rice already.”
 
 ## ev.voyage.east5_5ad.title
 
-One extra stroke
+The empty square
 
 ## ev.voyage.east5_5ad.body
 
@@ -1053,7 +1053,7 @@ Print all the missing pages
 
 A mountain of paper. “Two hundred more doors.”
 
-→ Kinsay · A day returned
+→ Kinsay · An inch to one side
 
 ## ev.voyage.east5_4b.act1
 
@@ -1063,7 +1063,7 @@ Print a public confession
 
 He carves everything, even your lie to the pilot.
 
-→ Kinsay · A day returned
+→ Kinsay · On equal footing
 
 ## ev.voyage.east5_4b.title
 
@@ -1083,7 +1083,7 @@ He pastes the page an inch off centre. “To remind me I made an extra trip.”
 
 ## ev.voyage.east5_5bc.title
 
-A day returned
+An inch to one side
 
 ## ev.voyage.east5_5bc.body
 
@@ -1099,7 +1099,7 @@ Own up before the crowd
 
 ## ev.voyage.east5_5bd.title
 
-A day returned
+On equal footing
 
 ## ev.voyage.east5_5bd.body
 
@@ -1351,7 +1351,7 @@ Voyage · Wanted, two hind legs
 
 ## ev.voyage.south1_1.body
 
-As the fair ends in Pagan, Min drops a cloth elephant over your head. “My partner went home to plant rice. We still owe a show overseas.”
+As the fair ends in Pagan, Min drops a cloth elephant over your head. “My partner went home to plant rice. We still owe a show overseas.” The cloth tail flicks your nose. Min calls that the most important line of the play.
 
 ## ev.voyage.south1_2a.act0
 
@@ -1397,7 +1397,7 @@ Carry the smallest boy
 
 Settled astride you, he sings in words neither of you knows.
 
-→ Samara · Stand up for the bow
+→ Samara · The carriers’ call
 
 ## ev.voyage.south1_4a.act1
 
@@ -1407,7 +1407,7 @@ Sew it shut and let him lead
 
 The boy leads through the market. Even Min must take orders.
 
-→ Samara · Stand up for the bow
+→ Samara · A bow down the street
 
 ## ev.voyage.south1_4a.title
 
@@ -1427,7 +1427,7 @@ A porter’s chant for changing shoulders. On cue Min takes the rear and gives y
 
 ## ev.voyage.south1_5ac.title
 
-Stand up for the bow
+The carriers’ call
 
 ## ev.voyage.south1_5ac.body
 
@@ -1443,7 +1443,7 @@ A long procession winds down the street. When Min’s turn comes he leads everyo
 
 ## ev.voyage.south1_5ad.title
 
-Stand up for the bow
+A bow down the street
 
 ## ev.voyage.south1_5ad.body
 
@@ -1493,7 +1493,7 @@ Take the tail and join the act
 
 The only joke is yours. Wait for Min to sing “king.”
 
-→ Samara · The little elephant lands
+→ Samara · Down comes the crown
 
 ## ev.voyage.south1_4b.act1
 
@@ -1503,7 +1503,7 @@ Stitch a fan tail to catch the wind
 
 No wind, no wag. Min moves the show outside.
 
-→ Samara · The little elephant lands
+→ Samara · Until he sleeps
 
 ## ev.voyage.south1_4b.title
 
@@ -1523,7 +1523,7 @@ The tail swipes off a paper crown. The envoy howls. Min draws your hand out for 
 
 ## ev.voyage.south1_5bc.title
 
-The little elephant lands
+Down comes the crown
 
 ## ev.voyage.south1_5bc.body
 
@@ -1535,11 +1535,11 @@ Pass it down for a puff of air
 
 ## ev.voyage.south1_5bd.after0
 
-Little mouths make the tail quiver. The child wakes and hugs the puppet. Min waits for sleep before winding up.
+Little mouths make the tail quiver. The child wakes and hugs the puppet. Min waits for sleep before winding up. As the tail slips away, the sleeping child wrinkles his nose.
 
 ## ev.voyage.south1_5bd.title
 
-The little elephant lands
+Until he sleeps
 
 ## ev.voyage.south1_5bd.body
 
@@ -1571,7 +1571,7 @@ Voyage · Two names for Mother
 
 ## ev.voyage.south2_1.body
 
-Maya the ferrywoman hears that the son she left on the pearl coast twenty years ago is marrying. “What will he call me?”
+Maya the ferrywoman hears that the son she left on the pearl coast twenty years ago is marrying. “What will he call me?” She pours two cups of water before remembering she has just one passenger.
 
 ## ev.voyage.south2_2a.act0
 
@@ -1617,7 +1617,7 @@ Drill Maya on the stories
 
 At the storm of his seventh year even happy memories sound like grief.
 
-→ Maabar · Fourth cup
+→ Maabar · Begin at eight
 
 ## ev.voyage.south2_4a.act1
 
@@ -1627,7 +1627,7 @@ Ask the nurse to speak herself
 
 She agrees. “Where shall I sit then?” Maya asks.
 
-→ Maabar · Fourth cup
+→ Maabar · The man with the jug
 
 ## ev.voyage.south2_4a.title
 
@@ -1647,7 +1647,7 @@ Own your mistake
 
 ## ev.voyage.south2_5ac.title
 
-Fourth cup
+Begin at eight
 
 ## ev.voyage.south2_5ac.body
 
@@ -1663,7 +1663,7 @@ Anan follows with the pot. “Let me serve this one.” Maya receives it with bo
 
 ## ev.voyage.south2_5ad.title
 
-Fourth cup
+The man with the jug
 
 ## ev.voyage.south2_5ad.body
 
@@ -1713,7 +1713,7 @@ Put the bracelet in the box
 
 The lid shuts. Maya is just the boatwoman again.
 
-→ Maabar · Last ferry
+→ Maabar · Share the seat
 
 ## ev.voyage.south2_4b.act1
 
@@ -1723,7 +1723,7 @@ Return it to Maya to decide
 
 She slips it on her wrist, covers it with her sleeve, then lets it show.
 
-→ Maabar · Last ferry
+→ Maabar · One more knot
 
 ## ev.voyage.south2_4b.title
 
@@ -1739,11 +1739,11 @@ Call Maya around
 
 ## ev.voyage.south2_5bc.after0
 
-He wades aboard. “Teach me to row.” Maya shifts half a seat.
+He wades aboard. “Teach me to row.” Maya shifts half a seat. This time Maya pours two cups and tips neither back.
 
 ## ev.voyage.south2_5bc.title
 
-Last ferry
+Share the seat
 
 ## ev.voyage.south2_5bc.body
 
@@ -1759,7 +1759,7 @@ He ties and unties it. Only when the guests are gone do you hear the long last n
 
 ## ev.voyage.south2_5bd.title
 
-Last ferry
+One more knot
 
 ## ev.voyage.south2_5bd.body
 
@@ -1791,7 +1791,7 @@ Voyage · The lost nose
 
 ## ev.voyage.south3_1.body
 
-Maha the Quilon inspector mistakes ginger for pepper. “Fever gone, nose gone,” whispers his apprentice Kira. “Who’ll take him to the Cambay contest?”
+Maha the Quilon inspector mistakes ginger for pepper. “Fever gone, nose gone,” whispers his apprentice Kira. “Who’ll take him to the Cambay contest?” Kira tries her master’s long auction cry. Half a line and she is blushing.
 
 ## ev.voyage.south3_2a.act0
 
@@ -1837,7 +1837,7 @@ Have Maha teach her trade language
 
 Overnight she masters his drawl. Even the cough.
 
-→ Cambaet · Eyes shut
+→ Cambaet · Two cries
 
 ## ev.voyage.south3_4a.act1
 
@@ -1847,7 +1847,7 @@ Go back to the growers
 
 Florists try sap on her hands. By dusk both hands bloom in colour.
 
-→ Cambaet · Eyes shut
+→ Cambaet · The dried stains
 
 ## ev.voyage.south3_4a.title
 
@@ -1867,7 +1867,7 @@ One drawls good, the other bad. Kira opens her eyes laughing. That sound is hers
 
 ## ev.voyage.south3_5ac.title
 
-Eyes shut
+Two cries
 
 ## ev.voyage.south3_5ac.body
 
@@ -1883,7 +1883,7 @@ One streak dries red, the other yellow. The judge turns the label and writes two
 
 ## ev.voyage.south3_5ad.title
 
-Eyes shut
+The dried stains
 
 ## ev.voyage.south3_5ad.body
 
@@ -1933,7 +1933,7 @@ Enter to confess
 
 Maha pins on his badge. “All seven sneezes. Don’t leave one out.”
 
-→ Cambaet · The eighth sneeze
+→ Cambaet · A few grains apart
 
 ## ev.voyage.south3_4b.act1
 
@@ -1943,7 +1943,7 @@ Send Kira in and explain outside
 
 Kira signs and tears off your half. “No hiding.”
 
-→ Cambaet · The eighth sneeze
+→ Cambaet · Behind the curtain
 
 ## ev.voyage.south3_4b.title
 
@@ -1959,11 +1959,11 @@ Put pepper in both his palms
 
 ## ev.voyage.south3_5bc.after0
 
-Maha feels a difference of a few grains. The judge slides him the scales. Weight alone this time.
+Maha feels a difference of a few grains. The judge slides him the scales. Weight alone this time. Calling the weight, he draws out the last note again. Kira finishes the cry.
 
 ## ev.voyage.south3_5bc.title
 
-The eighth sneeze
+A few grains apart
 
 ## ev.voyage.south3_5bc.body
 
@@ -1979,7 +1979,7 @@ Maha teaches them to feel damp. A sneeze behind the curtain. Master and pupil sh
 
 ## ev.voyage.south3_5bd.title
 
-The eighth sneeze
+Behind the curtain
 
 ## ev.voyage.south3_5bd.body
 
@@ -2011,7 +2011,7 @@ Voyage · The crew breaks up
 
 ## ev.voyage.south4_1.body
 
-The ebb strands an old ship in Cambay mud. The owner’s daughters pull at your sleeves. One wants the name taken home. The other wants the cat.
+The ebb strands an old ship in Cambay mud. The owner’s daughters pull at your sleeves. One wants the name taken home. The other wants the cat. Nura is barefoot. Her sister Samira carries both pairs of shoes and refuses to put hers on first.
 
 ## ev.voyage.south4_2a.act0
 
@@ -2057,7 +2057,7 @@ Admit your cut and leave the gap
 
 Samira sands the edge. “All those years quarrelling. Now I know what’s missing.”
 
-→ Calatu · Lintel at home
+→ Calatu · Foot to foot
 
 ## ev.voyage.south4_4a.act1
 
@@ -2067,7 +2067,7 @@ Find Nura for a fresh print
 
 You catch her at a fish stall. Nura stamps one foot in clay and sulks with the other aloft.
 
-→ Calatu · Lintel at home
+→ Calatu · Through one door
 
 ## ev.voyage.south4_4a.title
 
@@ -2087,7 +2087,7 @@ You explain the cut. Nura steps beside it. “So small! No wonder I couldn’t k
 
 ## ev.voyage.south4_5ac.title
 
-Lintel at home
+Foot to foot
 
 ## ev.voyage.south4_5ac.body
 
@@ -2099,11 +2099,11 @@ Move both sets of prints to the sill
 
 ## ev.voyage.south4_5ad.after0
 
-The door opens. Getting inside takes ages. Neither will tread on the other’s feet.
+The door opens. Getting inside takes ages. Neither will tread on the other’s feet. Outside, the two pairs of shoes fit together just fine.
 
 ## ev.voyage.south4_5ad.title
 
-Lintel at home
+Through one door
 
 ## ev.voyage.south4_5ad.body
 
@@ -2153,7 +2153,7 @@ Fetch Samira to sort the marks
 
 Samira’s first question for her sister is how many kittens.
 
-→ Calatu · New owners
+→ Calatu · Full for the night
 
 ## ev.voyage.south4_4b.act1
 
@@ -2163,7 +2163,7 @@ Take a rubbing and leave the den
 
 Nura sleeps hugging the rubbing. By morning a toe marks her cheek.
 
-→ Calatu · New owners
+→ Calatu · Charcoal on a cuff
 
 ## ev.voyage.south4_4b.title
 
@@ -2183,7 +2183,7 @@ Three kittens choose berths. Their mother settles across two laps now side by si
 
 ## ev.voyage.south4_5bc.title
 
-New owners
+Full for the night
 
 ## ev.voyage.south4_5bc.body
 
@@ -2199,7 +2199,7 @@ Charcoal returns to its place. Samira recognises her foot and laughs as she wipe
 
 ## ev.voyage.south4_5bd.title
 
-New owners
+Charcoal on a cuff
 
 ## ev.voyage.south4_5bd.body
 
@@ -2217,7 +2217,7 @@ As you repeat a child’s name he runs after the boat. “That’s my grandfathe
 
 ## ev.voyage.south5_1.act1
 
-Learn messages and let her know the faces
+Learn the words. She knows the faces
 
 ## ev.voyage.south5_1.after1
 
@@ -2231,7 +2231,7 @@ Voyage · One sentence each
 
 ## ev.voyage.south5_1.body
 
-At Dongola ferry old Maryam takes messages for pilgrims bound for the holy cities. Too many for one memory. “Will you keep names or words?”
+At Dongola ferry old Maryam takes messages for pilgrims bound for the holy cities. Too many for one memory. “Will you keep names or words?” She has one strict rule. Even a single “Mother” must have a name to go with it.
 
 ## ev.voyage.south5_2a.act0
 
@@ -2277,7 +2277,7 @@ Memorise a reply for his aunt
 
 “Mother, I learnt to climb palms.” You refrain from asking his age.
 
-→ Petra · An old climber
+→ Petra · Up in the tree
 
 ## ev.voyage.south5_4a.act1
 
@@ -2287,7 +2287,7 @@ Teach the reply to his daughter
 
 On his shoulders the girl says “Mother” for him. The old man hides his face in her skirt.
 
-→ Petra · An old climber
+→ Petra · Arms below
 
 ## ev.voyage.south5_4a.title
 
@@ -2307,7 +2307,7 @@ His aunt laughs and calls up to the sky. “Sister, he stayed on this time!” M
 
 ## ev.voyage.south5_5ac.title
 
-An old climber
+Up in the tree
 
 ## ev.voyage.south5_5ac.body
 
@@ -2323,7 +2323,7 @@ The girl pushes off the trunk. Her great-aunt opens her arms. “Jump. I caught 
 
 ## ev.voyage.south5_5ad.title
 
-An old climber
+Arms below
 
 ## ev.voyage.south5_5ad.body
 
@@ -2373,7 +2373,7 @@ Quote her exactly. “I forgive him.”
 
 He slips on his shoes. “Then I can work up north in peace.”
 
-→ Petra · Any word going back?
+→ Petra · Two replies
 
 ## ev.voyage.south5_4b.act1
 
@@ -2383,7 +2383,7 @@ Show him the hesitation too
 
 He studies your mouth. “I’ll ask her myself. Once I deliver the sheep up north I’ll go back.”
 
-→ Petra · Any word going back?
+→ Petra · Rehearsal in the pass
 
 ## ev.voyage.south5_4b.title
 
@@ -2403,7 +2403,7 @@ Give Maryam the first sentence and take the next
 
 ## ev.voyage.south5_5bc.title
 
-Any word going back?
+Two replies
 
 ## ev.voyage.south5_5bc.body
 
@@ -2415,11 +2415,11 @@ Teach him to share names and words
 
 ## ev.voyage.south5_5bd.after0
 
-He recruits an old man to practise. Two loud calls of “Mother!” ring down the gorge. You and Maryam both turn.
+He recruits an old man to practise. Two loud calls of “Mother!” ring down the gorge. You and Maryam both turn. “Oh dear,” she says. “Which one was which?”
 
 ## ev.voyage.south5_5bd.title
 
-Any word going back?
+Rehearsal in the pass
 
 ## ev.voyage.south5_5bd.body
 
@@ -2427,7 +2427,7 @@ Sheep delivered, he waits at Petra’s gorge for a southbound caravan. Maryam re
 
 ## ev.voyage.west1_1.act0
 
-Count two and carry his shoes the whole way
+Count two and carry his shoes
 
 ## ev.voyage.west1_1.after0
 
@@ -2437,7 +2437,7 @@ The leader lays out two mats. All night Lucia leaves the second untouched.
 
 ## ev.voyage.west1_1.act1
 
-Count Lucia alone and save a secret footprint
+Count one. Keep his print in secret
 
 ## ev.voyage.west1_1.after1
 
@@ -2451,7 +2451,7 @@ Voyage · One pilgrim short
 
 ## ev.voyage.west1_1.body
 
-At Alexandria Lucia sets empty shoes on the plank. “Father died at sea. It took him half a lifetime to get here.” The leader wants a count.
+At Alexandria Lucia sets empty shoes on the plank. “Father died at sea. It took him half a lifetime to get here.” The leader wants a count. Lucia lines up the toes, then turns one out. “That’s how he stood.”
 
 ## ev.voyage.west1_2a.act0
 
@@ -2497,7 +2497,7 @@ Write her father’s name
 
 She leaves the slip on the wall and returns empty-handed.
 
-→ Acre · A berth home
+→ Acre · One berth
 
 ## ev.voyage.west1_4a.act1
 
@@ -2507,7 +2507,7 @@ List everyone who helped
 
 The washerwoman, the cobbler, you and her. Only room left for a crooked cross.
 
-→ Acre · A berth home
+→ Acre · A family slant
 
 ## ev.voyage.west1_4a.title
 
@@ -2523,11 +2523,11 @@ Tie both shoes to one pack strap
 
 ## ev.voyage.west1_5ac.after0
 
-The shoes tap together as the deck rolls. This time Lucia asks for one berth.
+The shoes tap together as the deck rolls. This time Lucia asks for one berth. Just before sleep she nudges one toe gently out of line.
 
 ## ev.voyage.west1_5ac.title
 
-A berth home
+One berth
 
 ## ev.voyage.west1_5ac.body
 
@@ -2543,7 +2543,7 @@ Patch the skipper’s shoe on the spot
 
 ## ev.voyage.west1_5ad.title
 
-A berth home
+A family slant
 
 ## ev.voyage.west1_5ad.body
 
@@ -2593,7 +2593,7 @@ Sew the pattern back inside his shoe
 
 She puts away the last and pricks her fingers twice threading the needle.
 
-→ Acre · The cobbler’s daughter
+→ Acre · Room to grow
 
 ## ev.voyage.west1_4b.act1
 
@@ -2603,7 +2603,7 @@ Trace her grown foot on fresh leather
 
 A small print inside a large one. Folded up, the paper levels the heel.
 
-→ Acre · The cobbler’s daughter
+→ Acre · Her own mark
 
 ## ev.voyage.west1_4b.title
 
@@ -2623,7 +2623,7 @@ The child runs off. Lucia calls after him in her father’s words. “Come back!
 
 ## ev.voyage.west1_5bc.title
 
-The cobbler’s daughter
+Room to grow
 
 ## ev.voyage.west1_5bc.body
 
@@ -2639,7 +2639,7 @@ She trims both soles to a perfect fit. For the first time she signs her work wit
 
 ## ev.voyage.west1_5bd.title
 
-The cobbler’s daughter
+Her own mark
 
 ## ev.voyage.west1_5bd.body
 
@@ -2671,7 +2671,7 @@ Voyage · Too blue
 
 ## ev.voyage.west2_1.body
 
-A bolt comes back at Acre. “I asked for the colour of the sea.” Samiya the dyer hands it to you. “What day? What hour?”
+A bolt comes back at Acre. “I asked for the colour of the sea.” Samiya the dyer hands it to you. “What day? What hour?” She lifts one end into the sun and hides the other in your shadow.
 
 ## ev.voyage.west2_2a.act0
 
@@ -2717,17 +2717,17 @@ Frame the pane as a window
 
 The frame outweighs your packs. She has to leave her dye pot to carry it.
 
-→ Antiochia · Breakers in the hills
+→ Antiochia · White sheep on blue
 
 ## ev.voyage.west2_4a.act1
 
-Match a pale dye bath to the blue shadow
+Dye it the colour of the shadow
 
 ## ev.voyage.west2_4a.after1
 
 The colour rinses away. Only a faint ring remains. She covers her face with damp linen and sighs.
 
-→ Antiochia · Breakers in the hills
+→ Antiochia · A courtyard of sea
 
 ## ev.voyage.west2_4a.title
 
@@ -2747,7 +2747,7 @@ White goats surge across a blue hill. Samiya laughs, clutching her back. “Don�
 
 ## ev.voyage.west2_5ac.title
 
-Breakers in the hills
+White sheep on blue
 
 ## ev.voyage.west2_5ac.body
 
@@ -2759,11 +2759,11 @@ Stretch the cloth and face him into the wind
 
 ## ev.voyage.west2_5ad.after0
 
-The cloth swells and drops over the yard. He wipes his face. “I nearly held my breath that time.”
+The cloth swells and drops over the yard. He wipes his face. “I nearly held my breath that time.” You stand still and watch your shadow cross the sea.
 
 ## ev.voyage.west2_5ad.title
 
-Breakers in the hills
+A courtyard of sea
 
 ## ev.voyage.west2_5ad.body
 
@@ -2813,7 +2813,7 @@ Distribute the rest by watch
 
 She unties her half of noon for the last deck boy.
 
-→ Antiochia · The colour he wanted
+→ Antiochia · A knot to undo
 
 ## ev.voyage.west2_4b.act1
 
@@ -2823,7 +2823,7 @@ Piece a whole day at sea together
 
 Two gaps in the middle. Her wristband fills one. Light pours through the other.
 
-→ Antiochia · The colour he wanted
+→ Antiochia · The noon wave
 
 ## ev.voyage.west2_4b.title
 
@@ -2843,7 +2843,7 @@ He practises three times. “He couldn’t even tie a slipknot when he went to s
 
 ## ev.voyage.west2_5bc.title
 
-The colour he wanted
+A knot to undo
 
 ## ev.voyage.west2_5bc.body
 
@@ -2859,7 +2859,7 @@ He hangs the cloth in his doorway. At noon a little wave crosses the room from e
 
 ## ev.voyage.west2_5bd.title
 
-The colour he wanted
+The noon wave
 
 ## ev.voyage.west2_5bd.body
 
@@ -2891,7 +2891,7 @@ Voyage · A bad habit
 
 ## ev.voyage.west3_1.body
 
-In Tripoli Musa hands you the lead mule’s bell. “My hearing’s going. Ask a third time and I lose the train.”
+In Tripoli Musa hands you the lead mule’s bell. “My hearing’s going. Ask a third time and I lose the train.” The mule nudges his folded hands with its muzzle and comes to a halt.
 
 ## ev.voyage.west3_2a.act0
 
@@ -2937,7 +2937,7 @@ Tell him who really hears the calls
 
 He keeps the mule but takes Musa’s staff. “We settle this at the sea.”
 
-→ Trebizond · Louder than whistles
+→ Trebizond · Lead us back
 
 ## ev.voyage.west3_4a.act1
 
@@ -2947,7 +2947,7 @@ Find a youngster that knows whistles
 
 The young mule follows the whistle. The old stays at market. Musa won’t look at you.
 
-→ Trebizond · Louder than whistles
+→ Trebizond · The faded reins
 
 ## ev.voyage.west3_4a.title
 
@@ -2967,7 +2967,7 @@ Musa leads by feel to the quay. The master faces him and slowly mouths, “You l
 
 ## ev.voyage.west3_5ac.title
 
-Louder than whistles
+Lead us back
 
 ## ev.voyage.west3_5ac.body
 
@@ -2983,7 +2983,7 @@ The youngster learns to follow. Musa strokes the worn reins. “Same market on t
 
 ## ev.voyage.west3_5ad.title
 
-Louder than whistles
+The faded reins
 
 ## ev.voyage.west3_5ad.body
 
@@ -3033,7 +3033,7 @@ Cut flags and shoulder loose goods
 
 The ranks move as one for the first time. Two welts rise on your shoulders.
 
-→ Trebizond · Hands together
+→ Trebizond · Who are they cheering
 
 ## ev.voyage.west3_4b.act1
 
@@ -3043,7 +3043,7 @@ Wrap a bale as one big flag
 
 Musa signals atop the bale. At every arch you remind him to duck.
 
-→ Trebizond · Hands together
+→ Trebizond · The end of the shift
 
 ## ev.voyage.west3_4b.title
 
@@ -3063,7 +3063,7 @@ Dozens clap together. Musa grins. “Who are they cheering for?”
 
 ## ev.voyage.west3_5bc.title
 
-Hands together
+Who are they cheering
 
 ## ev.voyage.west3_5bc.body
 
@@ -3075,11 +3075,11 @@ Form a ladder to help him down
 
 ## ev.voyage.west3_5bd.after0
 
-On landing he clasps his hands. Half the quay empties. Even other crews knock off.
+On landing he clasps his hands. Half the quay empties. Even other crews knock off. The lead mule has already rested its muzzle on his hands.
 
 ## ev.voyage.west3_5bd.title
 
-Hands together
+The end of the shift
 
 ## ev.voyage.west3_5bd.body
 
@@ -3111,7 +3111,7 @@ Voyage · Half a bride
 
 ## ev.voyage.west4_1.body
 
-In Smyrna Daphne paints her sister for a distant match. The girl bolts aboard a ship. “She won’t have a stranger picking her by looks.”
+In Smyrna Daphne paints her sister for a distant match. The girl bolts aboard a ship. “She won’t have a stranger picking her by looks.” There’s a tiny pear in the corner. Before she left, her sister made her promise to keep it.
 
 ## ev.voyage.west4_2a.act0
 
@@ -3157,7 +3157,7 @@ List her sister’s skills
 
 “Bad at obedience” takes up most space. The broker grudgingly accepts.
 
-→ Caffa · Pear at the gate
+→ Caffa · The second pear
 
 ## ev.voyage.west4_4a.act1
 
@@ -3167,7 +3167,7 @@ Paint an orchard and request work only
 
 The broker storms off. You carry the panel aboard yourselves.
 
-→ Caffa · Pear at the gate
+→ Caffa · Behind the pear tree
 
 ## ev.voyage.west4_4a.title
 
@@ -3187,7 +3187,7 @@ He pockets it and goes to tell Father the wedding is off. Daphne adds a second p
 
 ## ev.voyage.west4_5ac.title
 
-Pear at the gate
+The second pear
 
 ## ev.voyage.west4_5ac.body
 
@@ -3199,11 +3199,11 @@ Check the seed column
 
 ## ev.voyage.west4_5ad.after0
 
-The clerk peers round the tree. “Paint me now, sister? With the tree too.”
+The clerk peers round the tree. “Paint me now, sister? With the tree too.” Daphne begins with a tiny pear in the corner.
 
 ## ev.voyage.west4_5ad.title
 
-Pear at the gate
+Behind the pear tree
 
 ## ev.voyage.west4_5ad.body
 
@@ -3253,17 +3253,17 @@ Accompany Daphne to explain
 
 She unpacks and takes only her paintbox.
 
-→ Caffa · Sit still, no smiling
+→ Caffa · Your turn to sit
 
 ## ev.voyage.west4_4b.act1
 
-Wipe off the mole and return the portrait first
+Erase the mole. Return the portrait
 
 ## ev.voyage.west4_4b.after1
 
 Wet paint makes a black tear. The courier sails before you can fix it.
 
-→ Caffa · Sit still, no smiling
+→ Caffa · One real freckle
 
 ## ev.voyage.west4_4b.title
 
@@ -3283,7 +3283,7 @@ He sits obediently. Daphne selects a brush. “My turn to have a good look.”
 
 ## ev.voyage.west4_5bc.title
 
-Sit still, no smiling
+Your turn to sit
 
 ## ev.voyage.west4_5bc.body
 
@@ -3299,7 +3299,7 @@ The sisters collapse laughing. When you finish, one tiny mole remains.
 
 ## ev.voyage.west4_5bd.title
 
-Sit still, no smiling
+One real freckle
 
 ## ev.voyage.west4_5bd.body
 
@@ -3331,7 +3331,7 @@ Voyage · A humming ship
 
 ## ev.voyage.west5_1.body
 
-At Trebizond Vasili finds live bees in the wax. “My girl up north wants to learn to split a hive. They’ve done it themselves.”
+At Trebizond Vasili finds live bees in the wax. “My girl up north wants to learn to split a hive. They’ve done it themselves.” He traces a crooked doorway on the lid. “When she was this high she used to peep out there.”
 
 ## ev.voyage.west5_2a.act0
 
@@ -3377,7 +3377,7 @@ Leave the hamper for winter
 
 The host will split the hive in spring. Vasili slips off the straps and rubs his shoulders.
 
-→ Kiovia · His daughter’s winter room
+→ Kiovia · When spring comes
 
 ## ev.voyage.west5_4a.act1
 
@@ -3387,7 +3387,7 @@ Wrap the hamper in your coat lining
 
 You shiver. A low hum continues inside.
 
-→ Kiovia · His daughter’s winter room
+→ Kiovia · The borrowed padding
 
 ## ev.voyage.west5_4a.title
 
@@ -3407,7 +3407,7 @@ She hangs hers beside them. “We’ll fetch them together in spring.” Vasili 
 
 ## ev.voyage.west5_5ac.title
 
-His daughter’s winter room
+When spring comes
 
 ## ev.voyage.west5_5ac.body
 
@@ -3423,7 +3423,7 @@ A low hum rises. She stuffs the lining back into your coat. “In this family a 
 
 ## ev.voyage.west5_5ad.title
 
-His daughter’s winter room
+The borrowed padding
 
 ## ev.voyage.west5_5ad.body
 
@@ -3473,7 +3473,7 @@ Keep the model and crooked door
 
 The door sags further. He cups it in both hands.
 
-→ Kiovia · Class begins, Father
+→ Kiovia · Across the table
 
 ## ev.voyage.west5_4b.act1
 
@@ -3483,7 +3483,7 @@ Melt it into three candles
 
 The house is gone. He spends the night trimming uneven wicks.
 
-→ Kiovia · Class begins, Father
+→ Kiovia · The hive door
 
 ## ev.voyage.west5_4b.title
 
@@ -3503,7 +3503,7 @@ His daughter waits at the far end of the table. This time someone helps him out.
 
 ## ev.voyage.west5_5bc.title
 
-Class begins, Father
+Across the table
 
 ## ev.voyage.west5_5bc.body
 
@@ -3515,11 +3515,11 @@ Add a stool and invite him in
 
 ## ev.voyage.west5_5bd.after0
 
-“Father, draw our family hive.” She passes him the pen. By candlelight he starts with a crooked door.
+“Father, draw our family hive.” She passes him the pen. By candlelight he starts with a crooked door. In the gap he adds a pair of eyes peeping out.
 
 ## ev.voyage.west5_5bd.title
 
-Class begins, Father
+The hive door
 
 ## ev.voyage.west5_5bd.body
 
@@ -3551,7 +3551,7 @@ Voyage · One last joke
 
 ## ev.voyage.west6_1.body
 
-In Tabriz the comic Hasan loses his voice. He and his old partner in Basra vowed the first to make the other laugh would bury him. He traces a message. “Speak for me. Two bald men walk into a bathhouse.”
+In Tabriz the comic Hasan loses his voice. He and his old partner in Basra vowed the first to make the other laugh would bury him. He traces a message. “Speak for me. Two bald men walk into a bathhouse.” He takes out a comb and solemnly runs it over his bald head.
 
 ## ev.voyage.west6_2a.act0
 
@@ -3597,7 +3597,7 @@ Run out to identify him
 
 Sheep and a toothless herder. The man who laughed just went south, says the herder.
 
-→ Basora · Who buries whom
+→ Basora · A grave for a comb
 
 ## ev.voyage.west6_4a.act1
 
@@ -3607,7 +3607,7 @@ Blame the echo and ignore it
 
 You laugh up at the arch. Hasan listens, then crosses today’s date off the wager.
 
-→ Basora · Who buries whom
+→ Basora · The jar under the palm
 
 ## ev.voyage.west6_4a.title
 
@@ -3627,7 +3627,7 @@ The partner buries his comb in the other. Hasan rasps, “Two bald men walk into
 
 ## ev.voyage.west6_5ac.title
 
-Who buries whom
+A grave for a comb
 
 ## ev.voyage.west6_5ac.body
 
@@ -3639,11 +3639,11 @@ Stop the jar with the rolled wager
 
 ## ev.voyage.west6_5ad.after0
 
-The echo stops. Both men hold out, then crack together. You bury the jar under a date palm. Funeral done.
+The echo stops. Both men hold out, then crack together. You bury the jar under a date palm. Funeral done. Before leaving, Hasan plants his comb in the earth as a headstone for the jar.
 
 ## ev.voyage.west6_5ad.title
 
-Who buries whom
+The jar under the palm
 
 ## ev.voyage.west6_5ad.body
 
@@ -3693,7 +3693,7 @@ Shave half of Hasan’s beard
 
 He shows people only one side of his face. The hidden half keeps smiling.
 
-→ Basora · The other half
+→ Basora · The face in the water
 
 ## ev.voyage.west6_4b.act1
 
@@ -3703,7 +3703,7 @@ Sacrifice half an onion instead
 
 The cut onion brings tears to both pairs of eyes. Hasan points at yours and signals bravo three times.
 
-→ Basora · The other half
+→ Basora · Half an onion
 
 ## ev.voyage.west6_4b.title
 
@@ -3723,7 +3723,7 @@ A full beard appears in the river. Both laugh. The crowd insists the fellow in t
 
 ## ev.voyage.west6_5bc.title
 
-The other half
+The face in the water
 
 ## ev.voyage.west6_5bc.body
 
@@ -3739,7 +3739,7 @@ Hasan offers the other half. “At least let me finish crying!” They tear the 
 
 ## ev.voyage.west6_5bd.title
 
-The other half
+Half an onion
 
 ## ev.voyage.west6_5bd.body
 
@@ -3771,7 +3771,7 @@ Voyage · Half a night of blue
 
 ## ev.voyage.inner1_1.body
 
-Two dyers tug a blue cloth in Isfahan. One wants to curtain her sister’s bridal litter. The bride wants to see the road. You have the shears.
+Two dyers tug a blue cloth in Isfahan. One wants to curtain her sister’s bridal litter. The bride wants to see the road. You have the shears. The bride has a ring of blue on her finger. When her sister goes to wipe it, she hides her hand.
 
 ## ev.voyage.inner1_2a.act0
 
@@ -3811,23 +3811,23 @@ At Kerman children chase the silver scarf calling “Bride!” The sister blushe
 
 ## ev.voyage.inner1_4a.act0
 
-Take it for her and suggest an apprentice back home
+Suggest an apprentice back home
 
 ## ev.voyage.inner1_4a.after0
 
 She asks you to take the first apprentice sample to her sister by the sea.
 
-→ Ormus · Window size
+→ Ormus · Keep the crooked window
 
 ## ev.voyage.inner1_4a.act1
 
-Loop it round both wrists and invite them along
+Bind both wrists and invite them
 
 ## ev.voyage.inner1_4a.after1
 
 They squeeze inside, arguing over the window seat.
 
-→ Ormus · Window size
+→ Ormus · Which bride
 
 ## ev.voyage.inner1_4a.title
 
@@ -3847,7 +3847,7 @@ Offer to fix the stitch
 
 ## ev.voyage.inner1_5ac.title
 
-Window size
+Keep the crooked window
 
 ## ev.voyage.inner1_5ac.body
 
@@ -3863,7 +3863,7 @@ Two faces emerge. A child asks which one is the bride. Both answer.
 
 ## ev.voyage.inner1_5ad.title
 
-Window size
+Which bride
 
 ## ev.voyage.inner1_5ad.body
 
@@ -3913,7 +3913,7 @@ Suggest two marks side by side
 
 She sews through the night, giving equal space to both.
 
-→ Ormus · Mountains washed by tide
+→ Ormus · Two impressions
 
 ## ev.voyage.inner1_4b.act1
 
@@ -3923,7 +3923,7 @@ Help print her thumb in blue
 
 She lifts her thumb and summons the messenger to look.
 
-→ Ormus · Mountains washed by tide
+→ Ormus · The customer outside
 
 ## ev.voyage.inner1_4b.title
 
@@ -3943,7 +3943,7 @@ Both marks hold. She makes him repeat her own name before wrapping the rug.
 
 ## ev.voyage.inner1_5bc.title
 
-Mountains washed by tide
+Two impressions
 
 ## ev.voyage.inner1_5bc.body
 
@@ -3955,11 +3955,11 @@ Roll the vat inside
 
 ## ev.voyage.inner1_5bd.after0
 
-No room to turn. She steps outside and takes her first order, a neighbour’s child’s cap.
+No room to turn. She steps outside and takes her first order, a neighbour’s child’s cap. The child asks if the blue will hold. She shows him her finger. “I’ve washed it all the way here.”
 
 ## ev.voyage.inner1_5bd.title
 
-Mountains washed by tide
+The customer outside
 
 ## ev.voyage.inner1_5bd.body
 
@@ -3967,7 +3967,7 @@ Her new family found no room. She rents half a shed by the sea, a blue print on 
 
 ## ev.voyage.inner2_1.act0
 
-Trade the stone for steel and polish a mirror
+Trade for steel and make a mirror
 
 ## ev.voyage.inner2_1.after0
 
@@ -3991,7 +3991,7 @@ Voyage · A stone lighter than hills
 
 ## ev.voyage.inner2_1.body
 
-Sami the mirror maker of Cobinan gives you a stone. His father wanted it traded for a glimpse of the sea.
+Sami the mirror maker of Cobinan gives you a stone. His father wanted it traded for a glimpse of the sea. “He’d never even seen the word for sea. He still put me to sleep with stories of it.”
 
 ## ev.voyage.inner2_2a.act0
 
@@ -4037,7 +4037,7 @@ Let the children load her
 
 The children draw enough melons to sink a shadow.
 
-→ Merva · Back row
+→ Merva · Lessons in the back row
 
 ## ev.voyage.inner2_4a.act1
 
@@ -4047,7 +4047,7 @@ Keep a boat empty for Father
 
 The grower predicts an empty house. Sami polishes three times.
 
-→ Merva · Back row
+→ Merva · The sea at the door
 
 ## ev.voyage.inner2_4a.title
 
@@ -4067,7 +4067,7 @@ Children rescue the melons. Sami laughs in the back row and promises lessons tom
 
 ## ev.voyage.inner2_5ac.title
 
-Back row
+Lessons in the back row
 
 ## ev.voyage.inner2_5ac.body
 
@@ -4083,7 +4083,7 @@ Rest the ship on his knees
 
 ## ev.voyage.inner2_5ad.title
 
-Back row
+The sea at the door
 
 ## ev.voyage.inner2_5ad.body
 
@@ -4133,7 +4133,7 @@ Ask for seeds in exchange
 
 Seeds from the sweetest melon half fill the jug.
 
-→ Merva · A sea by the well
+→ Merva · Water for the sea
 
 ## ev.voyage.inner2_4b.act1
 
@@ -4143,7 +4143,7 @@ Wrap one last grain
 
 Sami tucks the packet in his father’s mirror case.
 
-→ Merva · A sea by the well
+→ Merva · Colour in a palm
 
 ## ev.voyage.inner2_4b.title
 
@@ -4163,7 +4163,7 @@ Sami calls the plot Sea. Today, the keeper tells the neighbours, it is time to w
 
 ## ev.voyage.inner2_5bc.title
 
-A sea by the well
+Water for the sea
 
 ## ev.voyage.inner2_5bc.body
 
@@ -4175,11 +4175,11 @@ Cup your hands
 
 ## ev.voyage.inner2_5bd.after0
 
-Nothing. Sami dips the stone. The children see the colour of the sea for the first time.
+Nothing. Sami dips the stone. The children see the colour of the sea for the first time. A child asks how big the sea is. Sami starts telling it in his father’s voice.
 
 ## ev.voyage.inner2_5bd.title
 
-A sea by the well
+Colour in a palm
 
 ## ev.voyage.inner2_5bd.body
 
@@ -4211,7 +4211,7 @@ Voyage · Half a beat late
 
 ## ev.voyage.inner3_1.body
 
-At a Merv wedding drummer Naz plays late with her left hand. “Mother left me that tune. What is missing?”
+At a Merv wedding drummer Naz plays late with her left hand. “Mother left me that tune. What is missing?” Little bells circle her left wrist. A wisp of wool stops each one.
 
 ## ev.voyage.inner3_2a.act0
 
@@ -4257,7 +4257,7 @@ Save speed for the last round
 
 The apprentices promise to show you the first roll at market.
 
-→ Yarcan · Closing the ring
+→ Yarcan · A place to rest
 
 ## ev.voyage.inner3_4a.act1
 
@@ -4267,7 +4267,7 @@ Teach the steps in the street instead
 
 The master hands you the circle drawing. “Mind your feet.”
 
-→ Yarcan · Closing the ring
+→ Yarcan · Catch that shoe
 
 ## ev.voyage.inner3_4a.title
 
@@ -4287,7 +4287,7 @@ She steps in. Her first lesson as a teacher is when to rest.
 
 ## ev.voyage.inner3_5ac.title
 
-Closing the ring
+A place to rest
 
 ## ev.voyage.inner3_5ac.body
 
@@ -4303,7 +4303,7 @@ One foot lands in the circle. She kicks her shoe to her husband. This time he ca
 
 ## ev.voyage.inner3_5ad.title
 
-Closing the ring
+Catch that shoe
 
 ## ev.voyage.inner3_5ad.body
 
@@ -4353,7 +4353,7 @@ Name the original pair
 
 Naz borrows old clothes to try her mother’s steps.
 
-→ Yarcan · Fourth hand
+→ Yarcan · A bow to an empty seat
 
 ## ev.voyage.inner3_4b.act1
 
@@ -4363,7 +4363,7 @@ Let Naz sign it
 
 The old woman adds “First appearance.”
 
-→ Yarcan · Fourth hand
+→ Yarcan · The street keeps time
 
 ## ev.voyage.inner3_4b.title
 
@@ -4383,7 +4383,7 @@ The elder sings with eyes closed. At curtain call she and Naz bow to the empty s
 
 ## ev.voyage.inner3_5bc.title
 
-Fourth hand
+A bow to an empty seat
 
 ## ev.voyage.inner3_5bc.body
 
@@ -4395,11 +4395,11 @@ Give the audience the pause
 
 ## ev.voyage.inner3_5bd.after0
 
-The whole street answers. “Terrified!” Naz calls back. “Again!”
+The whole street answers. “Terrified!” Naz calls back. “Again!” The wool is between her teeth. Every bell on her left wrist rings.
 
 ## ev.voyage.inner3_5bd.title
 
-Fourth hand
+The street keeps time
 
 ## ev.voyage.inner3_5bd.body
 
@@ -4431,7 +4431,7 @@ Voyage · A dowry of one tree
 
 ## ev.voyage.inner4_1.body
 
-Delhi gardener Hasan wants his daughter’s pomegranate tree delivered to her new valley home. The pack frame is waist high.
+Delhi gardener Hasan wants his daughter’s pomegranate tree delivered to her new valley home. The pack frame is waist high. Hasan has an empty pouch up his sleeve. “As a child she always counted the seeds after eating.”
 
 ## ev.voyage.inner4_2a.act0
 
@@ -4477,7 +4477,7 @@ Leave it and take a cutting
 
 Hasan’s hand is steady on the shears this time.
 
-→ Badashan · A bud on a lace
+→ Badashan · The room by the window
 
 ## ev.voyage.inner4_4a.act1
 
@@ -4487,7 +4487,7 @@ Carry tree and shoes onward
 
 The dealer lends a basket. Hasan ties both laces.
 
-→ Badashan · A bud on a lace
+→ Badashan · Roots in the eyelets
 
 ## ev.voyage.inner4_4a.title
 
@@ -4507,7 +4507,7 @@ She saves the window room for him. “Next year we’ll fetch it together.”
 
 ## ev.voyage.inner4_5ac.title
 
-A bud on a lace
+The room by the window
 
 ## ev.voyage.inner4_5ac.body
 
@@ -4523,7 +4523,7 @@ Roots poke through the eyelets. She plants it by the road to finish the walk its
 
 ## ev.voyage.inner4_5ad.title
 
-A bud on a lace
+Roots in the eyelets
 
 ## ev.voyage.inner4_5ad.body
 
@@ -4573,7 +4573,7 @@ Pickle it too
 
 “Open it when you miss home,” says the dealer, sealing the jar.
 
-→ Badashan · A taste of home
+→ Badashan · Who misses home
 
 ## ev.voyage.inner4_4b.act1
 
@@ -4583,7 +4583,7 @@ Wash and divide the seeds
 
 Hasan keeps half. “I should grow something too.”
 
-→ Badashan · A taste of home
+→ Badashan · Two rows of trees
 
 ## ev.voyage.inner4_4b.title
 
@@ -4603,7 +4603,7 @@ Both squint at the sourness. She pushes the jar his way. “He misses home most.
 
 ## ev.voyage.inner4_5bc.title
 
-A taste of home
+Who misses home
 
 ## ev.voyage.inner4_5bc.body
 
@@ -4615,11 +4615,11 @@ Exchange the packets
 
 ## ev.voyage.inner4_5bd.after0
 
-They plant each other’s share. Each will have a row to visit.
+They plant each other’s share. Each will have a row to visit. Inside the old pouch, stitches in the corner mark the first count she got right.
 
 ## ev.voyage.inner4_5bd.title
 
-A taste of home
+Two rows of trees
 
 ## ev.voyage.inner4_5bd.body
 
@@ -4651,7 +4651,7 @@ Voyage · A crying felt cap
 
 ## ev.voyage.inner5_1.body
 
-At Kashgar market a kitten cries inside a hat. Ali the vendor knows its mother travelled east with a caravan.
+At Kashgar market a kitten cries inside a hat. Ali the vendor knows its mother travelled east with a caravan. Ali turns back the brim. “Three patches and only now do I get a lodger.”
 
 ## ev.voyage.inner5_2a.act0
 
@@ -4697,7 +4697,7 @@ Ask Ali to bring the kitten to her
 
 She weighs the cap down with her stone.
 
-→ Lop · Recognition
+→ Lop · The familiar hat
 
 ## ev.voyage.inner5_4a.act1
 
@@ -4707,7 +4707,7 @@ Arrange a home for both here
 
 A basket from the keeper. “Tell them we need a mouser.”
 
-→ Lop · Recognition
+→ Lop · Day shift, night shift
 
 ## ev.voyage.inner5_4a.title
 
@@ -4727,7 +4727,7 @@ The scent escapes. The mother grabs the hat. The kitten chases her. “She recog
 
 ## ev.voyage.inner5_5ac.title
 
-Recognition
+The familiar hat
 
 ## ev.voyage.inner5_5ac.body
 
@@ -4743,7 +4743,7 @@ Both jump in. The keeper names them Day Shift and Night Shift.
 
 ## ev.voyage.inner5_5ad.title
 
-Recognition
+Day shift, night shift
 
 ## ev.voyage.inner5_5ad.body
 
@@ -4793,7 +4793,7 @@ Insist on seeing the granary
 
 He pockets the stones and promises a tour.
 
-→ Lop · After dark
+→ Lop · Quiet feet
 
 ## ev.voyage.inner5_4b.act1
 
@@ -4803,7 +4803,7 @@ Raise his sister’s banner
 
 “We engage performers,” she scolds him. “We don’t buy them.”
 
-→ Lop · After dark
+→ Lop · A wash after the show
 
 ## ev.voyage.inner5_4b.title
 
@@ -4819,11 +4819,11 @@ Give them the largest hat
 
 ## ev.voyage.inner5_5bc.after0
 
-Ali comes for rent, sees two heads asleep together and tiptoes out.
+Ali comes for rent, sees two heads asleep together and tiptoes out. At the door she adds a soft fourth patch. “I hope my two guests have room.”
 
 ## ev.voyage.inner5_5bc.title
 
-After dark
+Quiet feet
 
 ## ev.voyage.inner5_5bc.body
 
@@ -4839,7 +4839,7 @@ They race across the stage. The crowd calls for more. Mother pins the kitten dow
 
 ## ev.voyage.inner5_5bd.title
 
-After dark
+A wash after the show
 
 ## ev.voyage.inner5_5bd.body
 
@@ -5077,7 +5077,7 @@ The grey lowers his back. Baatu whispers his daughter’s name.
 
 ## ev.voyage.inner7_1.act1
 
-Ask Baatu to sing the route and take a young horse
+Ride a young horse to Baatu’s song
 
 ## ev.voyage.inner7_1.after1
 
@@ -5091,7 +5091,7 @@ Voyage · One more spring
 
 ## ev.voyage.inner7_1.body
 
-After the races at Karakorum Baatu offers his granddaughter a mount. Uyun picks the unplaced grey. “He knows my mother’s wedding road.”
+After the races at Karakorum Baatu offers his granddaughter a mount. Uyun picks the unplaced grey. “He knows my mother’s wedding road.” She has grown a head taller but insists on wearing last year’s little coat. “So she’ll know me.”
 
 ## ev.voyage.inner7_2a.act0
 
@@ -5137,7 +5137,7 @@ Give the woman the picture
 
 She follows the rein all the way to the child.
 
-→ Yanjing / Dadu (Beijing) · Slower than spring
+→ Yanjing / Dadu (Beijing) · A little taller
 
 ## ev.voyage.inner7_4a.act1
 
@@ -5147,7 +5147,7 @@ Wait for Uyun to speak first
 
 “He hates having his ears touched.” The woman obeys. Later she asks to come to the capital.
 
-→ Yanjing / Dadu (Beijing) · Slower than spring
+→ Yanjing / Dadu (Beijing) · The last mouthful
 
 ## ev.voyage.inner7_4a.title
 
@@ -5167,7 +5167,7 @@ She draws a girl taller than her mother. “You’ll know me next year.” Her m
 
 ## ev.voyage.inner7_5ac.title
 
-Slower than spring
+A little taller
 
 ## ev.voyage.inner7_5ac.body
 
@@ -5179,11 +5179,11 @@ Take the stools away
 
 ## ev.voyage.inner7_5ad.after0
 
-They sit on one hay bale. The grey chews it down. Neither gets up for more.
+They sit on one hay bale. The grey chews it down. Neither gets up for more. Her mother lets out the cuffs of the little coat, the needle still tucked by her knee.
 
 ## ev.voyage.inner7_5ad.title
 
-Slower than spring
+The last mouthful
 
 ## ev.voyage.inner7_5ad.body
 
@@ -5227,23 +5227,23 @@ In Shazhou a singer removes a matching earring. She passes Baatu to kneel by Uyu
 
 ## ev.voyage.inner7_4b.act0
 
-Turn the mirror on him and ask for an apology
+Show him the mirror. Ask for amends
 
 ## ev.voyage.inner7_4b.after0
 
 Applause swallows the first apology. He says it again.
 
-→ Yanjing / Dadu (Beijing) · The fourth line
+→ Yanjing / Dadu (Beijing) · A light for the road
 
 ## ev.voyage.inner7_4b.act1
 
-Ask her to braid Uyun’s hair for the stage
+Ask her to braid Uyun’s hair
 
 ## ev.voyage.inner7_4b.after1
 
 First she asks if Uyun wants the stage. Baatu quietly passes the comb.
 
-→ Yanjing / Dadu (Beijing) · The fourth line
+→ Yanjing / Dadu (Beijing) · Three voices at the stage
 
 ## ev.voyage.inner7_4b.title
 
@@ -5263,7 +5263,7 @@ She changes the last line. “Leave a light along the road home.” He lets her 
 
 ## ev.voyage.inner7_5bc.title
 
-The fourth line
+A light for the road
 
 ## ev.voyage.inner7_5bc.body
 
@@ -5279,7 +5279,7 @@ She sings so softly both adults lean close. Three generations sing four lines fo
 
 ## ev.voyage.inner7_5bd.title
 
-The fourth line
+Three voices at the stage
 
 ## ev.voyage.inner7_5bd.body
 

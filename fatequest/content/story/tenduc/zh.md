@@ -110,7 +110,7 @@ stamps:
 
 ## ev.tenduc.b.choice.buy-cloth
 
-向景教织户买彩布
+向景教织户买彩棉布
 
 ## ev.tenduc.b.choice.ask-north
 

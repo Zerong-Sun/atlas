@@ -3223,7 +3223,7 @@ func _show_event(ev: Dictionary) -> void:
 	_story_backdrop(ev, c)
 	art = MapArt.event_portrait(ev, culture) if not String(ev.id).begins_with("ev-zayton-") else null
 	_dialog_layer.visible = true
-	_dialog.show_event(ev, states, art, _pending_context())
+	_dialog.show_event(ev, states, art, _pending_context(), events.prior_response(ev, state))
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
 	if _audio_ready():

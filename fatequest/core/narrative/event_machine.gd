@@ -50,6 +50,25 @@ func pick(kind: String, state: WorldState, rng: Rng, ctx: Dictionary = {}) -> Di
 	return top[rng.fork(label).next_int(top.size())]
 
 
+## Return a key so the dialog can change language without replaying an effect.
+func prior_response(ev: Dictionary, state: WorldState) -> String:
+	var id := String(ev.get("id", ""))
+	var first := "ev-thread-" + state.city
+	if id == first + "-return" and state.once_fired.get(first, false):
+		var prefix := "thread.choice." + state.city + "."
+		# Older saves record a meeting but no option. Never invent a memory.
+		if state.flags.has(prefix + "0") != state.flags.has(prefix + "1"):
+			var choices: Array = db.get_record(first).get("choices", [])
+			if choices.size() == 2:
+				return choices[int(state.flags.has(prefix + "1"))].get("resultText", "")
+	if id.begins_with(Trades.PREFIX) and state.flags.has("trade.started"):
+		var stage := "share" if state.flags.has("trade.share") else "cash"
+		if id.get_slice(":", 2) == stage and Trades.offer(state).get("id") == id:
+			var option := "b" if stage == "share" else "a"
+			return "trade.%s.open.%s.result" % [id.get_slice(":", 1), option]
+	return ""
+
+
 ## Which choices the player may take, and why the others are barred.
 func choice_states(ev: Dictionary, state: WorldState, ctx: Dictionary = {}) -> Array:
 	var out: Array = []
@@ -155,6 +174,9 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 		effects = ch.get("effects", [])
 	if ev.get("once", false):
 		effects = effects.duplicate()
+		if ev.get("id") == "ev-thread-" + state.city:
+			effects.append({"op": "flag", "value": "thread.choice.%s.%d" % [state.city, index],
+				"reason": "local-contact"})
 		effects.append({
 			"op": "fire_event",
 			"value": String(ev.get("id", "")),

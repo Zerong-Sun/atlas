@@ -38,7 +38,7 @@
 
 书案选择「杭州出发」，以行路绘图者开启新旅程，会更新自动存档。进城后直接选「远行 · 水上的九句话」，在行囊查下一站。也可打开「行在手记」，点篇名或金色菱形追查本地线索。详见[三条支线与存档说明](docs/KINSAY_WALK.md)。
 
-[三条重点远行](docs/VOYAGE_TRIO.md)记录人物、分支、结局与六项验收，含剧透。[当前制作清单](docs/STORY_PRODUCTION.md)汇总双语文本、音乐、美术与试玩需求。3D 原型独立保存在 `codex/fatequest-3d`，恢复方式见[版本记录](docs/REPOSITORY_2026-12-20.md)。
+[P1 验收与复跑](docs/VOYAGE_P1.md)覆盖全部 36 条远行。[144 个结局对照表](docs/STORY_ROUTES.md)含剧透。[三条样板](docs/VOYAGE_TRIO.md)记录最初的人物与分支设计。[当前制作清单](docs/STORY_PRODUCTION.md)汇总双语文本、音乐、美术与试玩需求。3D 原型独立保存在 `codex/fatequest-3d`，恢复方式见[版本记录](docs/REPOSITORY_2026-12-20.md)。
 
 **无头测试**（不需要图形界面）：
 

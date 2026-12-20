@@ -39,7 +39,7 @@ stamps:
 
 ## ev.babylonia-cairus.entry.choice.look
 
-找驼商问佩特拉的方向
+找商队的人问佩特拉的方向
 
 ## ev.babylonia-cairus.entry.choice.pass
 

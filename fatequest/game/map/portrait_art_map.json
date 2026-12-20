@@ -97,6 +97,78 @@
     "retainer-heal-chr": {
       "gender": "f",
       "review": "2026-10-20: inspected single figure"
+    },
+    "retainer-guide-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-porter-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-guard-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-scribe-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-lang-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-heal-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-sail-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-monk-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-seer-con": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-guide-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-porter-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-guard-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-scribe-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-lang-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-heal-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-sail-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-monk-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
+    },
+    "retainer-seer-mazu": {
+      "gender": "m",
+      "review": "P1 single occupational figure, docs/VOYAGE_CREDITS.md"
     }
   },
   "jobs": {
@@ -118,6 +190,30 @@
       "diviner": "retainer-seer-isl",
       "guard": "retainer-guard-isl",
       "healer": "retainer-heal-isl"
+    },
+    "east_asia": {
+      "guide": "retainer-guide-con",
+      "porter": "retainer-porter-con",
+      "guard": "retainer-guard-con",
+      "scribe": "retainer-scribe-con",
+      "interpreter": "retainer-lang-con",
+      "translator": "retainer-lang-con",
+      "healer": "retainer-heal-con",
+      "sailor": "retainer-sail-con",
+      "acolyte": "retainer-monk-con",
+      "diviner": "retainer-seer-con"
+    },
+    "indian_ocean": {
+      "guide": "retainer-guide-mazu",
+      "porter": "retainer-porter-mazu",
+      "guard": "retainer-guard-mazu",
+      "scribe": "retainer-scribe-mazu",
+      "interpreter": "retainer-lang-mazu",
+      "translator": "retainer-lang-mazu",
+      "healer": "retainer-heal-mazu",
+      "sailor": "retainer-sail-mazu",
+      "acolyte": "retainer-monk-mazu",
+      "diviner": "retainer-seer-mazu"
     }
   },
   "venues": {
@@ -164,7 +260,7 @@
   "unresolved": [
     "Steppe and Indian Ocean characters need culturally reviewed portraits rather than borrowing Islamic/Mazu sets.",
     "npc-zayton-mentor is explicitly an elderly woman; existing diviner-con and jiaobei files contain multiple figures.",
-    "Guide-con and guide-mazu duplicate unrelated cultural sets.",
+    "Legacy guide-con and guide-mazu were replaced with distinct portraits.",
     "Several retainer-porter, mentor and site files are unfinished contact sheets."
   ]
 }

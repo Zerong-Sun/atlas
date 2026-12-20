@@ -97,9 +97,20 @@ const required = [
   "content/tables/events/ports.json",
   "assets/art/voyage-plates.png.import",
   "assets/art/voyage-endings.png.import",
-  ...["east6", "inner6", "coast8"].flatMap(arc => {
-    const suffixes = arc === "coast8" ? ["aa","ab","ba","bb"] : ["ac","ad","bc","bd"];
-    return [arc, ...suffixes.map(s => arc + "-5" + s)].map(stem => `assets/audio/voyage/scores/${stem}.wav.import`);
+  "assets/art/trade-objects.png.import",
+  ...["east1", "east3", "east5", "inner2", "inner4", "inner7", "south2", "south4", "west1", "west3",
+    "west5", "coast1", "coast3", "coast5", "coast7", "coast10", "coast12"].map(name => `assets/art/voyages/${name}.png.import`),
+  ...["lisbon", "algiers", "bharuch", "goa", "malindi", "mombasa", "satgaon", "tangier", "zanzibar"]
+    .map(city => `assets/art/city-${city}-entry.webp.import`),
+  ...["con", "mazu"].flatMap(group => ["guard", "guide", "heal", "lang", "monk", "porter", "sail", "scribe", "seer"]
+    .map(job => `assets/art/retainer-${job}-${group}.webp.import`)),
+  ...["east_asia", "islamic", "steppe"].flatMap(region => ["town", "road"]
+    .map(mode => `assets/audio/voyage/scores/${region}-${mode}.ogg.import`)),
+  ...Object.entries({east: 6, inner: 7, south: 5, west: 6, coast: 12}).flatMap(([route, count]) =>
+    Array.from({length: count}, (_, i) => route + (i+1))).flatMap(arc => {
+    const ext = ["east6", "inner6", "coast8"].includes(arc) ? "wav" : "ogg";
+    const suffixes = arc.startsWith("coast") ? ["aa","ab","ba","bb"] : ["ac","ad","bc","bd"];
+    return [arc, ...suffixes.map(s => arc + "-5" + s)].map(stem => `assets/audio/voyage/scores/${stem}.${ext}.import`);
   }),
   ...["ninth_line", "across_water", "reed", "caravan_tail", "last_verse",
     "hull", "still_water", "mooring"].map(name => `assets/audio/voyage/${name}.wav.import`),

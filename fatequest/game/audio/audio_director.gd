@@ -4,7 +4,7 @@ extends Node
 ##
 ## Autoload. L2 presentation only: never writes WorldState; music RNG is an
 ## independent fork (CODE_PLAN.md §2.1). East Asia, West Asia and Steppe
-## share one neutral theme; Indian Ocean and Latin retain scene arrangements.
+## have town and travelling arrangements; Indian Ocean and Latin retain scene arrangements.
 
 const BUS_MASTER := "Master"
 const BUS_MUSIC := "Music"
@@ -16,8 +16,9 @@ const INTRO_PATH := "res://assets/audio/intro/title_theme.wav"
 const FOLK_LAYERS: PackedStringArray = ["melody", "melody_road", "melody_quiet"]
 const LAYERS: PackedStringArray = ["melody", "melody_road", "melody_quiet"]
 const CULTURES: PackedStringArray = ["islamic", "east_asia", "steppe", "indian_ocean", "latin", "orthodox"]
-const SHARED_CULTURES: PackedStringArray = ["islamic", "east_asia", "steppe"]
-const MUSIC_CULTURES: PackedStringArray = ["shared", "indian_ocean", "latin"]
+const REGIONAL_PAIRS: PackedStringArray = ["islamic", "east_asia", "steppe"]
+const PAIR_LAYERS: PackedStringArray = ["melody", "melody_road"]
+const MUSIC_CULTURES: PackedStringArray = ["east_asia", "islamic", "steppe", "indian_ocean", "latin"]
 const CROSSFADE_SEC := 10.0
 const SETTINGS_PATH := "user://audio.cfg"
 var _settings_loaded := false
@@ -92,8 +93,8 @@ func _ready() -> void:
 	_song_timer.timeout.connect(_on_song_turn)
 	add_child(_song_timer)
 	for c in MUSIC_CULTURES:
-		for layer in LAYERS:
-			for variant in 2:
+		for layer in (PAIR_LAYERS if c in REGIONAL_PAIRS else LAYERS):
+			for variant in (1 if c in REGIONAL_PAIRS else 2):
 				var key := "%s:%s:%d" % [c, layer, variant]
 				var p := AudioStreamPlayer.new()
 				p.bus = BUS_MUSIC
@@ -340,7 +341,7 @@ func _schedule_song_turn() -> void:
 		return
 	_song_timer.stop()
 	var c := _music_culture(_primary_culture())
-	if c == "shared":
+	if c in REGIONAL_PAIRS:
 		return
 	var layer := folk_layer(_scene_class)
 	var p: AudioStreamPlayer = _stem_players["%s:%s:%d" % [c, layer, _music_variant]]
@@ -351,7 +352,7 @@ func _schedule_song_turn() -> void:
 
 
 func _on_song_turn() -> void:
-	if _music_culture(_primary_culture()) == "shared":
+	if _music_culture(_primary_culture()) in REGIONAL_PAIRS:
 		return
 	_music_variant = 1 - _music_variant
 	if not _playback_available:
@@ -382,7 +383,7 @@ func _cultures_for(city: Dictionary, event: Dictionary) -> Dictionary:
 static func _music_culture(culture: String) -> String:
 	if culture == "orthodox":
 		return "latin"
-	return "shared" if culture in SHARED_CULTURES else culture
+	return culture
 
 
 func _music_mix() -> Dictionary:
@@ -395,8 +396,9 @@ func _music_mix() -> Dictionary:
 
 func _stem_path(culture: String, layer: String, variant: int = 0) -> String:
 	var music_culture := _music_culture(culture)
-	if music_culture == "shared":
-		return INTRO_PATH
+	if music_culture in REGIONAL_PAIRS:
+		var part := "road" if layer == "melody_road" else "town"
+		return "res://assets/audio/voyage/scores/%s-%s.ogg" % [music_culture, part]
 	if layer in FOLK_LAYERS:
 		var arrangement := "town" if layer == "melody" else ("road" if layer == "melody_road" else "quiet")
 		return "%s/%s/%s%s.ogg" % [FOLK_ROOT, music_culture, arrangement, "_b" if variant == 1 else ""]
@@ -523,12 +525,14 @@ func _apply_mix(fade: float) -> void:
 	var music_weights := _music_mix()
 	for c in MUSIC_CULTURES:
 		var weight := float(music_weights.get(c, 0.0))
-		for layer in LAYERS:
-			for variant in 2:
+		var active_layer := "melody" if c in REGIONAL_PAIRS and chosen_folk == "melody_quiet" else chosen_folk
+		var active_variant := 0 if c in REGIONAL_PAIRS else _music_variant
+		for layer in (PAIR_LAYERS if c in REGIONAL_PAIRS else LAYERS):
+			for variant in (1 if c in REGIONAL_PAIRS else 2):
 				var key := "%s:%s:%d" % [c, layer, variant]
 				var p: AudioStreamPlayer = _stem_players[key]
 				var target_lin := weight * float(scene_gains.get("melody", 0.0)) * float(mood_p.get("melody", 1.0))
-				if (c == "shared" and (layer != "melody" or variant != 0)) or (c != "shared" and (layer != chosen_folk or variant != _music_variant)):
+				if layer != active_layer or variant != active_variant:
 					target_lin = 0.0
 				var target_db := linear_to_db(maxf(target_lin, 0.0001)) if target_lin > 0.001 else -80.0
 				if weight > 0.0 and target_lin > 0.001:

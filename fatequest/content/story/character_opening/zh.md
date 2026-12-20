@@ -14,7 +14,7 @@ stamps:
 
 ## arch.polo.description
 
-信封上写着领队的名字。大不里士城门口，三个赶车人都说认识他，指的却是三个方向。
+信封上写着商队领队的名字。大不里士城门口，三个赶车人都说认识他，指的却是三个方向。
 
 ## arch.battuta.description
 

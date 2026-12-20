@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** Check bilingual prose and follow the actual destination flags in port stories. */
+/** Check bilingual prose and follow the actual destination flags in all five-city stories. */
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 
@@ -41,19 +41,25 @@ for (const file of readdirSync(new URL("tables/cities/", base))) {
   if (!file.endsWith(".json")) continue;
   for (const city of json("tables/cities/" + file).records) cities.set(city.id, city.name);
 }
-const ports = json("tables/events/ports.json").records;
-const scenes = new Map(ports.filter(e => e.id.startsWith("ev-voyage-coast")).map(e => [e.id, e]));
+const events = ["ports", "voyages"].flatMap(file => json("tables/events/" + file + ".json").records);
+const scenes = new Map(events.filter(e => e.id.startsWith("ev-voyage-")).map(e => [e.id, e]));
 for (const [lang, dict] of languages) {
-  const beats = new Set();
+  const beats = new Set(), labels = new Set(), responses = new Set();
   const actions = new Set();
   const bodies = new Set();
   for (const [id, ev] of scenes) {
-    const opening = scenes.get(id.replace(/-[1-5][ab]*$/, "-1"));
+    const opening = scenes.get(id.replace(/-[1-5][abcd]*$/, "-1"));
     const title = dict[opening.title].split(" · ").slice(1).join(" · ");
     assert(title, id);
     for (const choice of ev.choices) {
       const where = lang + " " + id + " " + choice.label;
-      if (/-5[ab]{2}$/.test(id)) {
+      const label = dict[choice.label];
+      const [reaction, hint] = dict[choice.resultText].split("\n\n");
+      assert(label && !labels.has(label), where + " missing or repeated action");
+      assert(reaction && !responses.has(reaction), where + " missing or repeated response");
+      labels.add(label);
+      responses.add(reaction);
+      if (/-5[ab][abcd]$/.test(id)) {
         assert.equal(ev.choices.length, 1, where);
         assert(!bodies.has(dict[ev.body]) && !actions.has(dict[choice.label]), where);
         bodies.add(dict[ev.body]);
@@ -64,14 +70,14 @@ for (const [lang, dict] of languages) {
       const next = scenes.get(flag?.value.replace(/^fl-/, "ev-"));
       const destination = choice.effects.find(e => e.op === "reveal_city")?.value;
       assert(next?.when.cities.includes(destination), where);
-      const [reaction, hint] = dict[choice.resultText].split("\n\n");
-      assert(reaction && !beats.has(reaction), where + " missing or repeated reaction");
+
       beats.add(reaction);
-      if (id.startsWith("ev-voyage-coast8-")) assert(hint?.endsWith(dict[next.title]), where + " next scene");
-      assert(hint?.includes(dict[cities.get(destination)]) && hint.includes(title), where + " directions");
+      assert(hint?.endsWith(dict[next.title]), where + " next scene");
+      assert(hint?.includes(dict[cities.get(destination)]) && (!id.startsWith("ev-voyage-coast") || hint.includes(title)), where + " directions");
     }
   }
-  assert.equal(actions.size, 48);
-  assert.equal(beats.size, 120);
+  assert.equal(labels.size, 504);
+  assert.equal(actions.size, 144);
+  assert.equal(beats.size, 360);
   console.log(lang, beats.size, "transitions,", actions.size, "finales");
 }

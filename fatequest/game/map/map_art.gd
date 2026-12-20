@@ -320,16 +320,29 @@ static func _voyage_plate(id: String, result := false) -> Texture2D:
 	if key.is_empty():
 		return null
 	var ending := Media.ending_index(id) if result else -1
-	var index: int = VOYAGE_PLATES[key].get(id.get_slice("-", 3), -1)
+	var index := -1
+	var rows := 3
 	var columns := 3
 	var path := "res://assets/art/voyage-plates.png"
-	if ending >= 0 and ResourceLoader.exists("res://assets/art/voyage-endings.png"):
+	if Media.STORIES.has(key):
+		var slot := Media.plate(id, result)
+		path = slot.path
+		index = slot.index
+		columns = 4
+		rows = 4
+	elif ending >= 0 and ResourceLoader.exists("res://assets/art/voyage-endings.png"):
 		path = "res://assets/art/voyage-endings.png"
 		columns = 4
-		index = ending
-	if index < 0:
+		index = Media.PILOTS.find(key) * 4 + ending
+	else:
+		index = VOYAGE_PLATES[key].get(id.get_slice("-", 3), -1)
+	return _grid(path, index, columns, rows)
+
+
+static func _grid(path: String, index: int, columns: int, rows: int) -> Texture2D:
+	if index < 0 or index >= columns * rows:
 		return null
-	var cache_key := Vector2i(columns, index)
+	var cache_key := path + "#" + str(index)
 	if not _plates.has(cache_key):
 		if not ResourceLoader.exists(path):
 			return null
@@ -337,7 +350,7 @@ static func _voyage_plate(id: String, result := false) -> Texture2D:
 		plate.atlas = load(path)
 		if plate.atlas == null:
 			return null
-		var cell := plate.atlas.get_size() / Vector2(columns, 3)
+		var cell := plate.atlas.get_size() / Vector2(columns, rows)
 		var origin := Vector2(index % columns, floori(float(index) / columns)) * cell
 		plate.region = Rect2(origin, cell).grow(-4)
 		plate.filter_clip = true
@@ -347,6 +360,10 @@ static func _voyage_plate(id: String, result := false) -> Texture2D:
 
 static func voyage_result(id: String) -> Texture2D:
 	return _voyage_plate(id, true) if Media.ending_index(id) >= 0 else null
+
+
+const TRADE_OBJECTS := ["polo", "merchant", "steppe", "cartographer", "healer",
+	"translator", "scribe", "battuta", "pilgrim-scholar"]
 
 
 static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> Texture2D:
@@ -365,6 +382,10 @@ static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> 
 		return _audited_portrait(_art_text(binding["portrait"]), gender if not gender.is_empty() else _art_text(binding.get("gender", "")))
 	if not character_id.is_empty():
 		return retainer_portrait(character_id, culture, _art_text(ev.get("gender", "")))
+	if id.begins_with("ev-trade:") and id.get_slice_count(":") == 4:
+		var role := id.get_slice(":", 1)
+		if role == ev.get("trade_role") and role in TRADE_OBJECTS:
+			return _grid("res://assets/art/trade-objects.png", TRADE_OBJECTS.find(role), 3, 3)
 	var job := _art_text(ev.get("job", ""))
 	if not job.is_empty():
 		var jobs := _portrait_entry("jobs", culture)

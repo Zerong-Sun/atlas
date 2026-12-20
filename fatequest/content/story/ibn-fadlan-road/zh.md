@@ -748,7 +748,7 @@ stamps:
 
 ## ev.road.fadlan_27.choice.press_on
 
-超过盐队
+赶到运盐的商队前头
 
 ## ev.road.fadlan_28.title
 

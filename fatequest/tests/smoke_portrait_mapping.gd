@@ -21,7 +21,7 @@ func _init() -> void:
 	_check(guide == MapArt.retainer_portrait("npc-baldacum-mentor", "east_asia"), "Travel must not change retainer origin/face")
 	_check(MapArt.retainer_portrait("npc-zayton-mentor", "east_asia", "f") == null, "Elderly female mentor must not use paired/male image")
 	_check(MapArt.retainer_portrait("npc-chandu-guide", "steppe") == null, "Steppe character must not borrow unrelated culture")
-	_check(MapArt.job_portrait("guide", "east_asia") == null, "Mislabeled con guide must not appear")
+	_check(MapArt.job_portrait("guide", "east_asia") == MapArt.tex("retainer-guide-con"), "Use the new guide, never the old duplicate")
 	_check(MapArt.mentor_portrait("iching") == null, "Unsplit mentor sheet must not appear as one person")
 	_check(MapArt.retainer_portrait("unknown-guide", "islamic") == null, "Unknown retainer id must not invent identity")
 	var city := {"id": "balc", "band": "central_asia", "culture": "steppe"}
