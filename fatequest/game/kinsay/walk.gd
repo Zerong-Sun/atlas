@@ -19,6 +19,8 @@ var blocked: Callable
 const STOPS := ["potter", "ming", "rope", "fang", "letter", "qiao", "mat", "tea", "reader", "lan", "bell"]
 var talking := ""
 var backdrop: TextureRect
+const Atmosphere = preload("res://game/fx/atmosphere.gd")
+var air: Atmosphere
 var chimes: Chimes
 var river := AudioStreamPlayer.new()
 var hud: MarginContainer
@@ -36,6 +38,8 @@ func _ready() -> void:
 	backdrop.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	backdrop.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	add_child(backdrop)
+	air = Atmosphere.new()
+	backdrop.add_child(air)
 	chimes = Chimes.new()
 	chimes.bus = "Music"
 	add_child(chimes)
@@ -153,6 +157,7 @@ func _refresh() -> void:
 			child.queue_free()
 	var evening := state.flags.has("kinsay.lit")
 	backdrop.texture = preload("res://assets/art/scene-hangzhou-lake.webp") if evening else preload("res://assets/art/city-kinsay-entry.webp")
+	air.bind(backdrop.texture, "", "china")
 	backdrop.modulate = Color("abb0de") if evening else Color.WHITE
 	notes.add_child(_label(_t("notes"),25,GOLD))
 	notes.add_child(_label(_t("dusk" if evening else "day"),16))

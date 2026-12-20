@@ -96,6 +96,8 @@ const required = [
   "content/tables/cities/china.json",
   "content/tables/events/ports.json",
   "assets/art/fatequest.png.import",
+  "assets/art/motion/cast.png.import",
+  "assets/art/motion/swallows.png.import",
   "assets/art/voyage-plates.png.import",
   "assets/art/voyage-endings.png.import",
   "assets/art/trade-objects.png.import",

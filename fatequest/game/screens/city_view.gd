@@ -27,7 +27,10 @@ var _state: WorldState
 var _cond: ConditionEvaluator
 var _ctx: Dictionary = {}
 var _status_values: Array = []
+const Cast = preload("res://game/fx/cast.gd")
 var _bg: TextureRect
+const Atmosphere = preload("res://game/fx/atmosphere.gd")
+var _air: Atmosphere
 var _figures: Control
 var _figure_scroll: ScrollContainer
 var _title: Label
@@ -59,6 +62,8 @@ func _build() -> void:
 	_bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_bg)
+	_air = Atmosphere.new()
+	_bg.add_child(_air)
 	_scrim = ColorRect.new()
 	_scrim.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_scrim.color = _scrim_color()
@@ -193,6 +198,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		if not done:
 			offered += 1
 	_bg.texture = MapArt.city_explore_bg(city, 0)
+	_air.bind(_bg.texture, SceneDensity.weather(city), str(city.get("band", "")))
 	if _figures.get_child_count() == 0:
 		_hint.text = I18n.t("ui.city.no_sites_market" if city.has("market") else "ui.city.no_sites")
 	else:
@@ -331,6 +337,22 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 		tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		tr.modulate = Color(0.82, 0.80, 0.76, 1) if done else Color.WHITE
 		content.add_child(tr)
+		if Cast.index_for(art) >= 0:
+			var cutout := Cast.new()
+			tr.add_child(cutout)
+			cutout.bind(tr)
+		elif not done:
+			var flag := preload("res://game/fx/pennant.gd").new()
+			tr.add_child(flag)
+			flag.set_anchors_preset(PRESET_CENTER)
+			flag.position = tr.size / 2 + Vector2(44, -14)
+			flag.hide()
+			var highlight := func():
+				flag.visible = btn.has_focus() or btn.is_hovered()
+			btn.mouse_entered.connect(highlight)
+			btn.mouse_exited.connect(highlight)
+			btn.focus_entered.connect(highlight)
+			btn.focus_exited.connect(highlight)
 		btn.mouse_entered.connect(func(): tr.modulate = Color(1.12, 1.1, 1.05) if not done else Color(0.82, 0.80, 0.76))
 		btn.mouse_exited.connect(func(): tr.modulate = Color(0.82, 0.80, 0.76) if done else Color.WHITE)
 	var caption := PanelContainer.new()

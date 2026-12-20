@@ -86,6 +86,9 @@ var _walk: Control
 var _dialog: PanelContainer
 var _dialog_layer: Control
 var _port_shot: TextureRect
+const Atmosphere = preload("res://game/fx/atmosphere.gd")
+var _story_air: Atmosphere
+var _travel_air: Atmosphere
 var _south_market: Control
 var _current_event: Dictionary = {}
 var _last_modal: Control
@@ -1099,6 +1102,8 @@ func _build_map() -> void:
 	_port_shot.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_port_shot.hide()
 	_dialog_layer.add_child(_port_shot)
+	_story_air = Atmosphere.new()
+	_port_shot.add_child(_story_air)
 
 	var centre := CenterContainer.new()
 	centre.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -1170,6 +1175,12 @@ func _build_map() -> void:
 	_build_settings()
 	_build_controls()
 	_build_transit()
+	# The travel countdown and campaign continue beneath a story page.
+	# Only the decorative layers behind an opaque plate need to sleep.
+	for fx in [_city_view._air, _map._flag]:
+		fx.rest_behind(_port_shot)
+		fx.rest_behind(_transit_tex)
+	_travel_air.rest_behind(_port_shot)
 	_build_city_detail()
 	_build_travel_confirm()
 	_build_save_manager()
@@ -1380,6 +1391,8 @@ func _build_transit() -> void:
 	_transit_tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_transit_tex.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_transit_layer.add_child(_transit_tex)
+	_travel_air = Atmosphere.new()
+	_transit_tex.add_child(_travel_air)
 
 	var scrim := ColorRect.new()
 	scrim.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -1548,6 +1561,7 @@ func _show_transit(route: Dictionary, mode: String, dest: String, days: int,
 		"culture": String(here.get("culture", "")),
 	})
 	_transit_tex.texture = art
+	_travel_air.bind(art, SceneDensity.weather(route), str(here.get("band", "")))
 	_transit_label.text = I18n.t("ui.transit_label_fmt") % [
 		_city_name(dest), days, I18n.t("transport.%s.name" % mode)]
 	_transit_day.visible = true
@@ -2042,6 +2056,7 @@ func _arrive() -> void:
 		_transit_progress.visible = false
 		_transit_hint.visible = false
 		_transit_tex.texture = entry_art
+		_travel_air.bind(entry_art, SceneDensity.weather(city), str(city.get("band", "")))
 		_transit_label.text = I18n.t(city.get("name", ""))
 		_transit_layer.visible = true
 		var entry_generation := _transit_generation
@@ -2949,6 +2964,8 @@ func _open_walk() -> void:
 		_walk.market_requested.connect(_open_market)
 		_walk.changed.connect(_on_walk_changed)
 		_city_view.add_child(_walk)
+		_walk.air.rest_behind(_port_shot)
+		_walk.air.rest_behind(_transit_tex)
 	_city_view.set_walking(true)
 	_walk.bind(state, db, conditions, executor, _ctx())
 
@@ -3242,7 +3259,7 @@ func _show_event(ev: Dictionary) -> void:
 	if _audio_ready():
 		if not state.active_journey.is_empty():
 			var route := db.get_record(String(state.active_journey.get("route", "")))
-			_audio.set_travel(route if not route.is_empty() else state.active_journey)
+			_audio.set_travel(route if not route.is_empty() else state.active_journey, ev)
 		else:
 			_audio.set_place(c, ev)
 	_story_backdrop(ev, c)
@@ -3258,8 +3275,10 @@ func _show_event(ev: Dictionary) -> void:
 
 func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
 	var shot := preload("res://game/zayton/port.gd").shot(String(ev.id))
+	var place := city
 	if not state.active_journey.is_empty():
 		var road := db.get_record(String(state.active_journey.get("route", "")))
+		place = road if not road.is_empty() else state.active_journey
 		var plate := "scene-band-west-caravan"
 		if road.get("kind", "") in ["coastal", "sea"]:
 			plate = "scene-voyage-sea"
@@ -3280,6 +3299,7 @@ func _story_backdrop(ev: Dictionary, city: Dictionary) -> void:
 		shot = MapArt.event_scene(ev, city)
 	_port_shot.visible = shot != null
 	_port_shot.texture = shot
+	_story_air.bind(shot, SceneDensity.weather(place, ev), str(city.get("band", "")))
 	_dialog.location_key = String(city.get("name", "")) if state.active_journey.is_empty() else "ui.story.road"
 
 

@@ -26,6 +26,7 @@ var rivers: Array = []
 var seas: Array = []
 var _vector_records: Dictionary = {}
 
+var _flag := preload("res://game/fx/pennant.gd").new()
 var current_city: String = ""
 var revealed: Dictionary = {}
 
@@ -81,6 +82,11 @@ var _route_tween: Tween
 
 signal city_clicked(city: Dictionary)
 signal route_draw_finished
+
+
+func _init() -> void:
+	_flag.hide()
+	add_child(_flag)
 
 
 func setup(p: MapProjection, city_records: Array, route_records: Array = [],
@@ -858,6 +864,7 @@ func _draw_cities() -> void:
 	var label_size := UiScale.map_label()
 	var occupied: Array[Vector2] = []
 	var ordered := _ordered_cities()
+	var show_flag := false
 	for visual in ordered:
 		var c: Dictionary = visual.get("record", {})
 		var cid := String(c.get("id", ""))
@@ -877,6 +884,8 @@ func _draw_cities() -> void:
 		else:
 			draw_circle(pos, 3.5, Palette.ink_soft())
 		if cid == current_city:
+			_flag.position = pos - Vector2(0, 16)
+			show_flag = get_viewport_rect().has_point(pos) and pos.y >= chrome_top + 56
 			draw_circle(pos, 5, Palette.RED)
 			draw_arc(pos, 20, 0, TAU, 36, Palette.RED, 2, true)
 		if cid == _focused_city and cid != current_city:
@@ -885,6 +894,8 @@ func _draw_cities() -> void:
 	for hit in _label_hits:
 		var map_rect: Rect2 = hit.rect
 		var rect := Rect2(to_screen(map_rect.position), map_rect.size * zoom)
+		if show_flag and rect.intersects(Rect2(_flag.position - Vector2(4, 40), Vector2(39, 41))):
+			show_flag = false
 		var label := I18n.t(String(hit.label))
 		var marker := to_screen(_city_pos[hit.id])
 		if marker.distance_to(rect.get_center()) > 35:
@@ -894,6 +905,7 @@ func _draw_cities() -> void:
 			draw_rect(rect, Palette.RED, false, 1)
 		draw_string(font, rect.position + Vector2(5, font.get_ascent(label_size) + 3), label,
 			HORIZONTAL_ALIGNMENT_LEFT, -1, label_size, Palette.ink())
+	_flag.visible = show_flag
 
 
 func _label_font() -> Font:

@@ -33,6 +33,28 @@ const _BG_TO_CLASS := {
 }
 
 
+## Author weather once for both the painted backdrop and ambient mix.
+## Rain imitated by drums, rain in dialogue and route hazards stay dry.
+const RAIN_SCENES := [
+	"ev-kinsay-umbrellastall", "ev-caiju-umbrella", "ev-paukin-threadcover",
+	"ev-road-fadlan-30", "ev-coast-road-9", "ev-dufar-entry", "ev-thread-dufar-view",
+	"ev-melibar-entry", "ev-thread-melibar-view", "ev-thread-melibar-return",
+	"ev-voyage-south2-4b", "ev-voyage-south3-2a",
+]
+
+
+static func weather(place: Dictionary, event: Dictionary = {}) -> String:
+	var scene: Variant = event.get("scene", "")
+	var bg := str(scene.get("bg", "")) if scene is Dictionary else str(scene)
+	if classify(bg) in [INN, SHRINE, COURT]:
+		return ""
+	if event.has("weather"):
+		return str(event.weather)
+	if event.get("id", "") in RAIN_SCENES:
+		return "rain"
+	return str(place.get("weather", ""))
+
+
 static func classify(scene_bg: String) -> String:
 	return String(_BG_TO_CLASS.get(scene_bg, TOWN))
 

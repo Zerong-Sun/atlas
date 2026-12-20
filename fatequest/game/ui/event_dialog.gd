@@ -13,6 +13,9 @@ var _choice_scroll: ScrollContainer
 var _portrait: TextureRect
 var _folio: PanelContainer
 var _illustration: TextureRect
+const Cast = preload("res://game/fx/cast.gd")
+var _actor: Cast
+var _inline_actor: Cast
 var _root: VBoxContainer
 var _footer: HBoxContainer
 var _leave: Button
@@ -415,6 +418,10 @@ func setup_illustration(layer: Control) -> void:
 	_illustration.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	_illustration.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_folio.add_child(_illustration)
+	_actor = Cast.new()
+	_illustration.add_child(_actor)
+	_inline_actor = Cast.new()
+	_portrait.add_child(_inline_actor)
 	_folio.hide()
 	layer.add_child(_folio)
 
@@ -428,6 +435,9 @@ func _fit_illustration(vp: Vector2, left_edge: float) -> void:
 	_portrait.visible = _portrait.texture != null and not large
 	_folio.visible = large
 	_illustration.texture = _portrait.texture if large else null
+	_actor.bind(_illustration)
+	_inline_actor.bind(_portrait)
+	_folio.self_modulate.a = 0.0 if _actor.visible else 1.0
 	if large:
 		_folio.size = Vector2.ONE * side
 		_folio.position = Vector2(left_edge - side - 26, floorf((vp.y - side) * 0.5))

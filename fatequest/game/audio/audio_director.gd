@@ -248,9 +248,9 @@ func set_place(city: Dictionary, event: Dictionary = {}, blend: Dictionary = {})
 	var changed_city := next_city != _city_id
 	_city_id = next_city
 	_context = {}
-	for key in ["weather", "water"]:
-		if city.has(key): _context[key] = city[key]
-		if event.has(key): _context[key] = event[key]
+	_context["weather"] = SceneDensity.weather(city, event)
+	if city.has("water") or event.has("water"):
+		_context["water"] = event.get("water", city.get("water", ""))
 	var bg := ""
 	if event.has("scene"):
 		var sc: Variant = event["scene"]
@@ -318,8 +318,9 @@ func on_depart(route: Dictionary) -> void:
 ## Journey mix for the transit plate: keeps the origin culture's road arrangement
 ## with road ambients instead of the town's. `set_place`
 ## on arrival restores the destination city's own mix.
-func set_travel(route: Dictionary) -> void:
+func set_travel(route: Dictionary, event: Dictionary = {}) -> void:
 	_context = route.duplicate(true)
+	_context["weather"] = SceneDensity.weather(route, event)
 	_prev_route_risk = int(route.get("risk", 0))
 	var tense := _prev_route_risk >= 4
 	for h in route.get("hazards", []):
