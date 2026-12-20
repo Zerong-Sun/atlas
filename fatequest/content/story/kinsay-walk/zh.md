@@ -2,13 +2,13 @@
 unit: kinsay-walk
 lang: zh
 source: en
-source_rev: 5ca1bf32f12c
+source_rev: b24f89761e24
 status: translated
 translator: Codex
 
 stamps:
-  walk.start: 6621ec290666
-  walk.enter: 670a8e8f2b40
+  walk.start: 3e1a1457345e
+  walk.enter: 5b7e2cf0ff34
   walk.town: 6bd1e774c2c9
   walk.chart: 5f358a5d6642
   walk.back: 892c15314503
@@ -16,9 +16,9 @@ stamps:
   walk.talk: 449f5a775762
   walk.inspect: e0723a86a5b9
   walk.notes: 5b7e2cf0ff34
-  walk.legend: 971243174891
-  walk.controls: b417671343f9
-  walk.foot: 2777211b1324
+  walk.legend: cbc8ddc33532
+  walk.controls: dc865a233dec
+  walk.foot: bb70f3de99d8
   walk.day: 05de99253c8b
   walk.dusk: 889de591667c
   walk.south: c1f48033e9ad
@@ -112,11 +112,11 @@ stamps:
 
 ## walk.start
 
-杭州漫游 · 1292 年的行路绘图者   3D
+杭州出发 · 1292 年的行路绘图者
 
 ## walk.enter
 
-入城漫步 · 3D
+行在手记
 
 ## walk.town
 
@@ -148,15 +148,15 @@ stamps:
 
 ## walk.legend
 
-金色为当前线索，红色为你的位置
+点选篇名或金色 ◆，追寻下一条线索。
 
 ## walk.controls
 
-WASD 行走   Shift 快跑   Q / E 转向   右键环视   滚轮缩放   F 互动
+点选人物或地点，用数字键选答。
 
 ## walk.foot
 
-方向键转动视角   M 水城图   Esc 城中事务
+按 Esc 关闭对话或返回城中事务。
 
 ## walk.day
 

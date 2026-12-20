@@ -281,7 +281,7 @@ func _layout_port(width: float) -> void:
 
 
 func set_walking(enabled: bool) -> void:
-	# Prevent keyboard focus reaching city cards behind the 3D viewport.
+	# Prevent keyboard focus reaching city cards behind the field notes.
 	_columns.visible = not enabled
 	_bg.visible = not enabled
 	_scrim.visible = not enabled

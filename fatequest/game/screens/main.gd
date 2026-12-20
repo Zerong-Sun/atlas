@@ -83,7 +83,6 @@ var _city_life_layer: Control
 var _city_life_view: PanelContainer
 var _city_view: Control
 var _walk: Control
-var _walk_restore: Dictionary = {}
 var _dialog: PanelContainer
 var _dialog_layer: Control
 var _port_shot: TextureRect
@@ -2017,7 +2016,7 @@ func _arrive() -> void:
 	# gives way to the entry art or the city itself. Clear it unconditionally
 	# so a held plate can never sit over the arrival screen.
 	_hide_transit()
-	# In Hangzhou the two baskets can be approached on foot at the quay.
+	# The Hangzhou entry event is available through Xiu in the field notes.
 	if state.city == "kinsay":
 		_autosave()
 		_open_city()
@@ -2888,10 +2887,10 @@ func _open_city() -> void:
 	_city_view.visible = true
 	_city_view.show_city(c, state, conditions, _ctx())
 	_sync_city_status()
-	if state.city == "kinsay":
-		_open_walk()
-	elif is_instance_valid(_walk):
+	if is_instance_valid(_walk):
+		_walk.hide()
 		_city_view.set_walking(false)
+	if state.city != "kinsay" and is_instance_valid(_walk):
 		_walk.queue_free()
 		_walk = null
 
@@ -2909,8 +2908,7 @@ func _open_walk() -> void:
 		_walk.changed.connect(_on_walk_changed)
 		_city_view.add_child(_walk)
 	_city_view.set_walking(true)
-	_walk.bind(state, db, conditions, executor, _ctx(), _walk_restore)
-	_walk_restore = {}
+	_walk.bind(state, db, conditions, executor, _ctx())
 
 
 func _show_city_menu() -> void:
@@ -2972,8 +2970,6 @@ func _save(slot: String) -> bool:
 	# Wall-clock time comes from the presentation layer; the kernel never reads it.
 	var extra := {"archetype": _archetype_id, "run_rng_seed": _run_rng_seed,
 		"chain_page": _pending_pages_in_sequence, "reading": _reading_checkpoint}
-	if state.city == "kinsay" and is_instance_valid(_walk) and _walk.state == state:
-		extra["kinsay_view"] = _walk.street.snapshot()
 	return SaveGame.write(slot, state, clock, extra,
 		Time.get_datetime_string_from_system(true))
 
@@ -2999,8 +2995,6 @@ func _restore_document(doc: Dictionary) -> bool:
 	if is_instance_valid(_walk):
 		_walk.hide()
 		_city_view.set_walking(false)
-	var view_data: Variant = back["extra"].get("kinsay_view", {})
-	_walk_restore = view_data if view_data is Dictionary else {}
 	clock = back["clock"]
 	_archetype_id = String((back["extra"] as Dictionary).get("archetype", _archetype_id))
 	# The RNG is reseeded from the saved seed, so a loaded world continues

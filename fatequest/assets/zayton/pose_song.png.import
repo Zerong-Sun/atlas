@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://73v06hmbltgw"
-path="res://.godot/imported/white_plaster_rough_01_nor_gl_1k.jpg-1f68a79e5417d3e9798c064d7fb6fdf7.ctex"
+uid="uid://ytlg0hm7nph6"
+path="res://.godot/imported/pose_song.png-a74f76dfd986288949f30640fbe0ae70.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/kinsay/scans/white_plaster_rough_01_nor_gl_1k.jpg"
-dest_files=["res://.godot/imported/white_plaster_rough_01_nor_gl_1k.jpg-1f68a79e5417d3e9798c064d7fb6fdf7.ctex"]
+source_file="res://assets/zayton/pose_song.png"
+dest_files=["res://.godot/imported/pose_song.png-a74f76dfd986288949f30640fbe0ae70.ctex"]
 
 [params]
 
@@ -23,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
@@ -37,4 +37,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=0
+detect_3d/compress_to=1

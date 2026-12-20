@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5amqsx1lil8q"
-path="res://.godot/imported/japanese_stone_wall_arm_1k.jpg-d70b9beca2a31fe9d8302c8b02f9c2e8.ctex"
+uid="uid://c7uxn8vq4looc"
+path="res://.godot/imported/pose_hall.png-bb26dddd5de66f82ca2db81ada3e44ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/kinsay/scans/japanese_stone_wall_arm_1k.jpg"
-dest_files=["res://.godot/imported/japanese_stone_wall_arm_1k.jpg-d70b9beca2a31fe9d8302c8b02f9c2e8.ctex"]
+source_file="res://assets/zayton/pose_hall.png"
+dest_files=["res://.godot/imported/pose_hall.png-bb26dddd5de66f82ca2db81ada3e44ce.ctex"]
 
 [params]
 
@@ -23,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
@@ -37,4 +37,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=0
+detect_3d/compress_to=1

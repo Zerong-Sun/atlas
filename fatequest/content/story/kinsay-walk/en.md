@@ -5,11 +5,11 @@ lang: en
 
 ## walk.start
 
-Explore Hangzhou in 3D · Cartographer, 1292
+Hangzhou · Cartographer, 1292
 
 ## walk.enter
 
-Walk the city · 3D
+Kinsay field notes
 
 ## walk.town
 
@@ -41,15 +41,15 @@ Kinsay field notes
 
 ## walk.legend
 
-Gold marks a lead. Red marks your position.
+Select a story or a gold ◆ to follow a lead.
 
 ## walk.controls
 
-WASD walk    Shift run    Q / E turn    RMB look    Wheel zoom    F interact
+Select a person or place. Use number keys to reply.
 
 ## walk.foot
 
-Arrows turn the camera    M map    Esc city menu
+Esc closes the dialogue or returns to the city.
 
 ## walk.day
 

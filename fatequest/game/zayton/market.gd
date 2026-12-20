@@ -19,11 +19,8 @@ var _caption: Label
 var _actions: HBoxContainer
 var _nav: HFlowContainer
 var _music: AudioStreamPlayer
-var _stage: SubViewportContainer
-var _actor: Node3D
-var _shader: ShaderMaterial
+var _stage: TextureRect
 var _paused := false
-var _elapsed := 0.0
 var _shadow: Polygon2D
 var _director: Node
 var _zh := true
@@ -75,46 +72,11 @@ func _make_stage() -> void:
 	_shadow.polygon = points
 	add_child(_shadow)
 	move_child(_shadow,1)
-	_stage = SubViewportContainer.new()
+	_stage = TextureRect.new()
+	_stage.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_stage.mouse_filter = MOUSE_FILTER_IGNORE
-	_stage.stretch = true
 	add_child(_stage)
 	move_child(_stage,2)
-	var view := SubViewport.new()
-	view.transparent_bg = true
-	view.own_world_3d = true
-	view.msaa_3d = Viewport.MSAA_2X
-	_stage.add_child(view)
-	_actor = (load(ASSETS+"performer.glb") as PackedScene).instantiate()
-	view.add_child(_actor)
-	var mesh := _actor.find_children("*","MeshInstance3D",true,false)[0] as MeshInstance3D
-	var source := mesh.get_active_material(0) as StandardMaterial3D
-	_shader = ShaderMaterial.new()
-	_shader.shader = preload("res://game/zayton/performance.gdshader")
-	_shader.set_shader_parameter("pigment",source.albedo_texture)
-	mesh.material_override = _shader
-	mesh.extra_cull_margin = 1.0
-	var cam := Camera3D.new()
-	cam.projection = Camera3D.PROJECTION_ORTHOGONAL
-	cam.size = 2.42
-	cam.position.z = 4
-	view.add_child(cam)
-	var key := DirectionalLight3D.new()
-	key.rotation_degrees = Vector3(-34,-36,0)
-	key.light_color = Color("ffe0b6")
-	key.light_energy = 1.42
-	view.add_child(key)
-	var rim := DirectionalLight3D.new()
-	rim.rotation_degrees = Vector3(-28,141,0)
-	rim.light_energy = 1.8
-	rim.light_color = Color("ffc38a")
-	view.add_child(rim)
-	var world := Environment.new()
-	world.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	world.ambient_light_color = Color("ffe7d6")
-	world.ambient_light_energy = .39
-	cam.environment = world
-	_position_stage()
 
 func _position_stage() -> void:
 	if not is_instance_valid(_stage):
@@ -148,7 +110,6 @@ func visit(id: String, world: WorldState, effects: EffectExecutor) -> void:
 
 func _switch(id: String) -> void:
 	place = id
-	_elapsed = 0
 	_paused = false
 	_music.stop()
 	_clear(_actions)
@@ -167,7 +128,7 @@ func _switch(id: String) -> void:
 	if is_instance_valid(_director):
 		_director.set_port_performance(performing)
 	if performing:
-		_shader.set_shader_parameter("singing",id == "song")
+		_stage.texture = load(ASSETS+"pose_"+id+".png")
 		_music.stream = load(ASSETS+("ballad.wav" if id == "song" else "sleeves.wav"))
 		_music.play()
 		_actions.add_child(Panels.styled_button("暂停" if _zh else "Pause",_pause))
@@ -214,19 +175,7 @@ func _repeat() -> void:
 		return
 	if _paused:
 		_pause()
-	_elapsed = 0
 	_music.play()
-
-func _process(delta: float) -> void:
-	if not visible or _paused or place not in ["hall","song"]:
-		return
-	_elapsed += delta
-	var t := _elapsed
-	_shader.set_shader_parameter("beat",t)
-	var dance := place == "hall"
-	_actor.rotation.y = .21*sin(t*1.047) + (TAU*smoothstep(8.,11.,t)+TAU*smoothstep(19.,22.,t) if dance else -.25)
-	_actor.position.x = (.185 if dance else .025)*sin(t*.524)
-	_shadow.position.x = _stage.position.x + _stage.size.x * (.5+_actor.position.x/2.42)
 
 func close() -> void:
 	_music.stop()

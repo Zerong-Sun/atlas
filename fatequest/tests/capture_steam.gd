@@ -18,6 +18,7 @@ func _initialize() -> void:
 	root.add_child(main)
 	await process_frame
 	main._begin_kinsay()
+	main._open_walk()
 	await frame("01-hangzhou")
 	main._show_city_menu()
 	await frame("02-streets")

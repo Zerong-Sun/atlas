@@ -25,7 +25,7 @@ func _run() -> void:
 		main.state.city = scene.when.cities[0]
 		main._open_city()
 		if main.state.city == "kinsay":
-			main._show_city_menu()
+			check(main._city_view._figures.is_visible_in_tree(), "voyage available on arrival")
 		await process_frame
 		var found := false
 		for card in main._city_view._figures.get_children():
