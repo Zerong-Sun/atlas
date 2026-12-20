@@ -1097,11 +1097,12 @@ func _build_map() -> void:
 
 	_dialog = preload("res://game/ui/event_dialog.gd").new()
 	centre.add_child(_dialog)
+	_dialog.setup_illustration(_dialog_layer)
 	_dialog.choice_taken.connect(_on_dialog_choice)
 	_dialog.dismissed.connect(_on_event_dismissed)
 	_dialog_layer.hidden.connect(func() -> void:
 		if _audio_ready():
-			_audio.stop_voyage_cue())
+			_audio.close_voyage())
 
 	# --- market -------------------------------------------------------------
 	_market_layer = Control.new()
@@ -2608,13 +2609,30 @@ func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 		var opening := db.get_record(VoyageLog.first_id(scene))
 		var place := _city_name(scene.when.cities[0])
 		var line := I18n.t(opening.title) + "   →   " + place + " · " + I18n.t(scene.title)
+		var previous := VoyageLog.previous_choice(scene, state, db)
 		if finished:
+			if not previous.is_empty():
+				line += "\n" + ("沿途的决定　" if zh else "Along the way  ") + I18n.t(previous.label)
 			line += "\n" + I18n.t(scene.choices[0].resultText)
 		else:
-			line += "  " + String(scene.id).get_slice("-", 3).left(1) + "/5"
+			if not I18n.t(scene.title).contains("/5"):
+				line += "  " + String(scene.id).get_slice("-", 3).left(1) + "/5"
+			if not previous.is_empty():
+				line += "\n" + ("上次选择　" if zh else "Last choice  ") + I18n.t(previous.label)
+				line += "\n" + I18n.t(previous.resultText).get_slice("\n\n", 0)
 		var note := Panels.label(line, UiScale.ui(), Palette.ink())
 		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		list.add_child(note)
+		if finished:
+			var image := MapArt.voyage_result(scene.id)
+			if image:
+				var plate := TextureRect.new()
+				plate.texture = image
+				plate.custom_minimum_size = Vector2(0, 184)
+				plate.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+				plate.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+				plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
+				list.add_child(plate)
 
 
 func _add_voyage_starts(list: VBoxContainer) -> void:
@@ -3090,7 +3108,10 @@ func _resume_reading(page: Variant) -> bool:
 		_reading_checkpoint = page
 		_show_event(entry)
 		return true
-	var event_id := String(page.get("event", ""))
+	var event_id := str(page.get("event", ""))
+	# A malformed or stale checkpoint must never disclose an unplayed ending.
+	if event_id.begins_with("ev-voyage-") and not state.once_fired.get(event_id, false):
+		return false
 	var ev := Trades.page(event_id, state) if event_id.begins_with(Trades.PREFIX) else db.get_record(event_id)
 	var index := int(page.get("choice", -1))
 	var choices: Array = ev.get("choices", [])
@@ -3241,8 +3262,8 @@ func _present_result(key: String, ev: Dictionary, index: int) -> void:
 	var city := db.get_record(state.city)
 	_story_backdrop(ev, city)
 	_dialog_layer.visible = true
-	var portrait: Texture2D = null
-	if not String(ev.get("id", "")).begins_with("ev-zayton-"):
+	var portrait := MapArt.voyage_result(str(ev.get("id", "")))
+	if portrait == null and not String(ev.get("id", "")).begins_with("ev-zayton-"):
 		portrait = MapArt.event_portrait(ev, String(city.get("culture", "latin")))
 	_dialog.show_result(key, ev, index, portrait)
 	if _audio_ready():

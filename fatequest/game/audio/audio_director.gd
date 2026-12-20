@@ -33,6 +33,7 @@ var muted: bool = false:
 		muted = v
 		if v:
 			stop_voyage_cue()
+			_voyage_score.clear_cadence()
 		var idx := AudioServer.get_bus_index(BUS_MASTER)
 		if idx >= 0:
 			AudioServer.set_bus_mute(idx, v)
@@ -63,6 +64,8 @@ var _intro_active := false
 var _song_timer: Timer
 var _sfx: AudioSfx
 var _voyage_player: AudioStreamPlayer
+var _voyage_score := preload("res://game/audio/voyage_score.gd").new()
+var _port_performing := false
 var _lp: AudioEffectLowPassFilter
 var _tweens: Array[Tween] = []
 var _playback_available := true
@@ -73,6 +76,7 @@ func _ready() -> void:
 	# file-backed Ogg playback there only slows tests and leaves packet
 	# sequences pending when the short-lived process exits.
 	_playback_available = DisplayServer.get_name() != "headless"
+	add_child(_voyage_score)
 	load_settings()
 	_cache_lowpass()
 	_sfx = preload("res://game/audio/sfx.gd").new()
@@ -198,9 +202,19 @@ func stop_voyage_cue() -> void:
 		_voyage_player.stop()
 
 
+func close_voyage() -> void:
+	stop_voyage_cue()
+	_voyage_score.close()
+	_sync_music_pause()
+
+
 func play_voyage_cue(event_id: String, result_index := -1) -> void:
 	stop_voyage_cue()
-	if muted or not _playback_available:
+	if not _playback_available:
+		return
+	_voyage_score.show_page(event_id, result_index, muted)
+	_sync_music_pause()
+	if muted:
 		return
 	var cue := voyage_cue(event_id, result_index)
 	if cue.is_empty():
@@ -511,6 +525,7 @@ func _apply_mix(fade: float) -> void:
 						p.stream = _load_loop(_stem_path(c, layer, variant))
 					if p.stream and not p.playing:
 						p.play(0.0)
+						p.stream_paused = _port_performing or _voyage_score.playing
 					p.pitch_scale = float(mood_p.get("pitch", 1.0))
 				_fade_player(p, target_db, fade)
 				if target_lin <= 0.001:
@@ -612,6 +627,12 @@ func _kill_tweens() -> void:
 
 ## Leave ambience, SFX, master mute and the user's music volume untouched.
 func set_port_performance(active: bool) -> void:
+	_port_performing = active
+	_sync_music_pause()
+
+
+func _sync_music_pause() -> void:
+	var active := _port_performing or _voyage_score.playing
 	if _song_timer != null:
 		_song_timer.paused = active
 	for player: AudioStreamPlayer in _stem_players.values():

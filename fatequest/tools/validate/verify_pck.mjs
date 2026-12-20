@@ -96,6 +96,11 @@ const required = [
   "content/tables/cities/china.json",
   "content/tables/events/ports.json",
   "assets/art/voyage-plates.png.import",
+  "assets/art/voyage-endings.png.import",
+  ...["east6", "inner6", "coast8"].flatMap(arc => {
+    const suffixes = arc === "coast8" ? ["aa","ab","ba","bb"] : ["ac","ad","bc","bd"];
+    return [arc, ...suffixes.map(s => arc + "-5" + s)].map(stem => `assets/audio/voyage/scores/${stem}.wav.import`);
+  }),
   ...["ninth_line", "across_water", "reed", "caravan_tail", "last_verse",
     "hull", "still_water", "mooring"].map(name => `assets/audio/voyage/${name}.wav.import`),
   "content/tables/events/entry.json",

@@ -11,6 +11,8 @@ var _scroll: ScrollContainer
 var _choices: VBoxContainer
 var _choice_scroll: ScrollContainer
 var _portrait: TextureRect
+var _folio: PanelContainer
+var _illustration: TextureRect
 var _root: VBoxContainer
 var _footer: HBoxContainer
 var _leave: Button
@@ -387,6 +389,43 @@ func animate_choices() -> void:
 	_turn.tween_property(_choices, "modulate:a", 1.0, Motion.dur(0.21)).from(0.44).set_delay(Motion.dur(0.09))
 
 
+## The illustration shares the dialog scrim. Narrow windows keep the same
+## texture in the header so neither the buttons nor the text get squeezed.
+func setup_illustration(layer: Control) -> void:
+	_folio = PanelContainer.new()
+	_folio.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var mat := StyleBoxFlat.new()
+	mat.bg_color = PAPER
+	mat.set_content_margin_all(7)
+	mat.set_border_width_all(1)
+	mat.border_color = OCHRE
+	mat.shadow_color = Color(0.05, 0.03, 0.0, 0.38)
+	mat.shadow_size = 12
+	mat.shadow_offset = Vector2(0, 5)
+	_folio.add_theme_stylebox_override("panel", mat)
+	_illustration = TextureRect.new()
+	_illustration.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_illustration.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	_illustration.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_folio.add_child(_illustration)
+	_folio.hide()
+	layer.add_child(_folio)
+
+
+func _fit_illustration(vp: Vector2, left_edge: float) -> void:
+	if not _folio:
+		return
+	var side := floorf(minf(minf(left_edge - 54, vp.y - 96), 448))
+	var large := _portrait.texture is AtlasTexture and side >= 168 \
+		and str(_event.get("id", "")).begins_with("ev-voyage-")
+	_portrait.visible = _portrait.texture != null and not large
+	_folio.visible = large
+	_illustration.texture = _portrait.texture if large else null
+	if large:
+		_folio.size = Vector2.ONE * side
+		_folio.position = Vector2(left_edge - side - 26, floorf((vp.y - side) * 0.5))
+
+
 func _fit_scroll() -> void:
 	if _root == null:
 		return
@@ -396,6 +435,7 @@ func _fit_scroll() -> void:
 	var centre := get_parent() as CenterContainer
 	if centre != null:
 		centre.anchor_left = maxf(0.0, 1.0 - (width + 2 * clampf(vp.x * 0.055, 20, 104)) / vp.x)
+		_fit_illustration(vp, (vp.x * (1.0 + centre.anchor_left) - width) * 0.5)
 	var height := vp.y - 42
 	_root.add_theme_constant_override("separation", 7 if compact else 12)
 	if _portrait.texture is AtlasTexture:
