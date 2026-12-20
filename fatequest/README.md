@@ -51,6 +51,9 @@ node tools/test/run_isolated_godot.mjs --gui tests/benchmark_map_fps.gd  # 窗�
 node tools/validate/verify_pck.mjs build/audit/FateQuest.pck   # PCK 导出结构门禁
 node tools/validate/validate.mjs                         # 内容门禁
 node tools/lore/story.mjs check                          # 译文时效
+node tests/test_story_copy.mjs                          # 双语稿与沿海故事指路
+node tools/test/run_isolated_godot.mjs tests/test_voyages.gd   # 144 条分支与读档
+node tools/test/run_isolated_godot.mjs tests/smoke_voyage_finales.gd  # 48 场中英文末幕与行囊
 ```
 
 ## 结构

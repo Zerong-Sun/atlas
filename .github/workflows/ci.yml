@@ -30,6 +30,7 @@ jobs:
       - run: node tools/lore/story.mjs check
       - run: node tests/test_story_cli.mjs
       - run: node tests/test_story_viewpoint.mjs
+      - run: node tests/test_story_copy.mjs
       - run: node tests/test_story_generator_ownership.mjs
       - run: node tools/lore/story.mjs build && git diff --exit-code -- content/i18n/en.json content/i18n/zh.json
       - run: node tests/test_i18n_lines.mjs
@@ -118,6 +119,11 @@ jobs:
       - name: Character draw (isolated preferences and saves)
         working-directory: fatequest
         run: node tools/test/run_isolated_godot.mjs tests/smoke_character_draw.gd
+      - name: Voyage branches, save recovery and bilingual finales
+        working-directory: fatequest
+        run: |
+          node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_voyage_finales.gd
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-
