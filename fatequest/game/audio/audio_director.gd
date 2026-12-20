@@ -110,9 +110,11 @@ func _ready() -> void:
 
 
 func _exit_tree() -> void:
-	# Explicitly release file-backed Ogg streams before AudioServer teardown.
+	# Release the story voices and file-backed streams before AudioServer teardown.
 	# Short-lived smoke processes otherwise leave playback packet sequences
 	# referenced by the audio thread and report ObjectDB leaks on clean exit.
+	stop_voyage_cue()
+	_voyage_score.close()
 	_kill_tweens()
 	_kill_intro_tween()
 	if _song_timer != null:
@@ -200,6 +202,7 @@ static func voyage_cue(event_id: String, result_index := -1) -> String:
 func stop_voyage_cue() -> void:
 	if _voyage_player:
 		_voyage_player.stop()
+		_voyage_player.stream = null
 
 
 func close_voyage() -> void:

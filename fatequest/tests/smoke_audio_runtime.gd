@@ -61,7 +61,7 @@ func run() -> void:
 	audio._on_song_turn()
 	check(audio._music_variant == 1 - latin_variant, "remaining regional songbook advances to its other tune")
 	check(AudioMood.params(AudioMood.NEUTRAL)["cutoff"] >= 19000.0 and AudioMood.params(AudioMood.LOSS)["pitch"] == 1.0, "music bus preserves presence and pitch")
-	# Only the short WAV player uses the dummy backend in this check.
+	# Exercise both the score and the short cues on the dummy backend.
 	var playback: bool = audio._playback_available
 	audio._playback_available = true
 	audio.play_voyage_cue("ev-voyage-east6-1")
@@ -76,7 +76,13 @@ func run() -> void:
 	check(not voice.playing, "mute stops the current cue")
 	audio.play_voyage_cue("ev-voyage-coast8-2a")
 	check(not voice.playing, "muted pages stay silent")
+	audio.close_voyage()
+	check(voice.stream == null and audio._voyage_score.stream == null
+		and audio._voyage_score._cadence.stream == null, "closing releases all story streams")
 	audio._playback_available = playback
+	# Stopped voices are retired asynchronously. Give the dummy mixer time to
+	# process them before this short-lived test shuts the audio server down.
+	await create_timer(0.25).timeout
 	audio.load_settings()
 	check(audio.volume_db == -23.0 and audio.muted, "saved preferences load")
 	audio.volume_db = 100
