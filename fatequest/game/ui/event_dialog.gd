@@ -2,7 +2,14 @@ extends PanelContainer
 
 signal choice_taken(index: int)
 signal dismissed()
+signal reading_changed(active: bool)
 
+var companion_present := false
+var join_results := false
+var _tools: VBoxContainer
+
+var field_context := ""
+var _field_context: Label
 var receipt := ""
 var _receipt: Label
 var lead_origin := ""
@@ -94,7 +101,12 @@ func _ready() -> void:
 	_page.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_page.add_theme_constant_override("separation", Metrics.lg())
 	_scroll.add_child(_page)
+	_field_context = Label.new()
+	_field_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_page.add_child(_field_context)
 	_page.add_child(_body)
+	_tools = VBoxContainer.new()
+	_page.add_child(_tools)
 	_receipt = Label.new()
 	_receipt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_page.add_child(_receipt)
@@ -133,7 +145,7 @@ func restyle() -> void:
 	_title.add_theme_font_override("font", Panels.title_font())
 	_title.add_theme_font_size_override("font_size", UiScale.title())
 	_title.add_theme_color_override("font_color", Palette.ink())
-	for label in [_origin, _context, _keyboard_hint, _cue, _receipt]:
+	for label in [_origin, _context, _keyboard_hint, _cue, _receipt, _field_context]:
 		label.add_theme_font_size_override("font_size", maxi(UiScale.ui() - 1, 14))
 		label.add_theme_color_override("font_color", OCHRE if label == _cue else Palette.accent())
 	_keyboard_hint.add_theme_color_override("font_color", Palette.ink_faint())
@@ -222,8 +234,13 @@ func _render_page() -> void:
 	if not is_result and not lead_origin.is_empty():
 		text = I18n.t("ui.track.recognized") % I18n.t(lead_origin) + "\n\n" + text
 	_body.text = _auto_paragraphs(text if text != body_key else "")
+	# Let the original final scene land before any invitation to revisit.
+	_page.move_child(_field_context, 1 if is_result else 0)
+	_field_context.text = field_context
+	_field_context.visible = not field_context.is_empty()
 	_receipt.text = receipt if is_result else ""
 	_receipt.visible = not _receipt.text.is_empty()
+	_reading_options(is_result)
 	_footer.visible = not is_result
 	if is_result:
 		var token := _generation
@@ -534,3 +551,47 @@ static func _auto_paragraphs(text: String, max_chars: int = 120) -> String:
 			buf = ""
 	out += buf
 	return out.strip_edges()
+
+
+func _reading_options(is_result: bool) -> void:
+	for child in _tools.get_children():
+		_tools.remove_child(child)
+		child.queue_free()
+	_tools.visible = false
+	if is_result:
+		return
+	var can_join := false
+	for choice in _event.get("choices", []):
+		for effect in choice.get("effects", []):
+			if effect.op == "queue_event" and not choice.get("resultText", "").is_empty():
+				can_join = true
+	var id := str(_event.get("id", ""))
+	if I18n.has("ui.story.gist." + id):
+		var options := HFlowContainer.new()
+		_tools.add_child(options)
+		var hint := Panels.label("", UiScale.body(), Palette.ink())
+		hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		hint.hide()
+		_tools.add_child(hint)
+		for method in ["gist", "ask", "companion"]:
+			if method == "companion" and not companion_present:
+				continue
+			var key := "ui.story." + str(method)
+			var option := Panels.styled_button(I18n.t(key), func():
+				hint.text = I18n.t(key + "." + id)
+				hint.show())
+			option.set_meta("interpret", method)
+			options.add_child(option)
+	if can_join:
+		var join := CheckBox.new()
+		for color in ["font_color", "font_focus_color", "font_hover_color", "font_pressed_color", "font_hover_pressed_color"]:
+			join.add_theme_color_override(color, Palette.ink())
+		join.add_theme_font_size_override("font_size", UiScale.ui())
+		join.text = I18n.t("ui.story.join")
+		join.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		join.button_pressed = join_results
+		join.toggled.connect(func(active: bool):
+			join_results = active
+			reading_changed.emit(active))
+		_tools.add_child(join)
+	_tools.visible = _tools.get_child_count() > 0

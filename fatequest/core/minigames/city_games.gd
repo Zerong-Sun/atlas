@@ -22,6 +22,7 @@ var first_clear := false
 var settled := false
 var result := 0
 var reward := 0
+var discovery := ""
 
 static func entry(id: String) -> String:
 	if id in Dice.LIMITS: return "games.dice"
@@ -109,11 +110,24 @@ func settle(world: WorldState, executor: EffectExecutor, surrender := false) -> 
 		if first_clear:
 			reward = WAGES[level]
 			effects.append(_effect("flag", mark, reason))
+	# A captain will talk after a friendly game too. A wager never gates a fact.
+	var fact := ""
+	if quay != null:
+		fact = "port.crate"
+	elif trial != null and trial.kind == "echo":
+		fact = "journey.echo"
+	elif dice != null and not surrender and result > 0:
+		fact = "journey.sailing"
+	if not fact.is_empty() and not world.flags.get("field." + fact, false):
+		effects.append({"op":"field_note", "id":fact, "reason":"quayside-conversation"})
+	else:
+		fact = ""
 	if reward != 0:
 		effects.append(_effect("coins", reward, reason))
 	if not executor.preview(world, effects).rejected.is_empty(): return false
 	var previous := world.coins
 	executor.execute(world, effects)
 	reward = world.coins - previous
+	discovery = fact
 	settled = true
 	return true

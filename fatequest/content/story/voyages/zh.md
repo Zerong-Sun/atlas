@@ -2,7 +2,7 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: fe80dc9261b2
+source_rev: 8d64c510021f
 status: translated
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
@@ -257,9 +257,9 @@ stamps:
   ev.voyage.east5_5bd.body: 1c1e8e30176e
   ev.voyage.east6_1.act0: 774c3aff8960
   ev.voyage.east6_1.after0: 0e540e80c170
-  ev.voyage.east6_1.act1: 7700e231e752
+  ev.voyage.east6_1.act1: 50abd9e01288
   ev.voyage.east6_1.after1: 1a314f576af7
-  ev.voyage.east6_1.title: 2d51a5acd90b
+  ev.voyage.east6_1.title: 62b2bf34d5c7
   ev.voyage.east6_1.body: 8231627a62a4
   ev.voyage.east6_2a.act0: 042ecdb21cb6
   ev.voyage.east6_2a.after0: 57d4dc4d8923
@@ -2319,7 +2319,7 @@ stamps:
 
 ## ev.voyage.east6_1.act1
 
-接过桨，跟阿萝学那九句话
+接过桨，跟阿萝学船歌
 
 ## ev.voyage.east6_1.after1
 
@@ -2329,7 +2329,7 @@ stamps:
 
 ## ev.voyage.east6_1.title
 
-远行 · 水上的九句话
+远行 · 阿萝教唱船歌
 
 ## ev.voyage.east6_1.body
 

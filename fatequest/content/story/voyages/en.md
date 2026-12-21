@@ -1117,7 +1117,7 @@ His house leaned to one side. So did hers. Demonstrating which way, they nearly 
 
 ## ev.voyage.east6_1.act1
 
-Take an oar and learn the nine lines
+Take an oar and learn the rowing song
 
 ## ev.voyage.east6_1.after1
 
@@ -1127,7 +1127,7 @@ You get as far as the eggs. “Faster!” cries a boatwoman. “Another one just
 
 ## ev.voyage.east6_1.title
 
-Voyage · Nine lines afloat
+Voyage · Luo teaches a rowing song
 
 ## ev.voyage.east6_1.body
 

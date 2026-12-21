@@ -24,6 +24,9 @@ static func _title(main, kind: String, id: String) -> String:
 
 
 static func brief(main, kind: String, id: String, choice := -1) -> String:
+	if kind == "field":
+		var title_key := "ui.field." + id + ".title"
+		return I18n.t(title_key) if I18n.has(title_key) else ""
 	var key := "ui.notebook.brief."
 	match kind:
 		"lead": key += "lead." + id.get_slice("-", 2)
@@ -129,6 +132,8 @@ static func open(main) -> void:
 			if row.has("archive"):
 				summary = row.archive + "\n" + summary
 			var search_text := summary
+			if row.kind == "field":
+				search_text += " " + I18n.t("ui.field." + row.id + ".body")
 			if row.kind in ["event", "lead"]:
 				search_text += " " + _title(main, row.kind, row.id)
 			entries.append({"row": row, "summary": summary, "search": search_text})
@@ -193,6 +198,14 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		main._note(details, I18n.t("ui.track.directions") % [main._city_name(row.source), main._city_name(dest)])
 		if not row.has("archive") and Guide.valid(main.state, main.db, "city", dest):
 			main._action(details, I18n.t("ui.track.track") % main._city_name(dest), main._track.bind("city", dest))
+		return
+	if row.kind == "field":
+		main._note(details, I18n.t("ui.field." + id + ".body"))
+		var section := id.get_slice(".", 0)
+		if id in ["journey.echo", "journey.sailing", "port.crate"] and main.state.city == row.city:
+			section = "crew"
+		if not row.has("archive") and section in main.FieldDesk.sections(main.state) and main._reading_checkpoint.is_empty():
+			main._action(details, I18n.t("ui.field.tab." + section), main._open_field.bind(section))
 		return
 	if row.kind == "soundings":
 		main._note(details, I18n.t("ui.soundings.title") + "\n" + I18n.t("ui.soundings." + id + ".result"))

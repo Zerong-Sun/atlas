@@ -38,7 +38,8 @@ def effect(op, value, **more):
     return dict(op=op,value=value,reason='voyage',**more)
 
 def parse(row, size):
-    columns = [part.strip() for part in row.split('|')]
+    # Keep authored paragraphs in one physical PSV row per scene.
+    columns = [part.strip().replace(r'\n', '\n') for part in row.split('|')]
     assert len(columns)==size*2 and all(columns), (size,row)
     return list(zip(columns[:size],columns[size:]))
 

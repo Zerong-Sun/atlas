@@ -134,7 +134,7 @@
 |苏门纳（索姆纳特）|semenat|city-semenat-entry.webp|有|indian_ocean|indian_ocean|2||
 |莫斯科维（莫斯科）|moscovia|city-moscovia-entry.webp|有|orthodox|latin|2||
 |蒙巴萨|mombasa|city-mombasa-entry.webp|有|indian_ocean|indian_ocean|2||
-|行在（杭州）|kinsay|scene-hangzhou-lake.webp|有|east_asia|east_asia|5|水上的九句话|
+|行在（杭州）|kinsay|scene-hangzhou-lake.webp|有|east_asia|east_asia|5|阿萝教唱船歌|
 |襄阳府|saianfu|city-saianfu-entry.webp|有|east_asia|east_asia|2||
 |西的黎波里|tripoli-libya|scene-band-west-riverport.webp|—|islamic|islamic|4||
 |诺夫哥罗德|novogardia|city-novogardia-entry.webp|有|orthodox|latin|2||

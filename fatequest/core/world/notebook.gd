@@ -11,6 +11,15 @@ const SOUNDINGS := {
 }
 
 
+static func valid_field(id: String) -> bool:
+	if id.get_slice(".", 0) not in ["east", "port", "handoff", "journey"] or not id.contains("."):
+		return false
+	for part in id.split("."):
+		if not part.is_valid_identifier():
+			return false
+	return true
+
+
 static func entry(kind: String, id: String, city: String, jdn := 0, choice := -1, source := "") -> Dictionary:
 	return {"kind":kind, "id":id, "city":city, "jdn":jdn, "choice":choice, "source":source}
 
@@ -21,9 +30,11 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 	var seen := {}
 	if rows is Array:
 		for row in rows:
-			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route"]:
+			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route", "field"]:
 				continue
 			if not row.get("id") is String or row.id.is_empty() or not row.get("city") is String:
+				continue
+			if row.kind == "field" and not valid_field(row.id):
 				continue
 			if row.kind == "lead" and not is_opening(row.id):
 				continue

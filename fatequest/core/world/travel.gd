@@ -233,6 +233,7 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		"origin": state.city,
 		"destination": dest,
 		"departure_jdn": departure_jdn,
+		"opening_coins": state.coins,
 		"days": days,
 		"cost": cost,
 		"risk": total_risk(route, mode),
@@ -368,17 +369,15 @@ static func next_open_month(route: Dictionary, month: int) -> int:
 	return 0
 
 
-## Offer exactly one shift per blocked route. Only fares and closed seasons
+## The cheapest usable fare, independent of the season. Only fares and closed seasons
 ## can be solved this way. A permit, cargo or story gate still needs its own action.
-func preparation_days(route: Dictionary, state: WorldState) -> int:
+func usable_fare(route: Dictionary, state: WorldState) -> int:
 	if not Stay.blocked_reason(state).is_empty():
-		return 0
+		return -1
 	var now := WorldClock.new(state.jdn)
 	var best := -1
 	for mode in route.modes:
 		var quote := availability(route, state, now.month(), mode)
-		if quote.ok:
-			return 0
 		var possible := true
 		for reason in quote.reasons:
 			if reason != "travel.closed_season" and not reason.begins_with("travel.cannot_afford:"):
@@ -386,9 +385,14 @@ func preparation_days(route: Dictionary, state: WorldState) -> int:
 				break
 		if possible and (best < 0 or quote.cost < best):
 			best = quote.cost
-	if best < 0:
+	return best
+
+
+func preparation_days(route: Dictionary, state: WorldState) -> int:
+	var fare := usable_fare(route, state)
+	if fare < 0:
 		return 0
-	var days := Stay.days_to_earn(state, best - state.coins)
+	var days := Stay.days_to_earn(state, fare - state.coins)
 	if days > 366:
 		return 0
 	var ready := WorldClock.new(state.jdn + days)

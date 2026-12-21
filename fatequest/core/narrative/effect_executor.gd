@@ -84,7 +84,9 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 				continue
 
 		if _apply(state, e, res, place):
-			if e.op == "lead":
+			if e.op == "field_note":
+				_remember(state, Notebook.entry("field", e.id, place, date))
+			elif e.op == "lead":
 				_remember(state, Notebook.entry("lead", e.id, place, date, -1, str(e.value)))
 			elif e.op == "reveal_route" and e.has("origin"):
 				_remember(state, Notebook.entry("route", e.value, place, date, -1, e.origin))
@@ -118,7 +120,7 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 				return false
 			var quote: Dictionary
 			if op == "day_work":
-				quote = CityLifeCore.day_quote(state, int(val.get("days", 0)))
+				quote = CityLifeCore.day_quote(state, int(val.get("days", 0)), val.get("job") == "team")
 				if quote.is_empty() or quote != val or state.coins > COIN_MAX - int(quote.income):
 					return false
 			else:
@@ -319,6 +321,12 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			if not val is Dictionary or val.get("kind") not in ["free", "none", "voyage", "city", "wish", "lead"]:
 				return false
 			state.pursuit = {"kind":val.kind, "id":str(val.get("id", ""))}
+		"field_note":
+			if not Notebook.valid_field(id) or state.flags.get("field." + id, false):
+				return false
+			state.flags["field." + id] = true
+			if e.get("remember", false):
+				state.memory_days["field." + id] = state.days_elapsed
 		"lead":
 			if not Notebook.is_opening(id) or state.once_fired.get(id, false):
 				return false

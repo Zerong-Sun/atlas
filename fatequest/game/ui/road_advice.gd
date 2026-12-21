@@ -79,3 +79,21 @@ static func confirmation(state: WorldState, quote: Dictionary, care_cost: int) -
 		elif quote.risk >= 2:
 			lines.append(I18n.t("ui.road_advice.critical"))
 	return "  ·  ".join(lines)
+
+
+static func date(jdn: int) -> String:
+	var day := GameDate.new(jdn).to_gregorian()
+	return "%04d-%02d-%02d" % [day.year, day.month, day.day]
+
+
+static func arrival(state: WorldState, city: String) -> String:
+	var leg := state.active_journey
+	if not leg.has("opening_coins"):
+		return ""
+	var expected := int(leg.departure_jdn) + int(leg.days)
+	var other := state.coins + int(leg.cost) - int(leg.opening_coins)
+	var line := I18n.t("ui.road_advice.actual") % [city, date(expected), date(state.jdn),
+		Panels.money(leg.cost), Panels.money(other), leg.encounters.size()]
+	if state.jdn > expected:
+		line += " " + I18n.t("ui.road_advice.road") % (state.jdn - expected)
+	return line

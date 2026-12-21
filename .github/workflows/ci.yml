@@ -142,7 +142,10 @@ jobs:
         run: |
           set -eo pipefail
           logs=$(mktemp -d)
-          for test in test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings smoke_notebook_ui smoke_exploration smoke_exploration_junctions; do
+          python3 tools/lore/handoff_inquiry.py
+          for test in test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
+            smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
+            test_handoff_inquiry test_passage_plan smoke_p1_exploration; do
             node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
             # Save errors may be reported even when the Godot process exits cleanly.
             if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi

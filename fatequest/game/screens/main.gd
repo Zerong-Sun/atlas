@@ -1,6 +1,7 @@
 extends Control
 
 const FolioMotion = preload("res://game/fx/folio_motion.gd")
+const FieldDesk = preload("res://game/ui/field_desk.gd")
 const Soundings = preload("res://core/world/soundings.gd")
 const NotebookView = preload("res://game/ui/journey_notebook.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
@@ -1168,6 +1169,7 @@ func _build_map() -> void:
 	_city_view.market_requested.connect(_open_market)
 	_city_view.bag_requested.connect(_open_bag)
 	_city_view.notebook_requested.connect(_open_notebook)
+	_city_view.inquiry_requested.connect(_open_field)
 	_city_view.party_requested.connect(_open_party)
 	_city_view.settings_requested.connect(func(): FolioMotion.present(_settings.layer))
 	_city_view.livelihood_requested.connect(_open_city_life)
@@ -1204,6 +1206,9 @@ func _build_map() -> void:
 	centre.add_child(_dialog)
 	_dialog.setup_illustration(_dialog_layer)
 	_dialog.choice_taken.connect(_on_dialog_choice)
+	_dialog.reading_changed.connect(func(active: bool):
+		executor.execute(state, [{"op":"flag" if active else "unflag", "value":"reading.join", "reason":"reading-preference"}])
+		_autosave())
 	_dialog.dismissed.connect(func(): FolioMotion.dismiss(_dialog_layer, _on_event_dismissed))
 	_dialog_layer.hidden.connect(func() -> void:
 		if _audio_ready():
@@ -1727,7 +1732,10 @@ func _start_transit_countdown() -> void:
 		_transit_chart.advance(1.0)
 		_transit_day.text = _day_string(0)
 		_transit_progress.value = _transit_progress.max_value
-		_finish_transit_countdown(_transit_generation)
+		# Finish after fares, crew, cargo and the departure save. With motion
+		# disabled there is no tween for a click to skip during a final pause.
+		_transit_skip = true
+		_finish_transit_countdown.call_deferred(_transit_generation)
 		return
 	var generation := _transit_generation
 	_transit_tween = create_tween()
@@ -2268,7 +2276,39 @@ func _reset_panel_scroll_after_layout() -> void:
 	_reset_panel_scroll()
 
 
+func _leave_field() -> void:
+	_bag.erase("section")
+	var beats := get_node_or_null("EastBeats") as AudioStreamPlayer
+	if beats:
+		beats.stop()
+
+
+func _open_field(section := "") -> void:
+	_leave_field()
+	FieldDesk.show_section(self, section, false)
+
+
+func _field_changed(section: String) -> void:
+	clock = WorldClock.new(state.jdn)
+	if _audio_ready():
+		_audio.set_jdn(state.jdn)
+	_refresh_hud()
+	_sync_city_status()
+	_autosave()
+	FieldDesk.show_section(self, section, true)
+
+
 func _on_site_chosen(event_id: String) -> void:
+	if event_id in ["ev-voyage-east6-3a", "ev-voyage-east6-3b"] \
+			and FieldDesk.East.examining(state) and not FieldDesk.East.resolved(state, FieldDesk.East.branch(state)) \
+			and not FieldDesk.East.marked(state, "skip"):
+		_open_field("east")
+		return
+	_field_site(event_id)
+
+
+func _field_site(event_id: String) -> void:
+	_bag.layer.hide()
 	var ev := events.site(event_id, state)
 	if not ev.is_empty():
 		_show_event(ev)
@@ -2335,6 +2375,7 @@ func _build_bag() -> void:
 	search.text_changed.connect(func(query: String): NotebookView.filter_rows(self, query))
 	box.add_child(search)
 	_bag["purse"] = Panels.label("", UiScale.ui(), Palette.accent())
+	_bag.purse.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(_bag.purse)
 	box.add_child(Panels.rule())
 	var scroll := ScrollContainer.new()
@@ -2494,7 +2535,7 @@ func _confirm_ending() -> void:
 	var e := _ending.best(state)
 	_ending_ui["title"].text = I18n.t(String(e.get("name", "")))
 	_ending_ui["confirm"].visible = false
-	var text := _ending.epilogue(state, e, clock)
+	var text := _ending.epilogue(state, e, clock) + FieldDesk.epilogue(self)
 	_ending_ui["body"].text = text
 	(_ending_ui.body.get_parent() as ScrollContainer).scroll_vertical = 0
 
@@ -3076,6 +3117,7 @@ func _add_voyage_starts(list: VBoxContainer) -> void:
 
 
 func _open_notebook(keep_query := false) -> void:
+	_leave_field()
 	_bag.title.text = I18n.t("ui.notebook.title")
 	_bag.switch_view.text = I18n.t("ui.bag")
 	_bag.search.placeholder_text = I18n.t("ui.notebook.find")
@@ -3088,6 +3130,7 @@ func _open_notebook(keep_query := false) -> void:
 
 
 func _open_bag(enquire := false, receipt := "") -> void:
+	_leave_field()
 	_bag.title.text = I18n.t("ui.bag")
 	_bag.switch_view.text = I18n.t("ui.notebook.title")
 	_bag.search.hide()
@@ -3112,6 +3155,8 @@ func _open_bag(enquire := false, receipt := "") -> void:
 		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		line.name = "TravelGoal"
 		list.add_child(line)
+	if not FieldDesk.sections(state).is_empty() and _reading_checkpoint.is_empty():
+		_action(list, I18n.t("ui.field.desk") + I18n.gap() + _city_name(state.city), _open_field)
 	_add_pursuits(list, enquire)
 	(list.get_parent() as ScrollContainer).scroll_vertical = 0
 	list.add_child(Panels.heading(I18n.t("ui.folio.cargo")))
@@ -3620,6 +3665,8 @@ func _sync_city_status(step: Dictionary = {}) -> void:
 		_city_view.guide_button.accessibility_name = _city_view._guide.text + " " + I18n.t(key)
 		_city_view.guide_button.disabled = step.kind == "resume"
 		_city_view.news_button.visible = step.kind not in ["free","resume","choose","blocked"]
+		_city_view.inquiry_button.visible = not FieldDesk.sections(state).is_empty()
+		_city_view.inquiry_button.text = I18n.t("ui.field.desk")
 		_city_view.news_button.text = I18n.t("ui.track.news")
 	var g := clock.date.civil(String(c.get("culture", "latin")))
 	_city_view.set_status(state.coins, _market.cargo_used(state),
@@ -3655,6 +3702,11 @@ func _restyle_all() -> void:
 	if _hud and _hud.has_method("restyle"):
 		_hud.restyle()
 	if _dialog and _dialog.has_method("restyle"):
+		if state != null and not _current_event.is_empty():
+			if _dialog.is_result_page():
+				_dialog.field_context = FieldDesk.context(state, _current_event.id, true)
+			else:
+				FieldDesk.prepare_reading(self, _current_event)
 		_dialog.set_chain_context(_pending_context())
 		if _dialog.is_result_page() and _reading_checkpoint.has("choice"):
 			_dialog.receipt = NotebookView.receipt(self, _reading_checkpoint.event, _reading_checkpoint.choice)
@@ -3692,7 +3744,9 @@ func _restyle_all() -> void:
 		if _panel != null and _panel.has_meta("roads_origin") and not _city_view.visible:
 			_show_roads(_panel.get_meta("roads_origin"))
 		if _bag.has("list") and _bag.layer.visible:
-			if _bag.search.visible:
+			if _bag.has("section"):
+				_open_field(_bag.section)
+			elif _bag.search.visible:
 				_open_notebook(true)
 			else:
 				_open_bag()
@@ -3718,6 +3772,7 @@ func _show_event(ev: Dictionary) -> void:
 	var sources: Dictionary = state.leads.get(ev.id, {})
 	if not sources.is_empty():
 		_dialog.lead_origin = db.get_record(sources.keys()[0]).get("name", "")
+	FieldDesk.prepare_reading(self, ev)
 	_dialog.show_event(ev, states, art, _pending_context(), events.prior_response(ev, state))
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
@@ -3787,6 +3842,7 @@ func _present_result(key: String, ev: Dictionary, index: int, restoring := false
 	if portrait == null and not String(ev.get("id", "")).begins_with("ev-zayton-"):
 		portrait = MapArt.event_portrait(ev, String(city.get("culture", "latin")))
 	_dialog.receipt = NotebookView.receipt(self, ev.id, index)
+	_dialog.field_context = FieldDesk.context(state, ev.id, true)
 	_dialog.show_result(key, ev, index, portrait)
 	if _audio_ready():
 		_audio.play_voyage_cue(String(ev.get("id", "")), index)
@@ -4006,6 +4062,13 @@ func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> 
 	# But a choice with a result text owes the player that page FIRST — the
 	# chain follows on dismissal, so no authored result ever goes unread.
 	if not result_text_key.is_empty() and not state.pending_events.is_empty():
+		var successor := str(state.pending_events.front())
+		if not FieldDesk.joined_result(self, successor).is_empty() and not _consequence_completed(db.get_record(successor)):
+			var checkpoint := _reading_checkpoint
+			_reading_checkpoint = {}
+			if _show_next_pending_event():
+				return
+			_reading_checkpoint = checkpoint
 		_result_then_chain = true
 		_present_result(result_text_key, ev, index)
 		return
@@ -4151,32 +4214,69 @@ static func _next_open_month(route: Dictionary, month: int) -> int:
 	return Travel.next_open_month(route, month)
 
 
-func _add_work_button(route: Dictionary, days: int, label: String) -> void:
-	var offer := CityLifeCore.day_quote(state, days)
-	if offer.is_empty():
+const PassagePlan = preload("res://core/city/passage_plan.gd")
+const RoadAdvice = preload("res://game/ui/road_advice.gd")
+
+
+func _add_work_button(route: Dictionary, days: int, label: String, parent: VBoxContainer = null) -> void:
+	var waiting := label == "ui.road_advice.wait"
+	var plan := PassagePlan.quote(state, db, days, waiting, label == "ui.road_advice.team")
+	if plan.is_empty():
 		return
-	var text := I18n.t(label) % [I18n.t("ui.stay.job." + String(offer.job)), days, Panels.money(offer.income)]
-	if not route.is_empty():
+	var text := I18n.t(label) % plan.days if waiting else I18n.t(label) % [
+		I18n.t("ui.stay.job." + plan.work.job), plan.days, Panels.money(plan.work.income)]
+	if not route.is_empty() and parent == null:
 		text = _city_name(travel.other_end(route, state.city)) + I18n.gap() + text
+	text += "\n" + I18n.t("ui.road_advice.by") % [RoadAdvice.date(state.jdn + plan.days), Panels.money(plan.balance)]
+	if plan.days < days:
+		text = I18n.t("ui.road_advice.stop") + "\n" + text
 	var button := Panels.styled_button(text, Callable())
 	button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	button.set_meta("day_work", route.get("id", "care"))
+	button.set_meta("day_work" if parent == null else "stay_option", route.get("id", "care"))
+	button.set_meta("offer", label)
+	var owner_state := state
 	button.pressed.connect(func():
-		if button.disabled or button.is_queued_for_deletion():
+		if button.disabled or button.is_queued_for_deletion() or not _panel.is_ancestor_of(button) or owner_state != state:
+			return
+		if parent != null and not parent.visible:
 			return
 		button.disabled = true
-		var current_days := _care_work_days() if route.is_empty() else travel.preparation_days(route, state)
-		if days == current_days:
-			var result := executor.execute(state, [{"op": "day_work", "value": offer, "reason": "earn-passage"}])
-			if not result.applied.is_empty():
-				clock = WorldClock.new(state.jdn)
-				_refresh_hud()
-				if _audio_ready():
-					_audio.set_jdn(state.jdn)
-				_autosave()
-				_say(I18n.t("ui.road_advice.earned") % [days, Panels.money(offer.income)])
+		var current := _care_work_days() if route.is_empty() else travel.preparation_days(route, state)
+		if (parent != null or days == current) and PassagePlan.commit(state, db, executor, plan):
+			clock = WorldClock.new(state.jdn)
+			_refresh_hud()
+			if _audio_ready():
+				_audio.set_jdn(state.jdn)
+			_autosave()
+			_say(text)
+		else:
+			_say(I18n.t("ui.road_advice.stale"))
 		_show_roads(RoadPanelOrigin.CITY))
-	_panel.add_child(button)
+	(_panel if parent == null else parent).add_child(button)
+
+
+func _stay_options(route: Dictionary, days: int) -> void:
+	var fare := travel.usable_fare(route, state)
+	if fare < 0:
+		return
+	var options := VBoxContainer.new()
+	_action(_panel, I18n.t("ui.road_advice.other"), func(): options.visible = not options.visible)
+	_panel.add_child(options)
+	options.hide()
+	var earn := CityLifeCore.days_to_earn(state, fare - state.coins)
+	if earn > 0 and earn < days:
+		_add_work_button(route, earn, "ui.road_advice.work_fare", options)
+	var month := Travel.next_open_month(route, clock.month())
+	if month > 0:
+		var year := clock.year() + int(month < clock.month())
+		var until := GameDate.from_gregorian(year, month, 1).jdn - state.jdn
+		if until > 1:
+			_add_work_button(route, until, "ui.road_advice.wait", options)
+	var team_days := (fare * 30 + CityLifeCore.TEAM_PAY - 1) / CityLifeCore.TEAM_PAY
+	if team_days > 0:
+		_add_work_button(route, team_days, "ui.road_advice.team", options)
+	_add_work_button(route, 1, "ui.road_advice.manual", options)
+	_add_work_button(route, 1, "ui.road_advice.wait", options)
 
 
 ## In a settlement without a market the traveller can still lighten a
@@ -4291,6 +4391,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			var cost := Panels.money(travel.total_cost(r, String(mode)))
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
 				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
+			if av.ok:
+				btn.text += "\n" + I18n.t("ui.road_advice.estimate") % [RoadAdvice.date(state.jdn + days), av.risk]
 			if _map != null:
 				btn.focus_entered.connect(_map.preview.bind(dest, String(mode)))
 				btn.mouse_entered.connect(_map.preview.bind(dest, String(mode)))
@@ -4321,6 +4423,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		if days_needed > 0 and _care_work_days() == 0:
 			var closed := Travel.next_open_month(r, clock.month()) > 0
 			_add_work_button(r, days_needed, "ui.road_advice.work_wait" if closed else "ui.road_advice.work_fare")
+		if _care_work_days() == 0:
+			_stay_options(r, days_needed)
 	if not any:
 		_panel.add_child(Panels.translated_label("ui.no_routes", UiScale.ui(), Palette.ink_faint()))
 		_panel.add_child(Panels.translated_label("ui.no_routes_hint", UiScale.ui(), Palette.ink_soft()))
@@ -4378,6 +4482,9 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 	_travel_confirm_layer.visible = false
 	# Capture origin before depart moves WorldState (goto + reveal_map).
 	var origin_id := String(state.city)
+	var suggested := ""
+	if state.pursuit.get("kind") in ["voyage", "lead", "city", "wish"]:
+		suggested = _step().get("destination", "")
 	var trip := travel.depart(route, mode, state, rng)
 	if not bool(trip.get("ok", false)):
 		var reasons: Array[String] = []
@@ -4391,6 +4498,8 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 		_show_roads(RoadPanelOrigin.CITY if not origin_rec.is_empty()
 			else RoadPanelOrigin.MAP)
 		return
+	if not suggested.is_empty() and trip.destination != suggested and not state.flags.get("field.journey.detour", false):
+		executor.execute(state, [{"op":"field_note", "id":"journey.detour", "reason":"departed-off-course"}])
 	var life_fx := MortalityCore.exposure_effects(state, int(trip.get("days", 0)),
 		int(trip.get("risk", 0)), trip.get("hazards", []),
 		rng.fork("mortality:%s" % route.get("id", "?")), String(route.get("id", "road")))
@@ -4498,6 +4607,9 @@ func _complete_journey() -> void:
 		# continue click. Once the journey is closed, arriving again would replay
 		# entry art and duplicate the next entry event.
 		return
+	var report := RoadAdvice.arrival(state, _city_name(state.city))
+	if not report.is_empty():
+		_say(report)
 	if not state.active_journey.is_empty():
 		executor.execute(state, [{
 			"op": "end_journey",

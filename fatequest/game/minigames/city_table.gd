@@ -428,6 +428,14 @@ func _undo() -> void:
 	model.quay.undo()
 	_update_quay()
 
+func _discovery() -> void:
+	if model.discovery.is_empty():
+		return
+	var key := "ui.field." + model.discovery
+	_line(I18n.t("ui.notebook.saved") % I18n.t(key + ".title"), true)
+	_line(I18n.t(key + ".body"))
+
+
 func _finish(surrender := false) -> void:
 	if model.settled: return
 	_clear()
@@ -468,7 +476,11 @@ func _finish(surrender := false) -> void:
 	promise = -1
 	_button("Again",_t("again"),_lobby,model.quay == null)
 	_button("Done",_t("close"),close)
-	if model.first_clear or (model.dice != null and model.stake != "practice"): changed.emit()
+	_discovery()
+	if model.dice != null and model.result <= 0:
+		_line(I18n.t("ui.field.alternative"))
+	if model.first_clear or not model.discovery.is_empty() or (model.dice != null and model.stake != "practice"):
+		changed.emit()
 	var director := get_node_or_null("/root/AudioDirector")
 	if director: director.sfx("chime" if model.result > 0 or model.quay else "wood")
 
@@ -698,13 +710,16 @@ func _job_finish() -> void:
 	if game.status == "won" and model.settle(world,effects):
 		_line(_j(game.kind+"_won"),true)
 		_line(_t("paid") if not model.first_clear else _t("wage")%Panels.money(model.reward))
-		if model.first_clear: changed.emit()
+		_discovery()
+		if model.first_clear or not model.discovery.is_empty(): changed.emit()
 		if game.level < 2: _button("Next",_j("next"),_job_begin.bind(game.level+1),true).grab_focus()
 		score.hit("glaze")
 	else:
 		_line(_t("expired") if game.status=="won" else _j(game.status),true)
 		if game.kind == "jade": _line(_j("stone_id")%(game.genuine+1))
-		if game.kind == "echo": _line(_j("errors")%game.s.faults)
+		if game.kind == "echo":
+			_line(_j("errors") % game.s.faults)
+			_line(I18n.t("ui.field.alternative"))
 	var again := _button("Restart",I18n.t("challenge.ui.retry"),_job_begin.bind(game.level))
 	if not actions.has_node("Next"): again.grab_focus()
 	_button("Jobs",_j("jobs"),_job_menu)

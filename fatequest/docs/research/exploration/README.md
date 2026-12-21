@@ -2,6 +2,8 @@
 
 [原清单](../EXPLORATION_SOURCES.md) · [来源](sources.psv) · [外部篇章](remote.psv) · [证据](evidence.psv) · [三港时间线](timelines.psv) · [卡片](cards.psv) · [分层判断](judgments.psv) · [中文](zh.psv) · [English](en.psv)
 
+[P1 五港时间线与瓷货调查](P1_PORT_TIMELINES.md)整理了史料出处、年代争议、虚构边界和游戏内查证方式。
+
 ## 从哪里读
 
 在 `fatequest/` 运行。默认离线构建，Python 3.9 以上，使用标准库。生成文件放在 Git 忽略的 `build/exploration/`。本目录的 `reader.html` 是模板。

@@ -2,7 +2,7 @@
 
 ## 2026-12-21 · 大旅行时代
 
-[V4.0 第一阶段](V4_P0_ACCEPTANCE.md)已实现。追踪、已知路线、偏航恢复、终幕接续和自动笔记本已通过回归。下一轮按[探索计划](EXPLORATION_PLAN.md)先做杭州至占城的五城样板，再接入职业与经营解法，最后按[交接表](VOYAGE_HANDOFFS.md)扩写人物动机。取材可从[史料库](research/exploration/README.md)开始。
+[V4.0 第一阶段](V4_P0_ACCEPTANCE.md)和[第二至四阶段](V4_P1_ACCEPTANCE.md)已完成开发回归。下一轮按[探索计划](EXPLORATION_PLAN.md)安排盲测与隔日续玩，核对玩家对证据的理解和人物关系的记忆，并复审[五港取材](research/exploration/P1_PORT_TIMELINES.md)。
 
 ## 既有交付基线
 

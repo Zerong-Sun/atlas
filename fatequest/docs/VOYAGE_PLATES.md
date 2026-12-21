@@ -16,7 +16,7 @@
 
 | 主题曲 | 时长 | 主要动机 | 结局图与乐句顺序 |
 |---|---|---|---|
-| [水上的九句话](../assets/audio/voyage/scores/east6.wav) | 48.00 秒 | 拨弦起句，空一拍让远处的高音接唱 | 5ac 烤蔗、5ad 窗台、5bc 栈桥、5bd 缆结 |
+| [阿萝教唱船歌](../assets/audio/voyage/scores/east6.wav) | 48.00 秒 | 拨弦起句，空一拍让远处的高音接唱 | 5ac 烤蔗、5ad 窗台、5bc 栈桥、5bd 缆结 |
 | [沙里喊你的人](../assets/audio/voyage/scores/inner6.wav) | 52.48 秒 | 竹哨下行，低鼓伴随点人，末尾留出等待 | 5ac 举槌、5ad 咳声、5bc 透光、5bd 鞋路 |
 | [潮水里的脚印](../assets/audio/voyage/scores/coast8.wav) | 40.96 秒 | 木质击音和错开的低鼓模拟两人交替掌舵 | 5aa 补网、5ab 归途、5ba 改图、5bb 新沙洲 |
 
@@ -41,7 +41,7 @@
 
 ## 插图来源
 
-内置 imagegen 生成 [九格原图](../assets/art/voyage-plates.png)，均为虚构人物与线索示意，不能作为服饰或史实考据。三行依次对应水上的九句话、沙里喊你的人、潮水里的脚印。运行时按格取图。
+内置 imagegen 生成 [九格原图](../assets/art/voyage-plates.png)，均为虚构人物与线索示意，不能作为服饰或史实考据。三行依次对应阿萝教唱船歌、沙里喊你的人、潮水里的脚印。运行时按格取图。
 
 ### 生成提示
 

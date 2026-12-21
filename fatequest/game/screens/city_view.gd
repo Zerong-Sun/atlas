@@ -11,6 +11,7 @@ signal walk_requested()
 signal market_requested()
 signal bag_requested()
 signal notebook_requested()
+signal inquiry_requested()
 signal party_requested()
 signal settings_requested()
 signal livelihood_requested()
@@ -47,6 +48,7 @@ var _status: Label
 var _guide: Label
 var guide_button: Button
 var news_button: Button
+var inquiry_button: Button
 var preferred := ""
 var _columns: VBoxContainer
 var _head: PanelContainer
@@ -118,6 +120,9 @@ func _build() -> void:
 	guide_row.add_child(guide_button)
 	news_button = Panels.styled_button(I18n.t("ui.track.news"), func(): bag_requested.emit())
 	guide_row.add_child(news_button)
+	inquiry_button = Panels.translated_button("ui.field.desk", func(): inquiry_requested.emit())
+	guide_row.add_child(inquiry_button)
+	inquiry_button.hide()
 	_index = PanelContainer.new()
 	_index.set_meta("local_index", true)
 	_index.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN

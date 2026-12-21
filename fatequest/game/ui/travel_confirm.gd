@@ -96,6 +96,14 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	if intro == key:
 		intro = ""
 	_intro.text = intro if not intro.is_empty() else I18n.t("ui.travel.intro_unknown")
+	var by_sea := Travel.movement_kind(route, db.get_record(mode)) == "sea"
+	var details := I18n.t("ui.road_advice.estimate") % [
+		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), quote.risk]
+	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
+	var wages := Roster.new(db).wages_due(state, quote.days)
+	if wages > 0:
+		details += "\n" + I18n.t("ui.road_advice.wage") % Panels.money(wages)
+	_intro.text = details + "\n\n" + _intro.text
 	_confirm.text = I18n.t("ui.travel.confirm") % transport
 	_fit_scroll()
 

@@ -2,6 +2,7 @@ class_name CityLife
 extends RefCounted
 
 ## Quotes are pure; only EffectExecutor commits employment, loans and retirement.
+const TEAM_PAY := 1800
 const MONTHS := [1, 3, 6, 12, 24]
 const PRINCIPAL := 10000
 const LOAN_FEE := 1000
@@ -80,10 +81,10 @@ static func work_history(state: WorldState) -> Array:
 
 ## Casual work includes board. Use a fixed 30-day rate, round down once,
 ## and reserve reputation gains for full employment contracts.
-static func day_quote(state: WorldState, days: int) -> Dictionary:
+static func day_quote(state: WorldState, days: int, team := false) -> Dictionary:
 	if days < 1 or days > 366 or not blocked_reason(state).is_empty():
 		return {}
-	var job: Dictionary = jobs(state)[0]
+	var job: Dictionary = {"id":"team", "pay":TEAM_PAY} if team else jobs(state)[0]
 	return {"city": state.city, "start_jdn": state.jdn, "job": job.id, "days": days,
 		"months": 0, "reputation": 0, "income": int(job.pay) * days / 30}
 
