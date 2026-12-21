@@ -75,7 +75,7 @@ func enter(city: String) -> void:
 	await process_frame
 	check(main._top_modal() == table, "game owns modal")
 	check(table.score.track_id == ("quay" if city == "kinsay" else city),"local music "+city)
-	if capture: check(table.score.playing and table.score.stream.loop_end > 0,"looping "+city)
+	if capture: check(table.score.playing and table.score.stream.loop,"looping "+city)
 	check(table.title.text.begins_with(I18n.t(Games.entry(city))),"localized table")
 
 func _run() -> void:

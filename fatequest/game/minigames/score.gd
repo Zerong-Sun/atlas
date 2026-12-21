@@ -1,36 +1,41 @@
 extends AudioStreamPlayer
 
-## A short local performance uses the player's music and effects buses.
-const BASE := "res://assets/audio/minigames/"
+## A recorded performance uses the player's music and effects buses.
+const BASE := "res://assets/audio/recitals/"
+const EFFECTS := "res://assets/audio/minigames/"
 var track_id := ""
 var director: Node
 var hits := AudioStreamPlayer.new()
 
 func _ready() -> void:
 	bus = "Music"
-	volume_db = -12
+	volume_db = -4
 	hits.bus = "SFX"
-	hits.volume_db = -8
+	hits.volume_db = -13
 	add_child(hits)
 
 	director = get_node_or_null("/root/AudioDirector")
 	(get_parent() as CanvasItem).visibility_changed.connect(_check)
 
 func begin(track: String) -> void:
+	if track_id == track and stream != null and (playing or stream_paused):
+		stream_paused = false
+		return
 	track_id = track
 	if DisplayServer.get_name() == "headless": return
 	stream_paused = false
-	# The resource cache is shared with the rest of the game. Loop only this player.
-	var loop := load(BASE + track + ".wav").duplicate() as AudioStreamWAV
-	loop.loop_mode = AudioStreamWAV.LOOP_FORWARD
-	loop.loop_end = roundi(loop.get_length()*loop.mix_rate)
-	stream = loop
+	var take := load(BASE + track + ".ogg") as AudioStreamOggVorbis
+	if not take:
+		_end()
+		return
+	stream = take.duplicate() as AudioStreamOggVorbis
+	stream.loop = true
 	if director: director.set_port_performance(true)
 	play()
 
 func hit(id: String) -> void:
 	if stream == null: return
-	hits.stream = load(BASE + id + ".wav")
+	hits.stream = load(EFFECTS + id + ".wav")
 	hits.play()
 
 func _check() -> void:

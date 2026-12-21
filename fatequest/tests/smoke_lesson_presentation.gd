@@ -33,13 +33,13 @@ func _run() -> void:
 			cast[view._mentor.mentor_id] = true
 			var score = view.get_node("LessonMusic")
 			_ok(score.track_id == ("reading" if method == "tarot" else method),"lesson music "+method)
-			var stream := load(score.BASE+score.track_id+".wav") as AudioStreamWAV
-			_ok(stream != null and stream.get_length()>10, "decoded loop "+method)
+			var stream := load(score.BASE+score.track_id+".ogg") as AudioStreamOggVorbis
+			_ok(stream != null and stream.get_length()>35, "decoded loop "+method)
 			themes[score.track_id] = true
 			symbols[Art.index_symbol(engine.config)] = true
 			if DisplayServer.get_name() != "headless":
-				_ok(score.playing and score.stream.loop_end > 0 and score.bus == "Music","loop playing "+method)
-				_ok(score.stream != stream and stream.loop_mode == AudioStreamWAV.LOOP_DISABLED, "cached audio stays unchanged "+method)
+				_ok(score.playing and score.stream.loop and score.bus == "Music","loop playing "+method)
+				_ok(score.stream != stream and not stream.loop, "cached audio stays unchanged "+method)
 			var ground = board.get_node("PaintedGround")
 			_ok(ground.texture == Art.scene(engine.config) and ground.mouse_filter == Control.MOUSE_FILTER_IGNORE, "regional surface "+method)
 			_ok(view._mentor.portrait.material is ShaderMaterial, "portrait mask "+method)

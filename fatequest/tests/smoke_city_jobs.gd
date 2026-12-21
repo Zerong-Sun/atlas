@@ -92,7 +92,7 @@ func _run() -> void:
 			check(table.phase == "job_menu","lobby "+city)
 			check(table.score.track_id == Trial.JOBS[city],"local score "+city)
 			check(table.board.ground.texture != null and not table.board.live,"preview is passive")
-			if capture: check(table.score.playing and table.score.stream.loop_end>0,"music playing "+city)
+			if capture: check(table.score.playing and table.score.stream.loop,"music playing "+city)
 			var before: int = main.state.coins
 			press("Stage0")
 			await process_frame

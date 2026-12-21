@@ -1,0 +1,363 @@
+{
+  "sources": {
+    "santur": {
+      "file": "santur.mp3",
+      "title": "伊朗桑图尔扬琴 · Santur",
+      "artist": "Peyman Heydarian · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/125654/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/125/125654_43-hq.mp3",
+      "sha256": "47bc3fa223a225b7ed7b6bb756b8e674781771b642b6b21c6864c18cf3a9acd9",
+      "lowpass": 5700,
+      "kind": "bright"
+    },
+    "qanun": {
+      "file": "qanun.mp3",
+      "title": "卡农琴 · Ruhi-Ayangil-Kanun-2",
+      "artist": "Ruhi Ayangil · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/115224/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/115/115224_43-hq.mp3",
+      "sha256": "f6288d63f1ecb848dae564a9599ac82c87e238b6db9d253bf11f02fa45e0cb6b",
+      "lowpass": 5800,
+      "kind": "bright"
+    },
+    "sarod": {
+      "file": "sarod.mp3",
+      "title": "萨罗德琴 · Parag-Chordia-1",
+      "artist": "Parag Chordia · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/126403/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/126/126403_43-hq.mp3",
+      "sha256": "4d12b9e4c721f9af8124f93c3489800fa479b9cd88b59af505303256944701e0",
+      "lowpass": 7600,
+      "kind": "strings"
+    },
+    "ney": {
+      "file": "ney.mp3",
+      "title": "奈伊笛 · Segah-Ney",
+      "artist": "SegahNey · İzmir · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/115614/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/115/115614_43-hq.mp3",
+      "sha256": "900bf85782facd05dbbf7808d343789b03f893c08d66a7a6ad08744aa5c61a46",
+      "lowpass": 4700,
+      "kind": "wind"
+    },
+    "qinlive": {
+      "file": "qinlive.mp3",
+      "title": "正乙祠古琴现场 · guqin-concert-1",
+      "artist": "Beijing · Temple Theater · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/162023/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/162/162023_43-hq.mp3",
+      "sha256": "2fd5429807833ea296ae4e27221eb64ee4bdfc7e26828a59b81f119194a35ad3",
+      "lowpass": 7600,
+      "kind": "strings"
+    },
+    "zheng": {
+      "file": "zheng.mp3",
+      "title": "古筝音乐会 · GuZheng",
+      "artist": "Central Conservatory of Music, Beijing · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/162088/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/162/162088_43-hq.mp3",
+      "sha256": "d8d06a288d9423ddfa005defeec77029bb16692b6a7d8e81f806ae3c0b35756c",
+      "lowpass": 6200,
+      "kind": "bright"
+    },
+    "pipa": {
+      "file": "pipa.mp3",
+      "title": "琵琶音乐会 · Pipa-1",
+      "artist": "Central Conservatory of Music, Beijing · xserra",
+      "source": "https://freesound.org/people/xserra/sounds/162087/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/162/162087_43-hq.mp3",
+      "sha256": "80034a180456f84cd73b717db9e564683928ec2a08ca5b9670cfeeca2e765717",
+      "lowpass": 6200,
+      "kind": "bright"
+    },
+    "kalyani": {
+      "file": "kalyani.mp3",
+      "title": "南印度吟唱 · Carnatic music aalap, Raaga Kalyani",
+      "artist": "Vignesh Ishwar · sankalp",
+      "source": "https://freesound.org/people/sankalp/sounds/193922/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/193/193922_1859932-hq.mp3",
+      "sha256": "24ed544a73daceab7eed205b9649d0bfac3733f30da9bc30625adf8fbecaa276",
+      "lowpass": 5300,
+      "kind": "voice"
+    },
+    "alap": {
+      "file": "alap.mp3",
+      "title": "北印度吟唱 · Hindustani music alap, Rag Bilaskhani Todi",
+      "artist": "Kaustuv Kanti Ganguli · sankalp",
+      "source": "https://freesound.org/people/sankalp/sounds/193916/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/193/193916_1859932-hq.mp3",
+      "sha256": "c8a04369ee9ffe39d3c82ced711c00e2076f49710ce650a278815a0e584f816e",
+      "lowpass": 5300,
+      "kind": "voice"
+    },
+    "wine": {
+      "file": "guqin_jiu_kuang.ogg",
+      "title": "酒狂 · 神奇秘谱",
+      "artist": "Charlie Huang",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiu_Kuang.ogg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "download": "",
+      "sha256": "deec3190afc86ff2098a7d5fce13e81785b325cbcd0920a25596cf9c79c08760",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "geese": {
+      "file": "guqin_pingsha_luoyan.ogg",
+      "title": "平沙落雁 · 蕉庵琴谱",
+      "artist": "Charlie Huang",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingsha_Luoyan.ogg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "download": "",
+      "sha256": "72889f90b043d30fff9b4b4d0d5dd57caef39a6e71d4c04c2e8c363bf7e89284",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "tov": {
+      "file": "paidang_sabardang.wav",
+      "title": "托布秀尔 · Paidang Sabardang",
+      "artist": "ojutan",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D0%B3_%D0%A1%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B0%D2%A3_-_Paidang_Sabardang_-_traditional_mongolian_music_on_Dombra_-_Tovshuur.webm",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "",
+      "sha256": "cc8a969a7799ff27655a8e4ef707556449b2a83c0cf50d5b8d5e720cf1b9d0a3",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "saba": {
+      "file": "maqam_saba.wav",
+      "title": "乌德琴 · Maqam Saba",
+      "artist": "Abdulrahim (as named in the uploader's Arabic description) · Faisal Al Otaibi",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B2%D9%81_%D9%85%D9%82%D8%A7%D9%85_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7.webm",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "",
+      "sha256": "07048e148be28b30d829d21732ec97ecf0ecc64e5ef5f6da7843a719152518be",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "viol": {
+      "file": "mainerio_saltarello.wav",
+      "title": "维奥尔琴 · Mainerio, Saltarello",
+      "artist": "Ernst Stolz / Ernst's Early Music Project",
+      "source": "https://commons.wikimedia.org/wiki/File:Saltarello_-_Giorgio_Mainerio_(c.1535-1582)_-_viol_consort_%26_organ.webm",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "",
+      "sha256": "84b70a9cbf07c3f9f82580cc5cfcf26fee660a9f214f876d0c737652177ef778",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "lutes": {
+      "file": "lutes.webm",
+      "title": "欧洲鲁特琴合奏 · Praetorius, 1612",
+      "artist": "European Lute Orchestra · arr. & dir. Gian Luca Lastraioli · Jean-Marie Poirier · video Joyce Reeve",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Lute_Orchestra.webm",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/b/b3/European_Lute_Orchestra.webm",
+      "sha256": "0c6c94570c874fc3348a329fe8a824290e8a5da8522000b71abdca6b9ae4050d",
+      "lowpass": 6500,
+      "kind": "strings"
+    },
+    "dream": {
+      "file": "dream.ogg",
+      "title": "Medieval Dream",
+      "artist": "Frank Schröter",
+      "source": "https://commons.wikimedia.org/wiki/File:Medieval_Dream_by_Frank_Schr%C3%B6ter.ogg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Medieval_Dream_by_Frank_Schr%C3%B6ter.ogg",
+      "sha256": "b528052ad0345627f752673d678b2b1e2fe29c84dde8eb4dc59df6c5679c8f3f",
+      "lowpass": 6500,
+      "kind": "strings"
+    },
+    "flow": {
+      "file": "flow.ogg",
+      "title": "鲁特琴与歌 · Dowland, Flow, my tears",
+      "artist": "Makemi",
+      "source": "https://commons.wikimedia.org/wiki/File:Flow%2C_my_tears.ogg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/73/Flow%2C_my_tears.ogg",
+      "sha256": "d6898dc05eb0f540af274cd0a87736a81a5f83a8f0a57ecc93fa9b571317d2ca",
+      "lowpass": 6500,
+      "kind": "voice"
+    }
+  },
+  "clips": {
+    "venice": {
+      "recording": "lutes",
+      "start": 53.1,
+      "end": 119.0
+    },
+    "ormus": {
+      "recording": "santur",
+      "start": 0.0,
+      "end": 47.0
+    },
+    "zayton": {
+      "recording": "pipa",
+      "start": 0.0,
+      "end": 58.3
+    },
+    "quay": {
+      "recording": "wine",
+      "start": 0.0,
+      "end": 49.8
+    },
+    "tile": {
+      "recording": "qanun",
+      "start": 96.3,
+      "end": 168.6
+    },
+    "reef": {
+      "recording": "sarod",
+      "start": 87.7,
+      "end": 125.5
+    },
+    "jade": {
+      "recording": "ney",
+      "start": 14.5,
+      "end": 63.7
+    },
+    "echo": {
+      "recording": "geese",
+      "start": 236.0,
+      "end": 276.1
+    },
+    "chase": {
+      "recording": "tov",
+      "start": 2.5,
+      "end": 52.5
+    },
+    "bid": {
+      "recording": "saba",
+      "start": 0.0,
+      "end": 40.4
+    },
+    "reading": {
+      "recording": "dream",
+      "start": 0.0,
+      "end": 65.0
+    },
+    "iching": {
+      "recording": "geese",
+      "start": 6.6,
+      "end": 64.4
+    },
+    "liuyao": {
+      "recording": "qinlive",
+      "start": 45.0,
+      "end": 93.2
+    },
+    "meihua": {
+      "recording": "geese",
+      "start": 64.4,
+      "end": 109.3
+    },
+    "qimen": {
+      "recording": "zheng",
+      "start": 121.4,
+      "end": 181.0
+    },
+    "bazi": {
+      "recording": "qinlive",
+      "start": 121.1,
+      "end": 178.5
+    },
+    "bazi-relationship": {
+      "recording": "geese",
+      "start": 154.6,
+      "end": 208.0
+    },
+    "ziwei": {
+      "recording": "qinlive",
+      "start": 283.0,
+      "end": 345.0
+    },
+    "fengshui": {
+      "recording": "geese",
+      "start": 331.9,
+      "end": 380.6
+    },
+    "palmistry": {
+      "recording": "sarod",
+      "start": 5.2,
+      "end": 53.8
+    },
+    "xiangmian": {
+      "recording": "geese",
+      "start": 380.6,
+      "end": 427.2
+    },
+    "jiaobei": {
+      "recording": "wine",
+      "start": 49.8,
+      "end": 88.2
+    },
+    "lot": {
+      "recording": "wine",
+      "start": 88.2,
+      "end": 153.2
+    },
+    "geomancy": {
+      "recording": "qanun",
+      "start": 30.7,
+      "end": 82.8
+    },
+    "numerology": {
+      "recording": "lutes",
+      "start": 182.7,
+      "end": 251.2
+    },
+    "western": {
+      "recording": "lutes",
+      "start": 308.8,
+      "end": 369.1
+    },
+    "vedic": {
+      "recording": "kalyani",
+      "start": 14.6,
+      "end": 74.8
+    },
+    "astrodice": {
+      "recording": "santur",
+      "start": 47.0,
+      "end": 90.1
+    },
+    "runes": {
+      "recording": "viol",
+      "start": 57.5,
+      "end": 116.2
+    },
+    "dream": {
+      "recording": "alap",
+      "start": 44.2,
+      "end": 99.1
+    },
+    "scrying": {
+      "recording": "flow",
+      "start": 36.8,
+      "end": 101.5
+    },
+    "lenormand": {
+      "recording": "lutes",
+      "start": 369.1,
+      "end": 425.0
+    },
+    "oracle": {
+      "recording": "dream",
+      "start": 65.0,
+      "end": 138.0
+    },
+    "coffee": {
+      "recording": "saba",
+      "start": 13.6,
+      "end": 57.5
+    }
+  }
+}
