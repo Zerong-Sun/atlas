@@ -26,8 +26,11 @@ func _run() -> void:
 	Panels.style_button(b)
 	_ok(b.get_meta(Motion.FEEDBACK) == feedback, "restyling does not install duplicate feedback")
 	_ok(not b.get_theme_stylebox("focus").draw_center, "focus ring never paints over the button")
-	for fixture in [[0, "0"], [300, "3"], [350, "3.5"], [305, "3.05"], [-305, "-3.05"]]:
-		_ok(Panels.money(fixture[0]) == fixture[1], "money preserves exact fen for %d" % fixture[0])
+	# Legacy balances can fall between half-silver steps. Round ties away
+	# from zero and keep whole amounts free of fractional digits.
+	for fixture in [[0, "0"], [300, "3"], [350, "3.5"], [305, "3"], [-305, "-3"],
+			[324, "3"], [325, "3.5"], [-325, "-3.5"], [375, "4"], [-24, "0"]]:
+		_ok(Panels.money(fixture[0]) == fixture[1], "half-silver display for %d" % fixture[0])
 	var decorated := Panels.overlay(host, Vector2(100, 100))
 	_ok(decorated["panel"].has_node("ReadingOrnament"),
 		"real panel has the current margin ornament")
