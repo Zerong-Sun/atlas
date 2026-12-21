@@ -18,7 +18,7 @@ extends PanelContainer
 ##
 ## And every number simply snapped to its new value. A journey is forty days of
 ## small arithmetic; if forty silver leave the purse during an event, the player
-## should see them leave. Changed cells now flash green or red for a moment and
+## should see them leave. Changed cells now flash blue or red for a moment and
 ## show the delta, so a cost is witnessed rather than reconstructed by comparing
 ## a remembered number against a current one.
 

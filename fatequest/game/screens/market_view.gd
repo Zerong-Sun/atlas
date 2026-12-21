@@ -51,6 +51,7 @@ func _build() -> void:
 	_title = Panels.label("", UiScale.title(), Palette.ink())
 	_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	head.add_child(Panels.Art.emblem(72))
 	head.add_child(_title)
 	_close = Panels.styled_button(I18n.t("ui.leave_market"), func(): closed.emit())
 	_close.size_flags_vertical = Control.SIZE_SHRINK_CENTER
@@ -271,20 +272,8 @@ func _stock_row(good: Dictionary) -> Control:
 	row.add_theme_constant_override("separation", 10)
 	panel.add_child(row)
 
-	var icon := MapArt.goods_icon(String(good.get("id", "")))
-	if icon != null:
-		var tr := TextureRect.new()
-		tr.texture = icon
-		# EXPAND_IGNORE_SIZE: without it the TextureRect reports the full source
-		# texture as its minimum (goods art is 512×512), which inflates every
-		# row to hundreds of pixels tall and pushes the whole panel past the
-		# window. With it the box is exactly the type-scaled icon size.
-		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		var isz := float(Metrics.icon_lg()) * 2.2
-		tr.custom_minimum_size = Vector2(isz, isz)
-		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		tr.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
-		row.add_child(tr)
+	row.add_child(Panels.goods_mark(good.id, MapArt.goods_icon(good.id),
+		I18n.t(good.name), Metrics.icon_lg() * 2.2))
 
 	var text := VBoxContainer.new()
 	text.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -292,7 +281,8 @@ func _stock_row(good: Dictionary) -> Control:
 
 	var name_lbl := Label.new()
 	name_lbl.text = I18n.t(good.get("name", ""))
-	name_lbl.add_theme_font_size_override("font_size", UiScale.ui())
+	name_lbl.add_theme_font_size_override("font_size", UiScale.body() + 1)
+	name_lbl.add_theme_font_override("font", Panels.title_font())
 	name_lbl.add_theme_color_override("font_color", Palette.ink())
 	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -310,17 +300,20 @@ func _stock_row(good: Dictionary) -> Control:
 
 	var check := market.can_buy(good, _city, state, jdn)
 	var sub := Label.new()
-	sub.text = I18n.t("ui.market.buy_sub") % [
-		Panels.money(check.price), _demand_note(good), int(good.get("bulk", 1))]
+	sub.text = _demand_note(good)
+	var price := Panels.label(I18n.t("ui.folio.buy") % [Panels.money(check.price), int(good.get("bulk", 1))], UiScale.ui(), Palette.accent())
+	price.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	price.custom_minimum_size.x = 105 * Metrics.factor()
+	row.add_child(price)
 	if check.ok:
-		sub.text += I18n.t("ui.market.left") % Panels.money(state.coins - int(check.price))
+		sub.text += "  " + I18n.t("ui.market.left") % Panels.money(state.coins - int(check.price))
 		var buyer := market.best_buyer(good, _city, state, jdn, _departures)
 		if not buyer.is_empty():
 			sub.text += "\n" + I18n.t("ui.market.buyer") % [I18n.t(buyer.city),
 				Panels.money(buyer.net), Panels.money(buyer.fare), Panels.money(buyer.margin)]
 		elif not _departures.is_empty() and _departures.all(func(leg): return leg.fare + check.price > state.coins):
 			sub.text += "\n" + I18n.t("ui.market.reserve")
-	sub.add_theme_font_size_override("font_size", UiScale.ui() - 3)
+	sub.add_theme_font_size_override("font_size", UiScale.ui() - 1)
 	sub.add_theme_color_override("font_color", Palette.ink_soft())
 	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	sub.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -328,7 +321,7 @@ func _stock_row(good: Dictionary) -> Control:
 
 	var buy := Panels.styled_button(I18n.t("ui.buy"), Callable())
 	buy.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	buy.custom_minimum_size.x = 100 * Metrics.factor()
+	buy.custom_minimum_size.x = 76 * Metrics.factor()
 	buy.set_meta("trade_action", "buy")
 	buy.set_meta("good_id", String(good.get("id", "")))
 	if not check["ok"]:
@@ -359,16 +352,8 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 	row.add_theme_constant_override("separation", 10)
 	panel.add_child(row)
 
-	var icon := MapArt.goods_icon(String(good.get("id", "")))
-	if icon != null:
-		var tr := TextureRect.new()
-		tr.texture = icon
-		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		var isz := float(Metrics.icon_lg()) * 2.2
-		tr.custom_minimum_size = Vector2(isz, isz)
-		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		tr.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
-		row.add_child(tr)
+	row.add_child(Panels.goods_mark(good.id, MapArt.goods_icon(good.id),
+		I18n.t(good.name), Metrics.icon_lg() * 2.2))
 
 	var text := VBoxContainer.new()
 	text.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -376,7 +361,8 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 
 	var name_lbl := Label.new()
 	name_lbl.text = "%s ×%d" % [I18n.t(good.get("name", "")), count]
-	name_lbl.add_theme_font_size_override("font_size", UiScale.ui())
+	name_lbl.add_theme_font_size_override("font_size", UiScale.body() + 1)
+	name_lbl.add_theme_font_override("font", Panels.title_font())
 	name_lbl.add_theme_color_override("font_color", Palette.ink())
 	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -398,7 +384,7 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 		if basis.has("unit") and basis.get("granted", {}).is_empty():
 			sub.text += "\n" + I18n.t("ui.market.margin") % [
 				Panels.money(basis.unit), Panels.money(int(quote.net) - int(basis.unit))]
-	sub.add_theme_font_size_override("font_size", UiScale.ui() - 3)
+	sub.add_theme_font_size_override("font_size", UiScale.ui() - 1)
 	sub.add_theme_color_override("font_color", Palette.ink_soft())
 	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	sub.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -526,6 +512,7 @@ func _begin_trade(good: Dictionary, feedback_key: String) -> bool:
 
 func restyle() -> void:
 	Panels.apply_card(self, "ledger")
+	_title.add_theme_font_override("font", Panels.title_font())
 	_title.add_theme_font_size_override("font_size", UiScale.title())
 	_title.add_theme_color_override("font_color", Palette.ink())
 	for label in [_purse, _hold_label]:
@@ -538,15 +525,22 @@ func restyle() -> void:
 	_tabs.add_theme_color_override("font_selected_color", Palette.ink())
 	_tabs.add_theme_color_override("font_unselected_color", Palette.ink_soft())
 	var selected := Palette.button_style(Palette.State.HOVER)
-	selected.border_color = Palette.edge()
-	selected.border_width_top = 4
-	selected.border_width_bottom = 0
-	selected.bg_color = Palette.panel()
+	selected.border_color = Palette.accent()
+	selected.set_border_width_all(0)
+	selected.border_width_top = 0
+	selected.border_width_bottom = 2
+	selected.draw_center = false
 	var unselected := Palette.button_style()
-	unselected.bg_color = Palette.PANEL_SUNK if not UiScale.high_contrast else Palette.panel()
+	unselected.set_border_width_all(0)
+	unselected.draw_center = false
+	_tabs.add_theme_color_override("font_hovered_color", Palette.ink())
+	_tabs.add_theme_stylebox_override("tab_hovered", Palette.button_style(Palette.State.HOVER))
+	_tabs.add_theme_stylebox_override("tab_focus", Palette.button_style(Palette.State.FOCUS_RING))
 	_tabs.add_theme_stylebox_override("tab_selected", selected)
 	_tabs.add_theme_stylebox_override("tab_unselected", unselected)
-	_tabs.add_theme_stylebox_override("panel", Panels.card_style("ledger"))
+	var paper := StyleBoxEmpty.new()
+	paper.set_content_margin_all(Metrics.sm())
+	_tabs.add_theme_stylebox_override("panel", paper)
 	Panels.style_button(_close)
 	_relabel()
 	_fit_window()

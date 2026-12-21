@@ -98,7 +98,9 @@ func _run() -> void:
 				results[result] = true
 				check(root.get_visible_rect().grow(1).encloses(dialog.get_global_rect()), tag + " dialog")
 				check(not button.disabled and button.text == action, tag + " label")
-				check(dialog._choice_scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " action")
+				dialog._scroll.ensure_control_visible(button)
+				await settle()
+				check(dialog._scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " action")
 				check(button.size.y >= button.get_combined_minimum_size().y, tag + " wrapping")
 				if DisplayServer.get_name() != "headless" and id == "ev-voyage-coast8-5aa":
 					RenderingServer.force_draw()

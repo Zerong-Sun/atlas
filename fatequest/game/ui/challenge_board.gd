@@ -13,9 +13,9 @@ var _previous: Dictionary = {}
 var _hover := Vector2(-100, -100)
 var _effect_tween: Tween
 var engine: RefCounted
-const GOLD := Color("cda860")
+const GOLD := Palette.GOLD
 const INK := Color("e6dcc6")
-const BLUE := Color("7eafbc")
+const BLUE := Color("a1add6")
 const MUTED := Color("9f9b91")
 var _font: Font
 
@@ -36,9 +36,9 @@ func _t(key: String) -> String:
 func _draw() -> void:
 	if engine == null or engine.state.is_empty(): return
 	_font = get_theme_default_font()
-	var background := Color("202c32")
+	var background := Color("28283b")
 	if engine.kind in ["parity", "numbers", "cycle"]: background = Color("352e26")
-	if engine.kind in ["memory", "draft", "cast"]: background = Color("2d352e")
+	if engine.kind in ["memory", "draft", "cast"]: background = Color("28283b")
 	draw_style_box(_panel(background), Rect2(Vector2.ZERO, size))
 	var cloth := Art.texture("table")
 	if cloth != null: draw_texture_rect_region(cloth, Rect2(Vector2.ZERO, size), Rect2(Vector2(160, 160), cloth.get_size() - Vector2(320, 320)))
@@ -142,7 +142,7 @@ func _draw() -> void:
 			var totals: Array = engine.totals()
 			for i in 4:
 				var p := Vector2(22 + (i % 2) * 153, 20 + (i / 2) * 119)
-				draw_style_box(_panel(Color("3d4338")), Rect2(p, Vector2(134, 102)))
+				draw_style_box(_panel(Color("3d3c52")), Rect2(p, Vector2(134, 102)))
 				_emblem(p + Vector2(104, 49), i)
 				_text(p + Vector2(12, 28), labels[i], GOLD, 18)
 				_text(p + Vector2(18, 70), "%d / %d" % [int(totals[i]), int(s.target[i])], BLUE if totals[i] == s.target[i] else INK, 25)
@@ -175,7 +175,7 @@ func _draw() -> void:
 			_prop("lot_tube", Rect2(-95, -128, 190, 212))
 			draw_set_transform(Vector2.ZERO)
 			var area := Rect2(22, 225, size.x - 44, 15)
-			draw_rect(area, Color("101d20"))
+			draw_rect(area, Color("191a2e"))
 			draw_rect(Rect2(area.position.x + float(s.low) * area.size.x, 225, (float(s.high) - float(s.low)) * area.size.x, 15), GOLD)
 			var x: float = 22 + engine.needle() * area.size.x
 			draw_line(Vector2(x, 216), Vector2(x, 246), BLUE, 4, true)

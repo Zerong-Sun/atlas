@@ -62,8 +62,8 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	row.add_child(_controls)
 	_dialogue_panel = PanelContainer.new()
 	var bubble := Palette.panel_style()
-	if not UiScale.high_contrast: bubble.bg_color = Color("f2e7cc")
-	bubble.border_color = Color("ab8a57")
+	if not UiScale.high_contrast: bubble.bg_color = Palette.PANEL
+	bubble.border_color = Palette.edge()
 	bubble.content_margin_top = 7
 	bubble.content_margin_bottom = 7
 	_dialogue_panel.add_theme_stylebox_override("panel", bubble)
@@ -294,7 +294,7 @@ func _act(action: String, index: int = 0) -> void:
 		_sound("coin" if action == "cast" else ("flip" if engine.kind in ["draft", "memory"] else "wood"))
 	# A short colour return provides feedback without shaking a reading surface.
 	if _feedback_tween != null and _feedback_tween.is_valid(): _feedback_tween.kill()
-	_feedback.modulate = Color("c28c63") if code in ["wrong", "mismatch"] else Color("87ad91")
+	_feedback.modulate = Color("c28c63") if code in ["wrong", "mismatch"] else Color("a4b0dc")
 	if Motion.reduce_motion: _feedback.modulate = Color.WHITE
 	else:
 		_feedback_tween = create_tween()

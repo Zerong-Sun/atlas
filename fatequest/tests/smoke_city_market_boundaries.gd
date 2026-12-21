@@ -161,7 +161,7 @@ func _init() -> void:
 	var card_labels: Array[Node] = card.find_children("*", "Label", true, false)
 	check(card_labels.size() >= 2, "long title audit finds both real card labels")
 	for label in card_labels:
-		check(label.get_global_rect().end.y <= card.get_global_rect().end.y, "long city title/status stays inside the card")
+		check(card.get_global_rect().grow(1).encloses(label.get_global_rect()), "long city title/status stays inside the card %s %s %s" % [label.text, label.get_global_rect(), card.get_global_rect()])
 	var no_sites: Dictionary = main.db.get_record("zayton").duplicate(true)
 	no_sites.sites = []
 	no_sites.erase("mentorEvent")

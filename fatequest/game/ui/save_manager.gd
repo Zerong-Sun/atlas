@@ -19,7 +19,7 @@ var _deep_inspect_slots: Dictionary = {}
 
 func _ready() -> void:
 	custom_minimum_size = Vector2(680, 500)
-	add_theme_stylebox_override("panel", Palette.panel_style())
+	Panels.apply_card(self, "ledger")
 	var root := VBoxContainer.new()
 	root.add_theme_constant_override("separation", Metrics.sm())
 	add_child(root)
@@ -29,6 +29,7 @@ func _ready() -> void:
 		UiScale.ui(), Palette.ink_soft()))
 	root.add_child(Panels.rule())
 	var scroll := ScrollContainer.new()
+	scroll.follow_focus = true
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	root.add_child(scroll)

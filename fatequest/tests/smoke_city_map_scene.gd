@@ -50,7 +50,7 @@ func run() -> void:
 		for i in places.size():
 			var p: Control = places[i]
 			check(p.get_rect().position.x >= 0 and p.get_rect().end.x <= city._figures.size.x + 1, preset + " landmark fits scene width")
-			check(p.get_rect().end.x <= city._figures.size.x * 0.70, preset + " landmarks leave the right background clear")
+			check(p.get_global_rect().end.x <= city.size.x * 0.5 and city._index.size.x <= city.size.x * 0.46, preset + " landmarks leave the right background clear")
 			check(p.get_meta("art_path", "") != city._bg.texture.resource_path, "landmark never reuses whole city backdrop")
 			for j in range(i + 1, places.size()):
 				check(not p.get_rect().intersects(places[j].get_rect()), preset + " place hit targets do not overlap")

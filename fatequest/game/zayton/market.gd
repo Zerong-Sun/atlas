@@ -33,6 +33,7 @@ func _ready() -> void:
 	_bg.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	_bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	Panels.soften(_bg)
 	add_child(_bg)
 	_music = AudioStreamPlayer.new()
 	_music.bus = "Music"

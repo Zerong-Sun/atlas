@@ -99,7 +99,7 @@ func _run() -> void:
 	await frames()
 	check(inside(dialog, viewport.size), "twelve choices do not push panel outside viewport")
 	check(inside(dialog._leave, viewport.size), "pause remains outside long choice scroll")
-	check(dialog._choice_scroll.get_v_scroll_bar().max_value > dialog._choice_scroll.size.y,
+	check(dialog._scroll.get_v_scroll_bar().max_value > dialog._scroll.size.y,
 		"long choices expose a scroll range")
 	dialog.choice_taken.connect(func(_index: int):
 		selections += 1

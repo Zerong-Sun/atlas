@@ -192,13 +192,29 @@ class ButtonFeedback extends Control:
 		queue_redraw()
 
 	func _draw() -> void:
-		if strength <= 0.001 or not is_instance_valid(button) or button.disabled:
+		if not is_instance_valid(button) or button.disabled:
 			return
-		var color := Palette.FOCUS if button.has_focus() else Palette.accent()
+		if button.get_meta("primary_action", false) and not UiScale.high_contrast:
+			var line := Color(Palette.GOLD, 0.72)
+			for corner in [Vector2.ZERO, Vector2.RIGHT, Vector2.DOWN, Vector2.ONE]:
+				var sign_v: Vector2 = Vector2.ONE - corner * 2
+				var origin: Vector2 = corner * size + sign_v * 4
+				draw_polyline(PackedVector2Array([origin + Vector2(0, sign_v.y * 7), origin,
+					origin + Vector2(sign_v.x * 12, 0)]), line, 1.0, true)
+		if strength <= 0.001:
+			return
+		var color := Palette.GOLD if button.get_meta("primary_action", false) else Palette.VERMILION
 		if UiScale.high_contrast:
 			color = Palette.ink()
 		var fill := color
 		fill.a = 0.035 * strength
 		draw_rect(Rect2(Vector2(2, 2), size - Vector2(4, 4)), fill)
 		color.a = minf(0.75, strength * 0.55)
-		draw_line(Vector2(3, 7), Vector2(3, maxf(7, size.y - 7)), color, 2.0)
+		var length := minf(1, strength) * (size.x - 16) * 0.5
+		var base := Vector2(size.x * 0.5, size.y - 3)
+		draw_line(base - Vector2(length, 0), base + Vector2(length, 0), color, 1.5, true)
+		if size.x >= 54:
+			var pin := Vector2(7, size.y * 0.5)
+			var radius := minf(4, strength * 3.5)
+			draw_colored_polygon(PackedVector2Array([pin + Vector2.UP * radius, pin + Vector2.RIGHT * radius,
+				pin + Vector2.DOWN * radius, pin + Vector2.LEFT * radius]), color)

@@ -1,5 +1,6 @@
 class_name Panels
 extends RefCounted
+const FolioMotion := preload("res://game/fx/folio_motion.gd")
 
 ## Shared UI furniture: buttons, labels, rules, and the overlay shell.
 ##
@@ -24,19 +25,24 @@ static func style_button(b: Button, focusable: bool = true) -> Button:
 	b.focus_mode = Control.FOCUS_ALL if focusable else Control.FOCUS_NONE
 	b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	b.add_theme_font_size_override("font_size", UiScale.ui())
-	b.add_theme_stylebox_override("normal", Palette.button_style(
-		Palette.State.HOVER if b.get_meta("primary_action", false) else Palette.State.NORMAL))
-	b.add_theme_stylebox_override("hover", Palette.button_style(Palette.State.HOVER))
-	b.add_theme_stylebox_override("pressed", Palette.button_style(Palette.State.PRESSED))
-	var focus_ring := Palette.button_style(Palette.State.FOCUS_RING)
-	focus_ring.draw_center = false
-	b.add_theme_stylebox_override("focus", focus_ring)
-	b.add_theme_stylebox_override("disabled", Palette.button_style(Palette.State.NORMAL))
-	b.add_theme_color_override("font_color", Palette.ink())
-	b.add_theme_color_override("font_hover_color", Palette.ink())
-	b.add_theme_color_override("font_pressed_color", Palette.ink())
-	b.add_theme_color_override("font_hover_pressed_color", Palette.ink())
-	b.add_theme_color_override("font_focus_color", Palette.ink())
+	var primary := bool(b.get_meta("primary_action", false))
+	var light := bool(b.get_meta("index_row", false))
+	var selected := bool(b.get_meta("selected_tab", false))
+	var normal := Palette.button_style(Palette.State.NORMAL, primary, light)
+	if selected:
+		normal.draw_center = true
+		normal.bg_color = Palette.HC_PANEL if UiScale.high_contrast else Palette.PANEL_SUNK
+		normal.border_width_left = 4
+		normal.border_color = Palette.accent()
+	b.add_theme_stylebox_override("normal", normal)
+	b.add_theme_stylebox_override("hover", Palette.button_style(Palette.State.HOVER, primary, light))
+	b.add_theme_stylebox_override("pressed", Palette.button_style(Palette.State.PRESSED, primary, light))
+	b.add_theme_stylebox_override("focus", Palette.button_style(Palette.State.FOCUS_RING, primary))
+	var disabled := Palette.button_style(Palette.State.NORMAL, false, light)
+	disabled.bg_color = Palette.panel() if UiScale.high_contrast else Color("ebe8e3")
+	b.add_theme_stylebox_override("disabled", disabled)
+	for color in ["font_color", "font_hover_color", "font_pressed_color", "font_hover_pressed_color", "font_focus_color"]:
+		b.add_theme_color_override(color, Color.WHITE if primary else Palette.ink())
 	b.add_theme_color_override("font_disabled_color", Palette.ink_faint())
 	# A control smaller than a fingertip is a control the player misses.
 	b.custom_minimum_size.y = maxf(b.custom_minimum_size.y, Metrics.tap_target())
@@ -73,18 +79,44 @@ static func styled_button(text: String, cb: Callable) -> Button:
 
 
 ## The one action a panel exists to offer — buy, hire, depart, stop writing.
-## Carries the gold edge at rest so it can be found without reading every
-## label on the panel first.
 static func primary_button(text: String, cb: Callable) -> Button:
-	var b := styled_button(text, cb)
+	var b := Button.new()
+	b.text = text
 	b.set_meta("primary_action", true)
-	b.add_theme_stylebox_override("normal", Palette.button_style(Palette.State.HOVER))
-	return b
+	if cb.is_valid():
+		b.pressed.connect(cb)
+	return style_button(b)
+
+
+static func index_row(b: Button) -> Button:
+	b.set_meta("index_row", true)
+	return style_button(b)
+
+
+## The two faces share an em square and baseline across scripts. The writing
+## system can change in the middle of a name without changing the font run.
+const QUILL := preload("res://assets/fonts/FarRoadsQuill.ttf")
+const JOURNAL := preload("res://assets/fonts/FarRoadsJournal.ttf")
+static var _paint: ShaderMaterial
+
+
+static func title_font() -> Font:
+	return QUILL
+
+
+
+static func soften(scene: TextureRect) -> void:
+	if _paint == null:
+		_paint = ShaderMaterial.new()
+		_paint.shader = preload("res://game/shaders/paint.gdshader")
+	scene.material = _paint
 
 
 static func label(text: String, size: int, col: Color) -> Label:
 	var l := Label.new()
 	l.text = text
+	if size == UiScale.title():
+		l.add_theme_font_override("font", title_font())
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", col)
 	l.set_meta("font_role", "title" if size == UiScale.title() else "body" if size == UiScale.body() else "ui")
@@ -104,16 +136,22 @@ static func translated_button(key: String, callback: Callable) -> Button:
 
 
 ## Reading furniture is passive: ornaments never consume pointer events.
+const Art := preload("res://game/ui/illumination.gd")
+const PAPER := preload("res://assets/folio/leaf.png")
+
+
 static func card_style(kind: String = "story") -> StyleBox:
 	if UiScale.high_contrast:
 		return Palette.panel_style()
 	var paper := StyleBoxTexture.new()
-	paper.texture = load("res://assets/art/map-vellum-tile.webp")
-	paper.modulate_color = Color("f3f4ee") if kind == "atlas" else Color.WHITE
-	paper.content_margin_left = Metrics.lg()
-	paper.content_margin_right = Metrics.lg()
-	paper.content_margin_top = Metrics.md()
-	paper.content_margin_bottom = Metrics.md()
+	paper.texture = PAPER
+	for side in [SIDE_LEFT, SIDE_TOP, SIDE_RIGHT, SIDE_BOTTOM]:
+		paper.set_texture_margin(side, 31)
+		paper.set_expand_margin(side, 13)
+	paper.content_margin_left = Metrics.lg() + (5 if kind == "book" else 2)
+	paper.content_margin_right = Metrics.lg() + 2
+	paper.content_margin_top = Metrics.md() + 4
+	paper.content_margin_bottom = Metrics.md() + 4
 	return paper
 
 
@@ -148,31 +186,146 @@ static func decorate(panel: Control, kind: String = "story") -> void:
 
 class ReadingOrnament extends Control:
 	var kind := "story"
+	var gutter := 0.0
 	func _ready() -> void:
+		add_to_group(&"illuminations")
 		resized.connect(queue_redraw)
 
 	func _draw() -> void:
-		var color := Palette.edge()
-		color.a = 0.65
-		# The paper grain remains quiet below text; motifs sit in the margins.
+		if UiScale.high_contrast:
+			return
+		var rect := Rect2(-position, get_parent().size).grow(-5)
+		if kind == "cover":
+			Art.spread(self, gutter)
+			rect = Rect2(Vector2(gutter, 0), size - Vector2(gutter, 0)).grow(-12)
+			draw_rect(rect.grow(-4), Palette.GOLD, false, 1, true)
+			draw_rect(rect.grow(4), Palette.LAPIS, false, 3, true)
+			for edge in [rect.position.y, rect.end.y]:
+				var midpoint := Vector2(rect.get_center().x, edge)
+				for side in [-1, 1]:
+					for n in 5:
+						var x: int = side * (25 + n * 10)
+						draw_circle(midpoint + Vector2(x, 0), 1.5, Palette.GOLD)
+
+		if rect.size.x < 60 or rect.size.y < 32:
+			return
+		var line := Color(Palette.EDGE, 0.56)
+		var id := Art.region(self)
+		var ink := Art.pigment(id)
+		if kind == "book" and get_parent().get_meta("local_index", false):
+			Art.margin(self, rect, id)
+		draw_rect(rect, line, false, 1, true)
+		for corner in [Vector2.ZERO, Vector2.RIGHT, Vector2.DOWN, Vector2.ONE]:
+			var d: Vector2 = Vector2.ONE - corner * 2
+			var at: Vector2 = rect.position + corner * rect.size
+			draw_set_transform(at, 0, d)
+			draw_polyline(PackedVector2Array([Vector2(0, 24), Vector2(0, 0), Vector2(24, 0)]), ink, 1.5, true)
+			draw_polyline(PackedVector2Array([Vector2(0, 13), Vector2(9, 4), Vector2(4, 4), Vector2(4, 9), Vector2(13, 0)]), Palette.EDGE, 1, true)
+			if kind == "cover":
+				Art.flower(self, Vector2(16, 16), id, 1.2)
+				if corner.y == 0:
+					var branch := Rect2(28, 7, 78, 58) if I18n.lang() == "zh" else Rect2(28, 5, 44, 29)
+					Art.place(self, Art.BOUGH, branch, 0.78)
+				else:
+					Art.place(self, Art.LOTUS, Rect2(36, 6, 52, 36), 0.78)
+			elif Art.REGIONS.has(id):
+				Art.flower(self, Vector2(6, 6), id, 0.76)
+			if kind in ["atlas", "cover"]:
+				draw_arc(Vector2.ZERO, 17, 0, PI / 2, 18, line, 1, true)
+		draw_set_transform(Vector2.ZERO)
+		var a := rect.position
+		var b := rect.end
 		if kind == "ledger":
-			draw_line(Vector2(-10, -4), Vector2(-10, size.y + 4), Palette.RED, 2, true)
-			for y in range(0, int(size.y), 28):
-				draw_line(Vector2(-8, y), Vector2(-2, y), color, 1, true)
-		elif kind == "book":
-			for x in [-14, -10, -6]:
-				draw_line(Vector2(x, -6), Vector2(x, size.y + 6), color, 1, true)
+			draw_line(a + Vector2(6, 16), Vector2(a.x + 6, b.y - 16), Color(Palette.VERMILION, 0.65), 1, true)
+			for y in range(24, int(rect.size.y) - 16, 20):
+				draw_line(a + Vector2(0, y), a + Vector2(6, y), line, 1, true)
+		elif kind == "book" and not get_parent().get_meta("local_index", false):
+			for x in [5, 8]:
+				draw_line(a + Vector2(x, 16), Vector2(a.x + x, b.y - 16), line, 1, true)
 		elif kind == "notice":
-			for x in range(0, int(size.x), 12):
-				draw_line(Vector2(x, -5), Vector2(x + 5, -5), color, 1, true)
-		for origin in [Vector2(-12, -8), Vector2(size.x + 12, -8), Vector2(-12, size.y + 8), size + Vector2(12, 8)]:
-			var direction := Vector2(1 if origin.x < 0 else -1, 1 if origin.y < 0 else -1)
-			draw_line(origin, origin + Vector2(18 * direction.x, 0), color, 1.0, true)
-			draw_line(origin, origin + Vector2(0, 18 * direction.y), color, 1.0, true)
-			if kind == "atlas":
-				draw_arc(origin + direction * 5, 5, 0, TAU, 16, color, 1, true)
-			else:
-				draw_circle(origin + direction * 4, 1.5, color)
+			draw_dashed_line(a + Vector2(28, 3), Vector2(b.x - 28, a.y + 3), line, 1, 4)
+		if rect.size.y > 100:
+			var mid := Vector2(rect.get_center().x, a.y)
+			if Art.REGIONS.has(id):
+				for side in [-1, 1]:
+					draw_line(mid + Vector2(side * 18, 0), mid + Vector2(side * 63, 0), ink, 2, true)
+					draw_circle(mid + Vector2(side * 65, 0), 2.2, Palette.GOLD)
+			for i in range(-1, 2):
+				var centre := mid + Vector2(i * 11, 0)
+				var r := 4 if i == 0 else 2
+				draw_colored_polygon(PackedVector2Array([centre + Vector2.UP*r, centre + Vector2.RIGHT*r,
+					centre + Vector2.DOWN*r, centre + Vector2.LEFT*r]), Palette.VERMILION if i == 0 else Palette.GOLD)
+
+
+## Small ink drawings for goods that previously shared one generic basket.
+class GoodsMark extends Control:
+	var kind: String
+
+	func _draw() -> void:
+		var unit := minf(size.x, size.y) / 48
+		draw_set_transform(size * 0.5, 0, Vector2.ONE * unit)
+		var ink := Palette.ink()
+		var blue := Palette.accent()
+		var gold := Palette.GOLD
+		var red := Palette.VERMILION
+		match kind:
+			"glass-lamps":
+				for side: int in [-1, 1]:
+					draw_line(Vector2(0, -21), Vector2(15 * side, 3), Palette.edge(), 1.5, true)
+				var bowl := PackedVector2Array([Vector2(-10,-11), Vector2(10,-11), Vector2(7,-4),
+					Vector2(15,3), Vector2(11,11), Vector2(4,14), Vector2(8,18), Vector2(-8,18),
+					Vector2(-4,14), Vector2(-11,11), Vector2(-15,3), Vector2(-7,-4), Vector2(-10,-11)])
+				draw_colored_polygon(bowl, blue)
+				draw_polyline(bowl, ink, 1.4, true)
+				for y in [-9, -3, 10, 16]:
+					draw_line(Vector2(-6,y), Vector2(6,y), gold, 2, true)
+				for x in [-8, 0, 8]:
+					draw_circle(Vector2(x,4), 2.5, gold)
+			"rosewater":
+				draw_rect(Rect2(-3,-17,6,19), gold)
+				draw_rect(Rect2(-5,-20,10,5), blue)
+				draw_circle(Vector2(0,6), 13, blue)
+				draw_arc(Vector2(0,6), 11, 0, TAU, 36, gold, 1.5, true)
+				for i in 6:
+					draw_circle(Vector2(0,6) + Vector2.from_angle(i * TAU / 6) * 5, 3.5, Color("f1c7b0"))
+				draw_circle(Vector2(0,6), 3, red)
+			"myrrh":
+				for at in [Vector2(-4,-8), Vector2(6,-4), Vector2(-11,0), Vector2(0,2), Vector2(11,2)]:
+					draw_circle(at, 6, ink)
+					draw_circle(at, 5, red)
+					draw_circle(at - Vector2(2,2), 2, gold)
+				draw_colored_polygon(PackedVector2Array([Vector2(-19,4), Vector2(19,4), Vector2(9,17), Vector2(-9,17)]), blue)
+				draw_line(Vector2(-19,4), Vector2(19,4), gold, 3, true)
+				draw_line(Vector2(-10,14), Vector2(10,14), gold, 2, true)
+			"it-letter-of-introduction":
+				draw_rect(Rect2(-20,-14,40,28), Color("ede0bc"))
+				draw_rect(Rect2(-20,-14,40,28), ink, false, 2)
+				draw_polyline(PackedVector2Array([Vector2(-20,-14), Vector2(0,2), Vector2(20,-14)]), ink, 2, true)
+				draw_circle(Vector2.ZERO, 6, red)
+				draw_circle(Vector2.ZERO, 3, gold)
+
+
+static func goods_mark(id: String, icon: Texture2D, title: String, extent: float) -> Control:
+	var result: Control
+	if id in ["glass-lamps", "rosewater", "myrrh", "it-letter-of-introduction"]:
+		var mark := GoodsMark.new()
+		mark.kind = id
+		result = mark
+	elif icon == null or icon.resource_path.ends_with("ic-ritual-basket.webp"):
+		var stamp := label(title.left(1), mini(int(extent), UiScale.body() + 6), Palette.accent())
+		stamp.add_theme_font_override("font", title_font())
+		stamp.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		result = stamp
+	else:
+		var art := TextureRect.new()
+		art.texture = icon
+		art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		art.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		result = art
+	result.custom_minimum_size = Vector2.ONE * extent
+	result.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	result.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	return result
 
 
 static func badge(text: String) -> PanelContainer:
@@ -182,8 +335,8 @@ static func badge(text: String) -> PanelContainer:
 	p.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	p.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	var style := Palette.panel_style()
-	style.bg_color = Palette.HC_PANEL if UiScale.high_contrast else Color("dbe2ca")
-	style.border_color = Palette.ink() if UiScale.high_contrast else Palette.GREEN
+	style.bg_color = Palette.HC_PANEL if UiScale.high_contrast else Color("f1e3d7")
+	style.border_color = Palette.ink() if UiScale.high_contrast else Palette.VERMILION
 	style.content_margin_left = 7
 	style.content_margin_right = 7
 	style.content_margin_top = 2
@@ -215,12 +368,7 @@ static func _fit_button_badge(button: Button) -> void:
 
 static func select_button(button: Button, selected: bool) -> void:
 	button.set_meta("selected_tab", selected)
-	style_button(button)
-	if selected:
-		var s := Palette.button_style(Palette.State.PRESSED)
-		s.border_width_left = 4
-		s.border_color = Palette.edge()
-		button.add_theme_stylebox_override("normal", s)
+	index_row(button)
 	button.set_pressed_no_signal(selected)
 
 
@@ -271,22 +419,19 @@ static func fit_panel(panel: Control, preferred: Vector2) -> void:
 
 static func ui_theme() -> Theme:
 	var result := Theme.new()
-	var font := SystemFont.new()
-	font.font_names = PackedStringArray(["Heiti SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei"])
-	result.default_font = font
-	if I18n.lang() == "en":
-		var latin := SystemFont.new()
-		latin.font_names = PackedStringArray(["Helvetica Neue", "Arial", "Noto Sans"])
-		latin.fallbacks = [font]
-		result.default_font = latin
+	result.default_font = JOURNAL
+	for slot in ["normal_font", "bold_font", "italics_font", "bold_italics_font"]:
+		result.set_font(slot, "RichTextLabel", QUILL if slot.begins_with("bold") else JOURNAL)
 	result.default_font_size = UiScale.ui()
 	var track := StyleBoxFlat.new()
 	track.bg_color = Palette.PANEL_DEEP if not UiScale.high_contrast else Color.WHITE
-	track.content_margin_left = 6
-	track.content_margin_right = 6
+	track.content_margin_left = 4
+	track.content_margin_right = 4
 	var grabber := track.duplicate() as StyleBoxFlat
 	grabber.bg_color = Palette.edge()
 	grabber.set_corner_radius_all(4)
+	grabber.set_expand_margin(SIDE_LEFT, -2)
+	grabber.set_expand_margin(SIDE_RIGHT, -1)
 	result.set_stylebox("scroll", "VScrollBar", track)
 	for state in ["grabber", "grabber_highlight", "grabber_pressed"]:
 		result.set_stylebox(state, "VScrollBar", grabber)
@@ -297,7 +442,9 @@ static func ui_theme() -> Theme:
 ## top to bottom, so "what I am carrying" and "what it is worth here" had the
 ## same visual weight and the eye had nowhere to rest.
 static func heading(text: String) -> Label:
-	return label(text, UiScale.ui(), Palette.ink_soft())
+	var h := label(text, UiScale.body() + 1, Palette.accent())
+	h.add_theme_font_override("font", title_font())
+	return h
 
 
 ## A hairline rule — cheaper than a nested panel for separating groups.
@@ -387,12 +534,13 @@ static func overlay(parent: Node, min_size: Vector2,
 ## and `overlay()` supplied none: anything built on it that forgot to add one
 ## trapped the player on that panel.
 static func make_dismissable(layer: Control, panel: Control, on_close: Callable) -> void:
+	FolioMotion.bind(layer)
 	layer.gui_input.connect(func(ev: InputEvent) -> void:
 		if not _is_outside_click(ev, panel):
 			return
 		layer.accept_event()
 		if on_close.is_valid():
-			on_close.call())
+			FolioMotion.dismiss(layer, on_close))
 
 
 ## True when `ev` is a left press that landed on the dim rather than on the
@@ -490,8 +638,10 @@ static func restyle_tree(root: Node) -> void:
 	elif root is TextureRect and root.get_meta("decorative_panel_art", false):
 		(root as TextureRect).visible = not UiScale.high_contrast and root.texture != null
 	elif root is PanelContainer:
-		(root as PanelContainer).add_theme_stylebox_override(
-			"panel", card_style(String(root.get_meta("card_kind", "notice"))))
+		if root.has_meta("card_kind"):
+			apply_card(root, root.get_meta("card_kind"))
+		else:
+			root.add_theme_stylebox_override("panel", Palette.panel_style())
 	elif root is RichTextLabel:
 		(root as RichTextLabel).add_theme_color_override(
 			"default_color", Palette.ink())

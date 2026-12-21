@@ -9,6 +9,7 @@ func _ready() -> void:
 	resized.connect(queue_redraw)
 
 func _draw() -> void:
+	if UiScale.high_contrast: return
 	var frame := Art.texture("frame")
 	if frame != null:
 		# Nine-slice the generated ornament so the painted corners stay outside
@@ -19,9 +20,10 @@ func _draw() -> void:
 		var sy := [0.0, source.y * 0.32, source.y * 0.68, source.y]
 		var dx := [bounds.position.x, bounds.position.x + 32, bounds.end.x - 32, bounds.end.x]
 		var dy := [bounds.position.y, bounds.position.y + 32, bounds.end.y - 32, bounds.end.y]
-		var tint := Color.WHITE
+		var tint := Color(1, 1, 1, 0.45)
 		for y in 3:
 			for x in 3:
+				if x == 1 and y == 1: continue
 				draw_texture_rect_region(frame, Rect2(dx[x], dy[y], dx[x + 1] - dx[x], dy[y + 1] - dy[y]), Rect2(sx[x], sy[y], sx[x + 1] - sx[x], sy[y + 1] - sy[y]), tint)
 	if scene != null and not UiScale.high_contrast:
-		draw_texture_rect(scene, Rect2(Vector2.ZERO, size), false, Color(1, 1, 1, 0.13))
+		draw_texture_rect(scene, Rect2(Vector2.ZERO, size), false, Color(1, 1, 1, 0.035))

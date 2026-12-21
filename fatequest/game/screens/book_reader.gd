@@ -74,6 +74,7 @@ func _build() -> void:
 
 	var right := ScrollContainer.new()
 	_right = right
+	right.focus_mode = Control.FOCUS_ALL
 	right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	right.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	cols.add_child(right)
@@ -147,7 +148,7 @@ func _show(book_id: String) -> void:
 	if cover != null:
 		var tr := TextureRect.new()
 		tr.texture = cover
-		tr.custom_minimum_size = Vector2(72, 96)
+		tr.custom_minimum_size = Vector2(88, 118)
 		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		head.add_child(tr)
@@ -192,7 +193,8 @@ func _wrap_labels(node: Node) -> void:
 func _add_section(heading: String, key: String) -> void:
 	if key.is_empty():
 		return
-	_detail.add_child(Panels.label(heading, UiScale.ui(), Palette.ink_soft()))
+	_detail.add_child(Panels.rule())
+	_detail.add_child(Panels.heading(heading))
 	var body := I18n.t(key)
 	var rt := RichTextLabel.new()
 	rt.bbcode_enabled = true

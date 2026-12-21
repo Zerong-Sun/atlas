@@ -11,11 +11,11 @@ var _grid: GridContainer
 
 func _ready() -> void:
 	custom_minimum_size = Vector2(900, 620)
-	add_theme_stylebox_override("panel", Palette.panel_style())
+	Panels.apply_card(self, "book")
 	var root := VBoxContainer.new()
 	root.add_theme_constant_override("separation", Metrics.sm())
 	add_child(root)
-	root.add_child(Panels.translated_label("annex.heading", UiScale.ui(), Palette.ink()))
+	root.add_child(Panels.translated_label("annex.heading", UiScale.title(), Palette.ink()))
 	var note := Panels.translated_label("annex.description", UiScale.ui(), Palette.ink_soft())
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	root.add_child(note)
@@ -67,9 +67,11 @@ func refresh() -> void:
 		var divination := _db.get_record(method)
 		var challenge: Dictionary = _db.get_record("lesson-" + method).get("challenge", {})
 		var card := VBoxContainer.new()
-		card.custom_minimum_size = Vector2(260, 116)
+		card.custom_minimum_size = Vector2(240, 116)
+		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		card.add_child(Panels.label(I18n.t(String(divination.get("name", method))),
 			UiScale.ui(), Palette.ink()))
+		card.add_child(Panels.rule())
 		var meta := Panels.label(I18n.t("annex.meta_fmt") % [
 			I18n.t("challenge.kind.%s" % challenge.kind) if not challenge.is_empty() else I18n.t("lesson.mechanic.%s" % entry.get("lessonMechanic", "observe")),
 			I18n.t("annex.historicity.%s" % entry.get("historicity", "broad_category")),
@@ -81,6 +83,7 @@ func refresh() -> void:
 			var game_title := Panels.label(I18n.t(String(challenge.title)), UiScale.ui(), Palette.ink())
 			game_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 			card.add_child(game_title)
-		card.add_child(Panels.primary_button(I18n.t("annex.practice"),
+		card.add_child(Panels.spring(true))
+		card.add_child(Panels.styled_button(I18n.t("annex.practice"),
 			func(): practice_requested.emit(method)))
 		_grid.add_child(card)

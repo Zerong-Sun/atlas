@@ -7,9 +7,8 @@ signal market_requested
 signal changed
 const Stories = preload("res://core/city/kinsay_stories.gd")
 const Chimes = preload("res://game/kinsay/chimes.gd")
-const INK := Color("142729ed")
-const GOLD := Color("ffd688")
-const PAPER := Color("fff3d9")
+const ACCENT := Palette.LAPIS
+const PAPER := Palette.INK
 var state: WorldState
 var db: ContentDb
 var conditions: ConditionEvaluator
@@ -37,6 +36,7 @@ func _ready() -> void:
 	backdrop.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	backdrop.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	backdrop.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	Panels.soften(backdrop)
 	add_child(backdrop)
 	air = Atmosphere.new()
 	backdrop.add_child(air)
@@ -77,33 +77,14 @@ func bind(world: WorldState, data: ContentDb, cond: ConditionEvaluator,
 func _t(key: String) -> String:
 	return I18n.t("walk."+key)
 
-func _style(bg: Color, line: Color, margin := 14) -> StyleBoxFlat:
-	var box := StyleBoxFlat.new()
-	box.bg_color = bg
-	box.set_corner_radius_all(5)
-	box.set_border_width_all(1)
-	box.border_color = line
-	box.set_content_margin_all(margin)
-	box.content_margin_top = margin*.61
-	box.content_margin_bottom = margin*.61
-	return box
-
 func _label(copy: String, pt: int, color := PAPER) -> Label:
-	var label := Panels.label(copy,pt,color)
+	var label := Panels.label(copy,pt,Palette.ink() if UiScale.high_contrast else color)
 	label.mouse_filter = MOUSE_FILTER_IGNORE
 	return label
 
 func _button(copy: String, callback: Callable) -> Button:
-	var button := Button.new()
-	button.text = copy
-	button.custom_minimum_size.y = 40
-	button.add_theme_font_size_override("font_size",16)
-	for kind: String in ["normal","hover","pressed","focus"]:
-		button.add_theme_color_override("font_"+("" if kind=="normal" else kind+"_")+"color",PAPER)
-		button.add_theme_stylebox_override(kind,_style(INK if kind=="normal" else Color("295353"),
-			Color("a68352") if kind=="normal" else GOLD,13))
-	button.mouse_default_cursor_shape = CURSOR_POINTING_HAND
-	button.pressed.connect(callback)
+	var button := Panels.styled_button(copy, callback)
+	button.custom_minimum_size.y = maxf(40, button.custom_minimum_size.y)
 	return button
 
 func _make_hud() -> void:
@@ -115,7 +96,7 @@ func _make_hud() -> void:
 	var row := HBoxContainer.new()
 	hud.add_child(row)
 	var card := PanelContainer.new()
-	card.add_theme_stylebox_override("panel",_style(INK,GOLD,24))
+	Panels.apply_card(card, "book")
 	card.size_flags_vertical = SIZE_SHRINK_CENTER
 	card.custom_minimum_size.x = 404
 	row.add_child(card)
@@ -129,10 +110,10 @@ func _make_hud() -> void:
 	stops.add_theme_constant_override("h_separation",8)
 	stops.add_theme_constant_override("v_separation",10)
 	row.add_child(stops)
-	notice = _label(_t("fail"),17,GOLD)
+	notice = _label(_t("fail"),17,ACCENT)
 	notice.set_anchors_and_offsets_preset(PRESET_CENTER_TOP)
 	notice.grow_horizontal = GROW_DIRECTION_BOTH
-	notice.add_theme_stylebox_override("normal",_style(INK,GOLD))
+	notice.add_theme_stylebox_override("normal",Palette.panel_style())
 	notice.hide()
 	add_child(notice)
 
@@ -143,7 +124,7 @@ func _make_dialogue() -> void:
 	dialogue.anchor_right = .88
 	dialogue.offset_bottom = -32
 	dialogue.grow_vertical = GROW_DIRECTION_BEGIN
-	dialogue.add_theme_stylebox_override("panel",_style(INK,GOLD,24))
+	Panels.apply_card(dialogue, "story")
 	add_child(dialogue)
 	panel = VBoxContainer.new()
 	panel.add_theme_constant_override("separation",13)
@@ -159,7 +140,7 @@ func _refresh() -> void:
 	backdrop.texture = preload("res://assets/art/scene-hangzhou-lake.webp") if evening else preload("res://assets/art/city-kinsay-entry.webp")
 	air.bind(backdrop.texture, "", "china")
 	backdrop.modulate = Color("abb0de") if evening else Color.WHITE
-	notes.add_child(_label(_t("notes"),25,GOLD))
+	notes.add_child(_label(_t("notes"),25,ACCENT))
 	notes.add_child(_label(_t("dusk" if evening else "day"),16))
 	var leads: Array[String] = []
 	for story: String in Stories.ROUTES:
@@ -175,13 +156,13 @@ func _refresh() -> void:
 		notes.add_child(hint)
 	if Stories.stage(state,"song") == 3:
 		notes.add_child(_button(_t("morning" if evening else "night"),_switch_light))
-	notes.add_child(_label(_t("legend"),15,GOLD))
+	notes.add_child(_label(_t("legend"),15,ACCENT))
 	for id: String in STOPS:
 		var button := _button(("◆  " if id in leads else "") + _t(id), _interact.bind(id))
 		button.name = id
 		button.size_flags_horizontal = SIZE_EXPAND_FILL
 		if id in leads:
-			button.add_theme_color_override("font_color", GOLD)
+			button.add_theme_color_override("font_color", ACCENT)
 		stops.add_child(button)
 	stops.add_child(_button(_t("town")+"  Esc",func(): city_requested.emit()))
 	if hud.is_visible_in_tree():
@@ -219,10 +200,10 @@ func _show_line(key: String, reward := "") -> void:
 	dialogue.show()
 	var name_row := HBoxContainer.new()
 	panel.add_child(name_row)
-	var speaker := _label(_t(id),23,GOLD)
+	var speaker := _label(_t(id),23,ACCENT)
 	speaker.size_flags_horizontal = SIZE_EXPAND_FILL
 	name_row.add_child(speaker)
-	name_row.add_child(_label(_t("fiction" if reward.is_empty() else reward),16,GOLD))
+	name_row.add_child(_label(_t("fiction" if reward.is_empty() else reward),16,ACCENT))
 	var words := _label(_t(key),maxi(18,UiScale.body()))
 	words.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	words.add_theme_constant_override("line_spacing",5)

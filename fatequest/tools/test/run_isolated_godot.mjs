@@ -32,6 +32,11 @@ try {
   const args = gameRun
     ? ["--path", temp, "--quit-after", "180"]
     : [...(guiRun ? [] : ["--headless"]), "--path", temp, "--script", script];
+  // Keep the recorded scroll motion reproducible at 30 fps on any display.
+  if (guiRun && script === "tests/audit_illuminations.gd") args.unshift("--fixed-fps", "30");
+  if (guiRun && script === "tests/audit_ui_screens.gd" && process.env.FATEQUEST_AUDIT_PHASE === "after") {
+    args.push("--", "after");
+  }
   const result = spawnSync(godot, args, {
     // Godot can log a script error, skip an assertion and still exit zero.
     // Preserve stdout for the Markdown audits and replay diagnostics on stderr.

@@ -598,16 +598,16 @@ func _draw() -> void:
 		return
 	var o: Vector2 = projection.origin
 	var viewport := Rect2(Vector2.ZERO, get_viewport_rect().size)
-	draw_rect(viewport, Color("bdc9bd"))
+	draw_rect(viewport, Color("c2ccdb"))
 	# Paper is a screen surface; never magnify its pixels with the camera.
 	var vellum := MapArt.tex("map-vellum-tile")
-	if vellum != null:
-		draw_texture_rect(vellum, viewport, true, Color(1, 1, 1, 0.18))
+	if vellum != null and not UiScale.high_contrast:
+		draw_texture_rect(vellum, viewport, true, Color(1, 1, 1, 0.045))
 	draw_set_transform(o + pan - o * zoom, 0.0, Vector2(zoom, zoom))
 	var rect := Rect2(o, Vector2(projection.width, projection.height))
 
 	if _land_mesh != null and _land_mesh.get_surface_count() > 0:
-		draw_mesh(_land_mesh, null, Transform2D.IDENTITY, Color("e6d7b7"))
+		draw_mesh(_land_mesh, null, Transform2D.IDENTITY, Color("ebe4d9"))
 	_draw_real_map_tiles()
 	_draw_graticule(rect)
 	_draw_worldmap_vectors()

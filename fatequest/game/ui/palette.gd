@@ -1,35 +1,28 @@
 class_name Palette
 extends RefCounted
 
-## One place for every colour, so contrast is a property of the game rather
-## than of whichever call site drew the text.
-##
-## The parchment map is a light, busy, mid-tone surface. Text drawn on it in
-## thin dark brown fails WCAG badly and is genuinely hard to read — that was a
-## real complaint, not a matter of taste. Body copy therefore sits on an opaque
-## panel, never directly on vellum, and the panel/ink pair below clears 7:1.
-
-const INK        := Color("1a1208")   # body text on panel — 12.6:1 on PANEL
-const INK_SOFT   := Color("4a3a26")   # secondary text    —  6.1:1
-const INK_FAINT  := Color("6b5a3c")   # captions, provenance —  4.6:1
-const PANEL      := Color("efe4cc")   # opaque reading surface
-const PANEL_DEEP := Color("e2d3b4")
-const PANEL_SUNK := Color("d6c6a2")   # pressed / inset surfaces
-const EDGE       := Color("8a7248")
-
-const GOLD       := Color("c8922e")   # highlights, current location
-const RED        := Color("9c3520")   # warnings, "you are here"
-const GREEN      := Color("3d6b3a")   # gains
-const BLUE       := Color("2c5878")   # sea
+## Cleveland Museum of Art, Tabriz, 1330–35. Sample locations and adaptations
+## for legibility are recorded in docs/UI_REVISION_2026-12-21.md.
+const LAPIS := Color("40516b")       # 1943.658.b, robe
+const LAPIS_DARK := Color("293546")
+const VERMILION := Color("a24840")   # 1943.658.b, dragon
+const GOLD := Color("c6a16d")        # 1943.658.b, halo
+const EDGE := Color("8e7555")        # 1943.658.b, armour
+const INK := Color("2b2524")
+const INK_SOFT := Color("464240")    # 1959.330.b, throne
+const INK_FAINT := Color("675c55")
+const PANEL := Color("f3ebdc")
+const PANEL_DEEP := Color("eae0cd")
+const PANEL_SUNK := Color("e2cfaa")
+const HAIRLINE := Color("bbaa90")
+const RED := Color("8b3932")
+const BLUE := Color("40536f")        # 1959.330.b, robe
 
 ## High-contrast mode: near-black on near-white, for readers who need it.
 const HC_INK   := Color("000000")
 const HC_PANEL := Color("ffffff")
 
-## Focus ring. Deliberately not GOLD: the gold hover border and the focus ring
-## have to be told apart at a glance, or a keyboard user cannot see where they
-## are while the mouse also happens to be over something.
-const FOCUS := Color("2c5878")
+const FOCUS := LAPIS
 
 ## Button visual states. Previously `pressed` was handed the identical stylebox
 ## as `hover`, so a click produced no change on screen at all — on a game where
@@ -61,11 +54,11 @@ static func edge() -> Color:
 	return HC_INK if UiScale.high_contrast else EDGE
 
 
-## Gains green, losses red — but under high contrast both fall back to ink.
+## Gains blue, losses red — but under high contrast both fall back to ink.
 ## Colour never carries the meaning on its own here; it only reinforces a sign
 ## (+ / −) that is already written out.
 static func gain() -> Color:
-	return HC_INK if UiScale.high_contrast else GREEN
+	return HC_INK if UiScale.high_contrast else BLUE
 
 
 static func loss() -> Color:
@@ -73,22 +66,22 @@ static func loss() -> Color:
 
 
 static func accent() -> Color:
-	return HC_INK if UiScale.high_contrast else GOLD
+	return HC_INK if UiScale.high_contrast else LAPIS
 
 
 ## Modal scrim. Darker under high contrast so the panel edge still reads
 ## against whatever illustration happens to sit behind it.
 static func scrim_color() -> Color:
-	return Color(0, 0, 0, 0.68) if UiScale.high_contrast else Color(0.06, 0.05, 0.03, 0.5)
+	return Color(0, 0, 0, 0.68) if UiScale.high_contrast else Color(0.095, 0.069, 0.055, 0.44)
 
 
 ## A filled, bordered panel style. Text must never sit straight on the map.
 static func panel_style(deep: bool = false) -> StyleBoxFlat:
 	var s := StyleBoxFlat.new()
 	s.bg_color = HC_PANEL if UiScale.high_contrast else (PANEL_DEEP if deep else PANEL)
-	s.border_color = edge()
+	s.border_color = HC_INK if UiScale.high_contrast else HAIRLINE
 	s.set_border_width_all(Metrics.BORDER_HC if UiScale.high_contrast else Metrics.BORDER)
-	s.set_corner_radius_all(Metrics.RADIUS)
+	s.set_corner_radius_all(5)
 	# Padding scales with the type. Fixed 12/8 padding around 26 pt text is the
 	# difference between a panel and a box with words crammed into its border.
 	var pad_x := Metrics.md() + Metrics.xs()
@@ -108,23 +101,45 @@ static func inset_style() -> StyleBoxFlat:
 	return s
 
 
-static func button_style(state: int = State.NORMAL) -> StyleBoxFlat:
+static func button_style(state: int = State.NORMAL, primary := false, light := false) -> StyleBoxFlat:
 	var s := panel_style(state == State.HOVER or state == State.PRESSED)
+	s.set_corner_radius_all(3 if light else 6)
+	if not UiScale.high_contrast and state == State.NORMAL:
+		s.bg_color = Color("fcf7ea", 0.54)
 	var pad_y := Metrics.sm() + 1
 	s.content_margin_top = pad_y
 	s.content_margin_bottom = pad_y
+	if light:
+		s.set_border_width_all(0)
+		s.border_width_bottom = 1
+		s.draw_center = state != State.NORMAL
 	match state:
 		State.HOVER:
-			s.border_color = HC_INK if UiScale.high_contrast else GOLD
-			s.set_border_width_all(2)
+			s.border_color = HC_INK if UiScale.high_contrast else LAPIS
+			s.set_border_width_all(1)
 		State.PRESSED:
 			s.bg_color = HC_PANEL if UiScale.high_contrast else PANEL_SUNK
-			s.border_color = HC_INK if UiScale.high_contrast else GOLD
-			s.set_border_width_all(2)
+			s.border_color = HC_INK if UiScale.high_contrast else LAPIS
+			s.set_border_width_all(1)
 			# Shift the label down a pixel so the press is felt, not just seen.
 			s.content_margin_top = pad_y + 1
 			s.content_margin_bottom = maxi(pad_y - 1, 1)
 		State.FOCUS_RING:
 			s.border_color = HC_INK if UiScale.high_contrast else FOCUS
 			s.set_border_width_all(2)
+			s.draw_center = false
+			if primary:
+				s.border_color = Color.WHITE
+				s.set_expand_margin_all(-3)
+	if primary and state != State.FOCUS_RING:
+		s.bg_color = HC_INK if UiScale.high_contrast else LAPIS
+		if not UiScale.high_contrast and state == State.HOVER:
+			s.bg_color = Color("465790")
+		elif state == State.PRESSED:
+			s.bg_color = LAPIS_DARK
+		s.border_color = HC_INK if UiScale.high_contrast else EDGE
+		if not UiScale.high_contrast:
+			s.shadow_size = 3 if state != State.PRESSED else 0
+			s.shadow_offset = Vector2(0, 2)
+			s.shadow_color = Color("402614", 0.24)
 	return s

@@ -246,7 +246,7 @@ func _init() -> void:
 	if n._controls != null and n._controls is Control:
 		var label_ok := false
 		for c in n._controls.get_children():
-			if c is Button and "Settings" in String(c.text):
+			if c is Button and c.get_meta("i18n_key", "") == "ui.folio.menu" and c.text == "Menu":
 				label_ok = true
 		lang_relabel_ok = lang_relabel_ok and label_ok
 	if n._right_spine != null and n._right_spine is Control:

@@ -1,5 +1,6 @@
 extends Control
 
+const FolioMotion = preload("res://game/fx/folio_motion.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 
 const CityLifeCore = preload("res://core/city/city_life.gd")
@@ -99,6 +100,8 @@ var _controls: HFlowContainer
 var _right_spine: VBoxContainer
 ## The bottom docks, kept so a font change can re-measure their height instead
 ## of leaving them at the 150 px that only ever suited the NORMAL step.
+var _journal_toggle: Button
+var _journal_open := false
 var _log_wrap: PanelContainer
 var _panel_wrap: PanelContainer
 ## Kept separately from the panel content so a newly opened action surface can
@@ -172,7 +175,6 @@ var _result_then_chain := false  ## a result page is up; dismissing it fires the
 
 
 func _ready() -> void:
-	theme = Panels.ui_theme()
 	_resolve_audio()
 	_resolve_game_context()
 	# A new installation has no ui.cfg. The language identifier defaults to
@@ -180,6 +182,7 @@ func _ready() -> void:
 	# skipped loading every string on the player's first launch.
 	I18n.load_lang("zh")
 	UiScale.load_prefs()
+	theme = Panels.ui_theme()
 	_load_dock_heights()
 	var n := db.load_all()
 	divination_catalog.configure(db.get_table("divination_catalog"))
@@ -254,6 +257,7 @@ func _build_desk() -> void:
 	var parchment := MapArt.desk_parchment()
 	if parchment != null:
 		bg.texture = parchment
+		Panels.soften(bg)
 	else:
 		# ColorRect fallback if desk art is missing.
 		var solid := ColorRect.new()
@@ -283,7 +287,7 @@ func _build_desk() -> void:
 	_desk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_desk.add_theme_constant_override("separation", Metrics.sm())
 	scroll.add_child(_desk)
-	var desk_paper := Palette.panel_style()
+	var desk_paper := Panels.card_style("book")
 	desk_paper.content_margin_left = 24
 	desk_paper.content_margin_right = 24
 	desk_paper.content_margin_top = 20
@@ -291,35 +295,50 @@ func _build_desk() -> void:
 	scroll.add_theme_stylebox_override("panel", desk_paper)
 
 	# The first leaf leads straight to three complete traveller candidates.
+	var frame := Panels.ReadingOrnament.new()
+	frame.name = "DeskFrame"
+	frame.kind = "cover"
+	frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	center.add_child(frame)
+	scroll.resized.connect(func(): frame.custom_minimum_size = scroll.size)
+	_desk.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var opening_leaf := VBoxContainer.new()
 	opening_leaf.name = "OpeningLeaf"
-	opening_leaf.add_theme_constant_override("separation", Metrics.sm())
+	opening_leaf.add_theme_constant_override("separation", Metrics.md() + 3)
 	_desk.add_child(opening_leaf)
 
-	# Keep the two scripts in separate labels. A mixed CJK/Latin label at title
-	# size can select a Latin fallback for the whole run on some platforms,
-	# leaving the Chinese title as four missing-glyph boxes.
+	# Two typographic sizes. The first line follows the chosen language.
 	var title := VBoxContainer.new()
 	title.name = "BootTitle"
+	title.draw.connect(func():
+		if UiScale.high_contrast or title.size.x < 430:
+			return
+		if I18n.lang() == "en":
+			var y := title.size.y - 38.0
+			Panels.Art.place(title, Panels.Art.BOUGH, Rect2(74, y, 66, 36))
+			Panels.Art.place(title, Panels.Art.FLIGHT, Rect2(title.size.x - 142, y, 66, 38))
+			return
+		Panels.Art.place(title, Panels.Art.BIRD, Rect2(title.size.x - 95, 0, 80, title.size.y))
+		title.draw_set_transform(Vector2(109, 0), 0, Vector2(-1, 1))
+		Panels.Art.place(title, Panels.Art.FLIGHT, Rect2(6, 5, 93, title.size.y - 8))
+		title.draw_set_transform(Vector2.ZERO))
 	title.add_theme_constant_override("separation", 0)
-	var title_font := SystemFont.new()
-	title_font.font_names = PackedStringArray([
-		"Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong",
-		"SimSun", "Microsoft YaHei",
-	])
+	var chinese := I18n.lang() == "zh"
+	var display_size := mini(UiScale.title() + (30 if chinese else 12), 64 if chinese else 46)
 	for title_line in [
-		{"text": I18n.t("ui.boot.title_a"), "size": UiScale.title()},
-		{"text": I18n.t("ui.boot.title_b"), "size": UiScale.body() + 3},
+		{"text": I18n.t("ui.boot.title_a"), "size": display_size},
+		{"text": I18n.t("ui.boot.title_b"), "size": UiScale.body() + (7 if chinese else 12)},
 	]:
 		var title_label := Panels.label(String(title_line.text),
-			int(title_line.size), Palette.ink())
+			int(title_line.size), Palette.accent() if title.get_child_count() == 0 else Palette.ink_soft())
+		title_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		title_label.add_theme_font_override("font", title_font)
+		title_label.add_theme_font_override("font", Panels.title_font())
 		title.add_child(title_label)
 	opening_leaf.add_child(title)
 
-	var introduction := Panels.translated_label("ui.boot.introduction",
-		UiScale.body(), Palette.ink_soft())
+	var introduction := Panels.translated_label("ui.folio.tagline",
+		UiScale.ui(), Palette.ink_soft())
 	introduction.name = "GameIntroduction"
 	introduction.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	introduction.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -327,14 +346,19 @@ func _build_desk() -> void:
 	opening_leaf.add_child(introduction)
 
 	opening_leaf.add_child(_opening_epigraph())
-	opening_leaf.add_child(Panels.rule())
+	var compass := Control.new()
+	compass.custom_minimum_size.y = 38
+	compass.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	compass.draw.connect(func(): _draw_compass(compass))
+	compass.resized.connect(compass.queue_redraw)
+	opening_leaf.add_child(compass)
 
 	var existing_slots := SaveGame.list_slots().filter(
 		func(head): return String(head.get("status", "ok")) == "ok")
 	if not existing_slots.is_empty():
 		var slot := String(existing_slots[0].get("slot", "auto"))
 		var head: Dictionary = existing_slots[0]
-		var cont := Panels.styled_button(I18n.t("ui.continue_journey_fmt") % [
+		var cont := Panels.primary_button(I18n.t("ui.continue_journey_fmt") % [
 			_city_name(String(head.get("city", ""))), int(head.get("days", 0))], Callable())
 		cont.pressed.connect(func():
 			if _begin_loaded(slot):
@@ -353,10 +377,23 @@ func _build_desk() -> void:
 					_show_desk_load_error("P1"))
 			opening_leaf.add_child(resume_old)
 
+	var begin_new := Panels.styled_button(I18n.t("ui.boot.begin_new"), _draw_character)
+	begin_new.name = "BeginNewJourneyButton"
+	begin_new.set_meta("primary_action", existing_slots.is_empty())
+	Panels.style_button(begin_new)
+	opening_leaf.add_child(begin_new)
+	var choose := Panels.styled_button(I18n.t("ui.folio.start"), _toggle_departures)
+	choose.name = "ChooseOrigin"
+	opening_leaf.add_child(choose)
+	for action in [begin_new, choose]:
+		action.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		action.custom_minimum_size.x = minf(Metrics.scaled(270), maxf(180, get_viewport_rect().size.x - 142))
+		action.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	var departures := MenuButton.new()
 	departures.name = "RegionalDepartures"
 	departures.text = I18n.t("port.select")
-	departures.add_theme_color_override("font_color", Palette.ink())
+	departures.flat = false
+	Panels.style_button(departures)
 	departures.add_theme_font_size_override("font_size", UiScale.body())
 	var menu := departures.get_popup()
 	for role: Dictionary in db.get_table("archetypes"):
@@ -369,7 +406,7 @@ func _build_desk() -> void:
 		_begin_region(String(menu.get_item_metadata(index))))
 	opening_leaf.add_child(departures)
 
-	var walk_start := Panels.primary_button(I18n.t("walk.start"), _begin_kinsay)
+	var walk_start := Panels.styled_button(I18n.t("walk.start"), _begin_kinsay)
 	walk_start.name = "BeginKinsayButton"
 	opening_leaf.add_child(walk_start)
 
@@ -378,46 +415,16 @@ func _build_desk() -> void:
 	port_start.name = "BeginZaytonButton"
 	opening_leaf.add_child(port_start)
 
-	var begin_new := Panels.primary_button(I18n.t("ui.boot.begin_new"),
-		_draw_character)
-	begin_new.name = "BeginNewJourneyButton"
-	opening_leaf.add_child(begin_new)
-
-	# The travel books remain available, but as a secondary shelf below the
-	# actual way into the game. Their seven illustrated covers used to compete
-	# with the title, statistics, era picker and fate wheel all at once.
-	opening_leaf.add_child(Panels.rule())
-	var books_label := Panels.translated_label("ui.books_desk",
-		UiScale.ui(), Palette.ink_faint())
-	books_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	opening_leaf.add_child(books_label)
-	var books := HBoxContainer.new()
-	books.name = "TravellerBooks"
-	books.alignment = BoxContainer.ALIGNMENT_CENTER
-	books.add_theme_constant_override("separation", 6)
-	opening_leaf.add_child(books)
-	opening_leaf.add_child(Panels.styled_button(I18n.t("ui.books_desk") + " →", func(): _open_book()))
-	for bid in MapArt.BOOKS:
-		var cover := MapArt.book_cover(bid)
-		if cover == null:
-			continue
-		var btn := Button.new()
-		Panels.style_button(btn)
-		btn.custom_minimum_size = Vector2(40, 54)
-		btn.flat = true
-		btn.tooltip_text = I18n.t("book.%s.title" % bid)
-		btn.focus_mode = Control.FOCUS_ALL
-		var tr := TextureRect.new()
-		tr.texture = cover
-		tr.set_anchors_preset(Control.PRESET_FULL_RECT)
-		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		btn.add_child(tr)
-		var open_id := String(bid)
-		btn.pressed.connect(func(): _open_book(open_id))
-		books.add_child(btn)
-
+	for action in [departures, walk_start, port_start]:
+		action.hide()
+		action.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	var links := HBoxContainer.new()
+	links.name = "DeskLinks"
+	links.alignment = BoxContainer.ALIGNMENT_CENTER
+	links.add_theme_constant_override("separation", Metrics.xl())
+	links.add_child(Panels.index_row(Panels.translated_button("ui.books_desk", func(): _open_book())))
+	links.add_child(Panels.index_row(Panels.translated_button("ui.settings", _open_desk_settings)))
+	opening_leaf.add_child(links)
 	_desk_intro_nodes.assign([opening_leaf])
 	_draw_card = VBoxContainer.new()
 	_draw_card.name = "CharacterDrawCard"
@@ -428,6 +435,54 @@ func _build_desk() -> void:
 	_sync_boot_layout()
 
 
+func _draw_compass(strip: Control) -> void:
+	var mid := strip.size * 0.5
+	var copper := Palette.ink() if UiScale.high_contrast else Palette.GOLD
+	for side in [-1, 1]:
+		strip.draw_line(mid + Vector2(side * 25, 0), mid + Vector2(side * strip.size.x * 0.43, 0), copper, 1, true)
+	strip.draw_arc(mid, 13, 0, TAU, 48, copper, 1, true)
+	for i in 8:
+		var ray := Vector2.UP.rotated(i * PI / 4)
+		var tip := mid + ray * (19 if i % 2 == 0 else 11)
+		strip.draw_colored_polygon(PackedVector2Array([mid, mid + ray.orthogonal() * 4, tip]), Palette.accent())
+		strip.draw_colored_polygon(PackedVector2Array([mid, mid - ray.orthogonal() * 4, tip]), copper)
+	strip.draw_circle(mid, 3, Palette.ink() if UiScale.high_contrast else Palette.VERMILION)
+
+
+func _toggle_departures() -> void:
+	var leaf := _desk.get_node("OpeningLeaf")
+	var choosing: bool = not leaf.get_node("BeginKinsayButton").visible
+	for action in leaf.get_children():
+		if action.name in [&"BootTitle", &"OpeningVerse"]:
+			continue
+		action.visible = choosing == (action.name in [&"BeginKinsayButton", &"BeginZaytonButton", &"RegionalDepartures"])
+	var choose := leaf.get_node("ChooseOrigin") as Button
+	choose.show()
+	choose.text = I18n.t("ui.boot.back_to_desk" if choosing else "ui.folio.start")
+	leaf.move_child(choose, -1 if choosing else leaf.get_node("BeginNewJourneyButton").get_index() + 1)
+	if choosing:
+		leaf.get_node("BeginKinsayButton").grab_focus()
+	else:
+		choose.grab_focus()
+
+
+func _open_desk_settings() -> void:
+	if _settings.is_empty():
+		_build_settings()
+		Panels.make_dismissable(_settings.layer, _settings.panel, func(): _settings.layer.hide())
+		_settings.layer.visibility_changed.connect(func():
+			if state == null and is_inside_tree() and not _settings.layer.visible and is_instance_valid(_desk):
+				for key in ["BootCenter", "BootBg"]:
+					var old := get_node(key)
+					remove_child(old)
+					old.queue_free()
+				_desk = null
+				_build_desk()
+				_settings.layer.move_to_front()
+				_desk.get_node("OpeningLeaf/DeskLinks").get_child(1).grab_focus())
+	_settings.layer.show()
+
+
 ## The desk has a finite reading viewport; oversized type can scroll, and
 ## candidate cards reflow instead of pushing the accept action off-screen.
 func _sync_boot_layout() -> void:
@@ -436,8 +491,16 @@ func _sync_boot_layout() -> void:
 		return
 	var viewport := get_viewport_rect().size
 	var drawing := _draw_card.get_child_count() > 0
-	scroll.custom_minimum_size = Vector2(minf(1120.0 if drawing else 780.0, maxf(280.0, viewport.x - 48.0)),
-		minf(560.0 if not drawing else 720.0, maxf(200.0, viewport.y - 48.0)))
+	var frame := get_node("BootCenter/DeskFrame") as Panels.ReadingOrnament
+	frame.visible = not drawing
+	var w := minf(1120.0 if drawing else 524.0 * Metrics.factor(), maxf(280.0, viewport.x - 48.0))
+	var h := minf(720.0 if drawing else 564.0 * Metrics.factor(), maxf(200.0, viewport.y - 48.0))
+	frame.gutter = 0 if drawing or UiScale.high_contrast or viewport.x < w + 450 else floorf(minf(h * 0.90, viewport.x - w - 72))
+	frame.queue_redraw()
+	var paper := scroll.get_theme_stylebox("panel")
+	paper.content_margin_left = frame.gutter + 28
+	paper.content_margin_right = 28
+	scroll.custom_minimum_size = Vector2(w + frame.gutter, h)
 	var cards := _draw_card.get_node_or_null("CharacterCandidates") as GridContainer
 	if cards != null:
 		cards.columns = clampi(int((scroll.custom_minimum_size.x - 20.0) / 350.0), 1, 3)
@@ -496,8 +559,6 @@ func _draw_character() -> void:
 	var title := Panels.heading(I18n.t("ui.boot.choose_traveller"))
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	if I18n.lang() == "zh":
-		title.add_theme_font_override("font", _boot_cjk_font())
 	heading_box.add_child(title)
 	var era := db.get_record(String(_draw_candidates[0].get("era_id", "")))
 	var era_context := Panels.label("%s · %s" % [
@@ -517,6 +578,18 @@ func _draw_character() -> void:
 	for candidate in _draw_candidates:
 		cards.add_child(_character_candidate_card(candidate))
 	_draw_card.add_child(cards)
+	if Motion.allows(Motion.Kind.MOVE):
+		for index in cards.get_child_count():
+			var card := cards.get_child(index) as Control
+			card.modulate.a = 0.0
+			card.pivot_offset_ratio = Vector2(0.5, 0.0)
+			var deal := card.create_tween().set_parallel()
+			var delay := Motion.dur(0.055 * index)
+			deal.tween_property(card, "modulate:a", 1.0, Motion.dur(0.20)).set_delay(delay)
+			deal.tween_method(func(t: float):
+				card.rotation = lerpf(0.014 * (index - 1), 0, t)
+				card.scale = Vector2.ONE * lerpf(0.95, 1, t),
+				0.0, 1.0, Motion.dur(0.30)).set_delay(delay).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
 	var actions := HFlowContainer.new()
 	actions.name = "CharacterDrawActions"
 	actions.alignment = FlowContainer.ALIGNMENT_CENTER
@@ -560,32 +633,29 @@ func _return_to_opening() -> void:
 	_sync_boot_layout()
 
 
-## Mixed Latin numbers and Han text can select an incomplete default fallback
-## on macOS. Use the same explicit CJK family chain as the opening title.
-func _boot_cjk_font() -> Font:
-	var font := SystemFont.new()
-	font.font_names = PackedStringArray([
-		"Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong",
-		"SimSun", "Microsoft YaHei",
-	])
-	return font
-
-
 func _character_candidate_card(candidate: Dictionary) -> Control:
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.set_meta("folio_region", str(candidate.get("culture", "")))
 	panel.set_meta("candidate_id", String(candidate.get("candidate_id", "")))
-	panel.add_theme_stylebox_override("panel", Palette.panel_style())
+	Panels.apply_card(panel, "story")
 	var box := VBoxContainer.new()
 	box.add_theme_constant_override("separation", Metrics.xs())
 	panel.add_child(box)
 	var character_name := Panels.heading(I18n.t(String(candidate.get("person_name", ""))))
 	character_name.name = "CharacterName"
-	box.add_child(character_name)
+	character_name.add_theme_font_size_override("font_size", UiScale.body() + 5)
+	var name_row := HBoxContainer.new()
+	name_row.add_theme_constant_override("separation", Metrics.sm())
+	name_row.add_child(Panels.Art.emblem(45))
+	character_name.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	name_row.add_child(character_name)
+	box.add_child(name_row)
 	var role := Panels.label(I18n.t(String(candidate.get("name", ""))),
 		UiScale.body(), Palette.ink())
 	role.name = "CharacterRole"
 	box.add_child(role)
+	box.add_child(Panels.rule())
 	var trade_role := String(candidate.get("id", ""))
 	if Trades.JOBS.has(trade_role):
 		var trade := Panels.label(I18n.t("trade." + trade_role + ".preview"), UiScale.ui(), Palette.ink())
@@ -663,12 +733,10 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 	for child in box.get_children():
 		if child is Label:
 			child.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-			if I18n.lang() == "zh":
-				child.add_theme_font_override("font", _boot_cjk_font())
 	var spacer := Control.new()
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(spacer)
-	var accept := Panels.primary_button(I18n.t("ui.accept_destiny") % _city_name(
+	var accept := Panels.styled_button(I18n.t("ui.accept_destiny") % _city_name(
 		String(candidate.get("start", ""))), _choose_character.bind(candidate, _draw_count))
 	accept.name = "AcceptCharacterButton"
 	accept.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -1028,7 +1096,15 @@ func _build_map() -> void:
 
 	var log_scroll := ScrollContainer.new()
 	log_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	_log_wrap.add_child(log_scroll)
+	var journal := VBoxContainer.new()
+	_log_wrap.add_child(journal)
+	_journal_toggle = Panels.index_row(Panels.styled_button("", _toggle_journal))
+	_journal_toggle.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	_journal_toggle.clip_text = true
+	journal.add_child(_journal_toggle)
+	log_scroll.name = "JournalPages"
+	log_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	journal.add_child(log_scroll)
 
 	_log = RichTextLabel.new()
 	_log.bbcode_enabled = true
@@ -1049,6 +1125,7 @@ func _build_map() -> void:
 	_build_dock_handle("panel", 0.48, 1.0, 6.0, -12.0)
 
 	_panel_scroll = ScrollContainer.new()
+	_panel_scroll.follow_focus = true
 	_panel_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_panel_wrap.add_child(_panel_scroll)
 
@@ -1078,9 +1155,7 @@ func _build_map() -> void:
 	_city_view.market_requested.connect(_open_market)
 	_city_view.bag_requested.connect(_open_bag)
 	_city_view.party_requested.connect(_open_party)
-	_city_view.settings_requested.connect(func(): Motion.crossfade_in(_settings["layer"], 0.18))
-	_city_view.books_requested.connect(func(): _open_book())
-	_city_view.saves_requested.connect(_open_save_manager)
+	_city_view.settings_requested.connect(func(): _settings["layer"].show())
 	_city_view.livelihood_requested.connect(_open_city_life)
 
 	# --- event dialogue -----------------------------------------------------
@@ -1096,6 +1171,7 @@ func _build_map() -> void:
 	scrim.color = Palette.scrim_color()
 	_dialog_layer.add_child(scrim)
 	_port_shot = TextureRect.new()
+	Panels.soften(_port_shot)
 	_port_shot.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_port_shot.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_port_shot.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1114,7 +1190,7 @@ func _build_map() -> void:
 	centre.add_child(_dialog)
 	_dialog.setup_illustration(_dialog_layer)
 	_dialog.choice_taken.connect(_on_dialog_choice)
-	_dialog.dismissed.connect(_on_event_dismissed)
+	_dialog.dismissed.connect(func(): FolioMotion.dismiss(_dialog_layer, _on_event_dismissed))
 	_dialog_layer.hidden.connect(func() -> void:
 		if _audio_ready():
 			_audio.close_voyage())
@@ -1138,9 +1214,7 @@ func _build_map() -> void:
 	_market_view = preload("res://game/screens/market_view.gd").new()
 	_market_view.setup(db, _market)
 	mcentre.add_child(_market_view)
-	_market_view.closed.connect(func():
-		_market_layer.visible = false
-		_open_city())
+	_market_view.closed.connect(func(): FolioMotion.dismiss(_market_layer, _leave_market))
 	_market_view.traded.connect(_on_traded)
 
 	# --- codex ---------------------------------------------------------------
@@ -1161,7 +1235,7 @@ func _build_map() -> void:
 	_codex_view = preload("res://game/screens/codex_view.gd").new()
 	_codex_view.setup(db)
 	ccentre.add_child(_codex_view)
-	_codex_view.closed.connect(func(): _codex_layer.visible = false)
+	_codex_view.closed.connect(func(): FolioMotion.dismiss(_codex_layer))
 
 	# Book reader may already exist from a desk click before `_begin`.
 	_ensure_book_reader()
@@ -1224,6 +1298,8 @@ func _on_map_gui_input(event: InputEvent) -> void:
 ## the one irreversible decision on the screen and should not be dismissed by
 ## a stray click, though Escape still backs out of it.
 func _wire_dismissal() -> void:
+	for host in _modal_entries().layers:
+		FolioMotion.bind(host)
 	for ui in [_bag, _party, _settings]:
 		if ui is Dictionary and ui.has("layer"):
 			var layer: Control = ui["layer"]
@@ -1235,9 +1311,6 @@ func _wire_dismissal() -> void:
 	if _annex_layer != null:
 		Panels.make_dismissable(_annex_layer, _annex_view,
 			func() -> void: _annex_layer.visible = false)
-	if _book_layer != null and _book_view != null:
-		Panels.make_dismissable(_book_layer, _book_view,
-			func() -> void: _book_layer.visible = false)
 	if _city_detail_layer != null:
 		Panels.make_dismissable(_city_detail_layer, _city_detail_card,
 			func() -> void: _city_detail_layer.visible = false)
@@ -1276,9 +1349,7 @@ func _modal_entries() -> Dictionary:
 		closers.append(func() -> void: _book_layer.visible = false)
 	if _market_layer != null and is_instance_valid(_market_layer):
 		layers.append(_market_layer)
-		closers.append(func() -> void:
-			_market_layer.visible = false
-			_open_city())
+		closers.append(_leave_market)
 	for pair in [
 		[_city_life_layer, _close_city_life],
 		[_lesson_layer, _cancel_lesson],
@@ -1328,6 +1399,9 @@ func _process(_delta: float) -> void:
 		_controls.visible = modal == null and not in_city
 	if _right_spine != null:
 		_right_spine.visible = modal == null and not in_city
+		for action in _right_spine.get_children():
+			if action.get_meta("i18n_key", "") == "ui.city.enter":
+				action.visible = _panel.get_meta("roads_origin", -1) != RoadPanelOrigin.CITY
 	var mute := get_node_or_null("MuteBtn")
 	if mute != null:
 		mute.visible = modal == null and not in_city
@@ -1355,6 +1429,8 @@ func _process(_delta: float) -> void:
 				if target is BaseButton:
 					first = target
 					break
+			if modal == _dialog_layer:
+				first = _dialog._scroll
 			first.grab_focus()
 
 
@@ -1363,9 +1439,16 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		return
 	var entries := _modal_entries()
 	var index := Panels.topmost_index(entries.layers)
+	if index == -1 and state == null and is_instance_valid(_desk) and _desk.get_node("OpeningLeaf/BeginKinsayButton").is_visible_in_tree():
+		_toggle_departures()
+		get_viewport().set_input_as_handled()
+		return
 	if index >= 0:
 		Motion.cancel(entries.layers[index])
-		entries.closers[index].call()
+		if entries.layers[index] == _dialog_layer:
+			_dialog.request_dismiss()
+		else:
+			FolioMotion.dismiss(entries.layers[index], entries.closers[index])
 		get_viewport().set_input_as_handled()
 
 
@@ -1386,6 +1469,7 @@ func _build_transit() -> void:
 	move_child(_transit_layer, _map.get_index() + 1)
 
 	_transit_tex = TextureRect.new()
+	Panels.soften(_transit_tex)
 	_transit_tex.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_transit_tex.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_transit_tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
@@ -1452,7 +1536,7 @@ func _build_city_detail() -> void:
 	_city_detail_card = preload("res://game/ui/city_detail_card.gd").new()
 	centre.add_child(_city_detail_card)
 	_city_detail_card.setup(db, travel)
-	_city_detail_card.closed.connect(func(): _city_detail_layer.visible = false)
+	_city_detail_card.closed.connect(func(): FolioMotion.dismiss(_city_detail_layer))
 	_city_detail_card.enter_requested.connect(_enter_city_from_card)
 
 
@@ -1473,7 +1557,7 @@ func _build_travel_confirm() -> void:
 	_travel_confirm = preload("res://game/ui/travel_confirm.gd").new()
 	centre.add_child(_travel_confirm)
 	_travel_confirm.setup(db, travel)
-	_travel_confirm.cancelled.connect(func(): _travel_confirm_layer.visible = false)
+	_travel_confirm.cancelled.connect(func(): FolioMotion.dismiss(_travel_confirm_layer))
 	_travel_confirm.confirmed.connect(_perform_depart)
 
 
@@ -1494,7 +1578,7 @@ func _build_save_manager() -> void:
 	_save_manager = preload("res://game/ui/save_manager.gd").new()
 	centre.add_child(_save_manager)
 	_save_manager.setup(db)
-	_save_manager.closed.connect(func(): _save_layer.visible = false)
+	_save_manager.closed.connect(func(): FolioMotion.dismiss(_save_layer))
 	_save_manager.save_requested.connect(_on_manual_save)
 	_save_manager.load_requested.connect(_on_manual_load)
 	_save_manager.backup_requested.connect(_on_backup_load)
@@ -1538,7 +1622,7 @@ func _build_divination_annex() -> void:
 	_annex_view = preload("res://game/screens/divination_annex.gd").new()
 	centre.add_child(_annex_view)
 	_annex_view.setup(db, divination_catalog)
-	_annex_view.closed.connect(func(): _annex_layer.visible = false)
+	_annex_view.closed.connect(func(): FolioMotion.dismiss(_annex_layer))
 	_annex_view.practice_requested.connect(_practice_annex_method)
 
 
@@ -1691,7 +1775,7 @@ func _build_controls() -> void:
 	bar.add_child(_ctl_key("ui.map.nearby", func(): _map.reset_local_view()))
 	bar.add_child(_ctl_key("ui.zoom_out", func(): _map.set_zoom(_map._zoom_target / 1.35, _map_centre())))
 	bar.add_child(_ctl_key("ui.zoom_in", func(): _map.set_zoom(_map._zoom_target * 1.35, _map_centre())))
-	bar.add_child(_ctl_key("ui.settings", func(): Motion.crossfade_in(_settings["layer"], 0.18)))
+	bar.add_child(_ctl_key("ui.folio.menu", func(): _settings["layer"].show()))
 	_controls = bar
 	bar.resized.connect(_update_map_exclusions)
 
@@ -1705,7 +1789,6 @@ func _build_controls() -> void:
 	spine.add_child(_ctl_key("ui.bag", _open_bag))
 	spine.add_child(_ctl_key("ui.party", _open_party))
 	spine.add_child(_ctl_key("ui.city.enter", func(): _enter_city_from_card(state.city)))
-	spine.add_child(_ctl_key("ui.books_desk", func(): _open_book()))
 	_right_spine = spine
 	spine.resized.connect(_update_map_exclusions)
 	_resize_controls()
@@ -1750,9 +1833,24 @@ func _update_map_exclusions() -> void:
 
 
 ## Bottom docks use the reading height for the current body type.
+func _toggle_journal() -> void:
+	_journal_open = not _journal_open
+	_resize_docks()
+	_apply_projection()
+
+
+func _journal_title() -> void:
+	var latest := _log.get_parsed_text().strip_edges().split("\n")[-1]
+	_journal_toggle.text = ("−  " if _journal_open else "+  ") + I18n.t("ui.folio.journal")
+	if not _journal_open and latest:
+		_journal_toggle.text += "    " + latest
+
+
 func _resize_docks() -> void:
 	if _log_wrap != null and is_instance_valid(_log_wrap):
-		_log_wrap.offset_top = -_dock_height("log")
+		_journal_title()
+		_log.get_parent().visible = _journal_open
+		_log_wrap.offset_top = -_dock_height("log") if _journal_open else -(_journal_toggle.get_combined_minimum_size().y + 48)
 	if _panel_wrap != null and is_instance_valid(_panel_wrap):
 		_panel_wrap.offset_top = -_dock_height("panel")
 	_sync_dock_handles()
@@ -1777,7 +1875,7 @@ func _min_dock_height() -> float:
 
 ## The tallest panel decides how much of the window the map must give up.
 func _dock_floor() -> float:
-	return maxf(_dock_height("log"), _dock_height("panel"))
+	return maxf(_dock_height("log") if _journal_open else 0, _dock_height("panel"))
 
 
 ## A grab rail along the top edge of a bottom dock. A sibling of the panel so
@@ -1836,6 +1934,11 @@ func _on_dock_handle_input(event: InputEvent, key: String) -> void:
 
 func _input(event: InputEvent) -> void:
 	var modal := _top_modal()
+	if modal != null:
+		var fx := modal.get_node_or_null("FolioMotion") as FolioMotion
+		if fx and fx.closing:
+			get_viewport().set_input_as_handled()
+			return
 	if modal != null and event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_ESCAPE:
 			_unhandled_key_input(event)
@@ -1880,6 +1983,8 @@ func _drag_dock_to(key: String, global_y: float) -> void:
 	var max_h := maxf(size.y * DOCK_MAX_FRAC, min_h + 1.0)
 	# The wrap's bottom edge sits 12 px above the window floor (offset_bottom).
 	var h := clampf(size.y - 12.0 - global_y, min_h, max_h)
+	if key == "log":
+		_journal_open = true
 	_dock_h[key] = h
 	_resize_docks()
 	_apply_projection()
@@ -1957,6 +2062,7 @@ func _refresh_hud() -> void:
 	for n in state.goods.values():
 		used += int(n)
 	var here := db.get_record(state.city)
+	Panels.Art.set_place(self, here)
 	var currency := String(here.get("market", {}).get("currency", "")) if here.has("market") else ""
 	_hud.refresh(state, clock, _city_name(state.city), used,
 		String(here.get("culture", "latin")), currency)
@@ -1967,7 +2073,6 @@ func _refresh_hud() -> void:
 func _open_save_manager() -> void:
 	_save_manager.refresh()
 	_save_layer.visible = true
-	Motion.parchment_expand(_save_manager, 0.20)
 
 
 func _on_manual_save(slot: String) -> void:
@@ -1999,6 +2104,7 @@ func _on_backup_load(slot: String) -> void:
 func _say(line: String) -> void:
 	_log.text += line + "\n"
 	_log.scroll_to_line(_log.get_line_count())
+	_journal_title()
 
 
 ## Journals an effect result for the player, dropping the raw audit trail.
@@ -2139,6 +2245,7 @@ func _on_event_dismissed() -> void:
 			_audio.set_place(db.get_record(state.city))
 		_city_view.show_city(db.get_record(state.city), state, conditions, _ctx())
 		_sync_city_status()
+		_city_view.focus_event.call_deferred(_current_event.get("id", ""))
 	else:
 		_open_city()
 
@@ -2150,9 +2257,14 @@ func _on_event_dismissed() -> void:
 func _build_bag() -> void:
 	_bag = Panels.overlay(self, Vector2(560, 420))
 	var box: VBoxContainer = _bag["box"]
+	Panels.apply_card(_bag.panel, "ledger")
 	var title := Panels.translated_label("ui.bag", UiScale.title(), Palette.ink())
 	box.add_child(title)
+	_bag["purse"] = Panels.label("", UiScale.ui(), Palette.accent())
+	box.add_child(_bag.purse)
+	box.add_child(Panels.rule())
 	var scroll := ScrollContainer.new()
+	scroll.follow_focus = true
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	box.add_child(scroll)
@@ -2166,8 +2278,8 @@ func _build_bag() -> void:
 	bag_row.add_child(Panels.translated_button("ui.codex", func():
 		_bag["layer"].visible = false
 		_open_codex()))
-	var close_btn := Panels.translated_button("ui.close", func(): _bag["layer"].visible = false)
-	close_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var close_btn := Panels.translated_button("ui.close", func(): FolioMotion.dismiss(_bag["layer"]))
+	bag_row.add_child(Panels.spring())
 	bag_row.add_child(close_btn)
 	box.add_child(bag_row)
 
@@ -2182,6 +2294,7 @@ func _build_bag() -> void:
 func _build_ending() -> void:
 	_ending_ui = Panels.overlay(self, Vector2(680, 460))
 	var scene := TextureRect.new()
+	Panels.soften(scene)
 	scene.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	scene.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	scene.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
@@ -2212,7 +2325,7 @@ func _build_ending() -> void:
 	var confirm := Panels.translated_button("ui.end_now", _confirm_ending)
 	row.add_child(confirm)
 	_ending_ui["confirm"] = confirm
-	var keep := Panels.translated_button("ui.keep_going", func(): _ending_ui["layer"].visible = false)
+	var keep := Panels.translated_button("ui.keep_going", func(): FolioMotion.dismiss(_ending_ui["layer"]))
 	row.add_child(keep)
 	_ending_ui["keep"] = keep
 	var heirloom := OptionButton.new()
@@ -2233,10 +2346,10 @@ func _style_last_page() -> void:
 	panel.custom_minimum_size = Vector2(minf(700, viewport.x - 36), minf(488, viewport.y - 48))
 	_ending_ui.scene.texture = MapArt.city_scene(db.get_record(state.city))
 	var surface := StyleBoxFlat.new()
-	surface.bg_color = Color.WHITE if UiScale.high_contrast else Color("f7f1df")
+	surface.bg_color = Color.WHITE if UiScale.high_contrast else Palette.PANEL
 	surface.set_corner_radius_all(5)
 	surface.border_width_top = 4
-	surface.border_color = Color("15534d")
+	surface.border_color = Palette.accent()
 	surface.shadow_size = 20
 	surface.shadow_color = Color(0.02, 0.05, 0.05, 0.34)
 	surface.set_content_margin_all(26)
@@ -2245,7 +2358,7 @@ func _style_last_page() -> void:
 	body.add_theme_font_size_override("normal_font_size", UiScale.body() + 2)
 	body.add_theme_constant_override("line_separation", roundi(UiScale.body() * 0.4))
 	body.add_theme_color_override("default_color", Palette.ink())
-	_ending_ui.title.add_theme_color_override("font_color", Color("15534d"))
+	_ending_ui.title.add_theme_color_override("font_color", Palette.accent())
 	_ending_ui.title.add_theme_font_size_override("font_size", UiScale.title())
 
 
@@ -2385,9 +2498,11 @@ func _continue_lineage() -> void:
 ## The party: who travels with you, what they carry, and what leaving costs.
 func _build_party() -> void:
 	_party = Panels.overlay(self, Vector2(640, 460))
+	Panels.apply_card(_party.panel, "ledger")
 	var box: VBoxContainer = _party["box"]
 	box.add_child(Panels.translated_label("ui.party", UiScale.title(), Palette.ink()))
 	var scroll := ScrollContainer.new()
+	scroll.follow_focus = true
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	box.add_child(scroll)
@@ -2396,7 +2511,9 @@ func _build_party() -> void:
 	list.add_theme_constant_override("separation", 5)
 	scroll.add_child(list)
 	_party["list"] = list
-	box.add_child(Panels.translated_button("ui.close", func(): _party["layer"].visible = false))
+	var close := Panels.translated_button("ui.close", func(): FolioMotion.dismiss(_party["layer"]))
+	close.size_flags_horizontal = Control.SIZE_SHRINK_END
+	box.add_child(close)
 
 
 func _open_party() -> void:
@@ -2429,8 +2546,7 @@ func _open_party() -> void:
 		list.add_child(Panels.translated_label("ui.party.divined_pick", UiScale.ui(), Palette.ink()))
 		for entry in short:
 			list.add_child(_divined_hire_row(entry))
-	_party["layer"].visible = true
-	Motion.crossfade_in(_party["layer"], 0.18)
+	_party["layer"].show()
 
 
 func _on_hire_confirmed(rec: Dictionary) -> void:
@@ -2527,17 +2643,26 @@ func _hire_row(rec: Dictionary) -> Control:
 		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		row.add_child(tr)
+	else:
+		var initial := Panels.label(I18n.t(rec.name).right(2) if I18n.lang() == "zh" else I18n.t(rec.name).left(1), UiScale.ui(), Palette.accent())
+		initial.custom_minimum_size = Vector2(48, 60)
+		initial.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		row.add_child(initial)
 
 	var col := VBoxContainer.new()
 	col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(col)
-	col.add_child(Panels.label(I18n.t(rec.get("name", "")), UiScale.ui(), Palette.ink()))
+	var identity := Panels.label(I18n.t(rec.get("name", "")), UiScale.body() + 1, Palette.ink())
+	identity.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	col.add_child(identity)
 	var cargo: Dictionary = rec.get("cargo", {})
 	var note := I18n.t("ui.party.wage") % Panels.money(int(rec.get("wage", {}).get("amount", 0)))
 	if not cargo.is_empty():
 		note += I18n.gap() + I18n.t("ui.party.carry_fmt") % [
 			I18n.fmt("cargo.%s" % cargo.get("condition", "always")), int(cargo.get("slots", 0))]
-	col.add_child(Panels.label(note, UiScale.ui() - 3, Palette.ink_soft()))
+	var terms := Panels.label(note, UiScale.ui() - 1, Palette.ink_soft())
+	terms.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	col.add_child(terms)
 
 	var btn := Panels.translated_button("ui.hire", Callable())
 	btn.set_meta("retainer_cargo_slots", int(cargo.get("slots", 0)))
@@ -2566,11 +2691,18 @@ func _divined_hire_row(entry: Dictionary) -> Control:
 		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		row.add_child(tr)
+	else:
+		var initial := Panels.label(I18n.t(rec.name).right(2) if I18n.lang() == "zh" else I18n.t(rec.name).left(1), UiScale.ui(), Palette.accent())
+		initial.custom_minimum_size = Vector2(48, 60)
+		initial.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		row.add_child(initial)
 
 	var col := VBoxContainer.new()
 	col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(col)
-	col.add_child(Panels.label(I18n.t(rec.get("name", "")), UiScale.ui(), Palette.ink()))
+	var identity := Panels.label(I18n.t(rec.get("name", "")), UiScale.body() + 1, Palette.ink())
+	identity.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	col.add_child(identity)
 	col.add_child(Panels.label(I18n.fmt(verdict), UiScale.ui() - 3, Palette.ink_soft()))
 
 	var btn := Panels.translated_button("ui.hire", Callable())
@@ -2581,7 +2713,7 @@ func _divined_hire_row(entry: Dictionary) -> Control:
 
 
 func _open_codex() -> void:
-	Motion.crossfade_in(_codex_layer, 0.18)
+	_codex_layer.show()
 	_codex_view.open(state)
 
 
@@ -2589,7 +2721,7 @@ func _open_book(book_id: String = "") -> void:
 	_ensure_book_reader()
 	if _book_layer == null or _book_view == null:
 		return
-	Motion.crossfade_in(_book_layer, 0.18)
+	_book_layer.show()
 	_book_view.open(book_id)
 
 
@@ -2615,9 +2747,7 @@ func _ensure_book_reader() -> void:
 	_book_view = preload("res://game/screens/book_reader.gd").new()
 	_book_view.setup(db)
 	bcentre.add_child(_book_view)
-	_book_view.closed.connect(func():
-		if _book_layer != null:
-			_book_layer.visible = false)
+	_book_view.closed.connect(func(): FolioMotion.dismiss(_book_layer))
 	Panels.make_dismissable(_book_layer, _book_view,
 		func() -> void:
 			if _book_layer != null:
@@ -2705,7 +2835,7 @@ func _open_bag() -> void:
 		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		line.name = "TravelGoal"
 		list.add_child(line)
-	_add_voyage_log(list, false)
+	list.add_child(Panels.heading(I18n.t("ui.folio.cargo")))
 	var here := db.get_record(state.city)
 	var rows := 0
 	for gid in state.goods:
@@ -2721,21 +2851,22 @@ func _open_bag() -> void:
 			else:
 				var offer := _market.proceeds(g, here, state.jdn, state.seed, String(basis.get("band", "")))
 				line += I18n.gap() + I18n.t("ui.cargo.sell_here") % Panels.money(offer.net)
-		list.add_child(_icon_line(MapArt.goods_icon(String(gid)), line))
+		list.add_child(_icon_line(MapArt.goods_icon(String(gid)), line, String(gid)))
 		rows += 1
 
 	for it in state.items:
 		list.add_child(_icon_line(MapArt.item_icon(String(it)),
-			"· " + I18n.fmt("item.%s" % it)))
+			I18n.fmt("item.%s" % it), String(it)))
 		rows += 1
 
 	if rows == 0:
 		list.add_child(Panels.translated_label("ui.cargo.empty_hands", UiScale.ui(), Palette.ink_soft()))
 
-	list.add_child(Panels.label("", UiScale.ui(), Palette.ink()))
-	list.add_child(Panels.label(I18n.t("ui.cargo.purse_line") % [
-		_market.cargo_used(state), state.cargo_slots, Panels.money(state.coins)],
-		UiScale.ui(), Palette.ink_soft()))
+	_bag.purse.text = I18n.t("ui.cargo.purse_line") % [
+		_market.cargo_used(state), state.cargo_slots, Panels.money(state.coins)]
+	list.add_child(Panels.rule())
+	list.add_child(Panels.heading(I18n.t("ui.folio.notes")))
+	_add_voyage_log(list, false)
 	# Learned arts and the codex belong here too — they are what the journey
 	# actually accumulates.
 	if not state.learned_divinations.is_empty():
@@ -2748,23 +2879,13 @@ func _open_bag() -> void:
 		state.codex.size(), state.stickers.size()], UiScale.ui(), Palette.ink_soft()))
 	_add_voyage_starts(list)
 	_add_voyage_log(list, true)
-	_bag["layer"].visible = true
-	Motion.crossfade_in(_bag["layer"], 0.18)
+	_bag["layer"].show()
 
 
-func _icon_line(icon: Texture2D, text: String) -> Control:
+func _icon_line(icon: Texture2D, text: String, id := "") -> Control:
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 8)
-	if icon != null:
-		var tr := TextureRect.new()
-		tr.texture = icon
-		# Icons track the type size: a fixed 28 px box is oversized beside 25 px
-		# HUGE-step text and undersized beside it at SMALL.
-		var isz := float(Metrics.icon_lg())
-		tr.custom_minimum_size = Vector2(isz, isz)
-		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		row.add_child(tr)
+	row.add_child(Panels.goods_mark(id, icon, text, Metrics.icon_lg()))
 	var lbl := Panels.label(text, UiScale.ui(), Palette.ink())
 	# Without wrapping, a long English goods row sets the list's minimum width,
 	# which inflates the bag panel past the window and drags the close button
@@ -2779,7 +2900,9 @@ func _icon_line(icon: Texture2D, text: String) -> Control:
 ## All map-and-journal commands that used to crowd the top-right bar live here
 ## now, so the top of the screen stays clear of the map art.
 func _build_settings() -> void:
-	_settings = Panels.overlay(self, Vector2(560, 560))
+	if not _settings.is_empty():
+		_settings.layer.queue_free()
+	_settings = Panels.overlay(self, Vector2(600, 600))
 	var shell: VBoxContainer = _settings["box"]
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -2792,108 +2915,99 @@ func _build_settings() -> void:
 	scroll.add_child(content)
 	_settings["box"] = content
 	_settings["scroll"] = scroll
-	var close := Panels.translated_button("ui.close", func(): _settings.layer.visible = false)
+	var close := Panels.translated_button("ui.close", func(): FolioMotion.dismiss(_settings.layer))
 	close.set_meta("i18n_key", "ui.close")
+	close.size_flags_horizontal = Control.SIZE_SHRINK_END
 	shell.add_child(close)
-	_settings.layer.resized.connect(func(): Panels.fit_panel(_settings.panel, Vector2(560, 560)))
+	_settings.layer.resized.connect(func(): Panels.fit_panel(_settings.panel, Vector2(600, 600)))
 	_fill_settings(_settings["box"])
 
 
 ## Populates the settings box. Extracted so a language switch can rebuild the
 ## panel text in place: every button label is authored against the current
 ## I18n, so switching zh/en must re-read them rather than restyle stale ones.
+func _setting_row(box: VBoxContainer, key: String, value: String, callback: Callable) -> Button:
+	var row := HBoxContainer.new()
+	var label := Panels.label(I18n.t(key).strip_edges().trim_suffix("：").trim_suffix(":"), UiScale.ui(), Palette.ink())
+	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(label)
+	var button := Panels.styled_button(value, callback)
+	button.name = key.replace(".", "_")
+	button.custom_minimum_size.x = 162
+	row.add_child(button)
+	box.add_child(row)
+	return button
+
+
+func _on_off(enabled: bool) -> String:
+	return I18n.t("ui.high_contrast_on" if enabled else "ui.high_contrast_off")
+
+
+func _apply_preferences(key: String) -> void:
+	UiScale.save()
+	_restyle_all()
+	_rebuild_settings_text()
+	var current := _settings.box.find_child(key.replace(".", "_"), true, false) as Button
+	if current:
+		current.grab_focus()
+
+
 func _fill_settings(box: VBoxContainer) -> void:
-	box.add_child(Panels.translated_label("ui.settings", UiScale.title(), Palette.ink()))
-
-	# --- appearance -------------------------------------------------------
-	var size_btn := Panels.styled_button(I18n.t("ui.font_size_fmt") + UiScale.label(), Callable())
-	size_btn.pressed.connect(func():
+	box.add_theme_constant_override("separation", Metrics.sm())
+	box.add_child(Panels.translated_label("ui.settings" if state == null else "ui.folio.menu", UiScale.title(), Palette.ink()))
+	if state != null:
+		var tools := HFlowContainer.new()
+		box.add_child(tools)
+		for entry in [["ui.manage_saves", _open_save_manager], ["ui.books_desk", _open_book],
+				["ui.codex", _open_codex], ["annex.open", _open_divination_annex], ["ui.ending", _open_ending]]:
+			var callback: Callable = entry[1]
+			tools.add_child(Panels.index_row(Panels.translated_button(entry[0], func():
+				_settings.layer.hide()
+				callback.call())))
+	box.add_child(Panels.rule())
+	box.add_child(Panels.heading(I18n.t("ui.folio.read")))
+	_setting_row(box, "ui.font_size_fmt", UiScale.label(), func():
 		UiScale.cycle()
-		size_btn.text = I18n.t("ui.font_size_fmt") + UiScale.label()
-		_restyle_all())
-	box.add_child(size_btn)
-
-	var hc := Panels.styled_button(I18n.t("ui.high_contrast") + (I18n.t("ui.high_contrast_on") if UiScale.high_contrast else I18n.t("ui.high_contrast_off")), Callable())
-	hc.pressed.connect(func():
+		_apply_preferences("ui.font_size_fmt"))
+	_setting_row(box, "ui.high_contrast", _on_off(UiScale.high_contrast), func():
 		UiScale.high_contrast = not UiScale.high_contrast
-		UiScale.save()
-		hc.text = I18n.t("ui.high_contrast") + (I18n.t("ui.high_contrast_on") if UiScale.high_contrast else I18n.t("ui.high_contrast_off"))
-		_restyle_all())
-	box.add_child(hc)
-
-	var lang_btn := Panels.styled_button(I18n.t("ui.language") + I18n.t("ui.lang_%s" % I18n.lang()), Callable())
-	lang_btn.pressed.connect(func():
+		_apply_preferences("ui.high_contrast"))
+	_setting_row(box, "ui.language", I18n.t("ui.lang_%s" % I18n.lang()), func():
 		I18n.load_lang("zh" if I18n.lang() == "en" else "en")
-		UiScale.save()
-		_restyle_all()
-		_rebuild_settings_text()
-		_relang_controls()
-		if _hud != null and _hud.has_method("build"):
+		_apply_preferences("ui.language")
+		if _hud != null:
 			_hud.build()
-		_refresh_hud())
-	box.add_child(lang_btn)
-
-	# --- sound & motion ---------------------------------------------------
-	var mute := Panels.translated_button("ui.sound", Callable())
+			_refresh_hud())
+	box.add_child(Panels.rule())
+	box.add_child(Panels.heading(I18n.t("ui.folio.sound")))
+	var mute := _setting_row(box, "ui.sound", _on_off(_audio_ready() and not _audio.muted), Callable())
 	mute.pressed.connect(func():
 		if _audio_ready():
 			_audio.toggle_mute()
-			mute.text = I18n.t("ui.sound") + "：" + (I18n.t("ui.mute") if _audio.muted else I18n.t("ui.high_contrast_on")))
-	box.add_child(mute)
+			mute.text = _on_off(not _audio.muted))
 	var volume_row := HBoxContainer.new()
-	volume_row.add_theme_constant_override("separation", Metrics.sm())
-	var volume_label := Panels.translated_label("ui.volume", UiScale.body(), Palette.ink())
-	volume_label.custom_minimum_size.x = 72
-	volume_row.add_child(volume_label)
+	volume_row.add_theme_constant_override("separation", Metrics.md())
+	volume_row.add_child(Panels.translated_label("ui.volume", UiScale.ui(), Palette.ink()))
 	var volume := HSlider.new()
 	volume.min_value = -60.0
 	volume.max_value = 6.0
 	volume.step = 1.0
 	volume.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	volume.tooltip_text = I18n.t("ui.volume")
+	var level := Panels.label("", UiScale.ui(), Palette.ink_soft())
+	level.custom_minimum_size.x = 76
+	level.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	if _audio_ready():
 		volume.value = _audio.volume_db
 		volume.value_changed.connect(func(v: float): _audio.volume_db = v)
+	level.text = "%d dB" % volume.value
+	volume.value_changed.connect(func(v: float): level.text = "%d dB" % v)
 	volume_row.add_child(volume)
+	volume_row.add_child(level)
 	box.add_child(volume_row)
-
-	var motion := Panels.styled_button(I18n.t("ui.reduce_motion") + (I18n.t("ui.high_contrast_on") if Motion.reduce_motion else I18n.t("ui.high_contrast_off")), Callable())
-	motion.pressed.connect(func():
+	_setting_row(box, "ui.reduce_motion", _on_off(Motion.reduce_motion), func():
 		Motion.reduce_motion = not Motion.reduce_motion
-		UiScale.save()
-		motion.text = I18n.t("ui.reduce_motion") + (I18n.t("ui.high_contrast_on") if Motion.reduce_motion else I18n.t("ui.high_contrast_off"))
-	)
-	box.add_child(motion)
-
-	# --- map --------------------------------------------------------------
-	var map_row := HBoxContainer.new()
-	map_row.add_theme_constant_override("separation", Metrics.xs())
-	box.add_child(map_row)
-	map_row.add_child(Panels.translated_button("ui.reset_view", func(): _map.reset_local_view()))
-	map_row.add_child(Panels.translated_button("ui.zoom_in", func(): _map.set_zoom(_map._zoom_target * 1.35, _map_centre())))
-	map_row.add_child(Panels.translated_button("ui.zoom_out", func(): _map.set_zoom(_map._zoom_target / 1.35, _map_centre())))
-
-	# --- books & journal --------------------------------------------------
-	var open_btn := Panels.translated_button("ui.codex", func():
-		_settings["layer"].visible = false
-		_open_codex())
-	box.add_child(open_btn)
-	box.add_child(Panels.translated_button("ui.books_desk", func():
-		_settings.layer.visible = false
-		_open_book()))
-	box.add_child(Panels.translated_button("annex.open", func():
-		_settings["layer"].visible = false
-		_open_divination_annex()))
-	box.add_child(Panels.translated_button("ui.ending", func():
-		_settings["layer"].visible = false
-		_open_ending()))
-
-	box.add_child(Panels.label("", UiScale.ui(), Palette.ink()))
-
-	box.add_child(Panels.translated_button("ui.manage_saves", func():
-		_settings["layer"].visible = false
-		_open_save_manager()))
-
+		_apply_preferences("ui.reduce_motion"))
 
 
 ## Language switch rebuilds the settings column so every label re-reads the
@@ -2903,6 +3017,7 @@ func _rebuild_settings_text() -> void:
 		return
 	var box: VBoxContainer = _settings["box"]
 	for c in box.get_children():
+		box.remove_child(c)
 		c.queue_free()
 	_fill_settings(box)
 
@@ -2919,12 +3034,16 @@ func _on_traded() -> void:
 	_market_view.refresh()
 
 
+func _leave_market() -> void:
+	_market_layer.hide()
+	_open_city()
+
+
 func _open_market() -> void:
 	var c := db.get_record(state.city)
 	if c.is_empty() or not c.has("market"):
 		return
-	_market_layer.visible = true
-	Motion.crossfade_in(_market_layer, 0.18)
+	_market_layer.show()
 	_market_view.open(c, state, state.jdn)
 
 
@@ -2940,6 +3059,7 @@ func _open_city() -> void:
 		return
 	if _audio_ready():
 		_audio.set_place(c)
+	Panels.Art.set_place(self, c)
 	_city_view.visible = true
 	_city_view.show_city(c, state, conditions, _ctx())
 	_sync_city_status()
@@ -3080,7 +3200,7 @@ func _restore_document(doc: Dictionary) -> bool:
 			"event_id": "legacy-city-site-flags"})
 	_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.load.banner") % [_city_name(state.city), state.days_elapsed])
 	# Restored numbers are not news. Without this the HUD would light up the
-	# whole bar green on load, as though the player had just earned three
+	# whole bar blue on load, as though the player had just earned three
 	# hundred days and a purse in one step.
 	if _hud != null:
 		_hud.silence_next()
@@ -3183,6 +3303,11 @@ func _close_city() -> void:
 
 
 func _restyle_all() -> void:
+	Panels.Art.set_place(self, db.get_record(state.city) if state != null else {}, true)
+	for layer in _modal_entries().layers:
+		var fx := layer.get_node_or_null("FolioMotion") as FolioMotion
+		if fx:
+			fx.restyle()
 	theme = Panels.ui_theme()
 	_relang_controls()
 	if _audio_ready():
@@ -3190,6 +3315,8 @@ func _restyle_all() -> void:
 	if _log:
 		_log.add_theme_font_size_override("normal_font_size", UiScale.body())
 		_log.add_theme_color_override("default_color", Palette.ink())
+	if _journal_toggle:
+		Panels.style_button(_journal_toggle)
 	for wrap in [_log_wrap, _panel_wrap]:
 		if wrap != null and is_instance_valid(wrap):
 			Panels.apply_card(wrap, "book" if wrap == _log_wrap else "atlas")
@@ -3250,6 +3377,7 @@ func _show_event(ev: Dictionary) -> void:
 	var art: Texture2D = null
 	var c := db.get_record(state.city)
 	var culture := String(c.get("culture", "latin")) if not c.is_empty() else "latin"
+	Panels.Art.set_place(self, c)
 	_apply_story_scene(ev, c)
 	art = MapArt.event_portrait(ev, culture) if not String(ev.id).begins_with("ev-zayton-") else null
 	_dialog_layer.visible = true
@@ -3379,7 +3507,6 @@ func _start_lesson(ev: Dictionary, index: int, method: String) -> void:
 	_lesson_ui.start(method, divination_catalog.merge_lesson(method, lesson), rng.fork(
 		"lesson:%s:%s" % [ev.get("id", "?"), method]))
 	_lesson_layer.visible = true
-	Motion.parchment_expand(_lesson_ui, 0.22)
 
 
 func _method_allowed_in_journey(method: String) -> bool:
@@ -3459,8 +3586,7 @@ func _clear_lesson_pending() -> void:
 func _open_divination_annex() -> void:
 	if _annex_view != null:
 		_annex_view.refresh()
-	_annex_layer.visible = true
-	Motion.crossfade_in(_annex_layer, 0.18)
+	_annex_layer.show()
 
 
 func _practice_annex_method(method: String) -> void:
@@ -3475,7 +3601,6 @@ func _practice_annex_method(method: String) -> void:
 	_lesson_ui.start(method, divination_catalog.merge_lesson(method, lesson),
 		rng.fork("annex-lesson:%s:%d" % [method, state.jdn]))
 	_lesson_layer.visible = true
-	Motion.parchment_expand(_lesson_ui, 0.22)
 
 
 func _resolve_choice(ev: Dictionary, index: int, lesson_passed: String = "") -> void:
@@ -3736,7 +3861,6 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		_panel.add_child(Panels.translated_button("ui.back_to_map",
 			func() -> void: _clear_panel()))
 
-	_panel.add_child(Panels.primary_button(I18n.t("ui.stay.entry"), _open_city_life))
 	_panel.add_child(Panels.heading(I18n.t("ui.routes_from") % _city_name(state.city)))
 	var guide_step: Dictionary = JourneyGuideCore.next_step(state, here, db,
 		conditions, travel, _ctx(), clock.month())
@@ -3779,14 +3903,18 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	)
 	for r in known_routes:
 		var dest := travel.other_end(r, state.city)
+		_panel.add_child(Panels.rule())
+		var heading := Panels.heading(_city_name(dest))
+		heading.add_theme_font_size_override("font_size", UiScale.body() + 2)
+		_panel.add_child(heading)
 		for mode in r.get("modes", []):
 			var av := travel.availability(r, state, clock.month(), String(mode))
 			var days := travel.total_days(r, String(mode))
 			var cost := Panels.money(travel.total_cost(r, String(mode)))
-			var dest_label := _city_name(dest)
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
-				dest_label, I18n.t("transport.%s.name" % mode), days, cost],
-				Callable())
+				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
+			if _map != null:
+				btn.focus_entered.connect(_map.center_on.bind(dest))
 			btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 			btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 			btn.disabled = not av["ok"]
@@ -3818,6 +3946,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	# They are intentionally not duplicated above the route list.
 	_panel.add_child(Panels.rule())
 	_panel.add_child(Panels.heading(I18n.t("ui.city.explore_more")))
+	_panel.add_child(Panels.index_row(Panels.translated_button("ui.stay.entry", _open_city_life)))
 	if life_stage in [MortalityCore.GRAVE, MortalityCore.DYING] \
 				and not bool(state.life.get("legacy_prepared", false)):
 		_panel.add_child(Panels.translated_button("ui.life.prepare_legacy",
@@ -3857,7 +3986,6 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 func _on_depart(route: Dictionary, mode: String) -> void:
 	_travel_confirm.open(route, mode, state.city, state, TREATMENT_COST)
 	_travel_confirm_layer.visible = true
-	Motion.parchment_expand(_travel_confirm, 0.22)
 
 
 func _perform_depart(route: Dictionary, mode: String) -> void:
@@ -4044,14 +4172,10 @@ func _on_city_clicked(c: Dictionary) -> void:
 	if state == null:
 		return
 	var known: int = state.revealed.get(c.get("id", ""), 0)
-	if c.get("id") == state.city:
+	if c.get("id") == state.city or known > 0:
+		Panels.Art.set_place(_city_detail_layer, c)
 		_city_detail_card.show_city(c, state)
 		_city_detail_layer.visible = true
-		Motion.parchment_expand(_city_detail_card, 0.20)
-	elif known > 0:
-		_city_detail_card.show_city(c, state)
-		_city_detail_layer.visible = true
-		Motion.parchment_expand(_city_detail_card, 0.20)
 	else:
 		_say("[color=#6a6a6a]%s[/color]" % I18n.t("ui.route.unknown"))
 
@@ -4104,7 +4228,7 @@ func _build_city_life() -> void:
 	_city_life_layer.add_child(center)
 	_city_life_view = preload("res://game/screens/city_life_view.gd").new()
 	center.add_child(_city_life_view)
-	_city_life_view.closed.connect(_close_city_life)
+	_city_life_view.closed.connect(func(): FolioMotion.dismiss(_city_life_layer, _close_city_life))
 	_city_life_view.action_requested.connect(_on_city_life_action)
 	_city_life_view.new_journey_requested.connect(func(): get_tree().reload_current_scene())
 	Panels.make_dismissable(_city_life_layer, _city_life_view, _close_city_life)

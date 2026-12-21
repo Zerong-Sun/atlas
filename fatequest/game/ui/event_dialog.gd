@@ -9,7 +9,7 @@ var _context: Label
 var _body: RichTextLabel
 var _scroll: ScrollContainer
 var _choices: VBoxContainer
-var _choice_scroll: ScrollContainer
+var _page: VBoxContainer
 var _portrait: TextureRect
 var _folio: PanelContainer
 var _illustration: TextureRect
@@ -27,10 +27,8 @@ var _cue: Label
 var _turn: Tween
 var _numbers: Array[Button] = []
 
-const INK := Color("172829")
-const PAPER := Color("f7f1df")
-const TEAL := Color("15534d")
-const OCHRE := Color("854627")
+const PAPER := Palette.PANEL
+const OCHRE := Palette.RED
 var _states: Array = []
 var _result_key := ""
 var location_key := ""
@@ -65,9 +63,10 @@ func _ready() -> void:
 	_context = Label.new()
 	_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	titles.add_child(_context)
+	head.add_child(Panels.Art.emblem(84, true))
 	var rule := ColorRect.new()
 	rule.custom_minimum_size.y = 1
-	rule.color = Color("caba96")
+	rule.color = Palette.GOLD
 	_root.add_child(rule)
 	_cue = Label.new()
 	_cue.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -85,18 +84,21 @@ func _ready() -> void:
 	_body.selection_enabled = true
 	_body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_scroll.add_child(_body)
+	_scroll.follow_focus = true
+	_scroll.focus_mode = Control.FOCUS_ALL
+	_page = VBoxContainer.new()
+	_page.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_page.add_theme_constant_override("separation", Metrics.lg())
+	_scroll.add_child(_page)
+	_page.add_child(_body)
 	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	_body.resized.connect(func(): _fit_scroll.call_deferred())
 
-	_choice_scroll = ScrollContainer.new()
-	_choice_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	_choice_scroll.follow_focus = true
-	_root.add_child(_choice_scroll)
 	_choices = VBoxContainer.new()
 	_choices.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_choices.add_theme_constant_override("separation", Metrics.sm())
-	_choice_scroll.add_child(_choices)
+	_page.add_child(_choices)
+	_choices.minimum_size_changed.connect(_fit_scroll.call_deferred)
 	_footer = HBoxContainer.new()
 	_footer.add_theme_constant_override("separation", Metrics.md())
 	_root.add_child(_footer)
@@ -114,27 +116,22 @@ func _ready() -> void:
 func restyle() -> void:
 	if _root == null:
 		return
-	var paper := StyleBoxFlat.new()
-	paper.bg_color = Color.WHITE if UiScale.high_contrast else PAPER
-	paper.set_corner_radius_all(5)
-	paper.border_width_top = 4
-	paper.border_color = TEAL
-	paper.shadow_color = Color(0.02, 0.05, 0.05, 0.34)
-	paper.shadow_size = 20
-	paper.shadow_offset = Vector2(0, 6)
+	var paper := Panels.card_style("story")
 	paper.content_margin_left = 30
 	paper.content_margin_right = 30
 	paper.content_margin_top = 22
 	paper.content_margin_bottom = 18
 	add_theme_stylebox_override("panel", paper)
+	Panels.decorate(self, "story")
+	_title.add_theme_font_override("font", Panels.title_font())
 	_title.add_theme_font_size_override("font_size", UiScale.title())
-	_title.add_theme_color_override("font_color", INK)
+	_title.add_theme_color_override("font_color", Palette.ink())
 	for label in [_origin, _context, _keyboard_hint, _cue]:
 		label.add_theme_font_size_override("font_size", maxi(UiScale.ui() - 1, 14))
-		label.add_theme_color_override("font_color", OCHRE if label == _cue else TEAL)
+		label.add_theme_color_override("font_color", OCHRE if label == _cue else Palette.accent())
 	_keyboard_hint.add_theme_color_override("font_color", Palette.ink_faint())
 	_body.add_theme_font_size_override("normal_font_size", UiScale.body() + 2)
-	_body.add_theme_color_override("default_color", INK)
+	_body.add_theme_color_override("default_color", Palette.ink())
 	_body.add_theme_constant_override("line_separation", int(round(UiScale.body() * 0.4)))
 	_body.add_theme_constant_override("paragraph_separation", 0)
 	_keyboard_hint.text = I18n.t("ui.story.keys")
@@ -163,7 +160,8 @@ func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null
 	_portrait.visible = portrait != null
 	restyle()
 	_scroll.scroll_vertical = 0
-	_choice_scroll.scroll_vertical = 0
+	if is_visible_in_tree():
+		_scroll.grab_focus()
 	visible = true
 	call_deferred("_fit_scroll")
 
@@ -180,7 +178,8 @@ func show_result(result_key: String, ev: Dictionary = {}, index: int = -1, portr
 	_portrait.visible = portrait != null
 	restyle()
 	_scroll.scroll_vertical = 0
-	_choice_scroll.scroll_vertical = 0
+	if is_visible_in_tree():
+		_scroll.grab_focus()
 	visible = true
 	animate_choices()
 	call_deferred("_fit_scroll")
@@ -256,26 +255,33 @@ func _ink_button(btn: Button, primary: bool, number := 0, cost := "") -> void:
 	var inset := 42 if number > 0 else 14
 	for mode in ["normal", "hover", "pressed", "disabled", "focus"]:
 		var box := StyleBoxFlat.new()
-		box.set_corner_radius_all(4)
+		box.set_corner_radius_all(6)
+		if UiScale.high_contrast:
+			box.set_border_width_all(1)
+			box.border_color = Color.BLACK
 		box.content_margin_left = inset
 		box.content_margin_right = 14
 		box.content_margin_top = 10
 		box.content_margin_bottom = 10 + (UiScale.ui() + 6 if not cost.is_empty() else 0)
-		box.bg_color = TEAL if primary else Color("ebe5d2")
+		box.bg_color = Palette.accent() if primary else (Color.WHITE if UiScale.high_contrast else Palette.PANEL_DEEP)
 		if mode == "hover" or mode == "pressed":
-			box.bg_color = Color("103a36") if primary else Color("d7e1cd")
+			box.bg_color = Palette.LAPIS_DARK if primary else Palette.PANEL_SUNK
 		if mode == "focus":
 			box.draw_center = false
 			box.set_border_width_all(2)
-			box.border_color = OCHRE if primary else TEAL
+			box.border_color = OCHRE if primary else Palette.accent()
 		if mode == "disabled":
-			box.bg_color = Color("eee9db")
+			box.bg_color = Palette.panel()
+		if not primary and not UiScale.high_contrast and mode == "normal":
+			box.bg_color = Color("ccae76", 0.15)
+			box.border_width_bottom = 1
+			box.border_color = Color(Palette.EDGE, 0.30)
 		btn.add_theme_stylebox_override(mode, box)
 	for key in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_hover_pressed_color"]:
-		btn.add_theme_color_override(key, Color.WHITE if primary else INK)
+		btn.add_theme_color_override(key, Color.WHITE if primary else Palette.ink())
 	btn.add_theme_font_size_override("font_size", UiScale.ui() + 1)
 	if number > 0:
-		var numeral := Panels.label(str(number), UiScale.ui(), Palette.ink_faint() if btn.disabled else TEAL)
+		var numeral := Panels.label(str(number), UiScale.ui(), Palette.ink_faint() if btn.disabled else Palette.accent())
 		numeral.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		numeral.position = Vector2(15, 10)
 		btn.add_child(numeral)
@@ -291,6 +297,13 @@ func _ink_button(btn: Button, primary: bool, number := 0, cost := "") -> void:
 
 
 func shortcut(key: Key) -> bool:
+	if key in [KEY_PAGEUP, KEY_PAGEDOWN, KEY_HOME, KEY_END]:
+		var page := int(_scroll.size.y * 0.85)
+		if key == KEY_HOME or key == KEY_END:
+			_scroll.scroll_vertical = 0 if key == KEY_HOME else int(_scroll.get_v_scroll_bar().max_value)
+		else:
+			_scroll.scroll_vertical += page if key == KEY_PAGEDOWN else -page
+		return true
 	if key == KEY_SPACE and is_result_page():
 		request_dismiss()
 		return true
@@ -396,7 +409,7 @@ func animate_choices() -> void:
 	# Nothing waits for a timer to become selectable.
 	_turn = create_tween().set_parallel().set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_SINE)
 	_turn.tween_property(_body, "modulate:a", 1.0, Motion.dur(0.23)).from(0.24)
-	_turn.tween_property(_choices, "modulate:a", 1.0, Motion.dur(0.21)).from(0.44).set_delay(Motion.dur(0.09))
+	Motion.stagger_in(_choices.get_children(), 0.045, 0.20)
 
 
 ## The illustration shares the dialog scrim. Narrow windows keep the same
@@ -462,13 +475,9 @@ func _fit_scroll() -> void:
 	_keyboard_hint.visible = vp.x >= 780 and not _numbers.is_empty()
 	custom_minimum_size.x = width
 	var padding := get_theme_stylebox("panel").get_minimum_size().y
-	var fixed := _root.get_combined_minimum_size().y - _scroll.get_combined_minimum_size().y - _choice_scroll.get_combined_minimum_size().y
-	var available := maxf(90, height - padding - fixed)
-	var reading := maxf(_body.get_content_height() + 8, UiScale.body() * 3.5)
-	var actions := maxf(_choices.get_combined_minimum_size().y, Metrics.tap_target())
-	var choice_space := minf(actions, maxf(available * 0.45, available - reading))
-	_choice_scroll.custom_minimum_size.y = choice_space
-	_scroll.custom_minimum_size.y = minf(reading, available - choice_space)
+	var fixed := _root.get_combined_minimum_size().y - _scroll.get_combined_minimum_size().y
+	var available := maxf(64, height - padding - fixed)
+	_scroll.custom_minimum_size.y = minf(available, _page.get_combined_minimum_size().y + 4)
 	custom_minimum_size.y = minf(height, maxf(300, _root.get_combined_minimum_size().y + padding))
 	size = custom_minimum_size
 

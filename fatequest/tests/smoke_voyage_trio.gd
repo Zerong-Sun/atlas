@@ -32,7 +32,9 @@ func inspect_page(dialog, tag: String) -> void:
 	else:
 		check(dialog._portrait.visible, tag + " missing inline image")
 	for button in dialog._choices.get_children():
-		check(dialog._choice_scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " clipped option " + button.text + str(button.get_global_rect()) + str(dialog._choice_scroll.get_global_rect()))
+		dialog._scroll.ensure_control_visible(button)
+		await settle()
+		check(dialog._scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " clipped option " + button.text + str(button.get_global_rect()) + str(dialog._scroll.get_global_rect()))
 	check(dialog._scroll.size.y >= UiScale.body() * 2, tag + " reading area")
 
 
@@ -60,7 +62,7 @@ func _run() -> void:
 	main._show_event(main.db.get_record("ev-voyage-east6-1"))
 	await settle()
 	check(not dialog._folio.visible and dialog._portrait.visible, "compact portrait")
-	inspect_page(dialog, "compact")
+	await inspect_page(dialog, "compact")
 	root.content_scale_size = Vector2i(960, 640)
 	root.size = root.content_scale_size
 	await settle()
@@ -86,7 +88,7 @@ func _run() -> void:
 					check(ev in main.events.candidates("site", main.state), tag + " missing")
 					main._show_event(ev)
 					await settle()
-					inspect_page(dialog, tag)
+					await inspect_page(dialog, tag)
 					var picture: Texture2D = dialog._portrait.texture
 					check(picture is AtlasTexture and picture != MapArt.voyage_result(ev.id), tag + " spoiler")
 					var pick := 0
@@ -102,7 +104,7 @@ func _run() -> void:
 					button.pressed.emit()
 					check(main.state.coins == balance, tag + " double click")
 					await settle()
-					inspect_page(dialog, tag + " result")
+					await inspect_page(dialog, tag + " result")
 					var result := I18n.t(choice.resultText)
 					check(dialog.is_result_page() and dialog._body.text == dialog._auto_paragraphs(result), tag + " result")
 					var final: bool = step[0] == "5"

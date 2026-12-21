@@ -37,7 +37,7 @@ func build(parent: Node) -> void:
 	_bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_bg.modulate = Color(1, 1, 1, 0.16)
+	_bg.modulate = Color(1, 1, 1, 0.045)
 	_bg.set_meta("decorative_panel_art", true)
 	_panel.add_child(_bg)
 	_panel.move_child(_bg, 0)
@@ -79,7 +79,7 @@ func build(parent: Node) -> void:
 	_actions.add_theme_constant_override("separation", 10)
 	_box.add_child(_actions)
 	_btn_ok = Panels.primary_button(I18n.t("ui.forge_contract"), _run_confirm)
-	_btn_cancel = Panels.styled_button(I18n.t("ui.pass"), _on_cancel)
+	_btn_cancel = Panels.styled_button(I18n.t("ui.pass"), func(): Panels.FolioMotion.dismiss(_layer, _on_cancel))
 	for button in [_btn_ok, _btn_cancel]:
 		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART

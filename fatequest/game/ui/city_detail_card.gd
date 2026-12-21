@@ -28,7 +28,12 @@ func _ready() -> void:
 	add_child(root)
 	_title = Panels.label("", UiScale.title(), Palette.ink())
 	_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	root.add_child(_title)
+	var heading := HBoxContainer.new()
+	heading.add_theme_constant_override("separation", Metrics.md())
+	heading.add_child(Panels.Art.emblem(64))
+	_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.add_child(_title)
+	root.add_child(heading)
 	_intel = Panels.label("", UiScale.ui(), Palette.ink_soft())
 	_intel.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	root.add_child(_intel)
@@ -175,7 +180,6 @@ func restyle() -> void:
 	_routes_heading.text = I18n.t("ui.known_routes")
 	_close_btn.text = I18n.t("ui.close_map_card")
 	Panels.style_button(_enter_btn)
-	_enter_btn.add_theme_stylebox_override("normal", Palette.button_style(Palette.State.HOVER))
 	Panels.style_button(_close_btn)
 	if _state != null:
 		show_city(_city, _state)
