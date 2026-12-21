@@ -1,4 +1,6 @@
-# 远行之书 · The Book of Far Roads · 二维剧情开发版
+# 远行之书 · The Book of Far Roads · v4.0.0 四人启程
+
+[下载 Windows 与 macOS 体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v4.0.0) · [更新说明与存档兼容性](docs/RELEASE_NOTES_v4.0.0.md) · [旅途玩法](docs/V4_JOURNEY_PROGRESS.md)
 
 ## 游戏定位
 
@@ -36,9 +38,9 @@
 
 [设计总纲](docs/GDD.md) · [四阶段执行计划](docs/EXPLORATION_PLAN.md) · [远行交接与补写](docs/VOYAGE_HANDOFFS.md) · [史料与玩法参考](docs/research/EXPLORATION_SOURCES.md)
 
-**[V4.0 开发版 · 探索 P1](docs/V4_P1_ACCEPTANCE.md)**　进城选「调查」。在杭州和阿萝学船歌，在刺桐叠图或分辨三船的应声。也可独自查一篓瓷碗、替陈满捎信，或在 36 条远行收尾后查证、回访。出城时展开「其他安排」可按日做工、随队理货或等候。
+**[V4.0 · 探索 P1](docs/V4_P1_ACCEPTANCE.md)**　进城选「调查」。在杭州和阿萝学船歌，在刺桐叠图或分辨三船的应声。也可独自查一篓瓷碗、替陈满捎信，或在 36 条远行收尾后查证、回访。出城时展开「其他安排」可按日做工、随队理货或等候。
 
-**[V4.0 开发版 · 探索 P0](docs/V4_P0_ACCEPTANCE.md)**　城内打开笔记本，按日期、地点或标题查阅故事、线索和选择。新故事自动记录，想改道时再切换追踪。线路不明可问路，偏航后会重新计算返程。
+**[V4.0 · 探索 P0](docs/V4_P0_ACCEPTANCE.md)**　城内打开笔记本，按日期、地点或标题查阅故事、线索和选择。新故事自动记录，想改道时再切换追踪。线路不明可问路，偏航后会重新计算返程。
 
 以下为当前 Godot 开发版说明。开场白为文案定稿，运行时接入另行验证。计划上架 Steam 与 App Store。
 

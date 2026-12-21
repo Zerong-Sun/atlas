@@ -9,7 +9,7 @@
 | [`fatequest/archive/`](fatequest/archive/) | 旧版本归档索引与初代网页快照（已冻结、不进 CI） |
 | [`atlas/`](atlas/) | 诸象 Atlas — Web / Expo 移动端 / Electron 桌面版，共享占卜引擎与文化内容 |
 
-下载与发布说明：[FateQuest v3.3.0 里程碑体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v3.3.0) · [诸象 Atlas 桌面 v0.2.2](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-v0.2.2) · [诸象 Atlas Android v0.1.1](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-mobile-v0.1.1)。请下载发布页的运行包；Source code 是源码归档。
+下载与发布说明：[FateQuest v4.0.0 · 四人启程](https://github.com/Zerong-Sun/atlas/releases/tag/v4.0.0) · [诸象 Atlas 桌面 v0.2.2](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-v0.2.2) · [诸象 Atlas Android v0.1.1](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-mobile-v0.1.1)。请下载发布页的运行包；Source code 是源码归档。
 
 ## 远行之书 · The Book of Far Roads（FateQuest · Godot）
 
@@ -48,7 +48,7 @@
 
 [游戏定位与设计](fatequest/docs/GDD.md) · [下一阶段探索计划](fatequest/docs/EXPLORATION_PLAN.md) · [36 条远行交接表](fatequest/docs/VOYAGE_HANDOFFS.md)
 
-**当前开发方向是二维剧情。** 从杭州开局，点「远行 · 水上的九句话」开始第一条五城线。当前有 155 个地点、301 条路线和 36 条五城故事。3D 原型在独立分支 `codex/fatequest-3d`。
+**当前开发方向是二维剧情。** 从林安、马泰奥、扎西和法蒂玛中选一位，完成任一人的五城故事即可开放其余 16 人与地区出发。详见[新版说明](fatequest/docs/RELEASE_NOTES_v4.0.0.md)。当前有 155 个地点、301 条路线和 36 条五城故事。3D 原型在独立分支 `codex/fatequest-3d`。
 
 [制作清单](fatequest/docs/STORY_PRODUCTION.md) · [末幕改稿表](fatequest/docs/STORY_ROUTES.md) · [地点图乐对照](fatequest/docs/STORY_CITY_ASSETS.md) · [提交、分支和恢复方式](fatequest/docs/REPOSITORY_2026-12-20.md)
 

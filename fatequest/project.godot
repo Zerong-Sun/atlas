@@ -12,7 +12,7 @@ config_version=5
 
 config/name="FateQuest 远行之书"
 config/description="An open-world narrative RPG about travel across Afro-Eurasia, 1253–1453."
-config/version="4.0.0-dev"
+config/version="4.0.0"
 run/main_scene="res://game/screens/main.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://assets/art/fatequest.png"

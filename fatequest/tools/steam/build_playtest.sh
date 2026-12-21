@@ -22,7 +22,7 @@ cp -cR assets core game content .godot project.godot default_bus_layout.tres exp
 "$godot" --headless --path . --script tools/steam/notices.gd
 cd "$stage"
 rm -rf assets/books content/story .godot/exported assets/decks/lenormand assets/astrodice assets/decks/tarot/_sources_rws assets/decks/tarot/_legacy_cloud_ridge
-sed -i '' "s|^config/name=.*|config/name=\"$app\"|;s|^config/version=.*|config/version=\"3.3.0\"|" project.godot
+sed -i '' "s|^config/name=.*|config/name=\"$app\"|" project.godot
 sed -i '' "s|com.fatequest.game|$bundle|g;s|application/name=\"FateQuest 远行之书\"|application/name=\"$app\"|" export_presets.cfg
 "$godot" --headless --path . --export-release Windows "$out/windows/FateQuest.exe" > "$out/windows.log" 2>&1
 node "$root/tools/validate/verify_pck.mjs" "$out/windows/FateQuest.pck" --playtest > "$out/pack-check.log"
