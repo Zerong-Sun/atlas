@@ -55,7 +55,9 @@ func _init() -> void:
 		var practiced := false
 		var method_name := I18n.t(n.db.get_record(method).get("name", method))
 		for card in n._annex_view._grid.get_children():
-			if card.get_child(0) is Label and card.get_child(0).text == method_name:
+			# The illustrated heading groups the instrument and translated title.
+			var labels: Array[Node] = card.find_children("*", "Label", true, false)
+			if labels.any(func(label: Label) -> bool: return label.is_visible_in_tree() and label.text == method_name):
 				practiced = Driver.press(card, I18n.t("annex.practice"))
 				break
 		_ok(practiced, "annex offers a real practice button for " + method)
