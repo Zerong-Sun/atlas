@@ -1,6 +1,6 @@
-# 远行之书 · The Book of Far Roads · v4.0.0 四人启程
+# 远行之书 · The Book of Far Roads · v4.1.0 二十位旅人
 
-[下载 Windows 与 macOS 体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v4.0.0) · [更新说明与存档兼容性](docs/RELEASE_NOTES_v4.0.0.md) · [旅途玩法](docs/V4_JOURNEY_PROGRESS.md)
+[下载 Windows 与 macOS 体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v4.1.0) · [更新说明与存档兼容性](docs/RELEASE_NOTES_v4.1.0.md) · [旅途玩法](docs/V4_JOURNEY_PROGRESS.md)
 
 ## 游戏定位
 
@@ -37,6 +37,8 @@
 > 而你的故事，即将开始。
 
 [设计总纲](docs/GDD.md) · [四阶段执行计划](docs/EXPLORATION_PLAN.md) · [远行交接与补写](docs/VOYAGE_HANDOFFS.md) · [史料与玩法参考](docs/research/EXPLORATION_SOURCES.md)
+
+**[V4.1 · 二十位旅人](docs/TRAVELLERS.md)**　完成首期任一人的五城故事后，可从书案选择其余 16 人。第二、三城的职业行动会改变下一城的对话和结尾的个人后记。打开笔记本可按实际选择回顾旅程。
 
 **[V4.0 · 探索 P1](docs/V4_P1_ACCEPTANCE.md)**　进城选「调查」。在杭州和阿萝学船歌，在刺桐叠图或分辨三船的应声。也可独自查一篓瓷碗、替陈满捎信，或在 36 条远行收尾后查证、回访。出城时展开「其他安排」可按日做工、随队理货或等候。
 
