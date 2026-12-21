@@ -3,14 +3,20 @@ extends RefCounted
 
 const VoyageLog = preload("res://core/world/voyage_log.gd")
 
-## A meeting belongs to the city where it happened. Older saves already
-## identify local stories and the settlement where a favour was exchanged.
+## Older sheets can retain the starting city without a copy of the wish.
 static func goal_for(state: WorldState, db: ContentDb) -> Dictionary:
-	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
 	var goal: Variant = state.character.get("goal")
-	return goal if goal is Dictionary and not goal.is_empty() else archetype.get("goal", {})
+	if goal is Dictionary and not goal.is_empty():
+		return goal
+	var archetype := db.get_record(String(state.character.get("archetype_id", "")))
+	var regional: Dictionary = archetype.get("regionalStart", {})
+	var origin := str(state.character.get("start_city", state.start_city))
+	if not origin.is_empty() and origin == regional.get("start"):
+		return regional.goal
+	return archetype.get("goal", {})
 
 
+## A meeting belongs to the city where it happened.
 static func achieved(state: WorldState, goal: Dictionary) -> bool:
 	var target := String(goal.get("target", ""))
 	if target.is_empty():
@@ -29,37 +35,121 @@ static func achieved(state: WorldState, goal: Dictionary) -> bool:
 	return false
 
 
-## A small, optional objective derived from the world the player has already
-## changed. It needs no separate quest state, so loading a save cannot leave a
-## stale instruction on screen.
+const Routes = preload("res://core/world/known_routes.gd")
+
+
+static func valid(state: WorldState, db: ContentDb, kind: String, id: String) -> bool:
+	match kind:
+		"free", "none":
+			return id.is_empty()
+		"voyage":
+			return not VoyageLog.pending(state, db, id).is_empty()
+		"city":
+			return id != state.city and (int(state.revealed.get(id, 0)) > 0 or id in state.visited) \
+				and db.get_record(id).has("coord")
+		"wish":
+			var goal := goal_for(state, db)
+			return goal.get("target") == id and not achieved(state, goal)
+		"lead":
+			return state.leads.has(id) and not state.once_fired.get(id, false) \
+				and id.begins_with("ev-voyage-") and id.ends_with("-1") and db.get_record(id).has("when")
+	return false
+
+
+static func reconcile(state: WorldState, db: ContentDb, executor: EffectExecutor) -> void:
+	if not state.pursuit.is_empty() and not valid(state, db, str(state.pursuit.get("kind", "")), str(state.pursuit.get("id", ""))):
+		executor.execute(state, [VoyageLog.bookmark("none")])
+
+
+static func _site(id: String, city: String) -> Dictionary:
+	return {"kind":"explore","site":id,"entry":"site","target":city}
+
+
+static func _scene(scene: Dictionary, state: WorldState, db: ContentDb,
+		conditions: ConditionEvaluator, travel: Travel, ctx: Dictionary) -> Dictionary:
+	var dest: String = scene.when.cities[0]
+	var step: Dictionary
+	if dest != state.city:
+		step = Routes.toward(travel, state, dest)
+	elif scene.id in db.get_record(dest).get("sites", []) and not state.once_fired.get(scene.id, false) \
+			and conditions.evaluate(scene.when, state, ctx):
+		step = _site(scene.id, dest)
+	else:
+		step = {"kind":"blocked","entry":"bag","target":dest,"reasons":conditions.explain(scene.when, state, ctx)}
+	step["opening"] = VoyageLog.first_id(scene)
+	step["evidence"] = VoyageLog.previous_choice(scene, state, db).get("label", "")
+	return step
+
+
+## The first part of a distant lead can be checked without learning the
+## remaining roads. Never reveal the whole itinerary on the map.
+static func follow_up(state: WorldState, db: ContentDb, conditions: ConditionEvaluator,
+		travel: Travel, ctx: Dictionary) -> Dictionary:
+	for end in VoyageLog.entries(state, db, true):
+		if state.city not in end.when.cities:
+			continue
+		var line := str(end.id).get_slice("-", 2)
+		for other in VoyageLog.HANDOFFS.get(line, []):
+			var opening := "ev-voyage-%s-1" % other
+			var scene := VoyageLog.pending(state, db, opening)
+			if scene.is_empty():
+				if state.once_fired.get(opening, false):
+					continue
+				scene = db.get_record(opening)
+			if scene.is_empty():
+				continue
+			var step := _scene(scene, state, db, conditions, travel, ctx)
+			if line == "coast8" and scene.id == opening and not state.flags.has("soundings.checked"):
+				step = Routes.toward(travel, state, "kilwa")
+				step["opening"] = opening
+			if step.kind != "blocked":
+				step["source"] = end.id
+				return step
+	return {}
+
+
 static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 		conditions: ConditionEvaluator, travel: Travel, ctx: Dictionary,
 		month: int) -> Dictionary:
+	var block := CityLife.blocked_reason(state)
+	if not block.is_empty():
+		return {"kind":"resume","entry":"resume","reasons":[block]}
+	var kind := str(state.pursuit.get("kind", ""))
+	var id := str(state.pursuit.get("id", ""))
+	if kind == "free":
+		return {"kind":"free","entry":"bag"}
+	if kind == "voyage":
+		var scene := VoyageLog.pending(state, db, id)
+		if not scene.is_empty():
+			return _scene(scene, state, db, conditions, travel, ctx)
+	if kind == "lead" and valid(state, db, kind, id):
+		return _scene(db.get_record(id), state, db, conditions, travel, ctx)
+	if kind in ["city","wish"] and valid(state, db, kind, id):
+		if state.city != id:
+			return Routes.toward(travel, state, id)
+		# A network wish still needs a meeting at this stop.
+		return _site("ev-thread-" + id, id)
 	var active := VoyageLog.entries(state, db)
-	for scene in active:
-		if conditions.evaluate(scene.when, state, ctx):
-			return {"kind": "explore", "site": scene.id}
-	# An unfinished meeting here should not be buried by a road recommendation.
+	if state.pursuit.is_empty() and active.size() == 1:
+		return _scene(active[0], state, db, conditions, travel, ctx)
+	if state.pursuit.is_empty() and active.size() > 1:
+		return {"kind":"choose","entry":"bag"}
 	var goal := goal_for(state, db)
 	if goal.get("type") == "network" and goal.get("target") == state.city and not achieved(state, goal):
 		var meeting := "ev-thread-" + state.city
 		if meeting in city.get("sites", []) and conditions.evaluate(db.get_record(meeting).get("when", {}), state, ctx):
-			return {"kind": "explore", "site": meeting}
+			return _site(meeting, state.city)
+	for scene in active:
+		if state.city in scene.when.cities:
+			return _scene(scene, state, db, conditions, travel, ctx)
+	for opening in VoyageLog.local_leads(state, db):
+		if opening in city.get("sites", []):
+			return _scene(db.get_record(opening), state, db, conditions, travel, ctx)
+	var handoff := follow_up(state, db, conditions, travel, ctx)
+	if not handoff.is_empty():
+		return handoff
 	if not active.is_empty():
-		var prepare := ""
-		for route in travel.routes_from(state.city):
-			var to := travel.other_end(route, state.city)
-			if not travel.is_route_known(route, state):
-				continue
-			for scene in active:
-				if to not in scene.when.cities:
-					continue
-				prepare = to
-				for mode in route.modes:
-					if travel.availability(route, state, month, String(mode)).get("ok", false):
-						return {"kind": "depart", "destination": to}
-		if not prepare.is_empty():
-			return {"kind": "prepare", "destination": prepare}
+		return {"kind":"choose","entry":"bag"}
 
 	var sites: Array = (city.get("sites", []) as Array).duplicate()
 	if city.has("mentorEvent"):
@@ -70,15 +160,18 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 		var event := db.get_record(String(site_id))
 		if event.is_empty():
 			continue
-		var id := String(event.get("id", ""))
-		if bool(state.once_fired.get(id, false)):
-			explored_here = true
+		var local_id := String(event.get("id", ""))
+		if bool(state.once_fired.get(local_id, false)):
+			if not local_id.begins_with("ev-voyage-"):
+				explored_here = true
 		elif first_site.is_empty() and conditions.evaluate(event.get("when", {}), state, ctx):
-			first_site = id
+			first_site = local_id
 	if not explored_here and not first_site.is_empty():
-		return {"kind": "explore", "site": first_site}
+		return _site(first_site, state.city)
 
 	var goal_distances := _goal_distances(db, state)
+	if not goal_distances.is_empty() and not goal_distances.has(state.city):
+		return Routes.toward(travel, state, goal.target)
 	var current_distance := int(goal_distances.get(state.city, 9999))
 	var best_ready := ""
 	var best_ready_score := 1000000
@@ -109,11 +202,24 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 	if not best_ready.is_empty():
 		if current_distance < 9999 and best_ready_score >= current_distance * 2 \
 				and best_prepare_score <= current_distance * 2 and best_prepare_score < best_ready_score:
-			return {"kind": "prepare", "destination": best_prepare}
-		return {"kind": "depart", "destination": best_ready}
+			return _road_step(travel, state, best_prepare, month)
+		return _road_step(travel, state, best_ready, month)
 	if not best_prepare.is_empty():
-		return {"kind": "prepare", "destination": best_prepare}
-	return {"kind": "explore_more"}
+		return _road_step(travel, state, best_prepare, month)
+	if not first_site.is_empty():
+		return _site(first_site, state.city)
+	return {"kind":"free","entry":"bag"}
+
+
+static func _road_step(travel: Travel, state: WorldState, dest: String, month: int) -> Dictionary:
+	var result := Routes.toward(travel, state, dest)
+	# Scenario previews can explicitly request a different departure month.
+	if month != WorldClock.new(state.jdn).month() and result.has("route"):
+		var road := travel.db.get_record(result.route)
+		var q := travel.availability(road, state, month, result.mode)
+		result.kind = "depart" if q.ok else "prepare"
+		result.reasons = q.reasons
+	return result
 
 
 static func _goal_distances(db: ContentDb, state: WorldState) -> Dictionary:
@@ -123,6 +229,8 @@ static func _goal_distances(db: ContentDb, state: WorldState) -> Dictionary:
 		return {}
 	var predecessors := {}
 	for route in db.get_table("routes"):
+		if route.id not in state.unlocked_routes and int(state.revealed.get(route.id, 0)) == 0:
+			continue
 		var origin := String(route.get("from", ""))
 		var dest := String(route.get("to", ""))
 		if not predecessors.has(dest):

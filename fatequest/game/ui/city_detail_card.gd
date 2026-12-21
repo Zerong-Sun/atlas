@@ -4,9 +4,14 @@ extends PanelContainer
 ## The map card describes a known place and offers a safe way back into the
 ## city where the traveller has actually arrived. Main validates every entry.
 signal closed()
+signal track_requested(city_id: String)
 signal review_requested(route: Dictionary, mode: String)
 signal enter_requested(city_id: String)
 
+const Routes = preload("res://core/world/known_routes.gd")
+const Advice = preload("res://game/ui/road_advice.gd")
+
+var _track: Button
 var db: ContentDb
 var travel: Travel
 var _city: Dictionary = {}
@@ -67,6 +72,9 @@ func _ready() -> void:
 	content.add_child(_body)
 	_plans = VBoxContainer.new()
 	_plans.add_theme_constant_override("separation", Metrics.xs())
+	_track = Panels.styled_button("", func(): track_requested.emit(_city.id))
+	_track.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	content.add_child(_track)
 	content.add_child(_plans)
 	_routes_heading = Panels.heading(I18n.t("ui.known_routes"))
 	content.add_child(_routes_heading)
@@ -111,6 +119,8 @@ func show_city(city: Dictionary, state: WorldState) -> void:
 	_scene.texture = MapArt.city_scene(city) if level >= 2 else null
 	_scene.visible = _scene.texture != null
 	_body.text = _local_notes(city,level)
+	_track.visible = not here and level > 0 and CityLife.blocked_reason(state).is_empty()
+	_track.text = I18n.t("ui.track.track") % _title.text
 	_compare_roads(cid,state)
 	for child in _routes.get_children():
 		_routes.remove_child(child)
@@ -144,14 +154,14 @@ func show_city(city: Dictionary, state: WorldState) -> void:
 	var travelling := not state.active_journey.is_empty()
 	var pending := not state.active_event.is_empty() or not state.pending_events.is_empty()
 	_enter_btn.text = I18n.t("ui.continue_pending") if here and pending and not travelling else I18n.t("ui.city.enter")
-	_enter_btn.disabled = not here or travelling or bool(state.life.get("deceased", false))
+	_enter_btn.disabled = not here or travelling or bool(state.life.get("deceased", false)) or CityLife.retired(state)
 	_enter_btn.focus_mode = Control.FOCUS_NONE if _enter_btn.disabled else Control.FOCUS_ALL
 	var hint_key := "ui.city.enter_here"
 	if not here:
 		hint_key = "ui.city.enter_remote"
 	elif travelling:
 		hint_key = "ui.city.enter_travelling"
-	elif bool(state.life.get("deceased", false)):
+	elif bool(state.life.get("deceased", false)) or CityLife.retired(state):
 		hint_key = "ui.city.enter_ended"
 	elif pending:
 		hint_key = "ui.city.enter_pending"
@@ -161,6 +171,35 @@ func show_city(city: Dictionary, state: WorldState) -> void:
 	_fit_scroll()
 
 
+## Avoid a long list of almost identical fares. Preserve the least changes,
+## fastest, cheapest and (for a direct passage) one transfer alternative.
+static func _comparisons(offers: Array) -> Array:
+	if offers.is_empty():
+		return []
+	var fastest: Dictionary = offers[0]
+	var cheapest: Dictionary = offers[0]
+	var alternative := {}
+	for option in offers:
+		if option.days < fastest.days or (option.days == fastest.days and option.cost < fastest.cost):
+			fastest = option
+		if option.cost < cheapest.cost or (option.cost == cheapest.cost and option.days < cheapest.days):
+			cheapest = option
+		if alternative.is_empty() and offers[0].hops == 1 and option.hops == 2:
+			alternative = option
+	var result := []
+	for option in [offers[0], fastest, cheapest, alternative]:
+		if not option.is_empty() and option not in result:
+			result.append(option)
+	return result
+
+
+func _plan_label(text: String) -> void:
+	var line := Panels.label(text, UiScale.ui(), Palette.ink_soft())
+	line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_plans.add_child(line)
+	_plans.show()
+
+
 ## Quote known direct passages and connections. Only an ordinary first-leg
 ## confirmation can follow. Encounters and changes of season remain in play.
 func _compare_roads(dest: String, state: WorldState) -> void:
@@ -168,63 +207,42 @@ func _compare_roads(dest: String, state: WorldState) -> void:
 		_plans.remove_child(child)
 		child.queue_free()
 	_plans.hide()
-	if dest == state.city or int(state.revealed.get(dest,0)) < 1 or not state.active_journey.is_empty() \
-			or not state.active_event.is_empty() or not state.pending_events.is_empty():
+	if dest == state.city or int(state.revealed.get(dest, 0)) < 1 or not CityLife.blocked_reason(state).is_empty():
 		return
-	var offers: Array[Dictionary] = []
-	for first in travel.routes_from(state.city):
-		if not travel.is_route_known(first,state):
-			continue
-		var stop := travel.other_end(first,state.city)
-		var second := {}
-		if stop != dest:
-			if int(state.revealed.get(stop,0)) < 1:
-				continue
-			for next in travel.routes_from(stop):
-				if travel.other_end(next,stop) == dest and travel.is_route_known(next,state):
-					second = next
-					break
-			if second.is_empty():
-				continue
-		var best := {}
-		for mode in first.modes:
-			var fare := travel.availability(first,state,WorldClock.new(state.jdn).month(),mode)
-			if not fare.ok:
-				continue
-			var offer := {"route":first,"mode":mode,"stop":stop,"days":fare.days,
-				"cost":fare.cost,"modes":I18n.t("transport.%s.name"%mode)}
-			if not second.is_empty():
-				var later := state.duplicate_state()
-				later.city = stop
-				later.coins -= fare.cost
-				later.jdn += fare.days
-				var onward := {}
-				for transport in second.modes:
-					var price := travel.availability(second,later,WorldClock.new(later.jdn).month(),transport)
-					if price.ok and (onward.is_empty() or price.days < onward.days):
-						onward = price
-						onward["transport"] = transport
-				if onward.is_empty():
-					continue
-				offer.days += onward.days
-				offer.cost += onward.cost
-				offer.modes += " → " + I18n.t("transport.%s.name" % onward.transport)
-			if best.is_empty() or offer.days < best.days or (offer.days == best.days and offer.cost < best.cost):
-				best = offer
-		if not best.is_empty():
-			offers.append(best)
+	var edges := Routes.graph(travel, state)
+	var offers := Routes.offers(travel, state, dest, edges, true)
+	# A closed direct passage can still be preferable to an open detour.
+	if offers.is_empty() or offers[0].hops > 1:
+		var hint := Routes.toward(travel, state, dest)
+		match hint.kind:
+			"ask":
+				_plan_label(I18n.t("ui.track.ask") % _title.text)
+			"blocked":
+				_plan_label(Advice.blocked(hint, state))
+			"prepare", "depart":
+				var parts := PackedStringArray([I18n.t("ui.track.next") % I18n.t(db.get_record(hint.destination).name)])
+				for reason in hint.reasons:
+					parts.append(Advice.explain(reason, state, hint.opens))
+				if offers.is_empty() or hint.kind == "prepare":
+					_plan_label(" · ".join(parts))
 	if offers.is_empty():
 		return
-	offers.sort_custom(func(a,b): return a.days < b.days)
-	var caption := Panels.label(I18n.t("ui.map.compare") % I18n.t(db.get_record(state.city).name),
-		UiScale.ui(),Palette.ink_soft())
-	caption.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_plans.add_child(caption)
-	for offer in offers:
-		var way := I18n.t("ui.map.direct") if offer.stop == dest else \
-			I18n.t("ui.map.change") % I18n.t(db.get_record(offer.stop).name)
-		var line := I18n.t("ui.map.quote") % [way,offer.modes,offer.days,Panels.money(offer.cost)]
-		var btn := Panels.styled_button(line,review_requested.emit.bind(offer.route,offer.mode))
+	_plan_label(I18n.t("ui.map.compare") % I18n.t(db.get_record(state.city).name))
+	for offer in _comparisons(offers):
+		var stops := PackedStringArray()
+		var modes := PackedStringArray()
+		var wait := 0
+		for leg in offer.legs:
+			wait += leg.wait
+			modes.append(I18n.t("transport.%s.name" % leg.mode))
+			if leg.quote.destination != dest:
+				stops.append(I18n.t(db.get_record(leg.quote.destination).name))
+		var way := I18n.t("ui.map.direct") if stops.is_empty() else I18n.t("ui.map.change") % " → ".join(stops)
+		var line := I18n.t("ui.map.quote") % [way," → ".join(modes),offer.days,Panels.money(offer.cost)]
+		if wait > 0:
+			line += " · " + I18n.t("ui.map.wait_days") % wait
+		var first: Dictionary = offer.legs[0]
+		var btn := Panels.styled_button(line,review_requested.emit.bind(first.route,first.mode))
 		btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		btn.set_meta("first_stop",offer.stop)
 		_plans.add_child(btn)

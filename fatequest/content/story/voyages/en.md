@@ -1121,7 +1121,7 @@ Take an oar and learn the nine lines
 
 ## ev.voyage.east6_1.after1
 
-Eight strokes in, you realise all eight lines mean you’re too slow. You miss the ninth stroke. From the stern comes his quiet answer.
+You get as far as the eggs. “Faster!” cries a boatwoman. “Another one just hatched!” On the ninth stroke you leave half a beat, just as Luo did. A quiet voice answers from the stern.
 
 → Tanpiju · Change ends
 
@@ -1131,7 +1131,23 @@ Voyage · Nine lines afloat
 
 ## ev.voyage.east6_1.body
 
-On Hangzhou lake, Luo taps the rail as she teaches the boatwomen nine lines in Cham. A sailor laughs through eight. At the half-beat rest in the ninth he turns away. “Mother used to call me like that. Thirteen years gone and I can’t even find her boat.” Luo lays down her oar. “I’m looking for someone too. A boy who stole my supper.”
+On the lake at Hangzhou, Luo the interpreter is teaching the boatwomen a rowing song in Cham. She sings it first in the local tongue. A boatwoman taps the gunwale in time with each stroke.
+
+“A speckled duck swims up to the bow. She cocks her head for a race.
+
+One stroke and she stretches a wing. Two and she preens in place.
+
+Three strokes and she waddles ashore. Four and she sits on her eggs.
+
+By the time you reach the reeds, a row of ducklings greets you on wobbly legs!”
+
+The boatwomen double over their oars. The sailor at the stern laughs loudest, craning his neck like a duck.
+
+On the ninth stroke Luo switches back to Cham. “Coming ashore—” Half a beat passes. “Who’ll catch the line?”
+
+The sailor turns away. “Mother used to call me like that. Thirteen years gone and I can’t even find her boat.”
+
+Luo rests the oar across her knees. “I’m looking for someone too. A boy who stole my supper.”
 
 ## ev.voyage.east6_2a.act0
 

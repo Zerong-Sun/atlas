@@ -1,0 +1,33 @@
+id|work|author|narrator|edition|language|observed|written|visible|scope|link
+01|马可·波罗行纪 I|马可·波罗、鲁斯蒂谦|编述者与波罗家族|Yule 英译，Cordier 编，PG 10636|法意混合语→英|13世纪，含父辈旧事|1298 口授记录|1298|正文、方括号补文、编注分层|assets/books/01_The_Travels_of_Marco_Polo_Vol1_Marco_Polo.txt
+02|马可·波罗行纪 II|马可·波罗、鲁斯蒂谦|旅行者、异本与编者|Yule 英译，Cordier 编，PG 12410|法意混合语→英|13世纪，逐事未定|1298 口授记录|1298|近代编注仅编辑可读|assets/books/02_The_Travels_of_Marco_Polo_Vol2_Marco_Polo.txt
+03|伊本·白图泰游记|伊本·白图泰、伊本·朱宰|自述、转述、拜卢尼再摘|Samuel Lee 1829 英译节本|阿拉伯语→英|1325–1354 行旅，分段见证据|约1355–56 编述，节本较晚|1356|只取行旅母题，节本不作当年实录|assets/books/03_The_Travels_of_Ibn_Battuta.txt
+04|黑暗之地合编|多作者，见章节表|按篇题署，含编译者导言|Lunde 与 Stone，Penguin 2012|多语→英|各篇题年分列|2012 合编||现代译文依据未核，限定位和既有判读|assets/books/04_Ibn_Fadlan_and_the_Land_of_Darkness.txt
+05|朱拜尔游记|伊本·朱拜尔|朝觐者及沿途见闻|Broadhurst 1952，Bloomsbury 2020|阿拉伯语→英|1183–85|12世纪，确年待核||现代译文依据未核，限定位和既有判读|assets/books/05_The_Travels_of_Ibn_Jubayr.txt
+07|瀛涯胜览集|张升改写|重述随行者材料|本库中文录文，版本未详|文言|回溯永乐、宣德航行|明代改本，确年待核||只作校勘，问号缺文保留|assets/books/07_Yingya_Shenglan_Ji_ZH.txt
+rub|东行记|鲁布鲁克|修士致法王，转述向导和接待者|Rockhill 1900，Silk Road Seattle 注本|拉丁语→英|1253–55|返程报告，确年待核|1256|J 异译与网页按语不归修士|https://depts.washington.edu/silkroad/texts/rubruck.html
+ma1|瀛涯胜览·前半|马欢等|自序、他序分署|名古屋大学网页录文|文言|自序记永乐十一年随行，第四航起|1416 自序，1451 通行成书说|1451|版本层次见序，不能推为首航日记|https://toyoshi.lit.nagoya-u.ac.jp/maruha/siryo/yingyashenglan1.html
+ma|瀛涯胜览·后半|马欢等|通事记述及后序|名古屋大学网页录文|文言|1413 起，古里叙及更早事件|1416 自序，1451 通行成书说|1451|逐港观察航次未明，勿归张升|https://toyoshi.lit.nagoya-u.ac.jp/maruha/siryo/yingyashenglan2.html
+fei|星槎胜览|费信|随行者兼采辑|PG 24143 TXT|文言|1409–1433 多航次，含第三航|1436 据自序，研究另标1433|1436|按篇名定位，电子本顺序不等于亲历次序|https://www.gutenberg.org/cache/epub/24143/pg24143.txt
+fxpre|星槎胜览序|费信|两篇序署年|维基文库录文|文言|回顾随航|1436 正统元年|1436|只核署年|https://zh.wikisource.org/wiki/星槎勝覽/星槎勝覽序
+gong|西洋番国志|巩珍|随行者经通事转译|维基文库简体，修订 366669|文言|第七航 1431–33，含往事|1434 自序|1434|自序明言兼采询访和传闻|https://zh.wikisource.org/zh-hans/%E8%A5%BF%E6%B4%8B%E7%95%AA%E5%9C%8B%E8%AA%8C
+loc|Imagining Chinese Medicine|曹晖 Cao Hui|研究者|第13章 Polychrome Illustrations in the Ming Bencao Literature，国会图书馆 2020719350|英语|回溯1405起|2018||印刷页201，PDF 224，摘要定位|https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/93/50/2020719350/2020719350.pdf#page=224
+uw|Perpetual Happiness|Shih-shan Henry Tsai|研究者|华盛顿大学出版社电子版|英语|回溯永乐航海|现代||第9章随行者与文献比较|https://uw.manifoldapp.org/read/perpetual-happiness/section/9ed9e1ae-9a7b-4701-b4d5-425861a6fdf3
+pgp|开罗藏经库印度洋文书|Princeton Geniza Lab|项目编辑|项目说明|英语|跨期|现代||文书群背景，须下钻单件|https://genizalab.princeton.edu/projects/indian-ocean-documents-cairo-geniza
+letter|F 1908.44i|Yosef|写信人及编目者|Princeton Geniza Project 5270，IB VI 41|犹太阿拉伯语，英目|推定1176年4–5月|同推定年||仅用目录描述，寄件地与亲属身份有解释空间|https://geniza.princeton.edu/en/documents/5270/
+hold|T-S AS 183.110|未署名，剑桥大学图书馆藏|亚丁写信人，关系不明|Princeton Geniza Project 22552|阿拉伯语，英目|未定年|未定年||只据编目，不复制图像|https://geniza.princeton.edu/en/documents/22552/
+qz|宋元泉州|UNESCO 世界遗产中心|遗产说明|名录 1561|英语|10–14世纪|现代||仅遗产组合与功能|https://whc.unesco.org/en/list/1561
+kw|基尔瓦岛与松戈姆纳拉|UNESCO 世界遗产中心|遗产说明|名录 144|英语|13–16世纪商贸|现代||两处遗址分辨|https://whc.unesco.org/en/list/144
+ir|Spain i.|José Cutillas Ferrer|条目作者|Encyclopaedia Iranica 使行史段|英语|1404|2021||只作查找线索|https://www.iranicaonline.org/articles/spain/relations-with-persia-in-the-16th-and-17th-centuries/
+cla|撒马尔罕使行摘选|克拉维约|卡斯蒂利亚使团|Civilizations in Contact，Caroline Stone 选录，英译版次未标|卡斯蒂利亚语→英|1404|使行1403–06，定稿未核||节选，不能当本地匠人口述|https://civilizationsincontact.org/1_cities/samarkand/clavsamarkand.html
+sam|撒马尔罕|UNESCO 世界遗产中心|遗产说明|名录 603|英语|14–15世纪等|现代||城市遗存，不能证实某间丝坊|https://whc.unesco.org/en/list/603/
+ab|Before European Hegemony|Janet L. Abu-Lughod|研究者|Oxford Academic 54378|英语|1250–1350|现代||限目录和摘要|https://academic.oup.com/book/54378
+ch|Trade and Civilisation in the Indian Ocean|K. N. Chaudhuri|研究者|Cambridge Core|英语|印度洋长时段|现代||限目录和摘要|https://www.cambridge.org/core/books/trade-and-civilisation-in-the-indian-ocean/05F37912D2E7BC563B8D88F4A1FABD03
+days|80 Days|inkle|制作方|官网|英语|游戏|现代||仅机制研究|https://www.inklestudios.com/80days/
+vault|Heaven’s Vault|inkle|制作方|官网|英语|游戏|现代||仅机制研究|https://www.inklestudios.com/heavensvault/
+pen|Pentiment|Obsidian|发行介绍|Steam 1205520|英语|游戏|现代||仅机制研究|https://store.steampowered.com/app/1205520/Pentiment/
+dehua|屈斗宫古窑址|泉州市人民政府网站|地方遗址介绍|泉州旅游，2008-08-11|中文|宋元，1976 发掘|2008||用于生产地和考古年代|https://www.quanzhou.gov.cn/lyb/lysy/zjsm/200808/t20080811_3522.htm
+port|市舶司遗址|泉州市海上丝绸之路申遗中心|遗址说明|泉州市人民政府，2020-04-28|中文|宋元|2020||只核设置、职能与位置|https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880614.htm
+admin|建置沿革|泉州市人民政府网站|地方建置史|走进泉州|中文|元初|现代||核政区称谓与纪年|https://www.quanzhou.gov.cn/zfb/zjqz/jzyg/200808/t20080827_91181.htm
+tax|Texts and Pretexts · The Unity of the Rasulid State under al-Malik al-Muzaffar|Daniel Martin Varisco|研究者转述宫廷档案|REMMM 67，13–24页，Persée|英语，转述阿拉伯语材料|13世纪末|1993||研究旁证，不作原始账单|https://www.persee.fr/doc/remmm_0997-1327_1993_num_67_1_1584
+palace|Kilwa Kisiwani and Songo Mnara 遗址管理文件|世界遗产中心所收管理文件，个人署名待核|遗址史编写者|UNESCO 文件224851|英语|14世纪|现代||只用第1章及建筑说明|https://whc.unesco.org/document/224851#page=12

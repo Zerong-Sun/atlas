@@ -1,6 +1,7 @@
 class_name SaveGame
 extends RefCounted
 
+const Notebook = preload("res://core/world/notebook.gd")
 const MortalityCore = preload("res://core/life/mortality.gd")
 
 ## Snapshot saves with a one-way migration chain (docs/CODE_PLAN.md §7).
@@ -110,6 +111,9 @@ static func serialize(state: WorldState, _clock: WorldClock, extra: Dictionary =
 			"unlocked_routes": Array(state.unlocked_routes),
 			"learned_divinations": Array(state.learned_divinations),
 			"memory_days": state.memory_days.duplicate(),
+			"pursuit": state.pursuit.duplicate(true),
+			"leads": state.leads.duplicate(true),
+			"notebook": state.notebook.duplicate(true),
 			"flags": state.flags.duplicate(true),
 			"city_reputation": state.city_reputation.duplicate(true),
 			"band_reputation": state.band_reputation.duplicate(true),
@@ -334,6 +338,22 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 	st.revealed = (src.get("revealed", {}) as Dictionary).duplicate(true)
 	if src.get("memory_days") is Dictionary:
 		st.memory_days = src["memory_days"].duplicate()
+	# Additive v4 fields. A bad bookmark must never invalidate the journey.
+	st.notebook = Notebook.restore(src.get("notebook", []), st.jdn)
+	if src.get("pursuit") is Dictionary and src.pursuit.get("kind") is String \
+			and src.pursuit.get("id", "") is String:
+		st.pursuit = src.pursuit.duplicate(true)
+	if src.get("leads") is Dictionary:
+		for opening in src.leads:
+			if not Notebook.is_opening(opening) or not src.leads[opening] is Dictionary:
+				continue
+			var sources := {}
+			for city in src.leads[opening]:
+				var source: Variant = src.leads[opening][city]
+				if not city.is_empty() and source is String and not source.is_empty():
+					sources[city] = source
+			if not sources.is_empty():
+				st.leads[opening] = sources
 	st.flags = (src.get("flags", {}) as Dictionary).duplicate(true)
 	st.city_reputation = (src.get("city_reputation", {}) as Dictionary).duplicate(true)
 	st.band_reputation = (src.get("band_reputation", {}) as Dictionary).duplicate(true)
@@ -357,6 +377,8 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 	st.legacy = (src.get("legacy", {
 		"generation": 1, "lineage_id": "", "volumes": [], "pending_heirloom": ""}) \
 		as Dictionary).duplicate(true)
+
+	st.legacy["volumes"] = LegacyBook.restore_volumes(st.legacy.get("volumes", []))
 
 	return {"state": st, "clock": WorldClock.new(st.jdn), "extra": d.get("extra", {})}
 

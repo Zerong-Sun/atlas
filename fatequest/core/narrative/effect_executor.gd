@@ -1,6 +1,7 @@
 class_name EffectExecutor
 extends RefCounted
 
+const Notebook = preload("res://core/world/notebook.gd")
 const CityLifeCore = preload("res://core/city/city_life.gd")
 const MortalityCore = preload("res://core/life/mortality.gd")
 
@@ -37,6 +38,14 @@ func execute(state: WorldState, effects: Array, ctx: Dictionary = {}) -> EffectR
 	return _run(state, effects, ctx)
 
 
+## For itinerary simulations on a scratch copy only. Ordinary goto also
+## records a visit, which must never be inferred from a price estimate.
+func project_stop(preview_state: WorldState, city: String, coins: int, jdn: int) -> void:
+	preview_state.city = city
+	preview_state.coins = coins
+	preview_state.jdn = jdn
+
+
 ## Same code path as execute(), on a deep copy. Two implementations would drift.
 func preview(state: WorldState, effects: Array, ctx: Dictionary = {}) -> EffectResult:
 	return _run(state.duplicate_state(), effects, ctx)
@@ -50,6 +59,12 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 		for effect in effects: res.rejected.append(effect)
 		return res
 
+	# Capture the decision before it can consume days or move the traveller.
+	var place := state.city
+	var date := state.jdn
+	if ctx.has("notebook_choice"):
+		var route := str(state.active_journey.get("route", ""))
+		_remember(state, Notebook.entry("event", event_id, place, date, ctx.notebook_choice, route))
 	for i in effects.size():
 		var e: Dictionary = effects[i]
 		if not e.has("op"):
@@ -68,7 +83,15 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 				res.rejected.append(e)
 				continue
 
-		if _apply(state, e, res):
+		if _apply(state, e, res, place):
+			if e.op == "lead":
+				_remember(state, Notebook.entry("lead", e.id, place, date, -1, str(e.value)))
+			elif e.op == "reveal_route" and e.has("origin"):
+				_remember(state, Notebook.entry("route", e.value, place, date, -1, e.origin))
+			elif e.op == "flag" and str(e.value).begins_with("soundings."):
+				var fact := str(e.value).trim_prefix("soundings.")
+				if fact in Notebook.SOUNDINGS:
+					_remember(state, Notebook.entry("soundings", fact, place, date))
 			res.applied.append(e)
 			res.log_lines.append("%s:%s" % [e["op"], e["reason"]])
 		else:
@@ -77,7 +100,12 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 	return res
 
 
-func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
+func _remember(state: WorldState, row: Dictionary) -> void:
+	if row not in state.notebook:
+		state.notebook.append(row)
+
+
+func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) -> bool:
 	var op := String(e["op"])
 	var val: Variant = e.get("value", null)
 	var id := String(e.get("id", ""))
@@ -287,6 +315,18 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 			state.pending_events.remove_at(0)
 		"active_event":
 			state.active_event = String(val)
+		"pursuit":
+			if not val is Dictionary or val.get("kind") not in ["free", "none", "voyage", "city", "wish", "lead"]:
+				return false
+			state.pursuit = {"kind":val.kind, "id":str(val.get("id", ""))}
+		"lead":
+			if not Notebook.is_opening(id) or state.once_fired.get(id, false):
+				return false
+			if not state.leads.has(id):
+				state.leads[id] = {}
+			if state.leads[id].get(place) == val:
+				return false
+			state.leads[id][place] = str(val)
 		"fire_event":
 			state.once_fired[String(val)] = true
 		"journey":
@@ -327,6 +367,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult) -> bool:
 			if dest not in state.visited:
 				state.visited.append(dest)
 			state.city = dest
+			if state.pursuit.get("kind") == "city" and state.pursuit.get("id") == dest:
+				state.pursuit = {"kind":"none", "id":""}
 		"leg":
 			# The longest single road walked, for the epilogue's {longestRoute}.
 			# Ties keep the first: the road that was hard *first* is the one a

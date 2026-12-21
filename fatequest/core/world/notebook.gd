@@ -1,0 +1,118 @@
+extends RefCounted
+
+## A personal account of decisions that were actually taken. Never use the
+## notebook as a trigger, payment ledger or source of unlocks.
+const Trades = preload("res://core/character/trade_stories.gd")
+const LAST_CIVIL_DAY := 5373484  # 9999-12-31
+const SOUNDINGS := {
+	"trace":"kilwa", "lines":"kilwa", "tides":"kilwa", "checked":"kilwa",
+	"ends":"sofala", "hours":"sofala", "keeper":"sofala", "copy":"sofala",
+	"message":"sofala", "report":"sofala",
+}
+
+
+static func entry(kind: String, id: String, city: String, jdn := 0, choice := -1, source := "") -> Dictionary:
+	return {"kind":kind, "id":id, "city":city, "jdn":jdn, "choice":choice, "source":source}
+
+
+## Optional save extension. Reject a bad row without losing unrelated progress.
+static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
+	var out := []
+	var seen := {}
+	if rows is Array:
+		for row in rows:
+			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route"]:
+				continue
+			if not row.get("id") is String or row.id.is_empty() or not row.get("city") is String:
+				continue
+			if row.kind == "lead" and not is_opening(row.id):
+				continue
+			if row.kind == "route" and not row.id.begins_with("rt-"):
+				continue
+			if row.kind == "event" and not row.id.begins_with("ev-"):
+				continue
+			if row.kind == "soundings" and row.id not in SOUNDINGS:
+				continue
+			var choice: Variant = row.get("choice", -1)
+			var date: Variant = row.get("jdn", 0)
+			if not (choice is int or choice is float) or not (date is int or date is float):
+				continue
+			var source: Variant = row.get("source", "")
+			if not source is String or date < 0 or date > latest_jdn or int(date) != date or int(choice) != choice:
+				continue
+			var note := entry(row.kind, row.id, row.city, int(date), maxi(-1, int(choice)), source)
+			if not seen.has(note):
+				seen[note] = true
+				out.append(note)
+	return out
+
+
+## A branch flag can identify a decision even if the next scene was never
+## visited. Never infer an option from the event title or from available funds.
+static func _legacy_choice(state: WorldState, event: Dictionary) -> int:
+	var id: String = event.id
+	var found := -1
+	for index in event.choices.size():
+		var known := false
+		if id.begins_with("ev-thread-"):
+			known = state.flags.get("thread.choice.%s.%d" % [id.trim_prefix("ev-thread-"), index], false)
+		elif id.begins_with("ev-voyage-"):
+			for effect in event.choices[index].get("effects", []):
+				if effect.op == "flag" and str(effect.value).begins_with("fl-voyage-") and state.flags.get(effect.value, false):
+					known = true
+		if known:
+			if found >= 0:
+				return -1
+			found = index
+	return found
+
+
+## Dated entries are in reverse commit order, including choices on the same
+## day. Put identifiable records from older saves at the end, explicitly
+## undated. Reading this view never writes back to the world or to the save.
+static func entries(state: WorldState, db: ContentDb) -> Array:
+	var out := state.notebook.duplicate(true)
+	out.reverse()
+	var seen := {}
+	for row in out:
+		seen[_key(row.kind, row.id, row.city)] = true
+	var ids := state.once_fired.keys()
+	ids.sort()
+	for id in ids:
+		if not state.once_fired[id] or seen.has(_key("event", id, "")):
+			continue
+		var trade: bool = id.begins_with(Trades.PREFIX)
+		var event := Trades.page(id, state) if trade else db.get_record(id)
+		if not event.has("choices") or not event.has("title"):
+			continue
+		var places: Array = event.get("when", {}).get("cities", [])
+		var city := str(places[0]) if places.size() == 1 else ""
+		if trade:
+			city = id.get_slice(":", 3)
+		out.append(entry("event", id, city, 0, _legacy_choice(state, event)))
+	for opening in state.leads:
+		if not is_opening(opening) or not db.get_record(opening).has("choices"):
+			continue
+		for city in state.leads[opening]:
+			if not seen.has(_key("lead", opening, city)):
+				out.append(entry("lead", opening, city, 0, -1, str(state.leads[opening][city])))
+	for fact in SOUNDINGS:
+		if state.flags.get("soundings." + fact, false) and not seen.has(_key("soundings", fact, "")):
+			var city: String = SOUNDINGS[fact]
+			if fact == "copy":
+				# After the Sofala finale copies are also available on Kilwa.
+				# The old flag alone no longer proves where one was obtained.
+				for id in ids:
+					if id.begins_with("ev-voyage-coast8-5") and state.once_fired[id]:
+						city = ""
+						break
+			out.append(entry("soundings", fact, city))
+	return out
+
+
+static func is_opening(id: String) -> bool:
+	return id.begins_with("ev-voyage-") and id.ends_with("-1") and id.get_slice_count("-") == 4 and not id.get_slice("-", 2).is_empty()
+
+
+static func _key(kind: String, id: String, city: String) -> String:
+	return kind + "/" + id + ("/" + city if kind == "lead" else "")

@@ -2,7 +2,7 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: 83480b31cc32
+source_rev: fe80dc9261b2
 status: translated
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
@@ -258,9 +258,9 @@ stamps:
   ev.voyage.east6_1.act0: 774c3aff8960
   ev.voyage.east6_1.after0: 0e540e80c170
   ev.voyage.east6_1.act1: 7700e231e752
-  ev.voyage.east6_1.after1: 572a969f4201
+  ev.voyage.east6_1.after1: 1a314f576af7
   ev.voyage.east6_1.title: 2d51a5acd90b
-  ev.voyage.east6_1.body: 32d24c464069
+  ev.voyage.east6_1.body: 8231627a62a4
   ev.voyage.east6_2a.act0: 042ecdb21cb6
   ev.voyage.east6_2a.after0: 57d4dc4d8923
   ev.voyage.east6_2a.title: 11d954444a65
@@ -2323,7 +2323,7 @@ stamps:
 
 ## ev.voyage.east6_1.after1
 
-你划了八桨才听明白，前八句都在嫌你慢。第九桨落空了。水手在船尾轻轻答了一声。
+你刚唱到孵蛋，船娘就催你：“快划，快划，又出壳一只！”第九桨，你照着阿萝的样子停了半拍。船尾有人轻轻应了一声。
 
 → 通州（桐庐） · 换一头划
 
@@ -2333,7 +2333,23 @@ stamps:
 
 ## ev.voyage.east6_1.body
 
-杭州湖上，通事阿萝敲着船舷教船娘说占城话。前八句，南来的水手都跟着笑。第九句，她空了半拍，他忽然背过身去。“我娘就这么叫我。我走了十三年，连她住的那条船都找不着了。”阿萝收起桨。“我也在找一个人。小时候偷我晚饭的。”
+杭州湖上，通事阿萝正教船娘用占城话唱船歌。她先用杭州话唱了一遍。她摇一桨，船娘就敲一下船舷。
+
+“船头游来花脚鸭，歪着脑袋要比划。
+
+你摇一桨它伸腰，你摇两桨它理毛。
+
+你摇三桨它上岸，你摇四桨它孵蛋。
+
+等你摇到芦苇滩，小鸭排队来接船！”
+
+船娘笑得趴在桨上。船尾那水手笑得最响，还学鸭子伸了伸脖子。
+
+第九下，阿萝换回占城话。“船靠岸喽——”她空了半拍，才唱出“谁来接？”
+
+水手忽然背过身去。“我娘就这么叫我。我走了十三年，连她住的那条船都找不着了。”
+
+阿萝把桨搁在膝上。“我也在找一个人。小时候偷我晚饭的。”
 
 ## ev.voyage.east6_2a.act0
 

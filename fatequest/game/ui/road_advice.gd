@@ -51,6 +51,17 @@ static func explain(reason: String, state: WorldState, next_month: int) -> Strin
 	return Panels.explain_reason(reason)
 
 
+static func blocked(step: Dictionary, state: WorldState) -> String:
+	if step.get("target") == state.city:
+		return I18n.t("ui.track.unavailable")
+	var details := PackedStringArray()
+	for reason in step.get("reasons", []):
+		if reason.begins_with("travel.needs_item:") or reason == "travel.route_locked":
+			details.append(Panels.explain_reason(reason))
+	details.append(I18n.t("ui.track.unreachable"))
+	return " · ".join(details)
+
+
 static func confirmation(state: WorldState, quote: Dictionary, care_cost: int) -> String:
 	var left := state.coins - int(quote.cost)
 	var summary_text := I18n.t("ui.road_advice.after") % Panels.money(left) if left >= 0 else (

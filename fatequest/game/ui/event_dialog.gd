@@ -3,6 +3,10 @@ extends PanelContainer
 signal choice_taken(index: int)
 signal dismissed()
 
+var receipt := ""
+var _receipt: Label
+var lead_origin := ""
+
 var _title: Label
 var _origin: Label
 var _context: Label
@@ -91,6 +95,9 @@ func _ready() -> void:
 	_page.add_theme_constant_override("separation", Metrics.lg())
 	_scroll.add_child(_page)
 	_page.add_child(_body)
+	_receipt = Label.new()
+	_receipt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_page.add_child(_receipt)
 	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	_body.resized.connect(func(): _fit_scroll.call_deferred())
 
@@ -126,7 +133,7 @@ func restyle() -> void:
 	_title.add_theme_font_override("font", Panels.title_font())
 	_title.add_theme_font_size_override("font_size", UiScale.title())
 	_title.add_theme_color_override("font_color", Palette.ink())
-	for label in [_origin, _context, _keyboard_hint, _cue]:
+	for label in [_origin, _context, _keyboard_hint, _cue, _receipt]:
 		label.add_theme_font_size_override("font_size", maxi(UiScale.ui() - 1, 14))
 		label.add_theme_color_override("font_color", OCHRE if label == _cue else Palette.accent())
 	_keyboard_hint.add_theme_color_override("font_color", Palette.ink_faint())
@@ -212,7 +219,11 @@ func _render_page() -> void:
 		var previous := I18n.t(_previous_response).get_slice("\n\n", 0)
 		if not previous.is_empty() and previous != _previous_response:
 			text = "‹  " + previous + "\n\n" + text
+	if not is_result and not lead_origin.is_empty():
+		text = I18n.t("ui.track.recognized") % I18n.t(lead_origin) + "\n\n" + text
 	_body.text = _auto_paragraphs(text if text != body_key else "")
+	_receipt.text = receipt if is_result else ""
+	_receipt.visible = not _receipt.text.is_empty()
 	_footer.visible = not is_result
 	if is_result:
 		var token := _generation

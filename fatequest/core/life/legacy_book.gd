@@ -18,7 +18,15 @@ static func archive(state: WorldState, ending_id: String = "") -> Dictionary:
 			# A copied account is never equivalent to standing there. Level 1 is
 			# retained as hearsay; detailed/visited knowledge loses one level.
 			inherited_map[String(id)] = maxi(1, level - certainty_loss)
+	# Only the IDs of pages the predecessor actually read are archived.
+	# Neither pending transitions nor entitlements are inherited.
+	var pages := []
+	for id in state.once_fired:
+		if str(id).begins_with("ev-voyage-") and state.once_fired[id]:
+			pages.append(id)
 	return {
+		"voyage_pages": pages,
+		"notebook": state.notebook.duplicate(true),
 		"life_seed": state.seed,
 		"predecessor": state.character.duplicate(true),
 		"death": state.life.duplicate(true),
@@ -34,13 +42,30 @@ static func archive(state: WorldState, ending_id: String = "") -> Dictionary:
 	}
 
 
+## The save reader owns these copies. A successor may start earlier than
+## the predecessor, so never cap inherited dates by the successor's clock.
+static func restore_volumes(rows: Variant) -> Array:
+	var out := []
+	if rows is Array:
+		for volume in rows:
+			if not volume is Dictionary:
+				continue
+			if volume.has("notebook"):
+				volume.notebook = preload("res://core/world/notebook.gd").restore(volume.notebook)
+			if (volume.has("notebook") or volume.has("voyage_pages")) and not volume.get("last_city") is String:
+				volume.last_city = ""
+			out.append(volume)
+	return out
+
+
 static func current_volume(state: WorldState) -> Dictionary:
 	var death_jdn := int(state.life.get("death_jdn", -1))
 	var volumes: Array = state.legacy.get("volumes", [])
 	for i in range(volumes.size() - 1, -1, -1):
-		var volume: Dictionary = volumes[i]
-		if String(volume.get("life_seed", "")) == state.seed \
-				and int(volume.get("death", {}).get("death_jdn", -2)) == death_jdn:
+		var volume: Variant = volumes[i]
+		if not volume is Dictionary or not volume.get("death") is Dictionary:
+			continue
+		if volume.get("life_seed") == state.seed and volume.death.get("death_jdn") == death_jdn:
 			return volume
 	return {}
 

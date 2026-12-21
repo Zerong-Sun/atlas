@@ -183,9 +183,15 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 			"reason": "once-event-resolved",
 		})
 
+	if str(ev.get("id", "")).begins_with("ev-voyage-"):
+		effects.append_array(preload("res://core/world/voyage_log.gd").on_choice(ev, state, db))
 	var effect_ctx := ctx.duplicate(true)
 	effect_ctx["rng"] = rng
 	effect_ctx["event_id"] = ev.get("id", "anon")
+	# Only a validated choice writes a page. Queued encounters, opening a
+	# dialog, reading a result and effect previews are not choices.
+	if ev.has("title") and ev.has("id"):
+		effect_ctx["notebook_choice"] = index
 	var res := executor.execute(state, effects, effect_ctx)
 	res.reading = reading
 	res.resolved = true

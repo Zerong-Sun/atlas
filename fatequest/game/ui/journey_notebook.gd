@@ -1,0 +1,232 @@
+extends RefCounted
+
+## The notebook shares the inventory's focus trap, scrolling and back button.
+## Keep translated summaries in the open view only. Reopening a page never
+## runs the event or reveals choices the traveller did not take.
+const Notebook = preload("res://core/world/notebook.gd")
+const Trades = preload("res://core/character/trade_stories.gd")
+const Guide = preload("res://core/world/journey_guide.gd")
+const Logbook = preload("res://core/world/voyage_log.gd")
+const PAGE_SIZE := 15
+
+
+static func _event(main, id: String) -> Dictionary:
+	return Trades.page(id, main.state) if id.begins_with(Trades.PREFIX) else main.db.get_record(id)
+
+
+static func _title(main, kind: String, id: String) -> String:
+	if kind == "soundings":
+		return I18n.t("ui.soundings." + id)
+	var key := str(_event(main, id).get("title", ""))
+	if key.is_empty() or not I18n.has(key):
+		return ""
+	return I18n.t(key).trim_prefix("远行 · ").trim_prefix("Voyage · ")
+
+
+static func brief(main, kind: String, id: String, choice := -1) -> String:
+	var key := "ui.notebook.brief."
+	match kind:
+		"lead": key += "lead." + id.get_slice("-", 2)
+		"soundings": key += "soundings." + id
+		_: key += id
+	if I18n.has(key):
+		return I18n.t(key)
+	var title := _title(main, kind, id)
+	if I18n.lang() != "zh":
+		return title
+	# A local decision often already is a short account of what happened.
+	# Keep whole phrases, never a ten-character cut in the middle of a name.
+	var event := _event(main, id)
+	if choice >= 0 and choice < event.get("choices", []).size():
+		var action := I18n.t(event.choices[choice].label).get_slice("，收 ", 0)
+		if action.length() <= 10 and action not in ["回街上去", "继续"] and not action.contains("《"):
+			return action
+	return title.get_slice("（", 0).split(" · ")[-1]
+
+
+static func notice(main, kind: String, id: String, choice := -1) -> String:
+	return I18n.t("ui.notebook.saved") % brief(main, kind, id, choice)
+
+
+static func receipt(main, id: String, choice: int) -> String:
+	var notes := PackedStringArray()
+	var entries: Array = main.state.notebook
+	for i in range(entries.size() - 1, -1, -1):
+		var row: Dictionary = entries[i]
+		if row.kind == "event":
+			if row.id != id or row.choice != choice:
+				return ""
+			notes.insert(0, notice(main, "event", id, choice))
+			return "\n".join(notes)
+		if row.kind == "lead" and row.source == id:
+			notes.append(notice(main, "lead", row.id))
+	return ""
+
+
+static func _summary(main, row: Dictionary) -> String:
+	var title := ""
+	if row.kind == "route":
+		var dest: String = main.travel.other_end(main.db.get_record(row.id), row.source)
+		if not dest.is_empty():
+			title = main._city_name(row.source) + " → " + main._city_name(dest)
+	else:
+		title = brief(main, row.kind, row.id, row.choice)
+	if title.is_empty() or (row.kind == "soundings" and row.id not in Notebook.SOUNDINGS):
+		return ""
+	var category := str(row.kind)
+	if category == "event":
+		if row.id.begins_with("ev-voyage-"):
+			category = "voyage"
+		elif row.id.begins_with(Trades.PREFIX):
+			category = "trade"
+	var date := I18n.t("ui.notebook.day")
+	if row.jdn > 0:
+		var day := GameDate.new(row.jdn)
+		var d := day.to_gregorian()
+		date = "%04d-%02d-%02d" % [d.year, d.month, d.day]
+		var culture: String = main.db.get_record(row.city).get("culture", "")
+		if not culture.is_empty():
+			var local := day.civil(culture)
+			if local.day != d.day or local.month != d.month or local.year != d.year:
+				date += I18n.t("ui.notebook.local") % [local.year, local.month, local.day]
+	var place := I18n.t("ui.notebook.place")
+	if not row.city.is_empty() and main.db.get_record(row.city).has("coord"):
+		place = main._city_name(row.city)
+		if row.source.begins_with("rt-"):
+			# Travel.depart has already moved state.city to the destination.
+			var route: Dictionary = main.db.get_record(row.source)
+			var origin: String = route.get("from", "") if route.get("to") == row.city else route.get("to", "")
+			if not origin.is_empty():
+				place = main._city_name(origin) + " → " + place
+	return "%s   ·   %s\n%s  ·  %s" % [date, place, I18n.t("ui.notebook." + category), title]
+
+
+static func open(main) -> void:
+	var search: LineEdit = main._bag.search
+	search.add_theme_stylebox_override("normal", Palette.panel_style(true))
+	search.add_theme_stylebox_override("focus", Palette.button_style(Palette.State.FOCUS_RING))
+	search.add_theme_font_size_override("font_size", UiScale.ui())
+	for color in ["font_color", "caret_color", "clear_button_color", "clear_button_color_pressed"]:
+		search.add_theme_color_override(color, Palette.ink())
+	search.add_theme_color_override("font_placeholder_color", Palette.ink_soft())
+	search.accessibility_name = search.placeholder_text
+	var entries := []
+	var rows := Notebook.entries(main.state, main.db)
+	# Volumes are appended at succession. Read newest first without
+	# reversing the original array (successors can start in earlier eras).
+	var volumes: Array = main.state.legacy.get("volumes", [])
+	for i in range(volumes.size() - 1, -1, -1):
+		var volume: Variant = volumes[i]
+		if volume is Dictionary:
+			var inherited := Notebook.restore(volume.get("notebook"))
+			inherited.reverse()
+			for note in inherited:
+				note["archive"] = I18n.t("ui.track.inherited") % main._city_name(volume.get("last_city", ""))
+				rows.append(note)
+	for row in rows:
+		var summary := _summary(main, row)
+		if not summary.is_empty():
+			if row.has("archive"):
+				summary = row.archive + "\n" + summary
+			var search_text := summary
+			if row.kind in ["event", "lead"]:
+				search_text += " " + _title(main, row.kind, row.id)
+			entries.append({"row": row, "summary": summary, "search": search_text})
+	main._bag["entries"] = entries
+	filter_rows(main, search.text)
+
+
+static func _search_term(query: String) -> String:
+	var text := query.strip_edges()
+	var parts := text.replace("年", "-").replace("月", "-").trim_suffix("日").replace("/", "-").replace(".", "-").split("-", false)
+	if parts.size() not in [2, 3] or not parts[0].is_valid_int():
+		return text
+	for part in parts:
+		if not part.is_valid_int() or part.length() > 4:
+			return text
+	var date := "%04d-%02d" % [int(parts[0]), int(parts[1])]
+	return date + ("-%02d" % int(parts[2]) if parts.size() == 3 else "")
+
+
+static func filter_rows(main, query: String, start := 0) -> void:
+	var list: VBoxContainer = main._bag.list
+	for child in list.get_children():
+		list.remove_child(child)
+		child.queue_free()
+	var entries: Array = main._bag.get("entries", [])
+	var matches := 0
+	var needle := _search_term(query)
+	for item in entries:
+		if not needle.is_empty() and item.search.findn(needle) == -1:
+			continue
+		matches += 1
+		if matches <= start:
+			continue
+		if matches > start + PAGE_SIZE:
+			main._action(list, I18n.t("ui.notebook.next"), filter_rows.bind(main, query, start + PAGE_SIZE))
+			break
+		_add_entry(main, list, item)
+	if start > 0:
+		var previous: Button = main._action(list, I18n.t("ui.notebook.previous"), filter_rows.bind(main, query, start - PAGE_SIZE))
+		list.move_child(previous, 0)
+	if matches == 0:
+		main._note(list, I18n.t("ui.notebook.empty" if entries.is_empty() else "ui.notebook.none"))
+	(list.get_parent() as ScrollContainer).scroll_vertical = 0
+
+
+static func _add_entry(main, list: VBoxContainer, item: Dictionary) -> void:
+	var details := VBoxContainer.new()
+	details.hide()
+	var button: Button = main._action(list, item.summary, func():
+		if details.get_child_count() == 0:
+			_read(main, details, item.row)
+		details.visible = not details.visible)
+	button.set_meta("entry", item.row.id)
+	button.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	list.add_child(details)
+
+
+static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
+	var id: String = row.id
+	if row.kind == "route":
+		var dest: String = main.travel.other_end(main.db.get_record(id), row.source)
+		main._note(details, I18n.t("ui.track.directions") % [main._city_name(row.source), main._city_name(dest)])
+		if not row.has("archive") and Guide.valid(main.state, main.db, "city", dest):
+			main._action(details, I18n.t("ui.track.track") % main._city_name(dest), main._track.bind("city", dest))
+		return
+	if row.kind == "soundings":
+		main._note(details, I18n.t("ui.soundings.title") + "\n" + I18n.t("ui.soundings." + id + ".result"))
+		return
+	var event := _event(main, id)
+	if row.kind == "lead":
+		var dest: String = main._city_name(event.when.cities[0])
+		if row.source in ["person", "record"]:
+			var key := "ui.track.read" if row.source == "record" else "ui.track.heard"
+			main._note(details, I18n.t(key) % [main._city_name(row.city), dest])
+		else:
+			var source := I18n.t("ui.soundings.title") if row.source == "soundings" else brief(main, "event", row.source)
+			if not source.is_empty():
+				main._note(details, I18n.t("ui.notebook.source") % source)
+			main._note(details, I18n.t("ui.notebook.toward") % dest)
+		main._note(details, I18n.t("ui.track.clue." + id.get_slice("-", 2)))
+	else:
+		if event.has("body"):
+			main._note(details, I18n.t(event.body))
+		if row.choice >= 0 and row.choice < event.choices.size():
+			var chosen: Dictionary = event.choices[row.choice]
+			main._note(details, I18n.t("ui.notebook.choice") % I18n.t(chosen.label))
+			for key in ["resultText", "next"]:
+				if not str(chosen.get(key, "")).is_empty():
+					main._note(details, I18n.t(chosen[key]))
+	if row.has("archive") or not id.begins_with("ev-voyage-") or not CityLife.blocked_reason(main.state).is_empty():
+		return
+	var opening := Logbook.first_id(event)
+	var kind := "lead" if Guide.valid(main.state, main.db, "lead", opening) else "voyage"
+	if Guide.valid(main.state, main.db, kind, opening):
+		var target := event if kind == "lead" else Logbook.pending(main.state, main.db, opening)
+		var city: String = main._city_name(target.when.cities[0])
+		if main.state.pursuit.get("id") == opening:
+			main._note(details, I18n.t("ui.track.current") + " · " + city)
+		else:
+			var track: Button = main._action(details, I18n.t("ui.track.track") % city, main._track.bind(kind, opening))
+			track.set_meta("opening", opening)

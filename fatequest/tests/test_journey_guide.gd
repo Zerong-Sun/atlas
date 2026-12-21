@@ -17,6 +17,10 @@ func run() -> bool:
 	var city := db.get_record(state.city)
 	var ctx := {"jdn": state.jdn, "month": 5, "year": 1292,
 		"band": city.get("band", "")}
+	var invitation := Guide.next_step(state, city, db, conditions, travel, ctx, 5)
+	_check(invitation.get("site") == "ev-voyage-west6-1", "local opening before general exploration")
+	# Isolate ordinary site and road advice after the local opening is spent.
+	state.once_fired["ev-voyage-west6-1"] = true
 	var first: Dictionary = Guide.next_step(state, city, db, conditions,
 		travel, ctx, 5)
 	_check(first.get("kind") == "explore" and first.get("site") == "ev-tauris-a",
@@ -44,6 +48,10 @@ func run() -> bool:
 	var ormus := db.get_record(state.city)
 	var sea_ctx := {"jdn": state.jdn, "month": 1, "year": 1292,
 		"band": ormus.get("band", "")}
+	_check(not Guide._goal_distances(db, state).has("ormus"), "unknown roads cannot rank exits")
+	var edges := Guide.Routes.graph(travel, state, false)
+	for route in Guide.Routes.shortest(travel, edges, "calatu", "zayton"):
+		state.revealed[route.id] = 1
 	var distances: Dictionary = Guide._goal_distances(db, state)
 	_check(int(distances.get("calatu", 9999)) < int(distances.get("kerman", 9999)),
 		"merchant goal graph favors the coast over a detour")

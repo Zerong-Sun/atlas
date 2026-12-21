@@ -136,6 +136,19 @@ jobs:
           node tools/test/run_isolated_godot.mjs tests/test_threads.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_p2.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_scene_motion.gd
+      - name: Exploration, detours and handoffs
+        working-directory: fatequest
+        shell: bash
+        run: |
+          set -eo pipefail
+          logs=$(mktemp -d)
+          for test in test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings smoke_notebook_ui smoke_exploration smoke_exploration_junctions; do
+            node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
+            # Save errors may be reported even when the Godot process exits cleanly.
+            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
+          done
+          sed -n 's/^CSV //p' "$logs/test_exploration_matrix" > "$logs/matrix.csv"
+          diff -u docs/qa/exploration_matrix.csv "$logs/matrix.csv"
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-

@@ -4,11 +4,13 @@ const Trades = preload("res://core/character/trade_stories.gd")
 
 ## A bound index alongside the city. Only the port chart has geographic pins.
 signal visit_requested(place: String)
+signal guide_requested()
 signal site_chosen(event_id: String)
 signal leave_requested()
 signal walk_requested()
 signal market_requested()
 signal bag_requested()
+signal notebook_requested()
 signal party_requested()
 signal settings_requested()
 signal livelihood_requested()
@@ -43,6 +45,9 @@ var _walk_btn: Button
 var _settings_btn: Button
 var _status: Label
 var _guide: Label
+var guide_button: Button
+var news_button: Button
+var preferred := ""
 var _columns: VBoxContainer
 var _head: PanelContainer
 var _foot: PanelContainer
@@ -105,7 +110,14 @@ func _build() -> void:
 	_guide = Panels.label("", UiScale.ui(), Palette.ink())
 	_guide.name = "JourneyGuide"
 	_guide.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	head_row.add_child(_guide)
+	var guide_row := HBoxContainer.new()
+	head_row.add_child(guide_row)
+	_guide.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	guide_row.add_child(_guide)
+	guide_button = Panels.primary_button(I18n.t("ui.track.action"), func(): guide_requested.emit())
+	guide_row.add_child(guide_button)
+	news_button = Panels.styled_button(I18n.t("ui.track.news"), func(): bag_requested.emit())
+	guide_row.add_child(news_button)
 	_index = PanelContainer.new()
 	_index.set_meta("local_index", true)
 	_index.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
@@ -161,6 +173,7 @@ func _build() -> void:
 	local.move_child(_game_btn, 1)
 	_market_btn = _nav_button("ui.market", func(): market_requested.emit())
 	_foot_row.add_child(_market_btn)
+	_foot_row.add_child(_nav_button("ui.notebook.title", func(): notebook_requested.emit()))
 	_foot_row.add_child(_nav_button("ui.bag", func(): bag_requested.emit()))
 	_foot_row.add_child(_nav_button("ui.party", func(): party_requested.emit()))
 	_settings_btn = _nav_button("ui.folio.menu", func(): settings_requested.emit())
@@ -218,6 +231,9 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	var trade := Trades.offer(state)
 	if not trade.is_empty():
 		ids.push_front(trade.id)
+	if preferred in ids:
+		ids.erase(preferred)
+		ids.push_front(preferred)
 	var offered := 0
 	for slot in ids.size():
 		var sid = ids[slot]
@@ -232,6 +248,9 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 			place = Port.site(ev, done, _choose_port_site.bind(String(sid)))
 		else:
 			place = _make_figure(ev, String(city.get("culture", "")), done, _figures.get_child_count())
+		if port and not done and str(sid).begins_with("ev-voyage-") and sid != preferred and not str(sid).ends_with("-1"):
+			place.text = I18n.t("ui.track.other") + " · " + place.text
+			place.accessibility_name = place.text
 		place.set_meta("scene_slot", slot)
 		_figures.add_child(place)
 		if not done:
@@ -446,7 +465,11 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 	if not done and not ev.has("trade_role") and bool(ev.get("once", false)):
 		status.text = ""
 		status.hide()
+	if not done and str(ev.id).begins_with("ev-voyage-") and ev.id != preferred and not str(ev.id).ends_with("-1"):
+		status.text = I18n.t("ui.track.other")
+		status.show()
 	labels.add_child(status)
+	btn.accessibility_name = title.text + " " + status.text
 	btn.tooltip_text = I18n.t(ev.get("title", "")) + "\n" + I18n.t(status_key)
 	btn.disabled = done
 	if done:

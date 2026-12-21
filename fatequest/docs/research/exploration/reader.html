@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>远行之书 · 取材手记</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e7;color:#253c39;font:16px/1.8 system-ui,sans-serif}
+header{background:#173f40;color:#fff9df;padding:20px 5%;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+strong{font:600 21px Georgia,serif;margin-right:auto;letter-spacing:.06em}
+main{max-width:1130px;margin:32px auto;display:grid;grid-template-columns:260px minmax(0,1fr);gap:5%;padding:0 22px}
+nav{display:flex;flex-direction:column;gap:5px}button,input,select{font:inherit;font-size:15px;padding:8px 14px;border:1px solid #b5b8a9;background:#fffcf4;border-radius:5px;color:#244947;cursor:pointer}
+nav button{text-align:left;background:transparent;border-color:transparent}nav button.active,button:hover,.chosen{background:#24585a;color:#fff}
+header button{background:transparent;color:inherit;border-color:#78938c}header .active{background:#f5edcd;color:#153d40}
+h1,h2{font-family:Georgia,serif;line-height:1.45;margin:.4em 0}h1{font-size:32px}h2{font-size:21px}
+small,.meta,a{font-size:14px;color:#78532f;overflow-wrap:anywhere}
+article{border-top:1px solid #d9cfb9;margin-top:20px;padding:14px 0}p{margin:8px 0 14px}
+.note{background:#e7e8d8;border-left:3px solid #42746c;padding:13px 18px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}.primary{background:#914728;color:white;border-color:transparent}
+input{width:100%;cursor:text}summary{cursor:pointer;color:#82512d}section{min-width:0;overflow-wrap:anywhere}
+@media(max-width:740px){main{display:block;margin:16px auto}nav{max-height:178px;overflow:auto;margin-bottom:18px;border-bottom:1px solid #bbb}h1{font-size:26px}}
+</style>
+<header><strong>远行之书　·　取材手记</strong><button id="play">双语试读</button><button id="library">史料检索</button><button id="language">English</button></header>
+<main><nav></nav><section></section></main>
+<script>
+/* ENGINE */
+const data = /* CATALOGUE */
+const nav=document.querySelector('nav'), page=document.querySelector('section')
+const byId=id=>document.getElementById(id)
+const slot='fatequest.research.1'
+let saved={}, writable=true, mode='play', filter='index', query='', limit=40
+try { saved=JSON.parse(localStorage.getItem(slot)||'{}') } catch {writable=false}
+let states=saved.states||{}, current=saved.current||'kiln', lang=saved.lang||'zh'
+const tr=(zh,en)=>lang==='zh'?zh:en
+function add(parent,tag,label='',cls=''){
+  const el=document.createElement(tag)
+  el.textContent=label
+  el.className=cls
+  parent.append(el)
+  return el
+}
+function btn(parent,label,fn,cls=''){
+  const b=add(parent,'button',label,cls)
+  b.onclick=fn
+  return b
+}
+function persist(){
+  try { localStorage.setItem(slot,JSON.stringify({states,current,lang})) } catch {writable=false}
+}
+function source(parent,id){
+  const s=data.sources[id], a=add(parent,'article')
+  const link=add(a,'a',s.work+' ↗')
+  link.href=s.link
+  link.target='_blank'
+  link.rel='noopener'
+  add(a,'p',[s.author,s.narrator,s.edition,s.language].join(' · '))
+  add(a,'p','观察期 '+s.observed+'　成书 '+s.written+'　'+(s.visible?'最早参考年 '+s.visible:'限编辑查阅'),'meta')
+  add(a,'div',s.scope+' · '+s.checked+' · '+s.usage+' · '+s.image_use,'meta')
+}
+function evidence(parent,e){
+  const a=add(parent,'article'), s=data.sources[e.source]
+  const link=add(a,'a',s.work+' · '+e.locator+(e.first?' L'+e.first+'–'+e.last:'')+' ↗')
+  link.href=s.link
+  link.target='_blank'
+  link.rel='noopener'
+  add(a,'p',e.voice+' · '+e.finding)
+  add(a,'div',e.caveat,'meta')
+  add(a,'small',s.author+' · '+s.edition+' · '+s.written)
+}
+function library(){
+  const options={index:'逐段判读',unlinked:'两列空白',sources:'版本目录',evidence:'证据摘记',remote:'外部篇章',timelines:'三港时间线'}
+  for(const [key,title] of Object.entries(options)){
+    btn(nav,title,()=>{filter=key;limit=40;render()},filter===key?'active':'')
+  }
+  const input=add(page,'input')
+  input.placeholder='搜索题材、地名、行号、作者或事件 ID'
+  input.value=query
+  input.oninput=()=>{query=input.value;limit=40;results()}
+  const area=add(page,'div')
+  function results(){
+    area.replaceChildren()
+    const rows=filter==='unlinked'?data.index.filter(r=>!r.legacy_hits&&!r.adaptations):Object.values(data[filter])
+    const terms=query.toLowerCase().trim().split(/\s+/)
+    const hits=rows.filter(r=>{
+      const line=Object.values(r).join(' ').toLowerCase()
+      return terms.every(t=>line.includes(t))
+    })
+    add(area,'small',hits.length+' / '+rows.length+'　按空格组合条件。两列空白只表示没有直接关联。')
+    for(const r of hits.slice(0,limit)){
+      if(filter==='sources') source(area,r.id)
+      else if(filter==='evidence') evidence(area,r)
+      else if(filter==='timelines'){
+        const a=add(area,'article')
+        add(a,'h2',({zayton:'泉州',aden:'亚丁',kilwa:'基尔瓦'})[r.city])
+        for(const [key,label] of Object.entries({record:'记录与纪年',local:'地方事务',memory:'记忆与分歧',transmission:'传递与抵达',connection:'三港联系'})){
+          add(a,'div',label,'meta')
+          add(a,'p',r[key])
+        }
+        evidence(a,data.evidence[r.evidence])
+      } else if(filter==='remote'){
+        const a=add(area,'article')
+        add(a,'a',r.source+' · '+r.label+'　L'+r.first+'–'+r.last).href=data.sources[r.source].link
+        add(a,'div',r.sha256,'meta')
+      } else {
+        const a=add(area,'article')
+        add(a,'a',r.file+'　L'+r.first+'–'+r.last+'　'+r.topic).href=data.sources[r.file].link
+        add(a,'p',r.reading)
+        if(r.previous||r.following) add(a,'div','邻段 '+(r.previous||'—')+' / '+(r.following||'—'),'meta')
+        if(r.similar_text) add(a,'div','文字相近（待核） '+r.similar_text,'meta')
+        if(r.draft_cards) add(a,'div','关联试稿 '+r.draft_cards,'meta')
+        if(r.same_group_legacy||r.same_group_adaptations) add(a,'div','同组其他段 '+[r.same_group_legacy,r.same_group_adaptations].filter(Boolean).join(' · '),'meta')
+        add(a,'div',[r.section_author,r.period,r.legacy_hits,r.adaptations].filter(Boolean).join(' · '),'meta')
+      }
+    }
+    if(hits.length>limit)btn(area,'再看 40 条',()=>{limit+=40;results()})
+  }
+  results()
+}
+function play(){
+  for(const c of Object.values(data.cards)){
+    btn(nav,(states[c.id]?.paid?'✓ ':'')+c[lang].title,()=>{current=c.id;render()},current===c.id?'active':'')
+  }
+  const c=data.cards[current], t=c[lang], s=states[current]||newCase()
+  const step=k=>{states[current]=act(c,s,k);render()}
+  add(page,'div',c.year+'　/　'+c.place[lang]+'　·　'+tr('原创试读','Fictional scene')+'　·　'+s.days+tr(' 天',' days'),'meta')
+  add(page,'h1',t.title)
+  add(page,'h2',t.question)
+  add(page,'p',t[phase(s)])
+  if(s.paid && s.visits>1) add(page,'div',tr('再次来访 · 手记仍在','Revisited · note retained'),'meta')
+  if(phase(s)==='revisit'||s.paid){
+    const recap=add(page,'details')
+    add(recap,'summary',tr('回看初遇','Recall first meeting'))
+    add(recap,'p',t.first)
+    if(s.paid&&s.visits>1)add(recap,'p',t.revisit)
+  }
+  if(s.visits>1 && s.credit){
+    add(page,'div',s.credit==='private'?tr('守约人请你隔天再来，补查每条线索多用一天。','A discreet intermediary asks for one extra day per new lead.'):tr('署名的见证人来接你，补查不用再等。','The named witness meets you. No extra wait.'),'note')
+  }
+  add(page,'div',tr('页边猜想 · 随时可改','Working theory · revise anytime'),'meta')
+  const guesses=add(page,'div','','row')
+  for(const k of ['a','b','open'])btn(guesses,t[k]||tr('暂不判断','Undecided'),()=>step(k),s.guess===k?'chosen':'')
+  if(current==='window' && s.visits && s.guess==='a' && s.clues.length){
+    add(page,'div',tr('你照原先的猜法去找桩顶，发现窗影已滑到桩的另一边。','You check the top of the pile. The reflection has slipped past it.'),'note')
+  }
+  if(s.visits){
+    if(current==='kiln' && (!s.paid||s.route)){
+      const routes=add(page,'div','','row')
+      if(!s.route) for(const [k,label] of Object.entries({fast:tr('快船 · 1 天','Fast boat · 1 day'),fuju:tr('经福州 · 3 天','Via Fuzhou · 3 days'),stay:tr('留城 · 2 天','Stay · 2 days')}))btn(routes,label,()=>step(k))
+      else add(page,'div',({fast:tr('船上只看得到篓记。回港仍可找装篓人。','Only a basket mark aboard. The packer is waiting back at port.'),fuju:tr('福州船工也认得铺记，他替这家运过两处来的碗。','A Fuzhou sailor knows the mark. He carried bowls from two places for this shop.'),stay:tr('你等到了第二辆车，两车装的都是同一家铺子的篓。','A second cart comes in with the same shop’s baskets.')})[s.route],'note')
+    }
+    if(['face','letter'].includes(current)){
+      const sign=add(page,'div','','row')
+      if(!s.credit && !s.paid){
+        btn(sign,tr('征得同意后署名','Credit with consent'),()=>step('name'))
+        btn(sign,tr('替见证人保密','Keep confidence'),()=>step('private'))
+      }else if(s.credit)add(sign,'small',s.credit==='name'?tr('已署名','Credited'):tr('已隐名','Confidential'))
+    }
+    if(current==='gift' && (!s.paid||s.letter)){
+      if(!s.letter)btn(page,tr('改写介绍信 · 1 天','Rewrite introduction · 1 day'),()=>step('rewrite'))
+      else add(page,'div',tr('你写明布送给向导。接待人请你入座，愿意当场听证。','You name the guide. The host offers you a seat and hears witnesses at once.'),'note')
+    }
+    for(const k of s.clues)add(page,'div',t['result'+k],'note')
+    const actions=add(page,'div','','row')
+    for(const k of ['A','B'])if(!s.clues.includes(k)){
+      const cost=(s.visits>1&&s.credit==='private')||(current==='gift'&&k==='B'&&!s.letter)
+      btn(actions,t['action'+k]+(cost?tr(' · 1 天',' · 1 day'):''),()=>step(k))
+    }
+    if(!s.paid&&s.clues.length)btn(actions,tr('收进手记','File note'),()=>step('settle'),'primary')
+    if(s.paid)add(page,'small',tr('已收录，可继续补查和改写判断。','Filed. You can still investigate and revise.'))
+  }
+  const row=add(page,'div','','row')
+  btn(row,s.visits?tr('回访原约定','Revisit appointment'):tr('到场查证','Investigate'),()=>step('visit'),'primary')
+  btn(row,tr('重试本卡','Reset this case'),()=>{delete states[current];render()})
+  add(page,'small',writable?tr('自动保存于本浏览器 · 仅试读，天数为设计值','Autosaved locally · Trial timings only'):tr('存储不可用，仅本页有效','Storage unavailable. Session only.'))
+  const details=add(page,'details')
+  add(details,'summary',tr('编辑查证与改编边界（含剧透）','Editorial notes in Chinese · spoilers'))
+  for(const [label,value] of Object.entries({
+    '原文或目录':c.review.record,'转述':c.review.reported,'旁证范围':c.review.support,'仍有争议':c.review.dispute,
+    '本作虚构':c.fiction,'谁会反对':c.stakes,'既有剧情':c.overlap,'画面建议':c.image,
+    '试玩复述':c.review.test,'交接参考（仅已有事件满足条件时）':c.actor+' → '+c.clues.join(' / ')+' → '+c.event
+  })){
+    add(details,'div',label,'meta')
+    add(details,'p',value)
+  }
+  for(const ref of c.refs)evidence(details,data.evidence[ref])
+}
+function render(){
+  persist()
+  nav.replaceChildren()
+  page.replaceChildren()
+  byId('language').textContent=tr('English','中文')
+  byId('play').textContent=tr('双语试读','Stories')
+  byId('library').textContent=tr('史料检索','Sources · 中文')
+  for(const id of ['play','library'])byId(id).className=mode===id?'active':''
+  if(mode==='play')play()
+  else library()
+}
+byId('play').onclick=()=>{mode='play';render()}
+byId('library').onclick=()=>{mode='library';render()}
+byId('language').onclick=()=>{lang=tr('en','zh');render()}
+render()
+</script></html>

@@ -1,6 +1,8 @@
 extends Control
 
 const FolioMotion = preload("res://game/fx/folio_motion.gd")
+const Soundings = preload("res://core/world/soundings.gd")
+const NotebookView = preload("res://game/ui/journey_notebook.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 
 const CityLifeCore = preload("res://core/city/city_life.gd")
@@ -1143,6 +1145,7 @@ func _build_map() -> void:
 	_city_view.visible = false
 	_city_view.setup(db)
 	add_child(_city_view)
+	_city_view.guide_requested.connect(_follow_guide)
 	_city_view.site_chosen.connect(_on_site_chosen)
 	_city_table = preload("res://game/minigames/city_table.gd").new()
 	add_child(_city_table)
@@ -1164,6 +1167,7 @@ func _build_map() -> void:
 	_city_view.leave_requested.connect(_close_city)
 	_city_view.market_requested.connect(_open_market)
 	_city_view.bag_requested.connect(_open_bag)
+	_city_view.notebook_requested.connect(_open_notebook)
 	_city_view.party_requested.connect(_open_party)
 	_city_view.settings_requested.connect(func(): FolioMotion.present(_settings.layer))
 	_city_view.livelihood_requested.connect(_open_city_life)
@@ -1568,6 +1572,7 @@ func _build_city_detail() -> void:
 	_city_detail_card = preload("res://game/ui/city_detail_card.gd").new()
 	centre.add_child(_city_detail_card)
 	_city_detail_card.setup(db, travel)
+	_city_detail_card.track_requested.connect(func(id: String): _track("city", id))
 	_city_detail_card.closed.connect(func(): FolioMotion.dismiss(_city_detail_layer))
 	_city_detail_card.enter_requested.connect(_enter_city_from_card)
 	_city_detail_card.review_requested.connect(_review_first_leg)
@@ -2102,6 +2107,7 @@ func _refresh_controls() -> void:
 
 
 func _refresh_hud() -> void:
+	JourneyGuideCore.reconcile(state, db, executor)
 	# Choices can advance time outside the travel and market screens too.
 	if clock.date.jdn != state.jdn:
 		clock = WorldClock.new(state.jdn)
@@ -2299,9 +2305,7 @@ func _on_event_dismissed() -> void:
 	elif _city_view.visible:
 		if _audio_ready():
 			_audio.set_place(db.get_record(state.city))
-		_city_view.show_city(db.get_record(state.city), state, conditions, _ctx())
-		_sync_city_status()
-		_city_view.focus_event.call_deferred(_current_event.get("id", ""))
+		_open_city()
 	else:
 		_open_city()
 
@@ -2314,8 +2318,22 @@ func _build_bag() -> void:
 	_bag = Panels.overlay(self, Vector2(560, 420))
 	var box: VBoxContainer = _bag["box"]
 	Panels.apply_card(_bag.panel, "ledger")
-	var title := Panels.translated_label("ui.bag", UiScale.title(), Palette.ink())
-	box.add_child(title)
+	var header := HBoxContainer.new()
+	box.add_child(header)
+	_bag["title"] = Panels.label("", UiScale.title(), Palette.ink())
+	header.add_child(_bag.title)
+	header.add_child(Panels.spring())
+	_bag["switch_view"] = Panels.styled_button("", func():
+		if _bag.search.visible:
+			_open_bag()
+		else:
+			_open_notebook())
+	header.add_child(_bag.switch_view)
+	var search := LineEdit.new()
+	_bag["search"] = search
+	search.clear_button_enabled = true
+	search.text_changed.connect(func(query: String): NotebookView.filter_rows(self, query))
+	box.add_child(search)
 	_bag["purse"] = Panels.label("", UiScale.ui(), Palette.accent())
 	box.add_child(_bag.purse)
 	box.add_child(Panels.rule())
@@ -2811,6 +2829,159 @@ func _ensure_book_reader() -> void:
 				_book_layer.visible = false)
 
 
+func _step() -> Dictionary:
+	return JourneyGuideCore.next_step(state, db.get_record(state.city), db, conditions,
+		travel, _ctx(), clock.month())
+
+
+func _track(kind: String, id := "") -> void:
+	if not CityLifeCore.blocked_reason(state).is_empty() or not _reading_checkpoint.is_empty():
+		return
+	if not JourneyGuideCore.valid(state, db, kind, id):
+		return
+	executor.execute(state, [VoyageLog.bookmark(kind, id)])
+	_autosave()
+	_bag.layer.hide()
+	_city_detail_layer.hide()
+	_clear_panel()
+	_open_city()
+
+
+func _follow_guide() -> void:
+	if not _reading_checkpoint.is_empty() or not CityLifeCore.blocked_reason(state).is_empty():
+		return
+	var step := _step()
+	match step.kind:
+		"ask":
+			var link := JourneyGuideCore.Routes.directions(travel, state, step.target)
+			if JourneyGuideCore.Routes.ask(travel, state, step.target):
+				_refresh_hud()
+				_autosave()
+				_say(I18n.t("ui.track.directions") % [_city_name(link.from), _city_name(link.to)])
+			if _city_view.visible:
+				_open_city()
+			else:
+				_show_roads()
+		"explore":
+			_on_site_chosen(step.site)
+		"depart", "prepare":
+			_show_roads(RoadPanelOrigin.CITY)
+		_:
+			_open_bag()
+
+
+func _note(list: VBoxContainer, text: String) -> void:
+	var line := Panels.label(text, UiScale.ui(), Palette.ink())
+	line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	list.add_child(line)
+
+
+func _action(list: VBoxContainer, text: String, callback: Callable) -> Button:
+	var btn := Panels.styled_button(text, callback)
+	btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	list.add_child(btn)
+	return btn
+
+
+func _investigate(opening: String, source: String) -> void:
+	if not VoyageLog.investigate(state, travel, opening, source):
+		return
+	_refresh_hud()
+	_autosave()
+	_open_bag(true, NotebookView.notice(self, "lead", opening))
+
+
+func _add_pursuits(list: VBoxContainer, enquire: bool) -> void:
+	var step := _step()
+	if step.kind == "resume":
+		return
+	_note(list, _journey_guide_text(db.get_record(state.city), false, step))
+	var free: bool = state.pursuit.get("kind") == "free"
+	if free:
+		_action(list, I18n.t("ui.track.suggest"), _open_bag.bind(true))
+	else:
+		_action(list, I18n.t("ui.track.roam"), _track.bind("free"))
+	var goal := JourneyGuideCore.goal_for(state, db)
+	if not goal.is_empty() and not JourneyGuideCore.achieved(state, goal):
+		_action(list, I18n.t("ui.track.wish"), _track.bind("wish", goal.target))
+	_add_voyage_log(list, false)
+	if VoyageLog.entries(state, db, true).size() == VoyageLog.HANDOFFS.size():
+		if JourneyGuideCore.valid(state, db, "city", state.start_city):
+			_action(list, I18n.t("ui.track.review") % _city_name(state.start_city), _track.bind("city", state.start_city))
+		_action(list, I18n.t("ui.stay.entry"), func():
+			_bag.layer.hide()
+			_open_city_life())
+		_action(list, I18n.t("ui.track.close"), func():
+			_bag.layer.hide()
+			_open_ending())
+	if free and not enquire:
+		return
+	var local_openings := VoyageLog.local_leads(state, db)
+	var leads := local_openings.duplicate()
+	for id in VoyageLog.nearby(state, travel):
+		if id not in leads and not state.leads.has(id):
+			leads.append(id)
+	var heard: Array[String] = []
+	for id in state.leads:
+		if JourneyGuideCore.valid(state, db, "lead", id):
+			if state.leads[id].has(state.city):
+				heard.push_front(id)
+			else:
+				heard.append(id)
+	if state.city in ["kilwa","sofala"]:
+		preload("res://game/ui/soundings_notes.gd").add(self, list)
+	if not leads.is_empty() or not heard.is_empty():
+		list.add_child(Panels.heading(I18n.t("ui.track.leads")))
+	for end in VoyageLog.entries(state, db, true):
+		var line := str(end.id).get_slice("-", 2)
+		if state.city == "kinsay" and line == "east6":
+			var mapped := str(end.id).get_slice("-", 3).begins_with("5a")
+			_note(list, I18n.t("ui.track.alo_map" if mapped else "ui.track.alo_return"))
+		elif state.city == "cascar" and line == "inner5":
+			_note(list, I18n.t("ui.track.cascar_return"))
+	# Keep further opportunities reachable even when closer ones fill
+	# the first two slots. A second source shares its opening's slot.
+	var overflow := VBoxContainer.new()
+	var extra := 0
+	var visible_openings := leads.slice(0, 2)
+	for opening in leads:
+		if state.leads.get(opening, {}).has(state.city):
+			continue
+		var section := list if opening in visible_openings else overflow
+		if section == overflow and opening not in heard:
+			extra += 1
+		var event := db.get_record(opening)
+		var title := I18n.t(event.title)
+		if opening not in local_openings:
+			_note(section, I18n.t("ui.track.nearby") % _city_name(event.when.cities[0]))
+		for method in ["person","record"]:
+			var btn := _action(section, I18n.t("ui.track." + method) % title, _investigate.bind(opening, method))
+			btn.set_meta("investigate", opening + "/" + method)
+	for opening in heard:
+		if opening not in visible_openings and visible_openings.size() < 2:
+			visible_openings.append(opening)
+		var section := list if opening in visible_openings else overflow
+		if section == overflow:
+			extra += 1
+		var event := db.get_record(opening)
+		var key := "ui.track.clue." + opening.get_slice("-", 2)
+		var dest: String = event.when.cities[0]
+		for source in state.leads[opening]:
+			var kind := "read" if state.leads[opening][source] == "record" else "heard"
+			_note(section, I18n.t("ui.track." + kind) % [_city_name(source), _city_name(dest)])
+		if I18n.has(key):
+			_note(section, I18n.t(key))
+		var follow := _action(section, I18n.t("ui.track.track") % I18n.t(event.title), _track.bind("lead", opening))
+		follow.set_meta("lead", opening)
+	if extra > 0:
+		overflow.hide()
+		var more := _action(list, I18n.t("ui.track.more") % extra, func(): overflow.visible = not overflow.visible)
+		more.set_meta("more_leads", extra)
+		list.add_child(overflow)
+	else:
+		overflow.free()
+
+
 func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 	var scenes := VoyageLog.entries(state, db, finished)
 	if scenes.is_empty():
@@ -2838,6 +3009,16 @@ func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 		var note := Panels.label(line, UiScale.ui(), Palette.ink())
 		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		list.add_child(note)
+		if not finished and CityLifeCore.blocked_reason(state).is_empty():
+			var id := VoyageLog.first_id(scene)
+			var label := "ui.track.current" if state.pursuit.get("id") == id else "ui.track.now"
+			var btn := _action(list, I18n.t(label) + " · " + place, _track.bind("voyage", id))
+			btn.set_meta("opening", id)
+			var dest: String = scene.when.cities[0]
+			if dest != state.city and int(state.revealed.get(dest, 0)) > 0:
+				_action(list, I18n.t("ui.track.look") % place, func():
+					_bag.layer.hide()
+					_on_city_clicked(db.get_record(dest)))
 		if finished:
 			var image := MapArt.voyage_result(scene.id)
 			if image:
@@ -2848,6 +3029,26 @@ func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 				plate.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 				plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
 				list.add_child(plate)
+
+
+func _add_inherited_pages(list: VBoxContainer) -> void:
+	for volume in state.legacy.get("volumes", []):
+		if not volume is Dictionary or not volume.get("voyage_pages") is Array:
+			continue
+		var lines := PackedStringArray()
+		for id in volume.voyage_pages:
+			if not str(id).begins_with("ev-voyage-"):
+				continue
+			var scene := db.get_record(str(id))
+			if not scene.is_empty():
+				lines.append(_city_name(scene.when.cities[0]) + " · " + I18n.t(scene.title))
+		if lines.is_empty():
+			continue
+		var pages := Panels.label("\n".join(lines), UiScale.ui(), Palette.ink_soft())
+		pages.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		pages.hide()
+		_action(list, I18n.t("ui.track.inherited") % _city_name(volume.last_city), func(): pages.visible = not pages.visible)
+		list.add_child(pages)
 
 
 func _add_voyage_starts(list: VBoxContainer) -> void:
@@ -2874,11 +3075,30 @@ func _add_voyage_starts(list: VBoxContainer) -> void:
 	list.add_child(note)
 
 
-func _open_bag() -> void:
+func _open_notebook(keep_query := false) -> void:
+	_bag.title.text = I18n.t("ui.notebook.title")
+	_bag.switch_view.text = I18n.t("ui.bag")
+	_bag.search.placeholder_text = I18n.t("ui.notebook.find")
+	if not keep_query:
+		_bag.search.text = ""
+	_bag.search.show()
+	_bag.purse.hide()
+	NotebookView.open(self)
+	FolioMotion.present(_bag.layer)
+
+
+func _open_bag(enquire := false, receipt := "") -> void:
+	_bag.title.text = I18n.t("ui.bag")
+	_bag.switch_view.text = I18n.t("ui.notebook.title")
+	_bag.search.hide()
+	_bag.purse.show()
+	_bag.erase("entries")
 	var list: VBoxContainer = _bag["list"]
 	for c in list.get_children():
 		list.remove_child(c)
 		c.queue_free()
+	if not receipt.is_empty():
+		_note(list, receipt)
 	var person_name := String(state.character.get("person_name", ""))
 	if not person_name.is_empty():
 		var role := db.get_record(String(state.character.get("archetype_id", "")))
@@ -2892,6 +3112,8 @@ func _open_bag() -> void:
 		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		line.name = "TravelGoal"
 		list.add_child(line)
+	_add_pursuits(list, enquire)
+	(list.get_parent() as ScrollContainer).scroll_vertical = 0
 	list.add_child(Panels.heading(I18n.t("ui.folio.cargo")))
 	var here := db.get_record(state.city)
 	var rows := 0
@@ -2923,7 +3145,6 @@ func _open_bag() -> void:
 		_market.cargo_used(state), state.cargo_slots, Panels.money(state.coins)]
 	list.add_child(Panels.rule())
 	list.add_child(Panels.heading(I18n.t("ui.folio.notes")))
-	_add_voyage_log(list, false)
 	# Learned arts and the codex belong here too — they are what the journey
 	# actually accumulates.
 	if not state.learned_divinations.is_empty():
@@ -2936,6 +3157,7 @@ func _open_bag() -> void:
 		state.codex.size(), state.stickers.size()], UiScale.ui(), Palette.ink_soft()))
 	_add_voyage_starts(list)
 	_add_voyage_log(list, true)
+	_add_inherited_pages(list)
 	FolioMotion.present(_bag.layer)
 
 
@@ -3121,8 +3343,14 @@ func _open_city() -> void:
 		_audio.set_place(c)
 	Panels.Art.set_place(self, c)
 	_city_view.visible = true
+	var step := _step()
+	_city_view.preferred = step.get("site", "")
 	_city_view.show_city(c, state, conditions, _ctx())
-	_sync_city_status()
+	_sync_city_status(step)
+	if not _city_view.preferred.is_empty():
+		_city_view.focus_event.call_deferred(_city_view.preferred)
+	elif not _dialog_layer.visible:
+		_city_view.guide_button.grab_focus.call_deferred()
 	if is_instance_valid(_walk):
 		_walk.hide()
 		_city_view.set_walking(false)
@@ -3175,24 +3403,54 @@ func _goal_text() -> String:
 	return I18n.t(key) % _city_name(target)
 
 
-func _journey_guide_text(city: Dictionary, include_goal: bool = true) -> String:
-	var long_goal := _goal_text()
-	var step: Dictionary = JourneyGuideCore.next_step(state, city, db, conditions,
-		travel, _ctx(), clock.month())
+func _journey_guide_text(city: Dictionary, include_goal := true, step: Dictionary = {}) -> String:
+	if step.is_empty():
+		step = JourneyGuideCore.next_step(state, city, db, conditions, travel, _ctx(), clock.month())
 	var next_text := ""
-	match String(step.get("kind", "")):
+	match step.kind:
 		"explore":
-			var event := db.get_record(String(step.get("site", "")))
-			next_text = I18n.t("ui.guide.explore") % I18n.t(String(event.get("title", "")))
-		"depart":
-			next_text = I18n.t("ui.guide.depart") % _city_name(String(step.get("destination", "")))
-		"prepare":
-			next_text = I18n.t("ui.guide.prepare") % _city_name(String(step.get("destination", "")))
+			next_text = I18n.t("ui.guide.explore") % I18n.t(db.get_record(step.site).title)
+		"depart", "prepare":
+			next_text = I18n.t("ui.track.next" if step.kind == "depart" else "ui.guide.prepare") % _city_name(step.destination)
+			if step.get("source", "").begins_with("ev-voyage-coast8-") and not state.flags.has("soundings.checked"):
+				var message := "ui.soundings.ready" if Soundings.seen(state, "copy") else "ui.track.rope"
+				next_text = I18n.t(message) + " " + next_text
+			for reason in step.get("reasons", []):
+				next_text += " " + preload("res://game/ui/road_advice.gd").explain(reason, state, step.opens)
+		"ask":
+			next_text = I18n.t("ui.track.ask") % _city_name(step.target)
+		"choose", "free":
+			return I18n.t("ui.track." + step.kind)
+		"resume":
+			return I18n.t("ui.continue_pending")
+		"blocked":
+			return preload("res://game/ui/road_advice.gd").blocked(step, state)
 		_:
-			next_text = I18n.t("ui.guide.explore_more")
-	if long_goal.is_empty() or not include_goal:
+			return I18n.t("ui.track.unreachable")
+	var goal := _goal_text() if include_goal else ""
+	if step.has("opening"):
+		var title := I18n.t(db.get_record(step.opening).title)
+		if step.has("source"):
+			title = I18n.t("ui.track.source") % title
+		if step.kind in ["depart","prepare"] and step.target != step.destination:
+			title = I18n.t("ui.track.route") % [title, _city_name(step.target)]
+		if step.get("evidence", "") != "":
+			title += " · " + I18n.t("ui.track.recent") % I18n.t(step.evidence)
+		elif step.kind != "explore":
+			var clue := "ui.track.clue." + str(step.opening).get_slice("-", 2)
+			if I18n.has(clue) and not str(step.get("source","")).begins_with("ev-voyage-coast8-"):
+				title += " · " + I18n.t(clue)
+		if step.kind == "explore" and step.site == step.opening:
+			var clue := "ui.track.clue." + str(step.opening).get_slice("-", 2)
+			if I18n.has(clue):
+				next_text = I18n.t(clue)
+		else:
+			goal = title
+	elif step.has("target") and state.pursuit.get("kind") in ["city","wish"]:
+		goal = I18n.t("ui.track.track") % _city_name(step.target)
+	if goal.is_empty():
 		return I18n.t("ui.guide.next_only") % next_text
-	return I18n.t("ui.guide.line") % [long_goal, next_text]
+	return I18n.t("ui.guide.line") % [goal, next_text]
 
 
 ## Autosave on arrival. GDD's journeys run to four hundred days; losing one to
@@ -3347,12 +3605,22 @@ func _resume_reading(page: Variant) -> bool:
 	return true
 
 
-func _sync_city_status() -> void:
+func _sync_city_status(step: Dictionary = {}) -> void:
 	if _city_view == null or not _city_view.has_method("set_status"):
 		return
 	var c := db.get_record(state.city)
 	if _city_view.visible:
-		_city_view.set_journey_guide(_journey_guide_text(c))
+		if step.is_empty():
+			step = _step()
+		_city_view.set_journey_guide(_journey_guide_text(c, true, step))
+		var key: String = {"depart":"ui.set_out","prepare":"ui.set_out","choose":"ui.bag",
+			"ask":"ui.track.ask_button","explore":"ui.track.local_button",
+			"free":"ui.bag","blocked":"ui.bag"}.get(step.kind, "ui.track.action")
+		_city_view.guide_button.text = I18n.t(key)
+		_city_view.guide_button.accessibility_name = _city_view._guide.text + " " + I18n.t(key)
+		_city_view.guide_button.disabled = step.kind == "resume"
+		_city_view.news_button.visible = step.kind not in ["free","resume","choose","blocked"]
+		_city_view.news_button.text = I18n.t("ui.track.news")
 	var g := clock.date.civil(String(c.get("culture", "latin")))
 	_city_view.set_status(state.coins, _market.cargo_used(state),
 		state.cargo_slots, state.days_elapsed,
@@ -3388,11 +3656,11 @@ func _restyle_all() -> void:
 		_hud.restyle()
 	if _dialog and _dialog.has_method("restyle"):
 		_dialog.set_chain_context(_pending_context())
+		if _dialog.is_result_page() and _reading_checkpoint.has("choice"):
+			_dialog.receipt = NotebookView.receipt(self, _reading_checkpoint.event, _reading_checkpoint.choice)
 		_dialog.restyle()
 	if _city_view and _city_view.has_method("restyle"):
 		_city_view.restyle()
-		if state != null:
-			_city_view.set_journey_guide(_journey_guide_text(db.get_record(state.city)))
 	if _market_view and _market_view.has_method("restyle"):
 		_market_view.restyle()
 	if _city_detail_card and _city_detail_card.has_method("restyle"):
@@ -3424,9 +3692,10 @@ func _restyle_all() -> void:
 		if _panel != null and _panel.has_meta("roads_origin") and not _city_view.visible:
 			_show_roads(_panel.get_meta("roads_origin"))
 		if _bag.has("list") and _bag.layer.visible:
-			var goal_line := (_bag.list as VBoxContainer).get_node_or_null("TravelGoal") as Label
-			if goal_line:
-				goal_line.text = _goal_text()
+			if _bag.search.visible:
+				_open_notebook(true)
+			else:
+				_open_bag()
 	# The docks grew or shrank, so the map has more or less room than it did.
 	_resize_docks()
 	_apply_projection()
@@ -3445,6 +3714,10 @@ func _show_event(ev: Dictionary) -> void:
 	_apply_story_scene(ev, c)
 	art = MapArt.event_portrait(ev, culture) if not String(ev.id).begins_with("ev-zayton-") else null
 	_dialog_layer.visible = true
+	_dialog.lead_origin = ""
+	var sources: Dictionary = state.leads.get(ev.id, {})
+	if not sources.is_empty():
+		_dialog.lead_origin = db.get_record(sources.keys()[0]).get("name", "")
 	_dialog.show_event(ev, states, art, _pending_context(), events.prior_response(ev, state))
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
@@ -3513,6 +3786,7 @@ func _present_result(key: String, ev: Dictionary, index: int, restoring := false
 	var portrait := MapArt.voyage_result(str(ev.get("id", "")))
 	if portrait == null and not String(ev.get("id", "")).begins_with("ev-zayton-"):
 		portrait = MapArt.event_portrait(ev, String(city.get("culture", "latin")))
+	_dialog.receipt = NotebookView.receipt(self, ev.id, index)
 	_dialog.show_result(key, ev, index, portrait)
 	if _audio_ready():
 		_audio.play_voyage_cue(String(ev.get("id", "")), index)
@@ -3905,6 +4179,26 @@ func _add_work_button(route: Dictionary, days: int, label: String) -> void:
 	_panel.add_child(button)
 
 
+## In a settlement without a market the traveller can still lighten a
+## load. A second, explicit action confirms the irreversible loss.
+func _offer_unload(good_id: String) -> void:
+	var name_key := "good.%s.name" % good_id
+	var item := I18n.t(name_key)
+	var prompt := VBoxContainer.new()
+	_action(_panel, I18n.t("ui.track.leave_lot") % item, func(): prompt.visible = not prompt.visible)
+	_panel.add_child(prompt)
+	prompt.hide()
+	_note(prompt, I18n.t("ui.track.confirm_lot") % item)
+	_action(prompt, I18n.t("ui.track.confirm_drop"), func():
+		if not prompt.is_visible_in_tree() or prompt.is_queued_for_deletion() or _step().get("entry") != "market":
+			return
+		prompt.hide()
+		executor.execute(state, [{"op":"goods","id":good_id,"value":-1,"reason":"unload-without-market"}])
+		_refresh_hud()
+		_autosave()
+		_show_roads(RoadPanelOrigin.CITY))
+
+
 func _care_work_days() -> int:
 	if state.life.stage == MortalityCore.STABLE:
 		return 0
@@ -3928,10 +4222,26 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	_panel.add_child(Panels.heading(I18n.t("ui.routes_from") % _city_name(state.city)))
 	var guide_step: Dictionary = JourneyGuideCore.next_step(state, here, db,
 		conditions, travel, _ctx(), clock.month())
-	var guide_label := Panels.label(_journey_guide_text(here, false), UiScale.ui(), Palette.ink_soft())
+	var guide_label := Panels.label(_journey_guide_text(here, false, guide_step), UiScale.ui(), Palette.ink_soft())
 	guide_label.set_meta("journey_guide", true)
 	guide_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_panel.add_child(guide_label)
+	if guide_step.get("source", "").begins_with("ev-voyage-coast8-") and Soundings.available(state, "copy"):
+		var copy := _action(_panel, I18n.t("ui.soundings.copy"), func():
+			if Soundings.act(state, executor, "copy"):
+				_autosave()
+				_show_roads(origin))
+		copy.set_meta("sounding", "copy")
+	elif state.city == "sofala" and Soundings.seen(state, "copy") and not Soundings.seen(state, "checked"):
+		_note(_panel, NotebookView.notice(self, "soundings", "copy"))
+	if guide_step.kind in ["ask","choose","free","blocked","explore"]:
+		_action(_panel, I18n.t("ui.track.action") if guide_step.kind in ["ask","explore"] else I18n.t("ui.bag"), _follow_guide)
+	if guide_step.get("entry") == "market":
+		if here.has("market"):
+			_action(_panel, I18n.t("ui.track.unload"), _open_market)
+		else:
+			for good_id in state.goods:
+				_offer_unload(good_id)
 
 	var any := false
 	var known_routes: Array = []
@@ -3971,7 +4281,11 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		var heading := Panels.heading(_city_name(dest))
 		heading.add_theme_font_size_override("font_size", UiScale.body() + 2)
 		_panel.add_child(heading)
-		for mode in r.get("modes", []):
+		var modes: Array = r.get("modes", []).duplicate()
+		if r.id == guide_step.get("route") and guide_step.get("mode") in modes:
+			modes.erase(guide_step.mode)
+			modes.push_front(guide_step.mode)
+		for mode in modes:
 			var av := travel.availability(r, state, clock.month(), String(mode))
 			var days := travel.total_days(r, String(mode))
 			var cost := Panels.money(travel.total_cost(r, String(mode)))
@@ -3984,6 +4298,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 				btn.add_theme_constant_override("icon_max_width", 30)
 			btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 			btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			btn.set_meta("route_id", r.id)
+			btn.set_meta("mode", mode)
 			btn.disabled = not av["ok"]
 			if not av["ok"]:
 				var rr: Array[String] = []
@@ -4021,6 +4337,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 
 	var here_sites: Array = []
 	var commission := Trades.offer(state)
+	if guide_step.has("site"):
+		here_sites.append(guide_step.site)
 	if not commission.is_empty():
 		here_sites.append(commission.id)
 	for site_id in here.get("sites", []):

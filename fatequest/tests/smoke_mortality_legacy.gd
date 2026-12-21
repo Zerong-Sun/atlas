@@ -25,6 +25,9 @@ func _init() -> void:
 	first.state.codex.append("cx-test-witness")
 	first.state.stickers.append("st-test-witness")
 	first.state.revealed["zayton"] = 3
+	first.state.pursuit = {"kind":"voyage","id":"ev-voyage-east6-1"}
+	first.state.once_fired["ev-voyage-east6-1"] = true
+	first.state.flags["fl-voyage-east6-2a"] = true
 	var heirloom := String(first.state.items[0]) if not first.state.items.is_empty() else ""
 	first.state.life["deceased"] = true
 	first.state.life["stage"] = "deceased"
@@ -64,6 +67,10 @@ func _init() -> void:
 		and "st-test-witness" in successor.state.stickers \
 		and int(successor.state.revealed.get("zayton", 0)) == 2 \
 		and (heirloom.is_empty() or heirloom in successor.state.items) \
+		and successor.state.pursuit.is_empty() \
+		and not successor.state.flags.has("fl-voyage-east6-2a") \
+		and not successor.state.once_fired.has("ev-voyage-east6-1") \
+		and "ev-voyage-east6-1" in successor.state.legacy.volumes.back().voyage_pages \
 		and context.pending_legacy.is_empty()
 	var ok := death_ui_ok and archive_once_ok and restored_ok \
 		and terminal_locked_ok and inherited_ok

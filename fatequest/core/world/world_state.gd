@@ -28,6 +28,11 @@ var revealed: Dictionary = {}         ## city_id/route_id -> 0..3 intel level
 var unlocked_routes: Array[String] = []
 var learned_divinations: Array[String] = []
 var memory_days: Dictionary = {}       ## encounter id -> first day of meeting
+## Optional personal bookmark, independent of story flags. Leads map an
+## opening event to the places and sources where it was mentioned.
+var pursuit: Dictionary = {}
+var leads: Dictionary = {}
+var notebook: Array = []             ## chronological, language-independent entries
 var flags: Dictionary = {}            ## flag_id -> true
 var city_reputation: Dictionary = {}
 var band_reputation: Dictionary = {}
@@ -100,6 +105,9 @@ func duplicate_state() -> WorldState:
 	s.unlocked_routes = unlocked_routes.duplicate()
 	s.learned_divinations = learned_divinations.duplicate()
 	s.memory_days = memory_days.duplicate()
+	s.pursuit = pursuit.duplicate(true)
+	s.leads = leads.duplicate(true)
+	s.notebook = notebook.duplicate(true)
 	s.flags = flags.duplicate(true)
 	s.city_reputation = city_reputation.duplicate(true)
 	s.band_reputation = band_reputation.duplicate(true)
