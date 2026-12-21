@@ -11,6 +11,8 @@ const BUS_MUSIC := "Music"
 const BUS_AMBIENT := "Ambient"
 const BUS_SFX := "SFX"
 const FOLK_ROOT := "res://assets/audio/folk"
+const CITY_ROOT := "res://assets/audio/cities"
+const CITY_FADE_SEC := 2.5
 const AMB_ROOT := "res://assets/audio/ambient"
 const INTRO_PATH := "res://assets/audio/intro/title_theme.wav"
 const FOLK_LAYERS: PackedStringArray = ["melody", "melody_road", "melody_quiet"]
@@ -58,6 +60,8 @@ var _jdn: int = 0
 var _prev_route_risk: int = 0
 
 var _stem_players: Dictionary = {}
+var _city_players: Array[AudioStreamPlayer] = []
+var _city_player: AudioStreamPlayer
 var _amb_players: Array[AudioStreamPlayer] = []
 var _intro_player: AudioStreamPlayer
 var _intro_tween: Tween
@@ -92,6 +96,13 @@ func _ready() -> void:
 	_song_timer.one_shot = true
 	_song_timer.timeout.connect(_on_song_turn)
 	add_child(_song_timer)
+	# Keep only the arriving and departing performances in memory.
+	for i in 2:
+		var city := AudioStreamPlayer.new()
+		city.bus = BUS_MUSIC
+		city.volume_db = -80.0
+		add_child(city)
+		_city_players.append(city)
 	for c in MUSIC_CULTURES:
 		for layer in (PAIR_LAYERS if c in REGIONAL_PAIRS else LAYERS):
 			for variant in (1 if c in REGIONAL_PAIRS else 2):
@@ -124,7 +135,8 @@ func _exit_tree() -> void:
 		_intro_player.stop()
 		_intro_player.stream = null
 	_intro_active = false
-	for p in _stem_players.values():
+	_city_player = null
+	for p in _stem_players.values() + _city_players:
 		if p is AudioStreamPlayer:
 			(p as AudioStreamPlayer).stop()
 			(p as AudioStreamPlayer).stream = null
@@ -336,6 +348,8 @@ func _schedule_song_turn() -> void:
 	if not _playback_available or _song_timer == null:
 		return
 	_song_timer.stop()
+	if _city_player != null:
+		return
 	var c := _music_culture(_primary_culture())
 	if c in REGIONAL_PAIRS:
 		return
@@ -348,7 +362,7 @@ func _schedule_song_turn() -> void:
 
 
 func _on_song_turn() -> void:
-	if _music_culture(_primary_culture()) in REGIONAL_PAIRS:
+	if _city_player != null or _music_culture(_primary_culture()) in REGIONAL_PAIRS:
 		return
 	_music_variant = 1 - _music_variant
 	if not _playback_available:
@@ -514,11 +528,59 @@ func _seek_stems(offset_sec: float) -> void:
 			p.seek(fmod(offset_sec, 60.0))
 
 
+func _select_city_player() -> AudioStreamPlayer:
+	if _scene_class == SceneDensity.JOURNEY or not _city_id.is_valid_identifier():
+		return null
+	var path := "%s/%s.ogg" % [CITY_ROOT, _city_id]
+	var slot := _city_players[0]
+	for player in _city_players:
+		if player.stream == null:
+			slot = player
+		elif player.stream.resource_path == path:
+			return player
+		elif slot.stream != null and player.volume_db < slot.volume_db:
+			slot = player
+	if not ResourceLoader.exists(path):
+		return null
+	# Use the imported stream (also in exports), outside the permanent stem cache.
+	var take := load(path) as AudioStreamOggVorbis
+	if take == null:
+		return null
+	take.loop = true
+	slot.stop()
+	slot.stream = take
+	slot.volume_db = -80.0
+	slot.play(music_rng(_city_id, _jdn).next() * take.get_length())
+	slot.stream_paused = _port_performing or _voyage_score.playing
+	return slot
+
+
+func _fade_music(player: AudioStreamPlayer, gain: float, duration: float) -> void:
+	# Interpolating dB from silence would hide most of the incoming phrase.
+	var tw := create_tween()
+	_tweens.append(tw)
+	tw.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	tw.tween_property(player, "volume_linear", maxf(gain, 0.0001), duration)
+	if gain <= 0.001:
+		tw.tween_callback(func() -> void:
+			player.stop()
+			if player in _city_players:
+				player.stream = null
+		)
+
+
 func _apply_mix(fade: float) -> void:
 	var scene_gains := SceneDensity.layer_gains(_scene_class)
 	var mood_p := AudioMood.params(_mood)
 	var chosen_folk := folk_layer(_scene_class)
-	var music_weights := _music_mix()
+	var melody := float(scene_gains.get("melody", 0.0)) * float(mood_p.get("melody", 1.0))
+	_city_player = _select_city_player()
+	var city_transition := false
+	for player in _city_players:
+		if player.stream != null:
+			city_transition = true
+			_fade_music(player, melody if player == _city_player else 0.0, minf(fade, CITY_FADE_SEC))
+	var music_weights := _music_mix() if _city_player == null else {}
 	for c in MUSIC_CULTURES:
 		var weight := float(music_weights.get(c, 0.0))
 		var active_layer := "melody" if c in REGIONAL_PAIRS and chosen_folk == "melody_quiet" else chosen_folk
@@ -527,7 +589,7 @@ func _apply_mix(fade: float) -> void:
 			for variant in (1 if c in REGIONAL_PAIRS else 2):
 				var key := "%s:%s:%d" % [c, layer, variant]
 				var p: AudioStreamPlayer = _stem_players[key]
-				var target_lin := weight * float(scene_gains.get("melody", 0.0)) * float(mood_p.get("melody", 1.0))
+				var target_lin := weight * melody
 				if layer != active_layer or variant != active_variant:
 					target_lin = 0.0
 				var target_db := linear_to_db(maxf(target_lin, 0.0001)) if target_lin > 0.001 else -80.0
@@ -538,6 +600,10 @@ func _apply_mix(fade: float) -> void:
 						p.play(0.0)
 						p.stream_paused = _port_performing or _voyage_score.playing
 					p.pitch_scale = float(mood_p.get("pitch", 1.0))
+				if city_transition:
+					if p.playing or p.stream_paused:
+						_fade_music(p, target_lin, minf(fade, CITY_FADE_SEC))
+					continue
 				_fade_player(p, target_db, fade)
 				if target_lin <= 0.001:
 					_stop_after(p, fade + 0.05)
@@ -647,6 +713,6 @@ func _sync_music_pause() -> void:
 	var active := _port_performing or _voyage_score.playing
 	if _song_timer != null:
 		_song_timer.paused = active
-	for player: AudioStreamPlayer in _stem_players.values():
+	for player: AudioStreamPlayer in _stem_players.values() + _city_players:
 		if player.playing or player.stream_paused:
 			player.stream_paused = active

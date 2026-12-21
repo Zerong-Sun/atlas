@@ -4,12 +4,25 @@ Generated / composed per `docs/AUDIO_PLAN.md` §7.
 
 ## Current music routing
 
-East Asia (`east_asia`), West Asia (`islamic`) and Steppe (`steppe`) all use the
-same neutral `intro/title_theme.wav` during gameplay. It also remains the
-opening theme. The three sets of separate folk loops and their older stems
-were removed after listening review. Mixed locations that contain two of
-these cultures route to one shared player, so the same recording is never
-layered twice.
+The opening desk plays `intro/title_theme.wav`. Twenty cities, including
+all twelve metropolises, use individual recorded loops in `cities/<id>.ogg`.
+They share the Music bus with the regional arrangements. Scene and mood
+set the level while the performance continues through same-city visits.
+Journeys and the other cities use regional arrangements. The ambience bus
+continues during minigames and voyage music.
+
+For each city's source and license see [the performance credits](THIRD_PARTY_CREDITS.md#city-performances).
+To rebuild, put the recordings listed in `tools/audio/recitals.json` and
+`tools/audio/city_music.json` in `build/recitals/` and run
+`python3 tools/audio/render_city_music.py` with NumPy and FFmpeg 7
+(libvorbis). Pass city IDs to render a subset. Segment times specify the
+centres of the two joins and the incoming overlap duration in seconds.
+The renderer checks the original hashes, decoded duration, loudness, true
+peak and the sample step across the loop. After `godot --headless --import`,
+run `python3 tools/validate/playtest_local.py tests/smoke_city_music.gd`.
+
+East Asia, West Asia and Steppe use separate town and road scores in
+`voyage/scores/{east_asia,islamic,steppe}-{town,road}.ogg`.
 
 Indian Ocean and Latin retain their own `folk/{culture}/{town,road,quiet}{,_b}.ogg`
 songbooks: 12 stereo 44.1 kHz Vorbis loops. Each has A/B melodies and town,
@@ -18,7 +31,6 @@ two loops and crossfades between scenes.
 
 | Culture | Main instruments | Writing / arrangement |
 |---|---|---|
-| `east_asia`, `islamic`, `steppe` | shared recorder, psaltery and light frame drum | one neutral 40-second loop, identical in these three regions |
 | `indian_ocean` | lossless sitar and tabla strikes | two original Bhairav-inspired melodies; the MP3 tanpura is absent |
 | `latin` | lossless VCSL recorder, plucked psaltery and quiet frame drum | two original D-Dorian-inspired melodies with a light dance pulse |
 
@@ -27,8 +39,6 @@ renders only Indian Ocean and Latin by default and rejects the three removed
 cultures. Scores for the withdrawn cues remain in the script and
 `docs/REGIONAL_MUSIC_SCORE.md` as design history. Source URLs and licenses are
 in `assets/audio/THIRD_PARTY_CREDITS.md` and `tools/audio/samples/`.
-
-For listening to the three shared regions, open `intro/title_theme.wav`.
 
 ## Unused supporting stems (2 cultures × 4 layers × 60s mono OGG)
 
@@ -63,10 +73,9 @@ For listening to the three shared regions, open `intro/title_theme.wav`.
 
 | File | Source and runtime role |
 |---|---|
-| `intro/title_theme.wav` | 40-second stereo 44.1 kHz PCM original melody rendered from recorded VCSL recorder, plucked psaltery and light frame drum by `tools/audio/generate_intro_theme.py`; loops on the opening desk and serves as the shared gameplay theme in East Asia, West Asia and Steppe. The repeating high D5 psaltery accent at beat 2.75 was removed; the remaining low answers fall on beats 1 and 3. |
+| `intro/title_theme.wav` | 40-second stereo 44.1 kHz PCM original melody rendered from recorded VCSL recorder, plucked psaltery and light frame drum by `tools/audio/generate_intro_theme.py`; loops on the opening desk. The repeating high D5 psaltery accent at beat 2.75 was removed; the remaining low answers fall on beats 1 and 3. |
 
-The shared theme has no liturgical or regional identity. Indian Ocean and
-Latin keep separate melody cues. No continuous drone plays under either path.
+The opening theme has no liturgical or regional identity.
 
 Provenance for CC0 downloads: `tools/audio/_cc0_cache/SOURCES.json` (gitignored cache; regenerate via `fetch_cc0.py`).
 

@@ -1,0 +1,275 @@
+{
+  "sources": {
+    "saz": {
+      "file": "saz.mp3",
+      "title": "乌德琴 · Istanbul-Sazendeleri-4",
+      "artist": "Yurdal Tokcan · Istanbul Sazendeleri · recorded by xserra (Xavier Serra)",
+      "source": "https://freesound.org/people/xserra/sounds/126093/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/126/126093_43-hq.mp3",
+      "sha256": "dc7e2a3b81107d26640a7bfede5b21cf59086619a59893ebcce3c142815f57b7",
+      "lowpass": 6500,
+      "kind": "strings"
+    },
+    "group": {
+      "file": "group.mp3",
+      "title": "卡农琴 · Istanbul-Sazendeleri-5",
+      "artist": "Göksel Baktagir · Istanbul Sazendeleri · recorded by xserra (Xavier Serra)",
+      "source": "https://freesound.org/people/xserra/sounds/126094/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/126/126094_43-hq.mp3",
+      "sha256": "87b8db6fdc875534033db1dbbbd6a13b921e5691162bfe229f739128c9e05830",
+      "lowpass": 5700,
+      "kind": "bright"
+    },
+    "sufi2": {
+      "file": "sufi2.mp3",
+      "title": "坦布尔琴 · sufi-2",
+      "artist": "Ruhi Ayangil studio, Istanbul · recorded by xserra (Xavier Serra)",
+      "source": "https://freesound.org/people/xserra/sounds/162199/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/162/162199_43-hq.mp3",
+      "sha256": "d8635edd865018ebd65eb283d724322f7cc707a5fbb60108d73e0f610705e9e0",
+      "lowpass": 6400,
+      "kind": "strings"
+    },
+    "sufi": {
+      "file": "sufi.mp3",
+      "title": "卡农琴与弦鼓合奏 · sufi-5",
+      "artist": "Ruhi Ayangil and ensemble · recorded by xserra (Xavier Serra)",
+      "source": "https://freesound.org/people/xserra/sounds/162204/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "download": "https://cdn.freesound.org/previews/162/162204_43-hq.mp3",
+      "sha256": "8aa90c41d32a01b170b735dd5f5a800b8ff52b544c9d6a1780181acd0ea250bd",
+      "lowpass": 5900,
+      "kind": "bright"
+    }
+  },
+  "cities": {
+    "tauris": {
+      "recording": "santur",
+      "segments": [
+        [
+          2.98,
+          79.82,
+          0.72
+        ]
+      ]
+    },
+    "baldacum": {
+      "recording": "saz",
+      "segments": [
+        [
+          6.01,
+          90.84,
+          0.62
+        ]
+      ]
+    },
+    "ormus": {
+      "recording": "qanun",
+      "segments": [
+        [
+          32.93,
+          78.42,
+          0.84
+        ],
+        [
+          100.07,
+          158.58,
+          0.8
+        ]
+      ]
+    },
+    "samarcanda": {
+      "recording": "sufi2",
+      "segments": [
+        [
+          11.13,
+          140.43,
+          0.8
+        ]
+      ]
+    },
+    "balc": {
+      "recording": "sarod",
+      "segments": [
+        [
+          9.31,
+          164.19,
+          1.2
+        ]
+      ]
+    },
+    "cascar": {
+      "recording": "group",
+      "segments": [
+        [
+          3.07,
+          71.56,
+          0.56
+        ]
+      ]
+    },
+    "cotan": {
+      "recording": "pipa",
+      "segments": [
+        [
+          3.72,
+          110.8,
+          1.2
+        ]
+      ]
+    },
+    "lop": {
+      "recording": "ney",
+      "segments": [
+        [
+          1.01,
+          61.3,
+          1.45
+        ]
+      ]
+    },
+    "chandu": {
+      "recording": "tov",
+      "segments": [
+        [
+          4.27,
+          50.63,
+          0.32
+        ]
+      ]
+    },
+    "cambaluc": {
+      "recording": "qinlive",
+      "segments": [
+        [
+          24.43,
+          329.35,
+          1.64
+        ]
+      ]
+    },
+    "kinsay": {
+      "recording": "geese",
+      "segments": [
+        [
+          11.98,
+          416.68,
+          1.6
+        ]
+      ]
+    },
+    "zayton": {
+      "recording": "zheng",
+      "segments": [
+        [
+          26.26,
+          108.05,
+          0.7
+        ],
+        [
+          142.4,
+          192.94,
+          0.85
+        ]
+      ]
+    },
+    "suju": {
+      "recording": "wine",
+      "segments": [
+        [
+          7.51,
+          147.49,
+          1.15
+        ]
+      ]
+    },
+    "venice": {
+      "recording": "lutes",
+      "segments": [
+        [
+          41.51,
+          165.79,
+          0.8
+        ],
+        [
+          185.56,
+          287.82,
+          0.85
+        ],
+        [
+          312.1,
+          420.64,
+          0.85
+        ],
+        [
+          448.74,
+          566.65,
+          0.85
+        ]
+      ]
+    },
+    "genoa": {
+      "recording": "viol",
+      "segments": [
+        [
+          12.24,
+          110.38,
+          0.55
+        ]
+      ]
+    },
+    "florence": {
+      "recording": "dream",
+      "segments": [
+        [
+          6.55,
+          127.96,
+          1.6
+        ]
+      ]
+    },
+    "london": {
+      "recording": "flow",
+      "segments": [
+        [
+          18.7,
+          187.3,
+          1.6
+        ]
+      ]
+    },
+    "constantinopolis": {
+      "recording": "sufi",
+      "segments": [
+        [
+          9.09,
+          128.57,
+          0.7
+        ]
+      ]
+    },
+    "varanasi": {
+      "recording": "alap",
+      "segments": [
+        [
+          16.9,
+          358.9,
+          1.9
+        ]
+      ]
+    },
+    "melibar": {
+      "recording": "kalyani",
+      "segments": [
+        [
+          8.7,
+          276.1,
+          1.8
+        ]
+      ]
+    }
+  }
+}

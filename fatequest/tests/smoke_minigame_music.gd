@@ -35,7 +35,7 @@ func _run() -> void:
 func _play() -> void:
 	var director := root.get_node("AudioDirector")
 	director.set_place({"id":"ormus", "culture":"islamic"}, {"scene":{"bg":"monsoon-port"}})
-	var town: AudioStreamPlayer = director._stem_players["islamic:melody_road:0"]
+	var town: AudioStreamPlayer = director._city_player
 	var bed: AudioStreamPlayer = director._amb_players[0]
 	await create_timer(0.25).timeout
 	check(town.playing and bed.playing, "town and harbour audible before entry")
