@@ -2,30 +2,31 @@
 unit: venice
 lang: zh
 source: en
-source_rev: 4db413ceef75
+source_rev: 8ce049584672
 status: draft
+
 stamps:
   city.venice.market.desc: 5a3d9108bbd4
   city.venice.market.name: 9046c8fd217d
   city.venice.name: b46aa4c8e9d8
   port.venice.act0: 0d31441c8409
-  port.venice.act0.result: 4ff7f6bd4c0f
+  port.venice.act0.result: 1354394a0089
   port.venice.act1: 3f11038f1a89
   port.venice.act1.result: d098bba7a20c
   port.venice.ask: ba989a9fc33e
-  port.venice.ask.result: 9601d9802b67
+  port.venice.ask.result: c48a6619f1a5
   port.venice.finish: 452d79fa263c
   port.venice.finish.result: 395f8ae08cc1
   port.venice.labor: f260ca61b998
-  port.venice.labor.result: 20b9bd59f382
+  port.venice.labor.result: 638b5e444e16
   port.venice.later: d6fc03348784
   port.venice.order: 0b98c1bd943b
   port.venice.return: 2e9c645e5d14
   port.venice.scene: 0289f9098c2b
   port.venice.sell: 9f304373e24a
-  port.venice.sell.result: c61f1c463b60
+  port.venice.sell.result: 394b6bfb4fc1
   port.venice.story: 9b2190c28762
-  port.venice.terms: 000ad0f5fe3e
+  port.venice.terms: cf0feb832d78
 ---
 
 ## city.venice.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.venice.act0.result
 
-第七扇窗伸出一根长竿，挑下来一盏坏灯。箱里那十二盏跟它一模一样。
+沿河喊到嗓子发哑，第七扇窗总算伸出一根竿，挑下一盏破灯。“这盏叫风打碎了，订十二盏是给整排水门换新的。”船夫收了货钱，分给你两银。
 
 ## port.venice.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.venice.ask.result
 
-你在图上标出了米兰。
+“去米兰，先上岸找运布的车。你报住处的时候说清楚要走陆门，别叫我弟弟又把人送回水上。”船夫用湿手指在图上给你划出这段路。
 
 ## port.venice.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.venice.labor.result
 
-打烊时，秤盘上放着你的工钱。
+一天称了三批香料。你拿到工钱，船厨端着汤又来了一趟，这回要你替他尝。
 
 ## port.venice.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.venice.sell.result
 
-掌柜划掉了这笔订单。
+掌柜验过胡椒便付清货款。船厨跟在后头，只肯先取半勺。“昨天船上可没人说我的汤淡。”
 
 ## port.venice.story
 
 水门外的灯
 
 ## port.venice.terms
+
+船厨说汤里缺胡椒，掌柜舀了一勺尝，自己先跑来补货。
 
 只收一份胡椒，验过货，当面付 18 银。若没带货，替铺子看一天秤也能领 1 银。

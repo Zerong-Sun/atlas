@@ -31,6 +31,7 @@ func _init() -> void:
 	var endings := {}
 	var cities := {}
 	var visited := {}
+	I18n.load_lang("zh")
 	for start in db.get_table("events"):
 		if not start.id.begins_with("ev-voyage-") or not start.id.ends_with("-1"):
 			continue
@@ -41,6 +42,7 @@ func _init() -> void:
 				s.jdn = GameDate.from_gregorian(1292, 5, 1).jdn
 				s.coins = 1000000
 				var scene: Dictionary = start
+				var previous := {}
 				s.city = start.when.cities[0]
 				for stage in 5:
 					var city := db.get_record(s.city)
@@ -51,7 +53,13 @@ func _init() -> void:
 					if stage > 0:
 						var hint := Guide.next_step(s, city, db, cond, travel, {}, 5)
 						check(hint.get("site") == scene.id, scene.id + " guide")
+						check(Logbook.previous_choice(scene, s, db) == previous, scene.id + " remembered choice")
+						check(hint.get("evidence") == previous.label, scene.id + " evidence")
+						var task: String = hint.get("task", "")
+						check(I18n.has(task) and I18n.t(previous.resultText).get_slice("\n\n", 1).contains(I18n.t(task)),
+							scene.id + " same instruction after travel")
 					var pick := first if stage == 0 else (turn if stage == 3 else 0)
+					previous = scene.choices[pick]
 					check(machine.choose(scene, pick, s, rng).resolved, scene.id)
 					check(scene not in machine.candidates("site", s), scene.id + " once")
 					s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
@@ -80,6 +88,7 @@ func _init() -> void:
 					var dest: String = scene.when.cities[0]
 					var step := Guide.next_step(s, city, db, cond, travel, {}, 5)
 					check(step.get("destination") == dest, scene.id + " route")
+					check(step.get("task") == Guide.FirstFour.task_key(scene.id), scene.id + " task before travel")
 					# Use real fares, seasons and compatible transport. The travel tests
 					# exercise incidental road encounters separately from the city arcs.
 					var arrived := false

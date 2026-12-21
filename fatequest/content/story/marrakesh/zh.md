@@ -2,8 +2,9 @@
 unit: marrakesh
 lang: zh
 source: en
-source_rev: cd9695aad5b0
+source_rev: 12a756bc75d2
 status: draft
+
 stamps:
   city.marrakesh.market.desc: b3d08eea817c
   city.marrakesh.market.name: 4ad9268be883
@@ -13,19 +14,19 @@ stamps:
   port.marrakesh.act1: 9f368eb55f9d
   port.marrakesh.act1.result: 12f496b10909
   port.marrakesh.ask: ef1d77db2ff8
-  port.marrakesh.ask.result: 9bee5fa3f369
+  port.marrakesh.ask.result: b6e61c9209a5
   port.marrakesh.finish: a9ff27e08c0d
   port.marrakesh.finish.result: 4c6a8d93103d
   port.marrakesh.labor: f260ca61b998
-  port.marrakesh.labor.result: 20b9bd59f382
+  port.marrakesh.labor.result: f7173f3acb5f
   port.marrakesh.later: c2e48acf1317
   port.marrakesh.order: 1f3b48a43285
   port.marrakesh.return: deed68709de5
-  port.marrakesh.scene: ea5f0745edf7
+  port.marrakesh.scene: 610a6d33daa3
   port.marrakesh.sell: 6465c24cf763
-  port.marrakesh.sell.result: c61f1c463b60
+  port.marrakesh.sell.result: 808a2febf740
   port.marrakesh.story: 8e41070c0259
-  port.marrakesh.terms: ee61509ab981
+  port.marrakesh.terms: da515e33973f
 ---
 
 ## city.marrakesh.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.marrakesh.ask.result
 
-你在图上标出了非斯。
+园丁用树枝在湿地上画出非斯的方向，又折了几段小枝，替你标出前路有树荫可歇的地方。
 
 ## port.marrakesh.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.marrakesh.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你看秤一日，园丁也在铺前坐到日落。领过工钱，你替他把刚点着的灯提到风吹不着的墙根。
 
 ## port.marrakesh.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.marrakesh.scene
 
-一棵老树昨夜倒了。两个园丁原本等树影碰到石头就换水，如今只剩半截树桩。
+老树昨夜倒了。两个园丁向来等树影碰到石头才轮换引水，如今只剩半截树桩。谁也不肯先开闸。
+
+小苗已经蔫了，两人凑出两银，请你先从井里搬水应急。一个孩子扛来长杆。“把它插在树桩旁边，咱们重新等一次影子行不行？”
 
 ## port.marrakesh.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.marrakesh.sell.result
 
-掌柜划掉了这笔订单。
+掌柜付清油钱，把灯添满。园丁朝太阳举起来看看，又请他匀一点给隔壁守后半夜的人。
 
 ## port.marrakesh.story
 
 影子过了石头
 
 ## port.marrakesh.terms
+
+园丁今夜要守着水口，向铺里借了盏灯，一晃才知道灯里连一滴油也没有。
 
 只收一份橄榄油，验过货，当面付 14 银。若没带货，替铺子看一天秤也能领 1 银。

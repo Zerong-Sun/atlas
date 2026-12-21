@@ -2,7 +2,7 @@
 unit: tauris
 lang: zh
 source: en
-source_rev: ed54ebff23d7
+source_rev: 1723577973a4
 status: draft
 notes: >
   据游记中的商贸与果园描写取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/tauris.md。
@@ -35,11 +35,11 @@ stamps:
   ev.tauris.entry.title: f681b46d9e67
   ev.ev_tauris_entry.choice_1_result: ed8bd2f8749c
   ev.ev_tauris_entry.choice_2_result: f73c76d00a2b
-  ev.ev_tauris_entry.choice_3_result: 7f7e7ceb83a4
+  ev.ev_tauris_entry.choice_3_result: 4b5242c21e7a
   ev.ev_tauris_mentor_tarot.choice_1_result: 22345c6ee28d
-  ev.ev_tauris_mentor_tarot.choice_2_result: 10115fe44637
+  ev.ev_tauris_mentor_tarot.choice_2_result: 66888a35299f
   ev.ev_tauris_mentor_tarot.choice_3_result: 8cff8ce71ab9
-  ev.ev_tauris_mentor_astrodice.choice_1_result: ee946b0fb6ee
+  ev.ev_tauris_mentor_astrodice.choice_1_result: f4593c69be82
   ev.ev_tauris_mentor_astrodice.choice_2_result: 74ab62e22d8d
   ev.ev_tauris_a.choice_1_result: ecdf06f49d7b
   ev.ev_tauris_a.choice_2_result: fc0bc290f123
@@ -51,19 +51,19 @@ stamps:
   ev.ev_tauris_c.choice_2_result: ed1d486aa87c
   ev.ev_tauris_c.choice_3_result: 45d7158b9171
   ev.ev_tauris_consequence_a.title: 7c3f7880072b
-  ev.ev_tauris_consequence_a.body: 14cc6a07d7a3
+  ev.ev_tauris_consequence_a.body: b9b4b08ab51f
   ev.ev_tauris_consequence_a.choice_1: e962401781e1
   ev.ev_tauris_consequence_a.choice_1_result: 7372a5eee857
   ev.ev_tauris_consequence_a.choice_2: a0d870021096
-  ev.ev_tauris_consequence_a.choice_2_result: b52e06b611eb
+  ev.ev_tauris_consequence_a.choice_2_result: ac06d2f0a499
   ev.ev_tauris_consequence_a_resolution.title: 3a03f47e0911
-  ev.ev_tauris_consequence_a_resolution.body: 37fd2bbdeacf
+  ev.ev_tauris_consequence_a_resolution.body: 151d2eac2569
   ev.ev_tauris_consequence_a_resolution.choice_1: 8175bd8df3c7
   ev.ev_tauris_consequence_a_resolution.choice_1_result: cd5bb9679969
   ev.ev_tauris_consequence_b.title: bba449947c60
   ev.ev_tauris_consequence_b.body: c06b08eeb406
   ev.ev_tauris_consequence_b.choice_1: d14307c108da
-  ev.ev_tauris_consequence_b.choice_1_result: 148bea764cb2
+  ev.ev_tauris_consequence_b.choice_1_result: 8f003c05a59b
   ev.ev_tauris_consequence_b.choice_2: 2007cc046a79
   ev.ev_tauris_consequence_b.choice_2_result: 907c28a0338c
   ev.ev_tauris_consequence_b_resolution.title: 53173c6740ed
@@ -73,7 +73,7 @@ stamps:
   ev.ev_tauris_a_merchants_followup.title: e3f4d736f0e2
   ev.ev_tauris_a_merchants_followup.body: 2b20ef524029
   ev.ev_tauris_a_merchants_followup.choice_1: 67990a1987e4
-  ev.ev_tauris_a_merchants_followup.choice_1_result: cedc289b828d
+  ev.ev_tauris_a_merchants_followup.choice_1_result: 209720d55465
   ev.ev_tauris_a_merchants_followup.choice_2: d089a825c2a0
   ev.ev_tauris_a_merchants_followup.choice_2_result: a514141428e7
   ev.ev_tauris_a_merchants_followup.choice_3: 25d0883068a8
@@ -83,15 +83,15 @@ stamps:
   ev.ev_tauris_b_followup.choice_1: 7acfd6eef814
   ev.ev_tauris_b_followup.choice_1_result: e0719371fb28
   ev.ev_tauris_b_followup.choice_2: fc2e6beaf55a
-  ev.ev_tauris_b_followup.choice_2_result: 8093e0b51552
+  ev.ev_tauris_b_followup.choice_2_result: 0160ea5bffb2
   ev.ev_tauris_b_followup.choice_3: 79770fb85737
   ev.ev_tauris_b_followup.choice_3_result: 15a3dd0d0701
   ev.ev_tauris_c_followup.title: c880fe6de230
-  ev.ev_tauris_c_followup.body: c7d75fc6fb7b
+  ev.ev_tauris_c_followup.body: 3ea05f072ead
   ev.ev_tauris_c_followup.choice_1: 751a432f65d9
   ev.ev_tauris_c_followup.choice_1_result: 07dea82397ad
-  ev.ev_tauris_c_followup.choice_2: 79238eed7ff9
-  ev.ev_tauris_c_followup.choice_2_result: ee060580994c
+  ev.ev_tauris_c_followup.choice_2: 049df78d2f5b
+  ev.ev_tauris_c_followup.choice_2_result: a7b8a300d770
   ev.ev_tauris_c_followup.choice_3: 53c5cde71295
   ev.ev_tauris_c_followup.choice_3_result: d018a8171c6c
   ev.ev_tauris_mentor_followup.title: c502d332f781
@@ -99,7 +99,7 @@ stamps:
   ev.ev_tauris_mentor_followup.choice_1: 9bbf2ce6b439
   ev.ev_tauris_mentor_followup.choice_1_result: 17e59722c709
   ev.ev_tauris_mentor_followup.choice_2: 40252a70a36f
-  ev.ev_tauris_mentor_followup.choice_2_result: 05d1931f9a0a
+  ev.ev_tauris_mentor_followup.choice_2_result: 032984c50106
   ev.ev_tauris_mentor_followup.choice_3: 89ea15704687
   ev.ev_tauris_mentor_followup.choice_3_result: 923a9f1f1a7c
   ev.ev_tauris_mentor_astrodice_followup.title: 4917949034df
@@ -107,7 +107,7 @@ stamps:
   ev.ev_tauris_mentor_astrodice_followup.choice_1: 6c97832d785b
   ev.ev_tauris_mentor_astrodice_followup.choice_1_result: 29798cc19be1
   ev.ev_tauris_mentor_astrodice_followup.choice_2: cff2057b3c05
-  ev.ev_tauris_mentor_astrodice_followup.choice_2_result: 47f1f7a7197a
+  ev.ev_tauris_mentor_astrodice_followup.choice_2_result: e0317a5a877d
   ev.ev_tauris_mentor_astrodice_followup.choice_3: ff3e9dd66bfb
   ev.ev_tauris_mentor_astrodice_followup.choice_3_result: e34843f042a5
   ev.ev_tauris_consequence_a_resolution.choice_2: 98420fd43761
@@ -258,9 +258,7 @@ stamps:
 
 ## ev.ev_tauris_entry.choice_3_result
 
-法拉数完钱，立刻雇了个骑手。傍晚你来取钢，撞见一个跛脚青年正给骡子裹伤。
-
-“姐，找我的人也得派人去找吗？”
+法拉数完钱，立刻雇了骑手。傍晚你来取钢，跛脚青年正在给骡子裹伤。“山口翻车，我割绳救它，它倒先回来报信了。”门外马蹄响，他望望姐姐。“找我的人也得派人去找吗？”
 
 ## ev.ev_tauris_mentor_tarot.choice_1_result
 
@@ -268,7 +266,7 @@ stamps:
 
 ## ev.ev_tauris_mentor_tarot.choice_2_result
 
-你付给骰师 70 银。第七天，你已经能读懂三枚骰子的组合。他让你自己挑个问题。
+你付给骰师 70 银。第七天，你已经能读懂三枚骰子的组合。门口有人在招同行南下的客人，骰师挪开桌上的钱，给你腾地方掷骰。“想跟他们走？”
 
 ## ev.ev_tauris_mentor_tarot.choice_3_result
 
@@ -276,7 +274,7 @@ stamps:
 
 ## ev.ev_tauris_mentor_astrodice.choice_1_result
 
-收下 70 银，他把你从地上拉起来。“第一课，找只盘子。”七天后，轮到你独自解骰了。
+收下 70 银，他把你从地上拉起来。“第一课，找只盘子。”七天后你已能独自解骰。门口有人约你南下，骰师把盘子擦了擦。“拿这趟行程试试？”
 
 ## ev.ev_tauris_mentor_astrodice.choice_2_result
 
@@ -324,13 +322,11 @@ stamps:
 
 ## ev.ev_tauris_consequence_a.body
 
-“山口翻了车。牲口挤在一处，法拉的弟弟怕压死人，把绳子全割了。手上缝了六针，还亲自赶车回来。”
+车上跳下个裹着手的年轻人，一瘸一拐往集市走。掮客达乌德说，“法拉的弟弟，正赶去跟姐姐报平安。山口翻了车，他割绳把牲口放开，救了车主一命，手上缝了六针。”
 
-掮客达乌德从车底摸出一封信。蜡印裂开，露出半行字。
+达乌德从车底摸出一封信，蜡印摔裂了，露出半行字。“……见信请付来人……”
 
-“……见信请付来人……”
-
-达乌德把信往你袖里一塞。“跑一趟，分你一半。”
+他把信往你袖子里一塞。“车主写的。你替我去领钱，咱俩平分。”
 
 ## ev.ev_tauris_consequence_a.choice_1
 
@@ -346,7 +342,7 @@ stamps:
 
 ## ev.ev_tauris_consequence_a.choice_2_result
 
-寄信人当面撕了信。碎纸里露出后半行：“……所欠七根驮绳的工钱。”
+车主当面撕掉破了蜡印的信，重写一封，指名只许绳匠去领七根驮绳的工钱。达乌德站在一旁，再没提平分的事。
 
 ## ev.ev_tauris_consequence_a_resolution.title
 
@@ -354,11 +350,11 @@ stamps:
 
 ## ev.ev_tauris_consequence_a_resolution.body
 
-寄信人读完信，笑得直咳嗽。
+车主读出被蜡挡住的半行。“凭信到钱铺，领七根驮绳的工钱。这是给绳匠的，他儿子替我送信，翻车时摔丢了。”
 
-“七根绳子的工钱，他还想分一半？那孩子割绳救了我一命。劳驾，帮我在下面添一句。”
+他当着见证人的面添了句，“再付七根新绳的钱，送去给法拉的弟弟。他救了我的命，总不能还叫他赔绳子。”
 
-他当着两个见证人的面，把欠绳匠的钱翻了一倍，重新封好信。院外，传信人已经上了马。
+院外，送信的年轻人已经上了马。
 
 ## ev.ev_tauris_consequence_a_resolution.choice_1
 
@@ -384,7 +380,7 @@ stamps:
 
 ## ev.ev_tauris_consequence_b.choice_1_result
 
-东巷尽头果然是堵墙。墙后传来一声响亮的驴叫。
+你沿着湿手指画出的路线走到东巷。尽头果然是堵墙，墙后偏传来骡子刨地的声音，一下紧跟着一下。
 
 ## ev.ev_tauris_consequence_b.choice_2
 
@@ -432,7 +428,7 @@ stamps:
 
 ## ev.ev_tauris_a_merchants_followup.choice_1_result
 
-报达商人沿河画出泰西封的位置。“看见两棵树就往河边拐。那口井，咱们绕开。”
+报达商人把两幅图拼在一起。“去泰西封，走有两棵树的那头。沿河往上走，坟旁那口井咱们绕开。”另一个商人按住坟旁的圆圈。“我下去过的就是这口。”
 
 ## ev.ev_tauris_a_merchants_followup.choice_2
 
@@ -476,7 +472,7 @@ stamps:
 
 ## ev.ev_tauris_b_followup.choice_2_result
 
-书记掀起税簿一角，露出下面的行程图。你刚找到尼尼微，簿子就啪地合上了。
+书记掀起税簿一角，露出商队画的路图。“往西南找去尼尼微的车队，他们今天在税棚前等我。瞧，图上这条线，在河边打了个弯。”
 
 ## ev.ev_tauris_b_followup.choice_3
 
@@ -494,9 +490,9 @@ stamps:
 
 你和希琳摸黑找到上游。闸板上压着一块大石，石头上坐着个满脸泥的姑娘。
 
-“我家的石榴都裂了。借半夜水，成不成？”
+“我家果园等了好几天水，石榴都裂了。借半夜水，成不成？”
 
-希琳把灯递给你。“天亮去伊斯帕罕的车就走。你要赶车，路上的干粮我也装好了。要是肯再留一天，帮我俩分个时辰。”
+希琳把灯递给你。“天亮去伊斯法罕的车就走。要赶车，干粮我装好了。要是肯再留一天，帮我俩分个时辰。”
 
 ## ev.ev_tauris_c_followup.choice_1
 
@@ -508,11 +504,11 @@ stamps:
 
 ## ev.ev_tauris_c_followup.choice_2
 
-请希琳指给你看去伊斯帕罕的路
+请希琳指一指去伊斯法罕的路
 
 ## ev.ev_tauris_c_followup.choice_2_result
 
-希琳把灯举高。远处一串火光刚刚动起来。“跟上最后那盏。车队去伊斯帕罕。”
+希琳把灯举高。远处一串火光刚刚动起来。“跟上最后那盏。车队去伊斯法罕，出园门就能追上。”
 
 ## ev.ev_tauris_c_followup.choice_3
 
@@ -548,7 +544,7 @@ stamps:
 
 ## ev.ev_tauris_mentor_followup.choice_2_result
 
-一个老船客告诉你忽鲁谟斯在哪儿。他还记得，那人一到海边就把鞋脱了。
+老船客用指头在海图上点了点忽鲁谟斯。“到这儿他就脱了鞋，说得把脚浸在海里，才算真到了。他还叫我回来告诉露琪娅，说他总算比她先看见海了。”
 
 ## ev.ev_tauris_mentor_followup.choice_3
 
@@ -584,7 +580,7 @@ stamps:
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_2_result
 
-船客把盘子翻过来，在盘底的面粉上给你画出了南下忽鲁谟斯的路。
+船客翻过盘子，在盘底的面粉上画了条南路。“去忽鲁谟斯，先往南跟着运珠子的车走。跟上了你自己问路，省得说我为赢赌钱故意指错。”
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_3
 

@@ -21,17 +21,17 @@ Who gets the pepper?
 
 ## ev.zayton.entry.body
 
-“Guess how much of that shipload my uncle gets.”
+“Guess how much of that shipload of pepper my uncle gets.”
 
-The soup seller scatters a hundred peppercorns on the table. Ten go to customs and forty-four to the shipowner.
+The soup seller counts out a hundred peppercorns. Ten for customs, forty-four for the shipowner.
 
 “He gets the rest?”
 
-“He works a pole.” She drops one into the broth.
+“That’s the merchant’s. Uncle works a pole for wages.” She drops a grain in the broth.
 
-A shout goes up at the gate. The owner claims a man is missing and means to hold back the whole crew’s pay. The girl tears off her apron.
+Shouting at the gate. The owner says there’s one more name on the outward register than men ashore. Until they account for him, nobody gets paid.
 
-“I’m A-He. Two days in that queue if you want to declare. There’s a door behind the stove if you want out. Or come help me get Uncle paid. We might still catch the painter.”
+“I’m A-He. To declare, join the end of that line. Two days at least. Slip out behind the stove and you’ll have to dodge Guo on patrol.” She pulls off her apron. “I need the painter’s help to get Uncle paid. Coming?”
 
 ## ev.zayton.entry.choice.customs
 
@@ -299,7 +299,7 @@ The bolt drops behind you. “Another one through without declaring!” The soup
 
 ## ev.ev_zayton_entry.choice_3_result
 
-By sunset you know every alley on the quay. Her uncle finally finds Wu asleep under an upturned skiff.
+Uncle takes you halfway round the harbour before you find Wu napping under an overturned skiff. “A-He’s checking the register. My guest wants a way out of port. Can you wake up for that?”
 
 ## ev.ev_zayton_jiaobei_ask.choice_1_result
 
@@ -351,7 +351,7 @@ Bamboo strikes stone. In the hush you can hear each wave breaking on the quay.
 
 ## ev.ev_zayton_mazu.choice_3_result
 
-“The bow line,” blurts a sailor. Ling turns to thank the goddess as an argument erupts behind her.
+“Bow line.” Wu pulls the sailor into the light. “And who told me last night it would last another trip?” Ling turns to thank the goddess. Behind her the men are already reckoning how much hemp they’ll need.
 
 ## ev.ev_zayton_mentor.choice_1_result
 
@@ -367,15 +367,15 @@ For two days Lin finds every question too long. On the third she puts the blocks
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_1_result
 
-The officer matches the seals and nods. You have your copy back just as the door swings shut.
+The officer lines up the chipped corner with the sample and presses a whole red seal beside it. “Now they’ll know it at both ends.” The bolt slides home as you take the paper.
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_2_result
 
-It takes a day to catch the tiny nick in the corner. You tuck the copy into your journal and mark which seal is which.
+Next morning you return for the second seal. While it dries you copy both stamps and label them as the porter suggests, “Declared” and “Checked”. The little chip takes three tries.
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_1_result
 
-The night clerk takes the sodden paper through a crack in the door. “I’d know Guo’s hand even in a pulp.”
+The night clerk takes the wet paper. “I’d know Guo’s hand even soaked to pulp.” He checks the sum in the night book and writes a fresh receipt.
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_2_result
 
@@ -383,7 +383,7 @@ It takes all day to dry. Half of Guo’s name appears backwards on the facing pa
 
 ## ev.ev_zayton_ledger_consequence.choice_1_result
 
-He blows the ink dry and folds your copy in two. On the back he’s listed every change of mount on the way to Kinsay.
+The clerk stamps and folds your copy. “North gate for Kinsay. I’ve listed the stops to change porters on the back. Wait, get the seal checked next door before you leave port. Hurry!”
 
 ## ev.ev_zayton_ledger_consequence.choice_2_result
 
@@ -403,7 +403,9 @@ A second seal
 
 ## ev.ev_zayton_ledger_consequence_resolution.body
 
-The harbour office is closing. A notice urges anyone taking a copy out of port to have the seal checked. The porter snuffs the first lamp.
+The harbour office is closing. Two sample seals hang on the door, one chipped, one whole.
+
+“Customs has a chip out of theirs. They may not recognise it up north.” The porter snuffs a lamp. “Copies going out of port need matching against the sample and a second stamp!”
 
 ## ev.ev_zayton_ledger_consequence_resolution.choice_1
 
@@ -419,7 +421,7 @@ A soggy receipt
 
 ## ev.ev_zayton_watch_consequence_resolution.body
 
-Guo has barely left when water cascades through the window. Half the receipt is soaked. There’s still light in the harbour office and the ink is still legible.
+Guo has barely left when water cascades through the window. On the sodden receipt for your late declaration “twelve silver” is still clear, but Guo’s signature is spreading. There’s light in the office yet.
 
 ## ev.ev_zayton_watch_consequence_resolution.choice_1
 
@@ -455,7 +457,7 @@ Miao takes the money this time. Zheng ties the sacks together, still muttering a
 
 ## ev.ev_zayton_harbour_followup.choice_2_result
 
-Zheng spreads an old chart over the sack and traces the passage to Champa. By the time he gets to headwinds he can look you in the eye again.
+“Wait for a steady north wind to carry you south to Chamba.” Zheng spreads an old chart over the sack. “Go round the outside of this bank. That ink stroke’s where I grounded on my first run.”
 
 ## ev.ev_zayton_harbour_followup.choice_3
 
@@ -505,7 +507,9 @@ Stay a day to hear the rules of surety
 
 ## ev.ev_zayton_fanfang_followup.choice_4_result
 
-By supper the next day Farid has decided. “I’ll feed a guest, but nobody gets a bed.” A scholar at the next table laughs and waves you over to see his collection of tall tales.
+At supper next day Farid produces the silk order. Qing reads the last line. “If the guest fails to pay, Farid will.”
+
+“Next time I’ll have the interpreter read that line three times before I put my thumb to it.” A scholar at the next table slides over some pages. “These fellows left thumbprints too. See if you’d believe them.”
 
 ## ev.ev_zayton_mazu_followup.title
 
@@ -513,9 +517,9 @@ Waiting for a new line
 
 ## ev.ev_zayton_mazu_followup.body
 
-Wu sends for a new line. Only now does Ling light her incense.
+Wu teases the rotten strands apart. “Bow line. I only checked the outside last night.” He sends for a new one and orders the crew to stay tied up until it’s fitted.
 
-“I asked her to keep him here. Is it too late to change my mind?”
+Only then does Ling light her incense. “I asked the goddess to keep him ashore. Is it too late to change my mind?”
 
 ## ev.ev_zayton_mazu_followup.choice_1
 
@@ -547,7 +551,7 @@ Your turn to read
 
 ## ev.ev_zayton_mentor_followup.body
 
-The last slip is the weary bird again. Lin packs everything away except one lamp. “Tonight you read it for yourself.”
+The weary bird returning to the woods again. Lin packs up, leaving one lamp. “We started with this slip. What does it mean for someone setting out? Today you’re in my seat. Tell me what you plan to do.”
 
 ## ev.ev_zayton_mentor_followup.choice_1
 
@@ -587,7 +591,7 @@ Fold the answer into a charm
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_1_result
 
-She ties the paper with red thread. “If that question comes back to you, open it.”
+“Just this. Should I leave today?” Only when you finish does Lin let you cast the blocks. She records your question and the way the blocks fell and ties the slip with red thread. “Read it in a few days. Keep the question the same.”
 
 ## ev.ev_zayton_mentor_jiaobei_followup.choice_2
 

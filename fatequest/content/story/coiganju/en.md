@@ -15,7 +15,7 @@ Coiganju
 
 ## ev.coiganju.entry.body
 
-At Coiganju southern goods change to northern boats. Agents hire foreign interpreters but guard their own hand signals.
+Three fingers go up on a northern boat at Huai'an. The southern crew shake their heads. Both want you to interpret. “Find out if that price is for one barrel or the whole load!”
 
 ## ev.coiganju.entry.choice.look
 
@@ -43,7 +43,7 @@ Counting cord
 
 ## ev.ev_gap_coiganju.body
 
-How many crates fit on a cord?
+Rain blurs the clerk’s tally. An old porter hands him a knobbly cord. “Been tying knots since the first chest came off. Guess which ones count for ten.”
 
 ## ev.ev_gap_coiganju.choice.route
 
@@ -51,7 +51,7 @@ Ask about Tiju (Taizhou)
 
 ## ev.ev_gap_coiganju.choice.route_result
 
-You mark the turn on your map.
+“The Tiju boat’s still unloading.” The porter stretches the cord towards a channel behind the depot. “Out that way with the salt boats.”
 
 ## ev.ev_gap_coiganju.choice.scene
 
@@ -67,7 +67,9 @@ Homing lamp
 
 ## ev.coiganju.lantern.body
 
-The borrower recalls only a fish shadow.
+Someone lent the watchman a lantern to find his keys last night. Now he has the keys and can’t remember which house lent him the light.
+
+“This paper tail was whole last night. You should have seen the size of that fish on their wall.”
 
 ## ev.coiganju.lantern.choice.return
 

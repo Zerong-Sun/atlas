@@ -15,7 +15,7 @@ Semenat
 
 ## ev.semenat.entry.body
 
-Pilgrims and sailors crowd Somnath. Florists show strangers the turns with garlands.
+Pilgrims and sailors in Somnath pull you opposite ways when you ask directions. A florist lays a garland in curves on the ground. “Show me here, both of you. Let's see how far apart you are.”
 
 ## ev.semenat.entry.choice.look
 
@@ -43,7 +43,7 @@ Floating basket
 
 ## ev.semenat.site_gap.body
 
-A leaf basket floats in a basin.
+A hawker sets a leaf basket in a basin and loads it with two fruits. The skipper buying baskets watches, then reaches inside. “Still dry in there?”
 
 ## ev.semenat.site_gap.choice.route
 
@@ -51,7 +51,7 @@ Ask about cargo
 
 ## ev.ev_semenat_site_gap.choice_1_result
 
-He points to fruit boats for Tana.
+“Fruit. The boats for Tana leave from over there. Let the bottoms leak and I’ll have a shipful of pickled fruit by the time we arrive.”
 
 ## ev.semenat.site_gap.choice.interact
 
@@ -67,7 +67,9 @@ River of oil
 
 ## ev.semenat.lamps.body
 
-Temple lamps spill to one side.
+Two children setting out supper in front of the temple race to bring the lamp stand. One leg is short and the oil runs to one side.
+
+“Who put that short leg back on? Quick, fetch a sliver of wood from the hearth!”
 
 ## ev.semenat.lamps.choice.shelf
 

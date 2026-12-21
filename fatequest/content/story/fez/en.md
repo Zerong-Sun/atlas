@@ -39,7 +39,7 @@ Ask the way to Tangier
 
 ## port.fez.ask.result
 
-You mark Tangier on the map.
+A borrower points to Tangier on the last page. “I copied every stop but the one I slept through.” A companion fills the gap and you get the whole road.
 
 ## port.fez.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.fez.labor.result
 
-Your pay sits on the scales at closing.
+You take home your day's pay. Two people are still filling out the first receipt, pen tips almost colliding.
 
 ## port.fez.later
 
@@ -71,7 +71,9 @@ A poor fit
 
 ## port.fez.scene
 
-A bookseller fits half a receipt against yours. The jagged edges match. The book titles differ by one word.
+A bookseller asks your opinion. A student’s book differs by one word from his half receipt. The torn edges fit perfectly.
+
+“Twin volumes. I worried I’d mixed them up. I’ll pay you to check the opening dates. Or find the students who borrowed that day and arrange a swap.”
 
 ## port.fez.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 16 silver
 
 ## port.fez.sell.result
 
-The buyer crosses the order off the list.
+The longest title just fits across the sheet. The bookseller pays and reaches for the borrower's pen.
 
 ## port.fez.story
 
 Half a receipt
 
 ## port.fez.terms
+
+A bookseller needs loan receipts wide enough to cut in two. His scraps won't hold even a title.
 
 One lot of Paper wanted. Pay on inspection, 16 silver. A day at the scales pays 1 silver instead.

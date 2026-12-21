@@ -416,7 +416,8 @@ func _build_desk() -> void:
 		Panels.style_button(others)
 		var people := FirstFour.other_names(db)
 		for person in people:
-			others.get_popup().add_item(I18n.t(person.name))
+			var line := FirstFour.line_for_person(person.id)
+			others.get_popup().add_item(I18n.t(person.name) + "  →  " + _city_name(FirstFour.PEOPLE[line].to))
 		others.get_popup().index_pressed.connect(func(i: int): _other_traveller(people[i]))
 		opening_leaf.add_child(others)
 	for action in [begin_new, choose]:
@@ -580,9 +581,8 @@ func _draw_character() -> void:
 func _other_traveller(person: Dictionary) -> void:
 	if not _more_available or state != null or person not in FirstFour.other_names(db):
 		return
-	var offers := CharacterGeneratorCore.generate_slate(db.get_table("archetypes"),
-		db.get_table("campaign_eras"), [person], _draw_rng.fork(person.id), 1)
-	_show_candidates(offers)
+	var line := FirstFour.line_for_person(person.id)
+	_show_candidates([FirstFour.candidate(db, _draw_rng.fork(person.id), line)])
 
 
 func _show_candidates(candidates: Array) -> void:
@@ -3160,6 +3160,11 @@ func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 			if not previous.is_empty():
 				line += "\n" + ("上次选择　" if zh else "Last choice  ") + I18n.t(previous.label)
 				line += "\n" + I18n.t(previous.resultText).get_slice("\n\n", 0)
+				if previous.has("next"):
+					line += "\n" + I18n.t(previous.next).get_slice("\n\n", 0)
+			var task := FirstFour.task_key(scene.id)
+			if not task.is_empty() and I18n.has(task):
+				line += "\n" + place + " · " + I18n.t(task)
 		var note := Panels.label(line, UiScale.ui(), Palette.ink())
 		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		list.add_child(note)
@@ -3657,7 +3662,7 @@ func _write_snapshot(slot: String, create_only := false) -> bool:
 
 
 func _register_first_clear() -> void:
-	if _more_available or not FirstFour.finished(state):
+	if _more_available or FirstFour.line_of(state.character) not in FirstFour.STARTERS or not FirstFour.finished(state):
 		return
 	_more_available = FirstFour.register_clear(state)
 	if _more_available:

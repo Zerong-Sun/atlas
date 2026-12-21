@@ -2,7 +2,7 @@
 unit: cotan
 lang: zh
 source: en
-source_rev: c5bc50827aa2
+source_rev: e86f5c726271
 status: translated
 translator: 人工校译
 notes: >
@@ -24,13 +24,13 @@ stamps:
   ev.cotan.entry.choice.customs: 175c463234f3
   ev.cotan.entry.choice.lore: 802c51224544
   ev.cotan.entry.choice.market: 0ab585966e9b
-  ev.cotan.a.body: 3d376a7bcd2c
+  ev.cotan.a.body: 066e0c5fbf58
   ev.cotan.a.title: 16201c909cca
-  ev.cotan.b.body: e8098e6a903c
+  ev.cotan.b.body: bf6cccee9041
   ev.cotan.b.title: 2df23782aed2
-  ev.cotan.c.body: e21f882be3e9
+  ev.cotan.c.body: d713261eeae7
   ev.cotan.c.title: ba9911ba350a
-  ev.cotan.entry.body: 2c7101af7c12
+  ev.cotan.entry.body: 528b08834ed6
   ev.cotan.entry.title: b98e12f30189
   ev.ev_cotan_entry.choice_1_result: 057244dd4027
   ev.ev_cotan_entry.choice_2_result: 860b266f439f
@@ -45,17 +45,17 @@ stamps:
   ev.ev_cotan_c.choice_2_result: 0b939d848af9
   ev.ev_cotan_c.choice_3_result: d07e059504d6
   ev.ev_cotan_consequence_a.title: 4beec016637b
-  ev.ev_cotan_consequence_a.body: 91a09ecd7517
+  ev.ev_cotan_consequence_a.body: d9a33cae9891
   ev.ev_cotan_consequence_a.choice_1: f5e7c407d690
   ev.ev_cotan_consequence_a.choice_1_result: 1a8daec5ea81
   ev.ev_cotan_consequence_a.choice_2: da04c443a440
-  ev.ev_cotan_consequence_a.choice_2_result: 50dc3ee82409
+  ev.ev_cotan_consequence_a.choice_2_result: 118032c1ca0a
   ev.ev_cotan_consequence_a_resolution.title: 79327b6f6ee9
   ev.ev_cotan_consequence_a_resolution.body: a320631ffc56
   ev.ev_cotan_consequence_a_resolution.choice_1: b4faf83409d0
   ev.ev_cotan_consequence_a_resolution.choice_1_result: 8dacfe74be22
   ev.ev_cotan_consequence_a_resolution.choice_2: 9655a2900df6
-  ev.ev_cotan_consequence_a_resolution.choice_2_result: 77d7b8357616
+  ev.ev_cotan_consequence_a_resolution.choice_2_result: 6e78a730a117
   ev.ev_cotan_consequence_b.title: ebdd8ff4686c
   ev.ev_cotan_consequence_b.body: 748f3d43d7b0
   ev.ev_cotan_consequence_b.choice_1: edb02683cb4b
@@ -63,55 +63,55 @@ stamps:
   ev.ev_cotan_consequence_b.choice_2: c3f283a0642e
   ev.ev_cotan_consequence_b.choice_2_result: 49771479acf0
   ev.ev_cotan_consequence_b_resolution.title: 5aa38fb9fee6
-  ev.ev_cotan_consequence_b_resolution.body: 495ad10d69d5
+  ev.ev_cotan_consequence_b_resolution.body: 9a0ef1951f3c
   ev.ev_cotan_consequence_b_resolution.choice_1: 25e77e33d8d4
-  ev.ev_cotan_consequence_b_resolution.choice_1_result: 0fbfa681e526
+  ev.ev_cotan_consequence_b_resolution.choice_1_result: 01c69cf350a2
   ev.ev_cotan_consequence_b_resolution.choice_2: 73d5ae825b89
   ev.ev_cotan_consequence_b_resolution.choice_2_result: 8665e4b516c0
   ev.cotan.mentor_closure.title: cebcb8ba7931
-  ev.cotan.mentor_closure.body: 34cfc776e7ae
+  ev.cotan.mentor_closure.body: 20990cb79c6d
   ev.cotan.mentor_closure.choice_1: 91b8a63d3ff1
-  ev.cotan.mentor_closure.choice_1_result: 98841fdfdb9c
+  ev.cotan.mentor_closure.choice_1_result: cfb3bcae3152
   ev.cotan.mentor_closure.choice_2: f8f881605567
-  ev.cotan.mentor_closure.choice_2_result: 23dd48c40287
+  ev.cotan.mentor_closure.choice_2_result: fcc02e33e081
   ev.cotan.mentor_closure.choice_3: ebdf8cc00bc4
   ev.cotan.mentor_closure.choice_3_result: fb51af73986b
   ev.ev_cotan_a_followup.title: 22edef300b91
-  ev.ev_cotan_a_followup.body: d6e95dacdcd4
+  ev.ev_cotan_a_followup.body: b9017fe75d04
   ev.ev_cotan_a_followup.choice_1: f4d10b65a392
   ev.ev_cotan_a_followup.choice_1_result: 945cc7dfa48b
   ev.ev_cotan_a_followup.choice_2: 2e5e7346e872
-  ev.ev_cotan_a_followup.choice_2_result: 58995edfd975
+  ev.ev_cotan_a_followup.choice_2_result: cd67754075a6
   ev.ev_cotan_a_followup.choice_3: 8159b11a92fa
   ev.ev_cotan_a_followup.choice_3_result: 7b6d3ad8cd12
   ev.ev_cotan_b_followup.title: 3ce59899cc2a
-  ev.ev_cotan_b_followup.body: e5fbe03c1a4e
+  ev.ev_cotan_b_followup.body: dc5589012e9c
   ev.ev_cotan_b_followup.choice_1: 898e8146b81f
   ev.ev_cotan_b_followup.choice_1_result: f1fbd030f0aa
   ev.ev_cotan_b_followup.choice_2: 5724fba3b073
-  ev.ev_cotan_b_followup.choice_2_result: ce369004ec28
+  ev.ev_cotan_b_followup.choice_2_result: 74db43ab8e19
   ev.ev_cotan_b_followup.choice_3: 1566a24ac212
-  ev.ev_cotan_b_followup.choice_3_result: 7d9265a73308
+  ev.ev_cotan_b_followup.choice_3_result: faa6c7300965
   ev.ev_cotan_c_followup.title: e78c80227016
-  ev.ev_cotan_c_followup.body: 4a9df287fed6
+  ev.ev_cotan_c_followup.body: cbcdf7daf779
   ev.ev_cotan_c_followup.choice_1: eedfbfbe99ef
   ev.ev_cotan_c_followup.choice_1_result: 28bc619566b5
   ev.ev_cotan_c_followup.choice_2: 2fae9ceed1f0
-  ev.ev_cotan_c_followup.choice_2_result: 167aea5cd4c2
+  ev.ev_cotan_c_followup.choice_2_result: 3fa7efaf315e
   ev.ev_cotan_c_followup.choice_3: 18c478f6721d
   ev.ev_cotan_c_followup.choice_3_result: 47596a0923b8
   ev.ev_cotan_mentor_followup.title: 5c6821739a74
-  ev.ev_cotan_mentor_followup.body: d61740c43bc3
+  ev.ev_cotan_mentor_followup.body: ce0dfe03127e
   ev.ev_cotan_mentor_followup.choice_1: 55b99bd26e17
-  ev.ev_cotan_mentor_followup.choice_1_result: 5602d1438904
+  ev.ev_cotan_mentor_followup.choice_1_result: ca6b11d9de0a
   ev.ev_cotan_mentor_followup.choice_2: 6ba71362b152
-  ev.ev_cotan_mentor_followup.choice_2_result: 6cd1cddadd97
+  ev.ev_cotan_mentor_followup.choice_2_result: 17a9db1969bd
   ev.ev_cotan_mentor_followup.choice_3: 395ccd32b209
-  ev.ev_cotan_mentor_followup.choice_3_result: 380160200332
+  ev.ev_cotan_mentor_followup.choice_3_result: e50cc61c5523
   ev.cotan.twoscripts.title: a8135aa4348a
-  ev.cotan.twoscripts.body: 5a88cb559af2
+  ev.cotan.twoscripts.body: 43c97f9f0748
   ev.cotan.twoscripts.choice.work: f9607f8e3040
-  ev.cotan.twoscripts.result.work: de6664e34cfa
+  ev.cotan.twoscripts.result.work: 051b3008ae88
   ev.cotan.twoscripts.choice.learn: 54198c12676a
   ev.cotan.twoscripts.result.learn: 7ef473fec95a
 ---
@@ -170,7 +170,9 @@ stamps:
 
 ## ev.cotan.a.body
 
-洗石人拿一块玉同午饭里的羊脂比颜色。
+洗石人拿块玉跟午饭里的羊脂比颜色，迟迟不肯动筷。“买主说我的玉还不够白。我说你把带来的羊肉切开，咱们当面比。”
+
+她把两样都推过来。“你也评评。”
 
 ## ev.cotan.a.title
 
@@ -178,7 +180,9 @@ stamps:
 
 ## ev.cotan.b.body
 
-织娘一停歌，梭子也停。
+织娘把梭子递给小侄女，一句歌换一回手。唱到“长尾巴”，孩子忽然闭嘴，梭子也跟着停了。
+
+“姑母，你答应给我的风筝尾巴呢？”
 
 ## ev.cotan.b.title
 
@@ -186,7 +190,9 @@ stamps:
 
 ## ev.cotan.c.body
 
-第一锄下去，泥土里露出一双彩鞋。
+农人翻地，第一锄下去便露出一双彩鞋。他吓得缩了手。隔壁老人却提着水来，轻轻洗去浮土。
+
+“画在墙上的。小时候我还够不着这双鞋呢。”
 
 ## ev.cotan.c.title
 
@@ -194,9 +200,9 @@ stamps:
 
 ## ev.cotan.entry.body
 
-于阗河滩，搬玉的姑娘拍了拍麻袋，掌心沾的河泥在袋上留下五道印子。“认准了。一袋算一趟，少算我就白跑了。”
+于阗河滩的姑娘按着装玉的麻袋，掌心河泥留下五道指印。“过了秤才发脚钱。我跑去背下一袋，谁替我盯着这一袋？劳你帮我记个数，认准我这只手。”
 
-岸上有人喊你去过秤，隔壁丝坊也缺双手。贩玉人看了一眼你的行囊。“还是来买玉的？”
+隔壁丝坊也缺双手，织工已把水桶推到门边。贩玉人看了看你的行囊。“还是来买玉的？”
 
 ## ev.cotan.entry.title
 
@@ -256,7 +262,7 @@ stamps:
 
 ## ev.ev_cotan_consequence_a.body
 
-搬玉的姑娘发现自己的掌印被盖了别人的名字。
+发工钱的桌上，姑娘最后搬来的几袋玉都记到了别人名下。她指着袋底。“你还记得我每搬一袋，就在这儿按一次手吧？上头的名字，是我走了以后才写的。”
 
 ## ev.ev_cotan_consequence_a.choice_1
 
@@ -272,7 +278,7 @@ stamps:
 
 ## ev.ev_cotan_consequence_a.choice_2_result
 
-下次她会往绳结里塞根彩线。
+你教她把彩线编进袋口的结里，线头留一半在自己手上。她拿出缠在小指上的线。“下回就这么办。这几袋的工钱，我得等同伴回来作证。”
 
 ## ev.ev_cotan_consequence_a_resolution.title
 
@@ -296,7 +302,7 @@ stamps:
 
 ## ev.ev_cotan_consequence_a_resolution.choice_2_result
 
-三个同伴回来替她签了名。
+日落时三个搬夫回来，指着袋底一圈圈细线印，替她签了名。管事把漏掉的工钱补齐。姑娘给小指换了根新线。“明天用红的。”
 
 ## ev.ev_cotan_consequence_b.title
 
@@ -328,7 +334,7 @@ stamps:
 
 ## ev.ev_cotan_consequence_b_resolution.body
 
-井水洗的那绞比渠水洗的亮。
+两绞丝晾干了。井水洗的那绞和旧白样一样亮，渠水洗的还泛黄。织工把剩下的丝搬离渠边。“险些错怪了卖丝的人。能不能带两根给他看看？”
 
 ## ev.ev_cotan_consequence_b_resolution.choice_1
 
@@ -336,7 +342,7 @@ stamps:
 
 ## ev.ev_cotan_consequence_b_resolution.choice_1_result
 
-织工特意把井丝打了结。
+织工在井水洗的那根上打了结。“要是他也犯愁，就叫他照着这根换水试一回。”
 
 ## ev.ev_cotan_consequence_b_resolution.choice_2
 
@@ -352,7 +358,9 @@ stamps:
 
 ## ev.cotan.mentor_closure.body
 
-井边老人摆了三把空瓢。
+井边老人拿三把空瓢敲着井栏，叫来打水的孩子听。孩子一听就把绳子接长了半截。
+
+老人递给你一把瓢。“你也想学？替我舀一瓢水当学费。得了空，陪我把附近三口井都走一遍。”
 
 ## ev.cotan.mentor_closure.choice_1
 
@@ -360,7 +368,7 @@ stamps:
 
 ## ev.cotan.mentor_closure.choice_1_result
 
-他腾出一把凳子。
+他给你腾了把凳子。“我孙子最爱猜水有多深，猜错了就得多跑一趟取绳子。”
 
 ## ev.cotan.mentor_closure.choice_2
 
@@ -368,7 +376,7 @@ stamps:
 
 ## ev.cotan.mentor_closure.choice_2_result
 
-三把瓢敲出三种深浅。他约你再来看井壁。
+一天里你挨个到井口敲瓢，听完回声再放绳去量。到第三口井，绳子果然短了。老人招手叫你凑近些，看井壁上留下的水痕。
 
 ## ev.cotan.mentor_closure.choice_3
 
@@ -384,7 +392,7 @@ stamps:
 
 ## ev.ev_cotan_a_followup.body
 
-新露的石窝盛着一汪清水。
+你沿她指的白水往上走。河水退了一尺，刚露出的石窝还盛着清水。她伸手从水底捧起一把碎玉。“昨天要够着这儿，得把脑袋也浸进去。整包一百三十五银。”
 
 ## ev.ev_cotan_a_followup.choice_1
 
@@ -400,7 +408,7 @@ stamps:
 
 ## ev.ev_cotan_a_followup.choice_2_result
 
-她朝驮玉的骡队一指。
+“沿这条河滩往西，跟上驮玉的骡队就能到叶尔羌。最前面那个就是今天请我吃羊肉的。”
 
 ## ev.ev_cotan_a_followup.choice_3
 
@@ -416,7 +424,9 @@ stamps:
 
 ## ev.ev_cotan_b_followup.body
 
-姑母把一条绸挂得老高，怕孩子拿去做风筝。
+姑母把整匹绸挂到高处，从裁剩的边里挑出一条长的递给孩子。
+
+“这一条归你。客人陪咱们唱了一天，我得给人家剪点染样。别再偷偷往尺子上打结啦。”
 
 ## ev.ev_cotan_b_followup.choice_1
 
@@ -432,7 +442,7 @@ stamps:
 
 ## ev.ev_cotan_b_followup.choice_2_result
 
-她指明北去的绸路。
+“北边喀什噶尔来的客商，最爱收这颜色的绸。”她把染样贴上北去商队刚送到的货单，颜色正合。
 
 ## ev.ev_cotan_b_followup.choice_3
 
@@ -440,7 +450,7 @@ stamps:
 
 ## ev.ev_cotan_b_followup.choice_3_result
 
-孩子替你唱完最后一句。
+你唱“梭子过墙头”，孩子抢着接，“风筝长尾巴，赶着白云走。”暮色里，一条绸尾巴已经飘过墙头。
 
 ## ev.ev_cotan_c_followup.title
 
@@ -448,7 +458,7 @@ stamps:
 
 ## ev.ev_cotan_c_followup.body
 
-老人顺着田埂走，步子跟壁画里的人一样大。
+老人顺田埂走了几步，步子恰好和墙上僧人的一样大。“我小时候照着他们走，一脚就掉进沟里。那头还有个寺门，你看画里的人，全朝那儿去。”
 
 ## ev.ev_cotan_c_followup.choice_1
 
@@ -464,7 +474,7 @@ stamps:
 
 ## ev.ev_cotan_c_followup.choice_2_result
 
-他指给你看朝客走过的土路。
+“顺这条土路往东，去且末。我小时候见过朝客走这条路。至于墙上这几位，出了寺门往哪儿去，我也没见过后半幅。”
 
 ## ev.ev_cotan_c_followup.choice_3
 
@@ -480,7 +490,7 @@ stamps:
 
 ## ev.ev_cotan_mentor_followup.body
 
-老人指着苔痕说水落了半尺。
+老人把瓢贴着井壁放下去，瓢底碰到水时，离青苔还有半尺。“上回你听见水响，瓢柄还沾着苔呢。等你再过这儿，也照这法子量给我听。”
 
 ## ev.ev_cotan_mentor_followup.choice_1
 
@@ -488,7 +498,7 @@ stamps:
 
 ## ev.ev_cotan_mentor_followup.choice_1_result
 
-他把包袱系紧，塞进你手里。
+他在一根细绳上按瓢柄的长度打好结，包好递给你。“就算我的瓢换了，你也能照旧量。”
 
 ## ev.ev_cotan_mentor_followup.choice_2
 
@@ -496,7 +506,7 @@ stamps:
 
 ## ev.ev_cotan_mentor_followup.choice_2_result
 
-他在苔边画出东来的玉路。
+老人指着井边压绳的石头。“这块是驼夫从东边髣城带来的。驮了一路的玉，到我这里就剩这块有裂纹的。”他用瓢柄在地上划出那条路。
 
 ## ev.ev_cotan_mentor_followup.choice_3
 
@@ -504,7 +514,7 @@ stamps:
 
 ## ev.ev_cotan_mentor_followup.choice_3_result
 
-讲到河改道，老人脚下的沙都画满了。
+老人从日头高悬讲到影子爬上井台。“河原先在村口拐弯。那年大水冲开土埂，河往田里跑了，我们才在旧河床上打了这口井。”沙地上的两条水道把你们围在中间。
 
 ## ev.cotan.twoscripts.title
 
@@ -512,7 +522,9 @@ stamps:
 
 ## ev.cotan.twoscripts.body
 
-迪拉拉的木箱贴了两种文字。
+迪拉拉给木箱贴了两排签，一排给装货的人读，另一排给收货的人。如今一边数出三箱绸，另一边却数出四箱。
+
+“两种字都认得的人今早刚走。还好他给我留了张对照的样子。”
 
 ## ev.cotan.twoscripts.choice.work
 
@@ -520,7 +532,7 @@ stamps:
 
 ## ev.cotan.twoscripts.result.work
 
-查出一张倒签，她付了工钱。
+你们拿样子一箱箱对到傍晚。装棉布那箱贴错了一张绸签。迪拉拉换好签，把一银工钱递给你。“这回两头都是三箱了。”
 
 ## ev.cotan.twoscripts.choice.learn
 

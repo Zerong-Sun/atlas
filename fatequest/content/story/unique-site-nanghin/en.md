@@ -15,7 +15,7 @@ Double duty
 
 ## ev.ev_unique_nanghin.body
 
-Clerk He slides two ledgers across.
+One cart appears in two books. The driver says he’s paid twice. Clerk He opens both. “Arrivals here, payments there. Can you check? If you’re pressed for time, two and a half silver for your own pass.”
 
 ## ev.ev_unique_nanghin.choice_a
 
@@ -23,7 +23,7 @@ Check them
 
 ## ev.ev_unique_nanghin.choice_a_result
 
-One cart, one charge.
+At sunset you find matching cart numbers but only one red payment mark. The driver folds his receipt. “That other sum… I may have counted the unloading fee too.”
 
 ## ev.ev_unique_nanghin.choice_b
 

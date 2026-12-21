@@ -15,7 +15,7 @@ Chinginju
 
 ## ev.chinginju.entry.body
 
-Breakfast starts before the boats in Chinginju. Strangers with bowls squeeze in by the stove. Mention the city’s old troubles and ladles drown out voices.
+The boats still sleep in Changzhou but the breakfast fires light the windows red. An old man hands you a bowl. “You're blocking the queue. Squeeze inside. When my shift ends you'll get a seat.”
 
 ## ev.chinginju.entry.choice.look
 
@@ -43,7 +43,7 @@ Steam
 
 ## ev.ev_gap_chinginju.body
 
-A cook knows by ear.
+The vendor dozes as his apprentice slips the bottom steamer on top. “Put it back,” says the old man, eyes still shut. “That one needs longer. Think I can’t hear?”
 
 ## ev.ev_gap_chinginju.choice.route
 
@@ -51,7 +51,7 @@ Ask about Chinghianfu
 
 ## ev.ev_gap_chinginju.choice.route_result
 
-You mark the turn on your map.
+“For Chinghianfu, turn towards the river at the end of the lane. Those fellows waiting for breakfast crew the boat. One more batch and you can go with them.”
 
 ## ev.ev_gap_chinginju.choice.scene
 
@@ -67,7 +67,9 @@ Salty cakes
 
 ## ev.chinginju.printer.body
 
-Pickle labels on cake boxes.
+The pastry cook brings in a box of osmanthus cakes plainly marked PICKLES. The printer’s boy starts to unwrap the second stack of labels.
+
+“Wait! If you mixed up both orders we can save ourselves another print run.”
 
 ## ev.chinginju.printer.choice.help
 
@@ -83,4 +85,4 @@ Stay through the run
 
 ## ev.chinginju.printer.result.stay
 
-He trusts you with the block.
+Half the cake labels are soaked in brine. You stay till dark. As the last fresh label comes off, the shopkeeper trusts you to put away the block. “Next to the one with the flowers.”

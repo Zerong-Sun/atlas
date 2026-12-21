@@ -15,7 +15,7 @@ Aden
 
 ## ev.aden.entry.body
 
-Aden camel men court foreign ships. Carriers fear they’ll buy the cistern dry.
+As a ship docks in Aden, camel drivers jam the alley racing for freight. Calls for fresh water come from the deck. A carrier with two full buckets cries, “Clear me a way! The captain's bought out the cistern and the neighbours have to wait till I'm done.”
 
 ## ev.aden.entry.choice.market
 
@@ -39,7 +39,9 @@ One stray grain
 
 ## ev.aden.a.body
 
-Pepper rolls up a camel’s nose.
+As the lighter from Malabar docks, a peppercorn rolls into a camel’s nostril. Three sneezes and a toss of its head land the driver on the ground.
+
+The caravan leader helps him up. “Can you put weight on that foot?”
 
 ## ev.aden.a.choice.walk
 
@@ -59,7 +61,9 @@ Closing time
 
 ## ev.aden.b.body
 
-The customs man puts his scales away at the call to prayer.
+The call to prayer reaches the customs officer as he weighs frankincense. He lays the weight on his ledger.
+
+“One last duty on this load from Esher. Wait for me to finish weighing when I get back and I can seal the sacks.”
 
 ## ev.aden.b.choice.observe
 
@@ -95,7 +99,7 @@ A sack to scent the journey.
 
 ## ev.ev_aden_a.choice_3_result
 
-He points south and out to Indian ships.
+From the ground the driver points out two ships. “Near one follows the south coast to Dufar. The other’s just in from Cambaet in India. Now, would you fetch my shoe?”
 
 ## ev.ev_aden_b.choice_1_result
 
@@ -103,7 +107,7 @@ The sultan takes a share. Goods pass.
 
 ## ev.ev_aden_b.choice_2_result
 
-A seal closes the pouch.
+You pay a hundred silver. The officer stamps the seal. “Frankincense from Esher. For more, ask the skipper who brought it to my scales.”
 
 ## ev.ev_aden_b.choice_3_result
 
@@ -115,7 +119,7 @@ Room for one
 
 ## ev.ev_aden_a_followup.body
 
-A driver sells pepper to seat a passenger.
+Two steps and the driver sits again. The leader unloads his own sack of pepper to give him a ride. “I meant to sell this in Alexandria. Anyone who’ll pay what it cost me can have it. A hundred and eight silver.”
 
 ## ev.ev_aden_a_followup.choice_1
 
@@ -147,7 +151,9 @@ Sweat stains
 
 ## ev.aden.letter.body
 
-A sailor’s letter to his girl blurs against his chest.
+A sailor kept a letter to his daughter next to his heart. Sweat has blurred the very last line. The man carrying the mail is boarding.
+
+“I’ll pay for a fresh copy. If there’s no time, run and tell him how it ends. Daddy’s coming home soon.”
 
 ## ev.aden.letter.choice.copy
 
@@ -163,4 +169,4 @@ Run it aboard
 
 ## ev.aden.letter.result.carry
 
-Dry canvas shelters it.
+The sailor tucks the letter in dry sailcloth and repeats the last line after you twice. “Got it. That’s the first thing I’ll say when I get to her door.”

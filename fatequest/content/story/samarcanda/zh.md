@@ -2,7 +2,7 @@
 unit: samarcanda
 lang: zh
 source: en
-source_rev: 252bb8379c87
+source_rev: 4cb4bd0cea4c
 status: translated
 translator: 人工校译
 notes: >
@@ -30,7 +30,7 @@ stamps:
   ev.samarcanda.b.title: 6242570488a2
   ev.samarcanda.c.body: 0a50a86f91d3
   ev.samarcanda.c.title: ee77f03082f6
-  ev.samarcanda.entry.body: 66f0b8d89215
+  ev.samarcanda.entry.body: 60eb9222a891
   ev.samarcanda.entry.title: efe602678098
   ev.ev_samarcanda_entry.choice_1_result: 6859476866e8
   ev.ev_samarcanda_entry.choice_2_result: eac658753d5c
@@ -57,27 +57,27 @@ stamps:
   ev.ev_samarcanda_consequence_a_resolution.choice_2: a1d3b98f202c
   ev.ev_samarcanda_consequence_a_resolution.choice_2_result: a24c4d2bbdeb
   ev.ev_samarcanda_consequence_b.title: ad1d4b396522
-  ev.ev_samarcanda_consequence_b.body: 3565962287ac
+  ev.ev_samarcanda_consequence_b.body: 86195ae13d9c
   ev.ev_samarcanda_consequence_b.choice_1: ef991d726e59
   ev.ev_samarcanda_consequence_b.choice_1_result: a8a5f95da77a
   ev.ev_samarcanda_consequence_b.choice_2: d4f186b56178
   ev.ev_samarcanda_consequence_b.choice_2_result: feb784f81055
   ev.ev_samarcanda_consequence_b_resolution.title: 1b159c6650b3
-  ev.ev_samarcanda_consequence_b_resolution.body: 0d67d192fbe9
+  ev.ev_samarcanda_consequence_b_resolution.body: 67895a77ffcd
   ev.ev_samarcanda_consequence_b_resolution.choice_1: 9cd21bc0ac38
-  ev.ev_samarcanda_consequence_b_resolution.choice_1_result: 000b16a66a53
+  ev.ev_samarcanda_consequence_b_resolution.choice_1_result: 0838c31e40a8
   ev.ev_samarcanda_consequence_b_resolution.choice_2: 57e4974a6b47
   ev.ev_samarcanda_consequence_b_resolution.choice_2_result: d9b967205202
   ev.samarcanda.mentor_closure.title: 98c4a37e4226
   ev.samarcanda.mentor_closure.body: 444ab50ffaa2
   ev.samarcanda.mentor_closure.choice_1: b309b2b22dec
-  ev.samarcanda.mentor_closure.choice_1_result: c8441a70698d
+  ev.samarcanda.mentor_closure.choice_1_result: a8d2a80618cc
   ev.samarcanda.mentor_closure.choice_2: 847beaac1e83
   ev.samarcanda.mentor_closure.choice_2_result: 06f899f89181
   ev.samarcanda.mentor_closure.choice_3: b29af5eb4dd7
   ev.samarcanda.mentor_closure.choice_3_result: 5624592c39b3
   ev.ev_samarcanda_a_followup.title: 86cef8249403
-  ev.ev_samarcanda_a_followup.body: 8740d4429109
+  ev.ev_samarcanda_a_followup.body: ced495ff1f5a
   ev.ev_samarcanda_a_followup.choice_1: 3392d565527b
   ev.ev_samarcanda_a_followup.choice_1_result: b51960a2c574
   ev.ev_samarcanda_a_followup.choice_2: 9d7e3cde398e
@@ -95,7 +95,7 @@ stamps:
   ev.ev_samarcanda_c_followup.title: 121b8279e304
   ev.ev_samarcanda_c_followup.body: 1dcf3a648805
   ev.ev_samarcanda_c_followup.choice_1: bcc4dae1064d
-  ev.ev_samarcanda_c_followup.choice_1_result: 60877153c3b1
+  ev.ev_samarcanda_c_followup.choice_1_result: 4c5c18de3f50
   ev.ev_samarcanda_c_followup.choice_2: b824c393e65b
   ev.ev_samarcanda_c_followup.choice_2_result: e31bc43fc973
   ev.ev_samarcanda_c_followup.choice_3: fe43e69398e1
@@ -216,6 +216,8 @@ stamps:
 
 书记希琳敲敲窗框。“买货的往右。办入城手续的，到我这儿。”
 
+希琳见你还在张望，小声说：“他们说的是教堂柱子底下借去垫脚的那块石头。等两人争出个归还的日子，这条街就别想通车了。”
+
 ## ev.samarcanda.entry.title
 
 一块不肯卖的石头
@@ -332,9 +334,9 @@ stamps:
 
 ## ev.ev_samarcanda_consequence_b.body
 
-优素福掏出两封家书，笔迹分毫不差。“女儿托两支商队各带一封，怕半路丢了。可两封都退回来了。”
+造纸人优素福把你请到铺里。“两件看着不相容的事，也许都是真的。你看看我女儿退回来的这两封信。”
 
-一封写着收信人早已搬走。另一封写着，压根没这条街。
+玛丽亚姆怕妹妹收不到家书，照样抄了一封，分托两支商队。头一封说妹妹搬走了，第二封却说，压根就没这条街。
 
 ## ev.ev_samarcanda_consequence_b.choice_1
 
@@ -358,9 +360,9 @@ stamps:
 
 ## ev.ev_samarcanda_consequence_b_resolution.body
 
-两支商队竟把信托给了同一个车夫。玛丽亚姆一眼就认出他那枚缺尾巴的鸟印。
+玛丽亚姆认出那枚缺了鸟尾的印，拉来车夫。两支商队都托了他送信。
 
-车夫往凳子上一坐。“我走了两趟。头一趟还在的那条街，第二趟改叫石榴巷了。你们问问西来的学生！”
+“头一趟我去旧宅，邻人说你妹妹搬到这条街的另一头了。等我再去，整条街改叫石榴巷。你们问问西来的学生！”
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1
 
@@ -368,7 +370,7 @@ stamps:
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1_result
 
-学生把“石榴巷”念了两遍。车夫追上去，又教了他旧叫法。
+学生把“石榴巷尽头”念了两遍。车夫追上去，添了一句，“告诉她，姐姐两封信都写了。是我没送到。”
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_2
 
@@ -394,7 +396,7 @@ stamps:
 
 ## ev.samarcanda.mentor_closure.choice_1_result
 
-“那得看谁付钱买图。”他用笔杆比了比你肩上的行囊。
+“得看谁付钱买图。”他用笔杆比了比你肩上的行囊。“你打这儿过，一路小跑都行。我姐姐的驼队，上回拆了两筐货才退出来。”
 
 ## ev.samarcanda.mentor_closure.choice_2
 
@@ -418,9 +420,9 @@ stamps:
 
 ## ev.ev_samarcanda_a_followup.body
 
-“到了夜里，东园再把日晷搬走呢？”
+东园把日晷搬回原位，答应夜里也按时放水。园丁还不放心。“到了夜里，他们又挪走呢？”
 
-哈米德把星盘往你手心一放。“那就劳驾他们把天上的星星也挪一挪。”
+哈米德把星盘放到你手里，抬头看天。“那就劳驾他们把星星也挪一挪。”
 
 ## ev.ev_samarcanda_a_followup.choice_1
 
@@ -498,7 +500,7 @@ stamps:
 
 ## ev.ev_samarcanda_c_followup.choice_1_result
 
-她在你掌上又垫了两只手。雨点落下来，三个人谁也舍不得先抽手。
+老人把三只手在石头底下一层层叠起。“那年雨大，孩子们出不了门，他爹搁块石头在掌上，叫他们一个个把手抽走。拉希德最后一个抽手，石头掉进饭碗，汤溅了我一脸。”
 
 ## ev.ev_samarcanda_c_followup.choice_2
 

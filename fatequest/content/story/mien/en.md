@@ -15,7 +15,7 @@ Mien
 
 ## ev.mien.entry.body
 
-Pagoda shadows cross the river flats at Mien. Visitors ask for golden towers. Brickmakers hope they’ll hire a cart and take bricks along.
+A brickmaker on the bank at Pagan offers to show passengers the golden pagoda if they'll take bricks by cart. A boat hand points to the long shadow underfoot. “If it's gold you're after, sit here. You'll see it too.”
 
 ## ev.mien.entry.choice.look
 
@@ -43,7 +43,7 @@ Elephant print
 
 ## ev.ev_gap_mien.body
 
-A child scoops rain from a print.
+A child spoons rainwater out of an elephant track. “Dad says it’s little, only two of his feet to one of hers. When it’s dry, put your foot in and see.”
 
 ## ev.ev_gap_mien.choice.route
 
@@ -51,7 +51,7 @@ Ask about Sindafu
 
 ## ev.ev_gap_mien.choice.route_result
 
-You mark the turn on your map.
+“Sindafu’s over the mountains. Follow the prints to Dad. He’s loading the pack train. Have him show you the first fork up there.”
 
 ## ev.ev_gap_mien.choice.scene
 
@@ -67,7 +67,9 @@ A curious trunk
 
 ## ev.mien.gatelatch.body
 
-A trunk pokes through Nanda’s gate.
+Nanda’s elephant can slide the bolt through a gap in the gate. Yesterday the family ate outside while it ate a whole basket of fruit inside.
+
+The gate shuts and a trunk pokes through. “See which end it can reach from out there?”
 
 ## ev.mien.gatelatch.choice.test
 

@@ -2,7 +2,7 @@
 unit: ormus
 lang: zh
 source: en
-source_rev: bdb686fb2cc7
+source_rev: 63b47a2eb7f7
 status: translated
 translator: 人工校译
 notes: >
@@ -30,14 +30,14 @@ stamps:
   ev.ormus.b.title: 61729d5b0a63
   ev.ormus.c.body: 8bb9f7697b18
   ev.ormus.c.title: 397a3d17f5cb
-  ev.ormus.entry.body: 95585b046bd0
+  ev.ormus.entry.body: 5434e58a3bdd
   ev.ormus.entry.title: 7b544c0fc876
   ev.ev_ormus_entry.choice_1_result: 3bcf48d5b225
   ev.ev_ormus_entry.choice_2_result: 8bda7ef83d03
   ev.ev_ormus_entry.choice_3_result: 9438dd061181
   ev.ev_ormus_mentor_astrodice.choice_1_result: 0329ea04d7e2
-  ev.ev_ormus_mentor_astrodice.choice_2_result: 6f239e07fc09
-  ev.ev_ormus_astrodice_tide.choice_1_result: 005cc901e811
+  ev.ev_ormus_mentor_astrodice.choice_2_result: 700effa6a7df
+  ev.ev_ormus_astrodice_tide.choice_1_result: 9935e5602b25
   ev.ev_ormus_astrodice_tide.choice_2_result: 02483e681304
   ev.ev_ormus_a.choice_1_result: daca8f050d57
   ev.ev_ormus_a.choice_2_result: 2a45e0e0d132
@@ -56,7 +56,7 @@ stamps:
   ev.ev_ormus_consequence_a.choice_2_result: 8826635b3da1
   ev.ev_ormus_consequence_a_resolution.title: c1b9ffbb36ad
   ev.ev_ormus_consequence_a_resolution.body: a9926046f12e
-  ev.ev_ormus_consequence_a_resolution.choice_1: 676f8419dfd9
+  ev.ev_ormus_consequence_a_resolution.choice_1: 92f356afa910
   ev.ev_ormus_consequence_a_resolution.choice_1_result: fd8a6a90c19a
   ev.ev_ormus_consequence_b.title: 8258c034e6fe
   ev.ev_ormus_consequence_b.body: 026f299dbc0e
@@ -88,8 +88,8 @@ stamps:
   ev.ev_ormus_c_followup.body: 309630a20a80
   ev.ev_ormus_c_followup.choice_1: 956a2c0eb549
   ev.ev_ormus_c_followup.choice_1_result: f1671d72f648
-  ev.ev_ormus_c_followup.choice_2: 45d76339333a
-  ev.ev_ormus_c_followup.choice_2_result: 9b3a6cd34e2c
+  ev.ev_ormus_c_followup.choice_2: bba8b036ae72
+  ev.ev_ormus_c_followup.choice_2_result: 31a4277134b2
   ev.ev_ormus_c_followup.choice_3: 708752d04bf5
   ev.ev_ormus_c_followup.choice_3_result: 21fd237fcddf
   ev.ev_ormus_mentor_followup.title: 27260e3e591c
@@ -109,7 +109,7 @@ stamps:
   ev.ormus.netweight.choice.finish: 331a805a3962
   ev.ormus.netweight.result.finish: 0a1041b356d5
   ev.ormus.netweight.choice.learn: 139192edc4bf
-  ev.ormus.netweight.result.learn: f85f8f53c1b1
+  ev.ormus.netweight.result.learn: 41368da2b702
 ---
 
 ## city.ormus.name
@@ -208,6 +208,8 @@ stamps:
 
 岸上一个商人急着脱手整批大马士革钢材。领航人却朝你招手。“上来。让你看看这条船怎么运马。”
 
+他指指码头上刨地的马。“商人得把钢卖掉才腾得出船位。马再等下去，怕是要把跳板都刨穿了。”
+
 ## ev.ormus.entry.title
 
 一艘缝起来的船
@@ -230,11 +232,11 @@ stamps:
 
 ## ev.ev_ormus_mentor_astrodice.choice_2_result
 
-“他要的答案。”领航人把六次的骰面排给你看。“你猜他为什么还想掷第七次？”
+“顺风。前五回他都嫌不顺，一听顺风，又问能不能等到明天。”领航人把六次骰面画给你看。“你瞧，这三枚得放在一起读。”
 
 ## ev.ev_ormus_astrodice_tide.choice_1_result
 
-骰子停稳。船长听完你的解读，朝候在岸边的船工打了个手势。
+骰子停稳，你把三枚合起来解给船长听。他朝岸上招了招手，把舵手也叫来，指着水痕把你的话一字不漏复述了一遍。
 
 ## ev.ev_ormus_astrodice_tide.choice_2_result
 
@@ -316,7 +318,7 @@ stamps:
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1
 
-“正好。捎这一篮过去抵账。”
+“您捎这篮壳过去，拿船钱抵欠他的扣子钱。”
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1_result
 
@@ -458,11 +460,11 @@ stamps:
 
 ## ev.ev_ormus_c_followup.choice_2
 
-“风过以后，去起儿漫怎么走？”
+“风停以后，去克尔曼怎么走？”
 
 ## ev.ev_ormus_c_followup.choice_2_result
 
-向导移开枣筐，在沙上画出一条通往起儿漫的山路。卖枣人替你补上了头一处歇脚地。
+向导移开枣筐，在沙上划出通往克尔曼的山路。卖枣人把一枚枣核按在山脚下。“头一夜在这儿歇。别摸黑进山，岔路太多。”
 
 ## ev.ev_ormus_c_followup.choice_3
 
@@ -552,4 +554,4 @@ stamps:
 
 ## ev.ormus.netweight.result.learn
 
-姑娘拿鞋跟往缺口一比，正合适。“您帮个忙，今天捞到什么，千万别跟我爹说。”
+姑娘拿鞋跟往缺口一比，正好够卡住一颗坠子。她从鞋里倒出那颗石头，压低声音。“爹一直以为娘不敢上船。您帮个忙，今儿捞到什么，先别告诉他。”

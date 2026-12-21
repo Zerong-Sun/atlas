@@ -23,7 +23,7 @@ Catch the porter and restitch the torn pack
 
 ## port.london.act0.result
 
-It takes every shop on the bridge to find enough thread. The last stitches are scarlet. The owner can spot it anywhere now.
+It takes every shop on the bridge to find enough thread. Only bright red for the last stitches. The owner pays two silver. “Now I’ll know that bale three ships away.”
 
 ## port.london.act1
 
@@ -39,7 +39,7 @@ Ask the way to Bruges
 
 ## port.london.ask.result
 
-You mark Bruges on the map.
+A wool porter introduces a sailor from Bruges. He sketches his return course and asks for help crossing the bridge. “I know the sea. Halfway over this bridge I'm lost in a market.”
 
 ## port.london.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.london.labor.result
 
-Your pay sits on the scales at closing.
+You earn one silver at the scales. Once the cook takes the fish away you can finally put the scales back on the floor.
 
 ## port.london.later
 
@@ -71,7 +71,9 @@ The first sale
 
 ## port.london.scene
 
-A wool pack catches on a shop hook. The porter keeps walking. The shopkeeper is already tangled in a white trail across his doorway.
+A porter passes a bridge shop. A window hook snags the stitching on his wool pack. He walks on, winding the shopkeeper into his doorway.
+
+The owner offers two silver to mend the pack. The shopkeeper points at a row of hooks. “Hay cart coming. Fold those in, quick!”
 
 ## port.london.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 10 silver
 
 ## port.london.sell.result
 
-The buyer crosses the order off the list.
+The cook checks the salt and hurries aboard. The keeper hands you payment and retrieves a fish from under the step.
 
 ## port.london.story
 
 Wool on the bridge
 
 ## port.london.terms
+
+A ship's cook from downstream wants to salt his catch before sailing. He brings money and a basket of very lively fish.
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

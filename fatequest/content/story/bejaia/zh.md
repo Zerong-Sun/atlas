@@ -2,8 +2,9 @@
 unit: bejaia
 lang: zh
 source: en
-source_rev: 636f11a2fa77
+source_rev: 2e09324b4a31
 status: draft
+
 stamps:
   city.bejaia.market.desc: bfc11f720b04
   city.bejaia.market.name: 3cde83401302
@@ -13,19 +14,19 @@ stamps:
   port.bejaia.act1: 6593c88d7cf4
   port.bejaia.act1.result: d147dd0d3e9c
   port.bejaia.ask: 4d25d9637252
-  port.bejaia.ask.result: 87aa6e6632ab
+  port.bejaia.ask.result: b6367eb84fb1
   port.bejaia.finish: fee9d607d9dd
   port.bejaia.finish.result: 33b31d7a7a45
   port.bejaia.labor: f260ca61b998
-  port.bejaia.labor.result: 20b9bd59f382
+  port.bejaia.labor.result: 5d0ccf6caebf
   port.bejaia.later: c44d4b7e9206
   port.bejaia.order: 2de1f4b36a42
   port.bejaia.return: 8d1d7b14eac5
-  port.bejaia.scene: 5536bd88d71b
+  port.bejaia.scene: 88a52a345c14
   port.bejaia.sell: fcbb7d16bb8f
-  port.bejaia.sell.result: c61f1c463b60
+  port.bejaia.sell.result: 9ae9bc85d8ee
   port.bejaia.story: bbb49363244f
-  port.bejaia.terms: ef3ef046ea04
+  port.bejaia.terms: 8895b349bcd7
 ---
 
 ## city.bejaia.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.bejaia.ask.result
 
-你在图上标出了阿尔及尔。
+账房在算板上挪出一行空位，排出沿岸到阿尔及尔的走法。等你抄进图里，他才把那排石子收回去接着算货款。
 
 ## port.bejaia.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.bejaia.labor.result
 
-打烊时，秤盘上放着你的工钱。
+领完一天工钱，你在桌脚替账房找回一颗珠子。他又在桌沿钉了根木条。
 
 ## port.bejaia.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.bejaia.scene
 
-码头账房铺开算板。一个孩子朝你眨眨眼，把滚到脚边的小石子捡起来。“放回哪一栏？”
+账房刚拨完最后一船货，一个孩子从鞋边捡起一粒小石子。“先生，掉的是几袋？”
+
+账房的手僵在算板上。“放错一栏，十袋可就成了一袋。重算这天的货我付工钱。要不你带他去码头照实货点一点？”
 
 ## port.bejaia.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.bejaia.sell.result
 
-掌柜划掉了这笔订单。
+账房拨了几粒珠子试手，算出的第一笔就是掌柜该付你的货款。你照数收下。
 
 ## port.bejaia.story
 
 算盘上的一粒石子
 
 ## port.bejaia.terms
+
+账房嫌算板上的石子和地上拣来的一样，想换几粒亮堂的玻璃珠，掉了也好找。
 
 只收一份玻璃珠（小件纪念品），验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

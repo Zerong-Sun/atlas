@@ -15,7 +15,7 @@ Bochara
 
 ## ev.bochara.entry.body
 
-Bukhara booksellers seat strangers to read. Scribes watch for greasy cuffs.
+Fritters sizzle outside a Bukhara bookshop. Inside, a lawsuit fills an unfinished book. As you reach to see who wins, the copyist pins down the page, eyeing your greasy sleeve. “Careful! I've had to replace the plaintiff's face twice.”
 
 ## ev.bochara.entry.choice.pass
 
@@ -43,7 +43,9 @@ Hot work
 
 ## ev.bochara.recipe.body
 
-A baker tosses bread your way without warning.
+“Catch!” The baker turns to see his helper has gone out on delivery.
+
+“Want his job? One silver for the day. Thick cloth on the stool. If you came to eat, it’s half a silver a loaf.”
 
 ## ev.bochara.recipe.choice.work
 

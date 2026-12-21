@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>远行之书 · 剧情对读</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f5ec;color:#292c26;font:16px/1.78 system-ui,sans-serif}
+header{padding:16px 4vw;background:#193d39;color:#fff;display:flex;gap:20px;align-items:center}
+h1,h2,h3{font:600 1.4rem/1.5 Georgia,Songti SC,serif;margin:.3em 0}
+header small{opacity:.85}header button{margin-left:auto;background:#f8f5ec}
+main{display:grid;grid-template-columns:minmax(290px,27%) 1fr;max-width:1450px;margin:auto}
+nav{height:calc(100vh - 76px);overflow:auto;position:sticky;top:0;border-right:1px solid #d3cbb6}
+form{position:sticky;top:0;background:#f8f5ec;padding:16px;border-bottom:1px solid #cec6b1}
+input,select,button{font:inherit;color:#224c45;border:1px solid #b2b5a4;background:#fffdf8;padding:6px 12px;border-radius:4px}
+button,select,summary{cursor:pointer}input,select{display:block;width:100%;margin:0 0 6px}
+button:hover,button.active{background:#d4e6df;border-color:#558375}
+nav button{width:100%;text-align:left;display:block;border:none;border-radius:0;background:none;border-bottom:1px solid #dedacb}
+article{min-width:0;padding:26px clamp(18px,5vw,90px) 9vh;overflow-wrap:anywhere}
+section{border-bottom:1px solid #d3cbb6;padding:18px 0 24px}
+p{white-space:pre-wrap;margin:8px 0 15px;font:1.13rem/1.88 Georgia,Songti SC,serif}
+small,summary{font-size:.87rem}article small,nav small,summary{color:#7c5030}
+article button{margin:3px}.result{padding:12px 18px;border-left:3px solid #986338;background:#f1ebdf}
+strong{color:#19564c}code{font-size:13px;white-space:pre-wrap}
+@media(max-width:760px){main{display:block}nav{height:240px;position:relative;border-bottom:2px solid #193d39}header small{display:none}form{padding:6px}form input,form select{display:inline-block;width:49%}}
+</style>
+<header><h1>远行之书 · 剧情对读</h1><small>校稿本　含全部结局剧透</small><button id="lang">English</button></header>
+<main>
+<nav><form onsubmit="return false"><select aria-label="分类" id="group"></select>
+<input id="query" type="search" placeholder="搜人名、物件、城名或编号" aria-label="查找"><small id="count"></small></form>
+<div id="list"></div></nav><article id="text"></article>
+</main>
+<script>
+const {pages,paths,personal,cities,extras}=/*BOOK*/null;
+const $=id=>document.getElementById(id), article=$('text'), group=$('group'), query=$('query')
+let lang=0, current=''
+const read=v=>v?.[lang]||''
+const place=p=>p.places.map(id=>read(cities[id])).join(' · ')
+const label=id=>read(pages[id].title)
+function put(root,tag,value='',cls=''){
+  let el=document.createElement(tag)
+  el.textContent=value
+  el.className=cls
+  root.append(el)
+  return el
+}
+function button(root,name,id,cls=''){
+  const b=put(root,'button',name,cls)
+  b.onclick=()=>go(id)
+  return b
+}
+function more(root,title,body){
+  const x=put(root,'details')
+  put(x,'summary',title)
+  put(x,'code',body)
+}
+function scene(id,index,links,overlay={}){
+  const p=pages[id], el=put(article,'section')
+  put(el,'small',[place(p),id].filter(Boolean).join('　·　'))
+  put(el,'h3',label(id))
+  if(p.task)put(el,'strong',read(p.task))
+  if(overlay.before)put(el,'p',read(extras[overlay.before]))
+  put(el,'p',read(p.body))
+  p.choices.forEach((c,i)=>{
+    if(index!=null && index!==i)return
+    if(overlay.work){
+      put(el,'strong','2　'+read(extras[overlay.work+'act']))
+      put(el,'small',lang?'　+1 day, +1 reputation':'　多用一日，声望加一')
+      put(el,'p',read(extras[overlay.work+'result']),'result')
+    }else put(el,'strong',(i+1)+'　'+read(c.label))
+    if(c.result)put(el,'p',read(c.result),'result')
+    if(overlay.end)put(el,'p',read(extras[overlay.end]),'result')
+    if(overlay.note)put(el,'small',(lang?'Notebook · ':'笔记 · ')+read(overlay.note))
+    if(c.method)put(el,'small','占问　'+c.method)
+    if(links)for(const target of c.next)button(el,'→ '+label(target),target)
+    if(c.needs&&(Object.keys(c.needs).length||Object.keys(c.visible).length))
+      more(el,'选择条件',JSON.stringify({needs:c.needs,showWhen:c.visible}))
+    put(el,'br')
+  })
+  for(const target of p.related||[])button(el,'相关笔记 → '+label(target),target)
+  if(p.when && Object.keys(p.when).length)more(el,'触发条件',JSON.stringify(p.when,null,2))
+}
+function render(){
+  article.replaceChildren()
+  if(current.startsWith('person:')){
+    const branch=personal[Number(current.split(':')[1])], path=paths[branch.route]
+    const stem='first.'+path.line+'.'
+    put(article,'h2',read(branch.name)+' · '+label(path.trail[0][0]))
+    put(article,'p',read(branch.role)+' · '+read(extras[stem+'origin']))
+    put(article,'strong',read(extras[stem+'task']))
+    put(article,'p',path.trail.map(([id])=>place(pages[id])).join(' → '))
+    put(article,'small',lang?'Choose once in each of the first four cities. Option 2 in cities two and three costs a day and changes what you hear at the next stop.':'前四城各选一次。第二、三城选第 2 项会多花一天，下一城会记得这件事。')
+    put(article,'br')
+    personal.forEach((other,i)=>{
+      if(paths[other.route].line===path.line){
+        button(article,other.picks.split('').join(' → '),'person:'+i,other===branch?'active':'')
+        if(other.picks.endsWith('22'))put(article,'br')
+      }
+    })
+    button(article,lang?'Read the shared story':'对照公共故事','path:'+branch.route)
+    path.trail.forEach(([id,pick],i)=>{
+      const last=branch.work[i-2]
+      scene(id,pick,false,{before:i===0?stem+'intro':last?last+'echo':'',
+                           work:branch.work[i-1],note:branch.notes[i],end:i===4?branch.end:''})
+    })
+    put(article,'h3',lang?'Return visit':'终点再访')
+    put(article,'p',read(extras['ui.handoff.'+path.line+'.5'+path.branch]))
+  }else if(current.startsWith('path:')){
+    const track=paths[Number(current.slice(5))]
+    put(article,'h2',label(track.trail[0][0]))
+    put(article,'small','按实际选项连读五幕　·　切换第一幕或第四幕决定')
+    put(article,'br')
+    paths.forEach((p,i)=>{
+      if(p.line===track.line)button(article,[p.trail[0],p.trail[3]].map(x=>x[1]+1).join(' → '),'path:'+i,p===track?'active':'')
+    })
+    const personalIndex=personal.findIndex(r=>paths[r.route]===track)
+    if(personalIndex>=0)button(article,'连读 '+read(personal[personalIndex].name)+' 的个人故事','person:'+personalIndex)
+    for(const [node,i] of track.trail)scene(node,i,false)
+    put(article,'h3',lang?'Return visit':'终点再访')
+    put(article,'p',read(extras['ui.handoff.'+track.line+'.5'+track.branch]))
+    for(const phase of ['ask','look','a','b']){
+      const stem='ui.field.handoff.'+track.line+'.'
+      button(article,read(extras['ui.handoff.'+track.line+'.'+phase]),stem+phase)
+      if(['a','b'].includes(phase)){
+        button(article,'→ 核实',stem+'verify_'+phase)
+        button(article,'→ 回访',stem+'return_'+phase)
+      }
+      put(article,'br')
+    }
+  }else if(pages[current]){
+    const p=pages[current]
+    put(article,'small',p.group+'　·　可点前因与后续查看相邻场景，实际触发还取决于游戏条件。')
+    put(article,'br')
+    for(const source of new Set(p.back||[]))button(article,'← '+label(source),source)
+    for(const [i,route] of paths.entries())if(route.trail.some(([id])=>id===current))button(article,'连读 '+route.branch,'path:'+i)
+    scene(current,null,true)
+  }else if(extras[current]){
+    put(article,'small',current)
+    if(/^ui\.company\.(ask|secret)\./.test(current)){
+      const name=current.split('.').pop()
+      put(article,'h2','同行人的请求')
+      put(article,'p',read(extras['ui.company.ask.'+name]).replace('%s',lang?'[destination]':'【目的地】'))
+      put(article,'strong',read(extras['ui.company.promise'])+' · '+read(extras['ui.company.done']))
+      put(article,'p',read(extras['ui.company.secret.'+name]),'result')
+      put(article,'strong',read(extras['ui.company.refuse']))
+      put(article,'p',read(extras['ui.company.declined']).replace('%s',lang?'[destination]':'【目的地】'))
+    }else put(article,'p',read(extras[current]))
+  }
+}
+function go(id,replace=false){
+  if(!id)return
+  if(id!==current)history[replace?'replaceState':'pushState'](null,'','#'+encodeURIComponent(id))
+  current=id
+  render()
+  for(const b of $('list').children)b.classList.toggle('active',b.dataset.key===id)
+  window.scrollTo(0,0)
+}
+const named='人物连读', routes='五城连读', other='动态片段', all='全部文本'
+for(const name of [named,routes,all,...new Set(Object.values(pages).map(p=>p.group)),other])put(group,'option',name)
+function travellerIndex(v,i){
+  const path=paths[v.route], stem='first.'+path.line+'.'
+  // A search for a decision should find only the paths that took it.
+  const selected=path.trail.map(([id,pick])=>{
+    const p=pages[id]
+    return {...p,choices:[p.choices[pick]]}
+  })
+  const fields=[v.name,v.role,v.picks,...v.notes,extras[stem+'origin'],extras[stem+'intro'],extras[stem+'task'],
+    extras[v.end],extras['ui.handoff.'+path.line+'.5'+path.branch],
+    ...v.work.filter(Boolean).flatMap(k=>[extras[k+'act'],extras[k+'result'],extras[k+'echo']])]
+  return ['person:'+i,named,selected,fields]
+}
+const index=[...personal.map(travellerIndex),
+  ...paths.map((v,i)=>['path:'+i,routes,v.trail.map(([id])=>pages[id])]),
+  ...Object.entries(pages).map(([id,p])=>[id,p.group,[p]]),...Object.keys(extras).map(k=>[k,other,[]])]
+  .map(([id,g,items,fields])=>({id,g,items,search:(id+JSON.stringify([items.length?items:extras[id],fields])+items.flatMap(p=>p.places.map(c=>cities[c]))).toLowerCase()}))
+function filter(select){
+  $('list').replaceChildren()
+  const q=query.value.trim().toLowerCase()
+  const rows=index.filter(r=>(group.value===all||r.g===group.value)&&(!q||r.search.includes(q)))
+  $('count').textContent=rows.length+' 条'
+  if(select){
+    if(rows.length)go(rows[0].id,true)
+    else article.textContent='当前分类没有找到，试试切换到全部文本。'
+  }
+  for(const {id,g,items} of rows){
+    let title,sub
+    if(g===named){
+      const branch=personal[Number(id.split(':')[1])]
+      title=read(branch.name)+' · '+branch.picks
+      sub=read(items[0].title)+' → '+place(items[4])
+    }else if(g===routes){
+      const path=paths[Number(id.slice(5))]
+      title=read(items[0].title)+' · '+path.branch
+      sub=read(items[3].choices[path.trail[3][1]].label)
+    }else if(g===other){title=read(extras[id]).slice(0,26);sub=id}
+    else{title=label(id);sub=[g,place(pages[id])].filter(Boolean).join(' · ')}
+    const b=button($('list'),title,id,current===id?'active':'')
+    b.dataset.key=id
+    put(b,'br')
+    put(b,'small',sub)
+  }
+}
+group.onchange=query.oninput=()=>filter(true)
+$('lang').onclick=()=>{lang=1-lang;$('lang').textContent=lang?'中文':'English';filter(false);render()}
+function restore(){
+  const start=index.find(r=>encodeURIComponent(r.id)===location.hash.slice(1))||index[0]
+  group.value=start.g
+  query.value=''
+  go(start.id,true)
+  filter(false)
+}
+window.onpopstate=restore
+restore()
+</script>
+</html>

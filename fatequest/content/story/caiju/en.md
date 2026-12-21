@@ -15,7 +15,7 @@ Caiju
 
 ## ev.caiju.entry.body
 
-Caiju’s granaries know every northbound boat. Porters welcome fresh hands. Boatmen first ask if you can sleep on rice sacks.
+At the Guazhou granaries a boatman raises two fingers. “Load two sacks of rice and I'll save you a bed going north.” A labourer adds, “Those two sacks are the bed.” Several boats are racing to load.
 
 ## ev.caiju.entry.choice.look
 
@@ -43,7 +43,7 @@ Ferry pole
 
 ## ev.ev_gap_caiju.body
 
-Yesterday’s depth is notched.
+The ferryman poles beside the same rock each day. Yesterday he cut a notch at the waterline. His grandson wants to cast off. “Try it first. Can we clear the rock that caught us yesterday?”
 
 ## ev.ev_gap_caiju.choice.route
 
@@ -51,7 +51,7 @@ Ask about Chinghianfu
 
 ## ev.ev_gap_caiju.choice.route_result
 
-You mark the turn on your map.
+“Cross the river for Chinghianfu. Down these steps to the boat with a pole hung at the bow. Board after my grandson checks the depth.”
 
 ## ev.ev_gap_caiju.choice.scene
 
@@ -67,7 +67,9 @@ Three under cover
 
 ## ev.caiju.umbrella.body
 
-Rain drips from the umbrella onto Grandson’s nose.
+Grandfather has picked a wet day to try the first umbrella his grandson made. Up it goes, sending a stream of water down the boy’s nose.
+
+“Come in closer, Grandpa. I need both hands to straighten this rib.”
 
 ## ev.caiju.umbrella.choice.sew
 

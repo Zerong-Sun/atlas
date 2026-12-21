@@ -23,7 +23,7 @@ Rewrap the bale and cut the letter out intact
 
 ## port.berbera.act0.result
 
-The owner pays for the wrapping. The reader walks away with a fragrant square of cloth.
+You cut around the letter and rewrap the bale. The owner pays. Reading the last line on his fragrant square of cloth, the man leaps up. “I have a daughter!”
 
 ## port.berbera.act1
 
@@ -39,7 +39,7 @@ Ask the way to Zeila
 
 ## port.berbera.ask.result
 
-You mark Zeila on the map.
+A driver just in from Zeila marks his return route, then borrows the sheet to show a neighbour. “Remember where I said I turned back? Right here.”
 
 ## port.berbera.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.berbera.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your wage at closing the courier ties the parcels. At the third he opens one again to check the name.
 
 ## port.berbera.later
 
@@ -71,7 +71,7 @@ A fragrant corner
 
 ## port.berbera.scene
 
-A letter sticks to a bale of resin. Its owner wants it off now. The addressee pins down a corner. “I know that hand. Save the last line.”
+Heat in the hold has stuck a letter to a resin bale. The owner offers pay to change the wrapping. The addressee holds a corner. “Careful! My wife’s due. Always saves the news for the last line. Cut the cloth with it or wait till it cools?”
 
 ## port.berbera.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 29 silver
 
 ## port.berbera.sell.result
 
-The buyer crosses the order off the list.
+The courier tests the cloth on a corner. Nothing seeps through. As the keeper pays you he starts wrapping the second letter.
 
 ## port.berbera.story
 
 A letter stuck fast
 
 ## port.berbera.terms
+
+A courier needs clean cotton to wrap letters separately from the sticky bundles of balsam.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

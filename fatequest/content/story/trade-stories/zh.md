@@ -2,13 +2,13 @@
 unit: trade-stories
 lang: zh
 source: en
-source_rev: b614dddc82bb
+source_rev: 021d77114c0f
 status: draft
 
 stamps:
   trade.battuta.cash.a: dd2c52f2ff5d
   trade.battuta.cash.a.result: f72edf7d7864
-  trade.battuta.cash.body: d0d505e900c0
+  trade.battuta.cash.body: 86d2babd0c12
   trade.battuta.cash.title: b42f46e77173
   trade.battuta.exchange: 7bfc75722410
   trade.battuta.exchange.result: 290138b7f65e
@@ -18,22 +18,22 @@ stamps:
   trade.battuta.open.a.result: cebf78a27be2
   trade.battuta.open.b: 5d4850f9b897
   trade.battuta.open.b.result: 4570fef2bcf0
-  trade.battuta.open.body: fe2816aaed98
+  trade.battuta.open.body: 6ed06d9d5b8a
   trade.battuta.open.title: e63aa7256a58
   trade.battuta.preview: 6d50280d5e16
   trade.battuta.share.a: 4c7c8ccf27b5
   trade.battuta.share.a.result: 77cc5941da3d
-  trade.battuta.share.body: 27fc0a4c7e6f
+  trade.battuta.share.body: 891ef81e40cd
   trade.battuta.share.title: ec439bc3af97
   trade.battuta.work.a: bf889038defb
   trade.battuta.work.a.result: 9bf6de16577f
   trade.battuta.work.b: db4f590a5d6d
   trade.battuta.work.b.result: ea663f76d4a7
-  trade.battuta.work.body: 8b6606c9c232
+  trade.battuta.work.body: 85c9bd173dc8
   trade.battuta.work.title: 1701ac1bbf3f
   trade.cartographer.cash.a: 9ec5407257a1
   trade.cartographer.cash.a.result: 39a82c111254
-  trade.cartographer.cash.body: 0281f594f9bd
+  trade.cartographer.cash.body: 6a6c021999d5
   trade.cartographer.cash.title: 6f1c9105cebc
   trade.cartographer.exchange: af65c0c3e74e
   trade.cartographer.exchange.result: f2d001e2961a
@@ -43,22 +43,22 @@ stamps:
   trade.cartographer.open.a.result: e5cb6dcd8af3
   trade.cartographer.open.b: 78b0f91e7e09
   trade.cartographer.open.b.result: 9b18c191c899
-  trade.cartographer.open.body: 3cfbc8e7df95
+  trade.cartographer.open.body: e0547264d57c
   trade.cartographer.open.title: d4804fbd4249
   trade.cartographer.preview: 491d2b35873d
   trade.cartographer.share.a: 0b50e46c0b77
   trade.cartographer.share.a.result: 223f75d886a1
-  trade.cartographer.share.body: d2eaacd0f4dd
+  trade.cartographer.share.body: 5db0a132e455
   trade.cartographer.share.title: e5ece7fcee88
   trade.cartographer.work.a: ce200ceabe1c
   trade.cartographer.work.a.result: bbfc798bd931
   trade.cartographer.work.b: ee5209ace3d0
   trade.cartographer.work.b.result: 58b44ab31ee7
-  trade.cartographer.work.body: 73fdf59a32c9
+  trade.cartographer.work.body: e772f67cc9f7
   trade.cartographer.work.title: e19aea7aff25
   trade.healer.cash.a: 9c7784dc2526
   trade.healer.cash.a.result: d35ff48d4c67
-  trade.healer.cash.body: 231e4e849169
+  trade.healer.cash.body: 80272cf1d96b
   trade.healer.cash.title: 3831d9184771
   trade.healer.exchange: b8bde79635c0
   trade.healer.exchange.result: 4a31bbd8dc56
@@ -68,22 +68,22 @@ stamps:
   trade.healer.open.a.result: 4764eb90995d
   trade.healer.open.b: 188bafd1314d
   trade.healer.open.b.result: be8fd31a846b
-  trade.healer.open.body: 978e56c13980
+  trade.healer.open.body: 20fd42cce542
   trade.healer.open.title: e2639cb4ae25
   trade.healer.preview: f36dcd273010
   trade.healer.share.a: 96bef09aae64
   trade.healer.share.a.result: 4bd525ee5831
-  trade.healer.share.body: 2e7e7ee2ea8d
+  trade.healer.share.body: 306dcc15db66
   trade.healer.share.title: a2ca040ca7f6
   trade.healer.work.a: f8a1284e60e6
   trade.healer.work.a.result: 1c662b588420
   trade.healer.work.b: 8aa2b2e4dc7b
   trade.healer.work.b.result: 580b32e9ae28
-  trade.healer.work.body: 1391b7a63fd1
+  trade.healer.work.body: 1f8dfd7fc310
   trade.healer.work.title: 6f3aa1070d99
   trade.merchant.cash.a: 03bd0ce71f4c
   trade.merchant.cash.a.result: b0a624ff0d06
-  trade.merchant.cash.body: 96822341e8ec
+  trade.merchant.cash.body: e3cb43e56011
   trade.merchant.cash.title: d36b4177065e
   trade.merchant.exchange: f89b529c9aa0
   trade.merchant.exchange.result: 08dd9a3366ad
@@ -93,22 +93,22 @@ stamps:
   trade.merchant.open.a.result: 3a400b68e735
   trade.merchant.open.b: 495dccf8391c
   trade.merchant.open.b.result: 54f990d46989
-  trade.merchant.open.body: 1da9b7203874
+  trade.merchant.open.body: 7d405d3b186b
   trade.merchant.open.title: b9b58828567a
   trade.merchant.preview: ef5dbd0f1475
   trade.merchant.share.a: b2e17b981dc5
   trade.merchant.share.a.result: 7ffc9363e5a4
-  trade.merchant.share.body: 2bda4cc3bd68
+  trade.merchant.share.body: 7422693260d6
   trade.merchant.share.title: d8d52afedf89
   trade.merchant.work.a: 45262367c2d4
   trade.merchant.work.a.result: 9e8a93282fb4
   trade.merchant.work.b: 99cb0b530409
   trade.merchant.work.b.result: b935cadc4ced
-  trade.merchant.work.body: 205d2e55e9fa
+  trade.merchant.work.body: 7c0e77be952d
   trade.merchant.work.title: f48d26873380
   trade.pilgrim-scholar.cash.a: e84f04df62eb
   trade.pilgrim-scholar.cash.a.result: 9e4bded65c7e
-  trade.pilgrim-scholar.cash.body: fd3d881a933a
+  trade.pilgrim-scholar.cash.body: fd9be3634ec1
   trade.pilgrim-scholar.cash.title: 0ac56e65bd4b
   trade.pilgrim-scholar.exchange: d3c9030a0148
   trade.pilgrim-scholar.exchange.result: 0daa0f1d00a9
@@ -118,22 +118,22 @@ stamps:
   trade.pilgrim-scholar.open.a.result: 8c871e270964
   trade.pilgrim-scholar.open.b: 6bb3e303ea2c
   trade.pilgrim-scholar.open.b.result: 185aaccb561d
-  trade.pilgrim-scholar.open.body: 097b71219d90
+  trade.pilgrim-scholar.open.body: 9e9df16c559c
   trade.pilgrim-scholar.open.title: fb9da740b743
   trade.pilgrim-scholar.preview: b2c80bb15052
   trade.pilgrim-scholar.share.a: 72db55b99ebc
   trade.pilgrim-scholar.share.a.result: 5c3c42c1911a
-  trade.pilgrim-scholar.share.body: e43dff0df663
+  trade.pilgrim-scholar.share.body: 27e9207ab8a4
   trade.pilgrim-scholar.share.title: e47540df5e82
   trade.pilgrim-scholar.work.a: 06c7f06626d1
   trade.pilgrim-scholar.work.a.result: 16c8cd07daa3
   trade.pilgrim-scholar.work.b: 159aee9e8755
   trade.pilgrim-scholar.work.b.result: 803d526821ba
-  trade.pilgrim-scholar.work.body: c333d9c9d9dc
+  trade.pilgrim-scholar.work.body: 3004501566c8
   trade.pilgrim-scholar.work.title: ab7caa0f5535
   trade.polo.cash.a: 5a8733260002
   trade.polo.cash.a.result: 508ebb1e49f6
-  trade.polo.cash.body: 0cba24aaf49f
+  trade.polo.cash.body: 938aa815a9f4
   trade.polo.cash.title: 99c4165c8dd7
   trade.polo.exchange: 6fe69d92c007
   trade.polo.exchange.result: 5f11d6b72c53
@@ -143,22 +143,22 @@ stamps:
   trade.polo.open.a.result: 9874d4436458
   trade.polo.open.b: 0bc7a036f4c4
   trade.polo.open.b.result: b6f58043cc5f
-  trade.polo.open.body: 927fb68c93c2
+  trade.polo.open.body: 08f55ffdaa91
   trade.polo.open.title: 64bcbf8dc87b
   trade.polo.preview: 183bc60999c1
   trade.polo.share.a: a6db397886dd
   trade.polo.share.a.result: 153b50c283fc
-  trade.polo.share.body: 386b24ba367e
+  trade.polo.share.body: e911667fbc02
   trade.polo.share.title: 44185fb1ab79
   trade.polo.work.a: 51ab2daf0211
   trade.polo.work.a.result: 83d66ae4a8fa
   trade.polo.work.b: 037c3b021973
   trade.polo.work.b.result: d70e9a9ad311
-  trade.polo.work.body: b615b0a9b044
+  trade.polo.work.body: 7622653ae27c
   trade.polo.work.title: 6cc35aac5851
   trade.scribe.cash.a: 2c64696f9b7b
   trade.scribe.cash.a.result: 002722d66ae6
-  trade.scribe.cash.body: a5ce7e3a1679
+  trade.scribe.cash.body: 2d5d886cf2c3
   trade.scribe.cash.title: 234f302b5601
   trade.scribe.exchange: 007471c7b2e2
   trade.scribe.exchange.result: d70f42998d62
@@ -168,22 +168,22 @@ stamps:
   trade.scribe.open.a.result: 232163ea8fe0
   trade.scribe.open.b: 861ad48917a4
   trade.scribe.open.b.result: bdaeed3eaa19
-  trade.scribe.open.body: 30b4008c8789
+  trade.scribe.open.body: 27a718c119de
   trade.scribe.open.title: 8e980293d512
   trade.scribe.preview: dfe045be6dca
   trade.scribe.share.a: b3749b94bf08
   trade.scribe.share.a.result: 891e5c4323ca
-  trade.scribe.share.body: 99d8918f26c5
+  trade.scribe.share.body: b839eabd4077
   trade.scribe.share.title: cf1dfe0cf5c1
   trade.scribe.work.a: 0f4163dc3a85
   trade.scribe.work.a.result: 96b67420d286
   trade.scribe.work.b: 0629a89fc73c
   trade.scribe.work.b.result: 620b8c762a00
-  trade.scribe.work.body: 7c4918ed88ff
+  trade.scribe.work.body: aee1fe6bd366
   trade.scribe.work.title: b581c9631049
   trade.steppe.cash.a: d16702e2efcb
   trade.steppe.cash.a.result: 902929079c91
-  trade.steppe.cash.body: 4cada086fcc7
+  trade.steppe.cash.body: 663523b0609e
   trade.steppe.cash.title: 3096ce7aeaf2
   trade.steppe.exchange: 691f9dc6487e
   trade.steppe.exchange.result: 9f610f4a37ec
@@ -193,22 +193,22 @@ stamps:
   trade.steppe.open.a.result: 447e840db704
   trade.steppe.open.b: 0aeaa3e18430
   trade.steppe.open.b.result: 2714f3a6cf47
-  trade.steppe.open.body: a9eba52e1afc
+  trade.steppe.open.body: ee5ccc08bf30
   trade.steppe.open.title: a34300866014
   trade.steppe.preview: 0c558213397e
   trade.steppe.share.a: ee468e15e78c
   trade.steppe.share.a.result: bb9f419de5ba
-  trade.steppe.share.body: e2d2554677b0
+  trade.steppe.share.body: 52e46383c1f6
   trade.steppe.share.title: f4c00ca825a0
   trade.steppe.work.a: 3d97a9537f7f
   trade.steppe.work.a.result: eb5bad965aec
   trade.steppe.work.b: 47793ecb0792
   trade.steppe.work.b.result: dcdfe07cf146
-  trade.steppe.work.body: c098401db1f1
+  trade.steppe.work.body: e858dc6fabbd
   trade.steppe.work.title: 36c9bae43d50
   trade.translator.cash.a: 885ea56fd274
   trade.translator.cash.a.result: fba37cd9650c
-  trade.translator.cash.body: 1b0c5d2fc44e
+  trade.translator.cash.body: 99a2a1b8699b
   trade.translator.cash.title: 030c90905c10
   trade.translator.exchange: 2f9ead895a76
   trade.translator.exchange.result: bf7361c256fe
@@ -218,18 +218,18 @@ stamps:
   trade.translator.open.a.result: c139d5aa662b
   trade.translator.open.b: e34a0e80bb71
   trade.translator.open.b.result: 561613005380
-  trade.translator.open.body: 72ee12772b00
+  trade.translator.open.body: be8f2caaec00
   trade.translator.open.title: c294aec69e03
   trade.translator.preview: bb6958cd5e02
   trade.translator.share.a: 9762ce55e90e
   trade.translator.share.a.result: b23e194e1ff6
-  trade.translator.share.body: fdfc69eb3729
+  trade.translator.share.body: 67cb1be9cb39
   trade.translator.share.title: 912176d96e3e
   trade.translator.work.a: 698eef714b91
   trade.translator.work.a.result: 820c0962a6c9
   trade.translator.work.b: f9700206e4fc
   trade.translator.work.b.result: 8e9df9f3b146
-  trade.translator.work.body: 65df7721bdfc
+  trade.translator.work.body: c8d647975804
   trade.translator.work.title: 050703672080
 ---
 
@@ -243,7 +243,7 @@ stamps:
 
 ## trade.battuta.cash.body
 
-店主瞧见纸角的小鞋，指了指柜台后的小床。“我儿子今晚跟我睡。”
+店主数过订铺信上的十二个名字，指着纸角的小鞋问：“这个呢？”他看看母亲怀里的孩子，掀起柜后的帘子。“我儿子今晚跟我睡，空出这张小床。捎信钱也给你备好了。”
 
 ## trade.battuta.cash.title
 
@@ -283,7 +283,7 @@ stamps:
 
 ## trade.battuta.open.body
 
-一队朝觐人托你捎订铺信。点到第十二个名字，有只小手从大人背后举起来。
+朝觐队要你先去下一城订铺。名册上十二个人，数到末尾却有只小手举起来。“娘说我不占地方。”母亲抱起他，脚边还拖着一卷小席。你是照册付十二张铺的钱，还是替整队人另算一笔？
 
 ## trade.battuta.open.title
 
@@ -303,7 +303,7 @@ stamps:
 
 ## trade.battuta.share.body
 
-量完院子，还多出半张席的位置。店主点头，答应整院算钱。
+把打了结的绳子在院里铺开，十二张席子排完，墙边恰好多出半张席。孩子一屁股坐上去。店主答应按整院算钱，比逐张订铺省下一笔，按约有你一份。
 
 ## trade.battuta.share.title
 
@@ -327,7 +327,7 @@ stamps:
 
 ## trade.battuta.work.body
 
-店主有铺位，客人有规矩。有人天不亮要走，有人怕吵。
+店主把一串房牌交给你。几个赶早路的怕叫不醒，抱孩子的又怕半夜听见敲门。“今儿帮我安顿晚到的，还是这几晚都由你排铺？”
 
 ## trade.battuta.work.title
 
@@ -343,7 +343,7 @@ stamps:
 
 ## trade.cartographer.cash.body
 
-雇主把手指伸进破洞。“莫非还得造座桥？”
+雇主伸指穿过图上的两个洞。“两边的脚夫都要领过桥钱，莫非还得造座桥？”他把两份证词夹进路簿，愿照约给抄图钱。
 
 ## trade.cartographer.cash.title
 
@@ -383,7 +383,7 @@ stamps:
 
 ## trade.cartographer.open.body
 
-两个脚夫在图上各戳了个洞。一个说桥在磨坊前，一个说过了磨坊才见桥。
+驿舍悬赏校一张货运图。两个脚夫都说图错了，一个说桥在磨坊前，一个说过了磨坊才见桥。两人用指头各戳了个洞。下一城的雇主肯付抄图钱，查清桥在哪儿还有重赏。
 
 ## trade.cartographer.open.title
 
@@ -403,7 +403,7 @@ stamps:
 
 ## trade.cartographer.share.body
 
-雇主沿箭头走了两遍，终于把悬赏的钱袋从墙上摘下。
+雇主按你补的两个箭头各走一遍，笑了。“同一座桥，从另一头走可不就倒过来了。”他从墙上摘下悬赏的钱袋，等你把返程走法教给车夫。
 
 ## trade.cartographer.share.title
 
@@ -427,7 +427,7 @@ stamps:
 
 ## trade.cartographer.work.body
 
-车夫摊开油布，最常折的那道缝正好穿过一个岔口。
+车夫摊开油布图，折缝正好磨掉一个岔口。“每次走到这儿都得等人问路。”照旧线描一次，今天就能交图。把两路车夫请来核实，还能多校几处。
 
 ## trade.cartographer.work.title
 
@@ -443,7 +443,7 @@ stamps:
 
 ## trade.healer.cash.body
 
-赶车人送来一匹小木马。“夜里还咳。我想找个肯守夜的人。”
+赶车人依约来报信。孩子送你一匹小木马，自己还躲在车帘后咳嗽。“昨晚又没睡。城里有肯守夜的医者吗？”你带着上回的记录，正好能替父亲说明经过。
 
 ## trade.healer.cash.title
 
@@ -483,7 +483,7 @@ stamps:
 
 ## trade.healer.open.body
 
-客舍里，赶车人把一把铜钱推到桌边。“听听我儿子的咳声吧。天一亮他又好了。”
+客舍里，赶车人把一把铜钱推到桌边。“听听我儿子的咳声吧。天一亮他又好了。”孩子一听父亲要关窗，就从被子里探出头来。车队过两夜才走，父亲想知道你能留多久。
 
 ## trade.healer.open.title
 
@@ -503,7 +503,7 @@ stamps:
 
 ## trade.healer.share.body
 
-“这回吵醒我的倒是他爹。”孩子打了个呵欠。父亲把约好的钱放在木马上。
+火盆搬出去后的两夜，你和赶车人轮流守着。再见面时，孩子抱着小木马打呵欠。“这回吵醒我的是我爹。他老问我睡着没有。”父亲笑着把约好的钱放在马背上。
 
 ## trade.healer.share.title
 
@@ -527,7 +527,7 @@ stamps:
 
 ## trade.healer.work.body
 
-店主手里攥着一串房牌。“一间一间算，还是把这几夜都包给你？”
+客舍里几家人病了，夜里敲错过两回门。店主攥着房牌，问你肯不肯把夜里要回访的人另列一张单子。“只管今天来问的，还是连着守三天？”
 
 ## trade.healer.work.title
 
@@ -543,7 +543,7 @@ stamps:
 
 ## trade.merchant.cash.body
 
-合伙人倒过空箱，又落下一把。“这一把记在哪儿？”
+合伙人核过海商按印的账页，把空箱倒过来，又从夹缝里抖出一把胡椒。“这一把记在哪儿？再算成漏掉的，我可就白收两回钱了。”
 
 ## trade.merchant.cash.title
 
@@ -583,7 +583,7 @@ stamps:
 
 ## trade.merchant.open.body
 
-胡椒粒从海商的箱底一路滚到你脚边。他赶着发货，连扫帚也顾不上找。
+海商的箱子开了缝，胡椒一路滚到你脚边。合伙人在下一城照发货时的斤两结账，少一两都要他赔。“替我作个证，把漏掉的记清。要有法子保住这批货，省下的赔钱咱们分。”
 
 ## trade.merchant.open.title
 
@@ -603,7 +603,7 @@ stamps:
 
 ## trade.merchant.share.body
 
-桶口的封泥还在。过秤只少了秤盘上那几粒。
+你带来的桶封泥完好。合伙人揭封上秤，跟出发时一比，只少了滚在秤盘上的几粒。他把赔账划掉，照保住的斤两算出你那份。
 
 ## trade.merchant.share.title
 
@@ -627,7 +627,7 @@ stamps:
 
 ## trade.merchant.work.body
 
-货栈门口堆着几家的小包，单走嫌贵，合走又怕错领。
+货栈门口堆着几家的小包，拆开雇车嫌贵，合成一车又怕错领。掌柜递给你一把空货签。“先给这家缝好就结钱。你要能把整车装妥，车钱还能省下一半。”
 
 ## trade.merchant.work.title
 
@@ -643,7 +643,7 @@ stamps:
 
 ## trade.pilgrim-scholar.cash.body
 
-教书人在空白处写了一句，唱到末尾却接不上调。
+你把留着空行的抄本交给教书人。他填上一句，连唱三回都接不上调。“要把我这句也教给孩子？他们可比我唱得好。”
 
 ## trade.pilgrim-scholar.cash.title
 
@@ -683,7 +683,7 @@ stamps:
 
 ## trade.pilgrim-scholar.open.body
 
-一个学生拦住你。“先生说这里少了一行，可我祖父唱到这里就停了。”他试着唱给你听。
+学舍要把一首老歌收入课本。一个学生拦住你。“先生说末尾少了一行，可我祖父唱到这里就停了。”他唱到一半，吸足了气，嘴却没再张开。下一城的先生也收过这支歌，托你带去校读。
 
 ## trade.pilgrim-scholar.open.title
 
@@ -703,7 +703,7 @@ stamps:
 
 ## trade.pilgrim-scholar.share.body
 
-教书人认出地名。“河那头的人唱下半句。”他叫来邻院的学生，隔墙接唱。
+先生认出祖父的家乡。“河这头的人领唱，河那头的人接下半句。”他请邻院学生隔墙接唱。唱到你记的换气处，墙那头的声音正好接上来。两份校读钱都摆在桌上。
 
 ## trade.pilgrim-scholar.share.title
 
@@ -727,7 +727,7 @@ stamps:
 
 ## trade.pilgrim-scholar.work.body
 
-两本书摊在窗下，页码一样，句读不同。
+两本书摊在窗下，字一模一样，一处句读不同，谁欠谁一头驴竟也反过来了。学生等着听你读，两位先生则要你把不同的读法都记下来。
 
 ## trade.pilgrim-scholar.work.title
 
@@ -743,7 +743,7 @@ stamps:
 
 ## trade.polo.cash.body
 
-买主看中你袖口的颜色，却要你担保整匹一般红。
+买主看中了你袖口缝的那点浅红，把定钱推过来，指着契上“通匹同色”四个字等你画押。你见过布心，知道这一寸担保不了整匹。
 
 ## trade.polo.cash.title
 
@@ -783,7 +783,7 @@ stamps:
 
 ## trade.polo.open.body
 
-绸商拿剪子比着布头。“剪一寸带走，替我问问外埠的价。”日头底下，那红色倒有两层。
+绸商拿剪子比着布头，请你带一寸红绸到外埠问价。你展开整匹，日头底下，布头浅，布心却是深红。“只问价，照付脚钱。要能替两种红各找个买主，卖的钱里有你一份。”
 
 ## trade.polo.open.title
 
@@ -803,7 +803,7 @@ stamps:
 
 ## trade.polo.share.body
 
-裁缝挑走浅色做里衬，帽商只要深红。两张订单拼起来，恰好一匹。
+你把两块样绸摊在同一张桌上。裁缝拿走浅色做里衬，帽商只要深红。两张订单拼起来正好一匹，绸商照约留出了佣钱。
 
 ## trade.polo.share.title
 
@@ -827,7 +827,7 @@ stamps:
 
 ## trade.polo.work.body
 
-买主掀开一角。“挑上头的看，还是拆到底？”
+绸包刚搬下船，包底还在滴水。卖家肯拆开给你看，买主却急着赶车。“只抽上面一层，还是逐包查到底？查出次货，我给佣钱。”
 
 ## trade.polo.work.title
 
@@ -843,7 +843,7 @@ stamps:
 
 ## trade.scribe.cash.body
 
-分号掌柜把摹本举到窗前。墨斑里透出半个“保”字。“我得给她写封信。”
+分号掌柜把摹本举到窗前。墨斑里透出半个“保”字。他又翻出账簿，找到隔壁借户的名字。“催错了人。我得给她写封信，她手里也得有个凭据。”
 
 ## trade.scribe.cash.title
 
@@ -883,7 +883,7 @@ stamps:
 
 ## trade.scribe.open.body
 
-寡妇把借据翻过来。“我丈夫给人作保，怎么倒成了欠钱的？”墨透过纸背，正好盖住一个字。
+寡妇收到一张催债的借据。墨透过纸背，正好盖住丈夫名字前的一个字。“他替邻居作保，怎么倒成了欠钱的？”放款的分号在外埠。她求你带张摹本去，或拿剪口去合底契。
 
 ## trade.scribe.open.title
 
@@ -903,7 +903,7 @@ stamps:
 
 ## trade.scribe.share.body
 
-两道剪口咬在一起。掌柜从抽屉里取出她丈夫抵在这里的银簪。
+两道剪口合得严丝合缝。底契写明丈夫是保人，借款早已还清。掌柜从抽屉里取出抵押的银簪。“簪子归她。多收的保管钱也退，按约分你一份。”
 
 ## trade.scribe.share.title
 
@@ -927,7 +927,7 @@ stamps:
 
 ## trade.scribe.work.body
 
-柜上两摞纸。一摞等着誊清，一摞连掌柜也说不清谁欠谁。
+柜上两摞纸。当天收据只等誊清，旧契却有好几笔收了钱还在催债。掌柜给你让开座位。“是照张付，还是旧账里每找出一笔错收的钱就分你一份？”
 
 ## trade.scribe.work.title
 
@@ -943,7 +943,7 @@ stamps:
 
 ## trade.steppe.cash.body
 
-买主拿着纸条等你。慢马还没到，铃声倒已听得见。
+买主展开你送来的纸条。“只试了头马？难怪算着早该到了。”慢马还没进门，铃声倒已听得见。他把试马钱放在门槛上，让你陪他等一等。
 
 ## trade.steppe.cash.title
 
@@ -983,7 +983,7 @@ stamps:
 
 ## trade.steppe.open.body
 
-马贩要你替他试脚程。头马早绕完一圈，末尾那匹还在低头找草。
+马贩要你替他试脚程，给下一城的买主报个到齐的时辰。头马跑完一圈，末尾那匹还在找草。“报最快的，我今天就付钱。敢保全队一起到，买主另有赏。”
 
 ## trade.steppe.open.title
 
@@ -1003,7 +1003,7 @@ stamps:
 
 ## trade.steppe.share.body
 
-买主数完缰绳，叫你指出那匹拖后腿的马。你指了指头一匹。
+马队同时进了门。买主数完缰绳，叫你指出那匹拖后腿的马。你指了指头一匹。“它在前头慢慢走，后头才不用停下来等它。”买主笑着解下钱袋。
 
 ## trade.steppe.share.title
 
@@ -1027,7 +1027,7 @@ stamps:
 
 ## trade.steppe.work.body
 
-有人赶集，有人带着小驹。领队要你给个准时辰。
+赶集的人要在午前进城，带小驹的得走一段歇一段。领队请你估个时辰，又指指岔口。“要是两队分开走，你肯不肯替我把他们都带到？”
 
 ## trade.steppe.work.title
 
@@ -1043,7 +1043,7 @@ stamps:
 
 ## trade.translator.cash.body
 
-货主一眼认出小袋。“这是给孩子扛的。谁拿它做买卖？”
+货主一眼认出你带来的小袋。“这是给孩子扛的。谁拿它做买卖？”随车的两名伙计都等着你翻译。一个背后藏着小袋，另一个手里攥着大袋。
 
 ## trade.translator.cash.title
 
@@ -1083,7 +1083,7 @@ stamps:
 
 ## trade.translator.open.body
 
-买家说少了半车，卖家说整整十袋。你请两人各拿一只空袋来。小的能套进大的两回。
+买家说少了半车货，卖家却一口咬定装足十袋。你请两人各拿一只空袋来。小袋装两回才抵得上大袋一回。下一城的货主等着收货，也等你把这笔账译明白。
 
 ## trade.translator.open.title
 
@@ -1103,7 +1103,7 @@ stamps:
 
 ## trade.translator.share.body
 
-按斤过秤，余货刚好挤上最后一辆车。货主把多雇的驴退了。
+你把出发时记的斤两念给货主。他叫两家重新过秤，把货按实重分装，余货刚好放上最后一辆车。多雇的驴退了，脚钱照约分。
 
 ## trade.translator.share.title
 
@@ -1127,7 +1127,7 @@ stamps:
 
 ## trade.translator.work.body
 
-柜台两头都有人招手。一边急着问价，一边想把退货的规矩谈清楚。
+柜台两头都有人招手。买家赶着问价，卖家却说昨天退回来的旧货混着破货，得先把退货的规矩讲定。两边都听不懂对方，只能指望你。
 
 ## trade.translator.work.title
 

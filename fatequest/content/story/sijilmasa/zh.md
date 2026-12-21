@@ -2,8 +2,9 @@
 unit: sijilmasa
 lang: zh
 source: en
-source_rev: 0ae161fd496f
+source_rev: 114694f33142
 status: draft
+
 stamps:
   city.sijilmasa.market.desc: d2de119da870
   city.sijilmasa.market.name: 0e7a5f3c925a
@@ -13,19 +14,19 @@ stamps:
   port.sijilmasa.act1: 725537ee7351
   port.sijilmasa.act1.result: 27988a76475c
   port.sijilmasa.ask: ffea3eb04efa
-  port.sijilmasa.ask.result: 05a3e741b9a6
+  port.sijilmasa.ask.result: 32ff0c20c52b
   port.sijilmasa.finish: dc1781bcfaca
   port.sijilmasa.finish.result: a152f432394e
   port.sijilmasa.labor: f260ca61b998
-  port.sijilmasa.labor.result: 20b9bd59f382
+  port.sijilmasa.labor.result: 10bda72f96bc
   port.sijilmasa.later: 721e30c8ee57
   port.sijilmasa.order: 71123594b252
   port.sijilmasa.return: 196b5194bd07
-  port.sijilmasa.scene: 75657d08d3df
+  port.sijilmasa.scene: a4a6c479ba8c
   port.sijilmasa.sell: a0b2a2e65189
-  port.sijilmasa.sell.result: c61f1c463b60
+  port.sijilmasa.sell.result: 82f8119ead8c
   port.sijilmasa.story: 73ac93449c22
-  port.sijilmasa.terms: be288599b5e4
+  port.sijilmasa.terms: 27de7541e1d3
 ---
 
 ## city.sijilmasa.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.sijilmasa.ask.result
 
-你在图上标出了马拉喀什。
+卖枣人用枣核排出回马拉喀什的宿站。你记到最后一站，客店掌柜还在隔街催他快把驮包装好。
 
 ## port.sijilmasa.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.sijilmasa.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你在秤边值了一天，收了工钱。驼夫扛着补过的包走了一圈，地上只掉了一颗他嘴里的枣核。
 
 ## port.sijilmasa.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.sijilmasa.scene
 
-一个头回过沙海的人把软枣铺满驮袋。“路上有甜的吃，多好。”卖枣的掰开一颗晒得硬邦邦的枣让你瞧。
+头回过沙海的新客把驮袋塞满软枣。枣商从他袋底拈起一团黏糊糊的枣肉。“还没出门就压破了，你拿什么留到第二十天？”
+
+商人愿出工钱重分软硬两等。新客舍不得挑掉软的，问你能不能按天分袋，把硬枣留到后程。
 
 ## port.sijilmasa.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.sijilmasa.sell.result
 
-掌柜划掉了这笔订单。
+掌柜接过皮子付清货款，驼夫蹲下来才缝两针，旁边已经有人在往包里装枣了。
 
 ## port.sijilmasa.story
 
 留到第二十天
 
 ## port.sijilmasa.terms
+
+出发前清点驮包，一个袋底已经磨得透光。掌柜拿手一托，漏下来半把枣核。
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

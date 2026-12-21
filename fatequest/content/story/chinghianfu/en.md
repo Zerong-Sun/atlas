@@ -15,7 +15,7 @@ Chinghianfu
 
 ## ev.chinghianfu.entry.body
 
-Gold brocade sellers meet the boats at Chinghianfu. Newcomers see the face of the cloth. Old customers turn it over first.
+At Zhenjiang the brocade sellers crowd the plank. “Look at that gold!” A buyer urges you to turn it over. “You can see how they finished the threads on the back. Remember that peony with a petal missing.”
 
 ## ev.chinghianfu.entry.choice.look
 
@@ -43,7 +43,7 @@ Thread shop
 
 ## ev.ev_gap_chinghianfu.body
 
-An apprentice mixes yellows.
+The apprentice mixed yellow silk with gold-wrapped thread. Shutters closed, he can’t tell them apart. His master wants the Nanghin order packed. “Excuse me! Let a little light through.”
 
 ## ev.ev_gap_chinghianfu.choice.route
 
@@ -51,7 +51,7 @@ Ask about Nanghin (Anqing)
 
 ## ev.ev_gap_chinghianfu.choice.route_result
 
-You mark the turn on your map.
+“The buyer from Nanghin just left for the ferry. End of the street, down the steps. If you catch him tell him to wait. I still owe him a skein of gold!”
 
 ## ev.ev_gap_chinghianfu.choice.scene
 
@@ -67,7 +67,9 @@ Peaches backwards
 
 ## ev.chinghianfu.binder.body
 
-Two pages in, peaches shrink to buds.
+A bookbinder has drawn the neighbour’s peach tree through the seasons for his child. Two pages on, ripe peaches shrink back into buds.
+
+“Dad, when the wind got up last night, did your stack of paper go flying again?”
 
 ## ev.chinghianfu.binder.choice.sort
 

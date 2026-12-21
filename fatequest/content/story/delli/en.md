@@ -15,7 +15,7 @@ Delli
 
 ## ev.delli.entry.body
 
-Delhi households hire travellers. Gatekeepers know a sponsor’s hand.
+Travellers queue for work at a Delhi residence. The gatekeeper admits each after a glimpse of their letter. At the name Khotan he waves. “That's where the last party came from. I've still got their letter. Looking for the road?”
 
 ## ev.delli.entry.choice.look
 
@@ -43,7 +43,9 @@ Blue line
 
 ## ev.delli.jarbands.body
 
-A yard of jars lacks one stroke.
+Every blue ring on the jars in the yard stops just short. The apprentice shows a wrist smeared blue. “Every time I reach to finish the line I smudge the start.”
+
+The potter pushes over a low turntable. “Try this.”
 
 ## ev.delli.jarbands.choice.finish
 

@@ -2,7 +2,7 @@
 unit: siju
 lang: zh
 source: en
-source_rev: c0a3ec1c7fe4
+source_rev: 1dab2ad5d42c
 status: translated
 translator: 人工校译
 notes: >
@@ -15,37 +15,37 @@ stamps:
   ev.siju.entry.choice.market: 6807c3ea44b1
   ev.siju.entry.choice.pass: b5502b1aefc9
   ev.siju.entry.choice.shrine: 9bbd5518bcc7
-  ev.siju.entry.body: 74497dd53a07
+  ev.siju.entry.body: f5a8c702c91b
   ev.siju.entry.title: ab8eca4b2bba
   ev.siju.a.title: 4feadb2443a8
-  ev.siju.a.body: e5cf388698ca
+  ev.siju.a.body: 2076144d21f2
   ev.siju.a.choice.workshops: a2aa097a010c
   ev.siju.a.choice.sugar: 70319a7becf2
   ev.siju.a.choice.grain: 93b6d3b8ec04
   ev.siju.b.title: 17913689e7aa
-  ev.siju.b.body: 0e0bc2fd3f3c
+  ev.siju.b.body: dec3fff569cc
   ev.siju.b.choice.observe: 987e6f49ab8c
-  ev.siju.b.choice.paper-money: 7debb564919a
+  ev.siju.b.choice.paper-money: 220c9cc0afdd
   ev.siju.b.choice.ask: 54266ea49f2f
   ev.ev_siju_entry.choice_1_result: a8e1b11c2eeb
   ev.ev_siju_entry.choice_2_result: 0710a1629c6f
   ev.ev_siju_entry.choice_3_result: 9d1495f0e466
-  ev.ev_siju_a.choice_1_result: 3c1868b498a8
+  ev.ev_siju_a.choice_1_result: ed40c085d7f2
   ev.ev_siju_a.choice_2_result: e2e3d920a97f
-  ev.ev_siju_a.choice_3_result: aacb5a68bacc
+  ev.ev_siju_a.choice_3_result: 59de65e159c9
   ev.ev_siju_b.choice_1_result: 91ed59413880
-  ev.ev_siju_b.choice_2_result: 1d04cefc830e
+  ev.ev_siju_b.choice_2_result: 7f30a5e2b7b9
   ev.ev_siju_b.choice_3_result: 87b47a4a5f08
   ev.ev_siju_a_followup.title: 241d9e15db7e
-  ev.ev_siju_a_followup.body: 51d2f9d444ce
+  ev.ev_siju_a_followup.body: 84ca57f3e373
   ev.ev_siju_a_followup.choice_1: 9a7bd4b7bfad
   ev.ev_siju_a_followup.choice_1_result: b74b37b8736a
   ev.ev_siju_a_followup.choice_2: 30e668306073
-  ev.ev_siju_a_followup.choice_2_result: 697a242b15a4
+  ev.ev_siju_a_followup.choice_2_result: 489636a6dcb8
   ev.ev_siju_a_followup.choice_3: e6c80326bbc8
   ev.ev_siju_a_followup.choice_3_result: 33859d524b55
   ev.siju.millstone.title: 46c1cace7823
-  ev.siju.millstone.body: 3772d95c258e
+  ev.siju.millstone.body: 6e22ef69525d
   ev.siju.millstone.choice.test: e6f2d6039466
   ev.siju.millstone.choice.day: 010685ec69df
   ev.siju.millstone.result.test: 135bfac71382
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.siju.entry.body
 
-邳州河滩上摊着成片的柳条。篾匠嫌客商压价，见生人坐在湿地上，照样递过一块席子。
+邳州河滩上的柳条刚泡软，篾匠正得赶在晒干前收齐。你找块空地想坐，他扔过来一块席子。“垫着吧。若是歇够了，帮我抱一捆。手痒的话，我教你编个筐。”
 
 ## ev.siju.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.siju.a.body
 
-出城的车辙上爬满蚂蚁。
+出城的车辙上爬满了蚂蚁。车夫蹲下捻起一粒白糖，回头喊，“刚才谁把糖袋搁粮仓里过夜了？又有东西咬破袋子啦！”
 
 ## ev.siju.a.choice.workshops
 
@@ -102,7 +102,7 @@ stamps:
 
 ## ev.siju.b.body
 
-送葬的人停下来，等最后一匹纸马。
+送葬的人停在风口，等老人把最后一匹纸马扶正。街角的钱铺也暂时停了生意，伙计拿布盖住柜上的交钞，免得飞灰落上去。
 
 ## ev.siju.b.choice.observe
 
@@ -110,7 +110,7 @@ stamps:
 
 ## ev.siju.b.choice.paper-money
 
-向礼房买纸钱
+等仪式结束，去钱铺兑交钞
 
 ## ev.siju.b.choice.ask
 
@@ -130,7 +130,7 @@ stamps:
 
 ## ev.ev_siju_a.choice_1_result
 
-南路师傅答应给你留一锅。
+糖坊就在去宝应的南路边。你陪师傅查到收工，他挑出一只沾着粮糠的袋子。“明天这锅糖给你留着。先瞧这个。”
 
 ## ev.ev_siju_a.choice_2_result
 
@@ -138,7 +138,7 @@ stamps:
 
 ## ev.ev_siju_a.choice_3_result
 
-良田尽头，商人说还有条大江。
+商人指着南边良田尽头。“去淮安的车从那儿走。我运糖走过一回，过了田，还有条大江。”
 
 ## ev.ev_siju_b.choice_1_result
 
@@ -146,7 +146,7 @@ stamps:
 
 ## ev.ev_siju_b.choice_2_result
 
-书记替你另包一叠，避开飞灰。
+等送葬的人走远，伙计才揭开柜上的布，照一百三十五银的数目给你点了一叠盖印的交钞。
 
 ## ev.ev_siju_b.choice_3_result
 
@@ -158,7 +158,7 @@ stamps:
 
 ## ev.ev_siju_a_followup.body
 
-师傅把糖袋翻过来，底下一排小牙印。
+师傅把漏糖的袋子翻过来，底下一排小牙印。“怪了，粮仓里那么多米，偏它也想吃糖。替我瞧瞧淮安那堆粮袋，别又让它搭车出城了。”
 
 ## ev.ev_siju_a_followup.choice_1
 
@@ -174,7 +174,7 @@ stamps:
 
 ## ev.ev_siju_a_followup.choice_2_result
 
-师傅拿糖粒一天摆一颗。
+师傅拿糖粒一天摆一颗，摆到中间留了个空。“这是换船的工夫。去宝应赶上头班船，能在这儿少等一天。”
 
 ## ev.ev_siju_a_followup.choice_3
 
@@ -190,7 +190,9 @@ stamps:
 
 ## ev.siju.millstone.body
 
-陈家的磨盘每转一圈就咚一声。
+自从陈家换了木楔，磨盘转一圈就咚一声。老陈俯身去听，手一松，磨又停了。
+
+“劳驾替我推一圈。这回一定把那敲鼓的找出来。”
 
 ## ev.siju.millstone.choice.test
 

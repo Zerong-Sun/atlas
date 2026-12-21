@@ -132,11 +132,13 @@ A wooden ford
 
 ## ev.kiovia.mentor_runes.body
 
-An elder makes a river of runes.
+At the crossing in Kiovia an old man lays strips of birch in a winding river. A carter draws a rune, studies it and puts it back.
+
+“He wanted to know if he could take the ice road today. I sent him to see the ice himself. Those twenty-four runes I can teach you in seven days.”
 
 ## ev.kiovia.mentor_runes.choice.learn
 
-Pay for lessons
+Study runes for seven days (50 silver)
 
 ## ev.kiovia.mentor_runes.choice.ask
 
@@ -148,11 +150,13 @@ Cast for the sea
 
 ## ev.caffa.mentor_runes.body
 
-An elder casts runes. “Which is your ship?”
+A northern merchant in Caffa scatters wooden runes on a sea chart. “Which one looks like your ship?”
+
+You choose one like a sail. He rolls up the chart to reveal a map of the steppe. “Now say it's a mounted party setting out tomorrow. How do you read it then?”
 
 ## ev.caffa.mentor_runes.choice.learn
 
-Pay for lessons
+Study runes with the trader for seven days (50 silver)
 
 ## ev.caffa.mentor_runes.choice.ask
 
@@ -164,7 +168,9 @@ Temple steps
 
 ## ev.road.jiaobei_counsel.body
 
-The boatman waits. Two divining blocks gleam with use.
+The boatman calls from the temple steps, mooring rope in hand. “I kept you a place under cover. Are you coming today? If you can't get an answer, the next boat's tomorrow.”
+
+The woman who tends the blocks offers you a pair polished by use.
 
 ## ev.road.jiaobei_counsel.choice.cast
 
@@ -180,7 +186,7 @@ Borrow a bowl
 
 ## ev.road.astrodice_counsel.body
 
-Dice skitter seaward on the rolling deck.
+The deck pitches. The cook traps the last star die under a soup bowl just before it goes overboard. “Asking whether to press on today? Roll in this. If it's still unclear, rest a day. I need the bowl for supper.”
 
 ## ev.road.astrodice_counsel.choice.cast
 
@@ -196,7 +202,7 @@ Sheltered sand
 
 ## ev.road.geomancy_counsel.body
 
-A handspan of sand lies smooth behind a wall.
+The caravan shelters behind a mud wall. Its leader smooths a handspan of sand and offers you a twig. “Can you read the sand for us? Ask if we should go today. If the wind spoils it even here we'll wait till tomorrow.”
 
 ## ev.road.geomancy_counsel.choice.cast
 
@@ -212,7 +218,7 @@ Rattle
 
 ## ev.road.runes_counsel.body
 
-Rune stones knock together aboard the ferry.
+As the ferry draws in your rune stones knock in their pouch. A herder wonders whether to press on with his sheep. “Draw one for me? If the answer's unclear I'd just as soon rest a day on the bank.”
 
 ## ev.road.runes_counsel.choice.cast
 
@@ -228,7 +234,7 @@ One last question
 
 ## ev.zayton.jiaobei_ask.body
 
-The temple is closing. Lin reaches through the gap with the blocks in her palm. “If the gods laugh, you’ll have to wait till tomorrow. Shall we?”
+The temple is closing. As you study the sky Lin reaches through the gap with the blocks. “Still wondering when to leave? One question before I bolt up. Both flat sides up means laughter. If that happens, come back tomorrow to ask again.”
 
 ## ev.zayton.jiaobei_ask.choice.cast
 
@@ -262,9 +268,11 @@ Your Turn to Ask
 
 ## ev.baldacum.geomancy_court.body
 
-An empty tray waits in the courtyard. The geomancer hands you a twig and turns away with his daughter.
+The tray in the courtyard is freshly smoothed. The geomancer offers a twig and turns away with his daughter.
 
-“Your question this time. If it’s private, ask it silently.”
+“You've heard other people's troubles all morning. Your question now. If it's private, ask it silently.”
+
+His daughter quickly covers her ears too.
 
 ## ev.baldacum.geomancy_court.choice.cast
 
@@ -280,7 +288,7 @@ Floating sign
 
 ## ev.kiovia.runes_ford.body
 
-A ferryman nets a rune board.
+At Kiovia the ferryman nets a rune board, weeds tangled in its broken cord. “The crossing upstream had two. One by deep water, one by the shoal. Can you read which one came loose?”
 
 ## ev.kiovia.runes_ford.choice.cast
 
@@ -296,7 +304,9 @@ Departure hour
 
 ## ev.road.bazi_counsel.body
 
-Three crows and still they wait for a lucky hour.
+The rooster has crowed three times. Only baggage sits in the cart. The driver's brother insists on a lucky hour and leafs through a calendar from the east.
+
+“I've got year, month and day. How do I set the hour pillar? If we miss today I'll have to do it all again tomorrow.”
 
 ## ev.road.bazi_counsel.choice.cast
 
@@ -308,9 +318,11 @@ Call them aboard
 
 ## ev.ev_alexandria_mentor_geomancy.choice_1_result
 
-On the tenth day you can cast a figure unaided. “Next!” the old man calls.
+You pay 80 silver. On the tenth day you can cast a figure unaided. “Next!” calls the old man.
 
-It’s the sailor again. This time he wants to know if his boy will ever set foot on a ship again.
+The sailor returns with a sunburnt youth. “This time, will he sail a second voyage?”
+
+The youth leans forward. “Father, you could ask me.”
 
 ## ev.ev_alexandria_mentor_geomancy.choice_2_result
 
@@ -320,19 +332,19 @@ Under those words you sketch the old man’s method of casting a figure.
 
 ## ev.ev_kiovia_mentor_runes.choice_1_result
 
-Days later you can pick out the ford.
+You pay 50 silver. On the seventh day the carter returns. You name his rune and give your own reading for the crossing. As the old man gathers the strips the carter sets a pebble down. “Ford's a little farther downstream.”
 
 ## ev.ev_kiovia_mentor_runes.choice_2_result
 
-He chants the names once.
+He names each rune and picks up Raidho. “Some think of wheels. All that driver could think about was how far he'd get today.”
 
 ## ev.ev_caffa_mentor_runes.choice_1_result
 
-Days later he lets you read for a sailor.
+You pay 50 silver for seven days. Your first sailor picks the very piece that looks like a sail. “I've sold my boat. What I want to know is whether to join the horsemen.”
 
 ## ev.ev_caffa_mentor_runes.choice_2_result
 
-He shows you the rune like a sail.
+He saves the sail-shaped piece for last, teaches you its name and tells you what he asked before his first journey on horseback.
 
 ## ev.ev_road_jiaobei_counsel.choice_2_result
 
@@ -344,11 +356,11 @@ The cook gets his bowl just in time.
 
 ## ev.ev_road_geomancy_counsel.choice_2_result
 
-Footprints remain.
+You step across the sand to join the advance party. The leader snaps the twig to use as a toggle for his sack.
 
 ## ev.ev_road_runes_counsel.choice_2_result
 
-One hand free for the rail.
+You close the pouch to free a hand for the rail. The herder looks at the sheep already bounding ashore and laughs as he follows.
 
 ## ev.ev_kiovia_runes_ford.choice_2_result
 

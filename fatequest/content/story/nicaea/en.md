@@ -21,7 +21,7 @@ Put your feet up by the lake
 
 ## ev.nicaea.entry.body
 
-Nicaea’s walls enclose vegetable plots. Lakeside growers point visitors to the gate and basket carriers to the shortcut.
+On the lake at Nicaea a grower points to the gate. Seeing you eye his shortcut, he blocks it with a basket. “Narrow ridges. Vegetable porters only. Carry one for me and I'll let you through.”
 
 ## ev.nicaea.entry.title
 
@@ -41,7 +41,7 @@ Lake wall
 
 ## ev.gap.nicaea.scene.body
 
-Half the wall lies in water.
+The fisherman invites you into the bow and lifts his oar. “Anyone can see the half of the wall on land. The half in the lake waits for my boat to settle.”
 
 ## ev.gap.nicaea.scene.choice.talk
 
@@ -57,7 +57,7 @@ A fish shatters the reflection.
 
 ## ev.gap.nicaea.scene.result.route
 
-You mark the turn on your map.
+“North along the lake to the cart road at the end of the wall. Fish carts leave for Constantinopolis there. They make good time while the fish are cold.”
 
 ## ev.nicaea.figpath.title
 
@@ -65,7 +65,9 @@ Aunt’s orchard
 
 ## ev.nicaea.figpath.body
 
-Irem travels with a basket of figs.
+Irem gives two figs from her basket to the keeper of each fork in the road.
+
+“Auntie said I’d see the Smyrna road as soon as I passed her orchard. I think she wanted me to make her deliveries.”
 
 ## ev.nicaea.figpath.choice.walk
 

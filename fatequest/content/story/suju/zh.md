@@ -2,7 +2,7 @@
 unit: suju
 lang: zh
 source: en
-source_rev: 769398c3055a
+source_rev: 6f22d5d932c2
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.suju.entry.choice.market: cfb3896e4665
   ev.suju.entry.choice.pass: 3ccdc0bad150
   ev.suju.entry.choice.shrine: 6f581dca4521
-  ev.suju.entry.body: de740099c705
+  ev.suju.entry.body: 14d9ee6149b2
   ev.suju.entry.title: a83b1e1601ba
   ev.suju.a.title: 8a733a2156f5
-  ev.suju.a.body: d3f3a3d3d2ba
+  ev.suju.a.body: 1889e6f4a421
   ev.suju.a.choice.brocade: f7e3935adc5d
   ev.suju.a.choice.silk: bb2e80933280
   ev.suju.a.choice.circuit: 17f62be5ab6e
   ev.suju.b.title: df72146d3be5
-  ev.suju.b.body: 4a254a1bc6c0
+  ev.suju.b.body: 0f144cfcf07d
   ev.suju.b.choice.gardens: 926370d87f44
   ev.suju.b.choice.rhubarb: 281b17c36b02
   ev.suju.b.choice.bridges: 9384b8541c5e
@@ -32,20 +32,20 @@ stamps:
   ev.ev_suju_entry.choice_3_result: 751030edcb25
   ev.ev_suju_a.choice_1_result: 7014ae5da162
   ev.ev_suju_a.choice_2_result: 30872e494d02
-  ev.ev_suju_a.choice_3_result: 399c0421b36f
-  ev.ev_suju_b.choice_1_result: 98ee29229d4d
+  ev.ev_suju_a.choice_3_result: 4a12def21a3d
+  ev.ev_suju_b.choice_1_result: 2275e647dd5b
   ev.ev_suju_b.choice_2_result: ca915f8c4c2d
   ev.ev_suju_b.choice_3_result: 38a14a8bab32
   ev.ev_suju_a_followup.title: ba5540cd2f54
-  ev.ev_suju_a_followup.body: 71c8b01b5bf7
+  ev.ev_suju_a_followup.body: 77f5b83fcb33
   ev.ev_suju_a_followup.choice_1: 06d9c90aea63
   ev.ev_suju_a_followup.choice_1_result: 6ea25bef1fd6
   ev.ev_suju_a_followup.choice_2: 52809b611694
-  ev.ev_suju_a_followup.choice_2_result: 3277c7f8ffee
+  ev.ev_suju_a_followup.choice_2_result: 9e7c0279d132
   ev.ev_suju_a_followup.choice_3: d55e3a64068e
   ev.ev_suju_a_followup.choice_3_result: ade30c2101b1
   ev.suju.bridgeplank.title: d44e6c3041d2
-  ev.suju.bridgeplank.body: 9d982861508a
+  ev.suju.bridgeplank.body: ea166b33a890
   ev.suju.bridgeplank.choice.fix: 3ea519e703d7
   ev.suju.bridgeplank.choice.day: f69279c8e633
   ev.suju.bridgeplank.result.fix: 02fb1a723e56
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.suju.entry.body
 
-苏州织户听梭声就知道隔壁赶不赶工。外客买小样尽管上门，若要借花本，连亲戚也得留押钱。
+苏州的梭声从巷头响到巷尾。一位织娘探出窗来。“是来买小样，还是借花本？借花本的得押钱。我那表妹一文没留，半天来敲三回门，劳你拦一拦，让我织完这一行。”
 
 ## ev.suju.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.suju.a.body
 
-阿雯换上金线，半间屋子都亮了。
+阿雯换上金线，半间屋子都亮了。客人刚想伸手，她就把梭子一收。“窗小，日头正好照在花上。买锦的跟我去桥边看，等阴处也看得中再掏钱。”
 
 ## ev.suju.a.choice.brocade
 
@@ -102,7 +102,7 @@ stamps:
 
 ## ev.suju.b.body
 
-富商家的花园，最贵的东西埋在地下。
+富商请客逛花园，叫大家猜哪一样最值钱。管事刚带你们走完水廊，主人已经卷起袖子，拿着小锄蹲到一丛大叶子旁。“你们光抬头看花，哪能猜到。”
 
 ## ev.suju.b.choice.gardens
 
@@ -138,11 +138,11 @@ stamps:
 
 ## ev.ev_suju_a.choice_3_result
 
-传说六十里的城墙，西门外还接着大道。
+绕城的老马夫说城墙足有六十里。到了西门外，他指着大道上的一队车。“那是镇江来的，连马也认得他们家的铃。”
 
 ## ev.ev_suju_b.choice_1_result
 
-管事指给你看东边各镇送来的花。
+管事领你沿水廊走到傍晚。“这一排是常州来的。花船走东边水道，过桥就靠在园墙外头。”
 
 ## ev.ev_suju_b.choice_2_result
 
@@ -158,7 +158,9 @@ stamps:
 
 ## ev.ev_suju_a_followup.body
 
-阿雯把锦铺上桥栏，河里也多了一匹。
+到了桥边，阿雯把另一匹锦铺在背阴的栏杆上。水里也多了一匹，花纹跟着桨尖抖。
+
+“这一匹丝少些，一百银。您仔细挑，河里那匹算我送的。”
 
 ## ev.ev_suju_a_followup.choice_1
 
@@ -174,7 +176,7 @@ stamps:
 
 ## ev.ev_suju_a_followup.choice_2_result
 
-她拿剪尖逐座桥点给你看。
+“去杭州，顺着这条水道往南。”阿雯拿剪尖挨座点过去。“瞧那座低的。船上有篷，到这儿就得先放下来。”
 
 ## ev.ev_suju_a_followup.choice_3
 
@@ -190,7 +192,9 @@ stamps:
 
 ## ev.suju.bridgeplank.body
 
-谁踩在第三块板上，桥就叫一声。
+谁踩上第三块桥板，桥就叫一声。住在桥头的木匠抱着孩子推开窗。
+
+“烦你替我踩住那一头。我家这位好容易才睡着，我得赶紧把板钉牢。”
 
 ## ev.suju.bridgeplank.choice.fix
 

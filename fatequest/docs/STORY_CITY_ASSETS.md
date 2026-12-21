@@ -155,7 +155,7 @@
 |陵州|linju|city-linju-entry.webp|有|east_asia|east_asia|4||
 |霍纳瓦尔|honnavar|scene-band-india-bazaar.webp|—|indian_ocean|indian_ocean|2||
 |非斯|fez|scene-band-west-mosque.webp|—|islamic|islamic|2||
-|须文那（苏门答腊）|samara|city-samara-entry.webp|有|indian_ocean|indian_ocean|5|母亲有两个名字|
+|须文那（苏门答腊）|samara|city-samara-entry.webp|有|indian_ocean|indian_ocean|5|喜席上的三位娘|
 |额里合牙（宁夏）|egrigaia|city-egrigaia-entry.webp|有|steppe|steppe|2||
 |马八儿|maabar|city-maabar-entry.webp|有|indian_ocean|indian_ocean|4||
 |马尔代夫|maldive|city-maldive-entry.webp|有|indian_ocean|indian_ocean|2||

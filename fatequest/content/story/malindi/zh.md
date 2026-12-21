@@ -2,8 +2,9 @@
 unit: malindi
 lang: zh
 source: en
-source_rev: 9eaeffbff545
+source_rev: cf26b1aa14e9
 status: draft
+
 stamps:
   city.malindi.market.desc: 0c23c36a7263
   city.malindi.market.name: 2c686af546d1
@@ -11,21 +12,21 @@ stamps:
   port.malindi.act0: 494a552c63a1
   port.malindi.act0.result: 9d49b7de6689
   port.malindi.act1: d1604b0b4be5
-  port.malindi.act1.result: d92c8e4313df
+  port.malindi.act1.result: 0601804cf43a
   port.malindi.ask: ad64010d494d
-  port.malindi.ask.result: 891ab0438ebb
+  port.malindi.ask.result: 8e31c2a49ec7
   port.malindi.finish: 5568cab6a8d8
   port.malindi.finish.result: 00863d9fdb89
   port.malindi.labor: f260ca61b998
-  port.malindi.labor.result: 20b9bd59f382
+  port.malindi.labor.result: 94cabde91f22
   port.malindi.later: a9871fd44ce5
   port.malindi.order: cdbb954b3456
   port.malindi.return: 58637fb0d790
   port.malindi.scene: b13d4bf472cd
   port.malindi.sell: fcbb7d16bb8f
-  port.malindi.sell.result: c61f1c463b60
+  port.malindi.sell.result: 2aa2cfe9a475
   port.malindi.story: 013b7d098c08
-  port.malindi.terms: 7116e9b6aa88
+  port.malindi.terms: 54ac314b3cfc
 ---
 
 ## city.malindi.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.malindi.act1.result
 
-滩上半埋着一块沾了船漆的石头。掌舵的请你在晚饭时再讲一遍，好叫同行都听见。
+滩上半埋着一块沾了船漆的石头，擦痕就从这儿开始。船主把扣下的工钱还了。掌舵人请你晚饭时再讲一遍。“昨晚说我打瞌睡的那几位，可一个都别漏了。”
 
 ## port.malindi.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.malindi.ask.result
 
-你在图上标出了蒙巴萨。
+摆渡人等水退到露出白边，才给你看哪几处浅滩要绕开。你在图上添完通往蒙巴萨的航线，他也接到了下一船客。
 
 ## port.malindi.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.malindi.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你称了一天货，挣到一银。潮水把大船送近时，头一排鱼已下了盐。
 
 ## port.malindi.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.malindi.sell.result
 
-掌柜划掉了这笔订单。
+腌鱼人试过盐就提袋跑了。掌柜点清钱给你。大船还在远处晃，滩上却已忙成一片。
 
 ## port.malindi.story
 
 船底的白印
 
 ## port.malindi.terms
+
+海船没能趁潮靠近，岸上的腌鱼人等不及船上的盐，托掌柜先补一份。
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

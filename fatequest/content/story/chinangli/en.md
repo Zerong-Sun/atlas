@@ -15,7 +15,7 @@ Chinangli
 
 ## ev.chinangli.entry.body
 
-Spice and damp silk scent the river at Chinangli. Sailors trade news with strangers. Merchants close their chests at the sight of unfamiliar hands.
+Sodden silk drips fragrant water outside a Changlu shop. A sailor sneezes. “The hold flooded. Spices and silk soaked together! Find me drying poles and I'll answer your questions while we hang it out.”
 
 ## ev.chinangli.entry.choice.market
 
@@ -39,7 +39,7 @@ Silk upstream
 
 ## ev.chinangli.a.body
 
-Northbound silk costs more.
+Two bales of equal silk come off one boat. The northbound one costs more. The boatman shows his raw shoulder. “Did the broker tell you how we go north?” Someone ashore is calling him to the towrope.
 
 ## ev.chinangli.a.choice.quay
 
@@ -59,7 +59,9 @@ Torn money
 
 ## ev.chinangli.b.body
 
-Half a note flies out. Three clerks follow.
+An apprentice is piecing a torn note together when half blows to your feet. The boy, a porcelain seller and his customer all give chase.
+
+“Step on it, please! The sale of a bowl depends on that half.”
 
 ## ev.chinangli.b.choice.exchange
 
@@ -87,11 +89,11 @@ The whole lane comes out with poles. You earn a name for the highest reach.
 
 ## ev.ev_chinangli_a.choice_1_result
 
-Towage. The broker offers his books.
+You spend a day on the towline of a boat for Dadu. The boatman hands his shoulder pad to the broker. “Show our guest exactly what this costs.”
 
 ## ev.ev_chinangli_a.choice_2_result
 
-Cheaper downstream. He’ll bargain again.
+The downstream bale of Cacanfu silk is cheaper. The broker hands you its tag. “Taking another? I have a price without carriage.”
 
 ## ev.ev_chinangli_a.choice_3_result
 
@@ -115,7 +117,7 @@ Who pays towage?
 
 ## ev.ev_chinangli_a_followup.body
 
-A palm covers the freight column.
+The broker covers the freight line. “A hundred silver a bale here. For Dadu I have to add the towmen’s wages. If that’s too dear, there’s a cart going by land.”
 
 ## ev.ev_chinangli_a_followup.choice_1
 
@@ -147,7 +149,9 @@ Lost knot
 
 ## ev.chinangli.rope-mark.body
 
-The porter untied his only address.
+Two families each sent two bundles of silk. A porter unties one to tighten the wrapping and loses the owner’s mark with the knot.
+
+“Double knots for the south house, slipknots for the north. Which did I undo? Good thing the two families used different cloth.”
 
 ## ev.chinangli.rope-mark.choice.check
 

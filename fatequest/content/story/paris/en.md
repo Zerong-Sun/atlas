@@ -23,7 +23,7 @@ Take his reply down until he likes it
 
 ## port.paris.act0.result
 
-He trims each sentence to the length of hers. His last tap falls at the end of the henhouse line.
+He pays two silver and revises till lamplight. “Speckled hen, rest your legs, son is bringing home the eggs.” At the last tap he asks for a footnote so Mother won’t go looking in the henhouse.
 
 ## port.paris.act1
 
@@ -39,7 +39,7 @@ Ask the way to Milan
 
 ## port.paris.ask.result
 
-You mark Milan on the map.
+A student takes you to his roommate from Milan. One arm reaches out from under a blanket and draws the whole mountain route.
 
 ## port.paris.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.paris.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your day's pay the students are still waiting by the scales. Between them they've read most of the book.
 
 ## port.paris.later
 
@@ -71,7 +71,9 @@ A beat under the table
 
 ## port.paris.scene
 
-A student has paid for a copy but won't leave. “Read Mother's bit about the henhouse once more.” He taps a rhythm under the table.
+The student pays for his copy but lingers. “Read Mother’s bit again. ‘Speckled hen, through the hedge, where’s your nest of eggs?’” He taps under the table.
+
+“She wrote it to my lullaby. Can I hire you to answer in tune? Some lads next door know the rest.”
 
 ## port.paris.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 20 silver
 
 ## port.paris.sell.result
 
-The buyer crosses the order off the list.
+The merchant counts the sheets and pays. The scribe cuts a slip for each student to write down the passage wanted.
 
 ## port.paris.story
 
 Read it again
 
 ## port.paris.terms
+
+Students clubbed together to hire a copyist. Nobody thought to bring paper. The scribe lays his sharpened pen before the merchant and waits.
 
 One lot of Paper wanted. Pay on inspection, 20 silver. A day at the scales pays 1 silver instead.

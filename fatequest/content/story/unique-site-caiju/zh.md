@@ -2,7 +2,7 @@
 unit: unique-site-caiju
 lang: zh
 source: en
-source_rev: e291c81fd60e
+source_rev: 02836c775d2d
 status: translated
 translator: 人工校译
 notes: >
@@ -14,7 +14,7 @@ stamps:
   ev.ev_unique_caiju.choice_a: 1f1d4acb4b7a
   ev.ev_unique_caiju.choice_a_result: f44c329b18ed
   ev.ev_unique_caiju.choice_b: 3cb4c2331167
-  ev.ev_unique_caiju.choice_b_result: 04d44d81bed9
+  ev.ev_unique_caiju.choice_b_result: b2a6796825ec
 ---
 
 ## ev.ev_unique_caiju.title
@@ -41,4 +41,4 @@ stamps:
 
 ## ev.ev_unique_caiju.choice_b_result
 
-船夫在末班旁画了个月亮。
+船夫在去镇江府的末班船旁画了个月亮。“认这记号。入夜还想过江，就到粮仓下头找这班船。”

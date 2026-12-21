@@ -51,11 +51,13 @@ Take the books
 
 ## port.road.0.1.end
 
-At the reader’s gate the books stand taller than you.
+The friar divides the books into several trips. By dusk the stack in the reader's yard stands taller than you. He counts out two silver. “Any chance of returning a few tomorrow?”
 
 ## port.road.0.body
 
-The muleteer stuffs wool in his bells. A light sleeper across the bridge has books to send if he hears you.
+The muleteer stuffs his bell with wool before the bridge. “The friar over there hears a bell and sends out books for me to carry. Last time I heard ‘one little load.’ He meant a cartload!”
+
+An abbey notice offers two silver for a day's deliveries.
 
 ## port.road.0.title
 
@@ -75,11 +77,11 @@ Stay to turn the wool
 
 ## port.road.1.1.end
 
-The wool dries. A ladybird shelters in your sleeve.
+By dusk the axle runs quietly. The driver puts two silver in your palm, plucks a ladybird from your cuff and sets it in the grass.
 
 ## port.road.1.body
 
-The cart ahead groans under soaked wool. Its driver needs hands to spread it out.
+Rain-soaked wool makes the axle creak. The driver needs to spread half the load to dry, but dark clouds linger. “Lend me a tarp for what's still dry? Two silver for anyone who can stay a day turning wool.”
 
 ## port.road.1.title
 
@@ -99,11 +101,11 @@ Draw water in shifts
 
 ## port.road.2.1.end
 
-By the last bucket there is a third mark.
+You take turns filling each caravan's skins all day. As they pay your two silver, the carrier measures the rope again and cuts a third mark.
 
 ## port.road.2.body
 
-Two cuts mark the well curb. A month ago half a rope was enough.
+A water carrier lays the wet end of his rope beside two cuts on the well curb. “I mark how much rope it takes. Half a length last month. Nearly two now. Those caravans behind have short lines. They're pooling two silver for a day's drawing.”
 
 ## port.road.2.title
 
@@ -123,11 +125,11 @@ Walk back to meet them
 
 ## port.road.3.1.end
 
-The drummer keeps time with your steps all the way back.
+A day gets the stragglers back. The drummer keeps time with your footsteps all the way. Even counting out your two silver his fingers beat the same rhythm.
 
 ## port.road.3.body
 
-Three beats in the night. The guide says the party behind is asking which fork to take.
+Three drumbeats sound behind you in the night. The guide stops his camel. “Our signal. Three when they're lost at a fork. They might see your lamp from here. The drummer offered two silver if anyone goes back to fetch them.”
 
 ## port.road.3.title
 
@@ -147,11 +149,11 @@ Rinse the cloth again
 
 ## port.road.4.1.end
 
-The water clears. Both hands stay blue.
+By sundown the water runs clear. Two silver pass between four hands all the same shade of blue.
 
 ## port.road.4.body
 
-A horse steps on drying cloth. Little blue clouds bloom downstream.
+A horse steps across fresh cloth spread on the bank, leaving blue clouds in the shallows. The dyer waves two blue hands. “More horses! Hold them back for me. That lot needs rinsing again. Two silver for a day's work.”
 
 ## port.road.4.title
 
@@ -171,11 +173,11 @@ Carry the baskets
 
 ## port.road.5.1.end
 
-At the gate the bottom layer smells sweet.
+As you enter town at dusk sweetness rises from the bottom layer. The seller pays two silver and holds the first ripe fruit up to your nose.
 
 ## port.road.5.body
 
-A fruit seller saves the green fruit for town and gives ripe pieces to travellers.
+A split carrying pole has forced a fruit seller to lighten his load. He offers travellers the ripe fruit and keeps the green ones at the bottom. “They'll ripen by town. Two silver to carry them for a day. Don't worry about bruising. There's a bed of leaves.”
 
 ## port.road.5.title
 
@@ -195,11 +197,13 @@ Row messages between ships
 
 ## port.road.6.1.end
 
-You return with laundry and a few coins tucked on top.
+After a day's rowing you bring back two silver and a bundle of clothes. At the third padded coat the boy calls across the water, “Father, I've only got one pair of shoulders!”
 
 ## port.road.6.body
 
-Three lamps shine on another ship. A boy beside you says his father is aboard.
+Three lamps rise on a distant boat at anchor. The boy in the next berth leans over the rail. “Father wants to know if I'm all right. First time on another ship. He thinks I'll freeze.”
+
+The skipper needs letters taken over and offers two silver for a day's rowing.
 
 ## port.road.6.title
 
@@ -211,7 +215,7 @@ Ask them to draw the mark underneath
 
 ## port.road.7.0.end
 
-Only one draws a fish upside down. It matches.
+You have the three draw back to back. Only one draws a fish swimming upside down. The skipper flips the barrel. Even the missing half tail matches.
 
 ## port.road.7.1
 
@@ -219,11 +223,11 @@ Check the whole consignment
 
 ## port.road.7.1.end
 
-Seven kinds of fish. The owner vows to use one letter next time.
+A day in the hold turns up seven kinds of fish. The skipper pays two silver and vows to learn to write his own name tomorrow.
 
 ## port.road.7.body
 
-A barrel floats alongside. Three people claim the fish branded on it.
+A barrel drifts alongside bearing a fish. Three passengers claim it. The skipper sets it bottom down. “At loading I had each owner mark the base too. Two silver to spend a day sorting the whole hold.”
 
 ## port.road.7.title
 
@@ -243,11 +247,11 @@ Twist fibre with the crew
 
 ## port.road.8.1.end
 
-Your palms glow red by the time the rope is long enough.
+You take turns all day. The new rope holds the crates fast. Seeing your raw palms, the sailor slips two silver straight into your purse.
 
 ## port.road.8.body
 
-A creak forward. A sailor pulls out a worn rope and calls for a fresh length.
+At a creak in the bow an old sailor pulls a frayed coir rope from under the crates. “Two more rolls and that lot will be sharing your bunk. Lend me a lash from your pack or help twist a fresh rope? Two silver for the day. Here's the fibre.”
 
 ## port.road.8.title
 
@@ -267,11 +271,13 @@ Scrub the ship’s water barrels
 
 ## port.road.9.1.end
 
-The rain stops. Every barrel holds a reflection.
+By the time the rain stops your reflection looks up from every barrel. The water keeper picks off a stray thread of sailcloth and pays two silver.
 
 ## port.road.9.body
 
-The sailors spread an old sail as the first drops fall. Everyone hunts for jars.
+The crew spreads an old sail to catch rain. A boy with an empty jar can't reach the corner on tiptoe. The man in charge of water calls for clean barrels.
+
+“Let him take a jar to his mother first. There's salt in all these barrels. Two silver for a day's washing!”
 
 ## port.road.9.title
 
@@ -315,7 +321,9 @@ Something rattles under the slack drumskin. The drummer swears she put nothing i
 
 ## end.coast.eastafrica.epilogue
 
-On your first quiet morning in {lastCity}, someone asks after the next ship. In your ledger, every landing date is followed by the name of someone who came to meet you.
+On the first morning in {lastCity} a stranger comes asking about the next ship. “My boy’s first voyage. Three days early and I can’t afford a bed. Half a day late and he won’t find me.”
+
+Beside each landing date in the ledger is the name of someone who met a boat. Between them they find a bed by a window. On the third night the boy comes ashore to find two people asleep over the table and the lamp still lit.
 
 ## end.coast.eastafrica.name
 
@@ -323,7 +331,9 @@ Waiting for the tide
 
 ## end.coast.europe.epilogue
 
-You leave your journal in {lastCity} for the craftspeople who opened their doors to you. Months later it returns, every margin filled with corrections to your place names.
+From {lastCity} the journal passes among workshops that once offered a bed. Months later it returns to the guild lodge, margins full of corrected place names. The last page has one question. “Where’s the shop that put me up for three nights?”
+
+The porter checks the register. For those three nights a visiting artisan slept in the author’s own bed. Time to add one more address.
 
 ## end.coast.europe.name
 
@@ -331,7 +341,9 @@ Letters at the guild door
 
 ## end.coast.maghreb.epilogue
 
-Packing in {lastCity}, you shake out a handful of keys. People slipped them into letters, certain the reader would know the door. The last one carries a note for you.
+Packing in {lastCity}, the courier finds one last key. Families often tucked keys into letters. The recipient would know the door. This tag bears the courier’s own name.
+
+On the back is a sketch of the vacant room opposite. Inside stand a writing table and a long bench. A customer is already waiting. “They say letters leave from here now. Better change my first line, then. Tell them I’m home.”
 
 ## end.coast.maghreb.name
 
@@ -339,7 +351,9 @@ The letter carrier
 
 ## end.coast.ocean.epilogue
 
-You rent a room in {lastCity}. At the first rain, travellers crowd under the eaves. One sketches a road, another adds a ferry. When the rain stops you leave the map on the wall.
+The first rain fills the porch of a rented house in {lastCity}. A boy is sheltering by the gate while his father waits at the ferry. Someone sketches a route. Others add shops with awnings. The boy finds his father without wetting his shoes.
+
+The map stays on the wall. Next year there are beds under the porch and a guest adds a roof to mark this house.
 
 ## end.coast.ocean.name
 

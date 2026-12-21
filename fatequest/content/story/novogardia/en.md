@@ -17,7 +17,7 @@ Novogardia · Arrival
 
 ## ev.novogardia.entry.body
 
-Novgorod’s fur traders ask strangers for a guarantor. Children selling birch bark on the bridge extend credit to anyone who can write.
+Novgorod fur traders refuse credit. A child selling birch bark on the bridge asks if you can write. “Just write me an IOU. My brother laughs because I've no accounts. You'll be my first entry.”
 
 ## ev.novogardia.entry.choice.pass
 
@@ -41,7 +41,7 @@ Birch letter
 
 ## ev.gap.novogardia.scene.body
 
-Bark serves as paper.
+Anfisa sets up her scales and tears off birch bark to address two bundles of wax. Her helper loads the first onto a cart with mismatched wheels. The bark pulls taut between the bundles.
 
 ## ev.gap.novogardia.scene.choice.talk
 
@@ -57,7 +57,7 @@ The curl hides it.
 
 ## ev.gap.novogardia.scene.result.route
 
-You mark the turn on your map.
+“East along the cart road for Moscovia. Mine stops in town. Look for the Moscow caravan weighing goods at the east end.”
 
 ## ev.novogardia.barknote.title
 
@@ -65,7 +65,9 @@ Address in wax
 
 ## ev.novogardia.barknote.body
 
-Anfisa peels half an address from wax.
+Anfisa peels half a bark label off a bundle of wax. “Third house by the bench.” The street name has stuck to the load just sent into town.
+
+“You’d know my cart, wouldn’t you? Back wheels two different sizes.”
 
 ## ev.novogardia.barknote.choice.walk
 
@@ -77,7 +79,7 @@ Weigh bales
 
 ## ev.novogardia.barknote.result.walk
 
-After a long walk a doorstep offers rest.
+You’ve seen half the benches in town before you spot the lopsided cart. You fit the two pieces together for the driver and rest at the third door. The owner brings hot soup.
 
 ## ev.novogardia.barknote.result.weigh
 

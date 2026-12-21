@@ -31,7 +31,7 @@ Ask the skipper to lower sail and let the crew choose provisions
 
 ## port.socotra.act1.result
 
-By sundown a few bones are all that remain. The crew carry her empty racks all the way home.
+The captain lowers sail. His crew buys a rack of fish and helps carry the frame home. The seller wraps the fattest fish in her apron. No offer will make her let go.
 
 ## port.socotra.ask
 
@@ -39,7 +39,7 @@ Ask the way to Aden
 
 ## port.socotra.ask.result
 
-You mark Aden on the map.
+A fish seller hails a captain from Aden. He shows the course with two bamboo rods. When you've charted it the seller takes the rods back for drying fish.
 
 ## port.socotra.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.socotra.labor.result
 
-Your pay sits on the scales at closing.
+A day's weighing fish earns one silver. A bird on a covered basket pecks up nothing but a loose thread.
 
 ## port.socotra.later
 
@@ -71,7 +71,7 @@ One fish set aside
 
 ## port.socotra.scene
 
-A fish seller moves her rack three times a day to follow a patch of sun. Today a newly raised sail casts a shadow across it.
+A seller shifts racks three times a day after the sun. A newly raised sail shades them all. “Promised my daughter I’d be home early for the first meal she’s cooked. I’ll pay to move uphill. Or ask the crew to lower sail and choose tomorrow’s fish?”
 
 ## port.socotra.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 29 silver
 
 ## port.socotra.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays and has every basket covered. A seabird swoops from the rack and carries off a loose thread.
 
 ## port.socotra.story
 
 A shadow on the drying ground
 
 ## port.socotra.terms
+
+The keeper wants cotton covers for every fish basket. Last time one went uncovered and the seabirds sampled it before the buyers.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

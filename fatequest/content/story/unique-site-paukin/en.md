@@ -15,7 +15,9 @@ Rut
 
 ## ev.ev_unique_paukin.body
 
-Lan’s cart sticks. Rice leaks out.
+Lan’s cart catches in a crack. As it tips, a rock tears a rice sack. She catches the grain in her hat.
+
+“For Tiju take the guide’s detour! Anyone staying, help me shift a couple of sacks off this side.”
 
 ## ev.ev_unique_paukin.choice_a
 

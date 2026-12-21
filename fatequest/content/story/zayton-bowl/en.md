@@ -31,4 +31,4 @@ The patch leaks twice. The third time it holds. At dusk A-He’s mother ladles i
 
 ## ev.zayton.bowl.result.route
 
-Her uncle plugs the end of the crack with a grain of rice. “Here.” A handful more makes a sea road from Zayton to Champa.
+Uncle plugs the end of the crack with rice. “Chamba here. Set out from Zayton on the rim and head south.” A-He turns the bowl over and the grain falls. She puts it back. “That third notch of Mum’s. Your first trip to Chamba?” He feels the cut and nods.

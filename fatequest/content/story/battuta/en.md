@@ -22,7 +22,7 @@ The Maldives · Arrival
 
 ## ev.maldive.entry.body
 
-Visitors buy fish with shells in the Maldives. Rope makers know the shoals worth a meal.
+On a Maldivian beach a ropemaker asks you to hold the coir tight and step backwards. “Easy in the shallows. Fish seller only takes little shells today. At low tide there's enough there for both our suppers.” A passenger sketches two islands in the sand.
 
 ## ev.maldive.entry.choice.arrive
 
@@ -38,7 +38,7 @@ Shared net
 
 ## ev.maldive.battuta_a.body
 
-Two fishing families marry today. Their accounts still differ.
+Two families share a fishing net. Today their children marry. The bride brings last year’s mending accounts, the groom this year’s catch. The difference comes to one great wedding platter of fish.
 
 ## ev.maldive.battuta_a.choice.judge
 
@@ -54,7 +54,7 @@ Ask about departure
 
 ## ev.ev_maldive_battuta_a.choice_1_result
 
-Three days balance the books and earn your fee.
+On the third day you find both households claimed the wedding fish. The couple split the cost and pool a silver and a half for your copying. At last the books close.
 
 ## ev.ev_maldive_battuta_a.choice_2_result
 
@@ -62,7 +62,7 @@ Tables join. Fish goes round.
 
 ## ev.ev_maldive_battuta_a.choice_3_result
 
-Fish bones map the Malabar run.
+After the feast the pilot picks a long bone out of the fish. “We load water tomorrow morning and sail with the rising tide.” He builds a coast from smaller bones, tips towards Malabar.
 
 ## ev.alexandria.battuta_a.title
 
@@ -154,7 +154,9 @@ Three shares
 
 ## ev.accon.battuta_a.body
 
-Hamid saves a slice for a hill companion.
+Hamid splits a pomegranate three ways. One piece each for you and him, one for whoever will join him on the mountain road. A mat seller passes with two donkeys. Hamid hesitates.
+
+“Last time he came to return money I thought he wanted a loan.”
 
 ## ev.accon.battuta_a.choice.tomb
 
@@ -178,7 +180,7 @@ The Tyre road bends inland at the end.
 
 ## ev.ev_accon_battuta_a.choice_3_result
 
-He handed lost coins to an innkeeper who found their owner three years later.
+The seller unrolls an old mat. “Found a purse here and left it with the innkeeper. Three years later a guest came asking. He knew every stitch on the patch. Hamid checked the books. His own father had lost it.” Hamid offers the last piece.
 
 ## ev.yasdi.battuta_a.title
 
@@ -186,7 +188,7 @@ Mountain light
 
 ## ev.yasdi.battuta_a.body
 
-The lodge lamp burns low.
+The wick is almost spent but the host keeps the lamp at the window. “A party for Ispahan is meeting here. The last man’s new to the trail. When he rounds the pass he’ll need this light to find our door.”
 
 ## ev.yasdi.battuta_a.choice.cell
 
@@ -210,7 +212,7 @@ The morning wind takes the last words.
 
 ## ev.ev_yasdi_battuta_a.choice_3_result
 
-A guest marks the Isfahan trail.
+Before dawn the last traveller finds the door by lamplight. He marks the Ispahan trail. “Keep left beyond the pass. Look back at the bend and you’ll still see this lamp.”
 
 ## ev.bochara.battuta_a.title
 
@@ -218,7 +220,7 @@ School holiday
 
 ## ev.bochara.battuta_a.body
 
-A locked door stands without walls.
+The school door is locked. The wall beside it is gone. A dried melon seller walks round the door. “I sat here as a boy hearing Grandfather tell how a smith became khan. Come sit if you like.”
 
 ## ev.bochara.battuta_a.choice.ruins
 
@@ -238,7 +240,7 @@ Half a row of mats survives.
 
 ## ev.ev_bochara_battuta_a.choice_2_result
 
-An elder maps the march.
+“Grandfather heard from merchants that Chinggis Khan was once a smith. Horsemen brought him repairs, then came with horses to follow him. Enough came to make him khan. I can’t vouch for the smithing.” At dusk he points outside. “Caravans for Samarcanda still take the road the army took.”
 
 ## ev.ev_bochara_battuta_a.choice_3_result
 
@@ -250,7 +252,9 @@ Outside the pyre
 
 ## ev.delli.battuta_a.body
 
-A widow stops before the wood.
+The funeral crowd parts. A widow stops before the pyre. Someone behind urges her forward. A woman grips her daughter’s hand and quietly asks you to witness what happens.
+
+At the back a creditor holds the dead man’s accounts for palace grain deliveries. He wants to recover what the family is owed.
 
 ## ev.delli.battuta_a.choice.pyre
 
@@ -266,15 +270,15 @@ Ask a mourner
 
 ## ev.ev_delli_battuta_a.choice_1_result
 
-You record who urged her on.
+You stand beside the woman and identify the man who pressed the widow forward. The widow steps back among friends. At dusk someone is still at her side.
 
 ## ev.ev_delli_battuta_a.choice_2_result
 
-Creditors mark towns on the sultan’s campaigns.
+You check the delivery slips with the creditor. At sunset one debt remains, at Cambaet. He traces the campaign supply road from Delli to Cambaet to find the receiver.
 
 ## ev.ev_delli_battuta_a.choice_3_result
 
-She explains the custom and grips her daughter’s hand.
+“They said she should join her husband on the pyre. I stood beside her when she stopped. I never heard her agree.” The woman gives you her daughter’s hand, pushes through and helps the widow step back out.
 
 ## ev.delli.battuta_b.title
 
@@ -282,7 +286,9 @@ Burst mailbag
 
 ## ev.delli.battuta_b.body
 
-Hina finds a ration slip among scattered orders.
+A mailbag bursts. Hina picks a ration slip out of the orders. “How did the queen mother’s allowance for guests get into the southern mail?”
+
+She pins down another sheaf. “Gwalior goes south. China letters in a separate pile. A silver if you help sort those.”
 
 ## ev.delli.battuta_b.choice.house
 
@@ -302,11 +308,11 @@ You receive the queen mother’s provisions.
 
 ## ev.ev_delli_battuta_b.choice_2_result
 
-A runner marks the southern road past the fort.
+The courier takes the Gwalior letter and sews up his bag. “Follow the post road south past the fort and ask for the Cambaet caravan.” He draws the turn for Cambaet.
 
 ## ev.ev_delli_battuta_b.choice_3_result
 
-Hina pays you and maps the China route.
+By dusk the eastern letters fill a bag. Hina pays a silver and points to the top cover. “From Delli towards China, ask first for Cotan. Another courier takes over there.”
 
 ## arch.battuta.name
 
@@ -322,7 +328,7 @@ Sneezing inn
 
 ## ev.melibar.battuta_a.body
 
-A pepper sack splits.
+A pilot lays out a course in peppercorns at the inn. A nail catches a merchant’s sack. Everyone sneezes. The pilot shields the table. “Anyone got a cloth? Cover this bit of coast first!”
 
 ## ev.melibar.battuta_a.choice.junks
 
@@ -338,7 +344,7 @@ Help sweep
 
 ## ev.ev_melibar_battuta_a.choice_1_result
 
-He recovers and maps Coilum.
+After a day picking up pepper the pilot can speak again. He restores the missing grains. “South along the coast. Next landing’s Coilum. The shipper there’s holding a place for me.”
 
 ## ev.ev_melibar_battuta_a.choice_2_result
 
@@ -354,7 +360,9 @@ Footprint overseas
 
 ## ev.cail.battuta_a.body
 
-Pilgrims invite you to Ceylon.
+Pilgrims sailing for Ceylon invite you along. Some have come especially to climb the steep Way of Baba to the footprint in the rock.
+
+A guide selling rubies opens his palm. “The footprint takes a climb. You can see the island’s stones right here.”
 
 ## ev.cail.battuta_a.choice.baba
 
@@ -374,7 +382,7 @@ A footprint crowns the hard ascent.
 
 ## ev.ev_cail_battuta_a.choice_2_result
 
-Guides show the easier descent.
+After prayers the guide takes the gentle descent. Waiting for a boat, he draws both shores in the sand with an oar. “Back to Cail first, then north along the coast for Maabar.”
 
 ## ev.ev_cail_battuta_a.choice_3_result
 
@@ -386,7 +394,7 @@ Red heel
 
 ## ev.java-major.battuta_a.body
 
-The keeper has a red ring on his heel.
+A ship needs clearance and the steward has searched every bale for his seal. A sailor calls him to a halt. With every step his shoe leaves a red ring exactly the size of the missing seal.
 
 ## ev.java-major.battuta_a.choice.audience
 
@@ -410,7 +418,7 @@ The scent follows you.
 
 ## ev.ev_java_major_battuta_a.choice_3_result
 
-They trace an eastern course in sand.
+Waiting for the seal at low tide, the sailors draw their return course in wet sand. “From Java Major for Samara, follow this current out of the bay. This stretch disappears when the tide rises.”
 
 ## ev.zayton.battuta_a.title
 
@@ -418,11 +426,13 @@ One man short
 
 ## ev.zayton.battuta_a.body
 
-A portrait on the painter’s wall shows a man with half a left eyebrow. A-He swears he’s the sailor the shipowner says is missing. “A face won’t tell you which voyage,” says the painter.
+At the shop A-He points to a portrait with half a left eyebrow. “The owner says this sailor never came back. He’s keeping the crew’s wages, Uncle’s too. But I saw you draw him!”
 
-“I know him. Came straight off the boat to change a torn note.” A clerk leans out of the money shop.
+“I draw him every time he comes. I can’t swear which voyage this was.”
 
-Down the street a scribe is rolling up the outward register. Finding a witness before the owner withholds the wages will cost you the day.
+A money changer leans out next door. “He came this morning with half a note. I sent him to find the rest.”
+
+Down the street a clerk rolls up the register. Finding the sailor or checking who boarded and left will take the day.
 
 ## ev.zayton.battuta_a.choice.change
 
@@ -438,7 +448,9 @@ Go through the register with the scribe (one day)
 
 ## ev.ev_zayton_battuta_a.choice_1_result
 
-At closing time the sailor with the broken brow returns with the other half. The ragged edges fit exactly. “Looking for me? I thought we weren’t getting paid today.” A-He doubles over laughing.
+At closing the sailor returns with the other half. A perfect fit. A-He takes him straight to the shipowner.
+
+“Waiting on me? I thought payday was off.” He holds out a hand. Uncle gives him the first string of wages.
 
 ## ev.ev_zayton_battuta_a.choice_2_result
 
@@ -446,7 +458,7 @@ By dusk half the street is calling for the man. He runs out of the bathhouse clu
 
 ## ev.ev_zayton_battuta_a.choice_3_result
 
-A slip in the register gives the sailor leave to go ashore en route. The owner signed it himself. The scribe hands it to A-He and lets you copy the sailor’s itinerary to Kinsay.
+A slip signed by the owner himself grants the sailor leave. The clerk reads the date and name aloud. The owner has to pay up. A-He goes with Uncle for his wages while you copy the sailor’s next route north from Zayton to Kinsay.
 
 ## codex.cx-paper-money.name
 
@@ -493,7 +505,7 @@ After prayers the boy reads the letter aloud three times. By supper the old man 
 
 ## ev.ev_kinsay_battuta_a.choice_3_result
 
-The merchant names the stops between Zayton and Tanpiju. The boy works out the journey twice. The second time he’s counting the days until his aunt might arrive.
+The merchant sets two cups on the table. “From Zayton follow the tea porters over the first ridge. Ask at the riverside inn. The men for Tanpiju change bearers there.” The boy counts the days twice, the second time for his aunt’s return.
 
 ## ev.cail.entry.choice.battuta
 

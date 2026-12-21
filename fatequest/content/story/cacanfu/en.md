@@ -15,7 +15,7 @@ Cacanfu
 
 ## ev.cacanfu.entry.body
 
-In Cacanfu gold thread fetches its price by a window. Weavers ask strangers what patterns sell abroad. Brokers dread seeing them go straight to the loom.
+Three deep at a Hejian window, a weaver holds up dull cloth. “Half a step left. Don't go yet. Do folk at home like gold leaves or flowers?” The broker blocks the back door lest you strike a private bargain.
 
 ## ev.cacanfu.entry.choice.look
 
@@ -43,7 +43,7 @@ Gold lane
 
 ## ev.ev_gap_cacanfu.body
 
-A weaver taps time.
+The apprentice keeps missing a beat and trapping the shuttle. The weaver gives up her treadle but keeps time with a heel. “Try it. Send the shuttle across when my heel hits.”
 
 ## ev.ev_gap_cacanfu.choice.route
 
@@ -51,7 +51,7 @@ Ask about Linju
 
 ## ev.ev_gap_cacanfu.choice.route_result
 
-You mark the turn on your map.
+“Carts for Linju collect at the end of the lane. I’ll send the lad with you after this row. He could use a stretch.”
 
 ## ev.ev_gap_cacanfu.choice.scene
 
@@ -67,7 +67,9 @@ Long noodles
 
 ## ev.cacanfu.noodle.body
 
-Three tables of porters. One cook.
+Three tables of porters are waiting. The cook is alone at the pot, with a noodle trailing from her chopsticks all the way to the first bowl.
+
+“Everyone raves about my long noodles. Whoever helps serve them gets the meat at the bottom of the pot!”
 
 ## ev.cacanfu.noodle.choice.serve
 
@@ -75,7 +77,7 @@ Serve noodles
 
 ## ev.cacanfu.noodle.result.serve
 
-You lift a strand. Someone two tables away yelps.
+You lift a strand and a man two tables away yelps at the heat. A snip at each bowl and everyone can eat in peace. The cook slips you the meat.
 
 ## ev.cacanfu.noodle.choice.rest
 

@@ -2,7 +2,7 @@
 unit: tana
 lang: zh
 source: en
-source_rev: 053fb65849e8
+source_rev: 2ef8cdeb1e4a
 status: translated
 translator: 人工校译
 notes: >
@@ -14,20 +14,20 @@ stamps:
   city.tana.name: 02765cb1b735
   ev.tana.entry.choice.look: 53f44acf1ee0
   ev.tana.entry.choice.pass: 916d23d61bac
-  ev.tana.entry.body: 7774aa2e04a8
+  ev.tana.entry.body: b05ab7573ae3
   ev.tana.entry.title: 46bc96a28c3f
   ev.ev_tana_entry.choice_1_result: c3c2d7fdc207
   ev.ev_tana_entry.choice_2_result: 17874a6dc620
   ev.tana.site_gap.title: c36cd4d0cdeb
-  ev.tana.site_gap.body: 3a0c2faa03f7
+  ev.tana.site_gap.body: 0a49c32b9f11
   ev.tana.site_gap.choice.route: 47e5a2a67cf4
   ev.ev_tana_site_gap.choice_1_result: 7bccc550ef6f
   ev.tana.site_gap.choice.interact: e115450f8696
   ev.ev_tana_site_gap.choice_2_result: 57be4d2cfe38
   ev.tana.receipt.title: c127fb433552
-  ev.tana.receipt.body: 8878f51bebed
+  ev.tana.receipt.body: b3ddc9badc94
   ev.tana.receipt.choice.count: 240460fa365a
-  ev.tana.receipt.result.count: 506fe2f75530
+  ev.tana.receipt.result.count: 492ec7c29c04
   ev.tana.receipt.choice.carry: 1455d2f5ed76
   ev.tana.receipt.result.carry: 3de0af1cbc72
 ---
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.tana.entry.body
 
-塔那码头堆着棉包，船主乐雇外客守夜，搬夫嫌棉絮钻鼻子，谁也睡不久。
+塔那码头的棉包装得比人还高。船主问你愿不愿替守夜的搭把手，旁边搬夫捂着鼻子笑。“这活儿想打盹都难。棉絮一钻鼻子，你打个喷嚏，连隔壁生炉子的都醒了。”
 
 ## ev.tana.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.tana.site_gap.body
 
-糖匠用勺背挑起一丝椰糖。
+糖匠在灶边跟徒弟换手，叫他用勺背挑起一丝椰糖。“船上要的是能切块的糖。上回你早收了火，到了码头，人家还得拿勺舀。”
 
 ## ev.tana.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.tana.receipt.body
 
-棉布卷里掉出一张改过的收据。
+摊主卖出十匹棉布，伙计却在收据上添了一笔，成了十一匹。买主从布卷里抖出收据，转身回来讨说法。
+
+伙计拍了拍空架。“我记得满架十一匹。咦，窗上遮太阳的是谁的布？”
 
 ## ev.tana.receipt.choice.count
 
@@ -98,7 +100,7 @@ stamps:
 
 ## ev.tana.receipt.result.count
 
-多算一匹，摊主付你清点钱。
+买主手上十匹，窗上一匹，正好十一。摊主付了你清点钱，吩咐伙计把遮阳的那匹单列一行。
 
 ## ev.tana.receipt.choice.carry
 

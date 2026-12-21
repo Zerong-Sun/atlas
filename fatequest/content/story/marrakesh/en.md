@@ -39,7 +39,7 @@ Ask the way to Fez
 
 ## port.marrakesh.ask.result
 
-You mark Fez on the map.
+A gardener scratches the way to Fez in damp earth. He snaps the twig into pieces to mark the shady resting places.
 
 ## port.marrakesh.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.marrakesh.labor.result
 
-Your pay sits on the scales at closing.
+The gardener stays through your shift till sunset. Once paid you move his newly lit lamp out of the wind.
 
 ## port.marrakesh.later
 
@@ -71,7 +71,9 @@ A green shoot
 
 ## port.marrakesh.scene
 
-An old tree fell last night. Two gardeners used to switch the water when its shadow touched a stone. Only a stump remains.
+Last night the tree fell. Two gardeners used its shadow touching a stone to switch the water. Only a stump remains. Neither opens the gate.
+
+With seedlings wilting they offer two silver to carry well water. A child brings a pole. “Plant this by the stump and wait for a new shadow?”
 
 ## port.marrakesh.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 14 silver
 
 ## port.marrakesh.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays and fills the lamp. The gardener holds it to the sun and asks him to spare a little for the next watch.
 
 ## port.marrakesh.story
 
 Past the stone
 
 ## port.marrakesh.terms
+
+A gardener borrows a lamp for a night by the sluice. One shake tells him it's bone dry.
 
 One lot of Olive Oil wanted. Pay on inspection, 14 silver. A day at the scales pays 1 silver instead.

@@ -93,6 +93,8 @@ You crouch beside a taut seam of coconut fibre. The shipwright spits out a loose
 
 A merchant wants to sell a whole lot of Damascus steel. The pilot waves you aboard. “Come see how we carry horses.”
 
+He points to the horses pawing at the quay. “That steel has to change hands to make room aboard. At this rate the horses will dig through the plank first.”
+
 ## ev.ormus.entry.choice.customs
 
 Declare your cargo first
@@ -127,11 +129,11 @@ Seven days and 70 silver teach you the marks on all three dice. For the last les
 
 ## ev.ev_ormus_mentor_astrodice.choice_2_result
 
-“The answer he wanted.” The pilot sketches all six casts. “Why do you think he wanted a seventh?”
+“A fair wind. First five times it wasn't fair enough. Then he wanted to know if it could wait till tomorrow.” The pilot sketches all six throws. “See how you read the three together?”
 
 ## ev.ev_ormus_astrodice_tide.choice_1_result
 
-The dice settle. The captain hears you out and signals the waiting crew.
+When the dice settle you read all three together. The captain beckons the helmsman over from shore and, pointing at the waterline, repeats your reading word for word.
 
 ## ev.ev_ormus_astrodice_tide.choice_2_result
 
@@ -213,7 +215,7 @@ The skipper fingers his collar. “Still working across the water, is he?”
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1
 
-“Take the basket across and call it even.”
+“Carry the shells over. Set the fare against what you owe for buttons.”
 
 ## ev.ev_ormus_consequence_a_resolution.choice_1_result
 
@@ -369,11 +371,11 @@ He nods. “Now the thread on the beam.” Against the wall the thread stirs inw
 
 ## ev.ev_ormus_c_followup.choice_2
 
-“Once it clears, how do I get to Kerman?”
+“When the wind dies, how do I get to Kerman?”
 
 ## ev.ev_ormus_c_followup.choice_2_result
 
-The guide moves the basket and draws the mountain road to Kerman in the sand. The seller adds the first resting place.
+The guide moves the basket to draw the mountain road to Kerman. The seller sets a date stone in the foothills. “First night here. Too many forks to start climbing in the dark.”
 
 ## ev.ev_ormus_c_followup.choice_3
 
@@ -447,4 +449,4 @@ At dusk she pays you 0.5 silver. The shoe is clean now. Its mate sits neatly bes
 
 ## ev.ormus.netweight.result.learn
 
-She fits the heel neatly into the gap. “Do me a favour. Don’t tell Father what we caught today.”
+The heel fits the gap where a weight could have caught. The girl tips the missing stone out of the shoe. “Dad thinks Mum’s afraid to come aboard,” she whispers. “Do me a favour and keep today’s catch to yourself.”

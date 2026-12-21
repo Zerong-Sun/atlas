@@ -15,7 +15,7 @@ Dongola
 
 ## ev.dongola.entry.body
 
-Dongola boatmen offer travellers dates. Growers save pits to replant the banks.
+A boatman in Dongola offers dates. A child runs up with an open palm. “Eat all you like. I get the stones. The water's down and Father wants to plant that whole strip along the bank.”
 
 ## ev.dongola.entry.choice.pass
 
@@ -43,7 +43,7 @@ Reed cable
 
 ## ev.dongola.site_gap.body
 
-A ferryman pins rope with a toe.
+The ferryman has a strand of wet reeds in each hand and the loose end under his toes. “Just in time. Hold this end! Once it’s twisted tight we can haul the boat back.”
 
 ## ev.dongola.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Uphill water
 
 ## ev.dongola.garden.body
 
-Only the first garden gets water.
+A bank fell in last night and blocked the shared garden ditch. One family is bailing water while the farthest is sorting seed beans on dry ground.
+
+“Spades by the wall. If you like your shoes dry, give us a hand with the beans.”
 
 ## ev.dongola.garden.choice.channel
 

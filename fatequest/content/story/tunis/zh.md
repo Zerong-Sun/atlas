@@ -2,8 +2,9 @@
 unit: tunis
 lang: zh
 source: en
-source_rev: 1035cb2a491e
+source_rev: d98a9a760bcb
 status: draft
+
 stamps:
   city.tunis.market.desc: 13f93c79d551
   city.tunis.market.name: 89eba3bc2164
@@ -13,19 +14,19 @@ stamps:
   port.tunis.act1: 3f162bca707c
   port.tunis.act1.result: ad5f2d797490
   port.tunis.ask: 48079bba8f2c
-  port.tunis.ask.result: c96674556ae4
+  port.tunis.ask.result: 4f1ea3a9edb6
   port.tunis.finish: 1ef0db83c2d9
   port.tunis.finish.result: 68652d604ec4
   port.tunis.labor: f260ca61b998
-  port.tunis.labor.result: 20b9bd59f382
+  port.tunis.labor.result: 43f777846385
   port.tunis.later: 21fb58456879
   port.tunis.order: 1eea5cab88b4
   port.tunis.return: 3e1404e10760
-  port.tunis.scene: fa9da92d71fa
+  port.tunis.scene: 7ec03acd0f2a
   port.tunis.sell: 6e6b177ad8dc
-  port.tunis.sell.result: c61f1c463b60
+  port.tunis.sell.result: 85c3bca8b03f
   port.tunis.story: 4411ed1d60f7
-  port.tunis.terms: 708b8ae2d515
+  port.tunis.terms: 37653d6b6a23
 ---
 
 ## city.tunis.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.tunis.ask.result
 
-你在图上标出了贝贾亚。
+去贝贾亚的旅客把包袱搁到腿上，给你挪了半个座。等你把路记全，凳上已经又多挤进两个人。
 
 ## port.tunis.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.tunis.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你称了一天枣，掌柜付了工钱。刚把秤收好，门外又抬进来一张长凳。
 
 ## port.tunis.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.tunis.scene
 
-一队旅客刚到，院子里尽是招呼亲友的声音。唯独一个浑身尘土的年轻人攥着包袱，直直坐在长凳尽头。
+商队抵店，满院子的人都在招呼亲友。唯独一个年轻人攥紧包袱，直直坐在长凳尽头。“叔叔说在人最多的院子等我。这已经是第三家了。”
+
+店家要雇人登记住客，念名字兴许能找着人。年轻人却挪出半个座，想请你陪他再等一会儿。
 
 ## port.tunis.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.tunis.sell.result
 
-掌柜划掉了这笔订单。
+掌柜付了枣钱，把凳上的人重新数过一遍。这回连坐在膝上的也算了。
 
 ## port.tunis.story
 
 空着的长凳
 
 ## port.tunis.terms
+
+客店按长凳上的人数备了椰枣。换小船的客人一到，一张凳子竟比早上多坐了四个人。
 
 只收一份椰枣，验过货，当面付 11 银。若没带货，替铺子看一天秤也能领 1 银。

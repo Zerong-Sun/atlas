@@ -22,7 +22,7 @@ Rest by the old harbour
 
 ## ev.tyrus.entry.body
 
-Shoals fill the old harbour of Tyre. Locals gladly show visitors submerged columns. Salvagers must mind the fishing nets.
+A fisherman on the Tyre shoals lifts one corner of a net. “Columns below. On clear days you can count the grooves. Look from here. Last visitor stepped right on my net and snagged the whole thing on a column.”
 
 ## ev.tyrus.entry.title
 
@@ -42,7 +42,9 @@ Purple nails
 
 ## ev.gap.tyrus.scene.body
 
-An elder shows inherited shells.
+An old man shows his granddaughter the shells left by his grandfather. She digs through them. Mud under her nails, no trace of purple.
+
+“Which one did he dye the purple robe with? Show me!”
 
 ## ev.gap.tyrus.scene.choice.talk
 
@@ -58,7 +60,7 @@ No royal purple left.
 
 ## ev.gap.tyrus.scene.result.route
 
-You mark the turn on your map.
+“South along the coast to Acre. Past the shell stalls, look for the southbound fish carts. And you, little one, don’t go running after them about the purple robe again.”
 
 ## ev.tyrus.fishrack.title
 
@@ -66,7 +68,9 @@ Within reach
 
 ## ev.tyrus.fishrack.body
 
-Farida’s rack is too low.
+Farida saws the rotten ends off her fish rack. The cat discovers it has grown taller. One paw hooks a salted fish.
+
+“One silver each. I’ll sell to you too if you can pay.” She holds her palm out to the cat.
 
 ## ev.tyrus.fishrack.choice.buy
 

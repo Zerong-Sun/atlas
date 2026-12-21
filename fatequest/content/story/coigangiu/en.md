@@ -15,7 +15,7 @@ Coigangiu
 
 ## ev.coigangiu.entry.body
 
-New crews gather on the flats at Coigangiu. Locals share supper freely. Berths go to those who know the water.
+Upturned boats dry on the bank at Huaiyin. New hands circle the cooking pot. The cook fetches another bowl. “Everyone eats before we pick crews. Tell the skipper where the current runs fastest and you might get a place.”
 
 ## ev.coigangiu.entry.choice.pass
 
@@ -43,7 +43,7 @@ Boat song
 
 ## ev.ev_gap_coigangiu.body
 
-Slow song, even strokes.
+A new oarsman pulls too soon and soaks the row ahead. The leader starts a slow chant. “Half a line more. When I sing ‘rice’, all blades in together.”
 
 ## ev.ev_gap_coigangiu.choice.route
 
@@ -51,7 +51,7 @@ Ask about Paukin
 
 ## ev.ev_gap_coigangiu.choice.route_result
 
-You mark the turn on your map.
+“For Paukin follow the grain boats to the bend. Take the shortcut by the water. You’ll see us at the bridge.” A dripping rower adds, “Stand well back if you want dry feet.”
 
 ## ev.ev_gap_coigangiu.choice.scene
 
@@ -67,7 +67,9 @@ Floating sums
 
 ## ev.coigangiu.tablet.body
 
-A slate drifts past.
+A boy hanging over the bridge rail points frantically at a slate drifting past.
+
+“Mum hired a teacher to teach us our letters. I’d just shown her how to reckon fares when she slid the board over to me and… Shh, he’s back!”
 
 ## ev.coigangiu.tablet.choice.return
 

@@ -15,7 +15,7 @@ Charchan
 
 ## ev.charchan.entry.body
 
-Charchan offers strangers reed shelters. Help weigh the roof down before leaving.
+The doorway curtain of a reed shelter in Cherchen wraps itself round you. The owner frees you with one hand, the other on the roof. “Come in! Every time the wind changes I have to move the door. Hold this corner before the roof leaves first.”
 
 ## ev.charchan.entry.choice.look
 
@@ -43,7 +43,9 @@ Short rope
 
 ## ev.charchan.site_gap.body
 
-The rope only reaches yesterday’s water.
+The keeper cut a rope to yesterday’s depth. Today the bucket comes up without a wet mark.
+
+“Yesterday I laughed at the space his bundle of reeds took up. Today I’ll ask him to show me a splice.”
 
 ## ev.charchan.site_gap.choice.route
 
@@ -51,7 +53,7 @@ Ask how far to Pein
 
 ## ev.ev_charchan_site_gap.choice_1_result
 
-The keeper lists water stops.
+“For Pein follow the reeds to the shallows. Water at the near end, another well beyond. Take a long rope. Don’t cut it to my old measure.”
 
 ## ev.charchan.site_gap.choice.interact
 
@@ -67,7 +69,9 @@ Singing reeds
 
 ## ev.charchan.stonebag.body
 
-A child points out a singing stone bag.
+A sack of stone samples got mixed in with the grain. The family feels each sack in turn. A child insists the stones were singing in the reeds last night.
+
+“Twice I heard it, Dad. It stopped when the wind dropped.”
 
 ## ev.charchan.stonebag.choice.search
 
@@ -75,7 +79,7 @@ Search with the family
 
 ## ev.charchan.stonebag.result.search
 
-Wind whistles through the mouth.
+The family spends most of the day searching. As the wind rises, a whistle comes from the grain behind the reeds. The child pinches the stone sack shut. The singing stops.
 
 ## ev.charchan.stonebag.choice.cargo
 

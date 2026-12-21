@@ -15,7 +15,7 @@ Egrigaia
 
 ## ev.egrigaia.entry.body
 
-Egrigaia weaves light, warm camel cloth. Before visitors feel the nap, weavers offer a wash to spare the fine fleece from grit.
+A weaver in Egrigaia brings water and takes thick camel cloth off her shoulder. “Wash first. The last man came straight from the dunes. A few grains between his fingers left a trail right through the nap.”
 
 ## ev.egrigaia.entry.choice.look
 
@@ -43,7 +43,9 @@ Sliver of sky
 
 ## ev.egrigaia.site_gap.body
 
-A smoke hole doubles as a window.
+Rain drips into the tent. The roof felt stops halfway shut. Everyone looks up for the snag.
+
+“You’ve the best seat to see it. Has the rope caught on the smoke hole?”
 
 ## ev.egrigaia.site_gap.choice.route
 
@@ -67,7 +69,9 @@ Border by touch
 
 ## ev.egrigaia.whiteedge.body
 
-The sisters thicken a hem for failing eyes.
+Grandmother’s eyesight is fading. She keeps wearing her camel wool shawl upside down, so the sisters weave a thick edge for her neck.
+
+“When you deliver it, don’t say who finished the edge. She claims she can always tell.”
 
 ## ev.egrigaia.whiteedge.choice.deliver
 
@@ -75,7 +79,7 @@ Deliver the camel shawl
 
 ## ev.egrigaia.whiteedge.result.deliver
 
-Grandmother knows who finished it.
+“The younger one. Always goes round once more in case I pull it apart.” Grandmother feels for the thick edge, wraps up and pays you a silver from her sewing box.
 
 ## ev.egrigaia.whiteedge.choice.weave
 

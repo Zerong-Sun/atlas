@@ -2,7 +2,7 @@
 unit: yasdi
 lang: zh
 source: en
-source_rev: 588654494fc5
+source_rev: 03cff3e1e39a
 status: draft
 translator: 人工校译
 notes: >
@@ -11,13 +11,13 @@ notes: >
 stamps:
   city.yasdi.name: 21f7ff3c2cb7
   ev.yasdi.entry.title: ce5b9014b284
-  ev.yasdi.entry.body: 6082f5ff664e
+  ev.yasdi.entry.body: 1639c7775c1b
   ev.yasdi.entry.choice.pass: 8204ee7ee135
   ev.yasdi.entry.choice.look: a2ad106b3d1c
   ev.ev_yasdi_entry.choice_1_result: a49f9f12df35
   ev.ev_yasdi_entry.choice_2_result: fa3a5322deb6
   ev.yasdi.threadwell.title: b45e49400fff
-  ev.yasdi.threadwell.body: ef75e5d2dcf3
+  ev.yasdi.threadwell.body: 2180188df285
   ev.yasdi.threadwell.choice.repair: 398309f59466
   ev.yasdi.threadwell.choice.carry: ff4cb922e9c7
   ev.yasdi.threadwell.result.repair: ef00036d17e4
@@ -34,7 +34,7 @@ stamps:
 
 ## ev.yasdi.entry.body
 
-耶兹德巷子里阴凉处总坐着人。外客问水井在哪儿，老人会让你贴地听，水正在脚底下走。
+耶兹德巷子里，乘凉的人一听你问井在哪儿，纷纷把脚缩回墙根。老人指着让出的那块地叫你俯下身。“听见水声没有？就在底下走。你要打水，得等我这双怕烫的脚肯动弹。”
 
 ## ev.yasdi.entry.choice.pass
 
@@ -58,7 +58,9 @@ stamps:
 
 ## ev.yasdi.threadwell.body
 
-罗雅一提罐，裂缝就嘶嘶响。
+罗雅给织坊打水，一提罐，罐底就嘶嘶响。守井人循着湿脚印找上门来。
+
+“上回你们借的那只好罐还在屋里吧？这一只我搁在井边，是等人来补的。”
 
 ## ev.yasdi.threadwell.choice.repair
 

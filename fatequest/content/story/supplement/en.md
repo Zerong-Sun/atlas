@@ -11,7 +11,7 @@ A ship of stars
 
 ## ev.leaf.05_2001.body
 
-Becalmed out of Acre, the ship fills with candlelight. An old sailor shields a flame during the sermon. His eyes stay on the sail.
+Becalmed out of Acre, the ship lights rows of candles for an evening of recitation. An old sailor shields a flame and reaches for the loose sail. “Cover this? I need to feel the first puff before it blows the whole row out.”
 
 ## ev.leaf.05_2001.c0
 
@@ -35,7 +35,7 @@ Changing Hands
 
 ## ev.leaf.02_24136.body
 
-Three scraps mark a sack of pepper. A boatman knows the first and a camel driver the second. A fish is sewn on the third. The owner’s son asks how a fish crosses the desert.
+Pepper landed at Aden changes hands several times before Alexandria. The owner sews on a tag for each carrier. The boatman knows the first and the camel driver the second. A fish is stitched on the third. The owner's son stops you. “How will that fish cross the sand?”
 
 ## ev.leaf.02_24136.c0
 
@@ -63,7 +63,9 @@ Two welcomes
 
 ## ev.leaf.03_925.body
 
-At Mogadishu after sailing from Aden, young hosts take charge of arriving traders. You carry a ledger and a religious text. Two groups beckon.
+At Aden the skipper laughs. “Worried nobody will meet you in Mogadishu? Wait till you have to choose whom to follow.”
+
+On sailing from Aden to Mogadishu you find two parties ashore. Young men take merchants home. The judge's pupils seek visitors carrying scripture. You have both a ledger and a holy book. Both parties wave.
 
 ## ev.leaf.03_925.c0
 
@@ -87,7 +89,7 @@ Wings over the roof
 
 ## ev.leaf.03_403.body
 
-Outside Fawwa on the road from Alexandria, you sleep atop a hermit’s cell. In a dream a bird carries you over Mecca and leaves you in darkness.
+On the road from Alexandria your host at a retreat near Fawwa makes you a bed on the roof. In a dream a great bird carries you over Mecca and far beyond, leaving you alone in darkness. At dawn your host comes for the bedding. You can still trace the bird's turns.
 
 ## ev.leaf.03_403.c0
 
@@ -115,7 +117,7 @@ Lend me your arms
 
 ## ev.leaf.05_484.body
 
-A chart maker’s apprentice borrows your arm span. At the lighthouse corner he groans. “Master wanted the height.”
+At the foot of the Alexandria lighthouse a chart maker's apprentice borrows your arm span. His master wants the tower's dimensions so sailors can recognise it at a distance. At the corner he stops. “Oh no. He wanted the height above the sea.”
 
 ## ev.leaf.05_484.c0
 
@@ -139,7 +141,7 @@ Red in the seam
 
 ## ev.leaf.03_467.body
 
-An Upper Egyptian poet shows you a ruby. “I recited two lines for fallen Khasib. He told me to open a seam. Out came this.”
+A poet from Upper Egypt shows you a seam before he shows you the ruby. “I recited two lines for Khasib after his fall. He had no money to give me. Told me to open this seam and out came the stone. Come have it valued with me? I'm worried they won't believe how I got it.”
 
 ## ev.leaf.03_467.c0
 
@@ -167,7 +169,7 @@ The polite stranger
 
 ## ev.leaf.05_508.body
 
-Aziz steps aside for a man in the glossy black wall stone. So does the man. “Is my turban really that crooked?”
+On his first visit Aziz steps aside for a man in the glossy black stone by the door. The other man steps aside too. People press from behind. Aziz points to a crooked white shape in the stone. “Is my turban really that far off?”
 
 ## ev.leaf.05_508.c0
 
@@ -195,7 +197,7 @@ Who lies here?
 
 ## ev.leaf.05_528.body
 
-You shade a copyist in the Qarafa cemetery. He writes “Here lies” and stops. “Does the stone actually say that?”
+In the Qarafa cemetery a copyist asks you to shade a stone. He's making a copy for someone too far away to visit. At “Here lies” he stops. “I write that out of habit. Look for me. Are those words really there?”
 
 ## ev.leaf.05_528.c0
 
@@ -223,7 +225,7 @@ One finger short
 
 ## ev.leaf.05_574.body
 
-Someone calls sixteen cubits before the Nile watcher speaks. A tenant grips your arm. “That means tax. Who told you?”
+The Nile watcher hasn't turned from the gauge when a cry of “Sixteen cubits!” reaches the street. A tenant farmer grabs you. “Who gave that figure? At sixteen cubits they'll call for taxes. My crop's still in the ground.”
 
 ## ev.leaf.05_574.c0
 
@@ -251,7 +253,7 @@ A trail of flour
 
 ## ev.leaf.05_631.body
 
-A skipper back from Upper Egypt lifts a sack. White dust draws a line to your feet. “They probed every bag for coins. Who’ll believe me?”
+Flour from Upper Egypt comes up light. The owner writes “theft” in his ledger. When the skipper lifts a sack, a white line runs down the plank to your feet. “They jabbed every sack looking for hidden money. See how much that costs me on a long trip?”
 
 ## ev.leaf.05_631.c0
 
@@ -275,7 +277,7 @@ Unpicking the robe
 
 ## ev.leaf.03_1239.body
 
-In ruined Balkh children hunt a governor’s wife’s treasure. “The caliph returned the robe she offered for the city’s fine. Why cut it up?” asks an elder.
+By a ruined pillar in Balkh a child pries up a brick looking for the governor's wife's treasure. An elder stops him. “Know the tale of the jewelled robe she offered to pay the town's fine? If the caliph gave it back, why would she take it apart?”
 
 ## ev.leaf.03_1239.c0
 
@@ -299,7 +301,7 @@ Before the seventeenth
 
 ## ev.leaf.03_743.body
 
-Back in Baghdad from Ali’s shrine, the inn wants your testimony about the Night of Revival. You saw people hoping to walk again but left before the night.
+Back in Baghdad from Ali's shrine you meet a man writing down stories of the Night of Revival. He's heard that people rose and walked after prayers and wants your testimony. You saw them waiting in the courtyard. You left before that night.
 
 ## ev.leaf.03_743.c0
 
@@ -327,7 +329,7 @@ Someone inside the letter
 
 ## ev.leaf.04_824.body
 
-A Baghdad clerk has you read an old state letter to a northern king. At the greeting all stand waiting for the next line.
+A Baghdad clerk has pupils act out an old embassy's audience with a northern king. You read the letter. An empty chair opposite the king represents the sovereign who sent it. At “Peace be upon you” the room is still standing. The king opens his mouth.
 
 ## ev.leaf.04_824.c0
 
@@ -355,7 +357,9 @@ Two letters, four hands
 
 ## ev.leaf.04_897.body
 
-At a Baghdad inn you play the reader of an embassy file. The king throws both letters at you. “You brought these. Where are the funds?”
+At a Baghdad inn two old letters supply the evening's play. You read for the embassy. At the promised sum the guest playing the northern king flings both letters back. “It took two hands to bring the letters. Both are free now. Where's the money?”
+
+Your fellow envoys edge away.
 
 ## ev.leaf.04_897.c0
 
@@ -383,7 +387,7 @@ Tie it down
 
 ## ev.leaf.04_1773.body
 
-In a Baghdad shop a pair perform Abu Hamid’s debate. “Learning belongs in the heart.” “Then why tell me to bind it in writing?” Both push the sheet at you.
+A Baghdad bookshop stages a debate recorded by Abu Hamid. The master shuts his poetry book. “Keep learning in your heart.” The pupil points to his copies. “Then why tell me to tie it down with a pen?” They push both versions your way and ask you to test them.
 
 ## ev.leaf.04_1773.c0
 
@@ -411,7 +415,7 @@ An unheard-of capital
 
 ## ev.leaf.04_2101.body
 
-Playing Sallam, you enter a mountain fort. The children ask how old the caliph is and where he lives.
+A Baghdad storyteller builds a mountain fort from stools. You play Sallam, the interpreter sent to find a wall. Before you can ask directions the young defenders crowd in. “You've met the caliph? How old is he? What city does he live in?”
 
 ## ev.leaf.04_2101.c0
 
@@ -439,7 +443,7 @@ Wait across the bridge
 
 ## ev.leaf.05_1430.body
 
-The caravan breaks up at every bridge into Baghdad. A young messenger stamps his feet. “He said across the bridge. This is number six!”
+The caravan stops for water at every bridge into Baghdad. A boy with a message runs to the far end, looks both ways and runs back. “He said his friend would wait across the bridge. That's six bridges already. How many more?”
 
 ## ev.leaf.05_1430.c0
 
@@ -467,7 +471,7 @@ Black as a mirror
 
 ## ev.leaf.05_1508.body
 
-A young mason won’t leave the bath wall. “A slab that big, no seams. How did they get it in?”
+In a Baghdad bath a young mason runs a nail along a glossy black wall without finding a join. “What door did they carry that slab through?” A repairman waiting in the doorway with a little bucket starts to laugh.
 
 ## ev.leaf.05_1508.c0
 
@@ -491,7 +495,7 @@ When will you go home?
 
 ## ev.leaf.04_3082.body
 
-In Aleppo young law students from Hungary are packing. You ask how many stages lie between here and home.
+Students from Hungary pack to leave Aleppo after studying law. The first to finish hands you a long cord. “How many stops to home? Couldn't count them. Let me show you on this.”
 
 ## ev.leaf.04_3082.c0
 
@@ -519,7 +523,7 @@ Under a timber roof
 
 ## ev.leaf.05_1659.body
 
-One trade per row in Aleppo. A lost apprentice remembers only clangs next door and lovely smells one row farther.
+Hammering echoes under the wooden market roof in Aleppo. An apprentice out for lunch can't find his shop. Next door rings like bells and the next smells sweet. His own shop? He wrinkles his nose. “Smell it every day. Can't tell any more.”
 
 ## ev.leaf.05_1659.c0
 
@@ -543,7 +547,7 @@ Day twenty-nine
 
 ## ev.leaf.04_427.body
 
-You play guide on an inn floor map. After twenty-eight days in Bukhara the man due to follow five days behind is still missing.
+An old embassy itinerary covers the inn floor. You play the guide, shifting a pebble per day. A companion leaving five days later was to join you from Merv. You've waited twenty-eight days in Bukhara. Any longer and winter will catch you.
 
 ## ev.leaf.04_427.c0
 
@@ -571,7 +575,7 @@ The bride keeps count
 
 ## ev.leaf.04_440.body
 
-A Bukhara marriage deed names thousands of old coins. The bride fills the scale pan with apricots. “Which coins? Read it properly.”
+A Bukhara marriage deed calls for thousands of old coins. The clerk sets up scales. The bride takes the pan for apricots. “Did you read which coins? If they're the kind my father wrote down, I'll need you both here counting.”
 
 ## ev.leaf.04_440.c0
 
@@ -599,7 +603,9 @@ One word stops a train
 
 ## ev.leaf.04_665.body
 
-In a Bukhara courtyard play a soaking man raises a hand. Every camel kneels behind you. “Pekend!”
+In a Bukhara courtyard play you lead a caravan over the steppe. As you wrap the leftover bread a dripping man bars your way and calls “Pekend!”
+
+Even the camels kneel. Is he calling for someone or asking you for something?
 
 ## ev.leaf.04_665.c0
 
@@ -627,7 +633,7 @@ Three stones mark the way
 
 ## ev.leaf.04_2015.body
 
-An inn floor becomes Khwarazm’s treasure lake. The teller gives you a green bowl. You play the farmer afraid of losing the path.
+A blue cloth on the inn floor is Khwarazm's legendary treasure lake. You play the farmer who found a green bowl and must lead the king to the rest. The teller stops you. “Remember which bit of shore. No hints on your return.”
 
 ## ev.leaf.04_2015.c0
 
@@ -651,7 +657,7 @@ Teething a third time
 
 ## ev.leaf.03_1251.body
 
-On the road to Kabul a mountain hermit is said to be three hundred and fifty. His smile looks barely fifty.
+At a mountain lodge on the Kabul road your host asks you to record a guest's age. Three hundred and fifty, he says. The smiling man looks barely fifty. As you dip the pen they start arguing over which name to put down.
 
 ## ev.leaf.03_1251.c0
 
@@ -675,7 +681,7 @@ The Earth Merchant
 
 ## ev.leaf.02_7842.body
 
-A merchant from Changlu puts two bundles of earth on a mat. One costs money. One is free. When you ask the difference he calls for water.
+A trader from Changlu sets down two bundles of identical grey earth. “I sell one and give the other away. Both were on the same cart this morning.” As you reach for a pinch he calls for water and a clean bowl.
 
 ## ev.leaf.02_7842.c0
 
@@ -699,7 +705,7 @@ The bread seller’s crown
 
 ## ev.leaf.04_2693.body
 
-In an old Khazar tale a bread seller has the right family but the wrong faith to inherit. The storyteller hands you a paper crown.
+A Caffa storyteller recruits a bread seller to play a fellow baker from a Khazar tale. By birth the throne is his. A listener objects that his faith breaks royal custom. The teller gives you the gold paper crown. The seller still holds his tray in both hands.
 
 ## ev.leaf.04_2693.c0
 
@@ -723,7 +729,7 @@ One More Mouth
 
 ## ev.leaf.02_10030.body
 
-A ferry takes rice to the monastery on the rocky island midstream. A novice counts heads and serves one extra bowl. The ferryman refuses to cast off until you eat it.
+On the rice ferry to an island monastery a novice dishes up a bowl for each helper. The boatman counts one extra and won't cast off until you eat it hot. The novice bars the way with his ladle. “Someone else came for needle and thread.”
 
 ## ev.leaf.02_10030.c0
 
@@ -747,7 +753,7 @@ Grain Goes First
 
 ## ev.leaf.02_24750.body
 
-Goods from India crowd the deck. Buyers wave purses for spices. The master sends you to find a grey-haired woman carrying nothing.
+The ship from India has spice buyers waving money at the quay. The captain won't lower the plank until a grey-haired woman with empty hands returns. “Promised her the grain first. They wouldn't let her through. Will you find her?”
 
 ## ev.leaf.02_24750.c0
 
@@ -771,7 +777,7 @@ The Third Bell
 
 ## ev.leaf.01_32646.body
 
-After the third bell a man pounds on the inn door. “A lantern! My wife’s in labour.” The innkeeper peers out. “Where does the midwife live?” The man goes blank.
+As the streets of Khanbaliq go dark at the third bell a man pounds on the inn door. “A lamp! My wife's in labour!” The keeper needs the midwife's address for the watch. The man points left, then turns and points right.
 
 ## ev.leaf.01_32646.c0
 
@@ -799,7 +805,7 @@ Settle at Dawn
 
 ## ev.leaf.01_35941.body
 
-A man wants paying for black stones. The bath keeper pulls you over. “He said they’d burn till dawn. Feel that cold water.” Dripping in a towel, the seller points at the next stove.
+A seller claims his black stones burn like wood all night. A bath keeper pulls you in. “I loaded the stove just as he said. Cold water this morning. Now he's had his bath he wants paying for fuel.” In a damp towel the seller points next door to the firebox.
 
 ## ev.leaf.01_35941.c0
 
@@ -827,7 +833,7 @@ A coat across three cities
 
 ## ev.leaf.03_2184.body
 
-A scholar reads in Khanbaliq. A guest tugs your sleeve. “His goat’s-hair coat! From Bengal. The king at Khansa took it off my back!”
+A scholar reads in Khanbaliq. A guest catches your sleeve. “His goat’s-hair coat! I wore it from Bengal to Khansa. The king there took it. I'd know the stitching at the hem. Can you see it?”
 
 ## ev.leaf.03_2184.c0
 
@@ -851,7 +857,7 @@ Roots from Suchow
 
 ## ev.leaf.01_24250.body
 
-A porter unloads rhubarb from Suchow in two heaps. An apprentice picks the thick roots and asks you to help. His master coughs in the doorway.
+The porter unloads rhubarb from Suchow in two heaps. Told to pick the better lot, the apprentice looks at the top roots and asks you to lift the thicker ones. A cough from the door. “Do you only count the first few coins when you pay?”
 
 ## ev.leaf.01_24250.c0
 
@@ -875,7 +881,7 @@ Silk from a Fire Bug
 
 ## ev.leaf.01_23935.body
 
-A cloth seller brings out a white napkin from the west. A creature that lives in fire spun the thread, he says. A miner sprays your sleeve with wine.
+A trader offers a western napkin at a premium. “Can't burn it. The silk comes from worms raised in fire. Heard it myself.” A miner at the table sprays a mouthful of wine over your sleeve.
 
 ## ev.leaf.01_23935.c0
 
@@ -899,7 +905,7 @@ A Horse for a Cook
 
 ## ev.leaf.01_26640.body
 
-At dawn a herder drops dried milk into your leather flask and adds water. Before you can stir he plugs it. “Lend me your horse to make lunch.”
+At dawn a herder promises lunch. Into a skin go water and dried milk. Before you can find a stirring stick he seals it and points to a hook by your saddle. “Let your horse cook. Open it at noon.”
 
 ## ev.leaf.01_26640.c0
 
@@ -927,7 +933,7 @@ The Lost Horses
 
 ## ev.leaf.02_25214.body
 
-A storyteller says Kaidu’s daughter threw a prince and won a thousand horses. A groom tugs you outside before the tale is over.
+A storyteller describes Kaidu's daughter throwing a princely suitor and winning a thousand horses. Everyone cheers except the groom. He shows you ten horses in the yard. “These ten kept me up all night. A thousand, just like that!”
 
 ## ev.leaf.02_25214.c0
 
@@ -951,7 +957,7 @@ Cotton in the Vines
 
 ## ev.leaf.01_22123.body
 
-A grower’s daughter wants to join her first caravan. Her father asks her to show you the cotton she packed. She points at a white trail through the grape arbor to the back gate.
+For her first caravan journey a grower's daughter has carried the biggest cotton bale outside. Her father wants to inspect the seam she stitched. Which bale? She points to the grape arbour. Tufts trail all the way to the back gate. He puts down the lead rope.
 
 ## ev.leaf.01_22123.c0
 
@@ -975,7 +981,7 @@ A Crane’s Ears
 
 ## ev.leaf.01_28666.body
 
-Back from the lakes, a needlewoman shows you four cranes and a scatter of holes. Her customer wants five kinds. “The little one. Where do those long feathers hang?”
+An embroiderer back from watching cranes at White Lake shows you a sampler. Five kinds ordered, four finished. She's unpicked the little one's plumes three times. “They swung when it turned its head. Where should they hang?”
 
 ## ev.leaf.01_28666.c0
 
@@ -999,7 +1005,7 @@ Sweet Water
 
 ## ev.leaf.01_22816.body
 
-A family is back from hiding in the sands. The youngest boy asks you to draw the sweet well. His mother shakes sand from his shoes. “The wind covered our tracks and you’d leave a map?”
+A family returns from hiding in the sands. The boy wants a map of the sweet well so his little sister can find it again. His mother shakes sand from their shoes. “The wind finally covered our tracks. What if the people who chased us find that map?”
 
 ## ev.leaf.01_22816.c0
 
@@ -1023,7 +1029,7 @@ The Other Church
 
 ## ev.leaf.02_10148.body
 
-The courier’s directions say “the church built under Mar Sarghis.” His young guide holds up two fingers. The courier thinks the boy wants double.
+In Zhenjiang a courier seeks “the church built under Mar Sarghis.” His young guide holds up two fingers and points both ways. The man clutches his purse. “We agreed on one fare. Tell me why he wants double.”
 
 ## ev.leaf.02_10148.c0
 
@@ -1047,7 +1053,7 @@ Thirsty Pepper
 
 ## ev.leaf.02_20646.body
 
-Pepper grows in neat rows. A gardener carrying two buckets sees you writing in the shade. “Who’s it for?” “Home. They want to know what wild pepper looks like.”
+In the shade at Quilon you draw neat rows of pepper vines in a letter home. A gardener peers over your shoulder. When you explain that your family wants to see wild pepper he sets both water buckets by your feet and slowly rubs his shoulder.
 
 ## ev.leaf.02_20646.c0
 
@@ -1071,7 +1077,7 @@ Left behind by the bells
 
 ## ev.leaf.03_1211.body
 
-Bells shake Constantinople at sunset. The princess has passed through. A handful of you stand outside the palace gate.
+You reach Constantinople with the princess's party at sunset. Tending the baggage at the rear you miss the call above the bells. Her carriage has passed through the palace gate. The guard wants someone from the carriage to vouch for your group.
 
 ## ev.leaf.03_1211.c0
 
@@ -1099,7 +1105,7 @@ An hour’s work
 
 ## ev.leaf.04_1822.body
 
-A woman from Hungary demonstrates how an enslaved worker in an old account separated two jars of comb. “The writer went outside and sat. You stay and help.”
+A Hungarian woman points to “one hour” in an old travel account. That's how long an enslaved worker reportedly took to separate two jars of honeycomb into clear honey and wax. Two real jars appear. “The writer sat outside. Stay here and see how long the work takes.”
 
 ## ev.leaf.04_1822.c0
 
@@ -1127,7 +1133,7 @@ Crescent cloths
 
 ## ev.leaf.04_2794.body
 
-A Bohemian trader brings ten net-thin embroidered cloths. You reach to wipe your hands. “Those are for reckoning!”
+A Bohemian trader brings ten gauzy cloths embroidered with crescents. You reach to wipe your hands. He grabs the other end. “We use those for payment back home. Ten to a set. My lad already thinks we're one short. How do I pay if you take another?”
 
 ## ev.leaf.04_2794.c0
 
@@ -1151,7 +1157,7 @@ When the falcons strike
 
 ## ev.leaf.05_1766.body
 
-By Jayrun Gate two brass falcons stand over cups. A stall girl bets you’ll hear one stroke when two balls fall.
+At Jayrun Gate a metallic clang means a change of shift for the stall girl. You hear one stroke. She points to the two brass falcons. “A ball drops from each beak into a cup. If you can hear both, you get my place in front.”
 
 ## ev.leaf.05_1766.c0
 
@@ -1179,7 +1185,7 @@ Teacher at the pillar
 
 ## ev.leaf.05_1774.body
 
-After morning reading a greybeard rests against a column. A boy faces him. “Wrong again. From the start.”
+After morning reading a greybeard keeps reciting by a column. You approach to learn from him. A child facing him slaps a knee. “Wrong again. From the start.” The old man clears his throat and obediently turns to page one.
 
 ## ev.leaf.05_1774.c0
 
@@ -1207,7 +1213,7 @@ Voices Beyond the Door
 
 ## ev.leaf.05_1899.body
 
-A funeral passes. The recitation carries over your head and continues inside the mosque. An old lamp oil seller grips the doorframe. “So it’s him today.”
+A funeral passes. The recitation carries over your head and continues inside the mosque. An oil seller lifts his load. At the next verse from within he falters and grips the doorframe. “Nobody met me for the oil this morning. I thought he'd overslept.”
 
 ## ev.leaf.05_1899.c0
 
@@ -1231,7 +1237,7 @@ The bells arrive first
 
 ## ev.leaf.03_1351.body
 
-At a relay hut outside Delhi a runner hauls you off the threshold. Tiny bells sound in the distance.
+At a relay hut outside Delhi a runner has barely sat down when bells jingle in the distance. He pulls you off the sill. “Leave that spot for the last man! He stops here. I take the dispatch on.” Before your feet are clear he's off.
 
 ## ev.leaf.03_1351.c0
 
@@ -1259,7 +1265,7 @@ Balaban is out for supper
 
 ## ev.leaf.03_1477.body
 
-In a Delhi shadow play astrologers must spot a future usurper. An apprentice took Balaban’s puppet on a food errand. His name is called.
+In a Delhi shadow play astrologers inspect a line for a future usurper. A hungry apprentice has gone for food with Balaban's puppet tucked under his arm. Out front Balaban's name is called. Everyone behind the screen turns to you.
 
 ## ev.leaf.03_1477.c0
 
@@ -1283,7 +1289,7 @@ White Tears
 
 ## ev.leaf.02_24493.body
 
-In the incense grove a father accuses his son of making secret cuts. The boy shows you white resin trickling down unbroken bark.
+In a frankincense grove a fresh white streak makes a father suspect his son cut the bark again in secret. He confiscates the basket. The son pulls you close. “Look. The bark's whole. Check for yourself before he says I've covered up the cut.”
 
 ## ev.leaf.02_24493.c0
 
@@ -1307,7 +1313,9 @@ What fell from heaven?
 
 ## ev.leaf.03_1101.body
 
-At Birgi inland from Ephesus a ruler has a glossy black stone carried in. “Ever seen a stone that fell from heaven?”
+In Birgi after the journey from Ephesus a ruler has a glossy black stone brought out for visitors. “Seen one fall from the sky?”
+
+A mason with a chisel wants to take a little off for you to show people back home.
 
 ## ev.leaf.03_1101.c0
 
@@ -1331,7 +1339,7 @@ Fish in the Manger
 
 ## ev.leaf.02_24392.body
 
-You mind a fish stall. Turn your back once and a camel has its nose in the basket. The fishwife asks why the other camel is still waiting.
+A fish seller returns to find you wrestling a fish from a camel. Before you can apologise she unties a second camel. “I left you in charge so the first wouldn't eat the lot. Where's this one's share?”
 
 ## ev.leaf.02_24392.c0
 
@@ -1355,7 +1363,7 @@ The Fortieth Knot
 
 ## ev.leaf.01_24564.body
 
-Four cords of ten knots mark the provisions. The guide unties the last. “We’ll meet people in summer.” Behind your back his mother passes you another cord.
+Before leaving Etzina the guide's mother ties ten knots on each ten-day food sack. He unloads the fourth and puts a wine jar in its place. “We'll meet people in summer. Thirty days is plenty.” His mother passes the sack to you behind his back.
 
 ## ev.leaf.01_24564.c0
 
@@ -1379,7 +1387,7 @@ Beyond the Bulkhead
 
 ## ev.leaf.02_13798.body
 
-A sea ship unloads in port. Men shout about water pouring in. Next door a man takes his time finding a dry seat. The first wet chest reaches your feet.
+Midway through unloading in Fuzhou comes a cry of water aboard. Men pass wet crates to your feet to clear space to find the leak. A plank away in the next compartment a man chooses a dry seat at leisure, one ear to a seam.
 
 ## ev.leaf.02_13798.c0
 
@@ -1403,7 +1411,7 @@ The Last Shelf
 
 ## ev.leaf.02_10671.body
 
-Fire in the next street. Families rush from timber houses to a stone tower. One shelf remains. A silk dealer clutches his ledgers. His clerk hugs an old basket. Neither yields.
+Fire drives neighbours from their timber houses to a stone tower. One niche remains. A silk dealer holds his shop's only ledger, his boy an old basket. “Empty the thing and we can share!” A few small cries come from inside.
 
 ## ev.leaf.02_10671.c0
 
@@ -1431,7 +1439,7 @@ Departure Date
 
 ## ev.leaf.02_10854.body
 
-The innkeeper has entered your name and dates of arrival and departure. You point out that the last date is tomorrow. He eyes the family of five waiting by the door. Ink swells on his brush.
+A family of five waits outside the Hangzhou inn. The keeper promised them your room. He opens the register and stops at the departure column. “Oh dear. You said tomorrow. I promised it away this morning.” A drop swells at his pen tip.
 
 ## ev.leaf.02_10854.c0
 
@@ -1459,7 +1467,7 @@ A Tableful of Pear
 
 ## ev.leaf.02_11310.body
 
-At the fruit stall a passenger spreads his hands. “Yesterday I saw a pear this big. One would feed a table.” The seller pushes the scales his way. “I sold you that pear.”
+At a Hangzhou stall a passenger asks you to go halves on a pear. “Yesterday's was this big. Fed a whole table.” His hands drift apart. The seller pushes over her scales. “I sold you yesterday's pear. Which one weighs that much?”
 
 ## ev.leaf.02_11310.c0
 
@@ -1487,7 +1495,7 @@ Passenger present, baggage missing
 
 ## ev.leaf.03_2292.body
 
-At a Hangzhou inn last night’s clerk checks names again. The next stop must confirm travellers and baggage arrived together. An extra bundle sits by your feet.
+At a Hangzhou inn a clerk reads last night's names and baggage counts to the porter taking the register ahead. The next station must confirm people and bags have all arrived. At your name the porter is already at the door. You have one more bundle than listed.
 
 ## ev.leaf.03_2292.c0
 
@@ -1511,7 +1519,7 @@ Empty plate
 
 ## ev.leaf.04_1263.body
 
-At a Kyiv landing a Rus trader thanks a wooden figure for a buyer who never haggled. Meat goes on a plate. At night you hear claws scraping.
+After selling all his pelts at a Kyiv landing a Rus trader sets meat before a wooden figure. “First buyer who never haggled. I owe it thanks.” He asks you to report at dawn if the gift was accepted. At midnight claws scrape the plate.
 
 ## ev.leaf.04_1263.c0
 
@@ -1539,7 +1547,7 @@ Bald still counts
 
 ## ev.leaf.04_1706.body
 
-A northern baker teaches an apprentice to reckon in old squirrel skins. You pick the baldest. “Shoe patches,” says the boy.
+A northern baker teaches his apprentice to reckon in old squirrel skins. The lad steps on the baldest. “For mending shoes. Won't buy bread.” The baker offers his rolling pin so you can spread it out and check for missing pieces.
 
 ## ev.leaf.04_1706.c0
 
@@ -1563,7 +1571,7 @@ Door number three
 
 ## ev.leaf.05_869.body
 
-Brothers lose each other by the Safa Gate. The elder wants the third gate. You count three openings. He keeps going.
+Two brothers separated near the Safa Gate agreed to meet at the third gate. The elder asks you to count along. At the third opening you reach to stop him. “But we've only passed one!”
 
 ## ev.leaf.05_869.c0
 
@@ -1591,7 +1599,7 @@ A silent price
 
 ## ev.leaf.05_999.body
 
-A Yemeni trader pushes aside the scales. You interpret twice. The old buyer still jingles his purse. “Hear that? It’s all there!”
+An old customer rattles his purse at a Yemeni trader. “Full payment. Tell him he can weigh it!” You translate twice. Both times the trader pushes the scales away, points to the stack of cloth behind his stall and pats his shoulder.
 
 ## ev.leaf.05_999.c0
 
@@ -1619,7 +1627,7 @@ The knot at the rim
 
 ## ev.leaf.05_1042.body
 
-An elder weeps. “Up seven cubits!” Last night when your friend’s bucket touched water, you knotted the rope at the well rim.
+A crowd surrounds the well. A white-bearded man weeps as he tells of water rising seven cubits overnight. Last night when your friend's bucket first touched water you knotted the rope level with the curb. Some want water now. Others reach for your knot.
 
 ## ev.leaf.05_1042.c0
 
@@ -1643,7 +1651,7 @@ Third beat
 
 ## ev.leaf.05_1272.body
 
-On the Medina road a porter tells you to roll your bed the moment you sit. “Wait for the drum and you’ll chase camels by the third beat.”
+The Medina caravan rests. The drummer's still eating, so you spread your bedding. “Roll it up,” urges a porter. “First beat pack, second mount, third go. He's quick when he's finished.” The drummer licks his fingers.
 
 ## ev.leaf.05_1272.c0
 
@@ -1671,7 +1679,7 @@ Provisions for the way back
 
 ## ev.leaf.05_1375.body
 
-An old pilgrim bound for Iraq forgot who kept his grain at Fayd on the outward journey. The host’s child had lost a front tooth.
+An old pilgrim returning to Iraq has forgotten which household kept his grain at Fayd. “You kept my accounts that day. Remember the boy missing a front tooth? Insisted on whistling us out.”
 
 ## ev.leaf.05_1375.c0
 
@@ -1695,7 +1703,7 @@ Resting on a stick
 
 ## ev.leaf.03_1928.body
 
-A Malabar porter refuses your help unloading. The merchant walks ahead while his entire line comes to a halt.
+On a Malabar hill road the merchant is far ahead but the porters stop one by one. You offer to unload the last man. He grips his staff. “Keep it off the ground! I'd need help getting it up again. Watch how I rest.”
 
 ## ev.leaf.03_1928.c0
 
@@ -1723,7 +1731,7 @@ Who borrowed the pot?
 
 ## ev.leaf.03_1934.body
 
-A visiting apprentice heard pepper must boil before drying. He brings a pot. The woman on the drying ground looks at the sky.
+A visiting apprentice heard pepper needs boiling before drying. He's borrowed a pot and wants firewood. A woman offers a freshly cut spike. “Come round the drying yard while the sun's up. If you still want to boil it, I'll lend you my hearth.”
 
 ## ev.leaf.03_1934.c0
 
@@ -1747,7 +1755,7 @@ Tell him to go on
 
 ## ev.leaf.04_551.body
 
-A Merv interpreter rehearses an old exchange. His apprentice echoes your recitation, then asks whether the Lord has a wife.
+A Merv interpreter records an old exchange. You play a traveller and his apprentice a stranger learning your speech. Halfway through your recitation he repeats it, then asks, “Does the Lord in heaven marry too?” The interpreter lifts his pen. “Don't stop. What did you just mutter?”
 
 ## ev.leaf.04_551.c0
 
@@ -1771,7 +1779,7 @@ Danqa wants a bath
 
 ## ev.leaf.04_1935.body
 
-A northern storyteller needs a bathhouse for legendary Danqa. Only one door in Bulghar is tall enough. The actor has stooped through three shows.
+On a storyteller's stage in legendary Bulghar, the giant Danqa seeks a bath. Only one door in town is tall enough. Bent double for three scenes, the actor blinks urgently at the frame beside you.
 
 ## ev.leaf.04_1935.c0
 
@@ -1795,7 +1803,7 @@ The Mare Knows
 
 ## ev.leaf.02_26086.body
 
-A guest boasts of raiding a land of darkness on mares that find their way home to their foals. A stable girl tugs your sleeve. “He left something out.”
+A guest boasts of raiding a northern land of darkness on mares that find their way back to their foals. A stable girl passes with a milk pail and plucks your sleeve. “Every time he tells it he forgets the other horse.”
 
 ## ev.leaf.02_26086.c0
 
@@ -1823,7 +1831,7 @@ Who are the dogs singing for?
 
 ## ev.leaf.04_1021.body
 
-A beekeeper back from Bulghar starts a harvest blessing. Dogs howl. You spill your drink. He raises his.
+A beekeeper back from Bulghar is teaching you a harvest blessing when the dogs howl in chorus. You spill your drink. He rises with a grin. “Last time I drank there, my host waited for that sound to lift his cup. Go on!”
 
 ## ev.leaf.04_1021.c0
 
@@ -1851,7 +1859,7 @@ A lizard set in gold
 
 ## ev.leaf.04_1754.body
 
-Riders crowd a tree. One sees a dropped ruby, another a goldsmith’s living lizard. Two eyes turn your way.
+Riders crowd a tree root. One sees a fallen ruby. Another insists it's a lifelike gold lizard and calls the goldsmith up from the rear. As you squeeze through for him, two eyes on the “ruby” turn towards you.
 
 ## ev.leaf.04_1754.c0
 
@@ -1875,7 +1883,7 @@ Who takes a vow?
 
 ## ev.leaf.03_801.body
 
-The ship is safe in Hormuz. A sailor still grips the mast. He made a vow to the saint of Kazerun in a headwind. Only now does he remember the saint is dead.
+The ship docks at Hormuz. A sailor clings to the mast. “In that headwind I vowed to repay the saint at Kazerun as soon as I set foot ashore. The skipper just told me he's long dead. Will you go first and find out who can receive my offering?”
 
 ## ev.leaf.03_801.c0
 
@@ -1903,7 +1911,7 @@ Debt under water
 
 ## ev.leaf.03_1029.body
 
-Off Siraf on a boat from Hormuz you sort pearls. The royal share is set aside. A merchant sweeps the rest into his sleeve.
+On a boat from Hormuz off Siraf you sort fresh pearls. One share in five is set aside for the ruler. As soon as you finish that share the merchant sweeps the rest into his sleeve and hands you a damp ledger. The diver is still catching his breath.
 
 ## ev.leaf.03_1029.c0
 
@@ -1927,7 +1935,7 @@ A Meal Inside a Tree
 
 ## ev.leaf.02_16464.body
 
-A passenger brings cakes from Fansur. The flour came out of a tree, he says. As you break one open the helmsman quietly slips you half of his.
+A passenger from Fansur breaks open a cake made, he says, from flour dug out of a tree. The helmsman slips you half of his. “Taste it for me. See if there's any sawdust.” His eyes never leave your hand.
 
 ## ev.leaf.02_16464.c0
 
@@ -1951,7 +1959,7 @@ One Paper Horse Short
 
 ## ev.leaf.01_23449.body
 
-Funeral music turns the corner. The paper cutter counts again. One horse is missing. Two pointed ears stick out of a boy’s sleeve.
+Funeral music rounds the corner. The paper cutter hurries to deliver paper horses and camels but one horse is missing. At the rear of his grandfather's procession a boy gently pushes two pointed ears back into his sleeve.
 
 ## ev.leaf.01_23449.c0
 
@@ -1975,7 +1983,7 @@ Three Palms of Air
 
 ## ev.leaf.01_22254.body
 
-An old man says the church gave back the stone under its column. The column hung three palms above ground, roof intact. A young mason holds out his hand. “Whose palms?”
+In Samarkand an elder tells how a church borrowed a stone to support a column. When the owner reclaimed it, the column hung three palms in the air, roof unmoved. An apprentice mason holds out his hand. “Three of whose palms?”
 
 ## ev.leaf.01_22254.c0
 
@@ -2003,7 +2011,7 @@ A coin in Mainz
 
 ## ev.leaf.04_2755.body
 
-A merchant brings a rubbing of a coin seen in Mainz. You recognise Samarkand. He saw pepper and cloves there too.
+A merchant shows a rubbing of a coin he saw in Mainz. You recognise the name Samarkand. An apprentice fetches pepper and cloves. “You said they sell these there too. Do you know if they went the same way as the coin?”
 
 ## ev.leaf.04_2755.c0
 
@@ -2027,7 +2035,7 @@ One Long Melon
 
 ## ev.leaf.01_20349.body
 
-A girl turns a melon, paring a ribbon down to the mat. Her brother bets you it’ll break before she reaches the seeds. The ribbon catches under her heel.
+A girl pares a melon into one long ribbon to hang up to dry. Her brother bets it'll break before she reaches the core. Both hands busy, she signals you with her eyes. The ribbon is tangling round her feet.
 
 ## ev.leaf.01_20349.c0
 
@@ -2051,7 +2059,7 @@ A Missing Shop
 
 ## ev.leaf.02_3208.body
 
-This morning you paid a carpenter on the bridge a deposit for a chest lid. By dusk the painted beams overhead are still there. Every shop is gone.
+This morning you paid a deposit for a chest lid on a Chengdu bridge. At your evening fitting the painted beams remain but both rows of shops have vanished. A light comes on in the toll house. A trail of shavings still lies at your feet.
 
 ## ev.leaf.02_3208.c0
 
@@ -2075,7 +2083,7 @@ Two Full Boats
 
 ## ev.leaf.02_8184.body
 
-Where the river divides, a boy asks you to watch an empty boat while he fetches someone. When he gets back both boats are loaded.
+Where the river divides a boy asks you to watch an empty boat while he fetches lunch. By the time he brings the noodles both boats are laden, sails furled. “Which one's Mother's? If she casts off I'll be running halfway across town with this bowl!”
 
 ## ev.leaf.02_8184.c0
 
@@ -2099,7 +2107,7 @@ Two hundred hosts
 
 ## ev.leaf.03_1083.body
 
-Inland from Smyrna a youth in plain clothes invites your entire party to dine. The guides alone would fill two tables.
+Inland from Smyrna a plainly dressed youth insists on feeding your party. You draw the interpreter aside. “Our guides alone fill two tables. Does he know how many of us there are?” The youth keeps nodding from the door.
 
 ## ev.leaf.03_1083.c0
 
@@ -2127,7 +2135,7 @@ A tussle over reins
 
 ## ev.leaf.03_1091.body
 
-In Ladhik after Smyrna two crowds seize opposite reins. Even the horse cannot pick a direction.
+In Ladhik after Smyrna you're looking for a bed when two groups seize opposite reins. You don't know the words but both point to their own courtyards. The horse inches forward. Both sides shout at once.
 
 ## ev.leaf.03_1091.c0
 
@@ -2151,7 +2159,7 @@ The late table
 
 ## ev.leaf.04_844.body
 
-An Azov inn stages an old Bulghar royal feast. You carry little tables but the guests keep their hands in their sleeves.
+An inn by the Sea of Azov recreates a Bulghar royal feast from an old account. You're to bring each guest a table. Nobody will take the first one. Hands stay tucked in sleeves and every eye follows the host's platter of meat.
 
 ## ev.leaf.04_844.c0
 
@@ -2179,7 +2187,7 @@ Supper in the lamp
 
 ## ev.leaf.04_1516.body
 
-A Saqsin fishmonger claims one fish yields a month’s lamp oil. A bidder wants his red-gold slice of amber.
+A fishmonger from Saqsin scrapes up a sliver of red gold beside his lamp. One fish, he boasts, yields a month's lamp oil. A latecomer sees the glint and bids for his “amber.” The fishmonger holds it under your nose.
 
 ## ev.leaf.04_1516.c0
 
@@ -2207,7 +2215,7 @@ A third of Itil
 
 ## ev.leaf.04_2454.body
 
-An old guest draws Itil on two banks. His neighbour puts your soup bowl between them. “You forgot the palace island.”
+An old guest draws Itil as it once was and stops after two banks. A neighbour sets your soup in the middle. “One part missing. The palace stood on an island. Were visitors to swim?” A scatter of crumbs awaits you as bridge builder.
 
 ## ev.leaf.04_2454.c0
 
@@ -2235,7 +2243,7 @@ Seven chairs
 
 ## ev.leaf.04_2645.body
 
-An inn stages a Khazar lawsuit. Seven judges sit ready. Both cloth dealers run to the cook playing king. You carry messages.
+In an inn play about an old Khazar case two traders grow tired of seven judges questioning them over a bolt of cloth. They run to the cook playing king. You're the messenger. The judges want them back. The cook beckons over a boiling pot.
 
 ## ev.leaf.04_2645.c0
 
@@ -2263,7 +2271,7 @@ The Lowered Banner
 
 ## ev.leaf.04_1208.body
 
-A tailor from the Volga alters your coat. Can old creases be pressed out of a banner? Two years ago he made one for a great household in mourning. Yesterday a letter came. The banner is down.
+A Volga tailor finds an old crease in your coat and produces yesterday's letter. The mourning flag he made two years ago is down. His family wants to know how to store it. “This crease two years old too? Let me see if it presses out.”
 
 ## ev.leaf.04_1208.c0
 
@@ -2287,7 +2295,7 @@ A Handspan Short
 
 ## ev.leaf.01_16100.body
 
-A monk collecting alms gives a driver a woollen belt. It lay on Saint Barsamo’s altar and is said to ease backache. The driver turns purple sucking in his belly. The ends are still a handspan apart.
+A monk collecting alms gives a driver with a sore back a wool belt once laid on Saint Barsamo's altar. The driver has heard wearing it brings relief. He even skipped lunch to fit it. He's red from holding his breath and the ends are still a palm apart.
 
 ## ev.leaf.01_16100.c0
 
@@ -2315,7 +2323,7 @@ Interpreter wanted
 
 ## ev.leaf.04_1476.body
 
-Visitors from the Caspian restage Abu Hamid’s dinner. You interpret. Before you can speak the host answers in the guest’s own tongue.
+Visitors from the Caspian stage a dinner from Abu Hamid's travels. As interpreter you're promised mutton for each line you translate. The host answers the first guest in the man's own tongue. Your plate stays empty. Someone offers a longer guest list.
 
 ## ev.leaf.04_1476.c0
 
@@ -2339,7 +2347,7 @@ Three Empty Bowls
 
 ## ev.leaf.01_14071.body
 
-You sail at dawn. The old cook from Cocachin’s escort lays three extra places. He catches your wrist as you clear them. “When those three left her, the girl cried too hard to eat. Know what happened next?”
+The ship sails at dawn. Cocachin's old cook sets three places for the travellers who escorted the princess by sea. The seats stay empty. As you clear them he catches your wrist. “She cried too hard to eat when those three left. Nobody ever asked me about the next meal.”
 
 ## ev.leaf.01_14071.c0
 

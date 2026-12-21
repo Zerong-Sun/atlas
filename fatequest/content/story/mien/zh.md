@@ -2,7 +2,7 @@
 unit: mien
 lang: zh
 source: en
-source_rev: 3f712475df08
+source_rev: 663566f70376
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.mien.name: e9d2ac6b7007
   ev.mien.entry.choice.look: cd78bd40f400
   ev.mien.entry.choice.pass: 1fd7e80ae8be
-  ev.mien.entry.body: c2559c7a38ba
+  ev.mien.entry.body: 225d2ee83f69
   ev.mien.entry.title: 4e053b575fd5
   ev.ev_mien_entry.choice_1_result: d912d3bdbc3f
   ev.ev_mien_entry.choice_2_result: e9a055e1b8a4
   ev.ev_gap_mien.title: af63e8259060
-  ev.ev_gap_mien.body: dd224cf87aa3
+  ev.ev_gap_mien.body: 7438e41c3464
   ev.ev_gap_mien.choice.route: 96a004c5f234
-  ev.ev_gap_mien.choice.route_result: 1426d486b8b2
+  ev.ev_gap_mien.choice.route_result: 09d20daf58e1
   ev.ev_gap_mien.choice.scene: 492eddfc8c3f
   ev.ev_gap_mien.choice.scene_result: 3bd00f668e0e
   ev.mien.gatelatch.title: c34493a6f844
-  ev.mien.gatelatch.body: 6fdb9c5de67c
+  ev.mien.gatelatch.body: 1909684d25bc
   ev.mien.gatelatch.choice.test: 5df459464b7c
   ev.mien.gatelatch.choice.carve: 359181559b87
   ev.mien.gatelatch.result.test: 8b500f171eea
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.mien.entry.body
 
-蒲甘的塔影落在河滩上。船客先问哪里能见金塔，烧砖人只盼他们肯雇辆车，顺道捎几块新砖。
+蒲甘河滩上，烧砖人跟在船客身后问谁要去看金塔。“肯雇辆车捎上这几块砖，我领你们上去看。”船工指指脚底那道长长的塔影，招呼你坐下。“只想看金子的话，这儿也看得见。”
 
 ## ev.mien.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_mien.body
 
-孩子蹲在脚印边舀水。
+孩子蹲在象脚印边，一勺一勺往外舀雨水。“爹说这头象还小，一脚只抵他两脚。我把水舀干了，请你下去踩踩看。”
 
 ## ev.ev_gap_mien.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_mien.choice.route_result
 
-你把通往成都府的转弯处记了下来。
+“去成都府得翻山。顺脚印找到我爹，他在前头给驮队装货。山路上第一个岔口可得让他领着走。”
 
 ## ev.ev_gap_mien.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.mien.gatelatch.body
 
-南达刚合上院门，一根象鼻就从缝里探了进来。
+南达家的象学会了隔着门缝拨木闩。昨天全家在院外吃饭，它独自在院里吃光了一筐果子。
+
+南达刚合上门，象鼻又伸了进来。“你在外头瞧，它够得着哪一头？”
 
 ## ev.mien.gatelatch.choice.test
 

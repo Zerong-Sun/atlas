@@ -1,6 +1,11 @@
 """Compile authored five-city arcs. Run from fatequest, then story.mjs stamp zh and build."""
+import argparse
 import json
 from pathlib import Path
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--check', action='store_true', help='compare the original arcs with the game without writing files')
+args = parser.parse_args()
 
 source = Path('docs/campaign')
 tables = Path('content/tables')
@@ -81,7 +86,11 @@ def compile_arc(stem,path,lines):
                 dest = path[stage]
                 route = roads[frozenset((city,dest))]
                 effects=[effect('flag','fl-voyage-'+stem+'-'+target),effect('reveal_city',dest,level=1),effect('reveal_route',route,level=1)]
-                result = [r+'\n\n→ '+names[n][cities[dest]['name']]+' · '+nodes[target][0][n] for n,r in enumerate(result)]
+                task = (f'first.east5.{target}.todo' if stem == 'east5'
+                        else f'ui.track.task.{stem}.{target}')
+                result = [r+'\n\n'+names[n][cities[dest]['name']]+' · '+names[n][task]
+                          + ('　' if n == 0 else '  ') + '→ '+nodes[target][0][n]
+                          for n,r in enumerate(result)]
             else:
                 effects=[effect('reputation',1,scope='city',id=city)]
             choices.append(dict(label=emit(key+'.act'+str(i),label),resultText=emit(key+'.after'+str(i),result),effects=effects))
@@ -96,6 +105,19 @@ for group,paths in groups.items():
 # into older cities are maintained separately, including their site ordering.
 ports = {c['id'] for c in read(tables/'cities/ports.json')['records']}
 assert {ev['when']['cities'][0] for ev in events} == cities.keys() - ports
+if args.check:
+    # Check before any writes. A change made only in voyages/*.md would be
+    # silently replaced the next time the campaign is compiled.
+    stale = [lang + ':' + key for key, pair in text.items()
+             for n, lang in enumerate(languages) if names[n].get(key) != pair[n]]
+    if events != read(tables/'events/voyages.json')['records']:
+        stale.append('content/tables/events/voyages.json')
+    if (source/'index.md').read_text() != '\n'.join(toc)+'\n':
+        stale.append('docs/campaign/index.md')
+    if stale:
+        raise SystemExit('Campaign source and game differ. Check docs/campaign/format.md\n' + '\n'.join(stale))
+    print(len(events), 'scenes,', len(text), 'bilingual entries and campaign index match')
+    raise SystemExit(0)
 owned = {e['id'] for e in read(tables/'events/voyages.json')['records']} | {e['id'] for e in events}
 for file in (tables/'cities').glob('*.json'):
     data=read(file)
@@ -112,7 +134,7 @@ for file in (tables/'cities').glob('*.json'):
     if changed:
         save(file,data)
 save(tables/'events/voyages.json',dict(contentVersion=1,table='events',records=events))
-unit.mkdir(exist_ok=True)
+unit.mkdir(parents=True, exist_ok=True)
 for n,lang in enumerate(languages):
     meta = 'role: source' if lang=='en' else 'source: en\nsource_rev: pending'
     header = f'---\nunit: voyages\nlang: {lang}\n{meta}\nstatus: {"translated" if lang == "zh" else "draft"}\n---\n\n'

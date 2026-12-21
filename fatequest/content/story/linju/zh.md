@@ -2,7 +2,7 @@
 unit: linju
 lang: zh
 source: en
-source_rev: f5c2db5ba5eb
+source_rev: 3afd2bfbfc4f
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.linju.name: eec7f1e69064
   ev.linju.entry.choice.look: cc750d601be9
   ev.linju.entry.choice.pass: 0855e54a001d
-  ev.linju.entry.body: d3e679e92aaf
+  ev.linju.entry.body: 207e54e844a7
   ev.linju.entry.title: 2e2380690f7c
   ev.ev_linju_entry.choice_1_result: 06a4ff396d0a
   ev.ev_linju_entry.choice_2_result: aa9ab6d3bd72
   ev.ev_gap_linju.title: 07e98cd4a3e3
-  ev.ev_gap_linju.body: eec676e96e50
+  ev.ev_gap_linju.body: 6df0c120c3ac
   ev.ev_gap_linju.choice.route: 487f6f9aa16c
-  ev.ev_gap_linju.choice.route_result: 1426d486b8b2
+  ev.ev_gap_linju.choice.route_result: fe838489a1d7
   ev.ev_gap_linju.choice.scene: d689cbe20ed9
   ev.ev_gap_linju.choice.scene_result: aa0faf9dab78
   ev.linju.basketlid.title: 3b59267d4c16
-  ev.linju.basketlid.body: b7c22a78e325
+  ev.linju.basketlid.body: 38776a3f2c27
   ev.linju.basketlid.choice.deliver: 22947ef7d4ef
   ev.linju.basketlid.choice.mend: 2b49a7b34aa5
   ev.linju.basketlid.result.deliver: 8798cd3d8a60
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.linju.entry.body
 
-陵州城里的铺户常给远行人留一张长凳。坐下就得讲段路上见闻，手艺人靠这些消息挑下一趟集。
+陵州铺前的长凳上，有人给你挪了半尺宽的空位。“坐下可得讲件路上的事。上回有人说隔壁镇开集，我们背着货去，才知道赶上的是人家嫁闺女。”掌柜端着茶壶等你开口。
 
 ## ev.linju.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_linju.body
 
-猎人要你摸摸毛尖。
+猎人把一张兽皮搭在风口，叫你摸摸毛尖。“客人嫌它薄。你先摸一面，再把手伸到底下，告诉他哪儿还能觉出风来。”
 
 ## ev.ev_gap_linju.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_linju.choice.route_result
 
-你把通往河间府的转弯处记了下来。
+猎人卷起皮子往肩上一搭。“去河间府，这条街出去走大路。别跟卖毛皮的进那条小径，我们还要先上山一趟。”
 
 ## ev.ev_gap_linju.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.linju.basketlid.body
 
-青菜顶得筐盖一上一下。
+隔壁订了一筐菜，临走前又添一把葱。菜农把硬筐盖往下一按，手一松，盖子立刻弹回来。
+
+“要么趁鲜送去，要么你陪我编个能弯腰的盖子。”
 
 ## ev.linju.basketlid.choice.deliver
 

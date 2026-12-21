@@ -2,7 +2,7 @@
 unit: merva
 lang: zh
 source: en
-source_rev: 9af6b8a3627a
+source_rev: 74a0d93d8f99
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.merva.name: ca3d69af7f0f
   ev.merva.entry.choice.pass: 3d8d3b877ac9
   ev.merva.entry.choice.rest: 91c88b3fbc8d
-  ev.merva.entry.body: 1c31c611dde3
+  ev.merva.entry.body: cc280c132f57
   ev.merva.entry.title: 58dbce3044d3
   ev.ev_merva_entry.choice_1_result: 12aab4f263d6
   ev.ev_merva_entry.choice_2_result: a1716b48ae4f
   ev.merva.site_gap.title: ef454925d9a8
-  ev.merva.site_gap.body: 60de887e47ef
+  ev.merva.site_gap.body: f9b3b28feab1
   ev.merva.site_gap.choice.route: fe78353ecd78
   ev.ev_merva_site_gap.choice_1_result: 80775964140b
   ev.merva.site_gap.choice.interact: 2fa4ca684aa9
   ev.ev_merva_site_gap.choice_2_result: e05bcf47f8e4
   ev.merva.waterturn.title: 58c824e65f13
-  ev.merva.waterturn.body: 3dfba31742d3
+  ev.merva.waterturn.body: 367859fc6275
   ev.merva.waterturn.choice.board: b6e43d6bc7ee
   ev.merva.waterturn.result.board: 7c222407a079
   ev.merva.waterturn.choice.wait: 29c25f23059a
-  ev.merva.waterturn.result.wait: 9acb7b69e85a
+  ev.merva.waterturn.result.wait: cb7adf9c50aa
 ---
 
 ## city.merva.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.merva.entry.body
 
-木鹿水渠绕过桑园。远客能讨到一碗水，洗衣得去下游。
+木鹿桑园边，洗衣的姑娘从渠里舀了碗水递给你，手里的木槌却一声不响。“上头还有人在打水。洗衣得去下游，劳你替我看着树下铺好的席子，困了尽管躺。”
 
 ## ev.merva.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.merva.site_gap.body
 
-一张湿纸上印出叶脉。
+桑叶落到湿纸上，学徒伸手去揭，纸匠拦住了他。“上回客人就挑走了那张带叶印的。等水再沥一沥，你看这道叶脉能不能留下来。”
 
 ## ev.merva.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.merva.waterturn.body
 
-前一户关了闸，后一户却没等到水。
+上家关了闸，下家等了半晌，田里却没进水。你沿沟走到闸前，旧板裂了一道口子，水还在往上家田里钻。
+
+“我们凑钱换板，还差一银。等下一轮分水，怕又得耽搁。”
 
 ## ev.merva.waterturn.choice.board
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.merva.waterturn.result.wait
 
-树影碰到第三块石头就该换户。
+等到树影碰着第三块石头，下家准时来接水。这回两家一早备好了湿泥，先把板缝糊住，等地浇完再拆板。

@@ -23,7 +23,7 @@ Inspect the row for the salters
 
 ## port.lisbon.act0.result
 
-Salt has formed a crust halfway down. You discard the spoiled fish and salt the rest afresh.
+Halfway down you hit a salt crust. None reached the fish below. You discard spoiled fish and salt the rest in layers. The foreman pays two silver and nicks the handle at the wet mark.
 
 ## port.lisbon.act1
 
@@ -31,7 +31,7 @@ Help visiting crews identify barrels to return
 
 ## port.lisbon.act1.result
 
-The crews come back with sound fish and news of tomorrow's sailings for you.
+The handle hits a crust. Below it the fish smell off. The new hands try it and take back every barrel they can’t probe to the bottom. With the replacements comes word of tomorrow’s sailing.
 
 ## port.lisbon.ask
 
@@ -39,7 +39,7 @@ Ask the way to Seville
 
 ## port.lisbon.ask.result
 
-You mark Seville on the map.
+A fish curer calls over a hand fresh from Seville. He draws his way here in sand with a fishbone. You mark the return route.
 
 ## port.lisbon.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.lisbon.labor.result
 
-Your pay sits on the scales at closing.
+You weigh all day. Your silver arrives in the first mended cup. No light shows through the bottom now.
 
 ## port.lisbon.later
 
@@ -71,7 +71,7 @@ The spoon at the bottom
 
 ## port.lisbon.scene
 
-Only the farthest fish barrel draws flies. The foreman hands you a spoon. “Don't taste it. Feel down at the bottom.”
+Only the farthest fish barrel draws flies. New hands see salt on top and start loading. The foreman offers a spoon. “Probe to the bottom. Last time the salt crusted halfway down and the fish below spoiled. I’ll pay to check the lot or you can teach them what to reject.”
 
 ## port.lisbon.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 17 silver
 
 ## port.lisbon.sell.result
 
-The buyer crosses the order off the list.
+The smith checks the tin and the keeper pays. The foreman fills the first mended cup and holds a sleeve underneath to test for leaks.
 
 ## port.lisbon.story
 
 How far has the salt gone?
 
 ## port.lisbon.terms
+
+A salt fish foreman needs a row of measures mended. The tinsmith arrives with tools and no tin.
 
 One lot of Tin wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

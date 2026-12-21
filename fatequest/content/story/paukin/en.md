@@ -15,7 +15,7 @@ Paukin
 
 ## ev.paukin.entry.body
 
-Water hems in the causeway at Paukin. Drivers give weary visitors a lift if they’ll move stones when two carts meet.
+Water flanks the Baoying causeway. A driver offers you a lift on a loaded cart. “No fare. If we meet another cart, help move the paving stones. Last time I got down alone and the horse left without me.”
 
 ## ev.paukin.entry.choice.look
 
@@ -43,7 +43,7 @@ Lake ruts
 
 ## ev.ev_gap_paukin.body
 
-Which track is newer?
+A shower fills both sets of ruts. The carter wants to catch his brother but hesitates by the lake. “My brother just passed. Other cart left at dawn. Which looks fresher?”
 
 ## ev.ev_gap_paukin.choice.route
 
@@ -51,7 +51,7 @@ Ask about Tiju (Taizhou)
 
 ## ev.ev_gap_paukin.choice.route_result
 
-You mark the turn on your map.
+“For Tiju take the lakeside track over the bank to the main road. See another driver who looks like me, ask him to wait for his big brother.”
 
 ## ev.ev_gap_paukin.choice.scene
 
@@ -67,7 +67,9 @@ Coloured rain
 
 ## ev.paukin.threadcover.body
 
-Rain hits thread and runs red.
+Rain drips onto freshly dyed thread. Red water runs off the table. Both arms full of yarn, the seller tries to reach the rolled awning with one foot.
+
+“Almost. Pull the white cord! The red one’s tied to the shelves!”
 
 ## ev.paukin.threadcover.choice.measure
 

@@ -2,7 +2,7 @@
 unit: balc
 lang: zh
 source: en
-source_rev: 68a35a16e4e1
+source_rev: 7427e2c1bfc9
 status: translated
 translator: 人工校译
 notes: >
@@ -24,38 +24,38 @@ stamps:
   ev.balc.entry.choice.customs: a5b59e795975
   ev.balc.entry.choice.lore: 7b770c37ddf0
   ev.balc.entry.choice.market: 286b99455020
-  ev.balc.a.body: c001d66898b9
+  ev.balc.a.body: 6c19368a4dcd
   ev.balc.a.title: 8acd5b8985a7
-  ev.balc.b.body: 003866003ac5
+  ev.balc.b.body: 382831d2ca60
   ev.balc.b.title: 34c9b9153b5d
-  ev.balc.c.body: fc14a8f483c0
+  ev.balc.c.body: 2b76e314bbde
   ev.balc.c.title: 88079e0eedcd
-  ev.balc.entry.body: 1ea2ee2e15d6
+  ev.balc.entry.body: 30e42dcd03d8
   ev.balc.entry.title: 51c26cea6ff6
   ev.ev_balc_entry.choice_1_result: c22e270d0e11
   ev.ev_balc_entry.choice_2_result: 202c2946034a
   ev.ev_balc_entry.choice_3_result: 063e454b2291
-  ev.ev_balc_a.choice_1_result: 2a12f0ab9416
-  ev.ev_balc_a.choice_2_result: fd1b54d915d1
-  ev.ev_balc_a.choice_3_result: 5c2e5f93c0f1
+  ev.ev_balc_a.choice_1_result: e2edd68a5058
+  ev.ev_balc_a.choice_2_result: 806b60873832
+  ev.ev_balc_a.choice_3_result: 23c1552f9663
   ev.ev_balc_b.choice_1_result: 1d79e5055f67
   ev.ev_balc_b.choice_2_result: 72961a40b281
-  ev.ev_balc_b.choice_3_result: b1c6c5211c6b
+  ev.ev_balc_b.choice_3_result: 40998e7be389
   ev.ev_balc_c.choice_1_result: c1a306ccf085
   ev.ev_balc_c.choice_2_result: 5d36a2f2e6a0
   ev.ev_balc_c.choice_3_result: c74d3d4b3de9
   ev.ev_balc_consequence_a.title: ee2aaf03aa24
-  ev.ev_balc_consequence_a.body: e550e0c5ccc8
+  ev.ev_balc_consequence_a.body: 23e3ddb2d21b
   ev.ev_balc_consequence_a.choice_1: 8982bf6ad115
   ev.ev_balc_consequence_a.choice_1_result: d942e81cb991
   ev.ev_balc_consequence_a.choice_2: 71b1caba9ae5
   ev.ev_balc_consequence_a.choice_2_result: 89e72592271f
   ev.ev_balc_consequence_a_resolution.title: e72cb958a9ec
-  ev.ev_balc_consequence_a_resolution.body: 8dfaa4741c57
+  ev.ev_balc_consequence_a_resolution.body: 560423716a07
   ev.ev_balc_consequence_a_resolution.choice_1: faf31dbbeaaf
-  ev.ev_balc_consequence_a_resolution.choice_1_result: 350d17e99259
+  ev.ev_balc_consequence_a_resolution.choice_1_result: 5259e2989ecc
   ev.ev_balc_consequence_a_resolution.choice_2: 36ef2f224dfe
-  ev.ev_balc_consequence_a_resolution.choice_2_result: 5e1401d501b7
+  ev.ev_balc_consequence_a_resolution.choice_2_result: 83f1bf216215
   ev.ev_balc_consequence_b.title: 496554e50fed
   ev.ev_balc_consequence_b.body: 1da3fb1400f1
   ev.ev_balc_consequence_b.choice_1: 11c90610e586
@@ -63,57 +63,57 @@ stamps:
   ev.ev_balc_consequence_b.choice_2: c13a50e6dc99
   ev.ev_balc_consequence_b.choice_2_result: fe6488449c98
   ev.ev_balc_consequence_b_resolution.title: 8fb5aa87b407
-  ev.ev_balc_consequence_b_resolution.body: 6d68476da24d
+  ev.ev_balc_consequence_b_resolution.body: 4a7ac8c76071
   ev.ev_balc_consequence_b_resolution.choice_1: 03700b65475f
   ev.ev_balc_consequence_b_resolution.choice_1_result: 2cb398b1a2a8
   ev.ev_balc_consequence_b_resolution.choice_2: 8ae8a2e7e8b7
   ev.ev_balc_consequence_b_resolution.choice_2_result: 7c1e8e39ab89
   ev.balc.mentor_closure.title: 245dc5f67a1c
-  ev.balc.mentor_closure.body: 485ce4238346
-  ev.balc.mentor_closure.choice_1: d0247b12d965
-  ev.balc.mentor_closure.choice_1_result: b03fe714f75c
+  ev.balc.mentor_closure.body: 03190f0886e6
+  ev.balc.mentor_closure.choice_1: 0b9cbe7fce4f
+  ev.balc.mentor_closure.choice_1_result: 7f8ef8b72ca1
   ev.balc.mentor_closure.choice_2: 8dc5ac4e0ece
-  ev.balc.mentor_closure.choice_2_result: b8986060b91b
+  ev.balc.mentor_closure.choice_2_result: 432b5c3cdc9b
   ev.balc.mentor_closure.choice_3: d11c1208457c
-  ev.balc.mentor_closure.choice_3_result: 5a52e84f26f2
+  ev.balc.mentor_closure.choice_3_result: 87164e633bea
   ev.ev_balc_a_followup.title: d4f428c94e9d
-  ev.ev_balc_a_followup.body: a4f67900d23e
+  ev.ev_balc_a_followup.body: f121a209c262
   ev.ev_balc_a_followup.choice_1: 2c15b819e12c
-  ev.ev_balc_a_followup.choice_1_result: 4a8f9d3439ae
+  ev.ev_balc_a_followup.choice_1_result: 2237196faf89
   ev.ev_balc_a_followup.choice_2: 12b2b6ff584c
-  ev.ev_balc_a_followup.choice_2_result: 2ca91ef813bf
+  ev.ev_balc_a_followup.choice_2_result: ad645a2b25e4
   ev.ev_balc_a_followup.choice_3: bd0907e6e6eb
   ev.ev_balc_a_followup.choice_3_result: 9bf2bf64b60f
   ev.ev_balc_b_followup.title: 185a4696a5f0
-  ev.ev_balc_b_followup.body: d83307917a1b
+  ev.ev_balc_b_followup.body: cfb0893269b4
   ev.ev_balc_b_followup.choice_1: 5b8da834def5
   ev.ev_balc_b_followup.choice_1_result: 52cdf6a91f40
   ev.ev_balc_b_followup.choice_2: ec7eb9b8b5bd
-  ev.ev_balc_b_followup.choice_2_result: b2dbcaea398a
+  ev.ev_balc_b_followup.choice_2_result: 657acb7a206a
   ev.ev_balc_b_followup.choice_3: 72408011a221
   ev.ev_balc_b_followup.choice_3_result: 7b9a8bad8266
   ev.ev_balc_c_followup.title: 9f1debd2566b
-  ev.ev_balc_c_followup.body: 749d58f09560
+  ev.ev_balc_c_followup.body: 426f3d2912f7
   ev.ev_balc_c_followup.choice_1: f3485d27c8d6
   ev.ev_balc_c_followup.choice_1_result: 8c98413a5170
   ev.ev_balc_c_followup.choice_2: 2aa24163b2cc
   ev.ev_balc_c_followup.choice_2_result: 281b0fcb091f
   ev.ev_balc_c_followup.choice_3: 43efed31d570
-  ev.ev_balc_c_followup.choice_3_result: 475756077f5d
+  ev.ev_balc_c_followup.choice_3_result: 4b7aa4cba205
   ev.ev_balc_mentor_followup.title: da4af5faaff0
-  ev.ev_balc_mentor_followup.body: ead47d1a4f61
+  ev.ev_balc_mentor_followup.body: 56e2005bda2a
   ev.ev_balc_mentor_followup.choice_1: fe0087218bb5
-  ev.ev_balc_mentor_followup.choice_1_result: 3ba81e00cae7
+  ev.ev_balc_mentor_followup.choice_1_result: 732905d196a0
   ev.ev_balc_mentor_followup.choice_2: d0f7a5e01ecd
-  ev.ev_balc_mentor_followup.choice_2_result: 31dcf44d73a2
+  ev.ev_balc_mentor_followup.choice_2_result: 5b9acea3d154
   ev.ev_balc_mentor_followup.choice_3: 463246c611b2
   ev.ev_balc_mentor_followup.choice_3_result: 81da454fb505
   ev.balc.threadspool.title: 82f6b90d39b4
-  ev.balc.threadspool.body: 84b627291b0c
+  ev.balc.threadspool.body: f3b37f9bc4be
   ev.balc.threadspool.choice.work: b9fea84d9b01
   ev.balc.threadspool.result.work: 8de43839bd69
   ev.balc.threadspool.choice.watch: 3c22caede0bb
-  ev.balc.threadspool.result.watch: 3987df3dc8b1
+  ev.balc.threadspool.result.watch: 1e60d8101ecd
 ---
 
 ## city.balc.name
@@ -170,7 +170,9 @@ stamps:
 
 ## ev.balc.a.body
 
-残墙上有人冲你眨眼。走近才看清是石雕。
+守墙人每天都来擦这半张石头脸。风一吹，草叶子扫过眼皮，像是在冲你眨眼。
+
+“我孙女说他是亚历山大。要能找着另一只眼，她就肯信我说的了。”
 
 ## ev.balc.a.title
 
@@ -178,7 +180,11 @@ stamps:
 
 ## ev.balc.b.body
 
-两袋宝石各占了一张床。
+一袋青金石，一袋红宝石，各占了客店一张床。商队头领抱着账本坐在地上打盹。
+
+掌柜叫醒他。“床钱另算。要不，问问这位客人肯不肯买你一袋？”
+
+“一百三十五银。随便哪袋。”
 
 ## ev.balc.b.title
 
@@ -186,7 +192,9 @@ stamps:
 
 ## ev.balc.c.body
 
-山祠灯火不熄，守火人却困得睁不开眼。
+山祠的灯整夜都有人照看。今夜守火人困得直点头，孙子却趴在门口不肯睡。
+
+“谁一直在外头叫我？我刚应了一声，爷爷就说是我做梦。”
 
 ## ev.balc.c.title
 
@@ -194,11 +202,9 @@ stamps:
 
 ## ev.balc.entry.body
 
-巴里黑旧墙下，代笔人朝你招手。“认得哈桑吗？左手写字，家里种薄荷。”
+巴里黑旧墙下，代笔人把一封信藏到袖里，朝你招手。“劳你帮我找一个哈桑。替人写过信，惯用左手，家里种薄荷。别在他家门口嚷。”
 
-你抬头看，半条巷子都是薄荷地。
-
-隔壁教写字的莱拉笑起来。“你问问他，找的是大哈桑，还是小哈桑？”
+你抬头看，半条巷子都是薄荷地。教写字的莱拉笑起来。“你问问他，找大哈桑还是小哈桑？”
 
 卖玉的也来凑热闹。“我叫哈桑。看货吗？”
 
@@ -220,15 +226,15 @@ stamps:
 
 ## ev.ev_balc_a.choice_1_result
 
-旧城的路在脚下交叉。
+你和守墙人用了两天，沿旧街一段段找过去。撒马尔罕道旁的断墙下，散着一地跟那张脸一样白的碎石。
 
 ## ev.ev_balc_a.choice_2_result
 
-另一只眼在你手里。
+草根下埋着一只石眼，眼角刻了朵小花。守墙人叫孙女也来看。“还说是大王？你瞧，跟你娘画的花一模一样。”他许你留下残片。
 
 ## ev.ev_balc_a.choice_3_result
 
-他给亚历山大的故事开了头。
+“孩子听人说亚历山大曾在这儿娶亲，见着戴花的就叫新郎。我摸着眼角还有花瓣呢。帮我翻翻这堆石头。”
 
 ## ev.ev_balc_b.choice_1_result
 
@@ -240,7 +246,7 @@ stamps:
 
 ## ev.ev_balc_b.choice_3_result
 
-商人指明了青金矿道。
+“青金从巴达哈伤驮来。到撒马尔罕还有几道关呢，我得先算算，再睡下去还剩多少赚头。”他拨起算盘。
 
 ## ev.ev_balc_c.choice_1_result
 
@@ -260,7 +266,9 @@ stamps:
 
 ## ev.ev_balc_consequence_a.body
 
-两兄弟在不同的铺子做工，偏偏都住这儿。信上写着“给替我写过信的哈桑”。寄信人还托你们别让家里知道。
+两兄弟都在院里种薄荷，白天却各在一家铺子做工。信上只写着“给替我写过家书的哈桑”。
+
+代笔人压低声音。“寄信人想请他再写一封求亲的信。没得回音以前，两边家里都别惊动。咱们总还认得写字的那只左手吧？”
 
 ## ev.ev_balc_consequence_a.choice_1
 
@@ -284,9 +292,9 @@ stamps:
 
 ## ev.ev_balc_consequence_a_resolution.body
 
-你递上一支笔。两兄弟都伸出左手。
+你递出一支笔。两兄弟同时伸出左手。
 
-“你找会写信的？我俩倒是只一个会写字。”
+“我哥写字，我拿笔杆分薄荷苗。找人写信的话，归他。”弟弟顺手把笔往耳朵上一夹。
 
 ## ev.ev_balc_consequence_a_resolution.choice_1
 
@@ -294,7 +302,7 @@ stamps:
 
 ## ev.ev_balc_consequence_a_resolution.choice_1_result
 
-他写了个“香”。你趁弟弟弯腰割薄荷，把家信塞进他袖里。
+哥哥从弟弟耳朵上取下笔，在你手心写了个“香”。趁弟弟弯腰割薄荷，你把信递给哥哥。他读完头一行，小心地把信藏进袖里。“这封可得好好写。”
 
 ## ev.ev_balc_consequence_a_resolution.choice_2
 
@@ -302,7 +310,7 @@ stamps:
 
 ## ev.ev_balc_consequence_a_resolution.choice_2_result
 
-第二天，她领你去找大儿子。等她走远，他压低嗓子。“噢，是他。上回还是我替他写的头一封家书。”
+母亲领你去大儿子的铺子。等她走远，你才把信递过去。“噢，是他。头一封家书还是我替他写的。这回怎么连自己要娶谁都没敢写在外头？”
 
 ## ev.ev_balc_consequence_b.title
 
@@ -334,7 +342,7 @@ stamps:
 
 ## ev.ev_balc_consequence_b_resolution.body
 
-他把碗翻过来，指着碗沿那圈白。“这里够写姐姐的名字吗？”
+小弟把碗翻过来，指着碗沿那圈白。“这里够写姐姐的名字吗？上回我拿她的笔戳坏了纸。我要让她瞧瞧，这回我的手可轻了。”
 
 ## ev.ev_balc_consequence_b_resolution.choice_1
 
@@ -358,15 +366,17 @@ stamps:
 
 ## ev.balc.mentor_closure.body
 
-纳迪尔在路书上圈了一个错字。
+抄手纳迪尔把一枚铜钱搁在路书上。过山的驮夫指着一个字，取走了钱。
+
+“我按错字付钱。他从北边翻山过来，说书里写的山口跑到另一头去了。”纳迪尔递给你一份旧本。“你瞧，两本只差一撇。肯花一天跟我找找吗？”
 
 ## ev.balc.mentor_closure.choice_1
 
-坐下认识他
+问纳迪尔常有谁来挑错
 
 ## ev.balc.mentor_closure.choice_1_result
 
-抄手把灯推向你。
+纳迪尔把灯推给你，告诉你驮夫每回进城都来挑错。“他在我这儿挣的，够买一本路书了。”
 
 ## ev.balc.mentor_closure.choice_2
 
@@ -374,7 +384,7 @@ stamps:
 
 ## ev.balc.mentor_closure.choice_2_result
 
-一撇改过，山口回到了山北。
+你俩对着驮夫口述的路程逐站核了整整一天。一撇改过，山口回到山北。纳迪尔翻到末页。“还够写一段路。”
 
 ## ev.balc.mentor_closure.choice_3
 
@@ -382,7 +392,7 @@ stamps:
 
 ## ev.balc.mentor_closure.choice_3_result
 
-你把灯留给下个旅人。
+你把位子留给下一个旅人。纳迪尔摸摸钱袋，又往路书上压了一枚铜钱。
 
 ## ev.ev_balc_a_followup.title
 
@@ -390,7 +400,9 @@ stamps:
 
 ## ev.ev_balc_a_followup.body
 
-守墙人摊出一堆碎石，只有一块长着睫毛。
+守墙人把碎石铺了一地，只有一块刻着睫毛。孙女拿袖子一擦，擦出一点蓝。
+
+“爷爷，新郎的眼睛还上了色呢！”
 
 ## ev.ev_balc_a_followup.choice_1
 
@@ -398,7 +410,7 @@ stamps:
 
 ## ev.ev_balc_a_followup.choice_1_result
 
-他指着合拢的脸讲起古城。
+两眼拼齐，旁边露出一朵蓝花，还是辨不出是谁。守墙人把石眼交给你。“旧城这条街，我娘管它叫花市。下回拿去问问卖花的人。”
 
 ## ev.ev_balc_a_followup.choice_2
 
@@ -406,7 +418,7 @@ stamps:
 
 ## ev.ev_balc_a_followup.choice_2_result
 
-他指向群山深处。
+“往山里去，巴达哈伤。我见过那边运来的青金石，磨出来也是这么蓝。至于这花用的什么，得问画工。”
 
 ## ev.ev_balc_a_followup.choice_3
 
@@ -422,7 +434,7 @@ stamps:
 
 ## ev.ev_balc_b_followup.body
 
-商队头领算到一半睡着了。
+算盘响到一半，头领又睡着了。掌柜把空白的路图摊在算盘边，冲你耳语，“问他东边还有几道关。说到收钱，他睡着了也答得出。”
 
 ## ev.ev_balc_b_followup.choice_1
 
@@ -438,7 +450,7 @@ stamps:
 
 ## ev.ev_balc_b_followup.choice_2_result
 
-他闭着眼也记得沿途关税。
+头领闭着眼画了两道横杠。“去撒马尔罕，头一道按驮收，下一道按头数。别叫人把驮子也算成客人。”
 
 ## ev.ev_balc_b_followup.choice_3
 
@@ -454,7 +466,9 @@ stamps:
 
 ## ev.ev_balc_c_followup.body
 
-清早，小孙子也说昨夜有人叫他。
+天亮时你提起梦里的呼声，小孙子急忙扯住爷爷。“这回您信了吧？天没亮就有人喊小白，喊了十几回！”
+
+老人揉着眼睛。“小白这名字，是隔壁大娘给他取的。”
 
 ## ev.ev_balc_c_followup.choice_1
 
@@ -478,7 +492,7 @@ stamps:
 
 ## ev.ev_balc_c_followup.choice_3_result
 
-隔壁大娘昨夜一直在喊猫。
+“我喊我家猫呀。小时候他俩挤在一条白毯子里睡，我就一起这么叫了。”大娘怀里的白猫也应了一声。
 
 ## ev.ev_balc_mentor_followup.title
 
@@ -486,7 +500,7 @@ stamps:
 
 ## ev.ev_balc_mentor_followup.body
 
-纳迪尔铺开最后半张纸。
+纳迪尔把改过的路书推到灯下。油快干了，他铺开最后半张纸。“山口在北边。原来那页写错了，照着走可得多绕一天。要我替你抄哪一段？”
 
 ## ev.ev_balc_mentor_followup.choice_1
 
@@ -494,7 +508,7 @@ stamps:
 
 ## ev.ev_balc_mentor_followup.choice_1_result
 
-他把纸折好塞进你袖口。
+纸上并排写着原来的错字和改好的正字。“路上要是碰到跟我抄过书的人，请他们也改一改。”他把纸折好塞进你袖口。
 
 ## ev.ev_balc_mentor_followup.choice_2
 
@@ -502,7 +516,7 @@ stamps:
 
 ## ev.ev_balc_mentor_followup.choice_2_result
 
-墨线一直爬到纸角。
+“去巴达哈伤，先绕到山北。看见两峰中间这道口子才上坡。”墨线一直爬到纸角。
 
 ## ev.ev_balc_mentor_followup.choice_3
 
@@ -518,7 +532,9 @@ stamps:
 
 ## ev.balc.threadspool.body
 
-哈娜的线轴在地上越滚越远。
+哈娜拿线轴当井桶，照着守井人的样子学打结。结一松，线轴滚过半条街，留下长长一道白线。
+
+“帮我绕回来吧。你肯干，我按轴给钱。”
 
 ## ev.balc.threadspool.choice.work
 
@@ -534,4 +550,4 @@ stamps:
 
 ## ev.balc.threadspool.result.watch
 
-桶满了，结也没滑。
+守井人把绳头绕过桶耳，从两股绳之间穿回去，再交给哈娜。你们轮流试了一桶又一桶，结再没滑开。

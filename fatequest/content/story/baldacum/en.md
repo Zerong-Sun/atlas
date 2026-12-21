@@ -92,6 +92,8 @@ A wooden chest is floating up the Tigris towards Baghdad. Against the current.
 
 Three men on the bank cheer. She hauls a bundle of Damascus steel to your feet. “Buying steel? They said I could buy my boat back for cash, right up till that box touches shore.”
 
+She points to the three men on shore. “They carried it in together last night to make that bet. I still don't know whose idea it was, or even who owns the chest.”
+
 ## ev.baldacum.entry.choice.customs
 
 Look up the owner at the customs house
@@ -146,7 +148,7 @@ You pay 100 silver. After twenty-one days you can pair the stems and branches fo
 
 ## ev.ev_baldacum_mentor_bazi.choice_2_result
 
-You pay the geomancer 80 silver. Ten days later you can make a row of dots with your eyes shut. The hard part comes when you open them.
+For 80 silver you spend ten days making rows of dots in sand and striking off pairs to see what remains. His daughter watches every day. Today she tugs your sleeve. “Quick, draw this one before Father finishes counting!”
 
 ## ev.ev_baldacum_mentor_bazi.choice_3_result
 
@@ -154,7 +156,7 @@ The scholar leaves the last pillar blank. “I can work out dates. For the landi
 
 ## ev.ev_baldacum_mentor_geomancy.choice_1_result
 
-For 80 silver you spend ten days making dots, grouping them and reading odds and evens. Evicting ants takes longest.
+For 80 silver you spend ten days making dots, grouping them and reading odds and evens. Evicting ants takes longest. For the last lesson his daughter brings your paper up to the tray, half a honey cake still in her hand.
 
 ## ev.ev_baldacum_mentor_geomancy.choice_2_result
 
@@ -300,7 +302,7 @@ Keep the chart and find the hidden landing
 
 ## ev.ev_baldacum_consequence_b_resolution.choice_1_result
 
-A tiny chest marks a shoal. As you pocket the chart he asks, “Fancy earning a little money tomorrow?”
+By the chest a note says two men can hide at the old landing to pull the lines. On the back are the mapmaker’s shares from several wagers. The old man leans in. “Want a share tomorrow?”
 
 ## ev.ev_baldacum_consequence_b_resolution.choice_2
 
@@ -388,11 +390,9 @@ Who Was in the Chest?
 
 ## ev.ev_baldacum_c_followup.body
 
-The storyteller’s daughter spreads out a family record. “Look at the last line.”
+The storyteller’s daughter unfolds a family tree. “My aunt’s family carried that chest. The youngest has two birthdays, one for being born and one for coming out of the chest. Aunt says the child slept inside during the siege. The boatman says he lifted it with one hand.”
 
-The youngest child has two birthdays. One for the birth, one for the opening of a chest.
-
-“My aunt says the baby slept through half the siege in there. The boatman’s family says the chest weighed almost nothing.”
+She sets the accounts apart. “Could they mean different stages of the journey?”
 
 ## ev.ev_baldacum_c_followup.choice_1
 
@@ -416,7 +416,7 @@ Spend a day copying the accounts separately
 
 ## ev.ev_baldacum_c_followup.choice_3_result
 
-Next day the storyteller leaves the chest on the table to his daughter. She sets one account at either end of its lid.
+At “opening the chest” you notice the aunt named the river gate. The boatman meant aboard. Next day the daughter puts the accounts in order. “Now we need someone who saw the child climb out.”
 
 ## ev.ev_baldacum_mentor_followup.title
 
@@ -454,7 +454,7 @@ Spend a day working out the dates again
 
 ## ev.ev_baldacum_mentor_followup.choice_3_result
 
-The family goes home next day with a fresh leaf. Neighbours crowd in to ask how much ferry fare they owe.
+The mother recalls she boarded before the birth. The first cry came on the far bank. You draw a fresh chart for cockcrow. Next day the ferryman takes the old pages too. “Mum, I’ll just say you rowed two people across single-handed.”
 
 ## ev.ev_baldacum_mentor_geomancy_followup.title
 

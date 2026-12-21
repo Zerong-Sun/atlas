@@ -39,7 +39,7 @@ Ask the way to Fez
 
 ## port.tangier.ask.result
 
-You mark Fez on the map.
+Outside the gate a young man visiting family in Fez maps his father's list of stops. Then he turns the letter over. A better map covers the back.
 
 ## port.tangier.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.tangier.labor.result
 
-Your pay sits on the scales at closing.
+By payday the scribe has moved outside. The last of the letter is finished in the last of the light.
 
 ## port.tangier.later
 
@@ -71,7 +71,9 @@ The place comes first
 
 ## port.tangier.scene
 
-A woman waits by the gate for a scribe. “Tell him we’re well. And next time, start with where he is.” She holds three letters without a place name.
+A woman waits by the gate for a scribe. “My son travelled east. Three letters, six meals, not one place name. Where do I write back?”
+
+She points to a bread seller’s cry in the margin. “Maybe someone knows it. Or I’ll pay two silver for copies to send to the inns. Tell him to put the place first.”
 
 ## port.tangier.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 14 silver
 
 ## port.tangier.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays for the oil. By lamplight the scribe reads back the last two lines just as the courier leaves.
 
 ## port.tangier.story
 
 For a son setting out
 
 ## port.tangier.terms
+
+The scribe's oil lamp is guttering. A family letter lies half written and the courier is nearly ready to go.
 
 One lot of Olive Oil wanted. Pay on inspection, 14 silver. A day at the scales pays 1 silver instead.

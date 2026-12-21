@@ -15,7 +15,7 @@ Saianfu
 
 ## ev.saianfu.entry.body
 
-Call across the Han from Xiangyang and someone in Fancheng answers. Ferrymen welcome strangers. With elders aboard, leave the siege out of it.
+Across the Han boatmen in Fancheng look towards Xiangyang. An old traveller's baggage is tied up but nobody hears him calling. A vegetable seller cups both hands around her mouth and beckons you to join in.
 
 ## ev.saianfu.entry.choice.market
 
@@ -39,7 +39,7 @@ Twelve edges
 
 ## ev.saianfu.a.body
 
-Twelve towns share one sampler, says Wei.
+Uncle Wei invites you to feel both ends of twelve samples sewn together. “I ask for a strip of edging in every town I pass. When somebody brings a worn coat to match, one touch and I know which weaver to ask.”
 
 ## ev.saianfu.a.choice.weavers
 
@@ -59,7 +59,9 @@ A nose for ginger
 
 ## ev.saianfu.b.body
 
-Game lands by the ginger. A veteran sneezes.
+A hunter sets down his game. A veteran at the ginger stall sneezes, rubs his nose and pulls the roots closer.
+
+“When we held the walls, a piece that size would flavour a whole pot of meat.”
 
 ## ev.saianfu.b.choice.market
 
@@ -87,11 +89,11 @@ You help the last old man ashore. Across the river someone calls, “Next trip t
 
 ## ev.ev_saianfu_a.choice_1_result
 
-River towns take turns. Wei invites you back.
+A weaver from Sinjumatu started the first strip. One town on, the edge widens by a thread. At closing Wei reaches for his scissors. “A sample for you.”
 
 ## ev.ev_saianfu_a.choice_2_result
 
-First skein yours. Wei reserves the rest.
+Wei hands you fine silk from Cachanfu and draws a scrap from the bottom of the bale. “I need this last bit for people to feel.”
 
 ## ev.ev_saianfu_a.choice_3_result
 
@@ -99,7 +101,7 @@ Each seam marks a road.
 
 ## ev.ev_saianfu_b.choice_1_result
 
-A seller points west.
+At closing the hide seller takes you to the west gate. “Road to Kenjanfu. Follow those mules laden with hides. They know it better than I do.”
 
 ## ev.ev_saianfu_b.choice_2_result
 
@@ -107,7 +109,7 @@ An extra piece. “For your nose.”
 
 ## ev.ev_saianfu_b.choice_3_result
 
-During the siege they saved even peelings.
+The veteran sits and takes the peelings. “During the siege we saved even these. Tied them in cloth and hung them in the stew. When we’d eaten we’d save the bundle for the next watch.”
 
 ## ev.ev_saianfu_a_followup.title
 
@@ -115,7 +117,9 @@ Extra strip
 
 ## ev.ev_saianfu_a_followup.body
 
-“This one’s for handling,” says Wei.
+Wei cuts a thirteenth strip. “For customers to feel. Now try the first one.”
+
+Yours is crisp. The first is as soft as an old shirt. “Same loom. Half the town’s handled that one.”
 
 ## ev.ev_saianfu_a_followup.choice_1
 
@@ -147,7 +151,9 @@ Extra seasoning
 
 ## ev.saianfu.shutter.body
 
-Lin’s window admits sand at supper.
+The wind tore half a shutter off Lin’s inn. A diner by the window picks sand from his porridge. Someone upstairs asks to borrow a sieve.
+
+Lin hurries off for a mallet. “Got all the way upstairs, has it?”
 
 ## ev.saianfu.shutter.choice.peg
 

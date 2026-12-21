@@ -39,7 +39,7 @@ Ask the way to Marrakesh
 
 ## port.sijilmasa.ask.result
 
-You mark Marrakesh on the map.
+The date seller lays out the stops to Marrakesh in pits. As you note the last, the innkeeper is still calling across the street for him to finish packing.
 
 ## port.sijilmasa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.sijilmasa.labor.result
 
-Your pay sits on the scales at closing.
+You collect a day's pay. The driver walks round with the patched bag. The only pit to fall comes from his mouth.
 
 ## port.sijilmasa.later
 
@@ -71,7 +71,9 @@ The empty bag returns
 
 ## port.sijilmasa.scene
 
-A novice fills his pannier with soft dates. “Something sweet for the road.” The seller cracks open a hard dried date for you to see.
+A novice packs soft dates for the desert. The seller lifts sticky pulp from the bottom. “Crushed before you’ve left. What’ll you eat on day twenty?”
+
+He’ll pay to sort soft from hard. The traveller wants to keep both. Could you pack by day and leave the dry ones till last?
 
 ## port.sijilmasa.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.sijilmasa.sell.result
 
-The buyer crosses the order off the list.
+The keeper accepts the leather and pays. The driver has barely stitched twice before someone starts filling the bag with dates.
 
 ## port.sijilmasa.story
 
 For the twentieth day
 
 ## port.sijilmasa.terms
+
+One pack lets daylight through its worn base. Checking it before departure the keeper catches a handful of date pits.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

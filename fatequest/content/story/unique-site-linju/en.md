@@ -15,7 +15,9 @@ Footprints
 
 ## ev.ev_unique_linju.body
 
-Peng reads origins in shoes.
+A hunter sells hot meals at the crossroads. Beside him Peng calls out each guest’s route before they speak.
+
+“Sit here and try. Shoes only. No turning round to peek at the road behind.”
 
 ## ev.ev_unique_linju.choice_a
 

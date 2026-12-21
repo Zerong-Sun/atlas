@@ -2,7 +2,7 @@
 unit: esher
 lang: zh
 source: en
-source_rev: 3f8dfaedf46e
+source_rev: d31da88352ae
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.esher.entry.choice.market: 11d75029e005
   ev.esher.entry.choice.pass: 3880ccc12466
   ev.esher.entry.choice.shrine: efea6c51b24e
-  ev.esher.entry.body: 6ee4bcc285ae
+  ev.esher.entry.body: 7c72cdd6e09c
   ev.esher.entry.title: 121af42eaac7
   ev.esher.a.title: e50acc058258
-  ev.esher.a.body: efcda9d9350e
+  ev.esher.a.body: 170e58b96062
   ev.esher.a.choice.walk_harbour: fe59f31e6a38
   ev.esher.a.choice.watch_ships: a4cff216196f
   ev.esher.a.choice.buy_horse: 5d8790d2ff31
   ev.esher.b.title: ad55add1a678
-  ev.esher.b.body: 19d82d39fecf
+  ev.esher.b.body: ddc1195228f1
   ev.esher.b.choice.buy_frankincense: 75d7e136f898
   ev.esher.b.choice.buy_dates: 0f3618fc52d2
   ev.esher.b.choice.ask_axuma: 4c6e56fff223
@@ -36,7 +36,7 @@ stamps:
   ev.ev_esher_b.choice_1_result: 6081415889e2
   ev.ev_esher_b.choice_2_result: b50b9061e75b
   ev.ev_esher_a_followup.title: 9ec0be132044
-  ev.ev_esher_a_followup.body: a39063e8981a
+  ev.ev_esher_a_followup.body: 00f332cf7c73
   ev.ev_esher_a_followup.choice_1: 1b0ba0e1596e
   ev.ev_esher_a_followup.choice_1_result: cfbfe3ebf29c
   ev.ev_esher_a_followup.choice_2: 86195bfd2c80
@@ -45,9 +45,9 @@ stamps:
   ev.ev_esher_a_followup.choice_3_result: 6930060b73c8
   ev.ev_esher_b.choice_3_result: 602df5920951
   ev.esher.cat.title: ca31d0bf7269
-  ev.esher.cat.body: c15476bedbdf
+  ev.esher.cat.body: d4420f28edcd
   ev.esher.cat.choice.cat: a786bfa9b23f
-  ev.esher.cat.result.cat: bacd0dbb861d
+  ev.esher.cat.result.cat: 5beb3b0ad7c2
   ev.esher.cat.choice.awning: 65e670f22c4c
   ev.esher.cat.result.awning: 990c89634610
 ---
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.esher.entry.body
 
-席赫尔晒鱼场腥得呛人。当地人看外客捂鼻子，便指路让他绕到上风头。
+席赫尔鱼场一阵腥风扑面，晒鱼人见你捂鼻子，笑着给你指上风口。天边飘来一团乌云，他又叫住你。“走之前能替我翻一排吗？要是赶不上收，明早这味儿隔条街你也闻得着。”
 
 ## ev.esher.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.esher.a.body
 
-港吏给马记了整整一页，人只记一行。
+港吏在船单上给马记了整页，给牵马的人只留一行。马夫探头念到末行。“白蹄，黑尾，驮了两袋……您把我那两袋香记哪儿了？”
 
 ## ev.esher.a.choice.walk_harbour
 
@@ -102,7 +102,7 @@ stamps:
 
 ## ev.esher.b.body
 
-码头十个摊位只许一杆秤称香。
+码头十个香摊共用一杆秤。你看枣贩空着手来回走了两趟，他指指秤匣上的锁。“我想借来称枣，管秤的说只许称乳香。好吧，枣就论把卖，一把一银半。”
 
 ## ev.esher.b.choice.buy_frankincense
 
@@ -154,7 +154,7 @@ stamps:
 
 ## ev.ev_esher_a_followup.body
 
-船单背面还有一笔乳香。
+你把船单翻到背面，头一行接着“乳香”。马夫松了口气，解下一袋。“好在还没叫人连马带香买了去。这袋岸上卖一百银，运出去就得另算船钱。”
 
 ## ev.ev_esher_a_followup.choice_1
 
@@ -190,7 +190,9 @@ stamps:
 
 ## ev.esher.cat.body
 
-枣贩找遍篮子，猫叫却从头顶传来。
+枣贩说灰猫追耗子钻进了枣篮。他翻遍所有篮子，头顶却落下一只枣，接着，棚布上的小洞里探出一只爪子。
+
+“祖宗，你倒是原路下来呀！”
 
 ## ev.esher.cat.choice.cat
 
@@ -198,7 +200,7 @@ stamps:
 
 ## ev.esher.cat.result.cat
 
-灰猫抱着棚杆不肯松爪。
+灰猫死抱着棚杆。你把枣篮举到它爪边，它立刻钻进去。枣贩在下面小声求你，“连篮子一起端下来，别倒。”
 
 ## ev.esher.cat.choice.awning
 

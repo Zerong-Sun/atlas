@@ -2,30 +2,31 @@
 unit: lisbon
 lang: zh
 source: en
-source_rev: 3adf6e84cd03
+source_rev: 097550a132c9
 status: draft
+
 stamps:
   city.lisbon.market.desc: 5720a8e8f428
   city.lisbon.market.name: 439cb8cf6601
   city.lisbon.name: 92e5dc262be8
   port.lisbon.act0: 0a39bf7ae453
-  port.lisbon.act0.result: 71612dcff1ec
+  port.lisbon.act0.result: 07e1de53ec54
   port.lisbon.act1: 59cd1e585480
-  port.lisbon.act1.result: 2faea1dee771
+  port.lisbon.act1.result: 54fd67aed81d
   port.lisbon.ask: fc16b29c7da2
-  port.lisbon.ask.result: f72a2af21e66
+  port.lisbon.ask.result: 3859e99e1a83
   port.lisbon.finish: 8515892a814c
   port.lisbon.finish.result: f206c0d8ef65
   port.lisbon.labor: f260ca61b998
-  port.lisbon.labor.result: 20b9bd59f382
+  port.lisbon.labor.result: 20d79d1812e8
   port.lisbon.later: 47fa5520b33b
   port.lisbon.order: 76445da7ae2e
   port.lisbon.return: 18cfbfb05369
-  port.lisbon.scene: 1fcd53c2cc8a
+  port.lisbon.scene: 826ae17fdebc
   port.lisbon.sell: a0b2a2e65189
-  port.lisbon.sell.result: c61f1c463b60
+  port.lisbon.sell.result: 29c1e332d7fe
   port.lisbon.story: 80f30ddba8e2
-  port.lisbon.terms: bb98afd7c106
+  port.lisbon.terms: 24447e53ce91
 ---
 
 ## city.lisbon.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.lisbon.act0.result
 
-盐在半腰结成了硬壳。你们另拣出坏鱼，给余下的重新撒盐。
+勺柄才探到半腰就碰上盐壳，壳下的鱼一点盐也没沾。你们拣出坏鱼，把余下的分层撒好盐。工头给了你两银，另把勺柄上留着湿印的地方刻了一道。
 
 ## port.lisbon.act1
 
@@ -54,7 +55,7 @@ stamps:
 
 ## port.lisbon.act1.result
 
-几位船工抬着桶回去，换回新货，还替你问到了明天的船期。
+你把勺柄往下一送，撞到硬壳，撬开才露出底下变味的鱼。新船工照着试，把够不着桶底的几桶抬回去重验。换来新货时，他们还替你问到了明天的船期。
 
 ## port.lisbon.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.lisbon.ask.result
 
-你在图上标出了塞维利亚。
+晒鱼人把刚从塞维利亚来的伙计叫过来。那人拿一截鱼骨在沙里画了来路，你照着把去路标进图里。
 
 ## port.lisbon.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.lisbon.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你替铺子称了一天货。收工时一银盛在刚补好的第一只杯里，杯底再没漏下光来。
 
 ## port.lisbon.later
 
@@ -94,7 +95,7 @@ stamps:
 
 ## port.lisbon.scene
 
-一排鱼桶里，只有最远那只招苍蝇。工头把木勺递给你。“先别尝。往底下探探。”
+一排鱼桶里，只有最远那只招苍蝇。新船工看见桶口有盐就要往船上搬。工头递来木勺。“你帮他们探到底。上回盐全结在半腰，底下的鱼早坏了。整排翻检有工钱，赶着开船就先教他们认哪桶该退。”
 
 ## port.lisbon.sell
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.lisbon.sell.result
 
-掌柜划掉了这笔订单。
+锡匠掂过分量，掌柜数给你现钱。头一只量杯刚补好，工头就往里灌水，拿袖子贴着杯底试漏。
 
 ## port.lisbon.story
 
 咸到哪儿了
 
 ## port.lisbon.terms
+
+盐鱼工头要找锡匠补一排旧量杯。锡匠人到了，袋子里却只带了工具。
 
 只收一份锡，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

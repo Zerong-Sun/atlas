@@ -15,7 +15,7 @@ Medina
 
 ## ev.medina.entry.body
 
-Medina growers offer pilgrims dates and send children to steer them clear of mud.
+Fresh mud laps at your shoes in a Medina date grove. The grower hands you dates and sends his son to guide you. “He likes the long way. Still here after dark? Sleep here. And I've already paid him!”
 
 ## ev.medina.entry.choice.pass
 
@@ -43,7 +43,7 @@ Hollow sound
 
 ## ev.medina.site_gap.body
 
-A visitor taps the rim twice.
+A thirsty visitor taps the jar twice. The sound brings the owner with a bucket. “Just off the Petra road? Don’t dip yet. There’s sand at the bottom from last night’s wind.”
 
 ## ev.medina.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Crooked light
 
 ## ev.medina.lantern.body
 
-The inn lamp lights a wall.
+The innkeeper has put up a new lamp. Last night three guests admired his whitewashed wall. All three tripped over the sill.
+
+“Could you walk up from the end of the street tonight and see what’s out of line?”
 
 ## ev.medina.lantern.choice.tools
 
@@ -83,4 +85,4 @@ Test overnight
 
 ## ev.medina.lantern.result.evening
 
-You sleep beneath it till dawn.
+The bracket swings towards the wall in the wind. You tie it to the doorpost and wait for the last guest to step safely inside. You close your eyes under the lamp for a moment. Daylight.

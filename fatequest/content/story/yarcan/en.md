@@ -15,7 +15,7 @@ Yarcan
 
 ## ev.yarcan.entry.body
 
-Yarkand shares grapes in the shade. Owners watch that guests spare next year’s canes.
+Grapes go round under a tree in Yarkand. As the bunch reaches you the grower watches your other hand. “Mind that shoot overhead. Next year's fruit. Point to the bunch you'd like and I'll cut it.”
 
 ## ev.yarcan.entry.choice.look
 
@@ -43,7 +43,9 @@ Two flavours
 
 ## ev.yarcan.site_gap.body
 
-One tree bears sweet and sour fruit.
+One of the grower’s children bites into a sour fruit, the other a sweet one. Both point to branches on the same tree.
+
+“Look closely. The bark still bears the marks of the ties I put on last year.”
 
 ## ev.yarcan.site_gap.choice.route
 
@@ -67,7 +69,9 @@ Missing tooth
 
 ## ev.yarcan.loomreed.body
 
-Dilara’s broken reed splits the border.
+A tooth has snapped off the bamboo reed that spaces the threads. Two threads bunch together and the border splits. Dilara’s sister cuts off the flawed strip.
+
+“I’ll show the buyer. He’s due today. If he can’t wait, we’re a silver short for a new reed.”
 
 ## ev.yarcan.loomreed.choice.buy
 

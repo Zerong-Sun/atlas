@@ -15,7 +15,7 @@ Mecha
 
 ## ev.mecha.entry.body
 
-In Mecca accents reunite pilgrims. Water sellers know every alley by several names.
+A water seller in Mecca directs pilgrims by accent. “New here? Call out in your own tongue and see who answers. For Medina, follow this jar to the meal tent. The leader's counting heads there.”
 
 ## ev.mecha.entry.choice.look
 
@@ -43,7 +43,9 @@ Quiet cargo
 
 ## ev.mecha.site_gap.body
 
-A potter separates two jars.
+The potter separates two water jars in a pannier. The driver adds one between. Two steps and they clink.
+
+“Last time you said a jar cracked all on its own. Now I can hear how.”
 
 ## ev.mecha.site_gap.choice.route
 
@@ -67,11 +69,13 @@ Shared cloak
 
 ## ev.mecha.cloak.body
 
-Two claim one cloak.
+You’re minding the tailor’s stall when two travellers come to collect the same cloak. One says his name is on the left, the other on the right.
+
+You turn back the frayed collar. Both are right.
 
 ## ev.mecha.cloak.choice.find
 
-Return it
+Hand the cloak to the first man
 
 ## ev.mecha.cloak.result.find
 
@@ -83,4 +87,4 @@ Mend the collar
 
 ## ev.mecha.cloak.result.stitch
 
-They recall Father sewing a name at each end.
+You open the seam to find two crooked rows of stitches. “Dad’s work. We fought over it as boys, so he gave us an end each and made us walk side by side.” The brothers stay till dark while you mend it.

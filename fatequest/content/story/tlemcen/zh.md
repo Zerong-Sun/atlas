@@ -2,30 +2,31 @@
 unit: tlemcen
 lang: zh
 source: en
-source_rev: 6a47dd06743b
+source_rev: cb56edd669cf
 status: draft
+
 stamps:
   city.tlemcen.market.desc: 0da0c1780d8d
   city.tlemcen.market.name: ffaccbb7a5ff
   city.tlemcen.name: a544f1c8fd04
   port.tlemcen.act0: 7eab703fad46
-  port.tlemcen.act0.result: dc8b4996988b
+  port.tlemcen.act0.result: 9e0c907ba293
   port.tlemcen.act1: 3c91aa103735
   port.tlemcen.act1.result: 445b7ff38d63
   port.tlemcen.ask: e5e6cd0dd506
-  port.tlemcen.ask.result: e7fa009a5e71
+  port.tlemcen.ask.result: 3788fba9c83a
   port.tlemcen.finish: b3b22e7e441b
   port.tlemcen.finish.result: 3b5acb9d1a76
   port.tlemcen.labor: f260ca61b998
-  port.tlemcen.labor.result: 20b9bd59f382
+  port.tlemcen.labor.result: a88dc26f7c9b
   port.tlemcen.later: af000bed6861
   port.tlemcen.order: 71123594b252
   port.tlemcen.return: b00a01486a14
   port.tlemcen.scene: 9785209a6a46
   port.tlemcen.sell: a0b2a2e65189
-  port.tlemcen.sell.result: c61f1c463b60
+  port.tlemcen.sell.result: 513f624d6d4f
   port.tlemcen.story: 0370c188b5df
-  port.tlemcen.terms: be288599b5e4
+  port.tlemcen.terms: 161870ba36a9
 ---
 
 ## city.tlemcen.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.tlemcen.act0.result
 
-一袋比旧账重了整整一副扣环。掌柜拿出工钱，叫人去问铁匠。
+旧账上，赶驴人那袋轻一副扣环。铁匠赶来认出刚给补过的袋子多铆的一对新扣。掌柜照账交货，另付你两银。“下回连补过哪儿也写上。”
 
 ## port.tlemcen.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.tlemcen.ask.result
 
-你在图上标出了锡吉勒马萨。
+你追着驴蹄印走到南路货栈。掌柜从刚卸下的驮袋上取下一张货签，照着经停的地方，替你画出回锡吉勒马萨的路。
 
 ## port.tlemcen.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.tlemcen.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你替掌柜守了一天摊，顺手记下两位赶驴人的名字。收工领钱时，两位还在争皮牌该挂在哪一边。
 
 ## port.tlemcen.later
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.tlemcen.sell.result
 
-掌柜划掉了这笔订单。
+掌柜付清货款，叫两个赶驴人留下名字。写到第二个，他抬头问：“两位有小名吗？”
 
 ## port.tlemcen.story
 
 驮袋认主
 
 ## port.tlemcen.terms
+
+两只驮袋的烙印一模一样，掌柜要裁两块皮牌，往后连赶驴人的名字也烙上去。
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

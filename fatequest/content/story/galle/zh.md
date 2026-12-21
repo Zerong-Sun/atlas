@@ -2,8 +2,9 @@
 unit: galle
 lang: zh
 source: en
-source_rev: 7dfa4030ea7d
+source_rev: 3966a0fa2968
 status: draft
+
 stamps:
   city.galle.market.desc: 26ab2ee20d93
   city.galle.market.name: 8bbee96ad69a
@@ -13,19 +14,19 @@ stamps:
   port.galle.act1: a3d3faa5504d
   port.galle.act1.result: ee785bc07161
   port.galle.ask: 5872ad614156
-  port.galle.ask.result: 4af2c8944764
+  port.galle.ask.result: 19c66bc2fc14
   port.galle.finish: de228f507b4e
   port.galle.finish.result: 0328f8aa82ce
   port.galle.labor: f260ca61b998
-  port.galle.labor.result: 20b9bd59f382
+  port.galle.labor.result: 22022f362e0e
   port.galle.later: 6d436cabac49
   port.galle.order: a09fc96c4d1d
   port.galle.return: 54214afeb6c4
-  port.galle.scene: 47a11917e494
+  port.galle.scene: 0fc37f9c318c
   port.galle.sell: 34e0ba42c2d6
-  port.galle.sell.result: c61f1c463b60
+  port.galle.sell.result: 0cd7c0a87ab1
   port.galle.story: abeba479253d
-  port.galle.terms: 3f8530875cb9
+  port.galle.terms: a72da7717215
 ---
 
 ## city.galle.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.galle.ask.result
 
-你在图上标出了科伦坡。
+补网人指着湾里一张蓝帆，叫你问那条船。船主刚从科伦坡来，趁帆还没晾干，替你把沿岸航路画全了。
 
 ## port.galle.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.galle.labor.result
 
-打烊时，秤盘上放着你的工钱。
+一天称完，你领了工钱。补网人来替船工送还借走的剪子，两人合用的一筒线却还在来回传。
 
 ## port.galle.later
 
@@ -94,7 +95,7 @@ stamps:
 
 ## port.galle.scene
 
-一阵风把湿帆卷进渔网。船主扯一角，渔人拽另一角。旁边的补网人冲你直摇头。
+晒场只剩一块向阳的地方，湿帆和渔网紧挨着。一阵风，帆角卷进了网眼。两边越扯越紧，补网人冲你直摇头。“帆主肯给工钱，你坐下慢慢解。要是劝得住这俩，把帆抬回水里，松开来还快些。”
 
 ## port.galle.sell
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.galle.sell.result
 
-掌柜划掉了这笔订单。
+船工对着旧针眼比过布纹，掌柜递来货钱。这回他把新布夹在腋下，不肯再往网堆里搁。
 
 ## port.galle.story
 
 破网里的帆
 
 ## port.galle.terms
+
+船工要给湿帆另缝一条布边。方才他去晒场寻旧布，寻回来的全是破渔网。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

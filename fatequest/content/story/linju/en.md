@@ -15,7 +15,7 @@ Linju
 
 ## ev.linju.entry.body
 
-Shops in Linju keep a bench for travellers. A seat costs a road story. Craftsmen use the news to choose their next fair.
+On a shop bench in Lingzhou someone makes half a foot of room. “A road story buys a seat. Last traveller told us the next town had a fair. Took all our wares and found a wedding.” The keeper waits, teapot poised.
 
 ## ev.linju.entry.choice.look
 
@@ -43,7 +43,7 @@ Hide stall
 
 ## ev.ev_gap_linju.body
 
-Feel the fur, says a hunter.
+A hunter hangs a pelt in the draught. “He says it’s thin. Feel the tips, then slip a hand underneath. Tell him where you still feel the wind.”
 
 ## ev.ev_gap_linju.choice.route
 
@@ -51,7 +51,7 @@ Ask about Cacanfu
 
 ## ev.ev_gap_linju.choice.route_result
 
-You mark the turn on your map.
+The hunter rolls up the hide. “For Cacanfu take the highway beyond this street. Don’t follow us fur traders up the trail. We’ve a stop in the hills first.”
 
 ## ev.ev_gap_linju.choice.scene
 
@@ -67,7 +67,9 @@ Breathing basket
 
 ## ev.linju.basketlid.body
 
-Greens lift the lid.
+The neighbour added a bunch of onions just as the grower packed the last greens. He presses the stiff lid down. Up it comes again.
+
+“Take them over fresh, or stay and help me weave a lid that’ll bend.”
 
 ## ev.linju.basketlid.choice.deliver
 

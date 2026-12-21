@@ -15,7 +15,9 @@ Singing ferry
 
 ## ev.ev_unique_sindafu.body
 
-The old line sings under strain.
+The ferrywoman hums along with her creaking line, then falls silent at the frayed strands by the post.
+
+“A silver and a half to help me change it. In a hurry? Two silver on the little boat. There’s a spare berth.”
 
 ## ev.ev_unique_sindafu.choice_a
 

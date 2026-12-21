@@ -3,11 +3,11 @@ extends SceneTree
 ## Play through the live scene. No saved games, state patches or effect injection.
 ## node tools/test/run_isolated_godot.mjs [--gui] tests/play_endings.gd
 const Life = preload("res://core/city/city_life.gd")
-const EAST := "chandu cacanfu chinangli linju sinjumatu siju paukin coiganju tiju caiju chinginju kinsay"
+const EAST := "cambaluc chandu cacanfu chinangli linju sinjumatu siju paukin coiganju tiju caiju chinginju kinsay"
 const COAST := " suju tanpiju zayton fuju"
 const WEST := " kinsay chinginju chinghianfu nanghin sinju tiju coigangiu sinjumatu saianfu sindafu kenjanfu cachanfu egrigaia"
 const PLANS := {
-	"end-returned-to-venice": EAST + " cambaluc",
+	"end-returned-to-venice": EAST + " cambaluc chandu",
 	"end-stayed-in-the-east": EAST + COAST,
 	"end-cartographer": EAST + COAST + WEST,
 }

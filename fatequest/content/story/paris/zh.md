@@ -2,30 +2,31 @@
 unit: paris
 lang: zh
 source: en
-source_rev: 14c3c7a54df4
+source_rev: e25c370c691e
 status: draft
+
 stamps:
   city.paris.market.desc: 4e24ffa42d08
   city.paris.market.name: ddc6054c1ae8
   city.paris.name: 5dd272b4f316
   port.paris.act0: ec7e0c53bb95
-  port.paris.act0.result: ff05fa3a6561
+  port.paris.act0.result: 1ac396e819d2
   port.paris.act1: 9b83356b8dff
   port.paris.act1.result: e466b0fe479f
   port.paris.ask: ba989a9fc33e
-  port.paris.ask.result: 9601d9802b67
+  port.paris.ask.result: 8c19bba1c717
   port.paris.finish: 49d3faa936ea
   port.paris.finish.result: f7571e8082e5
   port.paris.labor: f260ca61b998
-  port.paris.labor.result: 20b9bd59f382
+  port.paris.labor.result: 6f2ba0ced902
   port.paris.later: 7cdafb0f939a
   port.paris.order: ccc80a44359e
   port.paris.return: 4dfa330c4497
-  port.paris.scene: feb0885a4eb6
+  port.paris.scene: 267cdf9bc7cd
   port.paris.sell: 44c0f8157bde
-  port.paris.sell.result: c61f1c463b60
+  port.paris.sell.result: 0a2d2611c6f7
   port.paris.story: 6c1adba2cd3c
-  port.paris.terms: a3bede0a10d7
+  port.paris.terms: 50120eea325d
 ---
 
 ## city.paris.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.paris.act0.result
 
-他把每句话改得和母亲一样长。念到鸡舍那句，手指正好敲完最后一下。
+他给你两银，把回信改到掌灯。“花母鸡，莫着急，孩儿捎了蛋回去。”手指敲完最后一下，他又叫你添行小字，免得娘当真跑去鸡舍找蛋。
 
 ## port.paris.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.paris.ask.result
 
-你在图上标出了米兰。
+学生说同屋人来自米兰，招手叫你跟上。你们进屋时那人还裹着被子，伸出一只胳膊，在图上把翻山的路画了个明白。
 
 ## port.paris.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.paris.labor.result
 
-打烊时，秤盘上放着你的工钱。
+给书铺看了一天秤，你领钱时学生们还守在旁边。今日那本书他们已轮着读了一大半。
 
 ## port.paris.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.paris.scene
 
-学生付了抄信钱，却迟迟不肯走。“劳驾，把娘写鸡舍的那段再念一遍。”他在桌下悄悄打着拍子。
+学生付了抄信钱，迟迟不肯走。“把我娘那句‘花母鸡，钻矮篱，一窝蛋藏哪儿去’再念一遍。”他在桌下打着拍子。
+
+“娘拿小时候哄我睡觉的调子写的。我想也唱着回她。你肯接这活儿吗？隔壁还有几个老乡，会唱后半段。”
 
 ## port.paris.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.paris.sell.result
 
-掌柜划掉了这笔订单。
+掌柜数清纸张付了钱。抄手先裁下一小条，叫每人把想抄的篇目写在上头。
 
 ## port.paris.story
 
 念到第三遍
 
 ## port.paris.terms
+
+学生们凑钱请人替他们抄书，谁也没想到要带纸。抄手把削好的笔搁在掌柜跟前等。
 
 只收一份纸，验过货，当面付 20 银。若没带货，替铺子看一天秤也能领 1 银。

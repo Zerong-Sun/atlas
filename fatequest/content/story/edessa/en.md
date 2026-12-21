@@ -22,7 +22,7 @@ Rest under a market awning
 
 ## ev.edessa.entry.body
 
-Vegetable sellers and pilgrims meet by the pools of Edessa. Some see holy fish. Others count the fry each morning. A visitor reaching into the water draws many eyes.
+By the pool in Edessa pilgrims stop a greengrocer reaching for the sacred fish. He points at a green shape below. “Your hands are clean. Come look. Since when did fish have roots?”
 
 ## ev.edessa.entry.title
 
@@ -42,7 +42,7 @@ Fish pool
 
 ## ev.gap.edessa.scene.body
 
-An elder divides bread.
+The old man shares his bread by the pool every day. As you sit, he breaks it unevenly. “Will the small piece do? Dozens of mouths waiting right under my seat.”
 
 ## ev.gap.edessa.scene.choice.talk
 
@@ -58,7 +58,7 @@ Fish darken the water for the rest.
 
 ## ev.gap.edessa.scene.result.route
 
-You mark the turn on your map.
+“For Berrhoea, west along the pool. That bakery feeds the Aleppo caravan in the morning. Go early and you’ll find them.”
 
 ## ev.edessa.clayletter.title
 
@@ -66,7 +66,9 @@ Potsherd post
 
 ## ev.edessa.clayletter.body
 
-Safa nearly sweeps her father’s letter into the shards.
+Clearing space for a delivery, Safa nearly sweeps her father’s letter into the shards. He’s scratched it on the base of a broken jar.
+
+“He says the road smashed a cartload of pots. At least he’s got plenty to write on now.”
 
 ## ev.edessa.clayletter.choice.copy
 

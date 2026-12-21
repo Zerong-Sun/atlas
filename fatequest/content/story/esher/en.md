@@ -15,7 +15,7 @@ Esher
 
 ## ev.esher.entry.body
 
-Fish dries all over Shihr. Locals point grimacing guests upwind.
+A fish dryer at Shihr sees you pinch your nose and points upwind. A dark cloud makes him call you back. “Turn a row before you go? If we get caught in rain you'll smell us a street away tomorrow.”
 
 ## ev.esher.entry.choice.market
 
@@ -39,7 +39,7 @@ Horses first
 
 ## ev.esher.a.body
 
-A horse gets a page. A passenger gets a line.
+The clerk gives a horse a page in the manifest and its groom one line. The man reads over his shoulder. “White feet, black tail, carrying two sacks of… Where did you put my incense?”
 
 ## ev.esher.a.choice.walk_harbour
 
@@ -59,7 +59,7 @@ One scale
 
 ## ev.esher.b.body
 
-Ten stalls share one official incense scale.
+Ten incense stalls share a scale. A date seller has made two empty-handed trips. He points at the lock. “Keeper says it’s only for frankincense. Fine. A silver and a half for a handful of dates.”
 
 ## ev.esher.b.choice.buy_frankincense
 
@@ -115,7 +115,7 @@ Under the saddle
 
 ## ev.ev_esher_a_followup.body
 
-Incense appears behind the horse entry.
+You turn the page. “Frankincense” completes the line. The groom sighs and takes a sack down. “Good thing nobody bought it with the horse. A hundred silver here. Send it on and there’s freight to pay.”
 
 ## ev.ev_esher_a_followup.choice_1
 
@@ -147,7 +147,9 @@ Meowing roof
 
 ## ev.esher.cat.body
 
-The date seller searches below a meowing awning.
+The date seller saw his grey cat chase a mouse into a basket. He’s searched every basket when a date falls on him, followed by a paw poking through a little tear in the awning.
+
+“Oh, for pity’s sake, come down the way you went up!”
 
 ## ev.esher.cat.choice.cat
 
@@ -155,7 +157,7 @@ Climb up
 
 ## ev.esher.cat.result.cat
 
-A grey cat clings to the pole.
+The cat clings to the pole till you raise a date basket to its paws. In it hops. “Bring the whole basket down,” whispers the seller. “Don’t tip it.”
 
 ## ev.esher.cat.choice.awning
 

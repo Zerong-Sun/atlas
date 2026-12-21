@@ -15,7 +15,7 @@ Sinjumatu
 
 ## ev.sinjumatu.entry.body
 
-At Jining a flotilla may wait half a day at the lock. Soup sellers hope for delays. Visiting crews get refills the moment they sit.
+Boats crowd the lock at Jining. A soup seller offers his last stool. “When do the gates open? Watch my pot.” A boatman tries lifting the lid. He gets another ladleful instead.
 
 ## ev.sinjumatu.entry.choice.look
 
@@ -43,7 +43,9 @@ Unloading
 
 ## ev.ev_gap_sinjumatu.body
 
-Drivers miss the boatmen’s signs.
+A boatman opens his palm for slack. The carter thinks he wants more rope and throws down half a coil.
+
+“You in the middle, you hear both of us. Tell him open means let go!”
 
 ## ev.ev_gap_sinjumatu.choice.route
 
@@ -51,7 +53,7 @@ Ask about Coigangiu
 
 ## ev.ev_gap_sinjumatu.choice.route_result
 
-You mark the turn on your map.
+The carter frees a hand to point past the depot. “Highway there for Coigangiu. Prefer a boat? This one goes too, once he gives my rope back.”
 
 ## ev.ev_gap_sinjumatu.choice.scene
 
@@ -67,7 +69,9 @@ Moon boat
 
 ## ev.sinjumatu.lampdish.body
 
-A swaying lamp scatters moons.
+The boatman hung the lamp from a beam to make room for a chart. A roll of the boat scatters moons on the walls and nearly spills oil on the chart.
+
+“I’ve carved a bracket. Where can we fix it so it still lights the table?”
 
 ## ev.sinjumatu.lampdish.choice.fit
 

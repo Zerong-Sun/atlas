@@ -23,7 +23,7 @@ Take the owner's fee to search the ships
 
 ## port.honnavar.act0.result
 
-At dusk you find the barefoot ferryman asleep on the next boat, cradling his rope. He slips his feet into the unclaimed shoes without opening his eyes. The captain gives the order to sail.
+Late in the day you find the barefoot boatman asleep in the next hold with new rope in his arms. Put down his shoes and he steps in without opening his eyes. The captain pays two silver and weighs anchor at last.
 
 ## port.honnavar.act1
 
@@ -39,7 +39,7 @@ Ask the way to Goa
 
 ## port.honnavar.ask.result
 
-You mark Goa on the map.
+“The Goa boat's beyond the bar.” The boatwoman marks the course to Goa and stops you waving. “They're here for the bride. Best stay out of this one.”
 
 ## port.honnavar.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.honnavar.labor.result
 
-Your pay sits on the scales at closing.
+At the end of your shift the boatman comes looking for shoes. As you're paid he looks down. “Yours do look just like mine.”
 
 ## port.honnavar.later
 
-Word of the seven pairs has spread. The boatman draws fourteen feet in charcoal along the gunwale. Every one is a left foot.
+Once everyone has their shoes the boatman draws fourteen feet along the gunwale to mark where shoes go. “Last two mine. Now we’ll see who’s missing.” He lays down his pair. All fourteen prints are left feet.
 
 ## port.honnavar.order
 
@@ -81,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.honnavar.sell.result
 
-The buyer crosses the order off the list.
+The keeper inspects the cloth and pays. The ferryman picks out the brightest red thread. “Lost mine twice already.”
 
 ## port.honnavar.story
 
 Who sent the empty boat?
 
 ## port.honnavar.terms
+
+Passengers keep swapping shoes by mistake. The ferryman wants cotton bags, a pair to each with different thread at the mouth.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

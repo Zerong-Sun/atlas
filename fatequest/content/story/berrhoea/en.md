@@ -21,7 +21,7 @@ Look for muleteers bound for Trebizond
 
 ## ev.berrhoea.entry.body
 
-The heavy gates of Aleppo’s caravan courts keep out dust and keep in a dozen accents. Newcomers may sleep by the bales if they get up when the camel bells ring.
+As the caravanserai gate closes in Aleppo every eye turns to your pack. An old trader clears a spot beside his goods. “Waiting for letters from Trebizond. Try all three yards for the mule trains. Sleep here and help me listen out for the bells.”
 
 ## ev.berrhoea.entry.title
 
@@ -41,7 +41,9 @@ Soap alley
 
 ## ev.gap.berrhoea.scene.body
 
-A boy builds a town of soap.
+A child is building a city out of soap. Every sale his father makes costs him a stretch of wall.
+
+“Which inn’s yours? Let me find it while the street’s still here.”
 
 ## ev.gap.berrhoea.scene.choice.talk
 
@@ -57,7 +59,7 @@ He scratches a door.
 
 ## ev.gap.berrhoea.scene.result.route
 
-You mark the turn on your map.
+The boy moves a cake of soap to let carts through. “For Antiochia, go through this gate and follow the soap carts west.”
 
 ## ev.berrhoea.lentilpot.title
 
@@ -65,7 +67,9 @@ Bread bowls
 
 ## ev.berrhoea.lentilpot.body
 
-A spoon stands upright in Nadwa’s lentils.
+Two porters have walked off with the last bowls. Nadwa lifts the lid on lentils thick enough to stand a spoon in.
+
+“Perfect. Scoop a hollow in a loaf and it’s a silver a serving. Whoever chops those onions eats with me today.”
 
 ## ev.berrhoea.lentilpot.choice.buy
 

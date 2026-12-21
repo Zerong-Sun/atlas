@@ -21,7 +21,7 @@ Sleep above the warehouse
 
 ## ev.caffa.entry.body
 
-Steppe furs compete with wine barrels for space on Caffa’s Black Sea quays. Visitors hire porters by gesture. A single price comes back in four accents.
+Only one ramp is clear on Caffa's Black Sea wharf. Wine porters at the top shout for space. Fur men at the bottom reply in four accents. A warehouse lad points upstairs and rests his cheek against folded hands.
 
 ## ev.caffa.entry.title
 
@@ -41,7 +41,9 @@ Rising steps
 
 ## ev.caffa.site_gap.body
 
-Foam licks the fur bales.
+The first wave licks the steps just below a bale of furs. The pilot keeps watching.
+
+“Those go aboard tomorrow. Two steps higher, please. I need to see which way the swell comes in today.”
 
 ## ev.caffa.site_gap.choice.route
 
@@ -53,7 +55,7 @@ Lift the bales
 
 ## ev.caffa.site_gap.result.route
 
-He traces the sailing line through the waves.
+“It’s across the Black Sea from Caffa to Trebizond. See the waves breaking over rocks on both sides? We leave through the deep water between.”
 
 ## ev.caffa.site_gap.result.cargo
 
@@ -65,7 +67,9 @@ Soft hide
 
 ## ev.caffa.leathercut.body
 
-Arslan drops a bale at your feet. “Choose.”
+Arslan drops a bale of leather at your feet. “For a travelling bag, pick one that rolls up tight. A hundred and twenty silver a hide.”
+
+A dozen bales wait out back. He rubs his back. “If it’s work you want, we can talk about that too.”
 
 ## ev.caffa.leathercut.choice.buy
 

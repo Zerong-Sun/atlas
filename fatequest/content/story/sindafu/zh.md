@@ -2,7 +2,7 @@
 unit: sindafu
 lang: zh
 source: en
-source_rev: 5f96c130d42e
+source_rev: 7c24d02c2a89
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.sindafu.name: b9eb64b44dc9
   ev.sindafu.entry.choice.look: 56e8aab80633
   ev.sindafu.entry.choice.pass: 1b834e7ec2cb
-  ev.sindafu.entry.body: 98650c7bf3a5
+  ev.sindafu.entry.body: f441fea38ce4
   ev.sindafu.entry.title: caf364cd32c9
   ev.ev_sindafu_entry.choice_1_result: b314c1d4ef87
   ev.ev_sindafu_entry.choice_2_result: 81972ab15d28
   ev.ev_gap_sindafu.title: a35f382fcd59
-  ev.ev_gap_sindafu.body: 9121d9ebe845
+  ev.ev_gap_sindafu.body: 59fb6923ab93
   ev.ev_gap_sindafu.choice.route: 9239f76d14cc
-  ev.ev_gap_sindafu.choice.route_result: 1426d486b8b2
+  ev.ev_gap_sindafu.choice.route_result: 7d61eadf3095
   ev.ev_gap_sindafu.choice.scene: b35689706278
   ev.ev_gap_sindafu.choice.scene_result: b77029aacf17
   ev.sindafu.stoolleg.title: 22c669e6c212
-  ev.sindafu.stoolleg.body: a6634e5e6c3d
+  ev.sindafu.stoolleg.body: 99684b3bf1f3
   ev.sindafu.stoolleg.choice.test: eb915d5a7f6f
   ev.sindafu.stoolleg.choice.day: 18f3e15a6206
   ev.sindafu.stoolleg.result.test: 1f3777468396
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.sindafu.entry.body
 
-成都桥上白日挤满铺子，夜里只剩江声。茶客爱给外乡人指路，最好趁摊子还在时听。
+成都桥头，问茶铺怎么走，三个人都说“过了布摊就是”。你顺桥望过去，光布摊就有七家。喝茶的客人探出半个身子来招手。“快来！到晚上，这七家可就一家也找不着了。”
 
 ## ev.sindafu.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_sindafu.body
 
-洗锦人说换条河就洗不出这个颜色。
+远来的客人要带走两缸锦江水，说家乡的河洗不出这么亮的红锦。洗锦人让你接住一角。“你看仔细，等拧干了再叫他雇车拉水。”
 
 ## ev.ev_gap_sindafu.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_sindafu.choice.route_result
 
-你把通往河中府（蒲州）的转弯处记了下来。
+“去河中府，先沿江找到装锦的车。往蒲州去的领队就在那里。你可别学这位，把两缸水也运上山。”
 
 ## ev.ev_gap_sindafu.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.sindafu.stoolleg.body
 
-余家给客人预备的凳子总要点个头。
+余家小儿子把凳脚锯短，好让祖父坐下时两脚够地。锯到第四条时手一抖，如今客人一坐，凳子就点头。
+
+木匠提着锯进了门。“这回从最短的那条量起。”
 
 ## ev.sindafu.stoolleg.choice.test
 

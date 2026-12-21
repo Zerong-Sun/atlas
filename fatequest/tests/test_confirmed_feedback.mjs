@@ -37,23 +37,43 @@ const forbidden = [
   "Goods change hands", "The trade fills your hold a little",
 ];
 const errors = [];
+// The October CSV indexes the original choices. Prices and even the rewards
+// have changed since then. The receipt uses the actual purse delta and is
+// rendered separately from the prose (tested by test_story_continuity.gd).
+const tables = new Map();
+let paid = 0, received = 0, noncash = 0;
 for (const row of rows) {
   if (seen.has(row.key)) errors.push(`duplicate key ${row.key}`);
   seen.add(row.key);
-  const evidence = JSON.parse(row.event_evidence)[0][3];
-  const coin = evidence.find((e) => e.op === "coins");
-  if (!coin) { errors.push(`no coins effect ${row.key}`); continue; }
+  const [path, event, index] = JSON.parse(row.event_evidence)[0];
+  if (!tables.has(path)) tables.set(path, JSON.parse(readFileSync(join(ROOT, path), "utf8")).records);
+  const choice = tables.get(path).find(r => r.id === event)?.choices[index];
+  if (!choice || choice.resultText !== row.key) { errors.push("stale choice " + row.key); continue; }
+  const delta = choice.effects.filter(e => e.op === "coins").reduce((sum, e) => sum + e.value, 0);
+  if (!Number.isSafeInteger(delta) || delta % 50 !== 0) errors.push("invalid silver " + row.key);
+  if (delta < 0) paid++;
+  else if (delta > 0) received++;
+  else {
+    noncash++;
+    if (!choice.effects.some(e => ["fate","reputation"].includes(e.op) && e.value > 0))
+      errors.push("missing reward " + row.key);
+  }
   for (const [lang, dict] of [["zh", zh], ["en", en]]) {
     const value = dict[row.key];
     if (typeof value !== "string") { errors.push(`missing ${lang} ${row.key}`); continue; }
-    if (!value.includes(String(Math.abs(Number(coin.value))))) errors.push(`amount missing ${lang} ${row.key}`);
-    const direction = Number(coin.value) < 0
-      ? (lang === "zh" ? "付出" : "pay")
-      : (lang === "zh" ? "赚得" : "earn");
-    if (!value.includes(direction)) errors.push(`direction missing ${lang} ${row.key}`);
+    if (delta) {
+      const receipt = dict[delta < 0 ? "ui.notebook.paid" : "ui.notebook.received"];
+      const amount = Math.abs(delta) / 100;
+      const direction = delta < 0 ? (lang === "zh" ? "付出" : "paid") : (lang === "zh" ? "收到" : "received");
+      if (!receipt?.includes(direction + " %s")) errors.push("payment format " + lang + " " + row.key);
+      for (const match of value.matchAll(/(\d+(?:\.\d+)?)\s*(?:银(?!币)|silver\b)/gi)) {
+        if (Number(match[1]) !== amount) errors.push("stale price " + lang + " " + row.key);
+      }
+    }
     for (const phrase of forbidden) if (value.includes(phrase)) errors.push(`ambiguous phrase ${lang} ${row.key}: ${phrase}`);
   }
 }
 if (rows.length !== 92) errors.push(`expected 92 queue rows, got ${rows.length}`);
+if (paid !== 71 || received !== 14 || noncash !== 7) errors.push(`unexpected payments ${paid}/${received}/${noncash}`);
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 console.log(`CONFIRMED_FEEDBACK: PASS (${rows.length} rows, effects and bilingual prose aligned)`);

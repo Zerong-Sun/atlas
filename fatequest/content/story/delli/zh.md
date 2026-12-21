@@ -2,7 +2,7 @@
 unit: delli
 lang: zh
 source: en
-source_rev: 9b40e9b4a0a8
+source_rev: 89f63723a29b
 status: translated
 translator: 人工校译
 notes: >
@@ -14,12 +14,12 @@ stamps:
   city.delli.name: 3f9a51894e2a
   ev.delli.entry.choice.look: 1fcc03de8cc1
   ev.delli.entry.choice.pass: e584e852567c
-  ev.delli.entry.body: ede9b335d481
+  ev.delli.entry.body: 3564f0353cca
   ev.delli.entry.title: 5829321e2959
   ev.ev_delli_entry.choice_1_result: d6e65fcc7398
   ev.ev_delli_entry.choice_2_result: ca01cb597bc1
   ev.delli.jarbands.title: 816c1f4e396d
-  ev.delli.jarbands.body: bc6cf337e910
+  ev.delli.jarbands.body: 3e8f9346ce23
   ev.delli.jarbands.choice.finish: a1e7c3ad3338
   ev.delli.jarbands.result.finish: 89702c0bbd36
   ev.delli.jarbands.choice.learn: 7b2fe145cb08
@@ -42,7 +42,7 @@ stamps:
 
 ## ev.delli.entry.body
 
-德里官邸爱用远客，门房却只认引荐人的笔迹。
+德里官邸门前排满了来找差事的远客。门房把每封引荐信抽出一角，看两眼便放人。听见有人问于阗，他忽然招了招手。“方才那队人就是从那儿来的，信还在我这儿。要认路就过来。”
 
 ## ev.delli.entry.title
 
@@ -62,7 +62,9 @@ stamps:
 
 ## ev.delli.jarbands.body
 
-满院水罐都缺最后一笔。
+满院水罐的蓝圈都差一小截才合上。学徒举起沾满蓝泥的手腕。“每回伸手去接最后这一笔，我就把头一笔蹭花了。”
+
+罐工推来一只矮转盘。“试试这个。”
 
 ## ev.delli.jarbands.choice.finish
 

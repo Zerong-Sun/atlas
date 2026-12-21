@@ -2,7 +2,7 @@
 unit: tana-azov
 lang: zh
 source: en
-source_rev: e2896574d567
+source_rev: 3cb4764d476a
 status: draft
 translator: 人工校译
 notes: >
@@ -12,22 +12,22 @@ stamps:
   city.tana-azov.name: 0de9593360c0
   ev.tana-azov.entry.choice.pass: 89c66755bff6
   ev.tana-azov.entry.choice.rest: bad2574f6273
-  ev.tana-azov.entry.body: 0e34b056a02c
+  ev.tana-azov.entry.body: cab05faa4a0f
   ev.tana-azov.entry.title: 6b45db1288cf
   ev.ev_tana_azov_entry.choice_1_result: 877e9e230b73
   ev.ev_tana_azov_entry.choice_2_result: 97dd2888d4df
   ev.gap.tana-azov.scene.title: 323c67130c88
-  ev.gap.tana-azov.scene.body: 6fbf6dd3a693
+  ev.gap.tana-azov.scene.body: 1c1627158c4c
   ev.gap.tana-azov.scene.choice.talk: c17f2626620f
   ev.gap.tana-azov.scene.choice.route: 54740d4bc69f
   ev.gap.tana-azov.scene.result.talk: 74b0ba541792
-  ev.gap.tana-azov.scene.result.route: 1426d486b8b2
+  ev.gap.tana-azov.scene.result.route: ea4637dd1a8e
   ev.tana.porridge.title: 9240cd72e711
-  ev.tana.porridge.body: 5af7c4c18efa
+  ev.tana.porridge.body: 1d38fca07b5e
   ev.tana.porridge.choice.meal: b946de19217f
   ev.tana.porridge.choice.road: 48425605e46b
   ev.tana.porridge.result.meal: a9a0d1a5756e
-  ev.tana.porridge.result.road: c4f3939b2001
+  ev.tana.porridge.result.road: 45cf00d9beb2
 ---
 
 ## city.tana-azov.name
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.tana-azov.entry.body
 
-塔那的芦苇丛比船桅还密。外来的船主得请本地孩子认水道，报酬常是一截染红的绳子。
+亚速的塔那港外，一排芦苇把水道遮了个严实。船主拿出一截红绳，立刻有个孩子从芦苇里探出头。“带到渔棚收这么长。要再往里，绳子得够我扎两只袖口。”
 
 ## ev.tana-azov.entry.title
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.tana-azov.scene.body
 
-两个水手争论这里算河还是海。
+两个水手扛着同一包货，一个说上河船，一个说上海船。争到后来，两人索性把货往你脚边一放。“这儿到底算河还是海？你看看船就明白了。”
 
 ## ev.gap.tana-azov.scene.choice.talk
 
@@ -80,7 +80,7 @@ stamps:
 
 ## ev.gap.tana-azov.scene.result.route
 
-你把通往喀法（费奥多西亚）的转弯处记了下来。
+“去喀法，得上外边那排海船。”两人总算说到了一处。一低头，包上正写着喀法，两人又把货抬了起来。
 
 ## ev.tana.porridge.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.tana.porridge.body
 
-卓娅在塔那卖粥，客人却问起北边另一个塔那。
+客人在粥摊上吃出椰糖味，认定这里就是哥哥信里写的塔那。卓娅舀起一点糖。
+
+“糖是卡里姆从南方带回来的。你哥哥那儿，也有咱们亚速这么一大片芦苇？”
 
 ## ev.tana.porridge.choice.meal
 
@@ -104,4 +106,4 @@ stamps:
 
 ## ev.tana.porridge.result.road
 
-他从北边的塔那画起，沿陆路一直画到乞瓦。
+卡里姆读到“棉包后头的糖锅”便摇头。“你哥哥在南边的塔那。咱们这儿是亚速的塔那。”他摊开旧图，指给你看从这里通往乞瓦的陆路。

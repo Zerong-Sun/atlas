@@ -2,7 +2,7 @@
 unit: caffa
 lang: zh
 source: en
-source_rev: 5243242283b7
+source_rev: 3e6859be0fec
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.caffa.name: 04d2ee455e2b
   ev.caffa.entry.choice.pass: 8c1ee8f9b829
   ev.caffa.entry.choice.rest: 42ff95c76dfe
-  ev.caffa.entry.body: 0708da7c4ee3
+  ev.caffa.entry.body: d922f4dddf29
   ev.caffa.entry.title: a3330b70f69f
   ev.ev_caffa_entry.choice_1_result: ab465fbd8d13
   ev.ev_caffa_entry.choice_2_result: 4365203eeaaf
   ev.caffa.site_gap.title: d3e3318418c3
-  ev.caffa.site_gap.body: cd6af92888f6
+  ev.caffa.site_gap.body: 7ff1b70a30af
   ev.caffa.site_gap.choice.route: 06247231412a
   ev.caffa.site_gap.choice.cargo: 19f1017a58c9
-  ev.caffa.site_gap.result.route: 6403bb99e7ae
+  ev.caffa.site_gap.result.route: 652cba520da3
   ev.caffa.site_gap.result.cargo: 8bf98d75d4ef
   ev.caffa.leathercut.title: e5d6d05836c6
-  ev.caffa.leathercut.body: e6a5c6b532b1
+  ev.caffa.leathercut.body: 4e626b22d153
   ev.caffa.leathercut.choice.buy: 99785941f8d0
   ev.caffa.leathercut.choice.work: 415150b595cd
   ev.caffa.leathercut.result.buy: a5c3f31e683e
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.caffa.entry.body
 
-喀法的黑海码头上，草原来的皮货和海船卸下的酒桶争地方。陌生人要雇脚夫，得先学会用手比划。这里同一句价钱能喊出四种口音。
+喀法的黑海码头只剩一道斜坡可用。坡上滚酒桶的喊着让路，坡下堆皮货的四种口音一齐还嘴。货栈伙计替你指指楼上，又朝两手合拢的掌心歪了歪脑袋。
 
 ## ev.caffa.entry.title
 
@@ -64,7 +64,9 @@ stamps:
 
 ## ev.caffa.site_gap.body
 
-头一层浪舔上了毛皮包。
+头一层浪舔上石阶，险些打湿毛皮包。领航员还在低头看海面。
+
+“这批皮子明早装船。劳驾，先挪高两级。我要瞧瞧今儿浪从哪头卷进来。”
 
 ## ev.caffa.site_gap.choice.route
 
@@ -76,7 +78,7 @@ stamps:
 
 ## ev.caffa.site_gap.result.route
 
-他指着浪头讲清了出港的航线。
+“从喀法去特拉佩宗，要过黑海。你看浪在两边石头上都碎了，咱们的船从中间水深处出去。”
 
 ## ev.caffa.site_gap.result.cargo
 
@@ -88,7 +90,9 @@ stamps:
 
 ## ev.caffa.leathercut.body
 
-阿尔斯兰把整捆皮倒在脚边。“挑吧。”
+阿尔斯兰把整捆皮子倒在你脚边。“想做行囊就挑能卷紧的，一张一百二十银。”
+
+铺子后头还有十几捆没开。他揉了揉腰。“想挣工钱，咱们也好商量。”
 
 ## ev.caffa.leathercut.choice.buy
 

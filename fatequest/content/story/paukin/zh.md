@@ -2,7 +2,7 @@
 unit: paukin
 lang: zh
 source: en
-source_rev: 5b161a223f0e
+source_rev: c922208d6484
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.paukin.name: a8c88ad8019c
   ev.paukin.entry.choice.look: 5ecf43595c65
   ev.paukin.entry.choice.pass: 770358b7815d
-  ev.paukin.entry.body: 3594d803bd69
+  ev.paukin.entry.body: 631c602bce38
   ev.paukin.entry.title: d5c90f14328d
   ev.ev_paukin_entry.choice_1_result: 254eaf746d84
   ev.ev_paukin_entry.choice_2_result: e052dec5f15c
   ev.ev_gap_paukin.title: daaadfd51392
-  ev.ev_gap_paukin.body: 71d412b6a833
+  ev.ev_gap_paukin.body: 550d5c504aea
   ev.ev_gap_paukin.choice.route: 1ecab4642b64
-  ev.ev_gap_paukin.choice.route_result: 1426d486b8b2
+  ev.ev_gap_paukin.choice.route_result: cff619aad73b
   ev.ev_gap_paukin.choice.scene: 003ffcbe67cc
   ev.ev_gap_paukin.choice.scene_result: f82cc05c1b6d
   ev.paukin.threadcover.title: db7f015f6631
-  ev.paukin.threadcover.body: d5d858ba9be2
+  ev.paukin.threadcover.body: 1bfdd1520213
   ev.paukin.threadcover.choice.measure: 508d6182cb62
   ev.paukin.threadcover.choice.sew: f51045ef969d
   ev.paukin.threadcover.result.measure: c83a32d30609
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.paukin.entry.body
 
-宝应堤路两边尽是水。车夫肯载脚酸的外客，条件是两车相逢时，搭车的人得先下去挪石头。
+宝应堤路两边尽是水，迎面一辆满载的车又在招手请你上去。“不收车钱，碰上对面来车，你下来帮忙挪几块垫路石。上回我一个人下去，马倒先走了。”
 
 ## ev.paukin.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_paukin.body
 
-车夫请你辨哪道辙更新。
+一阵急雨过后，两道车辙都灌进了水。车夫要去追先出发的弟弟，却在湖边犯了难。“我弟刚过去，另一辆车是清早走的。你看看哪道更新？”
 
 ## ev.ev_gap_paukin.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_paukin.choice.route_result
 
-你把通往泰州的转弯处记了下来。
+“泰州走靠湖那条，过堤再上大路。你要碰见个跟我长得差不多的车夫，叫他停下等等哥哥。”
 
 ## ev.ev_gap_paukin.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.paukin.threadcover.body
 
-雨从线摊顶上漏下来，落地成了红色。
+雨点从摊顶漏到新染的红线上，沿桌角淌下一道红水。摊主双手捧着线团，抬脚去够卷在梁上的雨布。
+
+“差一点儿。拉那根白绳，红的连着货架！”
 
 ## ev.paukin.threadcover.choice.measure
 

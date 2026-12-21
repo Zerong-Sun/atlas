@@ -15,7 +15,7 @@ Samara
 
 ## ev.samara.entry.body
 
-Sumatran boatmen take cash from strangers. Local children cross for dried fish.
+At the ferry in Sumatra travellers count change while children push dried fish under the awning. The boatman checks each one. “One fish, one crossing. Don't try paying again with the one from this morning!”
 
 ## ev.samara.entry.choice.pass
 
@@ -43,7 +43,7 @@ Wind rag
 
 ## ev.samara.site_gap.body
 
-A shipwright ties cloth aloft.
+There’s a breeze but the strip on the mast won’t move. The apprentice is ready to set sail. The pilot points to the tight knot. “Let that cloth turn first. Then I’ll know which way to turn the tiller.”
 
 ## ev.samara.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Frayed at low tide
 
 ## ev.samara.ropebasket.body
 
-Half of Nila’s line has worn away.
+Low tide exposes a fringe under the mooring stone. Nila bends the line. Barely half a strand is sound.
+
+“No wonder she keeps drifting. Fresh line by my feet. A silver to get it out to the bow.”
 
 ## ev.samara.ropebasket.choice.deliver
 
@@ -83,4 +85,4 @@ Feel the old line
 
 ## ev.samara.ropebasket.result.learn
 
-Bending reveals hidden breaks.
+Nila replaces the line before handing you the old one. Bending it section by section, you find three frayed spots. Laid flat, it feels smooth all the way along.

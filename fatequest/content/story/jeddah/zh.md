@@ -2,8 +2,9 @@
 unit: jeddah
 lang: zh
 source: en
-source_rev: 90c0d3db828a
+source_rev: 4a433116a073
 status: draft
+
 stamps:
   city.jeddah.market.desc: 7aee30cde0da
   city.jeddah.market.name: e3d514bbb022
@@ -13,19 +14,19 @@ stamps:
   port.jeddah.act1: f830971be138
   port.jeddah.act1.result: e00431f1acd5
   port.jeddah.ask: cf620cbb7b5d
-  port.jeddah.ask.result: 66fa13d1fbc6
+  port.jeddah.ask.result: 609dc1e48764
   port.jeddah.finish: fb11f1973a39
   port.jeddah.finish.result: fb1d68d59783
   port.jeddah.labor: f260ca61b998
-  port.jeddah.labor.result: 20b9bd59f382
+  port.jeddah.labor.result: ef8d29bbeeab
   port.jeddah.later: 8c94386b0511
   port.jeddah.order: a09fc96c4d1d
   port.jeddah.return: 976c7b3803f7
-  port.jeddah.scene: 7effb75bac71
+  port.jeddah.scene: 65addff1c028
   port.jeddah.sell: 34e0ba42c2d6
-  port.jeddah.sell.result: c61f1c463b60
+  port.jeddah.sell.result: d2deb9cc068b
   port.jeddah.story: d1dbc3b7b8de
-  port.jeddah.terms: 3f8530875cb9
+  port.jeddah.terms: 51284cc33f31
 ---
 
 ## city.jeddah.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.jeddah.ask.result
 
-你在图上标出了默伽（麦加）。
+领队把往麦加的沿途宿地一处处念给你。你才写完，他已经又念起了人名，念到“优素福”却停了下来。
 
 ## port.jeddah.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.jeddah.labor.result
 
-打烊时，秤盘上放着你的工钱。
+称完一天行李，掌柜把一银交给你。领队核过姓名，把最后一只水囊从自己肩上摘下来还给失主。
 
 ## port.jeddah.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.jeddah.scene
 
-领队喊了一声优素福。三个人同时站起来，只有一个人带着约好的水囊。领队低头看看纸，“糟了，骆驼只订了一头。”
+领队喊优素福，三个人同时站起来，只有一个带了约好的水囊。领队翻开名册，连拍三下脑门。“昨夜以为是一个人报了三回名，把后两个都划了。骆驼也只订了一头。”
+
+他愿出两银请你去别队问空位。三人已开始商量，能不能把行李并一并。
 
 ## port.jeddah.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.jeddah.sell.result
 
-掌柜划掉了这笔订单。
+掌柜验过棉布付清了钱。领队把最长的一条留给自己，还要在名字后面写上队伍的去向。
 
 ## port.jeddah.story
 
 三个优素福
 
 ## port.jeddah.terms
+
+行李堆里有几只水囊拿错了。领队要买棉布裁成长条，把每个人的名字写上去。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

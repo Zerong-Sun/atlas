@@ -39,7 +39,7 @@ Ask the way to Cambaet
 
 ## port.bharuch.ask.result
 
-You mark Cambaet on the map.
+The river crew gives half the directions, the seagoing crew the rest. On one chart the marks finally make a clear route to Cambaet.
 
 ## port.bharuch.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.bharuch.labor.result
 
-Your pay sits on the scales at closing.
+When the ship leaves you collect your wage. A shake of the seller's sieve dusts your purse white too.
 
 ## port.bharuch.later
 
@@ -71,7 +71,9 @@ Signed in blue
 
 ## port.bharuch.scene
 
-Half the unpacker's forefinger is blue. The cloth dealer wants to know which indigo bale leaks. “I forgot where I stopped,” says the man.
+An unpacker has half a blue forefinger. The dealer dives among the bales. “White cloth goes aboard next. Which indigo bag leaks?”
+
+The man recalls hooking a damp seam. Two silver to find it, but the crew wants the white cloth out of reach first.
 
 ## port.bharuch.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.bharuch.sell.result
 
-The buyer crosses the order off the list.
+The keeper checks the sugar, pays and seals the ship's share with a note on the lid. “Open when the tide comes.”
 
 ## port.bharuch.story
 
 A blue fingertip
 
 ## port.bharuch.terms
+
+The farewell cakes come on two trays. The river crew took theirs. The sea crew waits another tide and needs fresh sugar to sprinkle then.
 
 One lot of Sugar wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

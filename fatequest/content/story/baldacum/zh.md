@@ -2,7 +2,7 @@
 unit: baldacum
 lang: zh
 source: en
-source_rev: 24028a1d6a17
+source_rev: a4aa0d10a77e
 status: draft
 notes: >
   据游记中的城市风物取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/。
@@ -31,15 +31,15 @@ stamps:
   ev.baldacum.b.title: 1c8b7861d1a2
   ev.baldacum.c.body: e39438abaaa7
   ev.baldacum.c.title: 11038facbbb7
-  ev.baldacum.entry.body: 2017ed43228b
+  ev.baldacum.entry.body: 34c0e9f4afce
   ev.baldacum.entry.title: 4a218d567509
   ev.ev_baldacum_entry.choice_1_result: 51b560351c55
   ev.ev_baldacum_entry.choice_2_result: 8d4d6f124a94
   ev.ev_baldacum_entry.choice_3_result: 75c92f24c150
   ev.ev_baldacum_mentor_bazi.choice_1_result: 63dce1b93d47
-  ev.ev_baldacum_mentor_bazi.choice_2_result: a5427a804254
+  ev.ev_baldacum_mentor_bazi.choice_2_result: b12a384dbd59
   ev.ev_baldacum_mentor_bazi.choice_3_result: 8dd0fbca8c5d
-  ev.ev_baldacum_mentor_geomancy.choice_1_result: a888c214151d
+  ev.ev_baldacum_mentor_geomancy.choice_1_result: 02301edcc5f3
   ev.ev_baldacum_mentor_geomancy.choice_2_result: 0c4ef3bd10e1
   ev.ev_baldacum_geomancy_court.choice_1_result: 71d965d033ab
   ev.ev_baldacum_geomancy_court.choice_2_result: 62b78dc31be9
@@ -70,7 +70,7 @@ stamps:
   ev.ev_baldacum_consequence_b_resolution.title: 1724b520f178
   ev.ev_baldacum_consequence_b_resolution.body: 975cc8a29177
   ev.ev_baldacum_consequence_b_resolution.choice_1: 2419f05be95a
-  ev.ev_baldacum_consequence_b_resolution.choice_1_result: b0480ecdcfaa
+  ev.ev_baldacum_consequence_b_resolution.choice_1_result: 256765017bc5
   ev.ev_baldacum_a_followup.title: c9a0c81cb107
   ev.ev_baldacum_a_followup.body: c90bce6016fe
   ev.ev_baldacum_a_followup.choice_1: c7b6f5483fd0
@@ -88,13 +88,13 @@ stamps:
   ev.ev_baldacum_b_followup.choice_3: 9d78bec0cf12
   ev.ev_baldacum_b_followup.choice_3_result: 63e76ae05f5f
   ev.ev_baldacum_c_followup.title: df73c55a668c
-  ev.ev_baldacum_c_followup.body: 03d133db6cf4
+  ev.ev_baldacum_c_followup.body: dd7e924120f4
   ev.ev_baldacum_c_followup.choice_1: 2f52391f6d1c
   ev.ev_baldacum_c_followup.choice_1_result: eda52957b221
   ev.ev_baldacum_c_followup.choice_2: e4bd2b8d4b10
   ev.ev_baldacum_c_followup.choice_2_result: 70d2d1e9205a
   ev.ev_baldacum_c_followup.choice_3: 267dc3b8566c
-  ev.ev_baldacum_c_followup.choice_3_result: 60df3841714a
+  ev.ev_baldacum_c_followup.choice_3_result: e8af179bd484
   ev.ev_baldacum_mentor_followup.title: 0662b948dc5b
   ev.ev_baldacum_mentor_followup.body: 677d10558b33
   ev.ev_baldacum_mentor_followup.choice_1: 86fa11928304
@@ -102,7 +102,7 @@ stamps:
   ev.ev_baldacum_mentor_followup.choice_2: e324c8cb3866
   ev.ev_baldacum_mentor_followup.choice_2_result: 2bc522cb0a37
   ev.ev_baldacum_mentor_followup.choice_3: 59151e784b06
-  ev.ev_baldacum_mentor_followup.choice_3_result: 62dd79b73bae
+  ev.ev_baldacum_mentor_followup.choice_3_result: 6646e5100ce9
   ev.ev_baldacum_mentor_geomancy_followup.title: f2360b432595
   ev.ev_baldacum_mentor_geomancy_followup.body: 668693b9de42
   ev.ev_baldacum_mentor_geomancy_followup.choice_1: db782a6e778e
@@ -242,6 +242,8 @@ stamps:
 
 岸上三个人齐声叫好。她赶紧把一包大马士革钢拖到你脚边。“买钢吗？他们答应过，箱子碰岸以前，能拿现钱赎船。”
 
+她指了指岸上那三个人。“昨晚他们合抬着箱子来跟我赌。谁出的主意，连谁是箱主，我到现在也没闹明白。”
+
 ## ev.baldacum.entry.title
 
 逆流而上的箱子
@@ -264,7 +266,7 @@ stamps:
 
 ## ev.ev_baldacum_mentor_bazi.choice_2_result
 
-你给沙盘师 80 银，学了十天。到最后，闭着眼也能在沙面上点出一排印子。难的是睁眼以后。
+你给沙盘师 80 银，学了十天。你在沙上点出几行印子，再两两划去看余数。他女儿天天守在盘边，今天忽然拉你袖子。“趁我爹还没数完，快把这一盘画下来！”
 
 ## ev.ev_baldacum_mentor_bazi.choice_3_result
 
@@ -272,7 +274,7 @@ stamps:
 
 ## ev.ev_baldacum_mentor_geomancy.choice_1_result
 
-你付了 80 银。十天里，点沙、分组、辨奇偶，最费功夫的一步是把蚂蚁请出去。
+你付了 80 银。十天里，点沙、分组、辨奇偶，最费功夫的一步是把蚂蚁请出去。最后一课，他女儿把你的纸挪到沙盘边，手里还拿着半块甜饼。
 
 ## ev.ev_baldacum_mentor_geomancy.choice_2_result
 
@@ -406,7 +408,7 @@ stamps:
 
 ## ev.ev_baldacum_consequence_b_resolution.choice_1_result
 
-图上小小的木箱标着一处浅滩。你刚收起图，老人就问：“明天想不想挣点钱？”
+木箱旁有行小字，说旧埠藏得下两个牵线人。你把图翻过来，背面写着几场赌局分给画图人的钱。老人凑过来问，“明天想不想挣一份？”
 
 ## ev.ev_baldacum_a_followup.title
 
@@ -486,11 +488,9 @@ stamps:
 
 ## ev.ev_baldacum_c_followup.body
 
-说书人的女儿把一张纸铺到桌上。“这是他们家的名字。看最底下一行。”
+说书人的女儿摊开一张家谱。“抬箱的是我姑母那家人。最小的孩子记了两个生辰，一个出世的日子，一个开箱的日子。姑母说，围城时孩子躲在箱里睡着了。船工却说，那只箱子轻得一只手就提得动。”
 
-最小的孩子有两个生辰。一个是出世的日子，一个是开箱的日子。
-
-“姑母说，那孩子在箱子里睡过了半场围城。可船工说，箱子上船时轻得很。”
+她把两份口述分开放好。“他们说的，会不会是两段路？”
 
 ## ev.ev_baldacum_c_followup.choice_1
 
@@ -514,7 +514,7 @@ stamps:
 
 ## ev.ev_baldacum_c_followup.choice_3_result
 
-隔天说书人开讲，把桌上那只箱子留给女儿。她把两张纸分放在箱盖两头。
+你们抄到“开箱”那一行，才发觉姑母写的是河门口，船工说的却是船上。次日女儿把两张纸照先后排开。“只差一位见过孩子下地的人了。”
 
 ## ev.ev_baldacum_mentor_followup.title
 
@@ -552,7 +552,7 @@ stamps:
 
 ## ev.ev_baldacum_mentor_followup.choice_3_result
 
-第二天，一家人捧着新历页回家。街坊都来找你，想知道自家还欠多少船钱。
+老妇人说清了，临上船那阵还没生，过了河才有孩子的第一声啼哭。你按她记得的鸡鸣时分另排一张。次日摆渡人把旧历也抱回家。“娘，往后我只说您一个人撑了两个人过河。”
 
 ## ev.ev_baldacum_mentor_geomancy_followup.title
 

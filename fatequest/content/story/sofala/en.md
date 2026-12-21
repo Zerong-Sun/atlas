@@ -31,7 +31,7 @@ Sound the bar again and warn the following boats
 
 ## port.sofala.act1.result
 
-The last boat clears the bar at dusk. Paddles drum on the bank. The pilot says half the applause is yours.
+You wet both lines and take fresh soundings in three places. Only the outer channel is deep enough. You signal with an oar. The last laden ship enters safely at dusk. The pilot says half the drumming on shore is for you.
 
 ## port.sofala.ask
 
@@ -39,7 +39,7 @@ Ask the way to Kilwa Kisiwani
 
 ## port.sofala.ask.result
 
-You mark Kilwa Kisiwani on the map.
+Once the sounder is ashore he marks the way to Kilwa Kisiwani, circling the mouth. “That's what I can draw. Check the depth again the day you leave.”
 
 ## port.sofala.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.sofala.labor.result
 
-Your pay sits on the scales at closing.
+You earn one silver by closing time. The first seller in line has already delivered his salted fish.
 
 ## port.sofala.later
 
-The pilot has a new apprentice to mind the sounding line. Water drips from the boy’s shirt.
+The pilot gives his apprentice the line with orders to check it against the rod before use. Afraid the knots will shift if they dry, the boy stuffs the wet coil down his shirt. A puddle spreads at his feet.
 
 ## port.sofala.order
 
@@ -81,12 +81,14 @@ Deliver one lot for 10 silver
 
 ## port.sofala.sell.result
 
-The buyer crosses the order off the list.
+As the keeper pays, the fish seller scatters the first handful of salt. Ship's cooks waiting for supplies crowd round.
 
 ## port.sofala.story
 
 Knots on a wet line
 
 ## port.sofala.terms
+
+Two more ships await deeper water. A fish seller needs salt before the catch spoils. The keeper moves his fish into shade.
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

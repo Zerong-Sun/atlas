@@ -39,7 +39,7 @@ Ask the way to Algiers
 
 ## port.bejaia.ask.result
 
-You mark Algiers on the map.
+The clerk clears a row on his board and lays out the coastal route to Algiers. When you finish copying he returns the stones to his sums.
 
 ## port.bejaia.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.bejaia.labor.result
 
-Your pay sits on the scales at closing.
+After collecting your wage you retrieve a bead by the table leg. The clerk nails a lip around the edge.
 
 ## port.bejaia.later
 
@@ -71,7 +71,9 @@ Counters in a shoe
 
 ## port.bejaia.scene
 
-A clerk lays out a counting board. A child winks and picks up a pebble from your feet. “Which column?”
+The clerk finishes tallying ships. A boy picks a pebble off his shoe. “Sir, how many sacks fell off?”
+
+The clerk freezes. “Wrong column, ten sacks become one. I’ll pay to redo today’s figures. Or take him to count the actual cargo.”
 
 ## port.bejaia.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 10 silver
 
 ## port.bejaia.sell.result
 
-The buyer crosses the order off the list.
+The clerk tests a few beads. His first calculation is the amount the keeper owes you, paid on the spot.
 
 ## port.bejaia.story
 
 One counter too many
 
 ## port.bejaia.terms
+
+The clerk's counting stones look just like the gravel underfoot. Bright glass beads would be easier to find if dropped.
 
 One lot of Glass bead wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

@@ -49,11 +49,11 @@ for (const [id, events] of [...arcs].sort(([a],[b]) => a.localeCompare(b, "en", 
 }
 function table(headers,rows) {
   for (const row of [headers, headers.map(()=>"---"), ...rows]) {
-    console.log("|"+row.map(v => v.replaceAll("|","\\|")).join("|")+"|");
+    console.log("|"+row.map(v => v.replaceAll("\n\n","<br><br>").replaceAll("\n","<br>").replaceAll("|","\\|")).join("|")+"|");
   }
 }
 console.log("# 五城远行逐线复核\n");
-console.log("含剧透。每列数字依次为同一条线四个末幕中，正文、行动按钮、结果各有几种不同写法。逐字比较只筛查重复，仍需核对人物与因果。\n");
+console.log("含剧透。每列数字依次为同一条线四个末幕中，正文、行动按钮、结果各有几种不同写法。逐字比较只筛查重复。人物动机、物件去向与核对方法见[剧情验收](qa/story_continuity.md)。\n");
 table(["编号","首幕","路线","中文","英文","下一步"],lines);
 console.log("\n## 全部末幕（"+queue.length+" 场）\n");
 console.log("首个字母对应第一城的选择，第二个字母对应第四城的选择，a 或 c 为第一项，b 或 d 为第二项。对照[陆路及南海线](../content/story/voyages/)与[沿海线](../content/story/coast-voyages/)。\n");

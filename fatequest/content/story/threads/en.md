@@ -11,7 +11,7 @@ An Order for the West Window
 
 ## ev.thread.cacanfu_return.body
 
-The buyer returns with a paper window. His bedridden daughter wants deer that move.
+Word reaches the buyer that the deer come out in slanting light. His litter returns with a window frame strapped on top. “My girl’s laid up. Stretch this across the west window opposite her bed and she’ll see deer every afternoon. Let her try from the litter first.”
 
 ## ev.thread.cacanfu_return.c0
 
@@ -29,7 +29,9 @@ Huai’s Hidden Pattern
 
 ## ev.thread.cacanfu.body
 
-Huai inherited her husband’s loom. Her first brocade came back. “They ordered deer. Can you find one?”
+The buyer drops the brocade in Huai’s lap. “My girl asked for nine deer. All I see is trees.”
+
+It’s her first job on her late husband’s loom. She needs the money to pay for the silk. She pokes a hole in the window paper. “I saw them at sundown yesterday. Help me get the light right on the gold thread.”
 
 ## ev.thread.cacanfu.c0
 
@@ -73,11 +75,11 @@ Gauges in the Reeds
 
 ## ev.thread.cachanfu_return.body
 
-The old man brings back a muddy pole. “Your mother marked that shoal. The river’s back in its old bed.”
+The old man drags a muddy pole ashore. “See where your mother cut the water marks? Saw these old tops sticking out yesterday, so I put in two fresh rows. River’s back in its old bed. Here, Stone. I’ll show you where to cut.”
 
 ## ev.thread.cachanfu_return.c0
 
-Steady the boat for Shitou
+Steady the ferry for Stone
 
 ## ev.thread.cachanfu_return.c0.end
 
@@ -91,7 +93,9 @@ Stone’s Empty Ferry
 
 ## ev.thread.cachanfu.body
 
-Stone grew up on his father’s ferry. Today the old man took it across empty. “He still thinks Mother waits over there.”
+Stone nearly runs into the water after the empty ferry. “Father! The landing moved years ago!”
+
+His late mother used to mark a safe course with bamboo poles whenever the river shifted. Now poles have appeared among the reeds again. “He’ll think she’s still over there waiting for him. Help me call him back!”
 
 ## ev.thread.cachanfu.c0
 
@@ -135,7 +139,7 @@ The Whistling Sack
 
 ## ev.thread.caiju_return.body
 
-A broken flute pierces a sack. Rice runs through it into a crack beneath the boards.
+As the bow dips, the sacks squeeze together and a little pipe whistles again. Mancang parts the sacks. “There’s the flute I stepped on last month!” Rice trickles down the pipe into a crack between the planks.
 
 ## ev.thread.caiju_return.c0
 
@@ -143,7 +147,7 @@ Plug the hole with cloth
 
 ## ev.thread.caiju_return.c0.end
 
-You plug the hole. Mancang joins the broken pipe to his own and plays a terrifyingly deep note.
+You hold the tear while a sailor plugs it. Mancang pulls the broken flute out and showers his feet with rice. Joined to his new flute the empty pipe makes a startlingly low note. “That’ll be our signal to stop.”
 
 Route  ·  Chinghianfu
 
@@ -153,7 +157,7 @@ Mancang’s Flute
 
 ## ev.thread.caiju.body
 
-Mancang once played in a theatre. Now he calls time on grain boats. “When I play, somebody below plays back. Listen!”
+Mancang puts down his flute. A thin whistle lingers in the hold. “Ever since I left the stage to call time on this grain boat, the men think I make everything up. Listen. Every time she rocks someone down there pipes along. We can’t tip another load onto a stowaway!”
 
 ## ev.thread.caiju.c0
 
@@ -215,7 +219,9 @@ Dongqing’s Thirteenth Gate
 
 ## ev.thread.cambaluc.body
 
-Dongqing has toured all twelve gates with her troupe. She painted a thirteenth. “Master says we can’t play Homecoming till we find it.”
+Dongqing plays a girl coming home after years away. She’s painted all twelve city gates where her troupe has performed. Her master added a little door in one corner.
+
+“He says I walk home all wrong. I have to step through that door once to see why. Look, there’s a fritter stall beside it. Who’d know the place?”
 
 ## ev.thread.cambaluc.c0
 
@@ -223,7 +229,7 @@ Wheel the scenery out among the drivers · Standing +1
 
 ## ev.thread.cambaluc.c0.end
 
-Half the street gathers. Every driver swears you’ve brought him home.
+The fritter seller elbows through the crowd. “Left out my mole, did he? Come on, I’ll take you there. Only the sill’s still standing.”
 
 Next stop — The High Sill.
 
@@ -277,7 +283,9 @@ Ansheng’s Half Wick
 
 ## ev.thread.campichu.body
 
-Ansheng supplies two congregations and never gives credit. Tonight he cuts his last bundle in half. “My sister made promises at both.”
+Ansheng supplies lamps to shops at both ends of the street, cash in hand. His sister has just borrowed two rows of lamps in his name and vowed to keep them burning till dawn.
+
+He snips his last bundle of wicks in two. “That’ll barely last till midnight. Can you find some more? Or find out what on earth she’s praying for?”
 
 ## ev.thread.campichu.c0
 
@@ -321,7 +329,7 @@ A Trace of Smoke
 
 ## ev.thread.chinangli_return.body
 
-Half a scorched sail lines the sacks. Xiaoman sniffs your sleeve. “Cinnamon this time.”
+The boatman unpicks a sack and pulls out a scorched piece of sail. “Padding against wear.” In a clean sack the pepper smells like pepper again. Xiaoman leans towards your sleeve. “Wait. Have you got cinnamon in there?”
 
 ## ev.thread.chinangli_return.c0
 
@@ -339,7 +347,9 @@ Xiaoman’s Nose
 
 ## ev.thread.chinangli.body
 
-Xiaoman once judged spices for a merchant house. Since her illness everything smells burnt. “And the first pepper lands today.”
+Xiaoman bites down hard on a peppercorn. “Plenty of bite. All I smell is smoke.”
+
+It’s her first day buying spices for the firm after a long illness. The boatman wants her signature. “I sign, I pay for scorched goods. I refuse, what if it’s my nose? Help me check the sacks.”
 
 ## ev.thread.chinangli.c0
 
@@ -383,7 +393,7 @@ The Pattern Afloat
 
 ## ev.thread.chinghianfu_return.body
 
-Xiang drops the pattern in the river. Fish and reflection touch nose to nose.
+A gust takes the paper pattern. It lands nose to nose with a red carp nibbling at the paper. Xiang slaps her forehead. “Two sons, bought everything in twos down to the buttons. Why am I being so stingy with fish?”
 
 ## ev.thread.chinghianfu_return.c0
 
@@ -401,7 +411,7 @@ Xiang’s Two-Sided Fish
 
 ## ev.thread.chinghianfu.body
 
-Xiang raised two sons weaving bridal clothes. “The bride wants the fish swimming home. The groom wants it heading out to the river.”
+Xiang raised two sons weaving bridal clothes. Now her younger boy is marrying and she’s stuck on the boat curtain. “The bride wants the fish swimming home to her mother. My lad wants it leading them out onto the river. Their houses are a bend apart. Hold up the pattern and let’s try both views.”
 
 ## ev.thread.chinghianfu.c0
 
@@ -445,7 +455,7 @@ Breakfast for the Night Shift
 
 ## ev.thread.chinginju_return.body
 
-Six muddy well cleaners dare not dirty the floor. The youngest offers a string of polished coins.
+At lamplight six well cleaners hold out their spoons. The youngest produces a string of scrubbed coins. “People draw water all day. We go down at night. Just got up, so Granny calls this breakfast. Too much mud on our boots to come in.”
 
 ## ev.thread.chinginju_return.c0
 
@@ -463,7 +473,9 @@ Tao’s Cold Hearth
 
 ## ev.thread.chinginju.body
 
-Tao inherits her mother-in-law’s stall and lets the fire die. “Six extra bowls every day. Today I’ll see who eats them.”
+Tao takes over her mother-in-law’s porridge stall. Every day the books show six bowls more cooked than sold. She lets the fire die and stands guard over yesterday’s six empty bowls. “Before she went home she said to save some for the early shift. It’s noon. Where are they?”
+
+Regulars are tapping their bowls outside.
 
 ## ev.thread.chinginju.c0
 
@@ -507,7 +519,7 @@ Fish Under the Lost Bridge
 
 ## ev.thread.coigangiu_return.body
 
-A net trails from the posts to Pu’s own family boat.
+A fishing net hangs between the old piles. One end has snagged under the hull. The other trails back to Pu’s family skiff. His father crouches there, rope in hand. “Just came along to see if you’d stop.”
 
 ## ev.thread.coigangiu_return.c0
 
@@ -525,7 +537,7 @@ Pu’s Straw Sandals
 
 ## ev.thread.coigangiu.body
 
-Pu takes command for the first time. “Shoes off. Father said to listen through our feet.”
+On his first trip in command Pu tells everyone to take their sandals off at the broken bridge. Accused of stealing shoes, he flings his own ashore. “Father says there are still piles down there. You feel the first brush in your soles. Try it, please, one more push could stove us in!”
 
 ## ev.thread.coigangiu.c0
 
@@ -569,7 +581,9 @@ The Borrowed Robe
 
 ## ev.thread.coiganju_return.body
 
-Shuangxi examines his robe. “The boss lent it to me. Said it was cold.”
+An old porter points to Shuangxi’s red cuff. “Wear that, you take delivery for the boss. Hand to nose means the whole lot. Your boss always says we’re slow unloading.”
+
+Shuangxi examines the borrowed robe. “All he said was it looked chilly.”
 
 ## ev.thread.coiganju_return.c0
 
@@ -587,7 +601,9 @@ Shuangxi’s Silent Bid
 
 ## ev.thread.coiganju.body
 
-After ten years running errands Shuangxi gets his first deal. “I scratched my nose. They unloaded three boats of cloth for me!”
+After ten years running errands Shuangxi has been lent a fine robe and sent to buy half a boatload of cloth on his own.
+
+“Too loud for words, so they bid by signs. I scratched my nose and they gave me three boatloads! Can you work out what I bid?”
 
 ## ev.thread.coiganju.c0
 
@@ -649,7 +665,7 @@ Sari’s Shadow
 
 ## ev.thread.etzina.body
 
-Sari has trained hawks since childhood. “Mine follows your shadow today. What are you hiding?”
+Sari, the camel herder, shoos a hawk off your shoulder. “Stole my dried meat as a chick. Whenever it follows anyone I can always find food on them. Today it’s watching the shadow at your feet. Can we see what’s in your pack?”
 
 ## ev.thread.etzina.c0
 
@@ -667,7 +683,7 @@ Lead the hawk round the oasis · 1 day
 
 ## ev.thread.etzina.c1.end
 
-At dusk you stop. A little shadow keeps running.
+Near sunset Sari asks you to stand still. A little shadow still moves beside your feet. Two ears poke out of the rolled felt, twitch and vanish inside.
 
 Next stop — Ears Under the Felt.
 
@@ -693,7 +709,9 @@ Who Threw First
 
 ## ev.thread.fuju_return.body
 
-His apprentice admits throwing a counterfeit in earlier. “I thought it would upset you.”
+The apprentice hands over both lines. “Someone’s selling fakes with our mark. I thought you’d be furious, Master. I switched in a good one as I tied the cord and dropped the fake too.”
+
+San holds out his hand for a knife. “Fetch both. The fish buyers need to see this.”
 
 ## ev.thread.fuju_return.c0
 
@@ -711,7 +729,7 @@ Uncle San’s Floating Scales
 
 ## ev.thread.fuju.body
 
-San has made scales half his life. He flings a weight into the river. “They call me a cheat. Watch it float!”
+A fish seller brings San a weight with his shop mark. “Every load comes up one fish short at home.” San’s made scales half his life. His apprentice ties on a cord. San tosses the weight into the river. “Says I’ve wrapped a bit of wood in tin. Watch whether it floats!”
 
 ## ev.thread.fuju.c0
 
@@ -719,7 +737,7 @@ Call the boatmen as witnesses · Standing +1
 
 ## ev.thread.fuju.c0.end
 
-It sinks. You clear San’s name. He stamps in frustration.
+The weight sinks. The boatmen vouch for San. He stamps his foot. “Who was so keen to tie that cord for me? What’s this second line doing on it?”
 
 Next stop — Who Threw First.
 
@@ -755,7 +773,7 @@ A Tear in the Cloud
 
 ## ev.thread.kenjanfu_return.body
 
-The mill’s new sack has split. Flour streams from under the eaves.
+A flour sack has split. Every time the miller opens up, a draught carries flour over the eastern trees. Chun sends the children west and grabs the miller. “Keep still! One nod and we’ll have another blizzard.”
 
 ## ev.thread.kenjanfu_return.c0
 
@@ -773,7 +791,9 @@ Spring Snow
 
 ## ev.thread.kenjanfu.body
 
-Chun has raised silkworms for twenty years. Today she bars the gate. “Snow on the leaves. In May!”
+Chun stops the children, baskets in hand. “Look under the leaves. Snow overnight? In May?”
+
+In twenty years keeping silkworms she’s never seen this white dust. The trays are nearly bare. She needs your help tracing the dust so she’ll know which trees she can still pick from.
 
 ## ev.thread.kenjanfu.c0
 
@@ -817,7 +837,7 @@ The Wrong Word
 
 ## ev.thread.kinsay_return.body
 
-The laundress once sewed costumes for the troupe. “Teacher, what’s the right word?”
+The washerwoman used to sew costumes. “Mistress Gui! I learnt that song behind the curtain. Everyone was laughing so loud all I caught was ‘fish.’ How does it go?”
 
 ## ev.thread.kinsay_return.c0
 
@@ -825,7 +845,7 @@ Keep the boat steady
 
 ## ev.thread.kinsay_return.c0.end
 
-You hold the boat steady. Gui sings it three times and gets it wrong three different ways.
+You steady the boat. Gui sings fish, then shrimp. On the third try the girl beats her to it with a crab. Gui nearly laughs herself overboard. “The moon! It’s the moon!”
 
 Route  ·  Yanjing / Dadu (Beijing)
 
@@ -835,7 +855,7 @@ Gui’s Echo
 
 ## ev.thread.kinsay.body
 
-Gui left the theatre boats to ferry passengers. “Somebody sang my old part under the bridge last night. Even my mistakes.”
+Gui takes your fare but keeps the ferry under the bridge. “On the theatre boats I once sang ‘fish in the willow’ instead of ‘moon in the willow.’ Six months they laughed. Last night I heard that fish climb the tree again. Listen up front for me. Which boat’s got my old friend?”
 
 ## ev.thread.kinsay.c0
 
@@ -879,7 +899,7 @@ A Listener Next Door
 
 ## ev.thread.linju_return.body
 
-An old tailor next door can barely walk. He waits for travellers’ tales.
+The old tailor next door can’t climb up to the window. A squeak means a visitor, so he coughs for company. “Last time you went inside just when the ship struck the reef. It’s been a fortnight. Did the man make it ashore?”
 
 ## ev.thread.linju_return.c0
 
@@ -897,7 +917,9 @@ Qiu’s Bench
 
 ## ev.thread.linju.body
 
-Qiu is a lifelong carpenter with a squeaking bench. “Every squeak brings a cough from next door.”
+Qiu the carpenter lays his plane on a bench. “Six months it’s squeaked. Time I fixed my own furniture.”
+
+You sit. The bench squeaks. Someone coughs outside. Qiu whispers, “Every time. Help me work out which leg’s bothering them.”
 
 ## ev.thread.linju.c0
 
@@ -959,7 +981,9 @@ Min’s Handprint
 
 ## ev.thread.mien.body
 
-Min’s family has fired bricks for generations. She seizes one. “My daughter’s last print. Don’t wall it in.”
+Three generations of Min’s family have fired bricks. Each birthday her daughter pressed a hand into fresh clay. The carter has loaded the bridal keepsakes for somebody’s wall.
+
+Min snatches one off the cart. “This is the last one before she left home. Help me find the rest. I’ve a wedding feast to catch!”
 
 ## ev.thread.mien.c0
 
@@ -977,7 +1001,7 @@ Search the kiln for its companions · 1 day
 
 ## ev.thread.mien.c1.end
 
-By the second firing you find ever larger hands leading to the gate.
+By the second firing you’ve found prints of every size, enough to reach the kiln door. Min picks out last year’s brick. “You can even see the bandage on her little finger.”
 
 Next stop — The Last Small Brick.
 
@@ -1003,11 +1027,11 @@ Behind the Teahouse
 
 ## ev.thread.nanghin_return.body
 
-The lad saves weak tea to cook rice. “It was all Mother could eat when she was ill.”
+In the teahouse yard the apprentice catches the last weak brew in the old pot. “Tea rice was all Mother would eat when she was ill. Wanted to see if anyone else liked it. I thought you might say no, so I borrowed the old pot.”
 
 ## ev.thread.nanghin_return.c0
 
-Serve Granny Liu
+Serve Willow a bowl
 
 ## ev.thread.nanghin_return.c0.end
 
@@ -1021,7 +1045,7 @@ Willow’s Two Pots
 
 ## ev.thread.nanghin.body
 
-Willow once cooked for rich merchants. Now she sells rice. “One sack, two smells. Who swapped my pots?”
+Willow once cooked for rich merchants. Now she runs a rice stall by a teahouse. Today her apprentice split one sack between two pots. One smells of tea. “He swears he brought all the water in one trip. When did my one-handled pot learn to brew? Try it. Shall we do this again tomorrow?”
 
 ## ev.thread.nanghin.c0
 
@@ -1065,7 +1089,9 @@ The Willow Wager
 
 ## ev.thread.paukin_return.body
 
-Drivers wager on who can go a day without reversing. Guisheng’s daughter earns more holding stakes than her father does driving.
+Guisheng’s daughter explains the wager. “Back up and the rest split your pay. I keep watch for a copper a purse.”
+
+The drivers stuck in the lane hear this. Will the gentlemen taking bets also cover their lost wages?
 
 ## ev.thread.paukin_return.c0
 
@@ -1083,7 +1109,9 @@ Guisheng’s Toll
 
 ## ev.thread.paukin.body
 
-Guisheng grew up driving carts. Now he refuses to back up. “Past that willow and I lose my pay.”
+Two carts meet in a narrow lane. Drivers shout. Guisheng wedges a stone under his wheel. “Two steps back would do it, I know. But back up to that willow and I lose my pay. Help him swing his cart sideways?”
+
+A little girl by the willow draws circles on the bark in charcoal.
 
 ## ev.thread.paukin.c0
 
@@ -1127,7 +1155,7 @@ A Wedding in Longevity Lane
 
 ## ev.thread.saianfu_return.body
 
-The groom’s grandmother knows it at once. “He owes me a pot of rice. The pot was a gift!”
+The groom’s grandmother lives in Longevity Lane. She spots her mark on the pot and catches old Shi by the arm. “During the siege you came begging for porridge, babe in arms. Promised me a feast when she married. You owe me dinner. The pot was a gift!”
 
 ## ev.thread.saianfu_return.c0
 
@@ -1189,7 +1217,7 @@ A Hollow Willow Rod
 
 ## ev.thread.siju_return.body
 
-Liu splits the handle. Inside is a whistle his little brother carved. “He says it’s to soothe the baby.”
+Liu squeezes the handle and rocks the cradle. Silence. He splits the hollow willow rod. His brother has slipped a whistle inside. “Sounded just like an oriole when I blew it. Why’d you weave right over the air hole?”
 
 ## ev.thread.siju_return.c0
 
@@ -1255,11 +1283,11 @@ The mirror seller finds the lease. Two tenants, one stand, a morning shift and a
 
 ## ev.thread.sindafu_return.c0
 
-Set up the breakfast stall
+Set up Chuntao’s morning stall
 
 ## ev.thread.sindafu_return.c0.end
 
-You set up the morning stall. Chuntao angles a mirror over the water so girls in boats can pick a style.
+You set up Chuntao’s morning hairdressing stall. She turns the first mirror towards the river so the girls on the boats can choose a style. “If you want another look after noon, buy one from this gentleman.”
 
 Route  ·  Mien
 
@@ -1269,7 +1297,9 @@ Chuntao’s Half Shop
 
 ## ev.thread.sindafu.body
 
-“Master left me the shop too.” Chuntao carries a chest of combs. Nobody remembers the shop. “Where did I spend my apprenticeship then?”
+Chuntao returns with a chest of combs to claim her master’s shop. Nobody remembers a hairdresser. “Then where did I spend my apprenticeship?”
+
+The map inside the lid shows the third bridge post. A row of mirrors shines there now. “I used to start before dawn and leave by noon. Never saw this mirror seller.”
 
 ## ev.thread.sindafu.c0
 
@@ -1313,7 +1343,9 @@ The Red Cord Players
 
 ## ev.thread.sinju_return.body
 
-The manager is frantic. “What I sent Camel was the pay for leading a camel!” The porter knows that voice. His old fellow apprentice.
+The troupe’s name on the red halter brings the showman running. “I told the boy to take Camel his pay for leading a camel! Come sing with us again?”
+
+Camel knows that voice from his apprentice days. “Who taught it to kneel whenever anyone calls me?”
 
 ## ev.thread.sinju_return.c0
 
@@ -1331,7 +1363,9 @@ A Camel on the Quay
 
 ## ev.thread.sinju.body
 
-“It knows me. I don’t know it.” A porter nicknamed Camel has just taken delivery of a real one. Freight prepaid.
+Camel earned his nickname leading camels on stage. Now he carries loads on the quay. This morning a boy handed him a real camel. “Showman says it’s for Camel!” Then he ran.
+
+The beast kneels across the gangplank. “It knows me. I don’t know it. Help me find whoever tied this red halter.”
 
 ## ev.thread.sinju.c0
 
@@ -1375,7 +1409,7 @@ The Mill Echo
 
 ## ev.thread.sinjumatu_return.body
 
-The mill girl knows the whole song. Han opens his mouth to praise her. All he manages is a moo.
+A “Heave!” from the mill window brings both teams into step. The apprentice leans out. “I sing along every day. One boat takes just as long as a measure of wheat.” Han tries to praise her. Out comes a moo.
 
 ## ev.thread.sinjumatu_return.c0
 
@@ -1393,7 +1427,9 @@ A Lost Voice at the Lock
 
 ## ev.thread.sinjumatu.body
 
-“Call this last haul for me.” Old Han traces the tune on your palm. He once drove cattle. Every note looks like horns.
+The lock opens just as Old Han loses his voice. Without his hauling song the crews on opposite banks pull against each other.
+
+“Call this last haul for me. Horns up, pull. Down, breathe.” He once herded cattle. Even the tune he draws on your palm is all pairs of horns.
 
 ## ev.thread.sinjumatu.c0
 
@@ -1455,7 +1491,7 @@ Jinniang’s Reversed Flowers
 
 ## ev.thread.suju.body
 
-“Which way is that bird flying?” With her sight fading, Jinniang teaches her granddaughter by touch. From opposite ends they disagree.
+“Which way is that bird flying?” Jinniang’s sight is fading. She teaches her granddaughter by touch. Their buyer wants a swallow flying indoors to welcome a traveller home. They feel opposite ends and disagree. “Look for us. Once we cut the door curtain there’s no putting it back.”
 
 ## ev.thread.suju.c0
 
@@ -1499,7 +1535,7 @@ The Shoe Tree
 
 ## ev.thread.tanpiju_return.body
 
-Rafters push off with the right foot and hang that shoe up first. A barefoot boy below is waiting for his left shoe.
+The raft men push off barefoot on the right for a better grip. Their right shoes hang upstream while the left ones wash away. Under the tree a barefoot boy holds two old right shoes. “Dad’s outgrown his. Whoever finds the left can have it.”
 
 ## ev.thread.tanpiju_return.c0
 
@@ -1507,7 +1543,7 @@ Take him to the tree
 
 ## ev.thread.tanpiju_return.c0.end
 
-You bring Sun to the tree. He fits the boy with a pair and moves his stall here too.
+You take Sun to the tree and try his left shoes against the rights. He and the boy each find a pair. Sun moves his stall there and adds a sign. “One branch for each foot.”
 
 Route  ·  Fuju
 
@@ -1517,7 +1553,7 @@ Sun’s Odd Shoes
 
 ## ev.thread.tanpiju.body
 
-“Left shoes, take your pick.” Sun has collected lost shoes here since childhood. A basketful, and no match for his own left shoe.
+Sun runs a lost shoe stall on the bank. Every shoe washed ashore fits a left foot. “My right one’s worn through. In all these years I’ve never found another. Ask the raft men for me. Have they all got hooks on their right feet?”
 
 ## ev.thread.tanpiju.c0
 
@@ -1561,7 +1597,7 @@ The Buried Pot
 
 ## ev.thread.tiju_return.body
 
-A dull glow inside. Mother banks a spare ember every night. “Your grandmother never trusted me either.”
+Under the ashes lies a covered pot of glowing coals. Mother stands behind Zhou in her nightclothes. “Easy there. I bury a spare every night. Your granny didn’t trust me either.” She yawns and goes back to bed.
 
 ## ev.thread.tiju_return.c0
 
@@ -1579,7 +1615,9 @@ Zhou’s Cold Hearth
 
 ## ev.thread.tiju.body
 
-“A light, please. Don’t tell Mother.” Three days in charge and Zhou has lost the ember her family kept for two generations.
+Zhou blows into the salt hearth and gets a faceful of ash. “Three days in charge and I’ve lost the fire we kept through two generations. I’ve got brine to boil by dawn. Can you spare a light? Quietly, Mother’s asleep.”
+
+Her tongs strike something like pottery in the ash.
 
 ## ev.thread.tiju.c0
 
@@ -1623,7 +1661,9 @@ A Game at the Stern
 
 ## ev.thread.zayton_return.body
 
-The captain spills black and white pebbles. “He says his sister owes him a move.” Maryam recalls the game they left unfinished.
+The captain recognises the creases. He arranges black and white stones on ink dots on the checked wrapper. “He said to wait till you’d done the letters or the whole ship would be kept waiting.”
+
+Maryam lays the paper over the stones and feels for an empty square. “Our last game. He still remembers.”
 
 ## ev.thread.zayton_return.c0
 
@@ -1641,7 +1681,7 @@ Maryam’s Empty Envelope
 
 ## ev.thread.zayton.body
 
-“My brother sent it across the sea.” Maryam has written sailors’ letters half her life. Her own is a folded blank.
+Maryam writes letters home for sailors. Her own mail is a blank sheet folded into squares. “My brother sent this across the sea. The messenger saw him drawing something at the stern before they sailed. Did he draw on the wrapper? Or leave word with the crew?”
 
 ## ev.thread.zayton.c0
 
@@ -1685,7 +1725,7 @@ Holes in the Rim
 
 ## ev.thread.caracoron_return.body
 
-Two rows of tiny holes take a cord. Father had made provision for a removable silver sleeve.
+The drover turns the bowl over and points to two rows of holes in its rim. “Your father fitted one for me too. Tie on a silver cover with a cord. To see underneath, just undo the knot.”
 
 ## ev.thread.caracoron_return.c0
 
@@ -1703,7 +1743,7 @@ Bek’s Wooden Bowl
 
 ## ev.thread.caracoron.body
 
-“They want me to sheath it in silver.” Bek and his father carved each stop on their way here under this bowl. “Then I’ll lose my way home.”
+When Bek was a boy his father carved each stop on their long journey under a wooden bowl. “They want me to sheath it in silver before it splits. But I need those names to get home. Can you help read the last line? Which way did Father say to turn?”
 
 ## ev.thread.caracoron.c0
 
@@ -1765,7 +1805,7 @@ Ulan’s Empty Pail
 
 ## ev.thread.chandu.body
 
-“I’ve milked her since I was little. Today she won’t let me near.” Ulan holds an empty pail. The mare calls towards a deserted camp.
+The neighbours have just packed up. Ulan’s mare neighs at the empty camp and refuses to be milked. Ulan hands you the pail and parts the herd. “Four white feet on the foal beside her? Ours has only one! Help me see where it went.”
 
 ## ev.thread.chandu.c0
 
@@ -1827,7 +1867,9 @@ Bai’s Summer Coat
 
 ## ev.thread.egrigaia.body
 
-“I asked for something thin.” After forty years on the caravan trail Bai has her pupil’s first gift. She can barely lift an arm.
+In forty years on the caravan trail Bai’s never had a gift from an apprentice. She asked for a light summer coat. She can barely lift her arms.
+
+“First time the lad’s taking goods out alone. Didn’t even dare hand me the bundle himself. Here, feel what’s up this sleeve.”
 
 ## ev.thread.egrigaia.c0
 
@@ -1889,7 +1931,9 @@ Blue Fingers in the Wheat
 
 ## ev.thread.tenduc.body
 
-“Look, my wheat walks.” Blue Fingers the dyer inherited his field from his wife’s father. The boundary went ten paces east last night, five back today.
+Blue Fingers the dyer has barely inherited a wheat field when the herder next door grabs him by the collar. Somebody shifted the post ten paces into pasture last night. This morning it’s five paces back.
+
+“Does my wheat walk? Witness a survey or mark the spot for us before we come to blows again.”
 
 ## ev.thread.tenduc.c0
 
@@ -1933,7 +1977,7 @@ The Stall Behind the Oven
 
 ## ev.thread.accon_return.body
 
-The barber next door slipped out a brick to heat his shaving water. “Her ship leaves tomorrow. I have customers every day.”
+Marta traces a cold draught to a kettle in the oven wall. The barber next door pulled out a brick to heat shaving water. “Her ship sails tomorrow. My customers come every day.”
 
 ## ev.thread.accon_return.c0
 
@@ -1951,7 +1995,9 @@ Marta’s Shipbread Oven
 
 ## ev.thread.accon.body
 
-Marta once cooked at sea. She taps a biscuit on the oven door. “The captain wants a month out of these. Break one open for him.”
+Marta once cooked at sea. Hearing her tap a crust the captain orders the biscuits aboard. “Hard enough! A month’s provisions!”
+
+Marta hands you one. “Heavy in the middle, feel it? Went hungry last voyage over a basket of these going mouldy. Help me talk him into waiting another batch.”
 
 ## ev.thread.accon.c0
 
@@ -1995,7 +2041,7 @@ The Boat at Low Tide
 
 ## ev.thread.alexandria_return.body
 
-The pilot’s daughter reaches under a plank. A tiny cheep. She sighs. “Father’s waiting to sail.”
+On a pilot boat stranded at low tide, the boatman’s daughter unwinds the torn bit of flag. A nest under the boards begins to cheep. “Father sails on the flood. How’s your mother going to find you from the shore, little ones?”
 
 ## ev.thread.alexandria_return.c0
 
@@ -2013,7 +2059,9 @@ Yusuf’s Pigeon Loft
 
 ## ev.thread.alexandria.body
 
-“Hold the door!” Yusuf grew up flying pigeons for merchants. A strange white bird has slipped inside with blue silk on one leg.
+“Hold the door!” Yusuf parts his merchant pigeons. A strange white bird with blue silk wound round one foot grabs a beakful of grain and struggles to get out.
+
+“Won’t swallow a seed. I suspect hungry mouths at home. Help find the nest before that silk catches on something.”
 
 ## ev.thread.alexandria.c0
 
@@ -2057,7 +2105,7 @@ The Spinner’s Last Verse
 
 ## ev.thread.antiochia_return.body
 
-The spinner learnt her trade from Saba’s sister. The pause is just long enough to splice a broken thread.
+The spinner learnt from Saba’s sister. “Sing ‘half for my brother,’ wait two beats to mend your thread, then ‘half to shine on me.’ She said just because her brother couldn’t see the moon was no reason he shouldn’t have his half.”
 
 ## ev.thread.antiochia_return.c0
 
@@ -2075,7 +2123,7 @@ Saba at the Ferry
 
 ## ev.thread.antiochia.body
 
-Blind Saba has led the ferrymen’s songs since he was seven. “Someone across the river sang my sister’s verse last night. I haven’t heard it since she married.”
+Saba, the blind singer, has led the ferrymen since he was seven. “My sister made up a song. ‘One push of the pole splits the moon in two.’ Since she married I’ve never had enough beats for the last line. Someone across the river sang it all last night. Listen for them on your way over.”
 
 ## ev.thread.antiochia.c0
 
@@ -2137,7 +2185,9 @@ Fatima’s Rooftop Theatre
 
 ## ev.thread.babylonia_cairus.body
 
-Fatima spent ten years learning shadow plays from her father. On her first solo night an extra hand appears on the screen. “Both mine are here!”
+On the rooftop screen a boat rows under the moon. Time for the crocodile. After ten years learning shadows from her father, Fatima’s playing alone. Left hand moon, right hand boat. Who’s got the crocodile?
+
+The children shout. A third hand opens and shuts at the edge of the screen. “Quick,” she whispers. “Greet it for me!”
 
 ## ev.thread.babylonia_cairus.c0
 
@@ -2181,7 +2231,7 @@ Behind the Portrait
 
 ## ev.thread.baldacum_return.body
 
-Six more poems hide behind the frame. The last begins, “Today my Layla lost her first tooth.”
+A neighbour turns the portrait over. “Your father said to look here for the rest.” Six verses in the same hand, all signed Long Nose. The last begins, “Little Layla lost her first tooth today. Her smile will hold a pen.”
 
 ## ev.thread.baldacum_return.c0
 
@@ -2199,7 +2249,9 @@ Layla the Bookbinder
 
 ## ev.thread.baldacum.body
 
-“Somebody put Father in a rude poem.” Layla inherited his shop. The long-nosed man sketched in the margin looks remarkably like the portrait on the wall.
+Layla opens a book of verse brought in for rebinding. “‘Long of nose and short of sight, bound the cover upside down last night.’ They mean Father!”
+
+The sketch matches his portrait on the wall. The signature is sewn into the spine. “Help me find the author. Father never put a cover on backwards.”
 
 ## ev.thread.baldacum.c0
 
@@ -2243,7 +2295,7 @@ Under the Board
 
 ## ev.thread.basora_return.body
 
-Naji lifts the board. Empty date tubes lie underneath in neat rows. “Uncle, you taught me that,” says the boy.
+Bamboo tubes of different lengths support the board. Eyes shut, the boy taps a row. “Deep notes for long ones, high notes for short. Uncle, you used to lie down and block my moves by ear. I practised all winter.”
 
 ## ev.thread.basora_return.c0
 
@@ -2261,7 +2313,7 @@ Naji’s Date-Stone Game
 
 ## ev.thread.basora.body
 
-Naji ferries anyone who beats him for free. “Nine losses in a row. That boy never even looks at the board!”
+Naji’s board is nailed to the bow. Take turns dropping date stones into squares, make a row first and ride free. “Nine trips with his sheep, nine wins for that boy. Doesn’t even look at the board! Sit beside him and see who’s signalling.”
 
 ## ev.thread.basora.c0
 
@@ -2323,7 +2375,7 @@ Hana’s Soap Mould
 
 ## ev.thread.berrhoea.body
 
-Hana, a soap boiler’s widow, hands you a cake with a paw print. “These are wedding gifts. How can I deliver them like this?”
+Hana’s first big order since taking over her late husband’s soap kettle is for wedding favours. She hands you a cake with a paw print. “Shut the cat away and still got five more this morning. Wedding’s close. Think these will sell?”
 
 ## ev.thread.berrhoea.c0
 
@@ -2385,7 +2437,7 @@ Elias and His Reed Pipe
 
 ## ev.thread.bethleem.body
 
-Elias minds sheep for three families. One note brings all three flocks. “Today I only want ours.”
+Elias minds his own flock and two neighbours’ flocks. Today Grandmother wants hers in for shearing. One note on his pipe brings all three to her tiny yard. “She says one more mistake and she’ll shear me too. Can you tell what sound calls just ours?”
 
 ## ev.thread.bethleem.c0
 
@@ -2429,7 +2481,7 @@ A Pair on Deck
 
 ## ev.thread.caffa_return.body
 
-The younger brother has only a right foot. The elder has only a left. “We ordered two each,” the dancer explains.
+The younger brother has only his right foot, the elder only his left. The elder, who leads the dance, sets the boots on his brother’s lap. “Two each to wear in turn. Mine are still in the shop.” He beckons to Ivan. “Take our crutches and beat time.”
 
 ## ev.thread.caffa_return.c0
 
@@ -2447,15 +2499,15 @@ Ivan’s Two Left Boots
 
 ## ev.thread.caffa.body
 
-Ivan came off the steppe to mend boots on the quay. “Someone collected two right boots. How do I deliver these two left ones?”
+At the first pipe note the lead dancer takes two right boots aboard. Ivan came from the steppe to mend boots on the quay. This is his first job for dancers. “Two men ordered four boots. Only left ones here. Ask if that’s right before they sail.”
 
 ## ev.thread.caffa.c0
 
-Look for a limping sailor among the dancers · Standing +1
+Look for the two right boots among the dancers · Standing +1
 
 ## ev.thread.caffa.c0.end
 
-The sailors laughingly kick up their heels. Their leader dances barefoot with two right boots over his shoulder.
+The dance is over. You ask to see the sailors’ soles. The leader holds up two right boots. “Looking for these? Ask my brother.”
 
 Next stop — A Pair on Deck.
 
@@ -2491,7 +2543,7 @@ Neighbours Below
 
 ## ev.thread.camadi_return.body
 
-Canal workers are tracing a blockage underground. They know the knocking signal Banu’s father taught them.
+A shout under the well cover. “Three knocks means can we open up? Your father always answered on the ring!” The channel cleaners have reached a blockage and need hands above to clear the rubble.
 
 ## ev.thread.camadi_return.c0
 
@@ -2509,7 +2561,7 @@ Banu’s Door Ring
 
 ## ev.thread.camadi.body
 
-Banu grew up in a ruined courtyard. A door ring hangs from a tree. “Three knocks last night. We haven’t had a door in twenty years.”
+When Banu’s father took down the courtyard door he hung the ring in a tree so “the men in the well” could hear it. “Three knocks last night. I took out a lamp. Nobody under the tree. Listen with me. Who still remembers our door?”
 
 ## ev.thread.camadi.c0
 
@@ -2553,7 +2605,7 @@ The Apprentice’s Cuff
 
 ## ev.thread.cobinan_return.body
 
-The boy cleaned it with a cuff full of grit. He offers his master clean wool without looking up.
+The apprentice turns back a cuff full of grit. “I wiped it just once yesterday. In water the white scratch goes away. Comes right back when it dries.” He offers clean wool. “Let me polish it with you.”
 
 ## ev.thread.cobinan_return.c0
 
@@ -2571,7 +2623,7 @@ Rashid’s Reading Stone
 
 ## ev.thread.cobinan.body
 
-Age has dimmed Rashid’s sight. The furnace master reads fine marks through a polished stone. “Yesterday this made ants look like beetles. Who switched it?”
+Rashid reads the fine marks on his moulds through a rounded clear stone. “Yesterday every ant looked as big as a beetle. Today a white river runs right down the middle. Has someone swapped my stone or are my eyes going again?”
 
 ## ev.thread.cobinan.c0
 
@@ -2633,7 +2685,7 @@ Anna’s Square of Gold
 
 ## ev.thread.constantinopolis.body
 
-Anna sorts rubble for her father, a mason. A gold glass tile falls into her hand. “When I put it back the face goes dark.”
+Anna sorts rubble for her father, a mason. A square of gold glass falls from a portrait on the wall. She puts it back but the flower seller opposite says the face has gone dark. “I need it set before the mortar dries. Can you stand back and tell me which way to tilt it?”
 
 ## ev.thread.constantinopolis.c0
 
@@ -2677,7 +2729,7 @@ A Lesson Behind the Wall
 
 ## ev.thread.ctesiphon_return.body
 
-Mina’s brother practises a reed whistle behind the wall. He wants straying sheep to hear their mother’s usual call.
+Mina’s brother hides behind the wall. He shouts “Mariya!” then pipes their mother’s sheep call on a reed. “She says they’ll only come for her. I gave them her name. What’s taking so long?”
 
 ## ev.thread.ctesiphon_return.c0
 
@@ -2695,7 +2747,7 @@ Mina’s Third Echo
 
 ## ev.thread.ctesiphon.body
 
-Mina grew up minding sheep under the arch. “I call my name. The last echo calls my mother. Listen!”
+Mina likes to call her name under the arch and hear it run back and forth. Today she stops you there. “Mother’s home cooking. Her name’s Mariya. Whenever I call Mina, the third echo calls her. Can you hear it too or am I just hungry?”
 
 ## ev.thread.ctesiphon.c0
 
@@ -2739,7 +2791,7 @@ His Mother’s Wax
 
 ## ev.thread.damascus_return.body
 
-His mother stored her last stoppers in a wax pot. Each wears a thin coat. Salim’s new ones are bare.
+Salim lays the sample stopper beside a new one. His mother dipped the old ones in wax. The bare new wood is soaked in rose water. “Tomorrow I’ll open a shop selling scented corks.”
 
 ## ev.thread.damascus_return.c0
 
@@ -2757,7 +2809,7 @@ Salim’s Rose Water
 
 ## ev.thread.damascus.body
 
-Salim has run his mother’s perfume shop for three days. “They say I water it down. Smell this. It’s strong enough.”
+Three days after Salim takes over his mother’s perfume shop, three customers accuse him of watering the rose water. He opens the old sample flask. Roses fill the shop. “All poured from the same jar. Where does the scent go between here and their homes?”
 
 ## ev.thread.damascus.c0
 
@@ -2801,7 +2853,7 @@ Two Rings Tangled Together
 
 ## ev.thread.edessa_return.body
 
-One bears Sarah’s name. The other bears her husband’s. He stands scarlet at the back of the crowd.
+Two rings tangle in a weed. Sarah’s husband arrives and points at the larger one. “Mine has my name inside the band. Could you hook it out and perhaps keep the name to yourself…”
 
 ## ev.thread.edessa_return.c0
 
@@ -2819,7 +2871,7 @@ Sarah’s Silver Ring
 
 ## ev.thread.edessa.body
 
-Sarah sets down her basket. “My wedding ring fell in. If I go after it the whole street will think I’m catching fish.”
+Sarah drops her basket. “My wedding ring slipped off while I washed my hands. Last boy caught fishing here got chased two streets. You saw my hands were empty? Vouch for me, or help me look when the crowd’s gone.”
 
 ## ev.thread.edessa.c0
 
@@ -2863,7 +2915,7 @@ A Hinge in Stone
 
 ## ev.thread.ephesus_return.body
 
-A polished arc curves between the rings. Theo swings a wooden gate across it. A perfect fit.
+A worn stone between two rings has a round socket. Theo fits the door pivot into it. The door swings along a polished arc. “Still have to ask Grandfather where he tied the boat. Found a home for the door, though.”
 
 ## ev.thread.ephesus_return.c0
 
@@ -2881,7 +2933,7 @@ Theo’s Mooring Post
 
 ## ev.thread.ephesus.body
 
-Theo’s family has farmed here for three generations. He digs up an iron ring. “Grandfather said ships tied up here. Which way did our door face then?”
+Theo is moving the old house door to the bean field when his hoe catches an iron ring. “Grandfather said boats tied up here. Father said this was our doorstep. Help me find the old threshold. If he’s right I’ll put the door back.”
 
 ## ev.thread.ephesus.c0
 
@@ -2943,7 +2995,7 @@ Mariam’s Empty Flask
 
 ## ev.thread.hierusalem.body
 
-Mariam makes pilgrims’ lamps. “That man walked six months to carry home a drop of oil. His flask leaks and his hands shake, but he won’t trade it.”
+Mariam the lamp maker offers a row of new flasks. The pilgrim refuses them all. “He’s walked six months to bring a drop of lamp oil home. His old flask leaks and his hands shake. Steady it for me. Let’s see if we can save his treasure.”
 
 ## ev.thread.hierusalem.c0
 
@@ -2987,7 +3039,7 @@ Behind the apricot tree
 
 ## ev.thread.ispahan_return.body
 
-An old clay pipe feeds a deserted mill. Azad knows his father’s tiles.
+Behind the apricot tree a clay pipe feeds an empty mill. Beside it lies a tile fired by Azad’s father. “Whenever the mill stopped he’d turn the water into the melons with this. Nobody thought to inherit a tile.”
 
 ## ev.thread.ispahan_return.c0
 
@@ -3005,7 +3057,7 @@ Azad’s melon shed
 
 ## ev.thread.ispahan.body
 
-Azad inherited a sliver of a melon field. “Look at my share of water. An ant could ford it.”
+Azad inherited a sliver of melon field. On his turn for water he lifts the gate clear. A trickle reaches the field. “An ant could wade that. Neighbour’s turn tomorrow. Help me find where it’s blocked or leaking.”
 
 ## ev.thread.ispahan.c0
 
@@ -3013,7 +3065,7 @@ Clear the ditch with him · Standing +1
 
 ## ev.thread.ispahan.c0.end
 
-You haul out three rotten mats. Neighbours bring melons to share.
+Three torn mats come out of the mud. Neighbours bring melons. Water rushes through yet the field gets a trickle. Azad lowers his half-eaten slice. “Listen. Why do I hear water behind the apricot tree?”
 
 Next stop — Behind the apricot tree.
 
@@ -3067,7 +3119,7 @@ Sada’s frame
 
 ## ev.thread.kerman.body
 
-“One stitch, please?” In ten years stitching flowers Sada has never seen a knot like the one on your cuff.
+After ten years embroidering flowers Sada has eyes only for your cuff. One tug tightens the sleeve and hides the knot in the cloth. “Could you unpick one stitch? My girl pulls off every button. I need one she can’t find.”
 
 ## ev.thread.kerman.c0
 
@@ -3111,7 +3163,7 @@ Under the sled
 
 ## ev.thread.kiovia_return.body
 
-Yuri’s childhood nickname is carved underneath. His sister oils the runners so he can get downhill in winter.
+A sled beside the chute bears Yuri’s childhood nickname. His sister mops up the grease. “Thought you could come downhill on this in winter. Didn’t see the oil running into the chute. I’ll pay for the barrels.”
 
 ## ev.thread.kiovia_return.c0
 
@@ -3119,7 +3171,7 @@ Shift the sled
 
 ## ev.thread.kiovia_return.c0.end
 
-You shift the sled clear of the chute. Yuri tries the seat and pulls at his sister’s sleeve for her to climb on behind.
+You shift the sled away from the chute. You lend the sled lashings to secure the barrels. Only when he sees all three safe does Yuri try the seat. He tugs his sister’s sleeve to get her aboard too.
 
 Route  ·  Caffa
 
@@ -3129,7 +3181,7 @@ Yuri’s barrel run
 
 ## ev.thread.kiovia.body
 
-Yuri ran loads until a fall left him collecting tolls. “Someone greased my chute. Three barrels of honey went straight into the river!”
+Porters roll honey barrels down a chute. Yuri’s bad leg has earned him the toll seat at the bottom. Today three barrels slip past him into the river. “Who greased the run? Fish them out, please, or get up there before they send another!”
 
 ## ev.thread.kiovia.c0
 
@@ -3191,7 +3243,7 @@ Lyuba’s stove
 
 ## ev.thread.moscovia.body
 
-“Don’t sit there! That’s my bed.” Lyuba, a widow, gave up her warm stove bed to guests. This morning she smells scorching.
+Lyuba catches your arm. “Don’t sit! That stove ledge is my bed. Lent it to the guests last night. Now I smell burning. Worried it’s the bedding. Can you tell if it’s coming from underneath or from the wall?”
 
 ## ev.thread.moscovia.c0
 
@@ -3253,7 +3305,7 @@ Anna’s bean poles
 
 ## ev.thread.nicaea.body
 
-Anna grows beans for a convent. She points at the bare poles. “Vines and beans, gone up to heaven overnight.”
+Anna promised the convent a basket of beans. Overnight her row of poles by the rampart has fallen bare. Bean leaves flutter high on the wall. “Up to heaven in one night? Help me raise these poles and see who picks beans up there.”
 
 ## ev.thread.nicaea.c0
 
@@ -3297,7 +3349,7 @@ The split sack
 
 ## ev.thread.ninive_return.body
 
-A sack of indigo is caught under the bridge, a delivery bell still tied to it. Hamid feels his belt. His bell is gone.
+A split sack under the bridge has caught a carrier’s belt bell in its ties. Hamid starts to call for the carrier, feels at his own belt and blushes.
 
 ## ev.thread.ninive_return.c0
 
@@ -3315,7 +3367,9 @@ Hamid’s dye vat
 
 ## ev.thread.ninive.body
 
-Hamid just took over his father-in-law’s dye shop. Half the river runs blue. “First day and the fishmongers want damages.”
+Hamid opens his father-in-law’s dye shop to a fishmonger demanding damages for blue baskets. Half the river outside is blue.
+
+“Only brought the indigo over yesterday. Haven’t opened a vat. Can you move his fish and see where that blue starts?”
 
 ## ev.thread.ninive.c0
 
@@ -3359,11 +3413,11 @@ The stern reckoning board
 
 ## ev.thread.novogardia_return.body
 
-The captain lays out counters. “Who can tell me what I owe my daughter for three years’ work?” Mila blushes.
+A notice on the stern board calls for a clerk to sail with the ship. At the sight of Mila her father spreads out the counters. “Here’s the test for the post. What do I owe my daughter for three years’ work?”
 
 ## ev.thread.novogardia_return.c0
 
-Pass Mira the counters
+Pass Mila the counters
 
 ## ev.thread.novogardia_return.c0.end
 
@@ -3377,7 +3431,7 @@ Mila’s bark letter
 
 ## ev.thread.novogardia.body
 
-“Write it for me. Father knows my hand.” After three years running errands Mila wants a berth on his boat.
+Mila runs errands for her father, a captain. For three years he’s left her ashore to keep his books. She offers a strip of birch bark. “I want a paid berth this trip. Write for me? He knows my hand. If he reads past the first line I’ve a chance.”
 
 ## ev.thread.novogardia.c0
 
@@ -3439,7 +3493,7 @@ Marya and the grey mare
 
 ## ev.thread.ormus.body
 
-“She crossed a mountain pass but baulks at three steps.” Marya has driven the mare to sea. Three brothers back home await their shares.
+Marya led the grey mare over a mountain pass. Now three steps down a gangplank to a lighter defeat her. A buyer waits aboard ship. Three brothers back home need the money. “Is the plank too narrow or is she missing something ashore?”
 
 ## ev.thread.ormus.c0
 
@@ -3501,7 +3555,7 @@ Hala’s bell
 
 ## ev.thread.petra.body
 
-Old Hala knows her goats by ear. “One too many. In the rock there.”
+Hala knows her goats by ear. As the herds crowd under the red cliff to drink she hears one bell too many. “That was on my boy’s cradle. Lost it in this gorge decades ago. Help me part the goats. Which one found it?”
 
 ## ev.thread.petra.c0
 
@@ -3563,7 +3617,7 @@ Leon’s drying mats
 
 ## ev.thread.smyrna.body
 
-Leon used to cook at sea. “I promised a packet to every hand. Who cut open every fig?”
+When Leon left the galley he promised every shipmate a packet of his own dried figs. The ship is back. Every fig on the mats has been cut in two. “Who’d take the trouble? Help me see if we can pack these before they sail.”
 
 ## ev.thread.smyrna.c0
 
@@ -3615,7 +3669,7 @@ Remove the straw arm
 
 ## ev.thread.tana_azov_return.c0.end
 
-You take off the waving arms and string red cord along the shoal with Tasha. Her brother braids the last bit into his hair.
+You take off the beckoning arm and string red cord along the shoal with Tasha. Boats turn well clear of the nests. Her brother ties the last length into his hair.
 
 Route  ·  Caffa
 
@@ -3625,7 +3679,7 @@ Tasha’s red braid
 
 ## ev.thread.tana_azov.body
 
-Tasha wears her wages in her hair. “Someone made a reed doll like me. Two boats followed it into the mud this morning.”
+Tasha guides boats over the shoals. She spends her wages on red yarn for her braid. “They steer towards it from a long way off. This morning I was still combing my hair and two boats had followed a red-braided straw doll into the mud! Help me free them and find those impostors.”
 
 ## ev.thread.tana_azov.c0
 
@@ -3669,7 +3723,7 @@ The double floor
 
 ## ev.thread.tarsus_return.body
 
-A tube of coppers rolls out, engraved with successive drivers’ names. Dawud comes last.
+A tube of coppers rolls out of the double floor, its strap loose. Inside the lid an inscription reads, “In case of a broken axle. Pay for repairs and replace what you take.” Dawud’s name comes last on a list of drivers.
 
 ## ev.thread.tarsus_return.c0
 
@@ -3687,7 +3741,7 @@ Dawud’s empty cart
 
 ## ev.thread.tarsus.body
 
-Dawud bought his master’s old cart. “It rattles even empty. How do I get my first fare?”
+Dawud takes his master’s old cart to collect his first load of pottery. A rattle downhill and the owner snatches his crate back. “Master just fixed the wheels. Help me find what’s loose or nobody will trust me with an empty jar.”
 
 ## ev.thread.tarsus.c0
 
@@ -3701,7 +3755,7 @@ Next stop — The double floor.
 
 ## ev.thread.tarsus.c1
 
-Test it on the ascent · 1 day
+Test the cart both ways on the hill · 1 day
 
 ## ev.thread.tarsus.c1.end
 
@@ -3749,7 +3803,7 @@ Shirin’s half bolt
 
 ## ev.thread.tauris.body
 
-Shirin interprets to support two sisters. “I sold a bolt twice over. Both men want the half with the peacock.”
+Shirin agreed to half a bolt of peacock silk apiece for two merchants. Unrolled, the cloth shows one peacock. Both want that half. “The weaver promised one on each end. My sisters live on my interpreting money. Can you measure it? Have we been shorted?”
 
 ## ev.thread.tauris.c0
 
@@ -3793,7 +3847,7 @@ A quiet salt store
 
 ## ev.thread.trapezus_return.body
 
-The door shuts. Kosma cups the shell to his ear. A cart rattles past and a storm rises inside.
+The vendor takes Kosma into the salt store and cups the shell to his ear. “Your mother wanted to listen. Who said blow?” A cart rolls by outside and a storm breaks in the shell.
 
 ## ev.thread.trapezus_return.c0
 
@@ -3811,7 +3865,7 @@ Kosma’s shell
 
 ## ev.thread.trapezus.body
 
-Kosma has led his first train down from the mountains. “Mother wants to hear the surf. Whenever I blow this shell the mules bolt.”
+Kosma’s first trip down the mountains and he’s promised his mother the sound of waves. A vendor sells him a shell. One blast sends his lead mule straight at the vegetables. “Stop her! If that’s what the sea sounds like I might as well take Mother a mule.”
 
 ## ev.thread.trapezus.c0
 
@@ -3873,7 +3927,7 @@ Nadim’s sugar tower
 
 ## ev.thread.tripolis.body
 
-Nadim has carried sugar since childhood. At his wedding he wants to impress. “Look, the tower I built her is falling towards her uncle.”
+Nadim has carried sugar since childhood. Today he’s built a tower of sugar cubes for his bride. The moment he adds the top, the base tips. “Why does it keep leaning towards her uncle’s seat? Help clear some space. We might rebuild before he gets here.”
 
 ## ev.thread.tripolis.c0
 
@@ -3935,7 +3989,7 @@ Salim’s glass fish
 
 ## ev.thread.tyrus.body
 
-Salim the glassworker is losing his sight. “My apprentice says the fish is crooked. Why does it only swim left?”
+Salim’s eyes are failing. His apprentice tests each glass fish on a fine line in the water by a stone column. A whole basket rejected. “He says anything drifting left is crooked. Try for me. Do I always go wrong on the same side?”
 
 ## ev.thread.tyrus.c0
 
@@ -3997,7 +4051,7 @@ Banu’s air shaft
 
 ## ev.thread.yasdi.body
 
-Banu tends silkworms for the neighbours. Her loft swelters. “Last year I had to hold my scarf down in here.”
+Banu tends silkworms for her neighbours. She used to need one hand to hold her scarf under the air shaft. Since the new wall went up next door the loft is stifling. “Porch is still cool. Help shift the trays and see where our breeze went.”
 
 ## ev.thread.yasdi.c0
 
@@ -4041,7 +4095,7 @@ The bride’s mirror
 
 ## ev.thread.badashan_return.body
 
-A scar crosses her left ear. She can wear only one.
+Her sister lifts her veil. In the mirror a scar crosses her left lobe. “Silly, I can only wear one. Had Father paint the other black behind to match your hair. Walk beside me tomorrow.”
 
 ## ev.thread.badashan_return.c0
 
@@ -4059,7 +4113,7 @@ Mina’s red drop
 
 ## ev.thread.badashan.body
 
-Mina cuts gems for Father. “My sister wants a wedding pair. Only one can stand daylight.”
+Mina cuts gems for her father. Her sister wants red drops for her wedding. Two stones from one piece, one bright, one dark. “Any more polishing and they’ll be grains of rice. Can you tell when they’re on?”
 
 ## ev.thread.badashan.c0
 
@@ -4103,7 +4157,7 @@ Supper in the wall
 
 ## ev.thread.balc_return.body
 
-Denied cooking water, ditch diggers depend on Hasan for supper.
+The channel’s cut off, leaving the diggers without cooking water. Hasan saves a bucket each day for mint soup on an earth stove. He unfolds the contract before his grandson. “Who promised meals?”
 
 ## ev.thread.balc_return.c0
 
@@ -4121,7 +4175,7 @@ Hasan’s dipper
 
 ## ev.thread.balc.body
 
-His grandson expelled the old gardener. “Water thief, he says. Smell this.”
+A bucket goes missing daily. Hasan’s grandson takes away the old gardener’s keys. “Says I steal water for my vegetables. Smell this dipper. Would I waste that on beans? Find someone to read him the ditch workers’ contract.”
 
 ## ev.thread.balc.c0
 
@@ -4129,7 +4183,7 @@ Ask around · Standing +1
 
 ## ev.thread.balc.c0.end
 
-“Mint broth!” Bowls appear.
+A neighbour sniffs mint soup in the dipper and hands over a stack of bowls. “Those men beyond the wall are waiting for lunch. You’ll find the contract with the steward.”
 
 Next stop — Supper in the wall.
 
@@ -4165,7 +4219,7 @@ The hidden poet
 
 ## ev.thread.bochara_return.body
 
-The bride demands a pen. “He speaks, I answer. Who told you to finish?”
+The bride holds out a hand for the pen. “Your master and I agreed I’d answer every line. ‘The horse is mine. You walk, my dear, on foot across the moor.’ There, it even rhymes!”
 
 ## ev.thread.bochara_return.c0
 
@@ -4173,7 +4227,7 @@ Fold the sheet into columns
 
 ## ev.thread.bochara_return.c0.end
 
-You fold two columns. Sabir marks her opening with a flower.
+You fold the sheet in two. Sabir draws a flower in the blank column and passes her the pen. One line and she stops him binding it. “He’ll need a horse to get home. Let’s give him one more reply.”
 
 Route  ·  Merva
 
@@ -4183,7 +4237,7 @@ Sabir’s blank leaf
 
 ## ev.thread.bochara.body
 
-The apprentice panics. “The groom reads tomorrow. One line missing!”
+Sabir finds half a page blank in the wedding poem his master left to copy. “The groom reads tomorrow. ‘I bring a white horse to your door.’ Does she get on or not? Help me finish it, or should we look for his drafts?”
 
 ## ev.thread.bochara.c0
 
@@ -4227,7 +4281,7 @@ Post steps
 
 ## ev.thread.cabul_return.body
 
-Two sockets fit the stool. Someone moved it from her usual spot.
+Two sockets in the steps fit the stool. Jamal puts a foot on it on flat ground and the other end tilts up. “Thought she’d decided I was too old. She remembers my fall.”
 
 ## ev.thread.cabul_return.c0
 
@@ -4245,7 +4299,7 @@ Jamal’s stool
 
 ## ev.thread.cabul.body
 
-The old courier’s mare shuns the stool. “Can’t jump with this leg.”
+With his bad leg Jamal needs a stool to mount. Since the yard hands moved it off the post steps his old mare shies away. “This letter must go. Give me a lift or walk her till she picks a spot.”
 
 ## ev.thread.cabul.c0
 
@@ -4289,7 +4343,7 @@ Frost below
 
 ## ev.thread.camul_return.body
 
-Damp sacks drip brine onto cut fruit.
+A white crust edges the lower slices. Behind the rack a damp salt sack drips brine down a leg into the tray. “Mother packed that salt for gifts along the way. One customer got it all.”
 
 ## ev.thread.camul_return.c0
 
@@ -4307,7 +4361,7 @@ Ay’s stall
 
 ## ev.thread.camul.body
 
-Ay inherited Mother’s patch. “They say it’s bitter. Try some?”
+Ay takes over Mother’s melon stall. One buyer spits out a mouthful, bitter as medicine, and a whole caravan passes her by. She cuts a slice from the top tray. “Sweet to me. Try some? Both trays came from one melon.”
 
 ## ev.thread.camul.c0
 
@@ -4351,7 +4405,7 @@ Orchard gate
 
 ## ev.thread.cascar_return.body
 
-The missing mule pulls a fruit cart. Father looks up from the axle. “Who took her bell?”
+Outside the back gate the big mule stands hitched to a cart. Father lies underneath fixing the axle. “Such a racket when it grazed. Put its bells on the little one. Son, why the tears?”
 
 ## ev.thread.cascar_return.c0
 
@@ -4369,7 +4423,7 @@ Yusuf’s bells
 
 ## ev.thread.cascar.body
 
-The grower’s son sobs. “A year’s wages for a lost mule. I hear both bells!”
+Yusuf bends for a few apricot pits and the big cart mule vanishes. “Father says a lost mule costs me a year’s wages. I still hear both strings of bells through the trees. Stop the pickers for me while I check the back gate.”
 
 ## ev.thread.cascar.c0
 
@@ -4413,7 +4467,7 @@ Smoke hole
 
 ## ev.thread.charchan_return.body
 
-Mother crawled out through the vent and is sledding blankets downhill on the door.
+Bare footprints flank the smoke hole. Mother climbed out hours ago. As neighbours cleared the sand she unhinged the door. Now she’s sledding bedding downhill. “Good thing you made it wide. Give me a hand!”
 
 ## ev.thread.charchan_return.c0
 
@@ -4431,7 +4485,7 @@ Sulan’s door
 
 ## ev.thread.charchan.body
 
-Sulan has moved three times. “One storm buried our door. Mother’s inside.”
+Sulan comes back from market to a ridgepole sticking out of a dune. Third move already. The door went up two days ago. “Mother will skin me for picking this spot. She’s inside! Get hands to dig, or see if there’s a way out back.”
 
 ## ev.thread.charchan.c0
 
@@ -4475,7 +4529,7 @@ Under the wheel
 
 ## ev.thread.cotan_return.body
 
-A row of white stones plugs a leak. The foreman saved on repairs with Aman’s jade.
+Green-veined chips lead to the waterwheel. Aman catches the end of his string. The foreman is still hammering jade into a leak. “We’d lose half a day buying gravel. I only borrowed your bag till…”
 
 ## ev.thread.cotan_return.c0
 
@@ -4493,7 +4547,7 @@ Aman’s pebble
 
 ## ev.thread.cotan.body
 
-Aman, a mute mill hand, shows a note. “Someone switched my jade.”
+Aman, a mill hand who cannot speak, empties a bag of pebbles and shows you a note. “Saved three years for a string of white jade for my sister’s dowry. This morning somebody switched the stones. Each had a green vein. Can you identify this chip?”
 
 ## ev.thread.cotan.c0
 
@@ -4537,7 +4591,7 @@ Kitchen ledger
 
 ## ev.thread.delli_return.body
 
-Four sacks extra each day. The steward pays cooks in rice on paper.
+The steward has entered four extra sacks daily, “in lieu of cooks’ wages.” Layla asks when they got the rice. Mother holds out both hands. “I’ve never even seen the sacks.”
 
 ## ev.thread.delli_return.c0
 
@@ -4555,11 +4609,11 @@ Layla’s letter
 
 ## ev.thread.delli.body
 
-A cook’s daughter wants ledger work. “They see Mother’s name and send me to the pots.”
+Layla applies to keep accounts. The porter sees her mother’s a cook and hands her a scrub brush. She points it at the rice carts. “Clerk says that’s a month’s rice. Mother always buys on credit by month’s end. Check his figures with me and see if I get the job.”
 
 ## ev.thread.delli.c0
 
-Call out rice prices · Standing +1
+Have her work out rice prices in public · Standing +1
 
 ## ev.thread.delli.c0.end
 
@@ -4617,7 +4671,7 @@ Nur’s shawl
 
 ## ev.thread.keshimur.body
 
-Nur still weaves blind. “A row is missing. Look for me.”
+Nur weaves by touch since losing his sight. His daughter marries far away tomorrow. He wants her to take the snowy peaks of home. “Count was right when I finished. Now the valley’s a row short. Look before her mother packs it.”
 
 ## ev.thread.keshimur.c0
 
@@ -4661,7 +4715,7 @@ Cart in the pass
 
 ## ev.thread.lop_return.body
 
-Mother’s bamboo whistle hangs on a wreck. The gusts sound out his name.
+His mother’s bamboo whistle hangs under the shaft of the abandoned cart. Wind blows through it, then knocks it against the wood. Long, short. Ashan finds his childish carving. “When the cart broke I thought she’d lost this at the well.”
 
 ## ev.thread.lop_return.c0
 
@@ -4679,7 +4733,7 @@ Ashan in the sand
 
 ## ev.thread.lop.body
 
-Ashan grew up on Mother’s caravan. “Dead three years and she called me back last night.”
+Ashan nearly left the caravan last night. He points to a broken cart in the pass. “When Mother led us she’d call Aaa-shan, last note short. She’s been dead three years. If it comes again, help keep people from wandering after it.”
 
 ## ev.thread.lop.c0
 
@@ -4723,7 +4777,7 @@ Western dye vat
 
 ## ev.thread.merva_return.body
 
-Roots pierced a vat. The dyer blamed his apprentice for the loss.
+A mulberry root has broken a dye vat beside the west gate. The dyer accuses his apprentice of stealing indigo. Fatima taps the vat. “Your thief grows in my yard. Arrest that root and let the boy go.”
 
 ## ev.thread.merva_return.c0
 
@@ -4741,7 +4795,7 @@ Fatima’s blue water
 
 ## ev.thread.merva.body
 
-The widowed laundress keeps silkworms. “Who dyed my mulberries blue?”
+Since her husband died Fatima washes clothes by day and feeds silkworms at dusk. The channel has flooded the lower mulberry leaves blue. “Some folk pay for blue shirts. Who’d feed these to worms? Help me find a gate still running clear.”
 
 ## ev.thread.merva.c0
 
@@ -4785,7 +4839,7 @@ Bridal chest
 
 ## ev.thread.pein_return.body
 
-Twelve beads are missing from a jade strand. Mother wrapped each in silk against theft.
+Shana fetches the wedding string. Twelve beads missing. She snips the first of twelve rattling cocoons. Jade rolls to her mother-in-law’s feet. “All that to fool the robbers. Trust Mother!”
 
 ## ev.thread.pein_return.c0
 
@@ -4803,7 +4857,7 @@ Shana’s cocoons
 
 ## ev.thread.pein.body
 
-Shana married across the river. “His mother refuses my mother’s rattling cocoons.”
+When Shana married across the river Mother sent half a string of jade, promising the rest when the roads were safer. Now a chest of cocoons has arrived. “His mother hears things rattling. She’s afraid of pests in the silk house. What can you hear?”
 
 ## ev.thread.pein.c0
 
@@ -4865,7 +4919,7 @@ Shi’s boots
 
 ## ev.thread.sachiu.body
 
-Shi mixes his master’s colours. “My merchant’s barefoot. Master says my boots can’t walk.”
+After years mixing colours Shi finally gets to paint a merchant climbing a slope. His master rubs out the boots. “Says nobody could walk in those. You carry a pack too. Show me where your weight falls going uphill.”
 
 ## ev.thread.sachiu.c0
 
@@ -4927,7 +4981,7 @@ Maya the ferrier
 
 ## ev.thread.samara.body
 
-Maya took over her husband’s boat. “Why do the children pay with the same fish every day?”
+Maya inherits her husband’s ferry arrangement. Her grandson and friends pay in fish. She holds up a fish with a nicked tail. “Four crossings yesterday, two today. I put it in the basket every time. Watch how it gets ashore.”
 
 ## ev.thread.samara.c0
 
@@ -4971,15 +5025,17 @@ Inn opposite the mill
 
 ## ev.thread.samarcanda_return.body
 
-Father lodges here writing letters for hire. The coat was his fee.
+In the inn across from Isa’s own mill an old scribe looks up. “A client paid me that robe. Sold it for rags yesterday.”
+
+Isa holds out the letter. The old man upsets his ink. “I sent them looking for you back home. How long have you been across the street?”
 
 ## ev.thread.samarcanda_return.c0
 
-Trade half a letter for an address
+Ask the scribe to finish the address
 
 ## ev.thread.samarcanda_return.c0.end
 
-You trade the letter for an address. Isa adds a line. “Third door across. Meals at your son’s.”
+The old man carefully fills in the inn’s name. Isa adds a line. “Third door across the street. Meals provided by your son.”
 
 Route  ·  Balc
 
@@ -4989,7 +5045,7 @@ Isa’s half letter
 
 ## ev.thread.samarcanda.body
 
-Isa finds half a letter in a rag. “Father’s hand. Is he alive?”
+As Isa tears an old robe for pulp, half a letter falls from the lining. “‘Son, I’m opposite the mill…’ Father’s hand! He went away to work as a scribe years ago. So many mills. Help trace the robe?”
 
 ## ev.thread.samarcanda.c0
 
@@ -5051,7 +5107,7 @@ Bibi’s racks
 
 ## ev.thread.sapurgan.body
 
-Bibi runs her brothers’ shop. “One slice gone per string. They want to search the children’s mouths.”
+Bibi runs her brothers’ melon shop. Children turn in a tally stick for each full string of slices. The count is right, yet every string lacks the slice nearest the beam. “My brothers want to inspect the children’s mouths. Can we check last night’s count?”
 
 ## ev.thread.sapurgan.c0
 
@@ -5095,7 +5151,7 @@ Empty basket at the well
 
 ## ev.thread.taican_return.body
 
-His son washes only the right side to spare a letter hidden on the left.
+His wife’s first letter lies behind the left lining. Afraid of blurring it, his son has washed only the right for years. Salt cakes the left. Qurban holds the letter to his chest. “Her words do carry more weight these days.”
 
 ## ev.thread.taican_return.c0
 
@@ -5113,11 +5169,11 @@ Qurban’s shoulder
 
 ## ev.thread.taican.body
 
-The porter shows two welts. “My son says I’m old. Why is this basket heavier?”
+Qurban slips off his salt basket. A purple welt on his left shoulder, a faint line on his right. “Son says I’m too old. But look, even empty it tips left. Have someone try it. Keep the left lining dry.”
 
 ## ev.thread.taican.c0
 
-Organise a lifting contest · Standing +1
+Ask the porters to take turns trying the basket · Standing +1
 
 ## ev.thread.taican.c0.end
 
@@ -5175,7 +5231,7 @@ Guli’s vine
 
 ## ev.thread.yarcan.body
 
-Guli inherited a vine. “Roots in my yard. Every grape in Uncle’s.”
+Guli inherits Grandmother’s vine, her uncle the adjoining yard. Three circuits with the shears and the basket’s still empty. “Roots here, every grape over there. I don’t want a quarrel. Can you see how it got across?”
 
 ## ev.thread.yarcan.c0
 
@@ -5219,7 +5275,7 @@ Stern jars
 
 ## ev.thread.aden_return.body
 
-The captain claims each last bucket as his own charity.
+The eye is the owner’s mark. People with empty jars wait astern under a board announcing his gift. Salih opens his book. “I’m happy to give them water too. But that generous man owes each of us a bucket.”
 
 ## ev.thread.aden_return.c0
 
@@ -5237,7 +5293,7 @@ Salih’s debt
 
 ## ev.thread.aden.body
 
-Salih carries water for his brother’s tuition. “Ten delivered. Nine paid.”
+Salih carries water for his brother’s schooling. The boy practises reading the receipt. Ten buckets delivered, nine paid. “When I asked, they pointed at an eye painted on the last bucket. Said to see the generous owner. Will you witness this?”
 
 ## ev.thread.aden.c0
 
@@ -5299,7 +5355,7 @@ Sela’s swarm
 
 ## ev.thread.axuma.body
 
-Sela has her own household now. “My bees moved in with my sister.”
+When the sisters divided the household Sela took the hive and her sister the meadow. This morning the bees followed a grass basket to market. “She’s stuck behind the pillar, scared to move. Clear a path while I see what’s missing from the hive.”
 
 ## ev.thread.axuma.c0
 
@@ -5361,7 +5417,7 @@ Rama’s blanket
 
 ## ev.thread.cail.body
 
-Rama, an orphan, shows you the stalls. “They have rugs. Why steal mine?”
+An orphan, Rama feeds the horses coming ashore and sleeps by the stable door. His only blanket’s gone again. Grey hairs on the ground. “Each horse has a new rug. Why take mine? Can we find it before bedtime?”
 
 ## ev.thread.cail.c0
 
@@ -5379,7 +5435,7 @@ Keep watch through ebb tide · 1 day
 
 ## ev.thread.cail.c1.end
 
-A grey mare carries a blanket to the beach.
+At low tide the grey mare drags Rama’s blanket out from behind the hay and trots towards the sea with a corner in her teeth.
 
 Next stop — Stranded lighter.
 
@@ -5405,7 +5461,7 @@ Hill terrace
 
 ## ev.thread.calatu_return.body
 
-You can see the shoal and Father’s red and white cloths.
+From the terrace the shoal is a yellow sweep. The cloth dryers bring white cloth. Her father holds red in one hand, white in the other, pointing out two channels for Marin to judge.
 
 ## ev.thread.calatu_return.c0
 
@@ -5423,7 +5479,7 @@ Marin’s voice
 
 ## ev.thread.calatu.body
 
-The pilot’s daughter is hoarse. “Father’s aboard. He can’t hear!”
+Marin has shouted herself hoarse. “Father’s piloting that ship. A new shoal formed overnight. He can’t see it from there. We agreed on white to slow down and red to mark the shallows. Someone’s taken the white cloth for washing!”
 
 ## ev.thread.calatu.c0
 
@@ -5471,7 +5527,7 @@ A crab drags the last bead past a gold ring wedged in its burrow.
 
 ## ev.thread.cambaet_return.c0
 
-Hook the bead with your ring
+Hook the bead with the ring
 
 ## ev.thread.cambaet_return.c0.end
 
@@ -5485,7 +5541,7 @@ Dipa’s beads
 
 ## ev.thread.cambaet.body
 
-Dipa kneels in mud. “A month’s drilling gone in one tray.”
+A cart clips Dipa’s stall, tipping a tray of red beads into a muddy drain. “A month’s drilling for my whole family! It drains to the sea. Catch them before the tide goes out. Oh, that same hole again!”
 
 ## ev.thread.cambaet.c0
 
@@ -5547,7 +5603,7 @@ Mani’s palm
 
 ## ev.thread.coilum.body
 
-Mani pays crews for her sick father. “They queue twice. I don’t know their faces.”
+Mani pays crews for her sick father with only a knotted tally cord to guide her. “Father ties one knot per man per job. The steward says send anyone already paid away. Those men still have green palms from the coins. Why queue again? Help me check.”
 
 ## ev.thread.coilum.c0
 
@@ -5609,7 +5665,7 @@ Tara’s palm
 
 ## ev.thread.dongola.body
 
-Tara received a palm at marriage. “The river moved. Whose tree now?”
+Tara’s father carved her name on her wedding palm. Since the river shifted, brothers on both banks claim to harvest it for her. No dates arrive. “How can one tree stand on both banks? Come see who’s eating my dates.”
 
 ## ev.thread.dongola.c0
 
@@ -5671,7 +5727,7 @@ Hana’s tears
 
 ## ev.thread.dufar.body
 
-Hana picks up a resin tear. “Mother’s trees yield nothing but sand this year.”
+Hana picks up the last whole tear of resin. Yellow grit coats her skirt. “Mother and I gathered handfuls here. Why do these trees give sand now? Buyers are waiting for the first lot. Take some grit along for them to smell.”
 
 ## ev.thread.dufar.c0
 
@@ -5733,7 +5789,7 @@ Omar’s dried fish
 
 ## ev.thread.esher.body
 
-Omar tends his uncle’s cattle. “They won’t eat. He says I stole the fattest fish.”
+Omar mixes dried fish from the right-hand mat into fodder for his uncle’s cattle. Today they turn away. His uncle accuses him of eating the fattest fish. “Even the neighbour’s cow is stretching her neck for a taste. See if she’ll eat these.”
 
 ## ev.thread.esher.c0
 
@@ -5777,7 +5833,7 @@ Next boat’s basket
 
 ## ev.thread.maabar_return.body
 
-His brother opens shells for an injured friend asleep under his shirt.
+Across a rope joining the boats his brother opens shells. “He cut his hand. Came over before I even dived. Both crews called my name. Thought you heard.” His friend dozes against him under his shirt.
 
 ## ev.thread.maabar_return.c0
 
@@ -5795,7 +5851,7 @@ Pal’s stone
 
 ## ev.thread.maabar.body
 
-Pal’s first dive with his brother. “I surfaced first. Why is his stone still aboard?”
+On Pal’s first pearl trip each brother brings a diving stone. They agree to meet at the bow on surfacing. Pal peers over a wet rope. “I came up first. His stone’s still dry. Which boat did he go down from? Call for him, please.”
 
 ## ev.thread.maabar.c0
 
@@ -5839,11 +5895,11 @@ Well rope
 
 ## ev.thread.mecha_return.body
 
-Her son grips the empty loop. Safa borrowed the cup this morning.
+A young man grips a bare rope by the well. “I wrote, look for the well with the blue cup!” Safa slaps the cup at her belt. “Oh! Father forgot his this morning. I borrowed it.”
 
 ## ev.thread.mecha_return.c0
 
-Guide him to the well
+Take the old woman to the well
 
 ## ev.thread.mecha_return.c0.end
 
@@ -5857,7 +5913,7 @@ Safa’s blue cup
 
 ## ev.thread.mecha.body
 
-Safa has delivered water for ten years. “She’s waiting for her son. I’ve never heard of that lane.”
+After ten years delivering water to her father Safa knows every alley. An old woman stands at the corner with her son’s letter, pointing at a phrase in a foreign tongue. “He told her where they’d meet. All I caught was ‘blue.’ Help us ask?”
 
 ## ev.thread.mecha.c0
 
@@ -5919,7 +5975,7 @@ Khalid’s mat
 
 ## ev.thread.medina.body
 
-The young gardener unfolds his father’s work. “One mat lent last night. Three returned.”
+Khalid unrolls three mats by his gate. “Someone borrowed one of Father’s mats for a sick traveller’s back. Today there are three here, holes in every corner. Help me find last night’s party. They’ve left something.”
 
 ## ev.thread.medina.c0
 
@@ -5981,7 +6037,7 @@ Rani’s black rain
 
 ## ev.thread.melibar.body
 
-Rani bought back family land drying pepper. “It’s raining pepper downstairs.”
+Rani bought back the family land drying pepper. At her celebration supper rain starts and guests come upstairs carrying pot lids. “Say I’m throwing pepper into their bowls. Mats are rolled up. Catch it before it all lands in the fish soup!”
 
 ## ev.thread.melibar.c0
 
@@ -6025,7 +6081,7 @@ Grandfather’s chest
 
 ## ev.thread.semenat_return.body
 
-He brings out a palm-sized boat carved by his missing eldest son as a boy.
+Grandfather lifts a tiny wooden boat from his chest. “Your uncle carved it as a child. Sewed the sail himself. Wish I knew his big ship as well. Save me asking about every sail in port.”
 
 ## ev.thread.semenat_return.c0
 
@@ -6043,7 +6099,7 @@ Devi’s short garland
 
 ## ev.thread.semenat.body
 
-Devi threads flowers for Grandfather. “He wants enough to circle a boat. This is all we have.”
+Grandfather waits at the port this day each year for his eldest son. This year he wants a garland round the whole boat. Devi shows you an empty basket. “Uncle sailed before I was born. Nobody remembers the size. How many more flowers will we need?”
 
 ## ev.thread.semenat.c0
 
@@ -6105,7 +6161,7 @@ Vijay’s sneeze
 
 ## ev.thread.tana.body
 
-Vijay once sang for a living. “My daughter weds tonight. All I do now is sneeze.”
+Vijay once sang for a living. His daughter weds tonight. All morning at the warehouse door he sneezes on “Oh my girl.” He plucks fluff from his beard. “She’ll think I’m crying. Can you see which bale’s leaking?”
 
 ## ev.thread.tana.c0
 
@@ -6149,7 +6205,7 @@ Coir in the shallows
 
 ## ev.thread.maldive_return.body
 
-She tested new cord with shell money. The old bag leaked. Her first buyer’s tag hangs from the line.
+Her sister grips the new rope. “Buyer thought it’d come apart wet. Wanted me to test it with a weight. Rope held. Bottom fell out of the bag!” His wooden order tag is still on the end.
 
 ## ev.thread.maldive_return.c0
 
@@ -6167,7 +6223,7 @@ Amina’s shells
 
 ## ev.thread.maldive.body
 
-Amina raised three sisters. “The youngest wants to earn her keep. Why tip my savings into the sea?”
+Amina raised three sisters. The youngest has learnt to twist coir and promised to earn her keep today. Now Amina’s shell purse bobs in the shallows. “She only wanted to borrow it a moment. How did tomorrow’s rice money end up at sea?”
 
 ## ev.thread.maldive.c0
 
@@ -6229,7 +6285,7 @@ Lisa’s cane
 
 ## ev.thread.chamba.body
 
-The mahout’s daughter guards an empty basket. “Grandmother raised her. Today she refuses cane.”
+Lisa, the mahout’s daughter, stands by an empty basket among scattered canes. “Grandmother raised her. She can smell cane over a wall. Today she took out every stick and won’t eat. Just looks at the woods. Make room and see where she leads.”
 
 ## ev.thread.chamba.c0
 
@@ -6273,7 +6329,7 @@ Rice under the boards
 
 ## ev.thread.java_major_return.body
 
-The captain left raw rice for meals. The crew went hungry beside it.
+A porter pulls a sack marked “for meals” from under the gangplank. “Captain said you’d know what to do. We’ve sat hungry over this rice all day without a pot to cook it in.”
 
 ## ev.thread.java_major_return.c0
 
@@ -6291,7 +6347,7 @@ Suri’s rice
 
 ## ev.thread.java_major.body
 
-Suri left a ship’s galley for a stall. “They sailed early. Who’ll buy this rice?”
+Suri’s first day ashore with a food stall. Her old captain orders a pot of rice for the porters, payment aboard. The rice is ready. The ship has sailed. “They’re still unloading crates on the quay. Call them over or find out where the clerk left my pay?”
 
 ## ev.thread.java_major.c0
 
@@ -6335,7 +6391,7 @@ Drifting husks
 
 ## ev.thread.pentam_return.body
 
-Coconut husks trail torn netting. Aunt’s bangle hangs on a broken cord.
+Half a net trails under the husks, Aunt’s bangle caught on a cut rope. She rows up waving a bare wrist. “Net snagged this morning. Cut it free and lost my bangle. Did I cut our marker loose too?”
 
 ## ev.thread.pentam_return.c0
 
@@ -6353,7 +6409,7 @@ Dara’s buoy
 
 ## ev.thread.pentam.body
 
-Dara ferries with her aunt. “Yesterday’s eastern reef moved west!”
+Dara steers her aunt’s ferry clear of the eastern reef by a string of coconut husks. Today they float in the western channel. “Aunt went for the nets before dawn. She’ll come back this way. Stop the boats till we know which moved, reef or marker.”
 
 ## ev.thread.pentam.c0
 
@@ -6397,7 +6453,9 @@ Pocket cargo
 
 ## ev.thread.p0_000.body
 
-On the quay Niccolò sells the last bale. Before the porter carrying the money can catch his breath, Niccolò’s brother brings a jeweller aboard.
+A clerk on the Constantinople quay lets you heft a fistful of coins. “At this weight, the more you make, the more ships you hire. Guess how the Polos travelled?”
+
+In his tale Niccolò sells the last bale. Before the porters catch their breath his brother brings a jeweller aboard.
 
 ## ev.thread.p0_000.c0
 
@@ -6413,7 +6471,9 @@ The way back
 
 ## ev.thread.p0_001.body
 
-A finger pins the thread between Soldaia and Berke’s court.
+A storyteller stretches thread across felt from Soldaia to Berke’s court. “The Polo brothers got a fine return on their jewels here. Enough to live well back in Venice?”
+
+He pins the way back with his finger. Try pulling.
 
 ## ev.thread.p0_001.c0
 
@@ -6429,7 +6489,9 @@ The third year
 
 ## ev.thread.p0_002.body
 
-An envoy heard Venetians bargain in the local tongue. They had been stranded here three years.
+An innkeeper points to a long table. “War held the Polos in Bukhara three years. By then they could bargain without help.”
+
+One day an envoy bound for the Khan caught their Venetian accent. He picked up his plate and came over.
 
 ## ev.thread.p0_002.c0
 
@@ -6447,7 +6509,7 @@ Counting a year
 
 ## ev.thread.p0_003.body
 
-The brothers joined the envoy. A driver warns against counting miles alone.
+A drover lays out the envoy’s eastward road in date stones. The Polos went with him and needed money for a year. Your count comes up short. He dips his hand in water. “You only counted days their feet moved.”
 
 ## ev.thread.p0_003.c0
 
@@ -6463,7 +6525,7 @@ First audience
 
 ## ev.thread.p0_004.body
 
-Two walnuts stand for the brothers at court.
+In Shangdu two walnuts face a large bowl for the Polos’ first audience. “These merchants have come a long way,” says the teller. “From the Khan’s seat what would you ask first? What sells best, or who rules back home?”
 
 ## ev.thread.p0_004.c0
 
@@ -6481,7 +6543,7 @@ Who lives in Rome?
 
 ## ev.thread.p0_005.body
 
-The Khan asked about the Pope. The table waited for a translation.
+From western kings the Khan turns to the Pope in Rome. The teller slides the walnuts almost up against the bowl. “Ecclesiastical customs now. Tricky to get every word right. Find me the man at table who speaks for them.”
 
 ## ev.thread.p0_005.c0
 
@@ -6499,9 +6561,9 @@ A lamp
 
 ## ev.thread.p0_006.body
 
-The keeper knows the sketch. “He still remembers the Khan’s order! A hundred scholars and one vial of oil from this lamp.”
+In Jerusalem the keeper knows the clerk’s little sketch. “The captain in Acre still wants oil from the Holy Sepulchre? The old clerk says the Polos had to ask for a hundred scholars as well on the Khan’s errand.”
 
-He lifts it. Just a few drops remain.
+He raises the lamp. “Dregs tonight. I can seal a drop for your sailing. A full bottle means waiting till morning.”
 
 ## ev.thread.p0_006.c0
 
@@ -6525,7 +6587,7 @@ Who reads the tablet?
 
 ## ev.thread.p0_007.body
 
-The Polos left with gold. A groom laughs at your interest in the metal.
+The teller hands you gilded wood to play a Polo brother. The Khan needs a letter carried to the Pope. Many changes of horse ahead. You slip the tablet towards your purse. The boy playing groom laughs. “Careful. Think you’re meant to spend it?”
 
 ## ev.thread.p0_007.c0
 
@@ -6541,9 +6603,9 @@ No recipient
 
 ## ev.thread.p0_008.body
 
-“Too late.” The porter at Acre pushes your letter back. “He died last month.”
+You brought a letter across the sea to Acre. Only the recipient’s signature will recover the fare you advanced. The porter hands it back. “He died last month.”
 
-You need a receipt for your fare. “The Polos had the same trouble here. Brought a letter from the Khan. In their case it was the Pope who died.”
+He studies the envelope. “The Polos had this trouble with a letter from the Khan. Their man was the Pope. The old clerk out back remembers.”
 
 ## ev.thread.p0_008.c0
 
@@ -6571,9 +6633,9 @@ An empty chair
 
 ## ev.thread.p0_009.body
 
-“Two years the Polos waited. They returned with young Marco and the chair was still empty. Our legate could only attest to their arrival. I can do that for you.”
+The clerk finds an old draft. “The Polos waited two years. Came back with young Marco and still no Pope. The legate could only attest they’d come. Same for you.”
 
-The clerk points out a ship. “Her master needs lamp oil from Jerusalem. That will earn your fare.”
+His pen hovers. “That captain offers fifteen silver for oil from the Holy Sepulchre in Jerusalem. Enough for your passage. Shall I draw a sign for the keeper?”
 
 ## ev.thread.p0_009.c0
 
@@ -6599,7 +6661,9 @@ Deliver the oil and collect your fare
 
 ## ev.thread.p0_010.c0.end
 
-The captain counts coins into your palm. The clerk lingers. “The Polos took two extra passengers after they came back. Guess who?”
+The captain takes the sealed oil and counts fifteen silver into your hand. “The way he waved I thought he had orders from the Pope again.”
+
+The clerk folds his cloth. “That other ship took on two more people when it came back. Guess who?”
 
 Next stop — Two friars.
 
@@ -6609,7 +6673,7 @@ Two friars
 
 ## ev.thread.p0_011.body
 
-The new Pope sent two friars. A boatman shows a remarkably short passenger list.
+“Two friars.” The clerk writes down Marco, his father and his uncle, then adds two names. “The new Pope sent them to the Khan too. But look at the later list. Just three Venetians again.”
 
 ## ev.thread.p0_011.c0
 
@@ -6625,7 +6689,9 @@ A long welcome
 
 ## ev.thread.p0_012.body
 
-Three and a half years on the road. A rider greets the family by asking how much Marco has grown. Marco tugs at his short sleeves. “Have we met?”
+In the inn play Marco, his father and uncle have travelled east with the Pope’s letters for three and a half years. A rider asks how much Marco has grown.
+
+The boy tugs at his short sleeves. “Have we met? We’re still far from court.”
 
 ## ev.thread.p0_012.c0
 
@@ -6643,7 +6709,9 @@ The third man
 
 ## ev.thread.p0_013.body
 
-After the letters and oil, the Khan pointed behind Niccolò.
+The Polos present their letters and oil from Jerusalem. Playing the Khan, the inn guest takes the flask and points behind Niccolò. “I sent two away. How did three come back?”
+
+Marco steps up beside his father and waits for him to speak.
 
 ## ev.thread.p0_013.c0
 
@@ -6659,7 +6727,7 @@ An envoy’s ears
 
 ## ev.thread.p0_014.body
 
-Marco saw the Khan frown at bare reports. On his first mission he took a spare notebook.
+A copyist in Dadu opens a blank book. “Marco took an extra one like this on his first mission. He’d watched other envoys give their reports and leave. The Khan frowned and asked whether they’d had their eyes open on the way.”
 
 ## ev.thread.p0_014.c0
 
@@ -6667,7 +6735,7 @@ Leaf through it
 
 ## ev.thread.p0_014.c0.end
 
-Customs and curiosities filled it. Marco knew what the Khan wanted after business.
+The copyist sketches two buckets. “For instance, a dispatch names a city. He’d ask why people with a river at their door row to the lake for water. Enough curious customs to keep the court listening for nights.”
 
 Next stop — Cups left out.
 
@@ -6677,7 +6745,9 @@ Cups left out
 
 ## ev.thread.p0_015.body
 
-Marco had finished his report. Still the servants could not clear the cups.
+A man at the tea stall gives Marco’s report in one sip, then plays the Khan calling him back. “That family you mentioned living afloat. Which way did they put the bed when the child learnt to walk?”
+
+A listener stops the tray. Nobody’s finished yet.
 
 ## ev.thread.p0_015.c0
 
@@ -6693,7 +6763,7 @@ A job going home
 
 ## ev.thread.p0_016.body
 
-The Khan would not let the Polos leave. A bride needed passage west by a blocked road.
+Beside a bridal ship in Zayton a sailor recalls the Polos longing for Venice. The Khan wouldn’t let them go. Then Kököchin was to marry Arghun and her escort found the land road blocked. “Who knew the sea route and wanted an excuse to leave?”
 
 ## ev.thread.p0_016.c0
 
@@ -6711,7 +6781,9 @@ The late wedding
 
 ## ev.thread.p0_017.body
 
-The ship is in. No one has come to meet the bride. Cocachin takes off the earrings she meant to wear for Arghun and asks you to make inquiries ashore.
+At Hormuz no wedding party meets the ship. Telling of the Polos’ escort duty a boatwoman hands you an earring. You’re the messenger now.
+
+“Kököchin saved this pair all voyage to wear when she met Arghun. Ask on shore. What keeps him?”
 
 ## ev.thread.p0_017.c0
 
@@ -6727,7 +6799,7 @@ Mustard seed
 
 ## ev.thread.p0_018.body
 
-A cobbler tells a Baghdad legend. The caliph read that faith as small as a seed could move mountains.
+A Baghdad cobbler sets a mustard seed in his palm for a local legend. “The caliph read that faith this small could move a mountain. Suppose he pointed out the window and asked to see one move?”
 
 ## ev.thread.p0_018.c0
 
@@ -6745,7 +6817,7 @@ Eighth night
 
 ## ev.thread.p0_019.body
 
-In the tale, a bishop dreamed as the people kept vigil. The mountain stood still.
+The cobbler stands nails on end and stops at eight. “Two days left. Nightly prayers and the mountain hadn’t stirred. On the eighth night a bishop dreamed that one man in town could still help.”
 
 ## ev.thread.p0_019.c0
 
@@ -6763,7 +6835,7 @@ Visitors at the last
 
 ## ev.thread.p0_020.body
 
-Bishops crowded into a shop to ask a cobbler to pray for them all.
+Following the dream, the bishops finally find the one-eyed cobbler. They crowd round his last and beg him to pray for the city. The teller slows his stitching. “On this stool, would you dare accept such a charge?”
 
 ## ev.thread.p0_020.c0
 
@@ -6781,7 +6853,9 @@ Beyond the hill
 
 ## ev.thread.p0_021.body
 
-On the tenth day the cobbler knelt. Children in the shop compete to finish the legend.
+The cobbler gathers ten nails. “Time was up. On that day, says the tale, the one-eyed man knelt before the mountain.”
+
+The children have parts ready. The elder plays the caliph. The youngest hugs a heavy shoe last, waiting to play the mountain.
 
 ## ev.thread.p0_021.c0
 
@@ -6797,7 +6871,7 @@ Gift in a well
 
 ## ev.thread.p0_022.body
 
-A traveller says the three kings opened the child’s gift to find a stone.
+A pilgrim holds up a casket to tell the story of the three kings. They brought gifts to the child and received a box. Inside all the wrappings lay a stone. “After carrying that weight for days, would you carry it further?”
 
 ## ev.thread.p0_022.c0
 
@@ -6813,7 +6887,9 @@ Outside the garden
 
 ## ev.thread.p0_023.body
 
-A guest tells of youths waking to water and song, then waking outside the Old Man’s garden.
+A guest hides a date stone under two bowls. “That garden of the Old Man of the Mountain? A puzzle like this, I’m told. A youth wakes to running water and song. Next time he wakes outside.”
+
+He switches bowls. “Can’t find his own way back. Only knows who took him in.”
 
 ## ev.thread.p0_023.c0
 
@@ -6831,7 +6907,9 @@ End of the garden
 
 ## ev.thread.p0_024.body
 
-As Hülegü besieges the mountain, the room waits for a miracle.
+The guest lifts his bowl and date stone high for the fortress. “When Hülegü laid siege, people in the story said a man who could send others to paradise could surely send up food.”
+
+A neighbour reaches to add a date. The teller blocks him gently.
 
 ## ev.thread.p0_024.c0
 
@@ -6847,7 +6925,7 @@ A refused marriage
 
 ## ev.thread.p0_025.body
 
-A singer tells how Chinggis asked for Prester John’s daughter. His envoys brought insults back.
+A herder sings of Chinggis asking for Prester John’s daughter. Another voice takes the part of John, spurning the match. Before the guest’s cup is full the singers leave their shared felt and take opposite sides of the fire.
 
 ## ev.thread.p0_025.c0
 
@@ -6865,7 +6943,7 @@ Two stalks
 
 ## ev.thread.p0_026.body
 
-Chinggis wanted an omen. A singer lays two stalks on the felt.
+A singer picks two stalks from the felt. “The proposal failed. Both armies have arrived. In the song Chinggis asks about victory. The diviners take two stalks just like these. Watch whose name goes on this one.”
 
 ## ev.thread.p0_026.c0
 
@@ -6883,7 +6961,7 @@ Last voice
 
 ## ev.thread.p0_027.body
 
-As the armies meet, the singer playing Prester John falls silent.
+As the armies meet the singers trade lines, then fight over single words. Suddenly the man playing Prester John lays down his stalk and falls silent. One voice remains by the fire.
 
 ## ev.thread.p0_027.c0
 
@@ -6899,7 +6977,7 @@ End of the plain
 
 ## ev.thread.p0_028.body
 
-North of Karakorum the horizon looks empty. Marco kept notes on birds.
+A merchant unrolls a map north of Karakorum. Half a bird stands beside the last pasture. “Thought I had enough paper. Marco gets to the end of the plain and adds a gyrfalcon that goes farther north for summer.”
 
 ## ev.thread.p0_028.c0
 
@@ -6915,7 +6993,7 @@ Two letters
 
 ## ev.thread.p0_029.body
 
-Nayan wants Kaidu to rise with him. Would he use the imperial post?
+At the Shangdu post house they act out Nayan’s revolt. Tonight you play the clerk. The groom presents two letters. “An invitation to Kaidu to rise. His answer. Takes nerve to bring these through the Khan’s own post.”
 
 ## ev.thread.p0_029.c0
 
@@ -6933,7 +7011,7 @@ Empty stalls
 
 ## ev.thread.p0_030.body
 
-The horses vanished overnight. Your bags still hang by the trough.
+Ordered to carry the copies on at dawn, you hang your pack by the manger and doze. When you wake the manger is full, every horse and saddle gone. A groom calls softly from the back yard.
 
 ## ev.thread.p0_030.c0
 
@@ -6951,7 +7029,7 @@ Walking tower
 
 ## ev.thread.p0_031.body
 
-Men stumble in talking of a moving tower.
+Men fleeing the battle crowd into the yard. One wants water. Another swears he saw a tower walking towards Nayan’s banner. “Men can run,” says the groom. “How does a tower walk? Get him a seat and let him breathe.”
 
 ## ev.thread.p0_031.c0
 
@@ -6969,7 +7047,7 @@ The cross
 
 ## ev.thread.p0_032.body
 
-After Nayan’s execution a diner mocks a Christian over the cross on the rebel banner.
+News of Nayan’s execution reaches the supper table. Someone taunts a Christian guest over the cross sewn on Nayan’s flag. The guest starts to leave, bowl in hand. A herald at the door calls, “The Khan has spoken about that flag.”
 
 ## ev.thread.p0_032.c0
 
@@ -6985,7 +7063,7 @@ Homecoming
 
 ## ev.thread.p0_033.body
 
-A man offers to buy your place in the crowd awaiting the Khan.
+Word that the Khan led the victory over Nayan draws a crowd. Someone offers to buy your place on a stone. A child tugs at his mother. “You said he went so far away. How come you can see him already and I can’t?”
 
 ## ev.thread.p0_033.c0
 
@@ -7003,7 +7081,7 @@ Exchange
 
 ## ev.thread.p0_034.body
 
-An officer needs to surrender his tablet before receiving a reward.
+Back from victory an officer must surrender his worn tablet before taking his reward. “Held command with this for years. Good yesterday. Today the clerk won’t take it. Come see if my name’s still on the roll.”
 
 ## ev.thread.p0_034.c0
 
@@ -7021,7 +7099,7 @@ Fourth watch
 
 ## ev.thread.p0_035.body
 
-The guardsman minding your pack is missing again.
+Yesterday a guardsman checked your pack at the gate. “Ask for fourth watch.” New faces today. By noon a soup seller points with her ladle. “Fourth watch won’t be back so soon. Ask where they hand over.”
 
 ## ev.thread.p0_035.c0
 
@@ -7039,7 +7117,7 @@ Below the table
 
 ## ev.thread.p0_036.body
 
-At the feast a servant points down as you lift the wine.
+Reaching across the feast table with wine you glimpse a sliver of gold below. You aim the spout. A servant bends quickly and points down. “Look a little lower. What’s that gold edging?”
 
 ## ev.thread.p0_036.c0
 
@@ -7057,7 +7135,7 @@ White month
 
 ## ev.thread.p0_037.body
 
-At New Year the porter stops your bay.
+You ride in with a string of unadorned horses at New Year. The porter singles out your bay. You point to gifts on the saddle. “Take them in by all means. Wait for that next procession and see what day this is.”
 
 ## ev.thread.p0_037.c0
 
@@ -7075,7 +7153,7 @@ Thirteen colours
 
 ## ev.thread.p0_038.body
 
-The tailor wants your delivery back. Thousands must match tomorrow.
+The clothes cart has barely stopped when the tailor catches up, three breaths to a sentence. “Tomorrow over ten thousand people wear one colour. You delivered the colour for next time. Swap it before they start handing robes out!”
 
 ## ev.thread.p0_038.c0
 
@@ -7091,7 +7169,9 @@ Winter dues
 
 ## ev.thread.p0_039.body
 
-Men bringing the winter tribute spread hides before you. A clerk dips his brush to record a debt. “Where’s the meat?” The driver slaps the shaft in exasperation.
+The driver spreads out winter pelts. A clerk marks the meat missing. “Would you still eat it after the trip from my home?”
+
+The driver offers his itinerary. There’s a space for distance on the clerk’s form.
 
 ## ev.thread.p0_039.c0
 
@@ -7109,7 +7189,7 @@ Lost property
 
 ## ev.thread.p0_040.body
 
-A hawk lands on your cart after the spring hunt.
+After the spring hunt a hawk settles on your cart. One foot grips your supper. A tag hangs from the other. “Keep back,” says the driver. “People missing horses or dogs go to that tent. They might know the tag.”
 
 ## ev.thread.p0_040.c0
 
@@ -7127,7 +7207,7 @@ Following court
 
 ## ev.thread.p0_041.body
 
-Your ice buyer travels with the Khan.
+You chase your ice buyer from the capital to the hunt only to hear he’s left for summer quarters. The cart drips. A porter offers a worn almanac. “Stop following wheel tracks. Work out where the court will be.”
 
 ## ev.thread.p0_041.c0
 
@@ -7143,7 +7223,7 @@ Night gate
 
 ## ev.thread.p0_042.body
 
-After Ahmad’s death they question everyone at the gate. A watchman recognises the night register in your hand. “Who said the prince was back that night?”
+Last night a watchman left the gate book with you as he hurried to change shifts. News of Ahmad’s murder breaks. A guard sees the book. “We opened because someone said the prince was back. Did they write down who said so?”
 
 ## ev.thread.p0_042.c0
 
@@ -7161,7 +7241,7 @@ Torn notes
 
 ## ev.thread.p0_043.body
 
-Your mulberry note splits. A vendor holds your goods.
+You and the seller take opposite corners. The mulberry note tears along a fold. He holds back the goods. “Who’ll take half? Keep both pieces. If they can read the seal at the exchange they might give you a fresh one.”
 
 ## ev.thread.p0_043.c0
 
@@ -7179,7 +7259,7 @@ Twelve seats
 
 ## ev.thread.p0_044.body
 
-You seek a friend’s appointment. A clerk steers you away from the palace.
+Your friend’s packed for a provincial post. His commission hasn’t come. A clerk stops you at the palace. “Heard all it takes is a nod from the Khan, did you? Come count the chairs in our office first.”
 
 ## ev.thread.p0_044.c0
 
@@ -7195,7 +7275,7 @@ Bells behind
 
 ## ev.thread.p0_045.body
 
-On the bridge a breathless runner might know your road.
+A bell rings behind. People press to the rail. You’re about to ask the breathless runner for directions when someone at the far end reaches out. “Clear the middle! His letter can’t stop here.”
 
 ## ev.thread.p0_045.c0
 
@@ -7213,7 +7293,7 @@ Empty pen
 
 ## ev.thread.p0_046.body
 
-After disaster the clerk counts crops. A widow points at an empty pen.
+After disaster the headman asks how much grain each family lost. A widow points to an empty pen. “I plough for hire. Fields belong to others. The ox that died was mine. Is there a space for me in his book?”
 
 ## ev.thread.p0_046.c0
 
@@ -7231,7 +7311,7 @@ Where trees end
 
 ## ev.thread.p0_047.body
 
-Roadside trees give out in sand.
+The driver could follow the roadside trees blindfolded, he says. In sand the trees stop. The tracks fork. He gets down to fuss over a shaft. “Better eyes than mine. Are those heaps of stone spaced evenly?”
 
 ## ev.thread.p0_047.c0
 
@@ -7247,7 +7327,7 @@ Cheap grain
 
 ## ev.thread.p0_048.body
 
-In a glut the public granary still buys.
+A bumper crop and no buyers for your last cart. Your companions laugh at trying the public granary. Yet the scales are out. “Remember last year’s shortage?” calls the clerk. “Where did you queue for cheap grain?”
 
 ## ev.thread.p0_048.c0
 
@@ -7263,7 +7343,7 @@ How many mouths?
 
 ## ev.thread.p0_049.body
 
-A child holds up five fingers, then adds one.
+They issue grain by the number of mouths at home. A boy holds up five fingers, then adds one shyly. “She’s never eaten. Only had milk. Ask for me? Does this finger count?”
 
 ## ev.thread.p0_049.c0
 
@@ -7281,7 +7361,7 @@ Two almanacs
 
 ## ev.thread.p0_050.body
 
-Rival astrologers promise sun and rain on the same day.
+Choosing a day to dry goods you get two almanacs. Sun today in one, rain in the other. Both sellers press you. An umbrella maker offers a seat under the eaves. “Wait. See who still sells at the old price.”
 
 ## ev.thread.p0_050.c0
 
@@ -7299,7 +7379,7 @@ Guest reborn
 
 ## ev.thread.p0_051.body
 
-Your host shoos a dog out, then mentions rebirth and takes it rice.
+A thin dog follows the smell of stew inside. Your host shoos it out, then carries out a full bowl. “My late uncle could smell our dinner two streets away. Ever heard how a soul might be born again?”
 
 ## ev.thread.p0_051.c0
 
@@ -7317,7 +7397,7 @@ Road to Juju
 
 ## ev.thread.p0_052.body
 
-Beyond Zhuozhou the road forks. You and your companion each take a branch. The rope between the two packhorses snaps taut.
+Outside Zhuozhou your companion ties the packhorses together to keep one from straying. At the fork he heads east. You follow a grape seller’s directions west. The rope goes taut. “Lodging along the vineyards, he said. Which way are the trellises?”
 
 ## ev.thread.p0_052.c0
 
@@ -7333,7 +7413,7 @@ Guest from Taiyuan
 
 ## ev.thread.p0_053.body
 
-A traveller urges you to leash the dog on open ground.
+A hound bolts after a hare. A man from Taiyuan urges you to leash it. No fence, no guard, yet he stops at a stone. “Your dog knows a hare. It can’t read the names on the hunting roll.”
 
 ## ev.thread.p0_053.c0
 
@@ -7351,7 +7431,7 @@ A king’s job
 
 ## ev.thread.p0_054.body
 
-A boy wagers you cannot guess what Prester John did with the captive Golden King.
+A boy driving a stray cow back hears the tale of the captured king and joins in. “What work did Prester John give his royal prisoner? Guess and win your bread back. Watch me finish my job first.”
 
 ## ev.thread.p0_054.c0
 
@@ -7367,7 +7447,7 @@ Red in the hills
 
 ## ev.thread.p0_055.body
 
-A traveller bound for Tibet ignores the gold in your chest.
+A traveller bound for Tibet seeks gifts for friends in the hills. He passes over gold and measures a necklace with his fingers. “Red, branching like a tree, yet grows in the sea. Have you seen any on the coast?”
 
 ## ev.thread.p0_055.c0
 
@@ -7383,7 +7463,7 @@ The driver leaves
 
 ## ev.thread.p0_056.body
 
-The king of Mien seeks revenge. An elephant driver leaves his girl at the ferry.
+A song at the ferry tells of the king of Mien going to war. A driver has orders to leave tonight. His daughter grips his hem. The man playing the driver bows to you. “See her home. She knows my elephant by the nick in its left ear.”
 
 ## ev.thread.p0_056.c0
 
@@ -7401,7 +7481,9 @@ Empty seat
 
 ## ev.thread.p0_057.body
 
-The ferry girl points to a riderless elephant.
+The ferry song reaches the scattering of the elephants. The girl catches your hand. “Nick in the left ear. That’s Father’s.”
+
+An empty seat. A broken rope. Beside the elephant tracks a human foot has dragged.
 
 ## ev.thread.p0_057.c0
 
@@ -7417,7 +7499,7 @@ Embroidery
 
 ## ev.thread.p0_058.body
 
-A visitor from Caugigu asks for a bird drawing but brings no cloth.
+A traveller from Caugigu wants the bird from the prow drawn for him, yet brings no cloth. He rolls up a sleeve and cranes to see a flower behind his shoulder. “Make it small. It has to perch on this branch.”
 
 ## ev.thread.p0_058.c0
 
@@ -7435,7 +7517,7 @@ Hundred eyes
 
 ## ev.thread.p0_059.body
 
-A boatwoman asks how a conqueror could have the hundred eyes of prophecy.
+A boatwoman sets a riddle. “Old folk say the south was safe till a man with a hundred eyes arrived. Yet the conquering general only had two. Say his name for me?”
 
 ## ev.thread.p0_059.c0
 
@@ -7443,7 +7525,7 @@ Say the general’s name aloud
 
 ## ev.thread.p0_059.c0.end
 
-Bayan. She delights in the pun and tells the boat how the city changed hands.
+“Bayan. Bai yan. A hundred eyes.” She tries the sounds together. “They laughed that no face like that existed. Only when the army reached the city and someone asked its commander’s name did the old prophecy come round again.”
 
 Next stop — Two waters.
 
@@ -7453,7 +7535,7 @@ Two waters
 
 ## ev.thread.p0_060.body
 
-A tea shop boy gives you his buckets and pole. You start down the canal steps. He grabs a handle. “Last time I took that shortcut, the master made me carry the whole vat back.”
+The apprentice hands you pole and buckets, then grabs a handle as you turn to the river. “Took that shortcut once. Master made me carry the whole vat back. Customers upstairs can see what gets washed here. Help me row out to the lake.”
 
 ## ev.thread.p0_060.c0
 
@@ -7471,7 +7553,7 @@ Salt dues
 
 ## ev.thread.p0_061.body
 
-Which revenue deserves a page of its own? You guess silk.
+Copying a tax ledger you reach a trade that needs a page of its own. The clerk weighs the folded corner with a pickle and asks you to guess. A canal full of silk boats outside. You write “silk.”
 
 ## ev.thread.p0_061.c0
 
@@ -7487,7 +7569,7 @@ Missing vessel
 
 ## ev.thread.p0_062.body
 
-A storm scattered the fleet bound for Japan. A father stops each man coming ashore to ask if his son lives. He unfolds a soaked sheet for you and points to a gap in the ink.
+A storm scattered the fleet bound for Japan. A father stops every sailor on the quay. “Rain washed this line off the list of men cast ashore. My boy always drags the last stroke of his name. Can you ask if anyone saw him?”
 
 ## ev.thread.p0_062.c0
 
@@ -7503,7 +7585,7 @@ Keep offshore
 
 ## ev.thread.p0_063.body
 
-Beyond two islands the pilot refuses to take you inland into Locac.
+Past two islands you offer a pilot money to find gold sellers inland. He turns towards timber on the beach. “Sappanwood, I’ll help you choose. Farther in, keep your money.”
 
 ## ev.thread.p0_063.c0
 
@@ -7527,7 +7609,7 @@ Go ashore at dawn
 
 ## ev.thread.p0_064.c0.end
 
-Pots catch sap under branches. In the fifth month of waiting you get one too.
+At dawn he leads you to pots collecting sap under branches. Last night’s leaf covers each mouth. “Since you ask every day when we sail, better find you a tree.” In the fifth month of contrary winds you get a pot too.
 
 ## ev.thread.p0_065.title
 
@@ -7535,7 +7617,7 @@ Prince’s cart
 
 ## ev.thread.p0_065.body
 
-A child casts you as driver on the Ceylon boat. The prince sees age and death.
+Aboard the Ceylon boat children play the story of the prince’s outing. You drive. Seeing age and death for the first time, the young prince catches your reins. “Wait. If I go back to the palace will I never grow old?”
 
 ## ev.thread.p0_065.c0
 
@@ -7551,7 +7633,7 @@ Large pearl
 
 ## ev.thread.p0_066.body
 
-A dealer wants his biggest pearl hidden in your sea bag.
+A dealer picks the largest pearl from a handful and asks you to hide it in your sea bag. He closes your fingers as a royal buyer passes. “Might fetch a fine price overseas. Don’t let him see the size.”
 
 ## ev.thread.p0_066.c0
 
@@ -7569,7 +7651,7 @@ At the tomb
 
 ## ev.thread.p0_067.body
 
-Rice fills the pilgrims’ lodging at St Thomas’s shrine.
+Rice fills the lodging beside St Thomas’s tomb. Pilgrims spread mats outside. The keeper rolls up his sleeves. “I know an old tale about a room full of grain just like this. Take the other end and I’ll tell you.”
 
 ## ev.thread.p0_067.c0
 
@@ -7585,7 +7667,9 @@ Three months
 
 ## ev.thread.p0_068.body
 
-A passenger sketches separate islands for men and women. You add a boat.
+A passenger dips a finger in tea to map a seafarer’s tale. Two islands, men on one, women on the other. “Husbands, wives and children all the same.”
+
+You draw a boat between them. The helmswoman leans in to hear the sailing date.
 
 ## ev.thread.p0_068.c0
 
@@ -7601,7 +7685,7 @@ Royal pilgrim
 
 ## ev.thread.p0_069.body
 
-Only a bishop waits for the king’s pilgrim bags.
+The teller of a pilgrimage story makes you the servant with the baggage. The king’s name is stitched on the clothes bag for Jerusalem. At the throne only a bishop waits. He offers thread. “A few letters to change.”
 
 ## ev.thread.p0_069.c0
 
@@ -7617,7 +7701,9 @@ Wind on the roof
 
 ## ev.thread.p0_070.body
 
-In the stifling inn the owner asks you to roll up a rooftop mat.
+The inn swelters. The owner asks you to roll up a mat on the roof. A merchant clutches his bedding. “This hot and you want my mat?”
+
+The owner points at the rooftop tower. “Covered the opening against sand today. Shut out the breeze too.”
 
 ## ev.thread.p0_070.c0
 
@@ -7633,7 +7719,7 @@ Family border
 
 ## ev.thread.p0_071.body
 
-Kaidu and Yesudar ride against their own kin. The caravan stalls.
+At the border a drover unloads two consignments with the same family name. “One household when we left. Now Kaidu and Yesudar ride against their kin. Our buyers are on opposite sides. Whose seal gets a single manifest past both gates?”
 
 ## ev.thread.p0_071.c0
 
@@ -7651,7 +7737,7 @@ Missing line
 
 ## ev.thread.p0_072.body
 
-Translating the Khan’s rebuke to Kaidu, the interpreter stops you writing.
+To learn if goods can travel you help copy the Khan’s rebuke to Kaidu. At “considering our kinship” the interpreter stops. His eyes go over the rest twice. “This letter has to pass the family gate. Could we leave that last line blank?”
 
 ## ev.thread.p0_072.c0
 
@@ -7667,7 +7753,7 @@ Ferry receipts
 
 ## ev.thread.p0_073.body
 
-Abaqa sent Arghun to the border. All receipts name Baraq.
+A ferryman offers unpaid receipts. You’ve heard Abaqa sent his son Arghun to guard the border. But the debtor is Baraq from across the river. “Both armies have used my boats. See who came back first.”
 
 ## ev.thread.p0_073.c0
 
@@ -7685,7 +7771,7 @@ Bereavement
 
 ## ev.thread.p0_074.body
 
-News of Abaqa’s death interrupts Arghun’s victory feast.
+With Baraq defeated, Arghun sets out a victory feast. The place of honour is for his absent father Abaqa. A dusty messenger whispers that Abaqa has died. Your wine jug still hangs above the empty cup.
 
 ## ev.thread.p0_074.c0
 
@@ -7701,7 +7787,7 @@ Uncle’s invitation
 
 ## ev.thread.p0_075.body
 
-Tegüder has called his chiefs together. A horse whinnies outside. A dozen heads turn at once.
+Newly enthroned Tegüder gathers his chiefs for word of his nephew Arghun coming from the frontier. Someone asks whether to prepare wine or saddles. A horse neighs outside. A dozen heads turn.
 
 ## ev.thread.p0_075.c0
 
@@ -7719,7 +7805,7 @@ Nephew’s council
 
 ## ev.thread.p0_076.body
 
-Arghun hears his uncle is near. More cushions are needed.
+His horse still blowing, a messenger reports Arghun’s uncle coming to meet him. Arghun asks for another ring of cushions. “Bring the elders too. Uncle sits in Father’s place. Let’s hear what we ought to do.”
 
 ## ev.thread.p0_076.c0
 
@@ -7737,7 +7823,7 @@ The elder speaks
 
 ## ev.thread.p0_077.body
 
-The elder urges haste. Two envoys await their papers.
+From the last seat an elder urges Arghun to march before his uncle settles in. Two envoys still wait for credentials. “Let the horses start. Even if the camps meet, uncle and nephew have words to exchange.”
 
 ## ev.thread.p0_077.c0
 
@@ -7753,7 +7839,7 @@ Letter to an uncle
 
 ## ev.thread.p0_078.body
 
-An envoy needs a copy. A family greeting turns formal.
+Two envoys taking Arghun’s letter to his uncle want a copy to check against the reply. It opens with polite enquiries about his health. The writing grows heavier until the last line almost cuts through the paper.
 
 ## ev.thread.p0_078.c0
 
@@ -7779,7 +7865,7 @@ Have them repeat it
 
 ## ev.thread.p0_079.c0.end
 
-He will never yield while alive. You take it down. Arghun storms out.
+They drop the courtesies. Now they agree. “Tegüder says as long as he lives he’ll never yield the throne to his nephew.” You take it down. Arghun strides out.
 
 Next stop — Change of guest.
 
@@ -7789,7 +7875,7 @@ Change of guest
 
 ## ev.thread.p0_080.body
 
-Arghun loses. Guards order the guest room cleared.
+Arghun loses the battle against his uncle. Guards order the best guest room cleared, down to the inkstone. “Still have that letter demanding the throne? Take it out. Tonight this room locks from outside.”
 
 ## ev.thread.p0_080.c0
 
@@ -7805,7 +7891,9 @@ Boga at the door
 
 ## ev.thread.p0_081.body
 
-Boga and several nobles visit the captive Arghun. You carry the light.
+Tegüder’s away feasting when Boga and several nobles knock at midnight. You lead with a lamp. “What does Uncle command now?” calls Arghun through the door.
+
+“Closer,” says Boga. “Let him see who’s bowing to whom tonight.”
 
 ## ev.thread.p0_081.c0
 
@@ -7823,7 +7911,7 @@ Open door
 
 ## ev.thread.p0_082.body
 
-Arghun suspects a trick and stays inside.
+Boga has bowed to Arghun. The door stands open. Arghun puts one foot over the threshold and draws it back. “Where’s the man my uncle left to guard me? One blade waiting in that yard and where could I run?”
 
 ## ev.thread.p0_082.c0
 
@@ -7849,7 +7937,7 @@ Check the escort papers
 
 ## ev.thread.p0_083.c0.end
 
-The keeper detained him. The uncle must face his newly freed nephew.
+The papers record how the keeper detained Tegüder. The voice repeats the name. Now you hear it clearly. The uncle behind the curtain hopes his nephew still remembers what he was called as a boy.
 
 Next stop — One less bowl.
 
@@ -7859,7 +7947,7 @@ One less bowl
 
 ## ev.thread.p0_084.body
 
-You set places for both men. Arghun orders his uncle removed.
+Arghun was the prisoner in the guest room. Now he sits at the head of the table. Before his uncle sits, Arghun orders him taken away. The cook whispers, “Do we keep his place?”
 
 ## ev.thread.p0_084.c0
 
@@ -7877,7 +7965,7 @@ Fresh seal
 
 ## ev.thread.p0_085.body
 
-Arghun is acclaimed. A frontier letter lands in your hands.
+Arghun is acclaimed. The new seal barely dry, a courier hands you a frontier dispatch. “Another son posted to the border. Rode that way with Arghun last time. Who do we collect now?”
 
 ## ev.thread.p0_085.c0
 
@@ -7893,7 +7981,7 @@ Absent heir
 
 ## ev.thread.p0_086.body
 
-Arghun dies. Horses await Ghazan’s return.
+News of Arghun’s death keeps grooms up all night preparing relays for his son Ghazan’s return. The first courier doesn’t change horses. “Read this,” he says, handing you a saddlebag. “We may have wasted a night.”
 
 ## ev.thread.p0_086.c0
 
@@ -7911,7 +7999,7 @@ Third seal
 
 ## ev.thread.p0_087.body
 
-After Gaykhatu dies Baidu’s seal barely arrives before a replacement.
+The clerk brings three dispatches. Gaykhatu’s death on the first, Baidu’s new seal on the second, ink still wet on the third. “Before I cut another sample, see if Ghazan’s still on the frontier.”
 
 ## ev.thread.p0_087.c0
 
@@ -7927,7 +8015,7 @@ At the beacon
 
 ## ev.thread.p0_088.body
 
-A passenger dictates a description of the straits and stops at the western beacon.
+A passenger dictates a chart to price an eastbound journey. At the west bank beacon he stops and sighs over the blank land. “Sea passage is easy enough. Once ashore, which khan gets paid?”
 
 ## ev.thread.p0_088.c0
 
@@ -7945,7 +8033,9 @@ Overlap
 
 ## ev.thread.p0_089.body
 
-Hülegü and Berke both claim a province. Your passenger colours it twice.
+On the back the passenger draws Hülegü’s border, then Berke’s in another colour. “Both claim this province.”
+
+Your estimate of dues is still wet. He slides the map towards the window. “Where do you mean to cross?”
 
 ## ev.thread.p0_089.c0
 
@@ -7961,7 +8051,7 @@ Three days
 
 ## ev.thread.p0_090.body
 
-Berke claims justice and numbers. He asks for three days.
+A driver expected payment on delivering fodder. Berke asks for three days. Right and numbers favour him. Let the other camp answer. “He can wait. My team still eats. Work that out for me.”
 
 ## ev.thread.p0_090.c0
 
@@ -7979,7 +8069,7 @@ Other council
 
 ## ev.thread.p0_091.body
 
-Hülegü calls his nobles. A runner needs a roll.
+While Berke waits, Hülegü calls his nobles together. A runner offers one sheet. “Names on one side, their answer on the other. Both camps are asking. Write small.”
 
 ## ev.thread.p0_091.c0
 
@@ -7997,7 +8087,7 @@ Return cart
 
 ## ev.thread.p0_092.body
 
-Your driver returns after battle carrying wounded men.
+After the fighting your hired driver returns with a cart full of wounded men. He clears a space. A man in bloody wrappings slips against the wheel. “Long way to the ferry. He needs to stretch that leg out if he’s to make it.”
 
 ## ev.thread.p0_092.c0
 
@@ -8013,7 +8103,7 @@ Two petitioners
 
 ## ev.thread.p0_093.body
 
-Two sons ask Toqtai for justice against Nogai for their father.
+Two sons petition Toqtai to call Nogai to account for their father’s death. Toqtai has sent for him. Dusk now, two returning horses and nobody behind them. The brothers hand you the reins to hear the answer first.
 
 ## ev.thread.p0_093.c0
 
@@ -8039,7 +8129,7 @@ Record the refusal
 
 ## ev.thread.p0_094.c0.end
 
-Nogai defies the threat and will not appear. Both sides call for horses before the ink dries.
+The envoy repeats Nogai’s answer. “Think a threat of war will drag me there to hear two boys accuse me?” Toqtai orders horses. Before your last line dries, the counting begins outside.
 
 ## ev.thread.p0_095.title
 
@@ -8047,7 +8137,7 @@ Finding the tents
 
 ## ev.thread.p0_095.body
 
-The brothers join Toqtai on the plain. A friend is among them.
+The brothers join Toqtai. Hundreds of identical tents appear on the plain. You have a letter from home for a friend among the newcomers. The water carrier taps his bucket. “Come along. They’ve all got to get water from me.”
 
 ## ev.thread.p0_095.c0
 
@@ -8065,7 +8155,7 @@ Unsent reply
 
 ## ev.thread.p0_096.body
 
-Both leaders speak before the battle. Your friend asks for a minute.
+Both leaders address their camps before the dawn battle. Reading his mother’s question about coming home, your friend borrows a pen. “Wait a little? She knows my hand. Even one line’s better than word of mouth.”
 
 ## ev.thread.p0_096.c0
 
@@ -8083,7 +8173,7 @@ At the door
 
 ## ev.thread.p0_097.body
 
-Nogai has won. Your friend’s household watches the letter in your hand.
+Nogai has won. Neighbours gather as you bring the unfinished reply home. His mother spots his hand through the crowd. “Read it slowly from the beginning. Don’t skip the broken sentence.”
 
 ## ev.thread.p0_097.c0
 
@@ -8099,7 +8189,7 @@ After you, Your Honour
 
 ## ev.thread.p1_000.body
 
-The gate is about to close. A poor scholar crouches outside waiting for an omen. Three times you call. “Just a moment.”
+A gatekeeper makes you act out an old story. The gate is closing. A poor scholar crouches outside. “Mother says whatever they call me before I enter the city is what I’ll become. Please don’t call me poor lad again.”
 
 ## ev.thread.p1_000.c0
 
@@ -8117,7 +8207,9 @@ Three greetings
 
 ## ev.thread.p1_001.body
 
-A lame elder asks whether you like to travel. One nod and you have three greetings to deliver.
+A lame elder hears you love the road and holds down your pack. “Three friends in three places. Give each my greetings when you meet.”
+
+He opens your paper and shakes his head. “Room for the names. Hardly room for the roads.”
 
 ## ev.thread.p1_001.c0
 
@@ -8133,7 +8225,7 @@ The bridal basin
 
 ## ev.thread.p1_002.body
 
-A play shows Abu Yaakub turning copper to gold. The bride’s borrowed dowry lacks one basin.
+An orchard play tells of Abu Yaakub turning copper into gold. The neighbour’s daughter has borrowed a whole dowry except a basin. Her stage father reaches into the crowd. “Copper will do! Before the curtain falls, mind where the dent is.”
 
 ## ev.thread.p1_002.c0
 
@@ -8149,7 +8241,7 @@ Third bowl
 
 ## ev.thread.p1_003.body
 
-On your third day in the mountains the shelter has food as usual. You lift the lid. One bowl left. A limping man appears in the doorway.
+Third day on the mountain road. As before you find a shelter standing open. Three empty bowls on the table. One helping left in the pot. You’re looking for someone to ask about more when a limping man stops for breath, eyes on the pot.
 
 ## ev.thread.p1_003.c0
 
@@ -8165,7 +8257,9 @@ The smith’s feast
 
 ## ev.thread.p1_004.body
 
-Children in the ruins act out a legend of Genghis Khan. Nobody follows the smith.
+Children act out a legend of Genghis Khan under Bukhara’s ruined walls. The small boy playing smith shouts himself hoarse for followers.
+
+“They want a feast before they’ll join. I haven’t even a table.” He eyes the dried melon on your lap.
 
 ## ev.thread.p1_004.c0
 
@@ -8181,7 +8275,7 @@ After the drums
 
 ## ev.thread.p1_005.body
 
-On the Delhi road crowds follow a widow to her husband’s funeral pyre. Her sister stops by the road.
+On the Delhi road drums draw a crowd after a widow bound for her husband’s pyre. Her younger sister stops, clutching keys just handed to her. People press in to ask what her sister said in parting. She backs to the very edge of a ditch.
 
 ## ev.thread.p1_005.c0
 
@@ -8199,7 +8293,9 @@ Empty throne
 
 ## ev.thread.p1_006.body
 
-A corner of the old Delhi king list crumbles in the scribe’s hands. “Four whole years. And the lamp burnt away the name of the one who rode among the troops.”
+In Delhi the list of rulers crumbles in a copyist’s hand. “A lamp burnt off one name. Can’t leave four years blank.”
+
+An old groom touches the gap with his whip. “I was in the stables those years. Who remembers the queen who rode round the camps?”
 
 ## ev.thread.p1_006.c0
 
@@ -8217,7 +8313,9 @@ The last syllable
 
 ## ev.thread.p1_007.body
 
-A Gwalior troupe casts you as the hermit of the well. The lord drinks and kneels for leave to widen the well and build a fort on the hill.
+A Gwalior troupe casts you as the hermit of the well. The prompter whispers, “Give him a name ending in Pal. His heirs keep the land as long as they keep that ending.”
+
+The lord has drunk. Now he kneels for permission to enlarge the well and build a fort.
 
 ## ev.thread.p1_007.c0
 
@@ -8235,7 +8333,7 @@ Two dispatches
 
 ## ev.thread.p1_008.body
 
-A newly arrived traveller has lost his daughter. Two dispatches lie before the vizier, one for provisions, one for the death. The sultan is ten stages away.
+A stranger in Delhi has lost his daughter. No relatives here to help bury her. Two dispatches on the vizier’s desk, one for provisions, one reporting her death. The courier waits. Ten stages to the sultan and the burial tomorrow morning. Which goes first?
 
 ## ev.thread.p1_008.c0
 
@@ -8253,7 +8351,9 @@ Two deputies
 
 ## ev.thread.p1_009.body
 
-Delhi’s new judge knows neither the local tongue nor its school of law. The sultan gives him two advisers. “The signature will still be yours.”
+Delhi’s new judge pleads unfamiliar law and language. The sultan grants two scholars. “You still sign.”
+
+First case, a debt. Both scholars speak over each other for the creditor. The judge hands you the petition. “One at a time, please.”
 
 ## ev.thread.p1_009.c0
 
@@ -8271,7 +8371,7 @@ Gifts for China
 
 ## ev.thread.p1_010.body
 
-The embassy bound for China has scattered. Seven days into his wandering a ragged man emerges from the trees and asks your name.
+The embassy bound for China has scattered. The gifts for the emperor are missing. On the seventh day a ragged man stumbles out of the brush. He says he’s the envoy. A few pulses too dry to swallow. “Water, please. Whose name do I give if they ask who saved me?”
 
 ## ev.thread.p1_010.c0
 
@@ -8287,7 +8387,7 @@ Thirteen junks
 
 ## ev.thread.p1_011.body
 
-Thirteen junks at Calicut. The gifts are aboard the chosen ship. Finding his cabin too small, the envoy moves baggage and attendants to a smaller vessel and stays ashore for Friday prayers.
+Thirteen junks at Calicut. The gifts go aboard the appointed one. Finding the cabin cramped, the envoy puts his party and baggage on a smaller vessel and stays ashore for Friday prayers. Wind rises overnight. He clasps his prayer rug. “Watch the little one. Once they drift apart I’ll lose her.”
 
 ## ev.thread.p1_011.c0
 
@@ -8303,7 +8403,7 @@ Terms of departure
 
 ## ev.thread.p1_012.body
 
-The foreign judge once allowed the rare privilege of riding a horse is leaving the islands. He married three women. You count just two names on the divorce papers.
+The foreign judge once allowed the rare privilege of riding on the islands is leaving. You copy his divorce papers. Three wives, only two names in the draft. As you cut room for another line the woman holding a child stays your pen.
 
 ## ev.thread.p1_012.c0
 
@@ -8319,7 +8419,7 @@ Pillar of smoke
 
 ## ev.thread.p1_013.body
 
-Blown off course towards Ceylon, you spy smoke nine days’ sail away.
+Blown off course, days without land. A column of smoke stands over the sea, nine days away by the helmsman’s reckoning. “You wanted to see the footprint on Ceylon. Look before dark. Why doesn’t that smoke bend in the wind?”
 
 ## ev.thread.p1_013.c0
 
@@ -8335,7 +8435,7 @@ The queen’s pen
 
 ## ev.thread.p1_014.body
 
-Sailors cast you as a visitor to Tawalisi. Attendants line up with state papers. The girl playing the king’s daughter greets you in Turkish and asks for paper.
+Sailors stage a tale of Tawalisi. You play a visitor. Maids stand with dispatches beside the king’s daughter. Before you can ask for an interpreter she greets you in Turkish and asks for paper. “Anyone who says that’s all I know, come watch me write.”
 
 ## ev.thread.p1_014.c0
 
@@ -8351,7 +8451,9 @@ Face on the wall
 
 ## ev.thread.p1_015.body
 
-Back in Zayton, you exchange silver for notes and spot familiar faces on the wall. At the one with half an eyebrow you reach up to touch your own.
+Back in Zayton you exchange silver for notes and see your old shipmates’ faces on a wall. You recognise the half eyebrow and touch your own.
+
+The skipper catches up. “Drawn when we sailed. We came back one short. Need the register. Remember who went ashore?”
 
 ## ev.thread.p1_015.c0
 
@@ -8367,15 +8469,15 @@ Daylight under the mountain
 
 ## ev.thread.p1_016.body
 
-A storm drives your homebound junk from Zayton towards an uncharted mountain. Sailors say farewell.
+Sailors home from Zayton tell of nearly striking a mountain last voyage. A storm drove the bow towards a dark mass on no chart. Men said goodbye. One young hand lay flat and called the others down. “Look! What’s under the mountain?”
 
 ## ev.thread.p1_016.c0
 
-Lie flat to see its foot
+Bend low to try the sailor’s view
 
 ## ev.thread.p1_016.c0.end
 
-Daylight slips between the mountain and the sea. “The Roc!” the sailors cry. A fair wind carries you away. The shadow vanishes before you can make out its shape.
+A sailor holds his palm a sliver above the table. “Day broke. Light under the mountain just like that. Somebody shouted, ‘The roc!’ Wind changed and took us away. What sort of wings? Couldn’t tell you.”
 
 ## ev.thread.p1_017.title
 
@@ -8383,7 +8485,7 @@ Pay with a wall
 
 ## ev.thread.p1_017.body
 
-A traveller back from Mali models Taghaza in salt. Beneath camel-hide roofs even walls are salt.
+A traveller back from Mali builds Taghaza in miniature. Salt walls under camel hide. He sets dates at the door and invites you to buy. “Put away your purse. Pay with the house. Choose a piece you can spare.”
 
 ## ev.thread.p1_017.c0
 
@@ -8391,7 +8493,7 @@ Buy a handful of dates
 
 ## ev.thread.p1_017.c0.end
 
-He breaks off a corner and weighs it before handing it over. “They carry salt out of there. Traders spend it by weight.” The little house is missing half a door.
+He breaks off a corner, weighs your payment and gives you the dates. “Once the salt’s carried out, traders spend it by weight.” Half a door is missing already.
 
 ## ev.thread.p2_000.title
 
@@ -8399,7 +8501,7 @@ The envoy’s bags
 
 ## ev.thread.p2_000.body
 
-An apprentice playing Fadlan loses his mount at the gates of Baghdad. His master points to a missing gift.
+A teacher tells of Fadlan’s northern journey in pictures. His apprentice plays the envoy. At Baghdad’s gate the teacher leads his mount away. “One gift missing. Small bottle, asked for by the king of Bulghar himself. Who’s waiting in the north for a remedy?”
 
 ## ev.thread.p2_000.c0
 
@@ -8417,7 +8519,9 @@ A gate to cold hell
 
 ## ev.thread.p2_001.body
 
-A carter blocks the tea shop, betting the frozen Jayhun carried carts for three months.
+A carter blocks the tea shop. “Northern travellers say the frozen Jayhun carries carts three months. Seventeen spans thick!”
+
+The room demands a measure. He calls you over. “Lend me a hand. They’ll say my fingers are short.”
 
 ## ev.thread.p2_001.c0
 
@@ -8435,7 +8539,7 @@ Lost feet
 
 ## ev.thread.p2_002.body
 
-A guide to the Turkic lands tests you with a flour tray. The wooden camels sink to their knees. “Still keen to set out?”
+A guide to the Turkic lands presses a wooden camel knee deep into flour for snow. “Meet a drift this deep and the whole caravan waits on your word. Clear a way. Will it stay open for the second camel?”
 
 ## ev.thread.p2_002.c0
 
@@ -8453,7 +8557,7 @@ Riders in red
 
 ## ev.thread.p2_003.body
 
-A child from the north sees horses in the red dusk. Others draw curtains for the brief night.
+A northern boy sees horses in the red dusk. At home they tell of riders fighting in the sky, his father says. Every evening he wants to see who wins. Everyone else is drawing curtains against the short summer night.
 
 ## ev.thread.p2_003.c0
 
@@ -8471,7 +8575,9 @@ A giant washed ashore
 
 ## ev.thread.p2_004.body
 
-A long bone washes up. A boatman tells of traders who saw a giant in a Volga flood. By the time a visitor came asking, only bones remained to show him.
+A long bone rolls to your feet as the water falls. A boatman’s heard of bigger. “Merchants saw a giant in the Volga flood. Only bones left when anyone came to ask.”
+
+He draws a foot long enough to sleep in. “At that scale how tall can we build him?”
 
 ## ev.thread.p2_004.c0
 
@@ -8489,7 +8595,9 @@ The tenth day
 
 ## ev.thread.p2_005.body
 
-A seamstress finishes a burial robe. On her model ship the Angel of Death puppet grips an enslaved girl’s hand.
+A seamstress sews a burial robe for a puppet play. Day ten. She lays the dead man aboard. A puppet called the Angel of Death holds an enslaved girl’s hand to lead her aboard too.
+
+The needle stops. “Here the children always ask if the girl can stay ashore.”
 
 ## ev.thread.p2_005.c0
 
@@ -8507,7 +8615,9 @@ The black mud island
 
 ## ev.thread.p2_006.body
 
-A Caspian sailor offers a blind pick from a bag marked with Snake Island.
+A Caspian sailor sets down a bag marked with Snake Island. “Don’t believe I brought back an island? Black bits soft, yellow ones light. Feel for yourself. Left the snakes behind.”
+
+Children move their bowls to make room for his island.
 
 ## ev.thread.p2_006.c0
 
@@ -8525,7 +8635,9 @@ Ivory in the earth
 
 ## ev.thread.p2_007.body
 
-A trader claims a huge tooth came from a giant of Ad. He points to a white comb on beaver fur. “Now that came out of the earth up north.”
+A merchant wants a fortune for a tooth he calls a relic of the giants of Ad. For a snowy comb on a beaver pelt he asks just the craftsman’s fee. “That came out of the northern earth.”
+
+The comb maker listens a while, then winks.
 
 ## ev.thread.p2_007.c0
 
@@ -8541,7 +8653,7 @@ Upturned ends
 
 ## ev.thread.p2_008.body
 
-Traders bound for the Sea of Darkness set sheep bones in the snow and withdraw.
+A merchant bound for the Sea of Darkness lays sheep bones in snow and withdraws behind trees. Someone may trade. He offers upturned boards. “Deep snow. Strap these on. Wait for my nod before collecting. Don’t turn to look for anyone.”
 
 ## ev.thread.p2_008.c0
 
@@ -8559,7 +8671,7 @@ The missing Lam
 
 ## ev.thread.p2_009.body
 
-Children mould the giants of Iram in clay. Lam, who defied their leader, is missing.
+Children people a clay city with the giants of Iram. Only Lam has defied the chief. Before the pursuit begins a child tugs at you. “They’ve searched every house where people live. Build me a place nobody would look.”
 
 ## ev.thread.p2_009.c0
 
@@ -8575,7 +8687,7 @@ Winter fruit in spring
 
 ## ev.thread.p2_010.body
 
-In spring a trader from Khwarazm hangs out red and white grapes. “Find a bunch picked in winter and it’s yours.”
+Spring and the merchant from Khwarazm has racks of red and white grapes. Someone complains of old fruit. He hangs two bunches side by side. “Think I’m fooling you? Let a traveller taste. Pick out last winter’s bunch and keep it.”
 
 ## ev.thread.p2_010.c0
 
@@ -8593,7 +8705,7 @@ Alexander’s seat
 
 ## ev.thread.p2_011.body
 
-You play Alexander heading east. The king of Tibet holds out a hand. Backstage the child playing the king of China staggers under a roll of silk.
+A troupe short one actor asks you to play Alexander going east. The next scene depends on who offers to lead you. The Tibetan king holds out a hand. Behind the curtain the boy playing the Chinese king buckles under a roll of silk.
 
 ## ev.thread.p2_011.c0
 
@@ -8609,7 +8721,7 @@ Sallam’s fifth guide
 
 ## ev.thread.p2_012.body
 
-An inn game charts the search for Alexander’s wall. You start with a single letter for the next king.
+An inn game follows Sallam’s search for Alexander’s wall. The road stops outside the first town. A post boy gives you a letter to the next king. “Deliver it. Once somebody offers guides you can unfold the rest.”
 
 ## ev.thread.p2_012.c0
 
@@ -8627,7 +8739,7 @@ Sails at Seville
 
 ## ev.thread.p2_013.body
 
-A western painter opens his book at 844. He has drawn fifty-four large ships from the Lisbon report. “What’s missing?”
+A western painter traces a fleet through old reports from the ports. On the Lisbon page fifty-four big ships sit in rows. He taps the letter. “A hundred and eight craft, great and small. What’s missing?”
 
 ## ev.thread.p2_013.c0
 
@@ -8645,7 +8757,7 @@ A square sail in reverse
 
 ## ev.thread.p2_014.body
 
-A northern ship model noses into the rim of a basin. The builder bets there is no room to turn.
+A shipwright sets a northern model in a basin. Bow against the rim, bowls wedged alongside. No room to turn. “A handful of almonds says you can’t put her back in port. No lifting her out.”
 
 ## ev.thread.p2_014.c0
 
@@ -8661,7 +8773,7 @@ Small change eastward
 
 ## ev.thread.p2_015.body
 
-A Radhani merchant needs China cargo sorted. A Rus trader’s black fox pelts got mixed in.
+A Radhani merchant asks you to sort cargo for China. Two lots unpacked together and Rus black fox skins roll into the eastbound pile. “Mine go west,” says the furrier. “And I owe a share in dues here. Don’t ship the lot!”
 
 ## ev.thread.p2_015.c0
 
@@ -8677,7 +8789,7 @@ Scent overland
 
 ## ev.thread.p2_016.body
 
-In Antioch a porter cannot find the musk and aloeswood. A Radhani merchant bound for Baghdad waves an account in several scripts.
+An Antioch porter empties the bags. No musk or aloeswood. Fearing a bill he stops the camel. The Radhani merchant is due in Baghdad. “Read him my ledger. All those scripts! Give him the little words beside each cargo too.”
 
 ## ev.thread.p2_016.c0
 
@@ -8693,7 +8805,7 @@ Red branches of France
 
 ## ev.thread.p2_017.body
 
-Among resin and beaver skins from the western sea lie bright red little trees.
+A western sea chest holds resin, beaver skins and little red trees. The buyer counts out a timber price. The carrier snatches them back. “Fished up off France. Ever felt wood this heavy? Ask a bead cutter.”
 
 ## ev.thread.p2_017.c0
 
@@ -8709,7 +8821,7 @@ An empty saddle
 
 ## ev.thread.p2_018.body
 
-Two horses come onstage in a Khazar play. Only the ruling king appears.
+Two Khazar plays in succession. Last time the khagan and ruling king each took a saddle. Today you hold both horses. Only the king comes out. The audience wants to know when the other will ride.
 
 ## ev.thread.p2_018.c0
 
@@ -8727,7 +8839,7 @@ Short night soup
 
 ## ev.thread.p2_019.body
 
-A cook from Bulghar bets his summer night ends before water boils.
+A cook from Bulghar says a summer night back home won’t boil a pot. Challenged, he sets out a water clock. “This mark is dusk. Last drop is dawn. Don’t let anyone top it up. Loser feeds the fire.”
 
 ## ev.thread.p2_019.c0
 
@@ -8745,7 +8857,9 @@ Half the price
 
 ## ev.thread.p2_020.body
 
-On an old river map a Rus fleet heads from the Don to the Caspian. Children argue over the toll.
+Children play on an old river chart. A Rus fleet heads from the Don to the Caspian. The Khazar king blocks the mouth. “Pass in return for half the loot.”
+
+Boats return full of glass beads. Children playing villagers wait on shore.
 
 ## ev.thread.p2_020.c0
 
@@ -8763,7 +8877,7 @@ The horse of Bardha’a
 
 ## ev.thread.p2_021.body
 
-A weaver depicts the Rus occupation of Bardha’a. One horse outside the gate has no rider.
+A weaver depicts the Rus occupation of Bardha’a. The gates are closing. One riderless horse on the pattern. One man running after it from inside. “Help decide this row. Let him catch up or leave him inside?”
 
 ## ev.thread.p2_021.c0
 
@@ -8779,7 +8893,7 @@ Grandmother’s muff
 
 ## ev.thread.p2_022.body
 
-Choosing a muff for Grandmother, a furrier wants to try an old caliph’s trick. He sets open flasks of water in the snow.
+Grandmother wants a warm muff. The furrier sets water flasks in snow to try a test he heard a caliph used. “Different fur in each neck. Whichever still sloshes tomorrow, that’s the one for her.”
 
 ## ev.thread.p2_022.c0
 
@@ -8797,7 +8911,7 @@ Fish teeth
 
 ## ev.thread.p2_023.body
 
-The Bulghar list calls for fish teeth. The box holds wax, hazelnuts and one white tusk.
+The clerk checks a Bulghar list. Wax and nuts accounted for. Fish teeth missing. One unclaimed white tooth fills the chest bottom. He measures it in spans. “I’d like to see the fish with teeth that long. Which pile gets it?”
 
 ## ev.thread.p2_023.c0
 
@@ -8813,7 +8927,7 @@ Two roads
 
 ## ev.thread.p2_024.body
 
-An old deed calls both enslaved youths palace eunuchs. One points to Andalusia, one to Bulghar.
+An old deed calls two enslaved youths palace eunuchs. No names. Asked where they came from, one points west to al-Andalus, the other to Bulghar. As the clerk starts to copy the deed the second boy catches his pen.
 
 ## ev.thread.p2_024.c0
 
@@ -8829,7 +8943,7 @@ Where the beaver lived
 
 ## ev.thread.p2_025.body
 
-A dealer points to Itil on a tag and swears the catch was local.
+A beaver pelt bound twice. The dealer points at Itil on the outer tag and insists that’s where it was trapped. His apprentice murmurs, “Another tag inside. When we bought it Master said it showed the bend where they set the trap.”
 
 ## ev.thread.p2_025.c0
 
@@ -8845,7 +8959,9 @@ Letters to ruins
 
 ## ev.thread.p2_026.body
 
-An old register says the Rus left Itil in ruins. A woman still wants a letter sent there.
+A woman’s letter to her brother is refused. The post clerk points to Itil. “Ruins after the Rus raid, says the old register. Who’d take delivery?”
+
+“My brother meant to go back. Which book lists the people who returned?”
 
 ## ev.thread.p2_026.c0
 
@@ -8861,7 +8977,7 @@ A silent price
 
 ## ev.thread.p2_027.body
 
-The dog sled stops at the trees. Your guide offers bone skates and signals silence.
+The dog sled stops at the trees. Your guide offers bone skates and motions for quiet. “Leave the goods in the clearing. Go back later. Nod if you like their offer. Too little, leave everything and wait again.”
 
 ## ev.thread.p2_027.c0
 
@@ -8877,7 +8993,7 @@ The hand in the hill
 
 ## ev.thread.p2_028.body
 
-A hand emerges in a puppet show. The trader calls these the people shut away by Alexander.
+In a puppet show a hand reaches through a snowy mountain and refuses gold. A child merchant says the people shut away by Alexander in the tale live beyond. “They’ll trade for something that makes good shears. Have any?”
 
 ## ev.thread.p2_028.c0
 
@@ -8895,7 +9011,7 @@ A fish ten days long
 
 ## ev.thread.p2_029.body
 
-The painter says Gog and Magog eat a fish ten days’ march long. Only the head fits.
+A painter claims it takes ten days to walk the fish Gog and Magog eat. Someone commissions a picture. The largest sheet holds only the head. He eyes your road maps. “A day to a sheet. May I?”
 
 ## ev.thread.p2_029.c0
 
@@ -8911,7 +9027,7 @@ Thirteen days in mire
 
 ## ev.thread.p2_030.body
 
-A northern courier sinks a toy cart in a tray of mud. “Thirteen days between two mountains. Take the first stage for me.”
+A northern courier sets rocks either side of a mud tray. His toy cart sinks. “Thirteen days down that valley, they say. Can’t leave the mail in mud. Take the first stage for me. Boards underneath are yours to use.”
 
 ## ev.thread.p2_030.c0
 
@@ -8929,7 +9045,7 @@ Leader into darkness
 
 ## ev.thread.p2_031.body
 
-Four dogs stop at a pot. The driver wants to act out a traders’ tale. “I’ve never been to the Land of Darkness either. The lead dog knows the way and decides when we eat.”
+Four dogs wait at a soup pot. Three tails wag. The leader watches the ladle. The driver offers to act out a trader’s journey into darkness. “Never been. With no sun they say the lead dog knows the road. Who gets fed first if we want a ride?”
 
 ## ev.thread.p2_031.c0
 
@@ -8945,7 +9061,7 @@ Winter dress for New Sarai
 
 ## ev.thread.p2_032.body
 
-Your companions dress you for the winter trip to New Sarai in three fur coats and two pairs of trousers.
+Still in the yard for the winter ride to New Sarai your companions decide you’re underdressed. Three furs, two pairs of trousers and now outer boots. The leader laughs as you bend. “I’ll put these on. Let’s see you mount by yourself.”
 
 ## ev.thread.p2_032.c0
 
@@ -8961,7 +9077,7 @@ The seventh broth
 
 ## ev.thread.p2_033.body
 
-A cook heard that in Siberia some boil the same bones seven times. She wants to try it. One knot per pot and six knots on the cord already.
+A trader says some in Siberia get seven broths from one bag of bones. The cook has six knots in the cord by her stove, one per pot. “Still tasted meat last time. You take the seventh. I’ll keep the salt.”
 
 ## ev.thread.p2_033.c0
 
@@ -8977,7 +9093,7 @@ Three islands in a week
 
 ## ev.thread.p3_000.body
 
-A pilgrim from Granada points to three islands in the log. “The captain wants another day’s fare. Ibiza on Friday, Menorca by Sunday. Look.”
+At Alexandria a pilgrim from Granada disputes a day’s fare. Three islands in the log. Two spaces left for the middle sighting. “Ibiza on Friday, Menorca on Sunday. See if you can fit two Saturdays between them.”
 
 ## ev.thread.p3_000.c0
 
@@ -8995,7 +9111,7 @@ Two loaves
 
 ## ev.thread.p3_001.body
 
-After the inspection a penniless Maghribi student can’t find his purse. Outside the college he offers his only book for sale.
+After the ship inspection a Maghribi student can’t find his purse. Outside the school he offers his only book for a few coins, then two loaves. A head pokes out. “You came from the west. Haven’t you asked the steward for food?”
 
 ## ev.thread.p3_001.c0
 
@@ -9013,7 +9129,7 @@ South of Qus
 
 ## ev.thread.p3_002.body
 
-A Cairo trader wants a trial load for the Red Sea road. Two skins on the saddle and it already lists.
+A Cairo trader wants a trial load for the Red Sea road. Spices on one side, three water bags to balance. The saddle tips at two. The hand throws down the third. “I’ll lose a bundle of goods,” says the trader. “Who’ll go thirsty a whole day?”
 
 ## ev.thread.p3_002.c0
 
@@ -9029,7 +9145,7 @@ Underfoot
 
 ## ev.thread.p3_003.body
 
-In the circling crowd a pilgrim with failing sight grips your sleeve, afraid of straying off the paving.
+With failing sight a pilgrim fears straying off the paving, or pulling you off by the sleeve. He tests a joint with his toe. “I can feel these. Tell me the next changes underfoot. I’d like to finish this circuit myself.”
 
 ## ev.thread.p3_003.c0
 
@@ -9047,7 +9163,7 @@ Rooftop watch
 
 ## ev.thread.p3_004.body
 
-In Ramadan this alley is too far to hear the call to the last meal before dawn. Your host offers porridge and points upstairs.
+In Ramadan a family at the alley’s end can’t hear how long they have to finish the meal before dawn. Your host offers porridge. “You can see the two lamps on the eastern tower from the roof. When both drop, we stop eating. Tap the bowl for us.”
 
 ## ev.thread.p3_004.c0
 
@@ -9063,7 +9179,7 @@ Midnight departure
 
 ## ev.thread.p3_005.body
 
-The Iraq caravan leaves Medina at midnight. A porter unrolls his bed and begs you to wake him at sunrise.
+The Iraq caravan now leaves at midnight. A porter coming off a long day drops asleep mumbling, “Wake me at sunrise.” Three shakes get him to turn over. The lead camel tosses its head. Its bell sets even an empty bowl ringing.
 
 ## ev.thread.p3_005.c0
 
@@ -9079,7 +9195,7 @@ White at dawn
 
 ## ev.thread.p3_006.body
 
-The guide points across the riverbank at a white city. “Breakfast there.”
+Saving your last loaf you keep asking the guide where to buy breakfast. At dawn walls gleam white across the bank. He points to the highest stretch. “Travellers say there used to be a fine market here. Let’s look beyond the walls.”
 
 ## ev.thread.p3_006.c0
 
@@ -9095,7 +9211,7 @@ A seat for a swallow
 
 ## ev.thread.p3_007.body
 
-An ink seller claims no swallow enters the Umayyad Mosque. Just as you pay, one skims the eaves.
+An ink seller outside the Umayyad Mosque says in all his years here he’s never seen a swallow go inside. As you pay, one skims the eaves. He clears half the table. “Draw it! Once it’s gone we’ll argue over which side of the wall that turn was on.”
 
 ## ev.thread.p3_007.c0
 
@@ -9111,7 +9227,7 @@ Dues on both sides
 
 ## ev.thread.p3_008.body
 
-Captives pass on the road to Acre. A first-time traveller flings his bag onto a cloth cart. “Count me as a bale.”
+Captives pass on the road to Acre. Hearing of collectors on both sides a first-time traveller throws his pack onto a cloth cart. “Count me as a bale. If I pay here I won’t have a coin left when they ask again.”
 
 ## ev.thread.p3_008.c0
 
@@ -9129,7 +9245,7 @@ Already gone
 
 ## ev.thread.p3_009.body
 
-You slept ashore in Acre. Your water, food and shoes slept aboard. At dawn the berth is empty.
+Sleeping ashore at Acre you left your shoes by the hatch. Your cabin mate was to see them and fetch you. Dawn. Empty berth. Shoes, water and food aboard. Another barefoot passenger counts his coins. “A few more and we can hire four oars.”
 
 ## ev.thread.p3_009.c0
 
@@ -9147,7 +9263,7 @@ Two winds
 
 ## ev.thread.p3_010.body
 
-An Acre captain teaches the way to Sicily with a basin. A walnut shell clears the rock that stands for Crete. A gust blows it back.
+An Acre captain teaches the Sicily crossing in a basin. A walnut passes the stone for Crete. Wind shifts and blows it back. He covers his apprentice’s eyes and turns the basin. “After a night out of sight of shore how do you know that mountain?”
 
 ## ev.thread.p3_010.c0
 
@@ -9165,7 +9281,7 @@ Fare below the volcano
 
 ## ev.thread.p3_011.body
 
-In an Alexandria inn survivors of the Messina wreck are settling rescue fares. An old woman refuses a second collection. “Someone paid for me.”
+On the night of the Messina wreck small craft brought people ashore. Survivors meet at an Alexandria inn to repay the landing fare. An old woman twists her hem. “Someone paid for me already. Ask who came ashore in my boat.”
 
 ## ev.thread.p3_011.c0
 
@@ -9183,7 +9299,7 @@ A letter for al-Madinah
 
 ## ev.thread.p3_012.body
 
-A Sicilian embroiderer hands you a letter marked only al-Madinah. A sailor bound for the Red Sea reaches out. The embroiderer waves him off.
+A Sicilian embroiderer entrusts you with a letter marked only al-Madinah. A hand bound for the Red Sea reaches for it. “I mean my city! You said you’d see how high the river was when you went back. Why send it east?”
 
 ## ev.thread.p3_012.c0
 
@@ -9201,7 +9317,7 @@ The three hundredth ship
 
 ## ev.thread.p3_013.body
 
-Letters from Trapani say the king has halted departures. Stranded passengers guess a fleet of three hundred. The next table adds a hundred supply ships.
+Letters from Trapani say the king has halted sailings. One table reckons three hundred ships are gathering. Another adds a hundred grain carriers. The inn wants a decision on tonight’s bed. A sailor thinks a ship might come at dawn. “Compare the letters. Which is newest?”
 
 ## ev.thread.p3_013.c0
 
@@ -9217,7 +9333,7 @@ The old couple
 
 ## ev.thread.p3_014.body
 
-A traveller from Granada asks for a chart home for his son. South of Ibiza he catches your wrist. “Don’t leave out the old couple.”
+An old passenger from Granada wants a homeward chart for his son. South of Ibiza he catches your wrist. “Don’t leave out the old couple. I’d been away so long. Once I saw those two still facing each other across the harbour I knew my way home.”
 
 ## ev.thread.p3_014.c0
 
@@ -9237,7 +9353,7 @@ Check the water carrier’s bill
 
 ## ev.thread.arrival.alexandria
 
-Call the scholar in before the gates close
+Hear the gatekeeper’s story of a scholar waiting for a sign
 
 ## ev.thread.arrival.antiochia
 
@@ -9637,4 +9753,4 @@ Look at a sailor’s sketch of two islands
 
 ## ev.thread.arrival.zayton
 
-Ask who is needed aboard a bridal ship
+Hear a sailor’s account of the wedding voyage

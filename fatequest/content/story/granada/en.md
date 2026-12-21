@@ -23,7 +23,7 @@ Clean the clogged pipe for the gardener
 
 ## port.granada.act0.result
 
-The fountain spits out an apricot stone and drenches you. A boy laughs at the end of the lane.
+At the last pipe the fountain spits out an apricot stone and soaks you. A boy follows the sound home, calling for Grandfather before he reaches the gate. The gardener pays you and throws in the stone.
 
 ## port.granada.act1
 
@@ -39,7 +39,7 @@ Ask the way to Seville
 
 ## port.granada.ask.result
 
-You mark Seville on the map.
+At the word Seville a basket descends from a window. You put in your map. Down it comes again with the route drawn and two apricots.
 
 ## port.granada.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.granada.labor.result
 
-Your pay sits on the scales at closing.
+At closing you step over the sill for your wage. The old woman has gone home and left a dish of sweet apricots.
 
 ## port.granada.later
 
@@ -71,7 +71,9 @@ Who's at the gate?
 
 ## port.granada.scene
 
-A blind man stops you at his gate. “The fountain fell silent this morning. How will my grandson find home?” The boy too is blind.
+A blind man stops you at his gate. “My grandson’s blind too. Three turns from school and he follows our fountain home by ear. This morning it fell silent.”
+
+The gardener wants to hire help with the clay pipes. “If it takes too long, could we make the neighbours’ door rings sing?”
 
 ## port.granada.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.granada.sell.result
 
-The buyer crosses the order off the list.
+As the merchant checks and pays, two rows of pits line the sill. She gives you a handful. “Plant these. Let's see whose bears first.”
 
 ## port.granada.story
 
 The silent fountain
 
 ## port.granada.terms
+
+An old woman making sweet apricots comes for her usual sugar. Asked to wait, she sits on the sill and pits the fruit one by one.
 
 One lot of Sugar wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

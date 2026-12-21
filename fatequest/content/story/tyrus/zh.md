@@ -2,7 +2,7 @@
 unit: tyrus
 lang: zh
 source: en
-source_rev: e6ece74975d3
+source_rev: 0491adfc0af9
 status: draft
 translator: 人工校译
 notes: >
@@ -13,18 +13,18 @@ stamps:
   city.tyrus.name: 48102cae8af2
   ev.tyrus.entry.choice.pass: d2eda2392c63
   ev.tyrus.entry.choice.rest: a894c01cc450
-  ev.tyrus.entry.body: dc27de20a650
+  ev.tyrus.entry.body: 9a124fb61f65
   ev.tyrus.entry.title: 2e39d82c840b
   ev.ev_tyrus_entry.choice_1_result: 323ac8be8a20
   ev.ev_tyrus_entry.choice_2_result: 6a2e875e0c5b
   ev.gap.tyrus.scene.title: 8bf315491643
-  ev.gap.tyrus.scene.body: 679d2f0093a6
+  ev.gap.tyrus.scene.body: 1a713d5eb4cc
   ev.gap.tyrus.scene.choice.talk: a880a59db4d3
   ev.gap.tyrus.scene.choice.route: a43a7f1f7a8c
   ev.gap.tyrus.scene.result.talk: 6270e666b754
-  ev.gap.tyrus.scene.result.route: 1426d486b8b2
+  ev.gap.tyrus.scene.result.route: 8a0009628ab7
   ev.tyrus.fishrack.title: a87e67df55ef
-  ev.tyrus.fishrack.body: e2ce9d5734b2
+  ev.tyrus.fishrack.body: 182697ea1df1
   ev.tyrus.fishrack.choice.buy: ce0cf50d9953
   ev.tyrus.fishrack.choice.stay: 4a59c9222b51
   ev.tyrus.fishrack.result.buy: 3e529d81d8d1
@@ -45,7 +45,7 @@ stamps:
 
 ## ev.tyrus.entry.body
 
-推罗的旧港生了浅滩。本地人乐意领外客看水下石柱，若要打捞，就得避开他们的渔网。
+推罗旧港的浅滩上，渔人把网收起一角，朝你招手。“这底下有石柱，水清的时候能数出几道槽。站这儿看，别往前迈。上次有人一脚把我整张网挂在柱上了。”
 
 ## ev.tyrus.entry.title
 
@@ -65,7 +65,9 @@ stamps:
 
 ## ev.gap.tyrus.scene.body
 
-老人让你看他祖父留下的贝壳堆。
+老人让孙女把祖父留下的贝壳从院里搬出来。小姑娘翻了半天，指甲沾满泥，怎么擦也擦不出一丝紫色。
+
+“您说太爷爷拿它染过紫袍，到底是哪一只呀？”
 
 ## ev.gap.tyrus.scene.choice.talk
 
@@ -81,7 +83,7 @@ stamps:
 
 ## ev.gap.tyrus.scene.result.route
 
-你把通往阿卡的转弯处记了下来。
+“去阿卡，沿海往南。过了卖贝壳的摊子，找往南送鱼的车。小丫头，你可别又跟着跑去问人家紫袍的事。”
 
 ## ev.tyrus.fishrack.title
 
@@ -89,7 +91,9 @@ stamps:
 
 ## ev.tyrus.fishrack.body
 
-法里达的鱼架矮了一截。
+法里达锯掉了鱼架上几截朽木，猫立刻发现自己长高了。它站起来，一爪正勾着条咸鱼。
+
+“一银一条。你要肯付钱，我也卖你。”她冲猫摊开手。
 
 ## ev.tyrus.fishrack.choice.buy
 

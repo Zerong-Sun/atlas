@@ -2,8 +2,9 @@
 unit: sofala
 lang: zh
 source: en
-source_rev: fa0b02d62bc5
+source_rev: fbac332739f9
 status: draft
+
 stamps:
   city.sofala.market.desc: 21f2cac80e95
   city.sofala.market.name: 4eb8dfef0571
@@ -11,21 +12,21 @@ stamps:
   port.sofala.act0: 5137ba7f6327
   port.sofala.act0.result: 8ee23093238c
   port.sofala.act1: 1556e34776ba
-  port.sofala.act1.result: ab23da5c8b47
+  port.sofala.act1.result: 3d1350d7d144
   port.sofala.ask: 96ed9121a3f9
-  port.sofala.ask.result: fd706d1d1eb3
+  port.sofala.ask.result: 64eb66f5bde6
   port.sofala.finish: 5346939b5d0c
   port.sofala.finish.result: bda721b4e792
   port.sofala.labor: f260ca61b998
-  port.sofala.labor.result: 20b9bd59f382
-  port.sofala.later: 07eb6b80a82a
+  port.sofala.labor.result: 89996d732196
+  port.sofala.later: 10bbf70dbb5e
   port.sofala.order: cdbb954b3456
   port.sofala.return: 14818a660c8c
   port.sofala.scene: 39588de4db45
   port.sofala.sell: fcbb7d16bb8f
-  port.sofala.sell.result: c61f1c463b60
+  port.sofala.sell.result: 00b1d75ae8a2
   port.sofala.story: ab8e6299193d
-  port.sofala.terms: 7116e9b6aa88
+  port.sofala.terms: e76b355b14f1
 ---
 
 ## city.sofala.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.sofala.act1.result
 
-黄昏，末一条小船平安过了浅滩。岸边响起一片敲桨声，领航人说有一半是给你的。
+你们把两根绳都浸湿，重新下坠测了三处，只有外侧水道够深。你举桨给满载的大船指路，黄昏时最后一条也平安进港。岸边响起敲桨声，领航人说有一半是给你的。
 
 ## port.sofala.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.sofala.ask.result
 
-你在图上标出了基尔瓦岛。
+等探水人收绳上岸，你问到基尔瓦岛的航路。他在图上圈了一处河口。“我能画到这儿。出发那天记得再问问水深。”
 
 ## port.sofala.finish
 
@@ -78,11 +79,11 @@ stamps:
 
 ## port.sofala.labor.result
 
-打烊时，秤盘上放着你的工钱。
+打烊时你收了一银。最早来等盐的鱼贩已经把腌好的鱼送到了船上。
 
 ## port.sofala.later
 
-领航人招了个新徒弟，叫他保管量绳。少年把湿绳塞进衣襟，正往下滴水。
+领航人让新徒弟保管量绳，吩咐他下水前照着木尺核一遍。少年怕绳上的结一晒干又错了位，索性把湿绳塞进衣襟。脚边已经积了一摊水。
 
 ## port.sofala.order
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.sofala.sell.result
 
-掌柜划掉了这笔订单。
+掌柜付钱时，鱼贩已拿着盐蹲到鱼篓旁，第一把撒下去，四周也挤进来几个等货的船厨。
 
 ## port.sofala.story
 
 湿绳上的结
 
 ## port.sofala.terms
+
+等水深的船多了两条，卖鱼人怕货放坏，到铺里催盐。掌柜把他带来的鱼挪进阴凉处。
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

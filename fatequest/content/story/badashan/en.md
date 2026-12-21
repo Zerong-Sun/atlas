@@ -15,7 +15,7 @@ Badashan
 
 ## ev.badashan.entry.body
 
-Badashan’s gem dealers feed visitors. Guides ask their fee first.
+A Badakhshan gem dealer offers you a cushion. His guide stands at the edge of the meal holding a dripping boot. “What about half a day stuck in snow? Pay me before I have to take these back. They're borrowed.”
 
 ## ev.badashan.entry.choice.market
 
@@ -39,7 +39,9 @@ Blue nails
 
 ## ev.badashan.a.body
 
-Blue dust rims the dealer’s nails.
+A dull stone holds down the ledger. The seller rubs it on a grinding stone. Blue powder fills his nails.
+
+“Last time I kept lapis on the books the broker next door bought it as rubble. Look at the goods, then wait till he’s written his price.”
 
 ## ev.badashan.a.choice.walk
 
@@ -59,7 +61,11 @@ Ancestral seats
 
 ## ev.badashan.b.body
 
-One chair for two kings.
+The little prince sets out seats for his ancestors. The clerk works down the family tree and runs out of chairs. Two kings left, one seat.
+
+“Ask one to stand,” sighs the clerk.
+
+“You ask him. I don’t dare.”
 
 ## ev.badashan.b.choice.listen
 
@@ -91,11 +97,11 @@ Rubies cost most. Lapis keeps grinders busy.
 
 ## ev.ev_badashan_a.choice_2_result
 
-Blue palms too.
+The rough lapis leaves blue dust on your palm. The seller points out a caravan collecting the same grade. “They take the Balkh road. Ask the broker how many tolls on a parcel like yours.”
 
 ## ev.ev_badashan_a.choice_3_result
 
-Blue tracks mark the east ridge.
+“Follow the blue footprints up the eastern ridge for the mines. The Taican train loads at the foot. For the Kashmir pass, ask the man with two grey mules.”
 
 ## ev.ev_badashan_b.choice_1_result
 
@@ -115,7 +121,9 @@ Wet ink
 
 ## ev.ev_badashan_a_followup.body
 
-A broker covers a fresh price.
+The broker writes “One parcel of lapis, 135 silver”, sees the seller’s blue hands and covers the book.
+
+“Wait. Let me check the grade. Are you buying this parcel or asking about tolls?”
 
 ## ev.ev_badashan_a_followup.choice_1
 
@@ -131,7 +139,7 @@ Request a Balkh map
 
 ## ev.ev_badashan_a_followup.choice_2_result
 
-Tolls appear beside each gate.
+The broker uncovers the price and draws the mountain road to Balc, adding a sum by each gate. “This is the toll. This one’s mine. Settle that before you send a parcel.”
 
 ## ev.ev_badashan_a_followup.choice_3
 
@@ -139,7 +147,7 @@ Wait for closing
 
 ## ev.ev_badashan_a_followup.choice_3_result
 
-You decipher the tiny lapis grades.
+Only at closing do you see the small print. Whole stones have their own line. Chips go by the bag. He moves the paperweight up to the line for whole stones.
 
 ## ev.ev_badashan_b_followup.title
 
@@ -147,7 +155,7 @@ A prince speaks
 
 ## ev.ev_badashan_b_followup.body
 
-The prince awaits a greeting. A clerk holds out his palm.
+The prince gives up his own chair and greets you standing. The clerk quietly holds out a hand. “Two silver for a lesson in answering him. Directions are free. For rubies, ask His Highness.”
 
 ## ev.ev_badashan_b_followup.choice_1
 
@@ -163,7 +171,7 @@ Ask for Kashmir pass
 
 ## ev.ev_badashan_b_followup.choice_2_result
 
-Sleeves sketch twin peaks.
+The clerk raises his sleeves for peaks. “For Kashmir, take the gap between these two. The Taican caravan skirts the foothills. Don’t follow it all the way.”
 
 ## ev.ev_badashan_b_followup.choice_3
 
@@ -179,7 +187,9 @@ Last sky
 
 ## ev.badashan.bluepigment.body
 
-A corner of Grandmother’s panel is bare.
+Grandmother sent her granddaughter to buy blue pigment for the last corner of sky on a painted panel. The child shows you a deep blue smear in a bowl.
+
+“She said to match this. None of the stones in the shop look like it.”
 
 ## ev.badashan.bluepigment.choice.finish
 
@@ -187,7 +197,7 @@ Finish and deliver
 
 ## ev.badashan.bluepigment.result.finish
 
-Blue reaches her window.
+You try blues on the back of the panel for the girl. At dusk Grandmother holds the finished painting up to the window. “The sky outside is a shade pale today.”
 
 ## ev.badashan.bluepigment.choice.learn
 

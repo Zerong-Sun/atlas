@@ -39,7 +39,7 @@ Ask the way to Tunis
 
 ## port.kairouan.ask.result
 
-You mark Tunis on the map.
+A student by the reservoir sketches the way to Tunis. At a clearing of the lecturer's throat he slips the pen back to you and sits bolt upright.
 
 ## port.kairouan.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.kairouan.labor.result
 
-Your pay sits on the scales at closing.
+A day at the scales earns you one silver. By the end of class the students have pooled enough for the dates and line up to collect them.
 
 ## port.kairouan.later
 
@@ -71,7 +71,9 @@ An ear for clay
 
 ## port.kairouan.scene
 
-Wind has blown the cloth tags off a row of jars. A student claims his sounds like the master clearing his throat.
+Wind strips the names off new water jars. The potter wants to close and offers pay for fresh marks once owners identify their jars.
+
+A student speaks up. “Mine sounds like our teacher clearing his throat. Bring my classmates. They’ll stand right up when they hear it.”
 
 ## port.kairouan.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 11 silver
 
 ## port.kairouan.sell.result
 
-The buyer crosses the order off the list.
+The teacher collects the dates as the keeper pays. He picks one pupil to work out the shares. Everyone else waits.
 
 ## port.kairouan.story
 
 Clay jars look alike
 
 ## port.kairouan.terms
+
+The teacher asked for a handful of dates apiece for students from afar. Everyone thought the others would bring them.
 
 One lot of Dates wanted. Pay on inspection, 11 silver. A day at the scales pays 1 silver instead.

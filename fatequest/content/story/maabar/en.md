@@ -15,7 +15,7 @@ Maabar
 
 ## ev.maabar.entry.body
 
-Maabar pearl buyers stand well back. Divers count their kin first on landing.
+Crowds ring the pearl grounds of Maabar. A diver bars your way. “Wait till we count heads. Yesterday a lad went straight to the pearls. I spent half the day looking for him underwater.”
 
 ## ev.maabar.entry.choice.look
 
@@ -43,7 +43,7 @@ Broken warp
 
 ## ev.maabar.site_gap.body
 
-A little finger hooks a broken thread.
+A Maabar weaver hooks a broken warp thread with his little finger. His partner has the other end. “Can you hold up the back for us? This cloth is travelling far. No lumps on the face.”
 
 ## ev.maabar.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Swinging box
 
 ## ev.maabar.courtyard.body
 
-A fruit hook bends.
+The new sapling has little shade, so its owner hung a fruit crate above it to keep the sun off. The hook is bending and the crate is almost on the top leaves.
+
+“Help me hold this up! Maybe we ought to put up an awning instead.”
 
 ## ev.maabar.courtyard.choice.hook
 

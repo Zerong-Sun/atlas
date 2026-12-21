@@ -20,8 +20,8 @@ stamps:
   ev.lop.caravanserai.choice.provision: 6d9843682ec5
   ev.lop.caravanserai.choice.wait_caravan: 918cfb7e1e22
   ev.lop.caravanserai.title: 100e9bfa104d
-  ev.lop.entry.body: a06a7364e8a6
-  ev.lop.shrine.body: d02c3b08c589
+  ev.lop.entry.body: ae1ea0c8b9ad
+  ev.lop.shrine.body: f567c6b5c145
   ev.lop.shrine.choice.offer: 64fff083a6cd
   ev.lop.shrine.choice.watch: 683b1bd5a16d
   ev.lop.shrine.title: 7245976c13a0
@@ -35,21 +35,21 @@ stamps:
   ev.ev_lop_shrine.choice_1_result: de78b8e2f4fd
   ev.ev_lop_shrine.choice_2_result: 51cdae5f1abf
   ev.ev_lop_consequence_a.title: 4dea7828f208
-  ev.ev_lop_consequence_a.body: dc8516a9c9e2
+  ev.ev_lop_consequence_a.body: 9ca8e782729d
   ev.ev_lop_consequence_a.choice_1: 80a7709fb1af
-  ev.ev_lop_consequence_a.choice_1_result: 7af639f3a04d
+  ev.ev_lop_consequence_a.choice_1_result: 7f64dbe82b91
   ev.ev_lop_consequence_a.choice_2: 0052ddcbdb82
   ev.ev_lop_consequence_a.choice_2_result: 61dd5402733c
   ev.ev_lop_consequence_a_resolution.title: ca348c418606
-  ev.ev_lop_consequence_a_resolution.body: 83caec8ad120
+  ev.ev_lop_consequence_a_resolution.body: 80cfe675baa6
   ev.ev_lop_consequence_a_resolution.choice_1: 766df29f1d15
   ev.ev_lop_consequence_a_resolution.choice_1_result: 3e4085ce1778
   ev.ev_lop_consequence_a_resolution.choice_2: a5365a9ee266
   ev.ev_lop_consequence_a_resolution.choice_2_result: 96b6ff7c9198
   ev.ev_lop_consequence_b.title: 9b163887bd70
-  ev.ev_lop_consequence_b.body: ee5594f33784
+  ev.ev_lop_consequence_b.body: 5698deccf379
   ev.ev_lop_consequence_b.choice_1: 005be7054bf7
-  ev.ev_lop_consequence_b.choice_1_result: ceebe6118f32
+  ev.ev_lop_consequence_b.choice_1_result: b7ef853c78cc
   ev.ev_lop_consequence_b.choice_2: 080bbe985b07
   ev.ev_lop_consequence_b.choice_2_result: caab0a6dc96f
   ev.ev_lop_consequence_b_resolution.title: 3136f4d5c384
@@ -57,17 +57,17 @@ stamps:
   ev.ev_lop_consequence_b_resolution.choice_1: f2d29e120727
   ev.ev_lop_consequence_b_resolution.choice_1_result: 9088d873a25b
   ev.ev_lop_consequence_b_resolution.choice_2: 89e8456b71ca
-  ev.ev_lop_consequence_b_resolution.choice_2_result: 87d6f07568d5
+  ev.ev_lop_consequence_b_resolution.choice_2_result: c3856c718a17
   ev.lop.mentor_closure.title: a3ec6128f32e
   ev.lop.mentor_closure.body: bc07c08713b4
   ev.lop.mentor_closure.choice_1: e785d470acb4
   ev.lop.mentor_closure.choice_1_result: bd196e52873b
   ev.lop.mentor_closure.choice_2: 8405ee0150f6
-  ev.lop.mentor_closure.choice_2_result: 7ed58b0e5f8d
+  ev.lop.mentor_closure.choice_2_result: 4fe3d003714e
   ev.lop.mentor_closure.choice_3: 5d6df33ac2d1
   ev.lop.mentor_closure.choice_3_result: 343adef55326
   ev.ev_lop_bazaar_followup.title: 6ddf6bc140e1
-  ev.ev_lop_bazaar_followup.body: 07d4c87463d7
+  ev.ev_lop_bazaar_followup.body: 29187ccabe31
   ev.ev_lop_bazaar_followup.choice_1: 38fba7a34a20
   ev.ev_lop_bazaar_followup.choice_1_result: 6d2bf033fef8
   ev.ev_lop_bazaar_followup.choice_2: a7b17398ddc2
@@ -85,7 +85,7 @@ stamps:
   ev.ev_lop_shrine_followup.title: 8434e62c3cbc
   ev.ev_lop_shrine_followup.body: 81bbb4158f9c
   ev.ev_lop_shrine_followup.choice_1: 2bbc2032382c
-  ev.ev_lop_shrine_followup.choice_1_result: 521c9456ad48
+  ev.ev_lop_shrine_followup.choice_1_result: 2f21424e1f19
   ev.ev_lop_shrine_followup.choice_2: 5757c2e6e415
   ev.ev_lop_shrine_followup.choice_2_result: 6a6288154f25
   ev.ev_lop_shrine_followup.choice_3: 0914485ff8db
@@ -97,7 +97,7 @@ stamps:
   ev.ev_lop_mentor_followup.choice_2: 663d9a500063
   ev.ev_lop_mentor_followup.choice_2_result: 4aa992073bd0
   ev.ev_lop_mentor_followup.choice_3: 37daf8e79c53
-  ev.ev_lop_mentor_followup.choice_3_result: 0b8152fdabdd
+  ev.ev_lop_mentor_followup.choice_3_result: 454e5f88e205
   codex.cx-desert-of-lop.body: 416b6aa8aa93
   codex.cx-jade-rivers.body: 21813ede85e2
   codex.cx-desert-voices.body: 9f1bc81c36bb
@@ -183,13 +183,15 @@ stamps:
 
 靠门的汉子已经坐了起来，手里攥着一只靴子。
 
+“东边有两眼泉。”他光着一只脚跳下床。“你们说的到底是哪一眼？”
+
 ## ev.lop.shrine.body
 
-石窟里，图玛把灯压得很低。石壁上，一列小小的脚印从黑暗里凸了出来。
+石窟里，图玛把灯压得很低。石壁上，一列小脚印从黑暗里凸了出来。
 
 “谁刻的？”
 
-“再给我一点油，我就能让你看见他叫什么。”
+“有个孩子头一回走远路，怕回来认不出这间石窟。我叫他在门里留个记号。再添一点油，我给你看他留下的话。”
 
 ## ev.lop.shrine.choice.offer
 
@@ -245,9 +247,11 @@ stamps:
 
 ## ev.ev_lop_consequence_a.body
 
-“左边这口，驴都不喝。右边这口，够五十个人。”艾森指着桌上两个黑圈。
+艾森点着桌上的两个灰圈。“往沙州走，头一晚经过这两眼泉。左边这口井驴都不喝，右边这口够五十个人。”
 
-门边那汉子终于找到了另一只靴子。“你画反了。”
+门边那汉子总算穿好了靴子，走到桌子对面。“你画反了。去年我打水的那口明明在左边。”
+
+艾森把锅往桌上一扣，在锅底照样描了两个圈。
 
 ## ev.ev_lop_consequence_a.choice_1
 
@@ -255,7 +259,7 @@ stamps:
 
 ## ev.ev_lop_consequence_a.choice_1_result
 
-从这头看，东边变成了西边。你把锅转了半圈。两个人同时伸手去按锅柄。
+你换到汉子那一边，才看清他俩说的左右正好相反。你把锅转了半圈，两人同时按住锅柄。
 
 ## ev.ev_lop_consequence_a.choice_2
 
@@ -271,9 +275,9 @@ stamps:
 
 ## ev.ev_lop_consequence_a_resolution.body
 
-艾森把锅柄指向日出的地方。两根手指终于落在同一口井上。
+艾森把锅柄指向日出的地方，叫两人都从桌边往东看。两根手指终于落在同一个圈里。
 
-“好，”那汉子说，“把锅带上吧。”
+“有甜水的井在南边。”汉子拉过锅。“好。明儿带上它，省得咱俩又吵一夜。”
 
 ## ev.ev_lop_consequence_a_resolution.choice_1
 
@@ -297,11 +301,9 @@ stamps:
 
 ## ev.ev_lop_consequence_b.body
 
-桶里有股咸腥味。厨子舀了一勺，面不改色地喝了下去。
+桶里一股咸腥味。厨子灌下一勺，咂咂嘴。“东边的井一直这样。煮汤还省了盐。”
 
-“东边的井一直这样。”
-
-守井人看着他。“昨天你还说，拿它煮汤不用放盐。”
+守井人盯着他。“昨天明明是你管我借了把盐，说汤淡得很。两趟水都是从东边打来的？”
 
 ## ev.ev_lop_consequence_b.choice_1
 
@@ -309,7 +311,7 @@ stamps:
 
 ## ev.ev_lop_consequence_b.choice_1_result
 
-厨子把你带进厨房，掀开两只一模一样的陶缸。缸盖内侧，一只刻着日头，一只刻着月亮。
+“昨天的汤早喝光了，水还剩半缸。”厨子领你进厨房。两只一模一样的缸，只有缸盖内侧刻着不同的记号。
 
 ## ev.ev_lop_consequence_b.choice_2
 
@@ -345,7 +347,7 @@ stamps:
 
 ## ev.ev_lop_consequence_b_resolution.choice_2_result
 
-次日送水的兄弟俩一人赶一头驴。问起东边那口井，两人各指了一个方向。
+次日兄弟俩各赶一头驴来送水，一个走北边，一个走南边。你们当场各舀一勺。南边那桶甜。厨子在甜水缸身上刻了个记号，随手把盖子交给你换。
 
 ## ev.lop.mentor_closure.title
 
@@ -371,7 +373,7 @@ stamps:
 
 ## ev.lop.mentor_closure.choice_2_result
 
-到傍晚你们换了位置。你在屋顶撒沙，梅尔根站在院里，侄女远远躲到廊下。
+你们轮流看沙往哪里落。傍晚要定明天的行期，梅尔根叫你上屋顶撒最后一把，自己站到院里。侄女早把头发包严实了，远远躲在廊下。
 
 ## ev.lop.mentor_closure.choice_3
 
@@ -387,9 +389,9 @@ stamps:
 
 ## ev.ev_lop_bazaar_followup.body
 
-第二包玉里的白石头，刻着一模一样的星。米拉的女儿拿两块石头互相一磕。
+第二包玉里也有一颗刻着缺角星的白石。米拉的女儿把两块并排放好。“这颗才是我刻的，尖上缺了一刀。我爹答应过，每卖一包玉，就照我的样子刻一颗捎回家。”
 
-“我爹还在做买卖！他说，往后每卖一包，就给我捎一颗。”
+驼夫认出她指的那块。“他装第二包的时候，我亲眼看他刻的。”
 
 米拉闭了闭眼。“这个老东西，捎句话能累死他？”
 
@@ -471,7 +473,7 @@ stamps:
 
 ## ev.ev_lop_shrine_followup.choice_1_result
 
-“等我长大，我带爹走。”图玛把最后一个字念了两遍。“他今天来接我了。”
+“底下刻着我儿子的名字。这行是他小时候叫我替他刻的，‘等我长大，我带爹走。’”图玛念到最后一个字，朝洞口招手。一个穿新靴子的年轻人正等在那里。“他今天来接我了。”
 
 ## ev.ev_lop_shrine_followup.choice_2
 
@@ -521,7 +523,7 @@ stamps:
 
 ## ev.ev_lop_mentor_followup.choice_3_result
 
-她带你登上城头，找出沙州方向第一根路杆。底下等消息的人也跟着爬了上来。
+她领你登上城头。“去沙州，认准那根最矮的路杆。它旁边高出来的那截是半埋的车辕。今天还能看见，明天可就难说了。”底下等消息的人也跟着爬了上来。
 
 ## codex.cx-desert-of-lop.body
 

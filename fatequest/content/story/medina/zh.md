@@ -2,7 +2,7 @@
 unit: medina
 lang: zh
 source: en
-source_rev: 9f815e5d4dad
+source_rev: ebd82a2a4fdf
 status: translated
 translator: 人工校译
 notes: >
@@ -15,22 +15,22 @@ stamps:
   city.medina.name: 5b97d7180881
   ev.medina.entry.choice.pass: 35bc2e3f8834
   ev.medina.entry.choice.rest: 191ea90e28cb
-  ev.medina.entry.body: 1610763e399f
+  ev.medina.entry.body: 2cfa2fd22e64
   ev.medina.entry.title: 46a7bbb8d037
   ev.ev_medina_entry.choice_1_result: 941d7046d06c
   ev.ev_medina_entry.choice_2_result: e7c39bf5e3c9
   ev.medina.site_gap.title: 6da3bf8005d7
-  ev.medina.site_gap.body: ff89250f0715
+  ev.medina.site_gap.body: 7fbd62469dc2
   ev.medina.site_gap.choice.route: 538c48847464
   ev.ev_medina_site_gap.choice_1_result: f64c04ceb8d2
   ev.medina.site_gap.choice.interact: b0e02412167c
   ev.ev_medina_site_gap.choice_2_result: 8d6016b78ddc
   ev.medina.lantern.title: a5a9a7020bd3
-  ev.medina.lantern.body: 5c6a4e9de28a
+  ev.medina.lantern.body: 4c271e4141b3
   ev.medina.lantern.choice.tools: eb3601deb106
   ev.medina.lantern.result.tools: 01acbee9373a
   ev.medina.lantern.choice.evening: 0c6c5ceaab35
-  ev.medina.lantern.result.evening: fb32ba6696ff
+  ev.medina.lantern.result.evening: 37d0db96b028
 ---
 
 ## city.medina.name
@@ -47,7 +47,7 @@ stamps:
 
 ## ev.medina.entry.body
 
-麦地那枣园主人送朝客一把枣，叫孩子领路，好让人避开灌水的泥地。
+麦地那枣园刚浇过水，泥浆几乎漫上鞋面。园主往你手里塞了把枣，叫儿子领你走干路。“他肯带你绕远，天黑还走不出去，就回来睡我这儿。还有，带路的钱我给过了！”
 
 ## ev.medina.entry.title
 
@@ -67,7 +67,7 @@ stamps:
 
 ## ev.medina.site_gap.body
 
-借水人敲了两下缸沿。
+借水人敲了两下缸沿，响声传到院里。主人拎来一桶水。“刚从佩特拉道上下来吧？先别舀，缸底还有昨夜风吹进来的沙。”
 
 ## ev.medina.site_gap.choice.route
 
@@ -91,7 +91,9 @@ stamps:
 
 ## ev.medina.lantern.body
 
-旅舍的门灯总照着墙。
+旅舍掌柜新装了一盏门灯。昨夜三位客人夸他墙刷得白，三位都在门槛上绊了一跤。
+
+“今晚能不能替我从街那头走过来，看看是哪儿歪了？”
 
 ## ev.medina.lantern.choice.tools
 
@@ -107,4 +109,4 @@ stamps:
 
 ## ev.medina.lantern.result.evening
 
-你坐在灯下睡到天明。
+起风时灯架就往墙边转。你把它系在门柱上，等到末一位客人稳稳跨进门，才在灯下打了个盹。一睁眼，天亮了。

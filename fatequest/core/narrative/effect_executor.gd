@@ -113,9 +113,12 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 	# Capture the decision before it can consume days or move the traveller.
 	var place := state.city
 	var date := state.jdn
+	var balance := state.coins
+	var decision: Dictionary
 	if ctx.has("notebook_choice"):
 		var route := str(state.active_journey.get("route", ""))
-		_remember(state, Notebook.entry("event", event_id, place, date, ctx.notebook_choice, route))
+		decision = Notebook.entry("event", event_id, place, date, ctx.notebook_choice, route)
+		_remember(state, decision)
 	for i in effects.size():
 		var e: Dictionary = effects[i]
 		if not e.has("op"):
@@ -150,6 +153,10 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 		else:
 			res.rejected.append(e)
 
+	# Save the actual net change, including capped payments. Reading an old
+	# journal after a price revision must never recalculate a past transaction.
+	if not decision.is_empty() and balance != state.coins:
+		decision["coin_delta"] = state.coins - balance
 	return res
 
 
@@ -531,9 +538,10 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 					return true
 			return false
 		"reveal_birth":
-			var rid4 := id if not id.is_empty() else String(val)
+			if id.is_empty():
+				return false
 			for m in state.retainers:
-				if String(m.get("id", "")) == rid4:
+				if String(m.get("id", "")) == id:
 					# The seal counts DOWN toward full knowledge (GDD §11.4).
 					m["seal"] = maxi(0, int(m.get("seal", 3)) - maxi(1, int(val)))
 					return true

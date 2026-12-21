@@ -2,7 +2,7 @@
 unit: cacanfu
 lang: zh
 source: en
-source_rev: ee88ffc8f9bd
+source_rev: e5e45f301f99
 status: translated
 translator: 人工校译
 notes: >
@@ -14,20 +14,20 @@ stamps:
   city.cacanfu.name: 351ce8fcfe5a
   ev.cacanfu.entry.choice.look: 95f327b3904c
   ev.cacanfu.entry.choice.pass: 0c0d842d995d
-  ev.cacanfu.entry.body: d1311d76f101
+  ev.cacanfu.entry.body: 03731034f3a4
   ev.cacanfu.entry.title: b4de8ec29d43
   ev.ev_cacanfu_entry.choice_1_result: 1821bcc051f5
   ev.ev_cacanfu_entry.choice_2_result: 3b0e98e1b43e
   ev.ev_gap_cacanfu.title: 449cc658b28f
-  ev.ev_gap_cacanfu.body: 84c10e8fb0ea
+  ev.ev_gap_cacanfu.body: da7f9f1218a2
   ev.ev_gap_cacanfu.choice.route: 7b93fc093807
-  ev.ev_gap_cacanfu.choice.route_result: 1426d486b8b2
+  ev.ev_gap_cacanfu.choice.route_result: 5a9bb4eb6983
   ev.ev_gap_cacanfu.choice.scene: d1dea755517b
   ev.ev_gap_cacanfu.choice.scene_result: 7fd5a2009288
   ev.cacanfu.noodle.title: 7600812f1331
-  ev.cacanfu.noodle.body: 1b1b137d79ee
+  ev.cacanfu.noodle.body: ecee0c17446a
   ev.cacanfu.noodle.choice.serve: a3d962a8488d
-  ev.cacanfu.noodle.result.serve: 94660d0d8570
+  ev.cacanfu.noodle.result.serve: 382384067502
   ev.cacanfu.noodle.choice.rest: 1d0928b1c651
   ev.cacanfu.noodle.result.rest: 5fd16efb9cd2
 ---
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.cacanfu.entry.body
 
-河间府的金线在窗下才卖得出价。织户爱听外客报各地的花色，牙人却怕他们绕过自己进作坊。
+河间府窗下围了三层人。织娘举着一匹暗淡的料子，叫你往左挪半步。“别急着走。你那边的人爱金叶子还是金花？”牙人赶紧堵住后街的小门，生怕你跟她进作坊谈价。
 
 ## ev.cacanfu.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_cacanfu.body
 
-屋里响着织机声。织娘用脚替你打着拍子。
+织金巷里，织娘的徒弟总是慢半拍，梭子卡在经线间。织娘让出踏板，脚后跟还在打拍子。“你也试试。听见我跺脚，再把梭子递过去。”
 
 ## ev.ev_gap_cacanfu.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_cacanfu.choice.route_result
 
-你把通往陵州的转弯处记了下来。
+“去陵州的车在巷口收货。等我织完这行，我叫徒弟领你去。正好让他松松脚腕。”
 
 ## ev.ev_gap_cacanfu.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.cacanfu.noodle.body
 
-脚夫已坐满三桌，锅边只有一个人。
+三桌脚夫等着吃面，老板娘一人守着锅，筷子上的面条一路拖进第一碗。
+
+“都说我家面长。今儿谁肯帮我分碗，我把锅底那块肉留给谁！”
 
 ## ev.cacanfu.noodle.choice.serve
 
@@ -98,7 +100,7 @@ stamps:
 
 ## ev.cacanfu.noodle.result.serve
 
-你挑起一筷，隔桌有人喊烫。
+你挑起一筷，隔桌有人喊烫。剪子挨碗一剪，三桌人这才各吃各的。老板娘把肉夹进你碗里。
 
 ## ev.cacanfu.noodle.choice.rest
 

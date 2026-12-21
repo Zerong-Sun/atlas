@@ -22,6 +22,8 @@ Three men turn round.
 
 A porter leans close. “See the one in blue? His carts go to Bethlehem. At this rate he won’t be leaving today.”
 
+The porter points out the way to the gate. “Mind the scales. If you're hungry, I've a friend up there.”
+
 ## ev.alexandria.entry.choice.look
 
 Help the merchant in blue pack up and ask the way to Bethlehem

@@ -39,7 +39,7 @@ Ask the way to Colombo
 
 ## port.galle.ask.result
 
-You mark Colombo on the map.
+A net mender points to a blue sail. Its owner, just in from Colombo, maps the coast route while his sail dries.
 
 ## port.galle.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.galle.labor.result
 
-Your pay sits on the scales at closing.
+You collect your day's pay. The net mender returns borrowed scissors for the sailor. A spool is still going back and forth between them.
 
 ## port.galle.later
 
@@ -71,7 +71,7 @@ First in the sun
 
 ## port.galle.scene
 
-A gust rolls a damp sail into a fishing net. The skipper pulls one way, the fisher the other. A net mender shakes her head at you.
+The last sunny patch holds a wet sail beside a net. A gust tangles them. Two owners tug. The net mender shakes his head. “Skipper will pay you to unpick it. Quicker to float it loose if you can get those two to let go.”
 
 ## port.galle.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 29 silver
 
 ## port.galle.sell.result
 
-The buyer crosses the order off the list.
+The sailor matches the weave to old stitch holes and the keeper pays. The new cloth stays under his arm, clear of the nets.
 
 ## port.galle.story
 
 The sail in the net
 
 ## port.galle.terms
+
+A sailor needs a new cotton hem on a wet sail. All he found on the drying ground was torn netting.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

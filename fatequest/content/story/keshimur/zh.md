@@ -2,7 +2,7 @@
 unit: keshimur
 lang: zh
 source: en
-source_rev: cf4e30fe7319
+source_rev: 7de5d1f86c7d
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.keshimur.entry.choice.market: 99a0402e3d1c
   ev.keshimur.entry.choice.pass: 377c16a30f5f
   ev.keshimur.entry.choice.shrine: 97b3d56fa983
-  ev.keshimur.entry.body: be211c82b32a
+  ev.keshimur.entry.body: 0e2ca062f4bd
   ev.keshimur.entry.title: 870bd402facf
   ev.keshimur.a.title: 74a714498722
-  ev.keshimur.a.body: cd3e81af59d7
+  ev.keshimur.a.body: 0e6b3f825911
   ev.keshimur.a.choice.listen_tales: c530ee0e27c6
   ev.keshimur.a.choice.watch_shrine: a453c80d0c1f
   ev.keshimur.a.choice.ask_cabul: 49e622d74bfe
   ev.keshimur.b.title: 14725c5920e9
-  ev.keshimur.b.body: 560065df3aa7
+  ev.keshimur.b.body: 4398f35a7702
   ev.keshimur.b.choice.hire_guide: 4d9f74a527eb
   ev.keshimur.b.choice.rest_valley: e139e0b236fa
   ev.keshimur.b.choice.buy_turquoise: d13cfaed40ce
@@ -37,7 +37,7 @@ stamps:
   ev.ev_keshimur_b.choice_2_result: 0c6ea65792d2
   ev.ev_keshimur_b.choice_3_result: 4b7886d4bcc8
   ev.ev_keshimur_a_followup.title: ce071ecb89b3
-  ev.ev_keshimur_a_followup.body: 5427c5075d83
+  ev.ev_keshimur_a_followup.body: 03ebd28874e4
   ev.ev_keshimur_a_followup.choice_1: d30d89be2e5a
   ev.ev_keshimur_a_followup.choice_1_result: e6c1d892cdab
   ev.ev_keshimur_a_followup.choice_2: f2abaf942826
@@ -45,7 +45,7 @@ stamps:
   ev.ev_keshimur_a_followup.choice_3: 1e2abedb77ef
   ev.ev_keshimur_a_followup.choice_3_result: 0d5de17c5586
   ev.keshimur.bridgeplank.title: 953e1150653d
-  ev.keshimur.bridgeplank.body: 7256a7d4870b
+  ev.keshimur.bridgeplank.body: b36b87a6004f
   ev.keshimur.bridgeplank.choice.fit: 05f6f7105364
   ev.keshimur.bridgeplank.result.fit: e02136f0b521
   ev.keshimur.bridgeplank.choice.learn: 7a6838853a7f
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.keshimur.entry.body
 
-克什米尔的织户留客烤火，却让你先掸净靴上的草刺。
+克什米尔织户请你进屋烤火，先递来一把小刷子。“靴子上的草刺得刷干净。落进毛堆里，我媳妇儿拣半天，最后还得靠买衣裳的人拿脖子找出来。”
 
 ## ev.keshimur.entry.title
 
@@ -82,7 +82,9 @@ stamps:
 
 ## ev.keshimur.a.body
 
-你刚问完路，祠里传出第二个声音。
+香客问你要去哪里。你说想找出谷的路，祠里又响起一句带回声的话，末尾像是比你多了一个字。
+
+看守从神像背后探出脑袋。“听清了没？上回那位又绕回来了。”
 
 ## ev.keshimur.a.choice.listen_tales
 
@@ -102,7 +104,9 @@ stamps:
 
 ## ev.keshimur.b.body
 
-向导说他会把雾喊开。
+谷口起雾，向导找不到约好的驮队，却还敢收六银。“我能把雾喊开。给我七天，准叫你看见路。”
+
+卖绿松石的在旁边笑。“给我七天，我不喊也成。”
 
 ## ev.keshimur.b.choice.hire_guide
 
@@ -158,7 +162,9 @@ stamps:
 
 ## ev.ev_keshimur_a_followup.body
 
-看守把你领到神像背后。
+看守领你绕到神像背后。这里有扇小窗，正对着岔路。
+
+“上回有人往喀布尔走，偏跟上了去德里的驮队。我站在窗边喊，谷里头听见两回，祠里倒只听得清末一个字。”
 
 ## ev.ev_keshimur_a_followup.choice_1
 
@@ -190,7 +196,9 @@ stamps:
 
 ## ev.keshimur.bridgeplank.body
 
-桥正中少了块板。
+桥正中少了块板。一位商人刚缩回脚，便看见桥下有人扛着块新板。
+
+“旧的烂透了。搭把手，帮我把这头搁到横木上。过桥这位老爷说他肯出工钱。”
 
 ## ev.keshimur.bridgeplank.choice.fit
 

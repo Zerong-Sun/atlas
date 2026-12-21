@@ -15,7 +15,7 @@ Coilum
 
 ## ev.coilum.entry.body
 
-Pepper changes hands often at Quilon. Porters love newcomers who pay twice.
+A merchant in Quilon lifts a pepper sack. Hands reach out for wages. He draws you aside. “Follow this one and count how many people handle it. Last time even the paymaster took a share.”
 
 ## ev.coilum.entry.choice.look
 
@@ -43,7 +43,9 @@ Biased scales
 
 ## ev.coilum.site_gap.body
 
-Empty pepper scales lean seawards.
+The pepper dealer clears both pans. The beam still tips seawards. His assistant finds a loose brass bead.
+
+“I was showing someone the way to Maabar this morning. It must have slipped then.”
 
 ## ev.coilum.site_gap.choice.route
 
@@ -67,7 +69,9 @@ Cold bread
 
 ## ev.coilum.baker.body
 
-The oven closes before the docks.
+The baker closes up with one loaf unclaimed. No sign of the lad next door, though the timber pile on the wharf keeps growing.
+
+“That boy forgets to eat when he works. Tell him to come in after the last log. I can warm it up.”
 
 ## ev.coilum.baker.choice.fetch
 
@@ -83,4 +87,4 @@ Stay for supper
 
 ## ev.coilum.baker.result.table
 
-Crusts trace a coastal road.
+By the time the porter arrives there’s soup on the table. He breaks the crust into a winding coastline and nudges the smallest piece your way. “First well’s here. Don’t gulp down all your water like I did.”

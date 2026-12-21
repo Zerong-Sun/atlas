@@ -16,7 +16,9 @@ Tracks on ice
 
 ## ev.road.fadlan_01.body
 
-The driver says three carts have crossed the bridge. You follow the ruts with your eyes and see only a frozen river.
+The driver says three carts have crossed the bridge. The ruts lead onto a frozen river without a piling in sight.
+
+He points to two trees. “I need a sketch for my son. He's coming in spring to fetch me. First time here. Coming with me or waiting for the rear party to set the markers?”
 
 ## ev.road.fadlan_01.choice.cross_on_ice
 
@@ -32,7 +34,7 @@ White fork
 
 ## ev.road.fadlan_02.body
 
-The guide twists dry grass into a ring and plants it in the snow at the fork. “Take a good look. If you see it again my price goes up.”
+“Both those paths go round the hill and come back here.” The guide twists dry grass into a ring and sticks it in the snow at the fork. “The real road's buried. Half a silver gets you to camp by dark. Come round and see this ring again and my price doubles.”
 
 ## ev.road.fadlan_02.choice.hire_guide
 
@@ -48,7 +50,9 @@ Riders above
 
 ## ev.road.fadlan_03.body
 
-Red mist wheels overhead. A boy tugs you outside.
+A boy lifts the tent flap, clutching a half-finished drawing. “Last time they laughed at me for drawing clouds on horseback. Look! They've even got spears tonight!”
+
+Red mist parts overhead and closes round a line of sharp shadows.
 
 ## ev.road.fadlan_03.choice.watch_the_sky
 
@@ -64,7 +68,7 @@ A king’s supper
 
 ## ev.road.fadlan_04.body
 
-What do Gog and Magog eat beyond the wall? Two men argue.
+A merchant at the fire tells of a giant with a head bigger than a copper pot. One listener calls him king of Gog and Magog beyond the wall. Another holds your bread against the pot. “How many days' rations would he eat at one sitting?”
 
 ## ev.road.fadlan_04.choice.ask_the_kingdom
 
@@ -80,7 +84,7 @@ A boat on land
 
 ## ev.road.fadlan_05.body
 
-Siblings find a page under Grandfather’s model boat.
+Dividing their grandfather's tools, a brother and sister find an old copy under a model boat. She knows the riverbank in the drawing but can't read the faded hand. “Why's the boat on a woodpile? Grandfather never burnt good timber in his life.”
 
 ## ev.road.fadlan_05.choice.record_rite
 
@@ -96,7 +100,7 @@ Patches
 
 ## ev.road.fadlan_06.body
 
-A sailor’s Caspian islands sit on patches.
+A sailor's Caspian chart has several islands on a patch. He holds down the curling corner. “Water spoiled the north. Old shipmates filled me in. Half a silver and I'll show you which islands I've actually landed on.”
 
 ## ev.road.fadlan_06.choice.buy_chart
 
@@ -112,7 +116,7 @@ No fur
 
 ## ev.road.fadlan_07.body
 
-Two soft bags. The third feels hard.
+A merchant from Bulghar won't open his sack or quote prices until someone guesses what's inside by touch. Two layers of fur, then something long, cold and hard. He hides a grin. “Before you say beaver tooth, show me the size of that beaver.”
 
 ## ev.road.fadlan_07.choice.listen_trade
 
@@ -128,7 +132,7 @@ Silent bid
 
 ## ev.road.fadlan_08.body
 
-Unguarded goods. Your companion signals silence.
+Knives lie in the snow at the forest edge, each beside a mark. A fur trader draws you back. “If you want a pelt, leave your offer in a clear spot and walk away. They won't come bargain with us in sight.”
 
 ## ev.road.fadlan_08.choice.observe_barter
 
@@ -144,7 +148,7 @@ Where the sun sets
 
 ## ev.road.fadlan_09.body
 
-A loaf says a golden dome appears at dusk.
+A pilgrim from Khwarazm wagers a loaf that a golden dome will rise on the mound at sunset. “Some call it the city of Iram. Go up and look. I'll call from here. If we both see it the loaf is yours.”
 
 ## ev.road.fadlan_09.choice.seek_the_mound
 
@@ -160,7 +164,7 @@ A sweet return
 
 ## ev.road.fadlan_10.body
 
-A Khwarazm grower holds seeds. “How far south?”
+A grower from Khwarazm asks southbound travellers how far they're going. “My daughter married down south. Writes she misses our melons. Fruit might spoil on the way and I don't know if she's got water for seeds.” He cuts the last melon and seats those who know the road.
 
 ## ev.road.fadlan_10.choice.enter_khwarazm
 
@@ -176,7 +180,7 @@ Fare to a wall
 
 ## ev.road.fadlan_11.body
 
-A courier lays a pebble for each halt on Sallam’s journey.
+An old post rider tells his grandson how the interpreter Sallam was sent to find a great wall. He sets down a pebble for every stop. The boy turns out two empty pockets. “One per stop, you said. And the wall's at the end of the world!”
 
 ## ev.road.fadlan_11.choice.ask_the_route
 
@@ -192,7 +196,9 @@ Where routes meet
 
 ## ev.road.fadlan_12.body
 
-A Jewish trader and a Rus merchant each claim the shorter road.
+At a fork two parties recruit companions. A Jewish trader shows a cord knotted once per stop. A Rus merchant has a shorter one and a lodging list for half a silver.
+
+The trader eyes the short cord. “Show our friend where you've counted the nights aboard.”
 
 ## ev.road.fadlan_12.choice.share_road_news
 
@@ -208,7 +214,7 @@ Vacant seat
 
 ## ev.road.fadlan_13.body
 
-Two chairs. Only one speaker.
+A merchant from Itil stages an old Khazar council for the children. He sets out two seats of honour but invites just one of you to sit and speak. A child divides the cakes between two plates and slaps any hand reaching for the empty seat's share.
 
 ## ev.road.fadlan_13.choice.record_court
 
@@ -224,7 +230,7 @@ Half a wick
 
 ## ev.road.fadlan_14.body
 
-Darkness falls. The east pales already.
+You've barely blown out the lamp when the watchman calls you up. The east is pale already. He plucks half a wick from his lamp. “Think I've stolen your sleep too? Light this tomorrow night and see how much burns.”
 
 ## ev.road.fadlan_14.choice.observe_night
 
@@ -240,7 +246,7 @@ Backwards herd
 
 ## ev.road.fadlan_15.body
 
-Tails poke from a sled. Heads point back.
+A sled comes hurtling towards you, dozens of tails flying out in front and all the heads facing backwards. A buyer slaps his thigh. “We tied two lots of furs together last night! Stop him, will you? Check the brands on the corners.”
 
 ## ev.road.fadlan_15.choice.inspect_loads
 
@@ -258,6 +264,8 @@ Loose leaf
 
 A gust flips a ledger off a stall. A merchant from Bulghar gives chase, but the last page is gone.
 
+“That was everything I took on consignment! If I don't get a count before closing, how do I settle up tonight?” He points at a line of anxious suppliers.
+
 ## ev.road.fadlan_16.choice.catalogue_goods
 
 Recount the stalls
@@ -272,7 +280,7 @@ Early dogs
 
 ## ev.road.fadlan_17.body
 
-A dog offers the harness. Its master sleeps.
+A post dog drops a loop at your feet. Touch it and you're pulled towards the sled. A hand comes through the door. “Half a silver and he'll take you to the next post. Walking? Hang that back up and let me sleep.”
 
 ## ev.road.fadlan_17.choice.hire_sled
 
@@ -288,7 +296,7 @@ Mountain answer
 
 ## ev.road.fadlan_18.body
 
-A shout returns as a knock.
+A traveller calls into the valley. The echo sounds like knocking. He lays his sheathed knife on a rock. “A merchant in Novgorod told me his servant traded a knife for a pelt with a hand that reached through a crack in the mountain.”
 
 ## ev.road.fadlan_18.choice.record_tale
 
@@ -304,7 +312,9 @@ One missing
 
 ## ev.road.fadlan_19.body
 
-A line into fog goes slack.
+A fur trader sends his man into the fog on a long rope. The leader puts the end in your hand. “There's a cliff ahead. He's looking for a way through. Three light tugs means he's safe. One hard pull and we haul him in.”
+
+The taut rope suddenly falls slack.
 
 ## ev.road.fadlan_19.choice.learn_the_rite
 
@@ -322,6 +332,8 @@ Stone water
 
 Pebbles seem to knock together inside your waterskin. A companion from the Volga laughs. “Stop tipping it. Nothing’s coming out till spring.”
 
+He taps his own skin. It rattles too. “One bundle of firewood left. Stop and wait for everyone to thaw their water and we'll need an extra day.”
+
 ## ev.road.fadlan_20.choice.endure_march
 
 Carry the ice
@@ -336,7 +348,7 @@ Beyond the map
 
 ## ev.road.fadlan_21.body
 
-A furrier points north off the map.
+A fur trader wants you to draw a tower to the north. His finger has run off the map onto the table. “I only went as far as the buried roofs. Farther north, the old fellow who bought my pelts says, stands the very last tower in the world.”
 
 ## ev.road.fadlan_21.choice.ask_distances
 
@@ -354,6 +366,8 @@ An ox afloat
 
 “Carries more dead,” says the hide boatman.
 
+Inflated oxhides bulge under the frame. He asks half a silver and points upstream. The people wading in there are still rolling up their trousers.
+
 ## ev.road.fadlan_22.choice.pay_boatmen
 
 Pay for the raft
@@ -368,7 +382,9 @@ Three empty reins
 
 ## ev.road.fadlan_23.body
 
-Three horses gone. Two Ghuzz families question your tracks.
+Three horses are missing from an Oghuz camp. Their owner holds three empty reins. His neighbour holds up the shoe you just lost in the mud. “His tracks go to the haystack. Ask him if he saw the horses!”
+
+It was dark when you passed. All you heard was chewing.
 
 ## ev.road.fadlan_23.choice.stand_watch
 
@@ -384,7 +400,7 @@ Your turn
 
 ## ev.road.fadlan_24.body
 
-Silence as the kumiss reaches you.
+The tent falls quiet. The last guest took a sip of mare's milk and asked his host for a blessing on the road. Now the bowl comes to you. Halfway through giving you directions your host has stopped, smiling, waiting for you to speak.
 
 ## ev.road.fadlan_24.choice.accept_bowl
 
@@ -400,7 +416,9 @@ Counting sheep
 
 ## ev.road.fadlan_25.body
 
-“Quiet.” An extra pair of eyes in the dark.
+Halfway through counting the sheep the shepherd hushes you. Two eyes shine in the dark. The sheepdog's bed is empty.
+
+“He's just hurt his left paw. I need to move the flock to the fires ahead. Can someone watch our backs?”
 
 ## ev.road.fadlan_25.choice.keep_fires
 
@@ -416,7 +434,7 @@ Who will go?
 
 ## ev.road.fadlan_26.body
 
-A sick child clings to Mother. The healer lives across the river.
+The feverish child cries each time his mother lets go. She asks you to fetch the healer across the river and points to a door hung with white linen. A boy from the next tent has saddled up and waits for the carts at the crossing to make room.
 
 ## ev.road.fadlan_26.choice.help_child
 
@@ -432,7 +450,7 @@ A sea on the scales
 
 ## ev.road.fadlan_27.body
 
-Place names on the beam. No weight.
+A salt seller on his knees looking for a missing weight hands you his scale beam. Place names cover the back. “Father cut a notch at every stop on the salt road from the Aral Sea. Slide the neck of that sack along and I'll tell you how it got here.”
 
 ## ev.road.fadlan_27.choice.ask_the_shores
 
@@ -448,7 +466,9 @@ Bitten sun
 
 ## ev.road.fadlan_28.body
 
-A rider draws a bitten circle. “Did your grandfather see it?”
+A rider opens a yellowed calendar to a circle with a bite gone. “Grandfather said the sun went dark and the horses scattered. He always wanted to know if people far away saw it too.”
+
+Your own old calendar holds a copied record of an eclipse from Bukhara.
 
 ## ev.road.fadlan_28.choice.record_omen
 
@@ -464,7 +484,9 @@ Remember me
 
 ## ev.road.fadlan_29.body
 
-A man being marched to sale slows, repeating his name.
+A column of captives passes the camp heading north for sale. A guard says they're bound for the market at Bulghar, perhaps farther. One man sees your open page. He slows and repeats his name.
+
+“If anyone comes looking, please tell them I passed this way.”
 
 ## ev.road.fadlan_29.choice.witness_record
 
@@ -480,7 +502,7 @@ Rain wall
 
 ## ev.road.fadlan_30.body
 
-Rain chases waves of grass. Tent ribbons strain.
+A wall of rain races over the grass. Ribbons snap taut on the tent stakes. A driver wants to unload on the rise ahead before water fills the ruts and traps the cart in the hollow. The tent keeper tightens his ropes and holds the flap open for you.
 
 ## ev.road.fadlan_30.choice.halt_tents
 
@@ -496,7 +518,7 @@ Broken mound
 
 ## ev.road.fadlan_31.body
 
-A cut in an old burial mound exposes stones.
+Someone has dug into an old burial mound. A ring of stones shows at the breach. An elder gathers potsherds from the road. “When I carried water as a boy I had to walk ten paces farther round. Can you draw it while the stones still show?”
 
 ## ev.road.fadlan_31.choice.survey_mound
 
@@ -512,7 +534,9 @@ Count before crossing
 
 ## ev.road.fadlan_32.body
 
-The ferry clerk counts one short. Three recounts agree.
+A ferry clerk hands you the manifest. One blue bundle is missing from the post horse's load. It's already afloat on the first boat. A carter aboard agrees to watch it, but the horse still needs to cross.
+
+“Half a silver gets you both on the next boat. The ford upstream is a three-day detour.”
 
 ## ev.road.fadlan_32.choice.pay_toll
 
@@ -528,7 +552,7 @@ Crowded toes
 
 ## ev.road.fadlan_33.body
 
-“A whole market in there,” says the bootmaker.
+A bootmaker finds you rubbing your feet by the road. He feels the toe of your boot. “You've pushed both thick seams to the front. Crowded as a market in there. Sit here. I wear two layers too. Watch me lace up.”
 
 ## ev.road.fadlan_33.choice.learn_lacing
 
@@ -544,7 +568,7 @@ Undrinkable lake
 
 ## ev.road.fadlan_34.body
 
-Water gleams ahead. The lead camel turns.
+Water gleams ahead but the lead camel turns away. An apprentice pursues it with an empty skin. His master shakes white flakes into your palm. “Guess what I brought back last time I went down to that lake?”
 
 ## ev.road.fadlan_34.choice.circle_wide
 
@@ -560,7 +584,7 @@ A knock below
 
 ## ev.road.fadlan_35.body
 
-A deep knock underfoot on the frozen night river.
+A muffled knock sounds beneath the frozen river as you cross at night. On the far bank the ferryman raises a twig and calls out a number. The driver stops. “He promised to keep watch till dawn. How many knocks did he say? I missed it.”
 
 ## ev.road.fadlan_35.choice.wait_for_sound
 
@@ -572,11 +596,11 @@ Hurry across
 
 ## ev.ev_road_fadlan_01.choice_1_result
 
-Ice is the bridge. Fresh ruts beyond.
+The carts cross in groups over two days. The ice is his bridge. He draws two ruts on paper and passes it over for your opinion.
 
 ## ev.ev_road_fadlan_01.choice_2_result
 
-The other drivers plant a pole on the far bank. You walk towards it. Your driver waits until both your feet are on solid ground.
+On the third day the rear party raises a pole. You follow it ashore. The driver spreads his sketch. “Think my boy will recognise these tracks?”
 
 ## ev.ev_road_fadlan_01_followup.title
 
@@ -584,7 +608,9 @@ Gone by spring
 
 ## ev.ev_road_fadlan_01_followup.body
 
-“Can you find it in spring?” asks the driver.
+The driver looks from the frozen river to the tracks on his son's map. “Oh dear. Where's he going to find this bridge after the thaw?”
+
+An upturned ferryboat lies tied between the two trees.
 
 ## ev.ev_road_fadlan_01_followup.choice_1
 
@@ -592,7 +618,7 @@ Map the crossing between trees
 
 ## ev.ev_road_fadlan_01_followup.choice_1_result
 
-He adds a boat. A summer map too.
+You add two trees on the bank. He draws the boat between them, then turns it right side up. “Don't want him thinking it's capsized.”
 
 ## ev.ev_road_fadlan_01_followup.choice_2
 
@@ -600,7 +626,7 @@ Press on while firm
 
 ## ev.ev_road_fadlan_01_followup.choice_2_result
 
-Only late sun brings mud to the wheels.
+You point out the ferry and leave him revising the map. You gain a day's travel on hard ground before the sinking sun finds mud on the wheels.
 
 ## ev.ev_road_fadlan_02.choice_1_result
 
@@ -612,7 +638,7 @@ The next day you reach the fork from the other side. The ring is still there. So
 
 ## ev.ev_road_fadlan_03.choice_1_result
 
-Two armies, he says. You sketch the glow.
+You spend the night drawing the glow beside him. By morning, side by side, both sets of lances point to the same star.
 
 ## ev.ev_road_fadlan_03.choice_2_result
 
@@ -620,7 +646,7 @@ The flap still glows red.
 
 ## ev.ev_road_fadlan_04.choice_1_result
 
-Three bites in, a flying king joins the tale.
+You divide the bread between them. The merchant gets a word in. “The letter said he was swimming in the river. When did he become king?” Chewing, they trade the crown for a pair of wings.
 
 ## ev.ev_road_fadlan_04.choice_2_result
 
@@ -628,7 +654,7 @@ The wall grows higher behind you.
 
 ## ev.ev_road_fadlan_05.choice_1_result
 
-A Rus boat burned ashore with its dead. You make a fair copy.
+A day of deciphering reveals an old account of a Rus funeral. The boat held the dead man and mourners set it alight ashore. She folds your clean copy and slips it back under the model.
 
 ## ev.ev_road_fadlan_05.choice_2_result
 
@@ -636,7 +662,7 @@ At dusk the sister chooses the boat chisel.
 
 ## ev.ev_road_fadlan_06.choice_1_result
 
-He circles islands of legend separately.
+You pay half a silver. He circles the islands he knows by hearsay. At the one with voices but no visible inhabitants he hands you the pen. “You decide where that goes.”
 
 ## ev.ev_road_fadlan_06.choice_2_result
 
@@ -644,7 +670,7 @@ Wind steals half the names he calls.
 
 ## ev.ev_road_fadlan_07.choice_1_result
 
-Ivory under beaver pelts. You note both prices.
+He lifts the beaver pelts to reveal a white tusk. “Dug out of the ground. I'd like to know whose too.” You note both prices. A buyer is still measuring out the beaver with his arms.
 
 ## ev.ev_road_fadlan_07.choice_2_result
 
@@ -652,7 +678,7 @@ The next buyer counts coins.
 
 ## ev.ev_road_fadlan_08.choice_1_result
 
-A pelt appears. Two more beads seal it.
+On the first day you leave beads and return to find a pelt beside them. The beads are untouched. You add two. Next day only the pelt and two long ski tracks remain.
 
 ## ev.ev_road_fadlan_08.choice_2_result
 
@@ -660,7 +686,7 @@ Only snow creaks behind you.
 
 ## ev.ev_road_fadlan_09.choice_1_result
 
-Mica at your feet. Below, cries of wonder.
+You wait two sunsets on top. Twice a cry of “There!” rises from below. All you see is a glitter of mica underfoot. When you come down he splits the loaf with you.
 
 ## ev.ev_road_fadlan_09.choice_2_result
 
@@ -668,7 +694,7 @@ They put a second Iram in the north.
 
 ## ev.ev_road_fadlan_10.choice_1_result
 
-Wipe the juice. Mark the wells home.
+Over two days the guests add wells to the map. The grower picks out the one nearest his daughter's home. You copy the wells for your return journey.
 
 ## ev.ev_road_fadlan_10.choice_2_result
 
@@ -676,7 +702,7 @@ Too late to ask when to plant.
 
 ## ev.ev_road_fadlan_11.choice_1_result
 
-Out of pebbles at Alexander’s wall.
+You add stones from the road and lay out the route from Armenia. At Alexander's legendary wall the rider knocks his boot. One last pebble drops out, just enough for a gate.
 
 ## ev.ev_road_fadlan_11.choice_2_result
 
@@ -684,7 +710,7 @@ He’s still borrowing stones.
 
 ## ev.ev_road_fadlan_12.choice_1_result
 
-You note both. The shorter omits water.
+With the cords side by side the Rus merchant unties another from his belt. “You don't pay for a bed on the water.” Amid laughter they help you record both routes.
 
 ## ev.ev_road_fadlan_12.choice_2_result
 
@@ -692,7 +718,7 @@ A day later the first inn stands as promised.
 
 ## ev.ev_road_fadlan_13.choice_1_result
 
-The Khazar khagan’s seat. Another handles business.
+“That's for the khagan. The elders say he seldom appeared. The other man commanded the army.” Before the merchant finishes, the seated child gives his first order. “Bring me that plate.”
 
 ## ev.ev_road_fadlan_13.choice_2_result
 
@@ -708,7 +734,7 @@ Your eyelids keep drooping. When you look back, your long shadow still trails be
 
 ## ev.ev_road_fadlan_15.choice_1_result
 
-The driver turns corners to show each house mark.
+You catch up and lift the corners. Two neat rows of brands, one each side. The driver pulls the slipknot between them and the loads fall apart.
 
 ## ev.ev_road_fadlan_15.choice_2_result
 
@@ -716,7 +742,7 @@ Tails sweep your knees.
 
 ## ev.ev_road_fadlan_16.choice_1_result
 
-Furs, wax, honey. A nod per item.
+You count stock all day while the broker calls out sales of pelts, wax and honey. The last supplier takes his money and leaves two more jars. This time the merchant writes on page one.
 
 ## ev.ev_road_fadlan_16.choice_2_result
 
@@ -732,7 +758,7 @@ Warm feet. Frozen lashes.
 
 ## ev.ev_road_fadlan_18.choice_1_result
 
-Alexander’s prisoners still seek a way out, they say.
+The merchant guessed they were the people Alexander sealed in the mountain. You finish writing. The knife is still there. He picks it up and calls, “I'll come back tomorrow!”
 
 ## ev.ev_road_fadlan_18.choice_2_result
 
@@ -740,11 +766,11 @@ Even footsteps echo back.
 
 ## ev.ev_road_fadlan_19.choice_1_result
 
-Three tugs. Safe, by the custom of the dark country.
+You keep watch for two days. Each time the rope goes slack, three light tugs follow after a pause. On the second evening the line comes back inch by inch. A cough carries through the fog.
 
 ## ev.ev_road_fadlan_19.choice_2_result
 
-Cart tracks lead to open road.
+You give back the rope and spend a day retracing wheel tracks. Out of the fog the main road bends round the slope into sunlight.
 
 ## ev.ev_road_fadlan_20.choice_1_result
 
@@ -760,7 +786,7 @@ Third knot
 
 ## ev.ev_road_fadlan_19_followup.body
 
-He returns dripping. Three new knots.
+The scout comes back dripping, with three knots in his line. You hold up three fingers. The all-clear? He shakes his head. “Tugs were for you. Knots were for me. Couldn't see in there and I needed to remember which turnings to avoid.”
 
 ## ev.ev_road_fadlan_19_followup.choice_1
 
@@ -768,7 +794,7 @@ Write it down
 
 ## ev.ev_road_fadlan_19_followup.choice_1_result
 
-Three knots, three encounters with a cliff.
+Feeling along the knots he names three turnings, each ending at the cliff. You cross them off. The leader points to the one left. “Back to the main road.”
 
 ## ev.ev_road_fadlan_19_followup.choice_2
 
@@ -776,11 +802,11 @@ Learn the knots
 
 ## ev.ev_road_fadlan_19_followup.choice_2_result
 
-You count by touch alone.
+He teaches you to tie each knot where the line passes a turning. Eyes shut, you stop at the third. He coils the rope. “That's as far as I've been too.”
 
 ## ev.ev_road_fadlan_21.choice_1_result
 
-He draws a rumoured tower far in Siberia.
+He draws the fabled tower on the extension, hesitates, then adds the old man's long beard beside it. “Now you'll know whom to ask.”
 
 ## ev.ev_road_fadlan_21.choice_2_result
 
@@ -796,27 +822,27 @@ The current delivers you downstream with sandy shoes.
 
 ## ev.ev_road_fadlan_23.choice_1_result
 
-Three horses approach at dawn.
+You tell both families what you heard and keep watch overnight. At dawn a child from next door leads three horses from behind the haystack, each with a mouthful of hay.
 
 ## ev.ev_road_fadlan_23.choice_2_result
 
-Wind erases your prints.
+You reclaim your shoe, tell them about the chewing and walk on for a day. By the time you look back the wind has swept away your prints.
 
 ## ev.ev_road_fadlan_24.choice_1_result
 
-Laughter resumes. A refill comes round.
+You return the toast. The host wishes you safe travels and points out where the road is flooded. By the time you know the detour the bowl has come round full again.
 
 ## ev.ev_road_fadlan_24.choice_2_result
 
-One seat nearer the fire.
+You offer a small present worth half a silver. The host moves you closer to the fire and sketches the way around the floodwater with a charred stick.
 
 ## ev.ev_road_fadlan_25.choice_1_result
 
-Wolves keep back. Two lines of prints.
+You watch the flock for two nights and the wolf keeps its distance. On the second morning at the new camp the shepherd stoops over two rows of tracks outside the pen.
 
 ## ev.ev_road_fadlan_25.choice_2_result
 
-The eyes follow halfway to the next fire.
+You head for the fires that night, the eyes following you halfway. A day later the shepherd arrives with his flock and stops you by the pen. “Come see who followed you last night.”
 
 ## ev.ev_road_fadlan_26.choice_1_result
 
@@ -824,11 +850,11 @@ The healer leaves dinner to cross with you.
 
 ## ev.ev_road_fadlan_26.choice_2_result
 
-A neighbour’s boy rides past.
+You wave the carts to either side. The boy gallops through and brings the healer back the same day, even giving him the saddle.
 
 ## ev.ev_road_fadlan_27.choice_1_result
 
-The trader moves sacks all the way from Aral to here.
+At the last notch the seller borrows your knife and adds the name of this place. “Father always sold out at the last market. I've got farther to go.”
 
 ## ev.ev_road_fadlan_27.choice_2_result
 
@@ -840,7 +866,7 @@ A day finds the same eclipse in both records.
 
 ## ev.ev_road_fadlan_28.choice_2_result
 
-All day the sun stays round.
+You show him the Bukhara entry and leave him comparing dates. Through a day's travel the sun stays round and the horses stay by their grazing.
 
 ## ev.ev_road_fadlan_23_followup.title
 
@@ -848,7 +874,7 @@ Better hay
 
 ## ev.ev_road_fadlan_23_followup.body
 
-The horses turned up in a neighbour’s hay. A peace feast.
+The neighbour's child heard the horses whinny in the night and untied all three to feed them behind the family haystack. The families plan a feast to make peace. The child hangs back. “What if they're hungry again tomorrow night?”
 
 ## ev.ev_road_fadlan_23_followup.choice_1
 
@@ -856,7 +882,7 @@ Join the feast
 
 ## ev.ev_road_fadlan_23_followup.choice_1_result
 
-First toast to watchers. Second to hay.
+You offer the first bowl to the watchman and ask him to take the child on feeding rounds. By the end of two days of feasting the child knows each horse's ration by heart.
 
 ## ev.ev_road_fadlan_23_followup.choice_2
 
@@ -864,7 +890,7 @@ Leave before tempers rise
 
 ## ev.ev_road_fadlan_23_followup.choice_2_result
 
-Still arguing who to toast first.
+You suggest bringing the hay to the horses next time and use the daylight for a day's travel. As you leave, the families are still arguing over whose hay smells better.
 
 ## ev.ev_road_fadlan_25_followup.title
 
@@ -872,7 +898,7 @@ Second trail
 
 ## ev.ev_road_fadlan_25_followup.body
 
-Small tracks loop beside wolf prints.
+Beside the wolf tracks outside the pen runs a smaller set, shallow on the left, deep on the right, always between wolf and flock. The shepherd taps the dog's wooden bowl. A short bark answers.
 
 ## ev.ev_road_fadlan_25_followup.choice_1
 
@@ -880,7 +906,7 @@ Take another watch
 
 ## ev.ev_road_fadlan_25_followup.choice_1_result
 
-The sheepdog limps back.
+You watch the flock another day. He goes out with the bowl and returns carrying the dog, left paw dangling, bowl clamped firmly in its jaws.
 
 ## ev.ev_road_fadlan_25_followup.choice_2
 
@@ -888,11 +914,11 @@ Follow the loop
 
 ## ev.ev_road_fadlan_25_followup.choice_2_result
 
-Small tracks to the kennel. Wolves back to the wild.
+The wolf tracks turn back to open ground. The small prints lead to a new shelter. The shepherd lifts the felt and the dog raises its head to lick his hand.
 
 ## ev.ev_road_fadlan_29.choice_1_result
 
-He corrects the ending and adds his mother’s name.
+You walk beside the column for a day, repeating his name until the last sound is right. He gives you his mother's name too and watches you write them together.
 
 ## ev.ev_road_fadlan_29.choice_2_result
 
@@ -900,15 +926,15 @@ The last sound lingers long after the line passes.
 
 ## ev.ev_road_fadlan_30.choice_1_result
 
-The last shower fills the ruts.
+You wait two days for the last roll of thunder. Outside, water fills the ruts and the driver has carried his load up the slope.
 
 ## ev.ev_road_fadlan_30.choice_2_result
 
-Thunder behind. Rain inside your shoes.
+You push the cart up the rise into the wind. At day's end the thunder is behind you but it's still raining in your shoes.
 
 ## ev.ev_road_fadlan_31.choice_1_result
 
-Paces give you a sketch of ring and gap.
+You spend the day pacing the outer ring and sketching the breach and old road. He weighs down a corner with a patterned shard and shows you where the well stood.
 
 ## ev.ev_road_fadlan_31.choice_2_result
 
@@ -916,11 +942,11 @@ Grass hides the gap.
 
 ## ev.ev_road_fadlan_32.choice_1_result
 
-At dusk the last ferry brings your missing bag.
+You pay half a silver. At dusk the carter is still guarding your blue bundle. You count his goods too. No wonder he took yours. He has one just like it.
 
 ## ev.ev_road_fadlan_32.choice_2_result
 
-Three days to cross. Tack soaked soft.
+Three days later you reach the far landing. The carter left your bundle under cover. Its corners are still dry, though the horse's girth is soaked soft.
 
 ## ev.ev_road_fadlan_33.choice_1_result
 
@@ -932,7 +958,7 @@ Ten toes huddle for warmth.
 
 ## ev.ev_road_fadlan_34.choice_1_result
 
-Slanting sun reveals salt. You mark the spot.
+Two days round to the low ground, and slanting sunlight reveals a crust of cracked salt. The apprentice pockets some in the empty skin to show the next recruit.
 
 ## ev.ev_road_fadlan_34.choice_2_result
 
@@ -940,7 +966,7 @@ Along the rim. The shimmer falls behind.
 
 ## ev.ev_road_fadlan_35.choice_1_result
 
-Three long booms. A branch waves across the ice.
+You count three long knocks before reaching the bank. A twig rises at each one. By the end of the night you and the driver agree on the count.
 
 ## ev.ev_road_fadlan_35.choice_2_result
 
@@ -952,7 +978,9 @@ Two names
 
 ## ev.ev_road_fadlan_29_followup.body
 
-The line nears the pass. Room left on paper.
+At the pass he points to his mother's name. “If she asks, tell her what you heard. Even the guards don't know how far we're going.”
+
+The guards hurry him on. One line remains beneath the two names.
 
 ## ev.ev_road_fadlan_29_followup.choice_1
 
@@ -960,7 +988,7 @@ Add date and direction
 
 ## ev.ev_road_fadlan_29_followup.choice_1_result
 
-The last figure vanishes with your last stroke.
+You add today's date, the pass and a line reading “Guard says north to Bulghar. May go farther.” The last of the column rounds the bend as you look up.
 
 ## ev.ev_road_fadlan_29_followup.choice_2
 
@@ -968,7 +996,7 @@ Fold it away
 
 ## ev.ev_road_fadlan_29_followup.choice_2_result
 
-A paper corner presses against your chest.
+You fold the names inside and tuck the sheet against your chest. He looks back once before the bend. You press your hand over the paper and nod.
 
 ## ev.ev_road_fadlan_30_followup.title
 
@@ -976,11 +1004,11 @@ Road rivers
 
 ## ev.ev_road_fadlan_30_followup.body
 
-Each rut runs like a stream.
+The rain stops. Below the rise each wheel rut has become a little river. The driver turns his empty cart across the slope to dry the wheels. “I'm waiting for firm ground. There's a sheep path up on the ridge, though. Just wide enough for one.”
 
 ## ev.ev_road_fadlan_30_followup.choice_1
 
-Wait for dry grass
+Wait with the driver for the ground to dry
 
 ## ev.ev_road_fadlan_30_followup.choice_1_result
 
@@ -988,11 +1016,11 @@ Yellow flowers as water recedes.
 
 ## ev.ev_road_fadlan_30_followup.choice_2
 
-Take the empty road
+Take the ridge path ahead of the carts
 
 ## ev.ev_road_fadlan_30_followup.choice_2_result
 
-Just your reflection in both streams.
+You spend a day on the sheep path. Yours is the only reflection in the two little rivers. Behind you mud still drips off the wheels.
 
 ## ev.ev_road_fadlan_32_followup.title
 
@@ -1000,7 +1028,9 @@ Tooth marks
 
 ## ev.ev_road_fadlan_32_followup.body
 
-A post horse chews through your tack.
+As you unstrap the recovered blue bundle, the horse takes another bite of its girth. A groom shows you two old rows of tooth marks beneath the fresh ones.
+
+“Two days' board for half a silver and I'll change that strap. In a hurry? There's spare cloth under the pack.”
 
 ## ev.ev_road_fadlan_32_followup.choice_1
 
@@ -1024,7 +1054,7 @@ Branches ashore
 
 ## ev.ev_road_fadlan_35_followup.body
 
-One twig planted per boom. A whole row tonight.
+The ferryman plants a twig in the bank beside a long row. “One for each knock. First half of the night took me from this stone to that one. Since then I've nearly reached the boat. My daughter's taking over. She'll see at a glance when the ice was noisiest.”
 
 ## ev.ev_road_fadlan_35_followup.choice_1
 
@@ -1032,7 +1062,7 @@ Draw the row
 
 ## ev.ev_road_fadlan_35_followup.choice_1_result
 
-Your last stroke. Silence on the river.
+You sketch both stones and the twigs. At dawn his daughter tucks the drawing under the canopy and clears the sticks for a fresh count. She wants to compare day and night.
 
 ## ev.ev_road_fadlan_35_followup.choice_2
 

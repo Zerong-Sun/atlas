@@ -2,30 +2,31 @@
 unit: messina
 lang: zh
 source: en
-source_rev: 4af9493a2bea
+source_rev: 4165859e7d07
 status: draft
+
 stamps:
   city.messina.market.desc: e4b6c69d66e6
   city.messina.market.name: a9eaf40727fe
   city.messina.name: 9d1dfdbed957
   port.messina.act0: 447d0d331553
-  port.messina.act0.result: a04a5a2ce30b
+  port.messina.act0.result: bb35499c7ead
   port.messina.act1: 2d9f15d673ed
-  port.messina.act1.result: 70799fc2b344
+  port.messina.act1.result: f23e82a3d8f9
   port.messina.ask: 9791aa4486ff
-  port.messina.ask.result: 67339078dd11
+  port.messina.ask.result: 88048ae2a45b
   port.messina.finish: fc326b4d8bc5
   port.messina.finish.result: e8b4b5ef80e0
   port.messina.labor: f260ca61b998
-  port.messina.labor.result: 20b9bd59f382
+  port.messina.labor.result: 28858123f9f3
   port.messina.later: ade21a414e21
   port.messina.order: 0b98c1bd943b
   port.messina.return: a79248fd049c
-  port.messina.scene: 793b4773ab85
+  port.messina.scene: cd3dcbc49153
   port.messina.sell: 9f304373e24a
-  port.messina.sell.result: c61f1c463b60
+  port.messina.sell.result: df843d8862a9
   port.messina.story: 0d92599b11bf
-  port.messina.terms: 000ad0f5fe3e
+  port.messina.terms: 0b7b981ba8eb
 ---
 
 ## city.messina.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.messina.act0.result
 
-最后一袋找得最慢。枕着它睡觉的孩子醒了，说昨夜枕头硌人。
+你把枕头一只只捏过，最后一袋找得最慢。枕着它睡觉的孩子醒了，说昨夜枕头硌人。船主从腰袋里数出两银，又替孩子讨回一只软枕。
 
 ## port.messina.act1
 
@@ -54,7 +55,7 @@ stamps:
 
 ## port.messina.act1.result
 
-一床被子过了二十双手。到最后，连岸上卖鱼的都能叫出主人的名字。
+错装的果袋垫着一床被子。你们先卸榛子，再把铺盖从二十双手里传过去。等传到岸上，连卖鱼的都能叫出被子主人的名字。
 
 ## port.messina.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.messina.ask.result
 
-你在图上标出了拉古萨。
+你从铺盖堆里拔出一只脚，脚下露出一张去拉古萨的航图。图主人抚平折角，等你记完航线才肯卷走。
 
 ## port.messina.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.messina.labor.result
 
-打烊时，秤盘上放着你的工钱。
+今天过秤的两船货，你分开记了两页。掌柜递来工钱时，特意把两处船名圈了起来。
 
 ## port.messina.later
 
@@ -94,7 +95,7 @@ stamps:
 
 ## port.messina.scene
 
-两条船并排靠岸。一条在卸榛子，另一条在装朝圣者的铺盖。天刚亮，两边都说自己的东西多了。
+两条船共用一块跳板，一条卸榛子，一条装朝圣者的铺盖。天亮一数，果袋里有枕头，铺盖里又多出几只沉甸甸的布袋。船主拍了拍你的肩。“清点榛子有两银工钱。要是大伙愿意搭手，先把错装的铺盖传上来也成。”
 
 ## port.messina.sell
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.messina.sell.result
 
-掌柜划掉了这笔订单。
+掌柜尝过一粒，打着喷嚏付了货款。伙计把两条船的名字分别写在罐口。
 
 ## port.messina.story
 
 两船之间
 
 ## port.messina.terms
+
+同靠一座码头的两条船都点了胡椒，送货人却只抱来一个罐子。
 
 只收一份胡椒，验过货，当面付 18 银。若没带货，替铺子看一天秤也能领 1 银。

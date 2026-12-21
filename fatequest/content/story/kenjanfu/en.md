@@ -15,7 +15,7 @@ Kenjanfu
 
 ## ev.kenjanfu.entry.body
 
-Mulberry groves flank the road at Kenjanfu. Traders rest in the shade. Silkworm keepers insist visitors shake out their clothes.
+At the Jingzhao mulberry grove baggage blocks the gate. A silkworm keeper can't squeeze an empty basket through. “Help me move these. The leaves must go in fresh. Shake the dust off your clothes if you're coming.”
 
 ## ev.kenjanfu.entry.choice.market
 
@@ -39,7 +39,9 @@ Fine rain
 
 ## ev.kenjanfu.a.body
 
-No rain. Thousands of mouths eat mulberry leaves.
+The carter puts up his umbrella at a pattering sound. A grower hands him a half-eaten mulberry leaf.
+
+“There’s your rain. Put that away. The cocoon growers to the east and the silk buyers to the north both want your cart.”
 
 ## ev.kenjanfu.a.choice.gardens
 
@@ -59,7 +61,7 @@ Reflected gold
 
 ## ev.kenjanfu.b.body
 
-A loom dances on a lacquer lid.
+A loom dances on a lacquer lid. The maker polishes it to show you the flowers just as the weaver next door shakes out a length of gold cloth. “Well, now even I want to go and look.”
 
 ## ev.kenjanfu.b.choice.workshops
 
@@ -87,11 +89,11 @@ A line of baskets clears the gate. The last picker holds it for you.
 
 ## ev.ev_kenjanfu_a.choice_1_result
 
-Keepers show the road. Come back at harvest.
+East lies the road to Cachanfu. By the time you’ve helped deliver a cart of leaves the sun is low. “Back you go. They’ll be weighing the new cocoons now.”
 
 ## ev.ev_kenjanfu_a.choice_2_result
 
-The driver invites you for the next load.
+The carter gives you the silk left after the Egrigaia buyers chose theirs. “Stay a bit. Next cart’s bringing new cocoons and silk we reeled ourselves.”
 
 ## ev.ev_kenjanfu_a.choice_3_result
 
@@ -99,7 +101,7 @@ Their tracks reveal the mulberry road.
 
 ## ev.ev_kenjanfu_b.choice_1_result
 
-The master names southern shops as he weaves.
+You spend two days at the loom. The weaver divides the cloth. “This goes south to Saianfu, shop just inside the gate. The little piece is for next door. He wants to copy the pattern in lacquer.”
 
 ## ev.ev_kenjanfu_b.choice_2_result
 
@@ -107,7 +109,7 @@ He wipes off one last print.
 
 ## ev.ev_kenjanfu_b.choice_3_result
 
-Waiting men describe Mangalai’s rule.
+A craftsman waits with a box. “My master served Mangalai. At delivery they always made him open and shut the lid. Prettiest flowers in the world wouldn’t save you a trip home if it didn’t fit.”
 
 ## ev.ev_kenjanfu_a_followup.title
 
@@ -115,7 +117,7 @@ Fresh cocoons
 
 ## ev.ev_kenjanfu_a_followup.body
 
-A driver catches loose cocoons in his cap.
+The carter catches a tumbling cocoon in his hat. “First stop’s the workshop scales. Buying silk? Last reeled bundle’s at the back. Selling cocoons? First help me empty my hat.”
 
 ## ev.ev_kenjanfu_a_followup.choice_1
 
@@ -131,7 +133,7 @@ Ask about workshop freight
 
 ## ev.ev_kenjanfu_a_followup.choice_2_result
 
-A sketch takes you to Xiangyang.
+“The cloth goes south to Saianfu first. Raw silk on the same carts.” The steward writes Saianfu on a tag and has the driver show you the road out.
 
 ## ev.ev_kenjanfu_a_followup.choice_3
 
@@ -147,7 +149,9 @@ Tail exposed
 
 ## ev.kenjanfu.oilcloth.body
 
-The last chest peeks out.
+The carter tugs the oilcloth back and bares the front chest. Pull it forward and a back corner sticks out.
+
+“We’re carrying paper this trip. Lad, fetch the offcuts from patching the hood. We’ll try it here in the yard until it’s watertight.”
 
 ## ev.kenjanfu.oilcloth.choice.sew
 

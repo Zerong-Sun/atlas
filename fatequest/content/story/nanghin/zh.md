@@ -2,7 +2,7 @@
 unit: nanghin
 lang: zh
 source: en
-source_rev: 2ce95e559878
+source_rev: 39ca1e4adc6b
 status: translated
 translator: 人工校译
 notes: >
@@ -16,18 +16,18 @@ stamps:
   codex.cx-nanghin.body: 0f44c5b6ac72
   ev.nanghin.entry.choice.look: f756592a9a49
   ev.nanghin.entry.choice.pass: 9d29f5e3dc02
-  ev.nanghin.entry.body: 106814c29153
+  ev.nanghin.entry.body: 3e601797bbdf
   ev.nanghin.entry.title: 3445319ee62a
   ev.ev_nanghin_entry.choice_1_result: d48420298a08
   ev.ev_nanghin_entry.choice_2_result: cafd6cb6b3be
   ev.ev_gap_nanghin.title: 64c13c2da52b
-  ev.ev_gap_nanghin.body: 639795849df2
+  ev.ev_gap_nanghin.body: db0faa3aaef3
   ev.ev_gap_nanghin.choice.route: 8da3e8845313
-  ev.ev_gap_nanghin.choice.route_result: 1426d486b8b2
+  ev.ev_gap_nanghin.choice.route_result: 105bb2d997de
   ev.ev_gap_nanghin.choice.scene: 7a6838853a7f
   ev.ev_gap_nanghin.choice.scene_result: 174d0425c85a
   ev.nanghin.bluehem.title: 7cc5f0a7fe96
-  ev.nanghin.bluehem.body: 992168187de1
+  ev.nanghin.bluehem.body: 5326e694f51d
   ev.nanghin.bluehem.choice.hold: bf421bd0f6b3
   ev.nanghin.bluehem.choice.day: 23f47ee898a3
   ev.nanghin.bluehem.result.hold: 59e3ed92919a
@@ -56,7 +56,7 @@ stamps:
 
 ## ev.nanghin.entry.body
 
-安庆的粮价招来远商。卖米人待新客大方，常舀一把米让人带走试煮，邻铺的人就没这份好处。
+安庆米商看你面生，挖了满满一把新米。“回去煮一锅，好吃再来买。先前那位也说是过路的，换了三顶帽子来讨米，刚才我认出来了，就住隔壁。”
 
 ## ev.nanghin.entry.title
 
@@ -76,7 +76,7 @@ stamps:
 
 ## ev.ev_gap_nanghin.body
 
-一方新印盖出来总缺角。
+送粮的人都等着盖印放行。新印连盖三回，回回缺同一个角。书吏把印泥推远了些。“刚才谁把谷袋搁在我桌上了？快帮我看看，印底下是不是粘了东西？”
 
 ## ev.ev_gap_nanghin.choice.route
 
@@ -84,7 +84,7 @@ stamps:
 
 ## ev.ev_gap_nanghin.choice.route_result
 
-你把通往瓜州的转弯处记了下来。
+“去瓜州的船就在城门外。下了坡往粮栈走，排在最前头那位船家正要回瓜州，等我盖完印就开。”
 
 ## ev.ev_gap_nanghin.choice.scene
 
@@ -100,7 +100,9 @@ stamps:
 
 ## ev.nanghin.bluehem.body
 
-姐妹俩想给白裙留一道蓝边。
+姐姐要给出嫁的妹妹染一寸海水蓝的裙边。妹妹把裙子都缝上了记号，轮到下染缸才发现两人四只手，摊不平这条大裙摆。
+
+“客人，借双手！提住有线头的地方。”
 
 ## ev.nanghin.bluehem.choice.hold
 

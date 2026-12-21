@@ -2,7 +2,7 @@
 unit: semenat
 lang: zh
 source: en
-source_rev: cfb729aa981d
+source_rev: 475b70989659
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.semenat.name: b71b8f95f52a
   ev.semenat.entry.choice.look: f6e38bc06be0
   ev.semenat.entry.choice.pass: a7934eacd79f
-  ev.semenat.entry.body: 760b6b84e700
+  ev.semenat.entry.body: 33d9930707e0
   ev.semenat.entry.title: 7adf1d32baf6
   ev.ev_semenat_entry.choice_1_result: 514075602378
   ev.ev_semenat_entry.choice_2_result: 67208a5529fe
   ev.semenat.site_gap.title: f1524955160a
-  ev.semenat.site_gap.body: 7e14d4c42356
+  ev.semenat.site_gap.body: 201c7d6e7302
   ev.semenat.site_gap.choice.route: 09550b85913f
-  ev.ev_semenat_site_gap.choice_1_result: a4fad41734f8
+  ev.ev_semenat_site_gap.choice_1_result: 4cf60602df32
   ev.semenat.site_gap.choice.interact: 67e714904107
   ev.ev_semenat_site_gap.choice_2_result: 77af4623a328
   ev.semenat.lamps.title: 8308640da803
-  ev.semenat.lamps.body: b2b996948e40
+  ev.semenat.lamps.body: 87afd5c10aa9
   ev.semenat.lamps.choice.shelf: 8eb3bbb68b10
   ev.semenat.lamps.result.shelf: 951ffc35217a
   ev.semenat.lamps.choice.stay: 6a16cb3bd95b
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.semenat.entry.body
 
-苏门纳海边，香客和水手同挤一条街。生客问路，花贩会拿花环比画拐弯。
+苏门纳海边，香客跟水手挤在一条街上，把问路的你往两个方向拉。花贩赶紧把一串花环摊到地上，弯成几道弯。“来来来，都在我这儿指，瞧瞧你们差多远。”
 
 ## ev.semenat.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.semenat.site_gap.body
 
-小贩把椰叶篮放进水盆。
+小贩把椰叶篮搁进盆里，还往里头放了两颗果子。来收货的船家蹲着看了半天，终于肯伸手摸一摸篮底。“咦，里头还干着？”
 
 ## ev.semenat.site_gap.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_semenat_site_gap.choice_1_result
 
-他指着往塔那去的果船。
+“装果子。去塔那的船从那边开。筐底要是漏水，等运到塔那，我怕一船果子全泡咸了。”
 
 ## ev.semenat.site_gap.choice.interact
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.semenat.lamps.body
 
-庙前一排油灯全往一边淌。
+庙前摆晚饭，两个孩子抢着搬灯架，一脚高一脚低，灯油全往一边淌。
+
+“上回换下来的短木脚怎么又安回去了？快去灶边找块木片来！”
 
 ## ev.semenat.lamps.choice.shelf
 

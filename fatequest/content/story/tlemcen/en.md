@@ -23,7 +23,7 @@ Check old warehouse weights for a fee
 
 ## port.tlemcen.act0.result
 
-One pack has gained the weight of a pair of buckles. The keeper pays you and sends for the smith.
+One bag was a pair of buckles lighter on the old receipt. The smith recognises the new pair he riveted to the patched bag. The keeper delivers both loads and pays two silver. “Next time I’ll list repairs.”
 
 ## port.tlemcen.act1
 
@@ -39,7 +39,7 @@ Ask the way to Sijilmasa
 
 ## port.tlemcen.ask.result
 
-You mark Sijilmasa on the map.
+Hoofprints lead to the southern depot. The keeper reads the stops on a fresh freight tag and draws the road back to Sijilmasa.
 
 ## port.tlemcen.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.tlemcen.labor.result
 
-Your pay sits on the scales at closing.
+Over your shift you take down the drovers' names. When you collect your wage they're still arguing over which side the tags go on.
 
 ## port.tlemcen.later
 
@@ -79,12 +79,14 @@ Deliver one lot for 17 silver
 
 ## port.tlemcen.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays and writes down the drovers' names. At the second he looks up. “Any nicknames?”
 
 ## port.tlemcen.story
 
 Whose pannier?
 
 ## port.tlemcen.terms
+
+Two bags bear identical brands. The keeper wants leather tags big enough for the drovers' names as well.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

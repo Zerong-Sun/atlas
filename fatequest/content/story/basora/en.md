@@ -17,7 +17,7 @@ Basora · Arrival
 
 ## ev.basora.entry.body
 
-Date palms brush passing boats along Basra’s canals. Growers offer strangers fruit. Boatmen ask them to save the stones for the children’s board games.
+Branches dip into the canals of Basra. An orchard owner hands you dates over the awning. “Save the stones,” says the boatman. “My two use them for a board game. Yesterday the little one lost and chucked his brother's pieces in the canal.” On a mat nearby, a child pockets the pits.
 
 ## ev.basora.entry.choice.pass
 
@@ -41,7 +41,7 @@ Date raft
 
 ## ev.gap.basora.scene.body
 
-A boatman offers a green date.
+The boatman lands his aunt’s basket of ripe dates first, handing it to a woman under a tree. He offers you a green one from his feet. “Taste this before we bargain.”
 
 ## ev.gap.basora.scene.choice.talk
 
@@ -57,7 +57,7 @@ Sour enough to send you to the ripe ones.
 
 ## ev.gap.basora.scene.result.route
 
-You mark the turn on your map.
+“Upstream for Baudas. The boatman counting baskets runs to Baghdad often. Let him finish before you ask or he’ll have to start over.”
 
 ## ev.basora.dateboat.title
 
@@ -65,7 +65,9 @@ Date counters
 
 ## ev.basora.dateboat.body
 
-The boatman loses count at seven.
+The boatman counts each basket of dates aloud as it goes aboard. At seven someone orders seven dates and he loses his place.
+
+“I’ll pay someone to count the baskets for me! Dates and cool water, half a silver.”
 
 ## ev.basora.dateboat.choice.count
 

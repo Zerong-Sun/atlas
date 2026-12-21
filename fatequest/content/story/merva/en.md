@@ -15,7 +15,7 @@ Merva
 
 ## ev.merva.entry.body
 
-Merv’s canals wind through mulberries. Guests drink here and wash downstream.
+By the mulberries of Merv a washerwoman dips you a bowl from the canal. Her beater lies still. “They're drawing water. I'll wash downstream. Watch my mat under the trees, will you? Lie down if you're tired.”
 
 ## ev.merva.entry.choice.pass
 
@@ -43,7 +43,7 @@ Leaf print
 
 ## ev.merva.site_gap.body
 
-Veins mark a damp sheet.
+A mulberry leaf falls onto damp paper. The papermaker stays the apprentice’s hand. “Last time the buyer chose the sheet with a leaf print. Let it drain a little. See if we can keep the veins.”
 
 ## ev.merva.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Lost water
 
 ## ev.merva.waterturn.body
 
-One farm shuts the gate. The next gets nothing.
+One family has shut its gate, but the next field stays dry. A split board is still feeding the first field.
+
+“We’re a silver short for a new board. If we wait another turn, we’ll lose more time.”
 
 ## ev.merva.waterturn.choice.board
 
@@ -83,4 +85,4 @@ Watch all afternoon
 
 ## ev.merva.waterturn.result.wait
 
-The third stone in shade signals a change.
+The next farmer arrives as the tree’s shadow touches the third stone. Both families have wet clay ready this time. They pack the gap until the field is watered and the board can come out.

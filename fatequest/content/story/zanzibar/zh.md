@@ -2,8 +2,9 @@
 unit: zanzibar
 lang: zh
 source: en
-source_rev: 963399855425
+source_rev: 45759d476e49
 status: draft
+
 stamps:
   city.zanzibar.market.desc: eaef96524e69
   city.zanzibar.market.name: 0774db1ffbf2
@@ -11,21 +12,21 @@ stamps:
   port.zanzibar.act0: 98a358e1eb32
   port.zanzibar.act0.result: ddef38ffc607
   port.zanzibar.act1: 9860ca6d7614
-  port.zanzibar.act1.result: 4d7fba80dfd5
+  port.zanzibar.act1.result: 1bf136c767d6
   port.zanzibar.ask: ad64010d494d
-  port.zanzibar.ask.result: 891ab0438ebb
+  port.zanzibar.ask.result: 4b45196ee3cc
   port.zanzibar.finish: cab151d05617
   port.zanzibar.finish.result: bc9f89670934
   port.zanzibar.labor: f260ca61b998
-  port.zanzibar.labor.result: 20b9bd59f382
-  port.zanzibar.later: 6ae1b3439302
+  port.zanzibar.labor.result: 0cecf7db6b25
+  port.zanzibar.later: cfd316b20028
   port.zanzibar.order: b8552e2c541b
   port.zanzibar.return: d1765111df7e
-  port.zanzibar.scene: 5235d772a074
+  port.zanzibar.scene: c2304240238f
   port.zanzibar.sell: f230cc3f3137
-  port.zanzibar.sell.result: c61f1c463b60
+  port.zanzibar.sell.result: 55fc56600f6a
   port.zanzibar.story: cfc0b1da9d79
-  port.zanzibar.terms: 5868f90651c6
+  port.zanzibar.terms: 111b96564e74
 ---
 
 ## city.zanzibar.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.zanzibar.act1.result
 
-妹妹先认出你的声音。她说整条岸上只有你把姐姐的名字叫错了三回。姐妹俩笑着领你去见家人。
+你在第三个湾口又喊错了姐姐的名字。一个姑娘忍不住回头纠正你，怀里抱着姐姐说过的斑点小狗。姐妹俩总算见了面，先教你把名字叫对才肯带你回家。
 
 ## port.zanzibar.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.zanzibar.ask.result
 
-你在图上标出了蒙巴萨。
+船娘用一串珠子摆出绕礁去蒙巴萨的走法。你把航线抄好，她把充当礁石的几颗白珠重新穿回手腕上。
 
 ## port.zanzibar.finish
 
@@ -78,11 +79,11 @@ stamps:
 
 ## port.zanzibar.labor.result
 
-打烊时，秤盘上放着你的工钱。
+收秤领钱时，伙计又从秤盘底下掏出一颗蓝珠。现在他们连秤盘都要衬布了。
 
 ## port.zanzibar.later
 
-姐妹俩在海边等你。妹妹说：“姐姐的船我认得了，可你的呢？”
+姐妹俩在海边等你。妹妹摸着船头的珠串。“我认得姐姐的船了。以后码头这么多人，她怎么知道哪位客人回程还要坐她的船？拿你试试，好吗？”
 
 ## port.zanzibar.order
 
@@ -96,7 +97,7 @@ stamps:
 
 三个湾口各停了一条等客的船。摆渡的姑娘约好让妹妹认船头的蓝珠串，里头夹着一颗白珠。没想到另外两家船主觉得好看，也照样穿了一串。
 
-妹妹今天头一次独自来码头。姑娘得守着船，托你帮忙想办法。船主们愿意付钱换个花样。若妹妹已经上路，得有人去湾口接她。
+“妹妹抱着只花狗，小家伙见了水就叫，隔着船也听得见。”
 
 ## port.zanzibar.sell
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.zanzibar.sell.result
 
-掌柜划掉了这笔订单。
+珠贩拣了最小的一颗在细棉布上滚来滚去，点头让掌柜付钱。直到缝好口袋，他还舍不得把那颗收起来。
 
 ## port.zanzibar.story
 
 穿错的一串珠
 
 ## port.zanzibar.terms
+
+岛上的珠贩想做几只细棉布口袋。上一包珠子从粗布缝里漏光了，至今还在船板底下响。
 
 只收一份细棉布，验过货，当面付 39 银。若没带货，替铺子看一天秤也能领 1 银。

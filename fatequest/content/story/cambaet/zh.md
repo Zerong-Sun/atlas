@@ -2,7 +2,7 @@
 unit: cambaet
 lang: zh
 source: en
-source_rev: 1891c68fa749
+source_rev: d97d4e87d0d9
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.cambaet.name: 7c0440be894c
   ev.cambaet.entry.choice.look: f6f70836dce5
   ev.cambaet.entry.choice.pass: 7508ed1a0b43
-  ev.cambaet.entry.body: 1fbba81c5688
+  ev.cambaet.entry.body: 569d86c35e53
   ev.cambaet.entry.title: e6a2629412e9
   ev.ev_cambaet_entry.choice_1_result: 1833ba202b59
   ev.ev_cambaet_entry.choice_2_result: 17e59db32a57
   ev.cambaet.site_gap.title: 9b05c50c5233
-  ev.cambaet.site_gap.body: 7b27f170935f
+  ev.cambaet.site_gap.body: ccf8d52a19d0
   ev.cambaet.site_gap.choice.route: 490aeb463ab1
   ev.ev_cambaet_site_gap.choice_1_result: 0caac83d3487
   ev.cambaet.site_gap.choice.interact: e19b465c560c
   ev.ev_cambaet_site_gap.choice_2_result: 8b077a131f4c
   ev.cambaet.tidemark.title: 5eb1c0cbec2b
-  ev.cambaet.tidemark.body: 2936c994dd14
+  ev.cambaet.tidemark.body: 768ee396d07e
   ev.cambaet.tidemark.choice.help: 6b288630476f
   ev.cambaet.tidemark.result.help: 725dec26a752
   ev.cambaet.tidemark.choice.route: 44c8b1a36df1
-  ev.cambaet.tidemark.result.route: eda1afeebb8b
+  ev.cambaet.tidemark.result.route: f18161a6fbad
 ---
 
 ## city.cambaet.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.cambaet.entry.body
 
-坎贝的潮水跑得比人快。脚夫接外客先问货沉不沉，价钱上岸再谈。
+坎贝滩上的脚夫伸手就要接你的行李。“沉不沉？轻的我夹着跑，沉的咱俩抬，工钱上岸谈。”他抬脚给你看，刚才还干着的鞋跟已经浸在潮水里。
 
 ## ev.cambaet.entry.title
 
@@ -66,7 +66,9 @@ stamps:
 
 ## ev.cambaet.site_gap.body
 
-染布人把整条巷子都晾成了蓝色。
+染布人把巷子晾成了一片蓝。收货的从你身边走过两回，又从布缝里探头出来。“怎么还是这儿？”
+
+染布人掀起布角。“认准末一匹，底下那圈白边还没染。”
 
 ## ev.cambaet.site_gap.choice.route
 
@@ -90,7 +92,9 @@ stamps:
 
 ## ev.cambaet.tidemark.body
 
-渡口木桩顺水漂，等船的人跟着它走。
+“船靠白桩，大伙儿往白桩那儿去！”
+
+渡工喊了半天，一回头，等船的人都快走到下游村口了。方才涨水，把白桩从泥里拔了出来。
 
 ## ev.cambaet.tidemark.choice.help
 
@@ -106,4 +110,4 @@ stamps:
 
 ## ev.cambaet.tidemark.result.route
 
-船工指着漂桩教你认流。
+“去塔那，等水把桩带过那块黑石再动身。瞧，它贴着岸打转呢。现在推船出去，还得绕回来接你。”

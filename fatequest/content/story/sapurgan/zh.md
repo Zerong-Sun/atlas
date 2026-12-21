@@ -2,7 +2,7 @@
 unit: sapurgan
 lang: zh
 source: en
-source_rev: aa82b3dd0804
+source_rev: 3cd75c1ba72a
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.sapurgan.name: 3863841e1229
   ev.sapurgan.entry.choice.look: ece218e8ea5a
   ev.sapurgan.entry.choice.pass: dbd201b6fbd1
-  ev.sapurgan.entry.body: 53418ada5cba
+  ev.sapurgan.entry.body: f1761cc0732b
   ev.sapurgan.entry.title: 34bbdd2b4841
   ev.ev_sapurgan_entry.choice_1_result: 052c6ce293c4
   ev.ev_sapurgan_entry.choice_2_result: f9cacb8b6d79
   ev.sapurgan.site_gap.title: 7b8168f34b57
-  ev.sapurgan.site_gap.body: 3595c573ece5
+  ev.sapurgan.site_gap.body: 5b247605f476
   ev.sapurgan.site_gap.choice.route: 69e1800bcd8f
   ev.ev_sapurgan_site_gap.choice_1_result: 6fd31d8e0fb9
   ev.sapurgan.site_gap.choice.interact: a9aa765a62cc
   ev.ev_sapurgan_site_gap.choice_2_result: bb68bcf6a2ef
   ev.sapurgan.cupseal.title: b7808622d1b3
-  ev.sapurgan.cupseal.body: d4ae43576666
+  ev.sapurgan.cupseal.body: 2ff38e517ed0
   ev.sapurgan.cupseal.choice.cord: 550c25b9e81f
   ev.sapurgan.cupseal.result.cord: 55d0b89f4ba6
   ev.sapurgan.cupseal.choice.stay: 4da0f80ac3c3
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.sapurgan.entry.body
 
-撒普儿干的瓜干铺让外客尝边角，孩子专等切坏的整片。
+撒普儿干瓜干铺的掌柜把边角推到你面前。柜边的孩子却只盯着他的刀。“他说切破的整片都归我们。客人，你跟他多说几句话，叫他分分心。”
 
 ## ev.sapurgan.entry.title
 
@@ -66,7 +66,9 @@ stamps:
 
 ## ev.sapurgan.site_gap.body
 
-铜匠把两枚一样大的砣放上秤。
+铜匠答应给两兄弟各做一枚秤砣。两枚看着一样大，往秤上一搁，却有一头往下沉。
+
+“幸亏当着你的面称了。哥哥要把重的带走，弟弟又要说我偏心。”
 
 ## ev.sapurgan.site_gap.choice.route
 
@@ -90,7 +92,7 @@ stamps:
 
 ## ev.sapurgan.cupseal.body
 
-喝水的人差点把井边的杯子带回家。
+一个赶路人喝完水，顺手把井边的公杯挂上了腰。守井的小姑娘赶紧追来。“您摸摸，杯耳上还有半截断绳呢。您带走了，后头的人拿什么喝呀？”
 
 ## ev.sapurgan.cupseal.choice.cord
 

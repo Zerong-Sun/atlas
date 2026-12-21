@@ -39,7 +39,7 @@ Ask the way to Multan
 
 ## port.lahore.ask.result
 
-You mark Multan on the map.
+A carter with wet cuffs points out the crossing for Multan. When you mark the ford he also points to the puddle he's just wrung out.
 
 ## port.lahore.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.lahore.labor.result
 
-Your pay sits on the scales at closing.
+After a day at the scales you take your wage. The driver sits at the door in a new blanket drying his old clothes.
 
 ## port.lahore.later
 
@@ -71,7 +71,9 @@ Whose knees?
 
 ## port.lahore.scene
 
-A driver wrings his tunic over a sign. “Who wrote knee deep?” The stallholder looks at the man's waist and his own much longer legs.
+A driver wrings his shirt over the ford sign. “Knee deep? My belt’s soaked!”
+
+The stallholder, a head taller, crossed yesterday. Maybe the river rose overnight. The carters will pay to measure till sunset. Travellers need a visible warning now.
 
 ## port.lahore.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 38 silver
 
 ## port.lahore.sell.result
 
-The buyer crosses the order off the list.
+The driver tries the wool on his shoulders as the keeper counts out your payment. Holding both ends, he finally steps away from the stove.
 
 ## port.lahore.story
 
 Yesterday's ford
 
 ## port.lahore.terms
+
+The carter can wring out his wet clothes. The blanket lost to the river will need replacing.
 
 One lot of Woollen Cloth wanted. Pay on inspection, 38 silver. A day at the scales pays 1 silver instead.

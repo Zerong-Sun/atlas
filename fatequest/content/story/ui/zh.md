@@ -239,8 +239,8 @@ stamps:
   ui.stay.end.failed: e1b62b766ecc
   ui.stay.end.confirm: 94fcfe74f354
   ui.stay.end.commit: 38d16954e126
-  ui.stay.epilogue.settled: 23806b2fbc7f
-  ui.stay.epilogue.failed: 8f7e53378921
+  ui.stay.epilogue.settled: feb842b7c964
+  ui.stay.epilogue.failed: 44e4f46fbc88
   ui.stay.summary: f03aec105c05
   ui.stay.new_journey: 6cf8761251fc
   ui.stay.pending: a28a41b256b7
@@ -1215,11 +1215,11 @@ The Book of Far Roads
 
 ## ui.stay.epilogue.settled
 
-行囊在%s收起，街坊渐渐记住了这位留下的旅人。洗衣声、叫卖声与晚饭的烟火，成了日子本身。地图没有画完，生活还在继续。
+行囊在%s收起。头一个月，出门还得请人指路。后来邻居临时有事，肯把铺门钥匙搁在窗台上，托这位老客照看半日。又一回有人在巷口摊开地图，屋里的人已经能隔着窗告诉他，哪条小路雨天也好走。
 
 ## ui.stay.epilogue.failed
 
-旅程簿在%s合上。这次远行没能走到原先想去的地方。最后的盘缠与欠账、已经走过的路，都留在书里；这趟旅程到此为止。
+旅程簿在%s合上。最后一页摊着走过的路，旁边记着余钱和欠账。掌柜来收灯，见纸角卷起来，顺手拿杯子压了压。“路上费心记下的事，别叫风刮走了。”这趟旅程到此为止。
 
 ## ui.stay.summary
 

@@ -15,7 +15,7 @@ Pentam
 
 ## ev.pentam.entry.body
 
-Skiffs deliver coconuts to foreign ships off Bintan. Even regulars wait out swift currents.
+In the fast strait at Bintan a coconut boat circles three times without coming alongside. One man raises a coconut to throw. His mate catches his wrist. “Ask if they're ready first!”
 
 ## ev.pentam.entry.choice.look
 
@@ -43,7 +43,7 @@ Sandbank
 
 ## ev.ev_gap_pentam.body
 
-A deckhand counts waves.
+The lad in the bow counts waves. The master calls for the pole but he watches the foam. “Give me three. Every third wave turns white in the same place first. Might be sand there.”
 
 ## ev.ev_gap_pentam.choice.route
 
@@ -51,7 +51,7 @@ Ask about Java Major
 
 ## ev.ev_gap_pentam.choice.route_result
 
-You mark the turn on your map.
+“Java Major ships take the deep channel outside.” The master points to a distant sail. “See which end of the bank she rounds? Follow her.”
 
 ## ev.ev_gap_pentam.choice.scene
 
@@ -67,7 +67,9 @@ Extra water
 
 ## ev.pentam.well.body
 
-The keeper fills a jar for an absent household.
+The queue is gone, but the keeper fills two more buckets at an unattended yoke.
+
+“The old man across the lane comes here at high tide. His leg hurts today. Daughter, stay with me at the well. Perhaps our visitor could take these over?”
 
 ## ev.pentam.well.choice.carry
 
@@ -83,4 +85,4 @@ Study the wells
 
 ## ev.pentam.well.result.rest
 
-His daughter teaches you to smell the tide in a well.
+After the tide comes in his daughter draws two bowls. The water from the well by the sea tastes salty. “That’s why he walks two extra lanes at this hour.” She shoulders the buckets and heads for the old man’s house.

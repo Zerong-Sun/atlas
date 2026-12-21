@@ -2,7 +2,7 @@
 unit: basora
 lang: zh
 source: en
-source_rev: ff00187d3428
+source_rev: 6b40569260e4
 status: draft
 translator: 人工校译
 notes: >
@@ -11,19 +11,19 @@ notes: >
 stamps:
   city.basora.name: 3431eb6a09c9
   ev.basora.entry.title: 195c7d97929d
-  ev.basora.entry.body: c59526773958
+  ev.basora.entry.body: 7b6acd40c5d2
   ev.basora.entry.choice.pass: b162f1388dc5
   ev.basora.entry.choice.rest: 99ac36dceab4
   ev.ev_basora_entry.choice_1_result: e5a49a359eee
   ev.ev_basora_entry.choice_2_result: d2a2f06b47a4
   ev.gap.basora.scene.title: 5eca5d4e549b
-  ev.gap.basora.scene.body: 919769f66b1d
+  ev.gap.basora.scene.body: 6d4a6173d1a4
   ev.gap.basora.scene.choice.talk: 6e5597953e98
   ev.gap.basora.scene.choice.route: 93e07ab7165f
   ev.gap.basora.scene.result.talk: 4e05d467d916
-  ev.gap.basora.scene.result.route: 1426d486b8b2
+  ev.gap.basora.scene.result.route: e93ebe66a1e4
   ev.basora.dateboat.title: d54021ed2eb4
-  ev.basora.dateboat.body: 62085df479a2
+  ev.basora.dateboat.body: e015c6682c6b
   ev.basora.dateboat.choice.count: 859e67484814
   ev.basora.dateboat.choice.eat: 9cfe6739a129
   ev.basora.dateboat.result.count: 4978eaeff9f6
@@ -40,7 +40,7 @@ stamps:
 
 ## ev.basora.entry.body
 
-巴士拉的枣园伸到水渠边，船一过，枣枝就扫到篷顶。园主爱请生客尝果，船夫却会提醒你，吃完把核留下，孩子们正拿它们下棋。
+巴士拉枣园的枝条垂到水渠里，园主隔着船篷递给你一把枣。船夫叫你把核留下。“我家两个拿它下棋，昨儿小的输了，把哥哥的棋子全扔进渠里了。”岸边竹席上，一个孩子正捡枣核往袖里藏。
 
 ## ev.basora.entry.choice.pass
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.basora.scene.body
 
-一筏枣子靠岸，船家却先叫你吃枚青的。
+一筏枣刚靠岸，船家先把姨妈托运的一筐熟枣提上岸，交给树下等着的妇人。他又从脚边拣出一枚青枣递来。“先尝这颗，待会儿再来跟我讲价。”
 
 ## ev.gap.basora.scene.choice.talk
 
@@ -80,7 +80,7 @@ stamps:
 
 ## ev.gap.basora.scene.result.route
 
-你把通往报达（巴格达）的转弯处记了下来。
+“往报达去就沿河往上走。那边正数枣筐的船夫常跑巴格达这趟。等他数完再问，省得他从头再数。”
 
 ## ev.basora.dateboat.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.basora.dateboat.body
 
-船夫数到第七筐就乱套。
+每装一筐枣，船夫就喊一声数。数到第七筐，岸上有人喊着买七颗，再回来他就记不清喊过几了。
+
+“谁替我把筐数清，我另付工钱。买枣带凉水，半银一份。”
 
 ## ev.basora.dateboat.choice.count
 

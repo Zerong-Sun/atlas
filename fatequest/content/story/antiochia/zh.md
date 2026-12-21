@@ -2,7 +2,7 @@
 unit: antiochia
 lang: zh
 source: en
-source_rev: aa7dddcdaea2
+source_rev: f31f65d7a2c8
 status: draft
 translator: 人工校译
 notes: >
@@ -15,22 +15,22 @@ stamps:
   city.antiochia.name: f3f214bfbe77
   ev.antiochia.entry.choice.look: 35d4d40d498e
   ev.antiochia.entry.choice.pass: c4135e4f1a72
-  ev.antiochia.entry.body: 4a4f2916959e
+  ev.antiochia.entry.body: 6f97c5497115
   ev.antiochia.entry.title: 09709ac79280
   ev.ev_antiochia_entry.choice_1_result: 99d8668ccf28
   ev.ev_antiochia_entry.choice_2_result: 50823240557e
   ev.gap.antiochia.scene.title: 4424dc4d0e3b
-  ev.gap.antiochia.scene.body: 2e3d698f0e1a
+  ev.gap.antiochia.scene.body: 035ab8c674dd
   ev.gap.antiochia.scene.choice.talk: 22fef22e0683
   ev.gap.antiochia.scene.choice.route: 48e5600efbcf
   ev.gap.antiochia.scene.result.talk: f78ce3658f11
-  ev.gap.antiochia.scene.result.route: 1426d486b8b2
+  ev.gap.antiochia.scene.result.route: e5dcd8bb0409
   ev.antiochia.two_names.title: c7dfeaca1024
-  ev.antiochia.two_names.body: d0d6ec1454ba
+  ev.antiochia.two_names.body: 57800afacf4a
   ev.antiochia.two_names.choice.maps: a916e5329ac4
   ev.antiochia.two_names.choice.guard: f7a30040892e
   ev.antiochia.two_names.result.maps: b97cf486eab5
-  ev.antiochia.two_names.result.guard: ca1fb7f4bf8a
+  ev.antiochia.two_names.result.guard: 255a604b2a1b
 ---
 
 ## city.antiochia.name
@@ -47,7 +47,7 @@ stamps:
 
 ## ev.antiochia.entry.body
 
-安条克的旧城墙沿山脊爬得老高。河边的住户认人靠嗓音。过路客若肯唱一支家乡歌，渡船上总有人接下一句，词常常全错。
+安条克河边传来半支歌，渡船上有人把下半支唱跑了调。磨工抖掉袖上的面粉，循声一指。“过了我家水磨才能上坡。要问去埃德萨的路，等我把船上那个乱唱的叫下来。他昨儿才从那边回。”
 
 ## ev.antiochia.entry.title
 
@@ -67,7 +67,7 @@ stamps:
 
 ## ev.gap.antiochia.scene.body
 
-剃头匠拿镜子照你背后的桥。“还有一半在修。”
+桥头剃头匠见你回头张望，把镜子举高了些。“坐着就瞧得见。还有半座桥在修。上回那位急着过桥，头发也只剃了一半。”
 
 ## ev.gap.antiochia.scene.choice.talk
 
@@ -83,7 +83,7 @@ stamps:
 
 ## ev.gap.antiochia.scene.result.route
 
-你把通往备鲁亚（阿勒颇）的转弯处记了下来。
+“去备鲁亚，也就是阿勒颇，过桥贴着左手走。”他把镜子翻过来，拿梳子指给你看。“当心，在镜子里可是右手。”
 
 ## ev.antiochia.two_names.title
 
@@ -91,7 +91,9 @@ stamps:
 
 ## ev.antiochia.two_names.body
 
-商人的河名，门房听不懂。
+商人要把货送上游，门房却听不懂他说的河名。车夫已经绕了两回城墙。
+
+“这回我可得亲眼看见河才肯走。借你根棍子，画得出来吗？”
 
 ## ev.antiochia.two_names.choice.maps
 
@@ -107,4 +109,4 @@ stamps:
 
 ## ev.antiochia.two_names.result.guard
 
-他指给你看塔尔苏斯来的车。
+门房把手搭在你眼前遮住夕阳。“看清河湾了吧？那队车从塔尔苏斯来，正要过桥。让他跟过去。”

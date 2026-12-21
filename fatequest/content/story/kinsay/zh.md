@@ -2,7 +2,7 @@
 unit: kinsay
 lang: zh
 source: en
-source_rev: 51b08b689db6
+source_rev: 6df404d5ede1
 status: translated
 translator: Codex
 notes: >
@@ -29,10 +29,10 @@ stamps:
   ev.kinsay.c.body: 06926ad94670
   ev.kinsay.c.title: 41f6e21b2d84
   ev.kinsay.entry.title: dd236abe6968
-  ev.kinsay.entry.body: f27da5144f9e
+  ev.kinsay.entry.body: d83b930cd6ce
   ev.ev_kinsay_entry.choice_1_result: 1154a69f39f2
   ev.ev_kinsay_entry.choice_2_result: 4683398402df
-  ev.ev_kinsay_mentor_jiaobei.choice_1_result: 85161ed2ab12
+  ev.ev_kinsay_mentor_jiaobei.choice_1_result: cc98a8c00821
   ev.ev_kinsay_mentor_jiaobei.choice_2_result: b6911e791237
   ev.ev_kinsay_a.choice_1_result: f35ee302fb8d
   ev.ev_kinsay_a.choice_2_result: 35445cbeaa27
@@ -44,17 +44,17 @@ stamps:
   ev.ev_kinsay_c.choice_2_result: 16860dccf71c
   ev.ev_kinsay_c.choice_3_result: d8ce6ddd9853
   ev.ev_kinsay_consequence_a.title: 96b6e7fa8107
-  ev.ev_kinsay_consequence_a.body: cc6c777968bc
+  ev.ev_kinsay_consequence_a.body: 3f8709690a0d
   ev.ev_kinsay_consequence_a.choice_1: cff447e4760e
   ev.ev_kinsay_consequence_a.choice_1_result: 16fc7863c5f6
   ev.ev_kinsay_consequence_a.choice_2: b4eafc5cd786
-  ev.ev_kinsay_consequence_a.choice_2_result: e6f04482a9d8
+  ev.ev_kinsay_consequence_a.choice_2_result: 7e07b09304e5
   ev.ev_kinsay_consequence_a_resolution.title: 97e60209a9e8
   ev.ev_kinsay_consequence_a_resolution.body: 46fa451594d4
   ev.ev_kinsay_consequence_a_resolution.choice_1: edc1d7cf73a2
   ev.ev_kinsay_consequence_a_resolution.choice_1_result: 5fedb30be2ec
   ev.ev_kinsay_consequence_a_resolution.choice_2: 1d2bfa914fbc
-  ev.ev_kinsay_consequence_a_resolution.choice_2_result: ed01157c8d59
+  ev.ev_kinsay_consequence_a_resolution.choice_2_result: 43a041c86e8e
   ev.ev_kinsay_consequence_b.title: 36d2406e0002
   ev.ev_kinsay_consequence_b.body: 5ab86905e990
   ev.ev_kinsay_consequence_b.choice_1: c5c760933f4a
@@ -66,7 +66,7 @@ stamps:
   ev.ev_kinsay_consequence_b_resolution.choice_1: cc7c5f369096
   ev.ev_kinsay_consequence_b_resolution.choice_1_result: d051b6999e15
   ev.ev_kinsay_a_followup.title: a2b06ab54107
-  ev.ev_kinsay_a_followup.body: ac0787c8945e
+  ev.ev_kinsay_a_followup.body: d13b2cae5722
   ev.ev_kinsay_a_followup.choice_1: 7f7e83135333
   ev.ev_kinsay_a_followup.choice_1_result: b2f38a022f7b
   ev.ev_kinsay_a_followup.choice_2: 0ff4b2e006a1
@@ -84,7 +84,7 @@ stamps:
   ev.ev_kinsay_c_followup.title: 99618e810e21
   ev.ev_kinsay_c_followup.body: c319f28895c7
   ev.ev_kinsay_c_followup.choice_1: aa96186fcc6a
-  ev.ev_kinsay_c_followup.choice_1_result: 9becd8cd8eab
+  ev.ev_kinsay_c_followup.choice_1_result: 0d168947f757
   ev.ev_kinsay_c_followup.choice_2: a877418dd08f
   ev.ev_kinsay_c_followup.choice_2_result: fddb228499aa
   ev.ev_kinsay_c_followup.choice_3: be5c197bc4ae
@@ -218,6 +218,8 @@ stamps:
 
 远处一阵锣鼓，头一条迎亲船已钻出了桥洞。秀娘望望你，又望望长得看不到头的报货队伍。“你也等着上岸？”
 
+她把画着双鱼的碗拣出来，又从筐底摸出一张被水洇花的纸条。“一家点了鱼，一家点了鸳鸯。瞧这单子，连谁家住哪头都看不清了。”
+
 ## ev.ev_kinsay_entry.choice_1_result
 
 两天过去，喜船都回来卸空坛子了。你也摸清了行在的街巷，秀娘却又守在原处，脚边堆着退回来的瓷碗。
@@ -228,7 +230,7 @@ stamps:
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 
-头一天，你只管问。第二天，姑母只管笑。第三天，姑娘终于说实话了。她想追的那个人，压根没上船。
+头一天，姑母让你把想问的事一件件分开。第二天，你一道道掷给姑娘看，问到“那人可在船上”，姑母笑出了声。第三天姑娘终于说了实话。她想追的人压根没上船。
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_2_result
 
@@ -276,9 +278,9 @@ stamps:
 
 ## ev.ev_kinsay_consequence_a.body
 
-秀娘说两家都来退货。一家多了两只鱼碗，另一家少了一对鸳鸯。挑夫倒说交得分毫不差，转眼又不见了。
+秀娘拆开喜宴退回来的布包。鸳鸯碗里混进两只双鱼碗，原该放在那儿的一对鸳鸯却不见了。挑夫咬定数目没错，转眼就溜了。
 
-老吴蹲在石阶上吃面。“要找人，去面摊。要人赔钱，得找当天看着装船的那个。喏，他留了张条子。”
+老吴蹲在石阶上吃面。“找挑夫，去面摊。想查清在哪儿换错的，得先找当初看着装船的那位。他留了张条子。”
 
 ## ev.ev_kinsay_consequence_a.choice_1
 
@@ -294,7 +296,7 @@ stamps:
 
 ## ev.ev_kinsay_consequence_a.choice_2_result
 
-挑夫果然在。他从扁担两头解下两只布包。“碎了两只，我买来赔的。你瞧，鸳鸯画得像不像？”
+挑夫果然在，扁担两头各挂一只新碗。“换船时碰碎了两只鸳鸯，我从旁边筐里拿两只双鱼顶了数。这是跑了三条街买来赔的，您看花样对不对？”
 
 ## ev.ev_kinsay_consequence_a_resolution.title
 
@@ -320,7 +322,7 @@ stamps:
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2_result
 
-东埠卸货，西埠接客。你随竹筐挤了一趟，亲眼见到一担碗在三双肩上换了两回，中间连地都没沾。
+你跟到西埠，认出正把两只碎碗往筐底塞的挑夫。他摊开手。“换船磕碎的。我拿双鱼顶了数，原想今天买一对鸳鸯补上。”秀娘把碎片塞回他手里。“带这个去，别买错花样。”
 
 ## ev.ev_kinsay_consequence_b.title
 
@@ -374,13 +376,13 @@ stamps:
 
 ## ev.ev_kinsay_a_followup.body
 
-明叔接过斗笠往头上一扣。
+船夫把捞上来的斗笠递给明叔。他往头上一扣。
 
 “车夫的？”
 
-“我的！他一鞭子把它扫下去了。”
+“我的！他一鞭子扫下去，怕我找他赔，堵在桥上捞了半天。”
 
-他女儿挎着一包木楔，等在第八座桥边。桥头木牌上密密麻麻，刻的全是船名。
+他女儿挎着木楔，在第八座桥边招手。桥头一块木牌上密密麻麻全是船名。
 
 ## ev.ev_kinsay_a_followup.choice_1
 
@@ -456,7 +458,7 @@ stamps:
 
 ## ev.ev_kinsay_c_followup.choice_1_result
 
-第二遍你忘了词，老姨用行在话接了下去。竟一个音也没走。
+你才哼到第二遍就忘了词。老姨用行在话轻轻接上，“摇到桥洞月儿低，篙儿收起，莫惊鱼。”阿兰琵琶一收，舱里的孩子已经睡熟了。
 
 ## ev.ev_kinsay_c_followup.choice_2
 

@@ -39,7 +39,7 @@ Ask the way to Honnavar
 
 ## port.mangalore.ask.result
 
-You mark Honnavar on the map.
+Three accents call out Honnavar in the warehouse. A clerk draws the route and explains that all three firms hired the same ship.
 
 ## port.mangalore.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.mangalore.labor.result
 
-Your pay sits on the scales at closing.
+Your day earns one silver. The ginger next door reaches the scales at last, scraped dirt on a separate pan.
 
 ## port.mangalore.later
 
-The grower picks a scrap of ginger from the scales. It has sprouted. Who owns the shoot?
+A ginger chip has sprouted in the scale. The grower can’t tell if it broke off today or at a previous weighing. “The dirt’s mine. The ginger he bought is his. Who owns this live one?”
 
 ## port.mangalore.order
 
@@ -81,12 +81,14 @@ Deliver one lot for 13 silver
 
 ## port.mangalore.sell.result
 
-The buyer crosses the order off the list.
+The keeper weighs your ginger separately and pays in front of the buyer. The grower upends your basket. Not a speck of dirt.
 
 ## port.mangalore.story
 
 Mud on the ginger
 
 ## port.mangalore.terms
+
+A buyer and grower are still arguing over the weight of soil. To meet his deadline the keeper needs another lot of ginger.
 
 One lot of Ginger wanted. Pay on inspection, 13 silver. A day at the scales pays 1 silver instead.

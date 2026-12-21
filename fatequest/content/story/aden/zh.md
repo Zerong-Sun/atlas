@@ -2,7 +2,7 @@
 unit: aden
 lang: zh
 source: en
-source_rev: 295c1d197371
+source_rev: b196357cc5e5
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.aden.entry.choice.market: dae1e73e9357
   ev.aden.entry.choice.pass: 1ed69d5452a6
   ev.aden.entry.choice.shrine: d067aee86c09
-  ev.aden.entry.body: 71816b3af535
+  ev.aden.entry.body: c0be954ba984
   ev.aden.entry.title: 78fbb664e848
   ev.aden.a.title: b89ce169a1e3
-  ev.aden.a.body: 53709835158d
+  ev.aden.a.body: d51f9ed2e487
   ev.aden.a.choice.walk: 85ae47c555c5
   ev.aden.a.choice.buy-pepper: 9f10b071a241
   ev.aden.a.choice.ask-routes: 8df0bc470b78
   ev.aden.b.title: 43894b0babe9
-  ev.aden.b.body: a21d9cf30bb0
+  ev.aden.b.body: abd5efd57763
   ev.aden.b.choice.observe: 94d9b73612f2
   ev.aden.b.choice.pay-frankincense: 00a38e847bb2
   ev.aden.b.choice.listen-prayer: a1b3bba600bc
@@ -32,12 +32,12 @@ stamps:
   ev.ev_aden_entry.choice_3_result: 0e265ee81500
   ev.ev_aden_a.choice_1_result: 498cf2f2fd5b
   ev.ev_aden_a.choice_2_result: 05663b0ff1ef
-  ev.ev_aden_a.choice_3_result: 096b5df80814
+  ev.ev_aden_a.choice_3_result: ee1340746c11
   ev.ev_aden_b.choice_1_result: e7682bb32243
-  ev.ev_aden_b.choice_2_result: 814bc3798d2f
+  ev.ev_aden_b.choice_2_result: 5058257423f0
   ev.ev_aden_b.choice_3_result: 656ac4eafff5
   ev.ev_aden_a_followup.title: 94aa77c0a2fc
-  ev.ev_aden_a_followup.body: aff3806fb903
+  ev.ev_aden_a_followup.body: ff11bb7c2111
   ev.ev_aden_a_followup.choice_1: d81d6b1255c7
   ev.ev_aden_a_followup.choice_1_result: 77296f829ce5
   ev.ev_aden_a_followup.choice_2: 115e42a84e83
@@ -45,11 +45,11 @@ stamps:
   ev.ev_aden_a_followup.choice_3: 1ff98022fcd5
   ev.ev_aden_a_followup.choice_3_result: 461476180da1
   ev.aden.letter.title: 090f7db69cb5
-  ev.aden.letter.body: 9349031bc4e6
+  ev.aden.letter.body: 429b6aad40c4
   ev.aden.letter.choice.copy: fb2597de6a2b
   ev.aden.letter.result.copy: dd09509467ec
   ev.aden.letter.choice.carry: c935feed76a4
-  ev.aden.letter.result.carry: 940ba911f7e4
+  ev.aden.letter.result.carry: 1d2eff4306ac
 ---
 
 ## city.aden.name
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.aden.entry.body
 
-亚丁港的驼夫争着接外船，挑水人却怕他们把蓄水池买空。
+亚丁港一到外船，驼夫就抢着挤进巷子接货。船上还在喊着要添淡水，驼队挡了路，挑水人扛着满担出不去，急得叫住你。“给我腾条道吧！船主把池里的水都包下了，街坊还等着我挑完去打水呢。”
 
 ## ev.aden.entry.title
 
@@ -82,7 +82,9 @@ stamps:
 
 ## ev.aden.a.body
 
-胡椒从驳船滚进骆驼的鼻孔。
+马拉巴尔来的驳船一靠岸，袋口就滚出一粒胡椒，正落在骆驼鼻孔里。骆驼连打几个喷嚏，头一甩，驼夫坐到了地上。
+
+驼队领队扶起他。“脚还敢沾地吗？”
 
 ## ev.aden.a.choice.walk
 
@@ -102,7 +104,9 @@ stamps:
 
 ## ev.aden.b.body
 
-关吏收起秤，远处传来宣礼声。
+关吏刚把乳香搁上秤，远处就响起宣礼声。他把秤砣压在账页上。
+
+“呵舍儿这批香还差最后一笔税。你肯等一等，我回来过完秤，就能封袋放行。”
 
 ## ev.aden.b.choice.observe
 
@@ -138,7 +142,7 @@ stamps:
 
 ## ev.ev_aden_a.choice_3_result
 
-他指了南路，又指印度来的船。
+驼夫坐在地上，指着两条船。“近的沿南岸去佐法尔。外头那条刚从印度坎贝来。劳驾，帮我把鞋捡回来吧。”
 
 ## ev.ev_aden_b.choice_1_result
 
@@ -146,7 +150,7 @@ stamps:
 
 ## ev.ev_aden_b.choice_2_result
 
-税印压在香袋口。
+你付清一百银，关吏把税印压在袋口。“这是呵舍儿来的乳香。想再进货，找刚才在这儿过秤的船主。”
 
 ## ev.ev_aden_b.choice_3_result
 
@@ -158,7 +162,7 @@ stamps:
 
 ## ev.ev_aden_a_followup.body
 
-领队卸下自家胡椒，腾地方载人。
+驼夫才走两步又坐下了。领队卸下自家那袋胡椒，扶他上骆驼。“这袋我原打算运到亚历山大卖的。谁肯照进价出一百零八银，谁就拿去。”
 
 ## ev.ev_aden_a_followup.choice_1
 
@@ -190,7 +194,9 @@ stamps:
 
 ## ev.aden.letter.body
 
-船工把寄给女儿的信贴在胸口，汗洇了一片。
+船工把寄给女儿的信贴胸放着，汗水偏偏洇掉了末行。送信的水手正要上船。
+
+“抄一遍我出笔钱。来不及就请你跑几步，替我把末行说给他听。爹就回来。”
 
 ## ev.aden.letter.choice.copy
 
@@ -206,4 +212,4 @@ stamps:
 
 ## ev.aden.letter.result.carry
 
-水手把信夹进干帆布里。
+水手把信夹进干帆布里，跟你把末行念了两遍。“记住了。我进她家门就先说这一句。”

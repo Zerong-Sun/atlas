@@ -23,7 +23,7 @@ Ask who ordered a dozen lamps
 
 ## port.venice.act0.result
 
-At the seventh window a pole lifts down a broken lamp. You have twelve just like it.
+At the seventh window, as your voice gives out, a pole lifts down a broken lamp. “Wind got this one. I ordered twelve for the whole row of gates.” The boatman collects payment and gives you two silver.
 
 ## port.venice.act1
 
@@ -39,7 +39,7 @@ Ask the way to Milan
 
 ## port.venice.ask.result
 
-You mark Milan on the map.
+“For Milan, go ashore for the cloth carts. Ask for the land door or my brother will have you back afloat.” The boatman traces the way with a wet finger.
 
 ## port.venice.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.venice.labor.result
 
-Your pay sits on the scales at closing.
+Three spice deliveries pass over your scales today. As you get paid the cook returns with soup, this time for you to taste.
 
 ## port.venice.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 18 silver
 
 ## port.venice.sell.result
 
-The buyer crosses the order off the list.
+The shopkeeper checks the pepper and pays. The cook takes only half a spoonful. “Nobody called my soup bland yesterday.”
 
 ## port.venice.story
 
 A lamp at the water gate
 
 ## port.venice.terms
+
+The ship's cook says the soup needs pepper. One taste sends the shopkeeper out to buy some.
 
 One lot of Pepper wanted. Pay on inspection, 18 silver. A day at the scales pays 1 silver instead.

@@ -14,7 +14,7 @@ Damascus
 
 ## ev.damascus.entry.body
 
-Water slips through walls into the hidden gardens of Damascus. Scents lead newcomers astray. A host who offers apricots will want news of snow on the passes.
+The sound of water in Damascus leads to a dead end in an orchard. The owner offers apricots. “See carts on the hill? These plums go to Tripoli tomorrow. I need a road that won't turn them to pulp.”
 
 ## ev.damascus.entry.choice.look
 
@@ -42,7 +42,7 @@ Rosewater
 
 ## ev.gap.damascus.scene.body
 
-Two cups. Neither for drinking.
+The shop boy offers two cups and stops you from drinking. “Wash one hand in each. Two drops of rose water in one. Master says even at the end of the street you’ll know which hand had which.”
 
 ## ev.gap.damascus.scene.choice.talk
 
@@ -58,7 +58,7 @@ The scent follows you.
 
 ## ev.gap.damascus.scene.result.route
 
-You mark the turn on your map.
+“Acre’s west. At the end of the street follow the mules carrying rose water. Their baskets are so thick with wool the bottles never clink.”
 
 ## ev.damascus.dyework.title
 
@@ -66,7 +66,9 @@ Blue hands
 
 ## ev.damascus.dyework.body
 
-The apprentice has dyed hands and an itchy nose.
+The apprentice’s nose itches and both hands are blue with dye. Samiya snatches away a length of clean cloth. “That’s bound for Tyre. Don’t you dare!”
+
+He casts a pleading look at the towel at your belt.
 
 ## ev.damascus.dyework.choice.help
 

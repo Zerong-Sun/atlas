@@ -23,7 +23,7 @@ Remeasure the cloth left for repairs
 
 ## port.bruges.act0.result
 
-There is enough for dark edging on every robe. The tailor tries one on and wants one for himself.
+Just enough for hems. You measure dark strips a finger wide for every robe. The tailor tries one, pays two silver and looks down at his old gown. “Anything left?”
 
 ## port.bruges.act1
 
@@ -31,7 +31,7 @@ Cut a board with both scales for visiting merchants
 
 ## port.bruges.act1.result
 
-Next morning someone brings the board back to you in the market. Beside it lies a third rod.
+You mark one length in both measures. The merchant makes good the missing cloth for hems. Next morning someone brings you the board again, with a third rod beside it.
 
 ## port.bruges.ask
 
@@ -39,7 +39,7 @@ Ask the way to Paris
 
 ## port.bruges.ask.result
 
-You mark Paris on the map.
+A cloth merchant from Paris unrolls samples with each inn stitched on the back. You mark them in order. He unpicks the end to add his lodgings in Bruges.
 
 ## port.bruges.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.bruges.labor.result
 
-Your pay sits on the scales at closing.
+At day's end you collect your wage and notice a red thread on the beam. The keeper took a hint from the tailor.
 
 ## port.bruges.later
 
@@ -71,7 +71,9 @@ The back row
 
 ## port.bruges.scene
 
-A tailor lays two rods together. “One finger short every time. Guess how many robes I cut for the choir?”
+Three choir children try on robes. Three pairs of bare ankles. The tailor lays the visiting merchant’s rod beside the church measure. “A finger short every time. Guess how many I cut?”
+
+He’ll pay to measure remnants. The merchant wants a conversion board before more customers come knocking.
 
 ## port.bruges.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.bruges.sell.result
 
-The buyer crosses the order off the list.
+The tailor checks the length and the merchant pays. The lad borrows a pen to write MASTER across the leather.
 
 ## port.bruges.story
 
 A finger short
 
 ## port.bruges.terms
+
+A tailor wants a leather case so his lad won't confuse the measuring rods. He's brought both. The merchant only takes the one handed to him.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

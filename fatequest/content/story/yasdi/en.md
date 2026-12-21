@@ -17,7 +17,7 @@ Yasdi · Arrival
 
 ## ev.yasdi.entry.body
 
-People sit wherever Yazd’s lanes offer shade. Ask for a well and an elder tells you to listen at ground level. Water runs underfoot.
+In a Yazd lane people draw their feet in when you ask about a well. An old man points to the cleared spot. “Put your ear there. Hear the water running underneath? To draw some, wait till my feet can stand the heat.”
 
 ## ev.yasdi.entry.choice.pass
 
@@ -41,7 +41,9 @@ Singing jar
 
 ## ev.yasdi.threadwell.body
 
-Roya’s jar hisses when lifted.
+Roya’s water jar hisses as she carries it to the weaving shop. The well keeper follows the wet footprints.
+
+“Still got the sound jar you borrowed? I left this one by the well for the mender.”
 
 ## ev.yasdi.threadwell.choice.repair
 

@@ -2,7 +2,7 @@
 unit: smyrna
 lang: zh
 source: en
-source_rev: 5805e363a658
+source_rev: e66af396f5c7
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.smyrna.name: 08111fada570
   ev.smyrna.entry.choice.pass: d28cb8ab9c72
   ev.smyrna.entry.choice.rest: cbc9d845bef7
-  ev.smyrna.entry.body: 8574427521cb
+  ev.smyrna.entry.body: 755b82466af7
   ev.smyrna.entry.title: 7d7e2e9b48de
   ev.ev_smyrna_entry.choice_1_result: 9a1a88d84269
   ev.ev_smyrna_entry.choice_2_result: c21df75b3d89
   ev.gap.smyrna.scene.title: 8f199c1390cf
-  ev.gap.smyrna.scene.body: 2b08e975d448
+  ev.gap.smyrna.scene.body: f8cb43de4ecd
   ev.gap.smyrna.scene.choice.talk: 860dba6dd4cc
   ev.gap.smyrna.scene.choice.route: d448494a0585
   ev.gap.smyrna.scene.result.talk: 7e00a5bda953
-  ev.gap.smyrna.scene.result.route: 1426d486b8b2
+  ev.gap.smyrna.scene.result.route: ad58d852b92a
   ev.smyrna.grapes.title: d23ffdefc337
-  ev.smyrna.grapes.body: 72898c4cb3d9
+  ev.smyrna.grapes.body: 6120d80fa7c5
   ev.smyrna.grapes.choice.buy: 17f5b6f88d7b
   ev.smyrna.grapes.choice.stay: 2cc5cbcf83c0
   ev.smyrna.grapes.result.buy: 0543c571031b
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.smyrna.entry.body
 
-士麦那湾吹来一阵海风，满坡晾果的人就得翻席。外客只要肯搭把手，熟透的无花果任吃。
+士麦那湾一阵风吹上来，满坡的果席都要飞了。晒果人腾不出手，只好隔着一排无花果朝你喊。“路过就帮我踩个角！熟透的挑着吃，给我留几个送到山背后去。”
 
 ## ev.smyrna.entry.title
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.smyrna.scene.body
 
-一串葡萄垂在客店门上。
+客店门上垂着一串葡萄，掌柜每见你踮脚就敲两下门框。头顶上有人探出头来。“爹，客人是要吃葡萄，还是要上楼尝酒？”
 
 ## ev.gap.smyrna.scene.choice.talk
 
@@ -80,7 +80,7 @@ stamps:
 
 ## ev.gap.smyrna.scene.result.route
 
-你把通往君士坦丁堡的转弯处记了下来。
+“君士坦丁堡往北走。前头大路上那车酒就往那儿送。”楼上抛下一串葡萄。“替我赶上车夫，他又没带午饭。”
 
 ## ev.smyrna.grapes.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.smyrna.grapes.body
 
-埃斯玛说晒干一筐葡萄只剩一捧。
+埃斯玛攥着一捧葡萄干要一银。“这可是整整一筐葡萄晒出来的！”
+
+她女儿掀起席子瞧了瞧。“娘，咱们要是还不翻，剩下那筐恐怕一捧都收不到。”
 
 ## ev.smyrna.grapes.choice.buy
 

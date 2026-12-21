@@ -15,7 +15,7 @@ Caracoron
 
 ## ev.caracoron.entry.body
 
-In Karakorum the forges burn late. Craftsmen share few words but a visitor’s sketch in the sand will win a willing hand.
+Two Karakorum coppersmiths each have an order for half a lid. A good deal of shouting over the wall hasn't settled the measurements. One draws a circle in the sand. The other hands you a cord and points round the rim.
 
 ## ev.caracoron.entry.choice.look
 
@@ -43,7 +43,7 @@ Tail knots
 
 ## ev.caracoron.site_gap.body
 
-“My travelling money.” The groom shows a tuft of mane.
+A groom rolls three strands of tail hair into cord on his knee. He stuffs loose hair into his purse. “Sell a few reins in Camul and I’ve got my fare home. Travel money, see?”
 
 ## ev.caracoron.site_gap.choice.route
 
@@ -67,7 +67,7 @@ A loose handle
 
 ## ev.caracoron.teapot.body
 
-Bayan brings the handle. The kettle stayed on Aunt’s wagon.
+Bayan comes to pour tea carrying only a handle. His aunt calls from the wagon. “Kettle’s still here! We’ve rattled two nails out of the wagon and now the pin out of the kettle.”
 
 ## ev.caracoron.teapot.choice.pin
 

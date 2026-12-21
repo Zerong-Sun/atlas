@@ -2,7 +2,7 @@
 unit: constantinopolis
 lang: zh
 source: en
-source_rev: 3dda90e6daa9
+source_rev: c299ed01d818
 status: draft
 translator: 人工校译
 notes: >
@@ -11,19 +11,19 @@ notes: >
 stamps:
   city.constantinopolis.name: e79457aaeabb
   ev.constantinopolis.entry.title: 692a66f395c4
-  ev.constantinopolis.entry.body: bc6ba956ca0b
+  ev.constantinopolis.entry.body: ffd941d2a207
   ev.constantinopolis.entry.choice.pass: 8053e46268fd
   ev.constantinopolis.entry.choice.look: 7907de8f3a37
   ev.ev_constantinopolis_entry.choice_1_result: 6acef4c49488
   ev.ev_constantinopolis_entry.choice_2_result: 53c87bea4611
   ev.gap.constantinopolis.scene.title: 35d9e4a49933
-  ev.gap.constantinopolis.scene.body: a236051846e7
+  ev.gap.constantinopolis.scene.body: f62e1343c6cf
   ev.gap.constantinopolis.scene.choice.talk: aced4036d441
   ev.gap.constantinopolis.scene.choice.route: 54740d4bc69f
   ev.gap.constantinopolis.scene.result.talk: 2a5f01b9fdf2
-  ev.gap.constantinopolis.scene.result.route: 1426d486b8b2
+  ev.gap.constantinopolis.scene.result.route: 55e2b9f3e414
   ev.constantinopolis.waterjar.title: a2ee3cec0ef7
-  ev.constantinopolis.waterjar.body: e81a1b9154b8
+  ev.constantinopolis.waterjar.body: cee0768a67a3
   ev.constantinopolis.waterjar.choice.carry: 51ef5f92e3bb
   ev.constantinopolis.waterjar.choice.drink: 3d801d93984b
   ev.constantinopolis.waterjar.result.carry: dcca0a2b6be5
@@ -40,7 +40,7 @@ stamps:
 
 ## ev.constantinopolis.entry.body
 
-君士坦丁堡的坡路把海港和穹顶隔开。新来的人爱仰头看天，赶骡人总从背后喊你靠墙。到了金角湾，哪个船家都肯把自家的城讲上半天。
+君士坦丁堡的穹顶刚从坡上露出来，背后赶骡的人就催你靠墙。鱼贩把筐换到另一边。“挨着我走。想找去士麦那的船，等我把鱼卖完。船主欠我一条鱼的钱，跑不掉。”
 
 ## ev.constantinopolis.entry.choice.pass
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.constantinopolis.scene.body
 
-换钱人说，隔海的船夫只收小钱。
+换钱人面前堆着一排小钱，每堆顶上一枚磨得发亮。“隔海那位船夫找不开大钱。上回有人递他一枚整的，他硬拉人坐了三趟。”
 
 ## ev.gap.constantinopolis.scene.choice.talk
 
@@ -80,7 +80,7 @@ stamps:
 
 ## ev.gap.constantinopolis.scene.result.route
 
-你把通往喀法（费奥多西亚）的转弯处记了下来。
+“喀法在黑海那边。顺海峡往北去，找装毛皮的海船。眼前这班小渡只送你到对岸。”
 
 ## ev.constantinopolis.waterjar.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.constantinopolis.waterjar.body
 
-安娜的弟弟抱着大水罐，看不见台阶。
+安娜派弟弟下蓄水池取水，回来卖给歇脚的客人。弟弟抱了只最大的罐子，罐耳齐眉，连头一级台阶都看不见。
+
+“姐！要不你先卖掉半罐，我再上来！”
 
 ## ev.constantinopolis.waterjar.choice.carry
 

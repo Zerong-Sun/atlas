@@ -17,7 +17,7 @@ Kiovia · Arrival
 
 ## ev.kiovia.entry.body
 
-Kyiv slopes to the Dnieper. Boatmen gladly land strangers. Carrying their bags uphill costs extra.
+The Dnieper lies below the hill in Kiovia. A boatman calls for passengers but pushes back a bundle. “A lift ashore, yes. Uphill costs extra! For the road to Moscow, let me fetch that driver from the north.”
 
 ## ev.kiovia.entry.choice.pass
 
@@ -41,7 +41,9 @@ Bent tapers
 
 ## ev.kiovia.waxcandle.body
 
-Olena’s candles all lean north.
+Olena hung the freshly dipped candles at the window. The sunny side softened by afternoon and every tip bent towards the shade.
+
+Her uncle solemnly points one north. “Save this one for my travels.”
 
 ## ev.kiovia.waxcandle.choice.return
 

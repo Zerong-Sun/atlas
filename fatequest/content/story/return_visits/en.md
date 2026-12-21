@@ -41,11 +41,9 @@ The Third Name
 
 ## ev.zayton.greeting.body
 
-Someone under the bridge calls out in Arabic. “Borhan Oddin!” The third name you spent all evening learning.
+Someone under the bridge in Zayton calls in Arabic, “Burhan al-Din!” The third name you spent all evening learning in Alexandria.
 
-An old man leans out of a cabin. You try the name of the imam in Alexandria. He grins.
-
-“Does he still save the longest journey for last?”
+An old man leans out of a cabin. At the sound of the imam’s name he grins. “Does my brother still send greetings to India and Sind first, saving me for last because I live farthest away?”
 
 ## ev.zayton.greeting.choice.say
 
@@ -61,7 +59,7 @@ An old man leans out of a cabin. You try the name of the imam in Alexandria. He 
 
 ## ev.zayton.greeting.result.ask
 
-“I sent him word once. Took six years.” He pulls you aboard and tells the crew how well you keep your word.
+“My last messenger said he gave him the first two names and waited for a nod before daring to mention me. Took that fellow six years to find this boat.” The old man pulls you aboard and praises you for keeping your word.
 
 ## ev.alexandria.greeting_home.title
 
@@ -69,9 +67,9 @@ A Message Home
 
 ## ev.alexandria.greeting_home.body
 
-The imam is eating fish. At the mention of the boat under the bridge in Zayton, he puts down his food.
+Back in Alexandria you find the imam eating fish. At the mention of the boat under the bridge in Zayton he stops.
 
-“All those years and he sent me one sentence?”
+“As boys Burhan al-Din and I used to see who left fewer fish bones in his bowl. What did he send back for me?”
 
 ## ev.alexandria.greeting_home.choice.say
 

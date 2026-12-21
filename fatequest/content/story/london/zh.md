@@ -2,30 +2,31 @@
 unit: london
 lang: zh
 source: en
-source_rev: d157062587e4
+source_rev: bcd26e64d95b
 status: draft
+
 stamps:
   city.london.market.desc: 9acb7ca0b374
   city.london.market.name: d0b1a931d1c5
   city.london.name: ecc0e7dc084f
   port.london.act0: a2a49d713cc4
-  port.london.act0.result: 20f0478c48b3
+  port.london.act0.result: d7042d144222
   port.london.act1: 063d66d9b0d9
   port.london.act1.result: afa510328aaf
   port.london.ask: 530170024e03
-  port.london.ask.result: 729fb065503d
+  port.london.ask.result: a6acddabff81
   port.london.finish: 85b2f27d5f28
   port.london.finish.result: 6d4dd0b36c3c
   port.london.labor: f260ca61b998
-  port.london.labor.result: 20b9bd59f382
+  port.london.labor.result: a83049d03729
   port.london.later: b27d82844437
   port.london.order: cdbb954b3456
   port.london.return: 1c2a8d45494e
-  port.london.scene: de07eb4257c3
+  port.london.scene: 6cace4dbe7b5
   port.london.sell: fcbb7d16bb8f
-  port.london.sell.result: c61f1c463b60
+  port.london.sell.result: d1f6c6f5a6b4
   port.london.story: 22c2ba03cccd
-  port.london.terms: 7116e9b6aa88
+  port.london.terms: 5ecd407e17b9
 ---
 
 ## city.london.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.london.act0.result
 
-你搜遍桥上的铺子才凑足粗线。最后几针是鲜红色，货主说往后倒好认。
+你跑遍桥上的铺子才凑齐粗线。缝到最后只剩下鲜红色。货主交给你两银，指着红线叫脚夫认好。“到了码头，隔着三条船我也能认出这一包。”
 
 ## port.london.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.london.ask.result
 
-你在图上标出了布鲁日。
+搬羊毛的脚夫带你去见布鲁日来的船员。水手画好回程航线，又请脚夫领他过桥。“海上我认得，这座桥走到一半，倒像进了集市。”
 
 ## port.london.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.london.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你守秤一天，收下一银。船厨拎走鱼篓时，你终于能把秤放回地上了。
 
 ## port.london.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.london.scene
 
-一只羊毛包擦过铺子的窗钩，抽出一根长长的白线。脚夫还在往前走，店主已经被绕在了门里。
+桥上运羊毛的脚夫擦过一扇窗，捆包的粗线叫窗钩挂住了。脚夫还往前走，店主已经被线绕在门里。
+
+货主追着满街飘的羊毛叫你帮忙补包，价钱两银。店主却指着一整排钩子。“后头还有一车干草呢，得赶紧把这些都收进去。”
 
 ## port.london.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.london.sell.result
 
-掌柜划掉了这笔订单。
+船厨看过盐，抢在船上催他前带了回去。掌柜递钱给你，另从门槛底下捡回一条鱼。
 
 ## port.london.story
 
 桥上的羊毛
 
 ## port.london.terms
+
+下游来的船厨要趁开船前把鱼腌好，带了钱来，还带着整整一篓活蹦乱跳的鱼。
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

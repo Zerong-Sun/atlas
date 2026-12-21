@@ -31,7 +31,7 @@ Follow the ebb in search of a matching scrape
 
 ## port.malindi.act1.result
 
-A half-buried stone carries a streak of paint. The steersman has you tell it again at supper for the benefit of the other crews.
+The furrow starts at a half-buried stone streaked with hull paint. The owner returns the wages. The helmsman asks you to tell it all again at supper. “Make sure every man who said I dozed off is there.”
 
 ## port.malindi.ask
 
@@ -39,7 +39,7 @@ Ask the way to Mombasa
 
 ## port.malindi.ask.result
 
-You mark Mombasa on the map.
+At ebb the boatman shows you which white shoals to skirt. By the time you've drawn the course to Mombasa he's found his next fare.
 
 ## port.malindi.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.malindi.labor.result
 
-Your pay sits on the scales at closing.
+A day's weighing earns one silver. By the time the ship comes in on the tide, the first row of fish is salted.
 
 ## port.malindi.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 10 silver
 
 ## port.malindi.sell.result
 
-The buyer crosses the order off the list.
+The curer tests the salt and rushes off. The keeper counts out your pay. The ship still rocks offshore but the beach is busy.
 
 ## port.malindi.story
 
 A white scar
 
 ## port.malindi.terms
+
+The ship missed the tide. Fish curers ashore can't wait for its salt and ask the keeper for a supply.
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

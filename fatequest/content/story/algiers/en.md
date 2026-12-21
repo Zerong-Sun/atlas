@@ -39,7 +39,7 @@ Ask the way to Tlemcen
 
 ## port.algiers.ask.result
 
-You mark Tlemcen on the map.
+A porter takes the wide streets and points out the Tlemcen wagons. He adds a bend to your map. “Even empty-handed you'll save some sweat.”
 
 ## port.algiers.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.algiers.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your pay he adjusts his pads. “I'll take on that big cupboard tomorrow.”
 
 ## port.algiers.later
 
@@ -71,7 +71,9 @@ Bread from the window
 
 ## port.algiers.scene
 
-A chest is wedged between walls. A woman lowers a rope from a window. “Any longer and this bread will be stone cold.”
+A chest catches a foot on a corner. Neighbours stare across it. A woman lowers bread onto the lid. “It’ll go cold!”
+
+The owner offers pay to remove the feet. While the porters fetch tools you could straddle the chest and pass things over.
 
 ## port.algiers.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 38 silver
 
 ## port.algiers.sell.result
 
-The buyer crosses the order off the list.
+The porter doubles the wool across his shoulder and asks you to press hard. The keeper pays when he straightens up smiling.
 
 ## port.algiers.story
 
 A chest at the bend
 
 ## port.algiers.terms
+
+A hill porter needs thick wool for shoulder pads after rubbing the same spots raw two mornings running.
 
 One lot of Woollen Cloth wanted. Pay on inspection, 38 silver. A day at the scales pays 1 silver instead.

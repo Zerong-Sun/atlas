@@ -15,7 +15,7 @@ Calicut (Malabar)
 
 ## ev.melibar.entry.body
 
-Rain sweeps Malabar suddenly. Foreigners sleep upstairs. Pepper gets the driest room.
+Rain drifts over the Malabar coast. An innkeeper tugs at drying mats and waves guests upstairs. “Carry your wet things up. Stay out of the middle room! A guest kicked the door open last night. Two extra sacks of pepper to dry this morning.”
 
 ## ev.melibar.entry.choice.market
 
@@ -39,7 +39,7 @@ Pepper overboard
 
 ## ev.melibar.a.body
 
-A whistle costs a porter half a sack.
+A lookout whistles. A porter drops half a sack of pepper into the sea. The merchant squints at a sail beyond the headland. “Our carrier or the pirates who chased her last time? Tie those sacks on shore!”
 
 ## ev.melibar.a.choice.watch
 
@@ -59,7 +59,7 @@ Two cubits up
 
 ## ev.melibar.b.body
 
-A pilgrim holds pearls to starlight.
+A pilgrim holds pearls up towards the north star. The strand casts a shadow on a pilot’s sleeve. “He reckons two cubits above the water. We never quite agree. Lend us your arm.”
 
 ## ev.melibar.b.choice.observe
 
@@ -91,11 +91,11 @@ Corsairs recede. A trader wants help identifying a ship later.
 
 ## ev.ev_melibar_a.choice_2_result
 
-He names the northern port. Come back for the carrier.
+You take an intact sack. Even as he takes your money the merchant watches the sea. “Our Cail ship is due. Stay till she docks and I’ll introduce the owner.”
 
 ## ev.ev_melibar_a.choice_3_result
 
-He plots southern pepper runs and corsair crossings.
+The pilot draws a headland in the sand. “Ships for Coilum and Maabar round this point. Last time the pirates lay just beyond it. Watch for a warning from shore before you turn.”
 
 ## ev.ev_melibar_b.choice_1_result
 
@@ -115,7 +115,9 @@ Late sail
 
 ## ev.ev_melibar_a_followup.body
 
-The carrier rounds the cape.
+Another sail rounds the headland, two patches near the top. The lookout takes the whistle from his mouth. “I know that one! Mum sewed both those patches.”
+
+The carrier comes ashore to ask how much pepper is left.
 
 ## ev.ev_melibar_a_followup.choice_1
 
@@ -147,7 +149,9 @@ Borrowed height
 
 ## ev.melibar.seedlings.body
 
-A gardener cradles pepper seedlings.
+A gardener carrying pepper seedlings waves you towards the shade. “Watch your step! I just planted two there. Haven’t even laid the tips against the trunks. When they climb to shoulder height I’ll dare invite folks in to eat.”
+
+“Dinner’s ready today!” calls a voice from the stove.
 
 ## ev.melibar.seedlings.choice.plant
 

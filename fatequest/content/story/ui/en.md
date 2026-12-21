@@ -932,11 +932,11 @@ Confirm this ending
 
 ## ui.stay.epilogue.settled
 
-In %s, you put away your travelling pack. Neighbours learn your name. Laundry, market calls and evening meals become the shape of your days. The map remains unfinished; your life goes on.
+The bag is put away in %s. For a month the new resident still has to ask directions. Later a neighbour leaves the shop key on the sill and asks for half a day’s help. When a stranger unfolds a map in the lane, a voice from the window can tell him which path stays dry in rain.
 
 ## ui.stay.epilogue.failed
 
-In %s, you close the travel journal. This expedition did not reach the place you hoped for. You record the remaining money and debts alongside the roads you walked. This journey ends here.
+The journal closes in %s. Its last page lists the roads taken, the money left and any debts. Collecting the lamp, the keeper sets a cup on a curling corner. “Took some trouble to write all that. Don’t let the wind take it.” This journey ends here.
 
 ## ui.stay.summary
 

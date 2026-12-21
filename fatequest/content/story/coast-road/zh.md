@@ -2,7 +2,7 @@
 unit: coast-road
 lang: zh
 source: en
-source_rev: a7c349b34e0c
+source_rev: 8acd5214370f
 status: draft
 
 stamps:
@@ -17,62 +17,62 @@ stamps:
   port.road.0.0: 5e0c109c16b0
   port.road.0.0.end: 44e79ddc58a7
   port.road.0.1: 463050333e1b
-  port.road.0.1.end: 159699f24cbe
-  port.road.0.body: 9696b9b38ce9
+  port.road.0.1.end: 0e276c7b56d6
+  port.road.0.body: bfcdd9781352
   port.road.0.title: 27f117cb84d5
   port.road.1.0: c09e81b6ce3d
   port.road.1.0.end: 3e06c3c86b5e
   port.road.1.1: 4405724d65ed
-  port.road.1.1.end: fca2f08518b2
-  port.road.1.body: e19ee09b832c
+  port.road.1.1.end: 416fd5db37af
+  port.road.1.body: 9038821c4029
   port.road.1.title: 72b5ba234a72
   port.road.2.0: 2ea3e1b86723
   port.road.2.0.end: b5e31775fd88
   port.road.2.1: 846d5d56ca39
-  port.road.2.1.end: e043c1fcbc48
-  port.road.2.body: ee8fd14ee614
+  port.road.2.1.end: 6dd2dfdc04ac
+  port.road.2.body: eda457f16f46
   port.road.2.title: d50ff87c9f31
   port.road.3.0: 8aaba78485f4
   port.road.3.0.end: b57ab0e2af34
   port.road.3.1: a4bfd2ab607f
-  port.road.3.1.end: 31d749e0712e
-  port.road.3.body: c4a9b5bc3207
+  port.road.3.1.end: 56b0451f9ea9
+  port.road.3.body: 4bf342f6e256
   port.road.3.title: 907e82278409
   port.road.4.0: e3c9cae4123d
   port.road.4.0.end: 7bf1360758e8
   port.road.4.1: 8e324b5ea367
-  port.road.4.1.end: 728f2cf7267f
-  port.road.4.body: 57e3f8b34ca3
+  port.road.4.1.end: 1177d09b8b1a
+  port.road.4.body: 662c538a9262
   port.road.4.title: 20466517ec11
   port.road.5.0: 220c94cc17ac
   port.road.5.0.end: 2503c45f365f
   port.road.5.1: a3960e574bfa
-  port.road.5.1.end: 9dfc0ea8cc4e
-  port.road.5.body: e956bdca508f
+  port.road.5.1.end: 2019f4af093a
+  port.road.5.body: 9c5336f55f86
   port.road.5.title: 37fdec5e2b3a
   port.road.6.0: 0082682398ad
   port.road.6.0.end: b222d5758c3b
   port.road.6.1: 6a24eec30b2f
-  port.road.6.1.end: da96d7aa8382
-  port.road.6.body: 4282f24a17f9
+  port.road.6.1.end: bf01e27d4c97
+  port.road.6.body: 259a2e2ad0b5
   port.road.6.title: 37a40610c7a8
   port.road.7.0: fece7b421c5c
-  port.road.7.0.end: b045b120c3ab
+  port.road.7.0.end: 61b9dcc029c9
   port.road.7.1: 6c992a480c69
-  port.road.7.1.end: 140eac47a9be
-  port.road.7.body: e61456a26627
+  port.road.7.1.end: 748741a03596
+  port.road.7.body: 427b2622e43b
   port.road.7.title: 2f05da8eb2c8
   port.road.8.0: 0fef77531b3c
   port.road.8.0.end: 455cdd6f5566
   port.road.8.1: 45239a4d5ca9
-  port.road.8.1.end: e40beae75834
-  port.road.8.body: 1df1f7242b11
+  port.road.8.1.end: b387ba28b645
+  port.road.8.body: 987b95a2d623
   port.road.8.title: 13c0192cfee3
   port.road.9.0: e622e9403fee
   port.road.9.0.end: 167a9477db6a
   port.road.9.1: 5e691f4a42a8
-  port.road.9.1.end: 6e8c2505da56
-  port.road.9.body: 1c5083f62fbb
+  port.road.9.1.end: 329d6d422802
+  port.road.9.body: 7b2ef38d5456
   port.road.9.title: 525218807f02
   port.select: 1753a584811c
   port.start.battuta: 8c4d8f791f8a
@@ -83,13 +83,13 @@ stamps:
   port.start.polo: 6ff841ae34a2
   port.start.steppe: e5b44b692a5a
   port.start.translator: 93f94de883d0
-  end.coast.eastafrica.epilogue: 784fc6caea42
+  end.coast.eastafrica.epilogue: 7b27dff74f08
   end.coast.eastafrica.name: e98f84d66789
-  end.coast.europe.epilogue: 729507b6d466
+  end.coast.europe.epilogue: ce01b769d618
   end.coast.europe.name: 10cac0b8c243
-  end.coast.maghreb.epilogue: 69fed1bf90e6
+  end.coast.maghreb.epilogue: 8b471195d1c4
   end.coast.maghreb.name: 4a0b9e7dca33
-  end.coast.ocean.epilogue: bbea4e010f5a
+  end.coast.ocean.epilogue: 298b48e93a5d
   end.coast.ocean.name: df2a40a477f9
 ---
 
@@ -139,11 +139,13 @@ stamps:
 
 ## port.road.0.1.end
 
-到了收书人的院子，解下来的书摞得比你还高。
+修士把书分作几捆，叫你分趟送。到傍晚，收书人院里的书摞得比你还高，数给你两银时，他又问。“明天肯替我还几册吗？”
 
 ## port.road.0.body
 
-过桥前，赶骡人把铃塞满羊毛。桥那头的修士睡得浅，醒了就得给他捎一大包书。
+还没上桥，赶骡人就把铜铃塞满羊毛。“桥那头的修士一听见铃就来托我捎书。上回说薄薄一册，走近了我才听清，薄薄一车！”
+
+桥头贴着修院的告示，替人送一天书，酬两银。
 
 ## port.road.0.title
 
@@ -163,11 +165,11 @@ stamps:
 
 ## port.road.1.1.end
 
-羊毛晒干了，你袖子里还藏着一只瓢虫。
+天擦黑，车轴总算不响了。车夫把两银放在你掌心，顺手捉走你袖口一只瓢虫，放回草里。
 
 ## port.road.1.body
 
-前车的羊毛受了雨，车轴吱呀作响。车夫请人帮他把湿毛摊开。
+前车的羊毛淋透了，压得车轴吱呀响。车夫想卸半车翻晒，偏有几朵乌云没过去。“借块油布，先遮住还干的这几包吧。能留下翻一天毛的，我给两银。”
 
 ## port.road.1.title
 
@@ -187,11 +189,11 @@ stamps:
 
 ## port.road.2.1.end
 
-最后一桶提上来时，井沿多了第三道线。
+你轮流给几个商队汲了一天水。领到两银时，挑水人把绳子又量一遍，在井沿刻下第三道线。
 
 ## port.road.2.body
 
-井栏上刻了两道线，挑水人说上个月只要半截绳就够了。
+挑水人把湿绳捋到井栏边。栏上两道线是他每回拿绳量过，刻下的绳长。“上个月半截绳就够，眼下接两条才成。后头几个商队没带长绳，正凑两银请人替他们汲一天水。”
 
 ## port.road.2.title
 
@@ -211,11 +213,11 @@ stamps:
 
 ## port.road.3.1.end
 
-鼓手一路敲着你的步子走，生怕再落下。
+你花一天把后队领回来。鼓手照着你的脚步敲了一路，数出两银时，手指还在跟着打拍子。
 
 ## port.road.3.body
 
-夜里听见三声鼓响。向导说，后队正问哪条岔道好走。
+夜里身后传来三声鼓响。向导停下骆驼。“约好的，后队拿不准走哪条岔道就敲三下。你站这儿举灯，他们兴许看得见。肯回头接一趟，鼓手答应给两银。”
 
 ## port.road.3.title
 
@@ -235,11 +237,11 @@ stamps:
 
 ## port.road.4.1.end
 
-水终于清了，你两只手还蓝着。
+洗到日落，水终于清了。你和染工伸手交接两银，四只手一个颜色。
 
 ## port.road.4.body
 
-河滩上晾满了染布。一匹马踩过去，在浅水里留下几朵蓝云。
+河滩上铺满刚染好的布，一匹马踩过去，在浅水里留下几朵蓝云。染工举着两只蓝手冲你挥。“后头还有马！帮我挡一下。踩过的那几匹布得重漂，肯干一天我给两银。”
 
 ## port.road.4.title
 
@@ -259,11 +261,11 @@ stamps:
 
 ## port.road.5.1.end
 
-进城时最底下那一层刚透出甜味。
+傍晚进城时，最底下一层刚透出甜味。果贩付了两银，把头一个熟透的捧给你闻。
 
 ## port.road.5.body
 
-果贩把熟果挑给赶路人，青果留在篮底。“等到了城里，正好。”
+果贩扁担裂了，得把两篮减成一篮。他挑出熟果请赶路人分着吃，青的还留在底下。“到城里就熟了。替我挑一天吧，两银。别怕压坏，底下还有一层叶子。”
 
 ## port.road.5.title
 
@@ -283,11 +285,13 @@ stamps:
 
 ## port.road.6.1.end
 
-回来时多了一捆换洗衣裳，最上面包着几枚船钱。
+你划了一天，回来时艇里多了两银和一大捆衣裳。少年翻到第三件棉衣，忍不住朝远处喊。“爹，我就一副肩膀！”
 
 ## port.road.6.body
 
-远处的船一连点起三盏小灯。隔壁铺的少年说，那是他爹的船。
+夜泊时，远处的船一连点起三盏小灯。隔壁铺的少年凑到舷边。“我爹来问我好不好。头一回跟别人的船，他怕我挨冻。”
+
+船老大正好要给那条船送信，愿出两银雇人划一天小艇。
 
 ## port.road.6.title
 
@@ -299,7 +303,7 @@ stamps:
 
 ## port.road.7.0.end
 
-只有一个人画了条倒游的鱼。他猜对了。
+你叫三人背对背画。只有一个画了条倒游的鱼。船主翻过桶来，那条鱼连少掉的半截尾巴都对得上。
 
 ## port.road.7.1
 
@@ -307,11 +311,11 @@ stamps:
 
 ## port.road.7.1.end
 
-桶底竟有七种鱼。船主说下回只用一个字母。
+你在舱里查了一天，桶底竟有七种鱼。船主付你两银，说明天就去学写自己的名字。
 
 ## port.road.7.body
 
-木桶漂到船边。桶身印着一尾鱼，甲板上竟有三个人说那是自家的记号。
+漂到船边的木桶印着一尾鱼，甲板上三个人都认作自家的。船主把桶底朝下扣好。“装货时我叫各家在底下另画了印。谁肯帮我查一天，把整舱的桶分清，我出两银。”
 
 ## port.road.7.title
 
@@ -331,11 +335,11 @@ stamps:
 
 ## port.road.8.1.end
 
-两掌磨得通红，总算搓出一条够长的。
+你俩轮换着搓了一天。新索拉紧，货箱不动了。老水手看看你通红的手掌，把两银直接放进你钱袋里。
 
 ## port.road.8.body
 
-船头传来一阵咯吱声。老水手拉出一条磨白的绳子，叫人拿根新的来。
+船头咯吱一响，老水手从货箱底下拉出一截磨白的椰索。“再晃两下，这排箱子就得挤到你铺上。先借我根捆包的绳，或者一起搓条新的？一天两银，料都在这儿。”
 
 ## port.road.8.title
 
@@ -355,11 +359,13 @@ stamps:
 
 ## port.road.9.1.end
 
-雨停了，船上每只桶都照得出人影。
+雨停时，你洗过的桶里都照得出人影。掌水人捞起漂在水面上的一片帆线，满意地付了两银。
 
 ## port.road.9.body
 
-水手们忽然抖开一张旧帆。头几滴雨落下，人人都在找空罐子。
+水手们抖开一张旧帆接雨。掌水人忙着找干净桶，脚边一个孩子举着空罐，踮起脚也够不着帆角。
+
+“先让他给娘送一罐去。船上的桶都沾了盐，谁肯替我洗一天？两银。”
 
 ## port.road.9.title
 
@@ -403,7 +409,9 @@ stamps:
 
 ## end.coast.eastafrica.epilogue
 
-在{lastCity}安顿下来的第一个清晨，有人来问下一班船的日子。旅人翻开旧账本，每个靠岸的日子旁边，都写着一个来接船的人的名字。
+在{lastCity}安顿下来的头一个清晨，门外就有人问下一班船几时到。“我儿子头回跟船。早来三天，我怕店钱不够。迟来半天，我怕他找不着我。”
+
+账本上，靠岸的日期旁都记着一个来接船的人。两人挨家去问，借到一张靠窗的铺。第三天夜里，儿子上岸时，窗里有两个人趴在桌上睡着了，灯还亮着。
 
 ## end.coast.eastafrica.name
 
@@ -411,7 +419,9 @@ stamps:
 
 ## end.coast.europe.epilogue
 
-旅人把旅记留在{lastCity}，托人带给沿途那些肯为陌生人开门的手艺人。几个月后，旅记又寄了回来。纸边密密麻麻，全是他们改过的地名。
+旅记从{lastCity}寄出，沿途借宿过的作坊一家传给一家。几个月后，书又回到了行会门房。纸边挤满了改过的地名，最后一页干干净净，只写了一句。“那间收留过我三晚的作坊，怎么漏写了？”
+
+门房翻遍簿子，才发现那三晚，借宿的手艺人就睡在如今这位写书人的铺上。这一页该写自家的门牌了。
 
 ## end.coast.europe.name
 
@@ -419,7 +429,9 @@ stamps:
 
 ## end.coast.maghreb.epilogue
 
-在{lastCity}收拾行李时，捎信人从袋底倒出一把钥匙。一路上总有人往信里塞钥匙，说收信的人知道开哪扇门。最后一把系着一张纸条，写的是捎信人自己的名字。
+在{lastCity}收拾行李时，捎信人从袋底倒出一把钥匙。一路上总有人往家书里塞钥匙，说收信的人知道开哪扇门。最后这把系着一张纸条，写的竟是捎信人自己的名字。
+
+纸背画着对街那间空屋。推门进去，桌上摆着纸笔，墙边一条长凳。门外已经有人等了半天。“听说往后坐这儿就能寄信？那我头一句得改改，写我已经到家了。”
 
 ## end.coast.maghreb.name
 
@@ -427,7 +439,9 @@ stamps:
 
 ## end.coast.ocean.epilogue
 
-旅人在{lastCity}租下一间屋子。第一场雨落下，门廊里挤满了避雨的人。有人借纸画了条路，有人添上渡口。雨停了，人都散了，那张图却一直留在墙上。
+旅人在{lastCity}租下一间屋。头一场雨，门廊里挤满了人。走散的父子一个在渡口等，一个在城门下躲雨。有人借纸画路，旁人添上能避雨的铺面。孩子照图走，没淋湿鞋就找到了父亲。
+
+雨停了，图还钉在墙上。第二年，门廊下添了几张铺，住客在图上给这里画了一个屋顶。
 
 ## end.coast.ocean.name
 

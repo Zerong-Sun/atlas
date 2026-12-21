@@ -2,7 +2,7 @@
 unit: pein
 lang: zh
 source: en
-source_rev: a3b2029f7dae
+source_rev: f90105c62a78
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.pein.name: 7b50a6deb1ff
   ev.pein.entry.choice.look: 7fc3b7ba5172
   ev.pein.entry.choice.pass: 8a34aa51b87e
-  ev.pein.entry.body: edd5e8937ae4
+  ev.pein.entry.body: 94a58fa8c209
   ev.pein.entry.title: f21bfe24ae30
   ev.ev_pein_entry.choice_1_result: 7440761626a9
   ev.ev_pein_entry.choice_2_result: ec115e49a854
   ev.pein.site_gap.title: 4adefea212c5
-  ev.pein.site_gap.body: 08b0e1b9d38b
+  ev.pein.site_gap.body: 9c421de4516c
   ev.pein.site_gap.choice.route: 26c5ae9e9f72
   ev.ev_pein_site_gap.choice_1_result: 1e8cc76df13f
   ev.pein.site_gap.choice.interact: c702c94a739a
   ev.ev_pein_site_gap.choice_2_result: 6849ab57b7fe
   ev.pein.jarnames.title: 59252c5aceb6
-  ev.pein.jarnames.body: 70b1815e5522
+  ev.pein.jarnames.body: a90fd8b0fded
   ev.pein.jarnames.choice.deliver: a0bbd73d0eec
-  ev.pein.jarnames.result.deliver: 7337caa6ef78
+  ev.pein.jarnames.result.deliver: f593c5a7c27b
   ev.pein.jarnames.choice.stay: 32ac22ff51db
-  ev.pein.jarnames.result.stay: bb32ad005e08
+  ev.pein.jarnames.result.stay: 75635a5a3876
 ---
 
 ## city.pein.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.pein.entry.body
 
-髣城河边的人卖玉也养蚕缫丝。客人进门，先把手里的香料寄在外头。
+髣城的玉商接过你手里的香料包，搁在门外高架上。“夫人叫我离她的蚕远一点，嫌味冲。进来看玉吧，桌上白的那堆，可别一把都抓起来。”
 
 ## ev.pein.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.pein.site_gap.body
 
-盐商把盐水倒在黑碟上。
+盐商把一勺盐水倒在黑碟上。旁边的孩子捧来一只白碟子，他又推了回去。“人家要看盐花长什么样，白底上撒一把盐，谁看得清？”
 
 ## ev.pein.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.pein.jarnames.body
 
-阿米娜坚持把旧姓也刻上。
+阿米娜出嫁，姐妹俩要把小时候共用的水罐也带过去。妹妹刚刻完新姓，姐姐就把刻刀要回去。
+
+“原来的姓也得留着。咱俩小时候谁喝几杯，可全刻在下面呢。”
 
 ## ev.pein.jarnames.choice.deliver
 
@@ -98,7 +100,7 @@ stamps:
 
 ## ev.pein.jarnames.result.deliver
 
-婆婆一看就认出亲家的字。
+婆婆认出罐底的字。“是你爹写的。那两排短杠呢？”阿米娜拉她一起数。两人数到一半，才想起来把送罐的一银付给你。
 
 ## ev.pein.jarnames.choice.stay
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.pein.jarnames.result.stay
 
-她们边刻边讲小时候怎样分一罐水。
+姐妹俩从前每喝一杯就刻一杠。你把旧记号描到两只杯子上，妹妹拿起来一比。“难怪总是我先喝完。你那只大这么多！”

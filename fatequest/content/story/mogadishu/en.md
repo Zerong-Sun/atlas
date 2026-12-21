@@ -39,7 +39,7 @@ Ask the way to Berbera
 
 ## port.mogadishu.ask.result
 
-You mark Berbera on the map.
+A young host introduces a merchant from Berbera. He marks the coast route and whispers, “If I eat someone's dinner here, do I have to sleep at their house?”
 
 ## port.mogadishu.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.mogadishu.labor.result
 
-Your pay sits on the scales at closing.
+After a day's work you get paid. The merchant finally divides the cotton on hand in two for smaller kerchiefs.
 
 ## port.mogadishu.later
 
@@ -71,7 +71,9 @@ A third platter
 
 ## port.mogadishu.scene
 
-Two households send supper to one cloth dealer. The wooden platters match, except for pickled ginger on one and salted lemon on the other. “Which can I eat without giving offence?”
+Two households send supper to one cloth dealer. Pickled ginger on one platter, salt lemon on the other. Both messengers expect him to inspect their cloth first tomorrow.
+
+“Whichever I taste first I offend somebody. I’ll pay you to arrange separate visits. Or invite both to supper?”
 
 ## port.mogadishu.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 39 silver
 
 ## port.mogadishu.sell.result
 
-The buyer crosses the order off the list.
+The merchant checks the weave against the light. The keeper pays. “Enough for three now. I'll keep one.”
 
 ## port.mogadishu.story
 
 Whose platter?
 
 ## port.mogadishu.terms
+
+A merchant wants a kerchief for each host. The remaining fine cotton will make one and a half.
 
 One lot of Muslin wanted. Pay on inspection, 39 silver. A day at the scales pays 1 silver instead.

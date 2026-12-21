@@ -39,7 +39,7 @@ Ask the way to Calatu
 
 ## port.muscat.ask.result
 
-You mark Calatu on the map.
+A water carrier pauses to show you his chart for Calatu. As you copy the course he dots in every spot where you can get fresh water ashore.
 
 ## port.muscat.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.muscat.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your day's pay the carrier returns with an empty pole and half a jar of cool water for you.
 
 ## port.muscat.later
 
@@ -71,7 +71,7 @@ A different tune
 
 ## port.muscat.scene
 
-A jar squeaks every time it rises. The carrier blames the pole, the sailor a cracked base. They stand frozen on the plank with half a jar of water.
+A jar squeaks on the gangplank. Fearing cracked jars and no water at sea the skipper offers pay to test every one. The carrier won’t unload. “My pole squeaks even empty. Hoist the jar alone on a rope and hear who sings!” The line grows behind him.
 
 ## port.muscat.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 29 silver
 
 ## port.muscat.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays for the cotton. With the pad wrapped the carrier tries the pole on both shoulders. “I can use either one now.”
 
 ## port.muscat.story
 
 The singing jar
 
 ## port.muscat.terms
+
+The water carrier's shoulder pad is soaked. The keeper promises dry cotton to wrap it before his next load.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

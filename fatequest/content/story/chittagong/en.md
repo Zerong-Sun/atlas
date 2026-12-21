@@ -39,7 +39,7 @@ Ask the way to Satgaon
 
 ## port.chittagong.ask.result
 
-You mark Satgaon on the map.
+A porter counts the loads inland before drawing the way to Satgaon. You note the cost in a corner. “Remember the empty bags have to come back.”
 
 ## port.chittagong.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.chittagong.labor.result
 
-Your pay sits on the scales at closing.
+A day's weighing grain earns you a silver. The ducks queue all day too, then follow the lad with the broom out back.
 
 ## port.chittagong.later
 
@@ -71,7 +71,9 @@ The wrong escort
 
 ## port.chittagong.scene
 
-Ducks follow a porter outside the grain store. Every ten steps he turns to curse them. Rice keeps trickling from his sack.
+Ducks follow a porter. At every turn to scold them his sack leaks rice. “They’re pecking my shoes! I checked, the mouth’s tied tight!”
+
+You show him the split bottom. He’ll pay for sewing. More sacks behind are leaking too. Mats could catch the grain.
 
 ## port.chittagong.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.chittagong.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays and passes the cloth to a lad who starts stitching at once. After a long wait the ducks go next door.
 
 ## port.chittagong.story
 
 Mouth down
 
 ## port.chittagong.terms
+
+Ducks have followed a trail of grain right into the store. The keeper calls for cotton to mend the sacks.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

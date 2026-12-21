@@ -2,30 +2,31 @@
 unit: florence
 lang: zh
 source: en
-source_rev: 1980a237bd09
+source_rev: b15eeed71bf6
 status: draft
+
 stamps:
   city.florence.market.desc: 7e91fb0a2237
   city.florence.market.name: b3ae2cee19a3
   city.florence.name: 544c789e852c
   port.florence.act0: 31d8966617ea
-  port.florence.act0.result: fc3c3f0d00a1
+  port.florence.act0.result: 123e5584497c
   port.florence.act1: 9a357de4b24b
   port.florence.act1.result: 42619a3061fe
   port.florence.ask: 745b004e4660
-  port.florence.ask.result: 9f0fc0d20831
+  port.florence.ask.result: d7c1c1994118
   port.florence.finish: 17956aede08f
   port.florence.finish.result: a96bc98706e2
   port.florence.labor: f260ca61b998
-  port.florence.labor.result: 20b9bd59f382
+  port.florence.labor.result: 2f426b9824db
   port.florence.later: 5d380ad71df3
   port.florence.order: ccc80a44359e
   port.florence.return: 44e487b5a8cb
   port.florence.scene: a9519ef16829
   port.florence.sell: 44c0f8157bde
-  port.florence.sell.result: c61f1c463b60
+  port.florence.sell.result: a2777b3528a4
   port.florence.story: dd2ff633e4ef
-  port.florence.terms: a3bede0a10d7
+  port.florence.terms: b81e35ae4b2d
 ---
 
 ## city.florence.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.florence.act0.result
 
-旧信上的羊尾一年比一年短。最新那封还说，刻印人为了添一行字，又把尾巴刻短了。掌柜看了日期，把工钱交给老妇。
+旧信上的羊尾一年比一年短。最近刻印人为添一行字，又削短一截。柜员把三张印样依次贴进账簿，付了你查信的钱。老妇领回工钱，临走在最短那截尾巴上点了一下。“明年别忘了看这页。”
 
 ## port.florence.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.florence.ask.result
 
-你在图上标出了比萨。
+柜员翻出一张从比萨寄来的汇信，背面竟画了沿河走法。“他怕我收不到钱，连去哪儿找他都画好了。”你把路抄进图里。
 
 ## port.florence.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.florence.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你守了一天秤，柜员把工钱推来，字据上还留着两枚淡蓝的指印。
 
 ## port.florence.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.florence.sell.result
 
-掌柜划掉了这笔订单。
+你把纸递到柜员手上，掌柜付过钱，抢在蓝指头落下前替他把纸铺平了。
 
 ## port.florence.story
 
 墨水里的羊
 
 ## port.florence.terms
+
+染坊送来的货单洇成一团，柜员张着两根蓝指头请掌柜赶紧买纸重抄。
 
 只收一份纸，验过货，当面付 20 银。若没带货，替铺子看一天秤也能领 1 银。

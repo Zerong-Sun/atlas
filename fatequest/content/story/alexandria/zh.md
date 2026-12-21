@@ -2,7 +2,7 @@
 unit: alexandria
 lang: zh
 source: en
-source_rev: dc6ac828148d
+source_rev: 281277655a9c
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -15,7 +15,7 @@ stamps:
   city.alexandria.name: 39ae78ec341c
   ev.alexandria.entry.choice.look: 618e2d560741
   ev.alexandria.entry.choice.pass: f80f69516c4c
-  ev.alexandria.entry.body: 8c953b29926e
+  ev.alexandria.entry.body: a1d050045175
   ev.alexandria.entry.title: fe2f3453e5f6
   ev.ev_alexandria_entry.choice_1_result: fed2c4c80b68
   ev.ev_alexandria_entry.choice_2_result: 06813ea51871
@@ -42,6 +42,8 @@ stamps:
 三个人同时回头。
 
 扛箱子的脚夫凑近你：“瞧见穿蓝袍的没有？要去伯利恒，得跟他的车。照这么漏下去，今天怕是走不成了。”
+
+脚夫指给你看通往城门的路。“躲开那几只秤盘。想讨口饭吃，门口倒有个熟人。”
 
 ## ev.alexandria.entry.title
 

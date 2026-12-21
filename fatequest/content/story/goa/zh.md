@@ -2,8 +2,9 @@
 unit: goa
 lang: zh
 source: en
-source_rev: 243985049ca1
+source_rev: 696d5a6935f7
 status: draft
+
 stamps:
   city.goa.market.desc: 1f3375ce57e4
   city.goa.market.name: 29b0a0df0e31
@@ -11,21 +12,21 @@ stamps:
   port.goa.act0: d819ae6add79
   port.goa.act0.result: 5ba96550c427
   port.goa.act1: f2468f203c5a
-  port.goa.act1.result: 0ff9395bb304
+  port.goa.act1.result: bd1c8f46bb31
   port.goa.ask: e84eeaa55e90
-  port.goa.ask.result: ce8cd6e79a33
+  port.goa.ask.result: 9c8bed8a0f67
   port.goa.finish: b84e9fdd511d
   port.goa.finish.result: 4612839b3504
   port.goa.labor: f260ca61b998
-  port.goa.labor.result: 20b9bd59f382
+  port.goa.labor.result: a89f4f8ec67d
   port.goa.later: 74ffa52692a4
   port.goa.order: 8c384ea3203c
   port.goa.return: 7b5e84ea5cc3
   port.goa.scene: d82a79219b33
   port.goa.sell: ad3319a9541f
-  port.goa.sell.result: c61f1c463b60
+  port.goa.sell.result: 4a5b9819448c
   port.goa.story: 46024263062c
-  port.goa.terms: 25f47660d0e0
+  port.goa.terms: bc8eeeaa1001
 ---
 
 ## city.goa.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.goa.act1.result
 
-到傍晚，另一头也挂起一块红布。最后一船粮摸黑都找到了岸。
+仓主叫人在粮仓门口挥红布，掌舵人这才看明白，从水上数第三棵是村口，从村口数第三棵才到粮仓。傍晚两边都挂起红布，最后一船也靠对了岸。
 
 ## port.goa.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.goa.ask.result
 
-你在图上标出了霍纳瓦尔。
+运粮的小船领你绕到岛后。船老大指着一条宽水道，在图上替你把通往霍纳瓦尔的航线从这一头接了出去。
 
 ## port.goa.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.goa.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你替铺子称了一天货，领钱时泡湿的那筐姜已切成薄片，整整齐齐摆在架子上晾着。
 
 ## port.goa.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.goa.sell.result
 
-掌柜划掉了这笔订单。
+他把姜一掰，闻过断口就付清货款，又亲自把筐抬上高架。
 
 ## port.goa.story
 
 倒着看的渡口
 
 ## port.goa.terms
+
+河口卸下来的姜有一筐泡了水，掌柜急着找一份干爽的补齐给远船的货。
 
 只收一份生姜，验过货，当面付 13 银。若没带货，替铺子看一天秤也能领 1 银。

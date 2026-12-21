@@ -33,4 +33,4 @@ Buy sailing times
 
 ## ev.ev_unique_caiju.choice_b_result
 
-A moon marks the last boat.
+The ferryman draws a moon by the last crossing to Chinghianfu. “Look for this mark. After dark, find her below the granary.”

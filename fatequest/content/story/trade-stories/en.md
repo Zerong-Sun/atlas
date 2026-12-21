@@ -15,7 +15,7 @@ Two little pairs sit together on the sill at dawn.
 
 ## trade.battuta.cash.body
 
-The innkeeper spots the shoe and points to a cot. “My boy can sleep beside me.”
+The keeper counts twelve names in your letter. “And this little shoe?” He looks at the child and draws back a curtain. “My son can sleep with me. That leaves this cot free. Here’s your fee.”
 
 ## trade.battuta.cash.title
 
@@ -55,7 +55,7 @@ You measure the mats and take the knotted string to the next town.
 
 ## trade.battuta.open.body
 
-Pilgrims ask you to carry a booking. At the twelfth name a small hand goes up behind an adult.
+A party of pilgrims needs beds in the next town. Twelve names, then a small hand goes up. “Mother says I take up no room.” She lifts him, trailing a little mat. Book twelve places by the list or bargain for the whole party?
 
 ## trade.battuta.open.title
 
@@ -75,7 +75,7 @@ The child asks for the string and measures each mat again.
 
 ## trade.battuta.share.body
 
-The courtyard fits every mat with room to spare. The keeper agrees to one price.
+Lay out the knotted cord in the yard. Twelve mats fit with half a space left by the wall. The child sits right down. The keeper quotes a single price. You’re owed a share of the savings.
 
 ## trade.battuta.share.title
 
@@ -99,7 +99,7 @@ On the third evening the keeper lends out his own stool.
 
 ## trade.battuta.work.body
 
-Some guests leave before light. Others need quiet. The innkeeper has beds for both.
+The keeper hands you the room tags. Some guests want a dawn call. Parents with babies dread a knock at night. “Settle the late arrivals today or plan the beds for the next few nights?”
 
 ## trade.battuta.work.title
 
@@ -115,7 +115,7 @@ He sends the porters together next time.
 
 ## trade.cartographer.cash.body
 
-The client pokes a finger through the paper. “Must we build another bridge?”
+The employer puts a finger through each hole. “Both men claim a bridge toll. Must I build another bridge?” He files both accounts and offers the copying fee.
 
 ## trade.cartographer.cash.title
 
@@ -155,7 +155,7 @@ They walked opposite ways. You add arrows for inspection in the next town.
 
 ## trade.cartographer.open.body
 
-Two porters poke holes in a map. One puts the bridge before the mill, the other beyond it.
+The post house offers a reward for correcting a freight map. Two porters poke holes in it, one before the mill and one after. Each swears that’s the bridge. The employer in the next town pays for a copy and more for an answer.
 
 ## trade.cartographer.open.title
 
@@ -175,7 +175,7 @@ He turns the sheet and walks it once more.
 
 ## trade.cartographer.share.body
 
-The client traces both arrows and takes the reward off its hook.
+The employer traces both arrows. “One bridge. Come from the other end and the order reverses.” He takes down the purse and asks you to show the drivers the return trip.
 
 ## trade.cartographer.share.title
 
@@ -199,7 +199,7 @@ Drivers lay out the forks in beans. One sticks to your sole.
 
 ## trade.cartographer.work.body
 
-A driver unfolds his oilcloth. The deepest crease runs through a fork.
+A fold has worn away a fork on the drivers’ oilcloth map. “We have to wait there for someone to ask.” Trace the old lines today or bring in drivers from both roads for a longer survey.
 
 ## trade.cartographer.work.title
 
@@ -215,7 +215,7 @@ The healer catches the cart and asks where the boy sleeps. His father draws the 
 
 ## trade.healer.cash.body
 
-The carter brings a toy horse. “He still coughs. I need someone to sit up with him.”
+The driver returns as promised with a wooden horse from the boy. Behind the curtain the child is still coughing. “Another sleepless night. Is there anyone here who can watch him?” You have your notes from the inn.
 
 ## trade.healer.cash.title
 
@@ -255,7 +255,7 @@ The boy points under his bed. Someone hides a smoking brazier there each night. 
 
 ## trade.healer.open.body
 
-A carter pushes coins across the inn table. “Listen to my boy cough. Come morning he’s fine.”
+At the inn a driver pushes coins across the table. “Listen to my boy’s cough. It’s gone by dawn.” The child peers over the blanket when his father goes to close the window. The caravan leaves in two nights. How long can you stay?
 
 ## trade.healer.open.title
 
@@ -275,7 +275,7 @@ The horse tips over. The boy helps collect every coin.
 
 ## trade.healer.share.body
 
-“This time Father woke me.” The boy yawns. His father balances your fee on a toy horse.
+You took turns watching for two nights after the brazier was removed. The boy greets you with a yawn. “This time Father kept waking me up to ask if I was asleep.” His father balances your fee on the toy horse.
 
 ## trade.healer.share.title
 
@@ -299,7 +299,7 @@ No one knocks the third night. At dawn a bowl of hot porridge waits outside.
 
 ## trade.healer.work.body
 
-The innkeeper rattles room tags. “By the room, or will you stay for the night rounds?”
+Illness has brought callers to the wrong room twice at night. The keeper wants a separate list for night visits. “See today’s callers or stay for three days?”
 
 ## trade.healer.work.title
 
@@ -315,7 +315,7 @@ He weighs the page down with pepper to count your fee.
 
 ## trade.merchant.cash.body
 
-The partner tips out one last handful. “Where does this go?”
+The partner checks the signed ledger and shakes another handful from the cracks. “Where do we put these? Count them as lost and I’ll be paid twice.”
 
 ## trade.merchant.cash.title
 
@@ -355,7 +355,7 @@ You seal and weigh the pepper in barrels for the next town.
 
 ## trade.merchant.open.body
 
-Pepper rolls from a sea trader’s chest to your feet. He has no time even for a broom.
+Pepper trails from a split chest. The merchant must account to his partner in the next town for every ounce lost. “Witness the loss for me. Or save the pepper and we’ll split what I’d have had to pay.”
 
 ## trade.merchant.open.title
 
@@ -375,7 +375,7 @@ The partner splits the chest for a barrel rack.
 
 ## trade.merchant.share.body
 
-The seals hold. Only a few grains on the scale are missing.
+The seal holds. Compared with the starting weight, only a few grains rolling on the pan are missing. The partner strikes out the loss and weighs out your share.
 
 ## trade.merchant.share.title
 
@@ -399,7 +399,7 @@ The last parcel wedges in. Everyone volunteers to pay you.
 
 ## trade.merchant.work.body
 
-Small lots crowd the warehouse. Separate freight costs too much. Mixed loads go astray.
+Small parcels wait at the depot. Separate carts cost too much, one cart risks a mix-up. “I can pay you to sew tags for this lot,” says the keeper. “Pack the whole cart and we could halve the fare.”
 
 ## trade.merchant.work.title
 
@@ -415,7 +415,7 @@ He nods and moves his line to the margin.
 
 ## trade.pilgrim-scholar.cash.body
 
-The teacher fills the gap but cannot sing the ending in tune.
+The teacher fills the blank in your copy. Three times he misses the tune. “Should I really teach them my line? They sing better than I do.”
 
 ## trade.pilgrim-scholar.cash.title
 
@@ -455,7 +455,7 @@ You mark the pauses and take down his grandfather’s home town for the next sch
 
 ## trade.pilgrim-scholar.open.body
 
-A student stops you. “My teacher says a line is missing. Grandfather always stopped here.” He sings it.
+A school wants an old song for its reader. “Teacher says a line’s missing,” a pupil says. “Grandfather always stopped here.” He sings, takes a breath and falls silent. A teacher in the next town wants a copy to compare.
 
 ## trade.pilgrim-scholar.open.title
 
@@ -475,7 +475,7 @@ The pupils make copies and take sides along the wall.
 
 ## trade.pilgrim-scholar.share.body
 
-The teacher knows the village. “The far bank sings the answer.” His pupils sing back over the wall.
+The teacher knows the village. “One bank leads, the other answers.” Pupils next door pick up the line through the wall at the very breath you marked. Two fees lie on the table.
 
 ## trade.pilgrim-scholar.share.title
 
@@ -499,7 +499,7 @@ Both masters hear the final reading without interrupting.
 
 ## trade.pilgrim-scholar.work.body
 
-Two books lie in the light. Same pages, different pauses.
+The words in two books match, but moving a pause reverses who owes whom a donkey. The students want a reading. Both teachers want a record of the differences.
 
 ## trade.pilgrim-scholar.work.title
 
@@ -515,7 +515,7 @@ He pockets his deposit and sends a trial order.
 
 ## trade.polo.cash.body
 
-The buyer likes your cuff but wants a guarantee the whole bolt matches.
+The buyer likes the pale red sewn to your cuff. He pushes a deposit towards you and taps the words “same colour throughout”. You’ve seen the centre. An inch can’t speak for a bolt.
 
 ## trade.polo.cash.title
 
@@ -555,7 +555,7 @@ He shuts his eyes in pain. You cut another sample for the next town.
 
 ## trade.polo.open.body
 
-A dealer offers an inch of silk to price abroad. In daylight the red has two shades.
+A silk dealer wants an inch of red cloth priced in another town. Unrolled in the sun, the bolt turns from pale to deep red. “A fee for asking. Find buyers for both reds and you get a share.”
 
 ## trade.polo.open.title
 
@@ -575,7 +575,7 @@ The dealer sends one line. “Cut straighter next time.”
 
 ## trade.polo.share.body
 
-A tailor wants pale lining, a hatter dark red. Together they take a bolt.
+You lay both samples on the table. A tailor takes the pale red for linings, a hatter the dark. Together the orders cover the bolt. The dealer has set aside your commission.
 
 ## trade.polo.share.title
 
@@ -599,7 +599,7 @@ The lowest bolts show watermarks. The seller revises the price himself.
 
 ## trade.polo.work.body
 
-The buyer lifts a corner. “Top layer, or all the way down?”
+The silk bundles drip as they come off the boat. The seller will open them, but the buyer has a cart to catch. “Sample the top or check every bundle? I pay commission on flaws you find.”
 
 ## trade.polo.work.title
 
@@ -615,7 +615,7 @@ He makes the errand boy recite it all the way to her door.
 
 ## trade.scribe.cash.body
 
-The clerk holds your tracing to the window. Half the word for surety shows through. “I owe her a letter.”
+Light through the tracing shows part of “surety”. The neighbour’s name is in the borrowers’ book. “We billed the wrong person. She needs that in writing,” says the clerk.
 
 ## trade.scribe.cash.title
 
@@ -655,7 +655,7 @@ She trims the edge. “Match that cut to the stub in the next town.”
 
 ## trade.scribe.open.body
 
-A widow turns a note over. “My husband stood surety. How did he become the debtor?” Ink has bled through one word.
+A widow has received a demand for payment. Ink obscures the word before her husband’s name. “He stood surety for a neighbour. How did he become the borrower?” She needs a tracing or the cut edge checked against the branch office’s copy.
 
 ## trade.scribe.open.title
 
@@ -675,7 +675,7 @@ You write down the weight. This time he checks the back first.
 
 ## trade.scribe.share.body
 
-The torn edges fit. The clerk produces a silver pin her husband left in pledge.
+The cuts match. The original names her husband as guarantor. The loan is paid. The clerk retrieves a silver pin. “Her pledge. The extra storage fees go back too. Your share as agreed.”
 
 ## trade.scribe.share.title
 
@@ -699,7 +699,7 @@ Rent was collected twice. A tenant reads the refund slip three times at the door
 
 ## trade.scribe.work.body
 
-Two piles await. One needs copying. In the other, even the owner has lost track of who owes whom.
+Today’s receipts need copying. Older contracts include demands on paid debts. “By the sheet, or a share of every overcharge you find?” The clerk offers you his seat.
 
 ## trade.scribe.work.title
 
@@ -715,7 +715,7 @@ The horse still chews grass. The buyer smiles at your note.
 
 ## trade.steppe.cash.body
 
-The buyer waits with your note. The slow horse is missing but its bell is close.
+“Only the leader timed? That explains the wait.” The last horse is still out of sight but its bells are near. The buyer lays your fee on the threshold and asks you to wait.
 
 ## trade.steppe.cash.title
 
@@ -755,7 +755,7 @@ You lead with the slow horse. The count comes in the next town.
 
 ## trade.steppe.open.body
 
-A dealer wants a pace trial. The lead horse is back. The last is still grazing.
+A dealer needs an arrival time for the buyer. The lead horse has finished a circuit. The last is still grazing. “Time the fastest for a day’s pay. Bring them in together for a reward.”
 
 ## trade.steppe.open.title
 
@@ -775,7 +775,7 @@ He lets the lead horse carry your purse over.
 
 ## trade.steppe.share.body
 
-The buyer counts reins and asks for the straggler. You point to the leader.
+The whole string arrives together. Which one was the laggard? You point to the leader. “At his pace, nobody has to stop and wait for him.” The buyer unties his purse.
 
 ## trade.steppe.share.title
 
@@ -799,7 +799,7 @@ The eager ones leave first. The foals rest until noon.
 
 ## trade.steppe.work.body
 
-Some hurry to market. Others have foals. The leader wants a timetable.
+Market folk need to arrive by noon. The foals need frequent rests. The leader asks for an estimate and points to a fork. “If we split up, can you guide both groups through?”
 
 ## trade.steppe.work.title
 
@@ -815,7 +815,7 @@ The clerks laugh. Next time the sacks go on the table first.
 
 ## trade.translator.cash.body
 
-The owner recognises the small sack. “Children carry those. Who used it for trade?”
+The owner recognises the smaller sack. “That’s for children to carry. Who trades by that measure?” Both porters wait for your translation, one hiding a small sack and one clutching a large one.
 
 ## trade.translator.cash.title
 
@@ -855,7 +855,7 @@ They borrow scales. You read the weights twice for settlement in the next town.
 
 ## trade.translator.open.body
 
-Half a cart missing, says the buyer. Ten sacks delivered, says the seller. You ask for empties. Two small ones fit in the big one.
+The buyer is half a cart short. The seller swears he sent ten sacks. You ask each for an empty sack. Two small ones fill one large. The owner in the next town expects the goods and an explanation.
 
 ## trade.translator.open.title
 
@@ -875,7 +875,7 @@ The driver rattles it off. You translate just as fast and hold out your hand.
 
 ## trade.translator.share.body
 
-Weighed out, the remainder fits on the last cart. The owner returns a hired donkey.
+You read out the departure weights. Both parties weigh and repack the load. The last of it fits on the cart. The extra donkey goes back and the saved hire is yours to share.
 
 ## trade.translator.share.title
 
@@ -899,7 +899,7 @@ The seller stops you at the first line. Damaged goods, yes. Used goods, no.
 
 ## trade.translator.work.body
 
-Both ends of the counter beckon. One wants a price, the other a return agreement.
+Both ends of the counter beckon. The buyer wants a price. The seller found used goods among yesterday’s damaged returns and wants terms in writing. Each is counting on your translation.
 
 ## trade.translator.work.title
 

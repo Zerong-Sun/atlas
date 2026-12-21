@@ -2,8 +2,9 @@
 unit: lahore
 lang: zh
 source: en
-source_rev: 612be628169f
+source_rev: 51626816fe12
 status: draft
+
 stamps:
   city.lahore.market.desc: 1030f832a86c
   city.lahore.market.name: 2ebe413f57f9
@@ -13,19 +14,19 @@ stamps:
   port.lahore.act1: 5a802b3dea4b
   port.lahore.act1.result: 2315a4cbc308
   port.lahore.ask: 1b1bfd052674
-  port.lahore.ask.result: f3f481693a43
+  port.lahore.ask.result: 5cd6d607657d
   port.lahore.finish: cdfc429fcec5
   port.lahore.finish.result: b5212aa6c584
   port.lahore.labor: f260ca61b998
-  port.lahore.labor.result: 20b9bd59f382
+  port.lahore.labor.result: c51a4beabb71
   port.lahore.later: e897ca0d56de
   port.lahore.order: 4794dd906f6a
   port.lahore.return: 8f1c5801bff1
-  port.lahore.scene: d0abc4d80c61
+  port.lahore.scene: 18fdcc3018de
   port.lahore.sell: e8c31c2c9513
-  port.lahore.sell.result: c61f1c463b60
+  port.lahore.sell.result: 30a333ee772e
   port.lahore.story: 293f1a15d135
-  port.lahore.terms: 3ed63c9fde1e
+  port.lahore.terms: 7c99a264bd37
 ---
 
 ## city.lahore.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.lahore.ask.result
 
-你在图上标出了木尔坦。
+你等到裤脚还湿着的车夫，听他讲清去木尔坦的渡口。画到浅滩，他把自己刚拧出来的那摊水也指给你看。
 
 ## port.lahore.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.lahore.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你在秤边忙了一天。领钱时，赶车人已裹着新毯子坐在门口晒旧衣。
 
 ## port.lahore.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.lahore.scene
 
-一名赶车人拿湿衣裳往路牌上拧水。“谁写的齐膝深？”摊主看看他的腰，又看看自己长过他一截的腿。
+赶车人拿湿衣裳往路牌上拧水。“谁写的齐膝深？我腰带都湿了！”
+
+摊主比他高出一头，嘀咕说昨天自己走过，也许夜里又涨了水。车行肯出钱请人量到日落，赶路的却等不了，得先给他们留个醒目的提醒。
 
 ## port.lahore.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.lahore.sell.result
 
-掌柜划掉了这笔订单。
+赶车人把毛呢披在肩上试了试，掌柜数清现钱给你。他拢紧两头，终于肯从炉子旁挪开。
 
 ## port.lahore.story
 
 昨日的浅滩
 
 ## port.lahore.terms
+
+赶车人落了水，湿衣能拧干，丢在水里的那条毛毯却得另做一条。
 
 只收一份毛呢，验过货，当面付 38 银。若没带货，替铺子看一天秤也能领 1 银。

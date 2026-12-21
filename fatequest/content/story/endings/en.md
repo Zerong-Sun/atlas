@@ -58,9 +58,9 @@ The Traveller Who Returned to the Starting City
 
 ## end.returned.epilogue
 
-You return to {start} and spread the papers you carried back across a table. The names of the {cities} cities you passed through fill the paper. Beside them are the names of people who showed you the way. The writing grows so small that even you must lean close to read it.
+Back in {start}, pages naming {cities} towns cover the table. Everyone looks for the great capital except a child tracing the ink backwards. “Coming out of this house, which way do I turn first?”
 
-Everyone gathers around the map and starts asking for directions. At one place you pull out an old note a local gave you. The well and city gate are still clear in the drawing. You flatten the sheet so the people at the table can see it.
+The route begins at the gate. All that distance and the first few steps are missing. The two take a lamp, walk the lane and draw it on page one.
 
 ## end.stayed.name
 
@@ -68,9 +68,9 @@ The Traveller Who Stayed
 
 ## end.stayed.epilogue
 
-Someone knocks on your door and asks whether you can help a new traveller find a room. You put on your coat and take him through the familiar streets of {lastCity}. The innkeeper waves from behind the counter. He still remembers when you first came in to ask the price of a room. By now you have passed through {cities} cities.
+A knock at the door. A newcomer needs lodgings. After {cities} towns, the old guest knows the lanes of {lastCity} well enough to lead the way to that first inn. The keeper remembers how long the two once spent gesturing over the price of a bed.
 
-The traveller asks where you came from. You tell him about the day you first set out. The innkeeper brings hot water, and you sit and talk. Before dark, you show the traveller which gate he needs in the morning.
+Two fingers go up. The old guest writes a price and draws a stove. “Two nights. Breakfast included.” On the way out the keeper hands over the keys. “Can I leave the place with you tomorrow morning?”
 
 ## end.witness.name
 
@@ -78,9 +78,9 @@ The Traveller Who Remembers the Roads
 
 ## end.witness.epilogue
 
-Someone asks you about the roads. You open your travel book. The column for long journeys reads: {longestRoute}. You remember the carts you rode in, the courtyards where you stayed, and the names of the people who sold water by the road. You are still talking when the light fades. These are the notes you gathered while passing through {cities} cities.
+The longest entry reads “{longestRoute}”. After tales of {cities} towns a listener points out a crossing with a new bridge. “But the ferry fare had doubled when I went,” objects someone opposite.
 
-Others at the table bring out their own notes. One adds a crossing you never saw; another says a bridge has been repaired. You ask them to put their names and dates by their marks on the map. The next traveller who asks can see when each piece of news was heard.
+Their crossing dates are three years apart. From then on anyone adding a bridge must leave a name, a date and the toll paid that day.
 
 ## end.markets.name
 
@@ -88,9 +88,9 @@ The Trader
 
 ## end.markets.epilogue
 
-Your ledger has needed more than one new cover. You turn to the page for expenses and show it to a young person beside you. You also recorded the bridge toll and the extra cart hired after a day of rain. Those notes accompanied you through {cities} cities.
+The merchant’s books have worn through several covers in {cities} towns. “Find our best journey.” A new assistant points at a sale. Before the figure can be read out, a slim book lands beside the first.
 
-They ask why this page has so much detail. You ask them to add up the costs. They stop at the bridge toll and ask whether you worried about running short of travel money. You show them the note you made about the rain, and they return to the figures.
+Tolls, extra carts in rain, meals and beds. At lamplight the assistant turns back to page one. “Could we bind these together?” Next morning the counting room needs a needle.
 
 ## end.no_return.name
 
@@ -98,9 +98,9 @@ The Traveller Who Kept Going
 
 ## end.no_return.epilogue
 
-After leaving {start}, you pass through {cities} cities. When you reach {lastCity}, an innkeeper puts your wet bag beside the fire to dry. You pay for your room and ask when the next group of travellers leaves.
+From {start} through {cities} towns to a soaking arrival in {lastCity}. The innkeeper dries the clothes and opens the register. “Tomorrow’s caravan needs a guide. One more stretch?”
 
-The innkeeper writes your name in his book and draws the way out from the inn. In the morning he sees you set out with the others. Months later another traveller asks about the same road. The innkeeper opens the book to that page and draws the turning again.
+Before dawn the shoes are gone from the hearth. Months later another guest asks the way. Inside the register is a letter sent back from the road. “Round the first bend, take off your shoes. The river is deeper this time.”
 
 ## end.cartographer.name
 
@@ -108,9 +108,9 @@ The Mapmaker
 
 ## end.cartographer.epilogue
 
-The paper proves too short. You join two sheets and mark a well and a fork beside the seam. The column for long journeys in your travel book reads: {longestRoute}. You have carried this map through {cities} cities, adding new marks as you went.
+After {cities} towns it takes two sheets to hold the map. The longest crossing reads “{longestRoute}”. A well appears twice at the seam. “No water in either,” says a driver. “That well’s filled in. The new one is behind the mill.”
 
-A driver who comes to see the map says one of the wells has been sealed. He shows you a new one, and you put the date beside your correction. Before the next caravan leaves, its driver borrows the map and promises to write any changes he finds on the back.
+They go out to check. On their return the new well gets a date and the old one a spade. The driver adds a man holding it. “Ask him if it moves again.”
 
 ## end.diviner.name
 
@@ -118,9 +118,9 @@ The Diviner
 
 ## end.diviner.epilogue
 
-At an inn, a traveller is worried about tomorrow's journey and asks you to sit with him. You clear the table and ask what he wants to know. As you passed through {cities} cities, you learned several ways of divining; one may help him think through this journey.
+After {cities} towns and several ways of divining, here is a first. A guest sets out three sets of tools at once. “Which will tell me if I can catch the morning ferry?”
 
-As you work through the method you learned, you tell him who taught it to you. Outside, a driver is putting away the harness. The traveller writes down your words, then goes to speak to him about their departure time.
+The diviner asks him to write the question down. On the third attempt it reads, “Will the driver leave a little early?” A harness jingles outside. He goes to ask and comes back with two tickets. “One for the person who sat with me all this time.”
 
 ## end.lay_down.name
 
@@ -128,6 +128,6 @@ A Rest from the Road
 
 ## end.lay_down.epilogue
 
-You close your travel book. There is a little space on the last page. One day, if another place calls to you, you can write its name there.
+Before the journal closes, one last entry from the ledger. Best trade, {richestTrade}. The next line should say where to go tomorrow. The pen hovers and leaves a dot.
 
-You glance at the ledger beside you and think of the trades along the way: {richestTrade}. A driver outside is feeding his horse. You roll up the map on your desk and put it back in your bag. That is enough for today.
+A driver calls to ask about saving a seat. The writer rinses the pen and opens the window. “Let me sleep in tomorrow. When I set off again, the road can start from that dot.”

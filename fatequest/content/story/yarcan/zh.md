@@ -2,7 +2,7 @@
 unit: yarcan
 lang: zh
 source: en
-source_rev: b642c1f5c198
+source_rev: 56cd8e9d3fe4
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.yarcan.name: 1525829e3200
   ev.yarcan.entry.choice.look: 5e9f5a080b99
   ev.yarcan.entry.choice.pass: c2305343d706
-  ev.yarcan.entry.body: f78e6d70b3dc
+  ev.yarcan.entry.body: 33b8bf1e0a66
   ev.yarcan.entry.title: a9b8a13fb663
   ev.ev_yarcan_entry.choice_1_result: 0c11e79644c8
   ev.ev_yarcan_entry.choice_2_result: df47aff644ea
   ev.yarcan.site_gap.title: 838e5c8b31b7
-  ev.yarcan.site_gap.body: 4147f8d6f140
+  ev.yarcan.site_gap.body: a5fe35de38e1
   ev.yarcan.site_gap.choice.route: fa4484984ff5
   ev.ev_yarcan_site_gap.choice_1_result: 48e1d2c6b682
   ev.yarcan.site_gap.choice.interact: 83cb64f24009
   ev.ev_yarcan_site_gap.choice_2_result: 0c9297744610
   ev.yarcan.loomreed.title: f33fae5fffa6
-  ev.yarcan.loomreed.body: 7a5f22e9e9fd
+  ev.yarcan.loomreed.body: 314b47d79331
   ev.yarcan.loomreed.choice.buy: d601b9395be2
   ev.yarcan.loomreed.result.buy: 7d80c278c052
   ev.yarcan.loomreed.choice.letter: 5aa7daf134e2
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.yarcan.entry.body
 
-叶尔羌人邀外客到树下分葡萄。果园主人怕你随手掐掉明年的枝。
+叶尔羌的果农在树底下分葡萄，众人传到你手里，他却盯着你另一只手。“小心头顶那根嫩枝，留着明年结果的。想尝哪一串你指，我来剪。”
 
 ## ev.yarcan.entry.title
 
@@ -66,7 +66,9 @@ stamps:
 
 ## ev.yarcan.site_gap.body
 
-果园主从同一棵树摘下酸甜两种果子。
+果园主的两个孩子各摘一个果子，一个嫌酸，一个说甜。你顺着他们指的树枝看过去，两根枝条都长在同一棵树上。
+
+“仔细瞧，树皮上还留着我去年绑线的印子。”
 
 ## ev.yarcan.site_gap.choice.route
 
@@ -90,7 +92,9 @@ stamps:
 
 ## ev.yarcan.loomreed.body
 
-迪拉拉的织筘断了一片，花边跟着开叉。
+织机上排线的竹筘断了一齿，两根线挤到一处，花边开了叉。买主今天就来取货，迪拉拉的妹妹已经把坏的那截剪了下来。
+
+“我去给他看。他若不肯多等，咱们还差一银才买得起新筘。”
 
 ## ev.yarcan.loomreed.choice.buy
 

@@ -23,7 +23,7 @@ Carry the replies up and down the hill
 
 ## port.genoa.act0.result
 
-You pass the letter through a back window. The dog guards the front until all three agree to sail tomorrow.
+With the dog guarding the front you pass the letter in through the back. Two more trips and all three sign for tomorrow morning. The boy splits off two silver. “You rest. My last run’s to the bakery.”
 
 ## port.genoa.act1
 
@@ -39,7 +39,7 @@ Ask the way to Milan
 
 ## port.genoa.ask.result
 
-You mark Milan on the map.
+A boy turns your map round and marks three points uphill. “The Milan wagons are at the top. Ran all the way down. Please don't make me go up again today.”
 
 ## port.genoa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.genoa.labor.result
 
-Your pay sits on the scales at closing.
+The merchant pays your day's wage. At the door the boy asks you to sniff the new parcel one last time.
 
 ## port.genoa.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 18 silver
 
 ## port.genoa.sell.result
 
-The buyer crosses the order off the list.
+The keeper bites into a peppercorn and pays. The boy repeats “Pepper” three times and sets off uphill.
 
 ## port.genoa.story
 
 Three owners, one ship
 
 ## port.genoa.terms
+
+The errand boy took the wrong spice uphill. The merchant shelves the returned salt. “Supper's waiting.”
 
 One lot of Pepper wanted. Pay on inspection, 18 silver. A day at the scales pays 1 silver instead.

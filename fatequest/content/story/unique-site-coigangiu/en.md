@@ -15,7 +15,9 @@ Spare oar
 
 ## ev.ev_unique_coigangiu.body
 
-Ten hands wave at a vacant seat.
+Ten people wave at the empty seat on a grain boat. “I need an oarsman for the day! Two silver in wages!”
+
+Nine hands go down. The tenth belongs to a guide. “Paukin? I charge two silver too.”
 
 ## ev.ev_unique_coigangiu.choice_a
 
@@ -31,4 +33,4 @@ Hire a guide
 
 ## ev.ev_unique_coigangiu.choice_b_result
 
-He points out Baoying.
+The guide leads you past the granary to the bank. “Stay on the embankment for Paukin. Don’t follow the porters downhill. They come straight back.”

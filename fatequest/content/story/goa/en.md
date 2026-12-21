@@ -31,7 +31,7 @@ Lend a red cloth to the waiting villagers
 
 ## port.goa.act1.result
 
-By dusk a matching cloth hangs across the creek. Even the last grain boat finds its landing in the dark.
+The keeper has red cloth waved outside. The helmsman sees it now. Counting from the water, the third tree marks the village entrance. Counting from the village, it marks the store. Red cloth at both ends brings the last boat in by dusk.
 
 ## port.goa.ask
 
@@ -39,7 +39,7 @@ Ask the way to Honnavar
 
 ## port.goa.ask.result
 
-You mark Honnavar on the map.
+A grain boat takes you behind the island. The master points out a wider channel and extends the course from there to Honnavar on your chart.
 
 ## port.goa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.goa.labor.result
 
-Your pay sits on the scales at closing.
+After a day's weighing you collect your wage. The wet ginger is in neat slices drying on racks.
 
 ## port.goa.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 13 silver
 
 ## port.goa.sell.result
 
-The buyer crosses the order off the list.
+He breaks a root, smells the cut and pays. Then he lifts the basket onto the high rack himself.
 
 ## port.goa.story
 
 The landings in reverse
 
 ## port.goa.terms
+
+A basket of ginger got soaked at the landing. The keeper needs a dry lot to complete an order for a long voyage.
 
 One lot of Ginger wanted. Pay on inspection, 13 silver. A day at the scales pays 1 silver instead.

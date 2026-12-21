@@ -2,30 +2,31 @@
 unit: cranganore
 lang: zh
 source: en
-source_rev: 2e59b002e491
+source_rev: 16f944bc211f
 status: draft
+
 stamps:
   city.cranganore.market.desc: d64db8ddfd9f
   city.cranganore.market.name: 5861487e1c4a
   city.cranganore.name: 66c75222c612
   port.cranganore.act0: 6e6501ee62c5
-  port.cranganore.act0.result: ba7b03c6f094
+  port.cranganore.act0.result: 09195537f7e2
   port.cranganore.act1: 164fb0b362ce
-  port.cranganore.act1.result: c51075391181
+  port.cranganore.act1.result: 83386a3eb0be
   port.cranganore.ask: e592a6fa8dac
-  port.cranganore.ask.result: 43c546d1144d
+  port.cranganore.ask.result: ba0693f535b4
   port.cranganore.finish: 9da500a044cc
   port.cranganore.finish.result: ffcadda7d3bf
   port.cranganore.labor: f260ca61b998
-  port.cranganore.labor.result: 20b9bd59f382
+  port.cranganore.labor.result: 876134377b0d
   port.cranganore.later: 9292adc67149
   port.cranganore.order: 8c384ea3203c
   port.cranganore.return: c68b7ded7f5e
   port.cranganore.scene: ee4681200cee
   port.cranganore.sell: ad3319a9541f
-  port.cranganore.sell.result: c61f1c463b60
+  port.cranganore.sell.result: 7cd1538206bb
   port.cranganore.story: cc8987a523e7
-  port.cranganore.terms: 25f47660d0e0
+  port.cranganore.terms: a5e320164863
 ---
 
 ## city.cranganore.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.cranganore.act0.result
 
-一圆一方。你把钥匙交给画方孔的弟弟，他开了柜，头一件事便是取出给哥哥的信。
+渡了两个来回，你拿到一圆一方两张锁孔图。船娘付了你两银，把钥匙交给画方孔的弟弟。他开了柜，头一件事便是取出给哥哥的信。
 
 ## port.cranganore.act1
 
@@ -54,7 +55,7 @@ stamps:
 
 ## port.cranganore.act1.result
 
-门锁比钥匙还新。兄弟俩相视一笑，合力抬出了父亲留下的旧柜，请你坐在上头一道回去。
+兄弟当着船娘的面把钥匙轮流试了一遍。方孔那把锁一响，弟弟从柜里取出一封写给哥哥的信。“爹叫你替他回话。纸笔都在我这儿，坐下一起写吧。”
 
 ## port.cranganore.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.cranganore.ask.result
 
-你在图上标出了古里（马拉巴尔）。
+船娘指着岸边的货棚喊了一声，去古里的船家便探出头来。他在你图上补全了到古里（马拉巴尔）的水路。
 
 ## port.cranganore.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.cranganore.labor.result
 
-打烊时，秤盘上放着你的工钱。
+收秤拿工钱时，你先闻到了姜香。摆渡人已经支起了锅，连等船的客人也围过来。
 
 ## port.cranganore.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.cranganore.sell.result
 
-掌柜划掉了这笔订单。
+摆渡人掰下一小块姜闻了闻，接过货就跑。掌柜付清货款，他又跑回来拿落在柜上的那一小块。
 
 ## port.cranganore.story
 
 两岸同姓
 
 ## port.cranganore.terms
+
+河口摆渡人连着两顿只吃白饭，今早特意托人来买生姜配鱼。
 
 只收一份生姜，验过货，当面付 13 银。若没带货，替铺子看一天秤也能领 1 银。

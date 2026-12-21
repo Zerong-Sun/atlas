@@ -2,7 +2,7 @@
 unit: dufar
 lang: zh
 source: en
-source_rev: de384dc41021
+source_rev: e1778004698e
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.dufar.name: 212210c349c8
   ev.dufar.entry.choice.look: f58e65502c7e
   ev.dufar.entry.choice.pass: d051c5d93a57
-  ev.dufar.entry.body: a58e80a0669d
+  ev.dufar.entry.body: 66d64cd854ad
   ev.dufar.entry.title: b8bb9fb5dfeb
   ev.ev_dufar_entry.choice_1_result: c486e374eede
   ev.ev_dufar_entry.choice_2_result: 1874790df4d0
   ev.dufar.site_gap.title: ee32c05115e1
-  ev.dufar.site_gap.body: fd332fca5446
+  ev.dufar.site_gap.body: a88881eb6d7f
   ev.dufar.site_gap.choice.route: 27ed8d69c550
   ev.ev_dufar_site_gap.choice_1_result: d8e3ee3585a2
   ev.dufar.site_gap.choice.interact: 6b9580f87a48
   ev.ev_dufar_site_gap.choice_2_result: cd2a14a9c693
   ev.dufar.sail.title: cb8f85e5a44a
-  ev.dufar.sail.body: db920f944cb0
+  ev.dufar.sail.body: a27e5bdad24d
   ev.dufar.sail.choice.sew: 7a025ae7fcff
   ev.dufar.sail.result.sew: 4f969b3f668d
   ev.dufar.sail.choice.tide: 801293f48d11
-  ev.dufar.sail.result.tide: 64b1d68a0a07
+  ev.dufar.sail.result.tide: 82c21884bd35
 ---
 
 ## city.dufar.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.dufar.entry.body
 
-佐法尔雨雾一来，乳香商把远客请进仓里，唯恐他们把湿气也带进去。
+佐法尔山雾一起，乳香商就催你进仓，又赶紧把你湿漉漉的披风挂在门外。“你淋湿了，借件干衣就好。它淋湿了，买家一掰就知道。”他从袋里拈出一粒给你听。
 
 ## ev.dufar.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.dufar.site_gap.body
 
-树脂黏住了包纸。
+香贩刚拆开一包树脂，包纸就粘成了一团。他怕碎香掉进沙里，忙请你捧着。“我重折一张。这趟送得远，漏一点儿，到地头就只剩张香纸了。”
 
 ## ev.dufar.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.dufar.sail.body
 
-一束光穿过船帆，正照在水手眉心。
+水手趁等潮把旧帆展开查破口，举了半天也没找到。一束光正穿过帆布，落在他眉心。
+
+“船长说谁能找到那个洞，补帆的钱就归谁。你看见没有？”
 
 ## ev.dufar.sail.choice.sew
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.dufar.sail.result.tide
 
-他标出亚丁沿岸藏船的小湾。
+水手拿补帆的布块比成一道小湾。“在亚丁沿岸，我就躲到这道弯里等。涨潮时水漫过湾口这排石头，我才起锚。”

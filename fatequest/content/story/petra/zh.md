@@ -2,7 +2,7 @@
 unit: petra
 lang: zh
 source: en
-source_rev: e153ec62c4dc
+source_rev: 9c72c12b6f1f
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.petra.name: d2bfbb716eec
   ev.petra.entry.choice.pass: 916abb8a01ab
   ev.petra.entry.choice.rest: 8139177e911a
-  ev.petra.entry.body: b0006ec694ce
+  ev.petra.entry.body: 6ce101eef0db
   ev.petra.entry.title: a732a997b1ae
   ev.ev_petra_entry.choice_1_result: 38c9491d6cea
   ev.ev_petra_entry.choice_2_result: b190d2e2cf7b
   ev.gap.petra.scene.title: 2f1b73d028ad
-  ev.gap.petra.scene.body: ebf5e5a95abf
+  ev.gap.petra.scene.body: fd8fb57e2744
   ev.gap.petra.scene.choice.talk: 0e97cf5575f3
   ev.gap.petra.scene.choice.route: 10d41d973143
-  ev.gap.petra.scene.result.talk: 4d8f6b45c012
-  ev.gap.petra.scene.result.route: 1426d486b8b2
+  ev.gap.petra.scene.result.talk: 8a99b7ec69a6
+  ev.gap.petra.scene.result.route: afd664faf20f
   ev.petra.goatbell.title: 558fcbf5e43d
-  ev.petra.goatbell.body: 498155f75ad7
+  ev.petra.goatbell.body: 9929df8811e1
   ev.petra.goatbell.choice.tracks: e6ec82107ebd
   ev.petra.goatbell.choice.wait: 819a8af06ac9
   ev.petra.goatbell.result.tracks: 4fd8a02af183
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.petra.entry.body
 
-佩特拉的石门早就没了门扇。牧人随你往里看，若踩上蓄水池的薄盖，他们会急得直吹口哨。
+佩特拉的石门没了门扇，脚下石板看着也平。你刚走偏半步，牧人就吹响口哨。“靠门边走！中间是蓄水池，盖子薄。里头背阴的石室还空着，羊赶走了就能睡。”
 
 ## ev.petra.entry.title
 
@@ -64,7 +64,9 @@ stamps:
 
 ## ev.gap.petra.scene.body
 
-车轮卡在岩缝里，驴倒走过去了。
+车轮卡在岩缝里。车夫刚把缰绳解开，驴就自己穿过了山隙。里头传来一阵铃响。
+
+“它认得歇脚的院子。你要是跟过去，叫院里的人带根杠子来！”
 
 ## ev.gap.petra.scene.choice.talk
 
@@ -76,11 +78,11 @@ stamps:
 
 ## ev.gap.petra.scene.result.talk
 
-一转弯，石壁后豁然开朗。
+你跟着驴拐过石壁，眼前就是间宽敞的院子。伙计听见车卡住了，抄起门边的木杠。“又是左轮吧？”
 
 ## ev.gap.petra.scene.result.route
 
-你把通往开罗的转弯处记了下来。
+“去开罗的车都从外头绕。退到岔口走宽的那条路。你看看我，光想着少走半里了。”
 
 ## ev.petra.goatbell.title
 
@@ -88,7 +90,9 @@ stamps:
 
 ## ev.petra.goatbell.body
 
-伊南喊破嗓子，灰羊也没应声。
+伊南喊破嗓子，灰羊也没应声。羊铃好端端地挂在门上，底下拴着一缕灰毛。
+
+“昨晚它把全家都吵醒了。我就解了这一次铃！”石缝里传来一声喷嚏。
 
 ## ev.petra.goatbell.choice.tracks
 

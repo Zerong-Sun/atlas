@@ -23,7 +23,7 @@ Fetch the missing mule from the gate
 
 ## port.ragusa.act0.result
 
-The mule already delivered the first salt. You hand over the empty sacks and the captain pays in full.
+At the gate a mule with empty bags begs for beans. You follow it to the store for a receipt. The captain settles up and adds two silver for your trouble. “Have it bring the receipt itself next time.”
 
 ## port.ragusa.act1
 
@@ -39,7 +39,7 @@ Ask the way to Venice
 
 ## port.ragusa.ask.result
 
-You mark Venice on the map.
+The interpreter gets you the course to Venice, then catches your sleeve. “When the captain said eight, did you hear passengers or pack animals? Listen with me.”
 
 ## port.ragusa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.ragusa.labor.result
 
-Your pay sits on the scales at closing.
+You watch the scales and the donkey minds the door all day. You get one silver. It gets a broad new collar.
 
 ## port.ragusa.later
 
@@ -71,7 +71,9 @@ A ninth bell
 
 ## port.ragusa.scene
 
-A captain hired eight pack animals. The drover brings seven and a bell. Asked about the eighth, he points to the gate.
+A captain hired eight animals for salt. The drover brings seven and a loose bell. “Lead mule knows the road even without this. Took the first load into town.”
+
+The captain offers pay for proof. Bring the empty sack or tally each trip as they unload.
 
 ## port.ragusa.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.ragusa.sell.result
 
-The buyer crosses the order off the list.
+The leather goes round the donkey's neck with room to spare. By the time the keeper pays you the donkey is jingling away.
 
 ## port.ragusa.story
 
 The price of bells
 
 ## port.ragusa.terms
+
+They have the bells but the straps are short. The drover has brought his thickest-necked donkey for a fitting.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

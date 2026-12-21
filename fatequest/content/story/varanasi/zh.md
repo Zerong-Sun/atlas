@@ -2,8 +2,9 @@
 unit: varanasi
 lang: zh
 source: en
-source_rev: 5c5b03528caf
+source_rev: b249584bdcaa
 status: draft
+
 stamps:
   city.varanasi.market.desc: a94bbdeb4566
   city.varanasi.market.name: f4a6c45f366a
@@ -13,19 +14,19 @@ stamps:
   port.varanasi.act1: 2340206eaedd
   port.varanasi.act1.result: 13a6ea846106
   port.varanasi.ask: 38778d9bc066
-  port.varanasi.ask.result: e8de7b1c8897
+  port.varanasi.ask.result: a38f2c074cb2
   port.varanasi.finish: f3c8c3822660
   port.varanasi.finish.result: c7d283bb4153
   port.varanasi.labor: f260ca61b998
-  port.varanasi.labor.result: 20b9bd59f382
+  port.varanasi.labor.result: 529f26fed283
   port.varanasi.later: fdcb7bb4d539
   port.varanasi.order: b9a75a65743b
   port.varanasi.return: 1138933e453a
-  port.varanasi.scene: 80415c91e892
+  port.varanasi.scene: 72dfc97ae0cb
   port.varanasi.sell: a0b2a2e65189
-  port.varanasi.sell.result: c61f1c463b60
+  port.varanasi.sell.result: 3680fed145e5
   port.varanasi.story: a8fbf4c5c0b8
-  port.varanasi.terms: b1942cca4f7e
+  port.varanasi.terms: 162f7fc27277
 ---
 
 ## city.varanasi.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.varanasi.ask.result
 
-你在图上标出了德列（德里）。
+你给捧水的老人让开两级台阶。他听说你要去德里，坐下把从德里来的路倒着讲了一遍，走到半路还回头替你补了一处渡口。
 
 ## port.varanasi.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.varanasi.labor.result
 
-打烊时，秤盘上放着你的工钱。
+她把甜饭分了几小锅来回热。你忙到收秤领钱，最后一锅还在冒着热气。
 
 ## port.varanasi.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.varanasi.scene
 
-卖花环的婆婆把篮子往你怀里一塞。篮里只剩线，花瓣一路撒到河边。一个男孩正蹲在最后一瓣前哭。
+卖花环的婆婆把空篮往你怀里一塞。“我孙子头回出来卖花，收尾的线没打牢，一个结散了，一篮花全跟着跑了。”
+
+花瓣撒到河边，男孩正蹲在最后一瓣前哭。婆婆肯付钱赶穿一批，也想有人陪他去熟摊借几朵，自己重穿。
 
 ## port.varanasi.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.varanasi.sell.result
 
-掌柜划掉了这笔订单。
+掌柜刚付完钱，热饭上就铺了一层白。孩子们端着碗排到石阶底下。
 
 ## port.varanasi.story
 
 一篮空线
 
 ## port.varanasi.terms
+
+石阶边卖甜饭的妇人往锅里探了三次。米熟了，给朝客撒的糖霜却还没送来。
 
 只收一份糖霜，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

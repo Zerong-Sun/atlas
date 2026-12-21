@@ -17,7 +17,7 @@ Constantinopolis · Arrival
 
 ## ev.constantinopolis.entry.body
 
-Steep streets divide Constantinople’s harbours from its domes. New arrivals look up. Muleteers behind them shout for room. Every boatman on the Golden Horn has a different city to show you.
+A dome rises above the slope in Constantinople. Muleteers shout for you to hug the wall. A fish seller shifts his basket. “Stay close. Need a ship for Smyrna? Wait till I sell out. The captain owes me for a fish. He can't get away.”
 
 ## ev.constantinopolis.entry.choice.pass
 
@@ -41,7 +41,7 @@ Strait change
 
 ## ev.gap.constantinopolis.scene.body
 
-The ferry wants small coins.
+The changer stacks small coins, a shiny one on top of each pile. “The ferryman’s short of change. Last time someone paid with a big coin he insisted the fellow ride three times.”
 
 ## ev.gap.constantinopolis.scene.choice.talk
 
@@ -57,7 +57,7 @@ A palmful of change.
 
 ## ev.gap.constantinopolis.scene.result.route
 
-You mark the turn on your map.
+“Caffa’s across the Black Sea. Head north up the strait. Ask for the seagoing ships loading furs. This ferry only takes you across.”
 
 ## ev.constantinopolis.waterjar.title
 
@@ -65,7 +65,9 @@ Too tall a jar
 
 ## ev.constantinopolis.waterjar.body
 
-Anna’s brother cannot see the steps over his jar.
+Anna’s brother fetches water from the cistern for her customers. He’s picked the biggest jar. Its handles reach his eyes and he can’t see the first step.
+
+“Anna! Sell half of it down here and then I can come up!”
 
 ## ev.constantinopolis.waterjar.choice.carry
 

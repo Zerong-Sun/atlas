@@ -39,7 +39,7 @@ Ask the way to Mecha
 
 ## port.jeddah.ask.result
 
-You mark Mecha on the map.
+The leader recites the stops on the road to Mecha. As you finish writing he's back to reading out names. At Yusuf he stops short.
 
 ## port.jeddah.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.jeddah.labor.result
 
-Your pay sits on the scales at closing.
+After a day weighing packs you collect one silver. The leader checks the names and returns the last missing skin from his own shoulder.
 
 ## port.jeddah.later
 
@@ -71,7 +71,9 @@ A fourth answer
 
 ## port.jeddah.scene
 
-The leader calls Yusuf. Three men stand up. Only one brings the promised waterskin. “Oh dear,” says the leader. “I've booked one camel.”
+Three Yusufs answer the call. Only one has the promised waterskin. The leader slaps his forehead three times. “Thought one man signed up thrice. Crossed two off. Hired one camel.”
+
+He offers two silver to find places elsewhere. The three men discuss combining their baggage.
 
 ## port.jeddah.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.jeddah.sell.result
 
-The buyer crosses the order off the list.
+The keeper checks the cotton and pays. The leader keeps the longest strip to add the destination after his name.
 
 ## port.jeddah.story
 
 Three Yusufs
 
 ## port.jeddah.terms
+
+Several waterskins have changed hands in the baggage pile. The leader wants cotton strips long enough to write everyone's names.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

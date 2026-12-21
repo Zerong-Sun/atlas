@@ -2,8 +2,9 @@
 unit: kannur
 lang: zh
 source: en
-source_rev: 6ec6f6ff0d4c
+source_rev: 57d0732cc006
 status: draft
+
 stamps:
   city.kannur.market.desc: 73fabe241afa
   city.kannur.market.name: 7183bac9f782
@@ -11,21 +12,21 @@ stamps:
   port.kannur.act0: 6b1ac87aa756
   port.kannur.act0.result: 2383edc431c7
   port.kannur.act1: 438ea79bda36
-  port.kannur.act1.result: 2b750f486bbe
+  port.kannur.act1.result: c9c78014c0b9
   port.kannur.ask: 9321cea2f3c4
-  port.kannur.ask.result: a9225fc36c41
+  port.kannur.ask.result: 1d2234a85e03
   port.kannur.finish: 176d144380ec
   port.kannur.finish.result: 6b05f4009bd9
   port.kannur.labor: f260ca61b998
-  port.kannur.labor.result: 20b9bd59f382
+  port.kannur.labor.result: 3109f0650baf
   port.kannur.later: c349b556466d
   port.kannur.order: a09fc96c4d1d
   port.kannur.return: a612a198edc7
   port.kannur.scene: 97acba3bd207
   port.kannur.sell: 34e0ba42c2d6
-  port.kannur.sell.result: c61f1c463b60
+  port.kannur.sell.result: b46c8f02ce4a
   port.kannur.story: 73c3f2921314
-  port.kannur.terms: 3f8530875cb9
+  port.kannur.terms: 8f469e983364
 ---
 
 ## city.kannur.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.kannur.act1.result
 
-小贩学得飞快，还学会了你挑眉的样子。整条街都认得这副表情了。
+你教他把指尖沾湿，在盘里轻轻一点。客人看清那粒胡椒才肯接。傍晚他不光学会了你的挑眉，还把多出来的那只木盘送去找木匠，说要挖个只装一粒的窝。
 
 ## port.kannur.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.kannur.ask.result
 
-你在图上标出了芒格洛尔。
+卖胡椒的姐姐指着北面的海岬，沿图画到芒格洛尔。弟弟还在旁边吸鼻子，她腾出一只手把胡椒罐推远了些。
 
 ## port.kannur.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.kannur.labor.result
 
-打烊时，秤盘上放着你的工钱。
+弟弟今天倒不抓了，隔一会儿就来借秤。你收下工钱，他还在等着你给最后三粒胡椒称个分量。
 
 ## port.kannur.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.kannur.sell.result
 
-掌柜划掉了这笔订单。
+她把棉布对光照了一遍，掌柜数给你货钱。第一只小袋只装了三粒，弟弟直摇头。
 
 ## port.kannur.story
 
 一声喷嚏
 
 ## port.kannur.terms
+
+胡椒贩想拿棉布缝一袋袋试尝的小样，省得弟弟回回拿手抓一大把。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

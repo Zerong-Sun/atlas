@@ -2,8 +2,9 @@
 unit: colombo
 lang: zh
 source: en
-source_rev: 2555a21b1f62
+source_rev: ea046f9b9b25
 status: draft
+
 stamps:
   city.colombo.market.desc: 5dd5a65945c4
   city.colombo.market.name: 6c4741ba886c
@@ -11,21 +12,21 @@ stamps:
   port.colombo.act0: 4ca22b8ed757
   port.colombo.act0.result: 45484effdb1a
   port.colombo.act1: 0c1569aa233a
-  port.colombo.act1.result: 7770700123de
+  port.colombo.act1.result: 18fdba0f2caf
   port.colombo.ask: 1541b63100b4
-  port.colombo.ask.result: b55753a75dc9
+  port.colombo.ask.result: 602868046c2b
   port.colombo.finish: 49ea8b19f983
   port.colombo.finish.result: 72b1d9953670
   port.colombo.labor: f260ca61b998
-  port.colombo.labor.result: 20b9bd59f382
+  port.colombo.labor.result: f446ea59dc7f
   port.colombo.later: 8d56725b7080
   port.colombo.order: a09fc96c4d1d
   port.colombo.return: 2776359b2f5b
-  port.colombo.scene: 367a69251007
+  port.colombo.scene: d1130577112e
   port.colombo.sell: 34e0ba42c2d6
-  port.colombo.sell.result: c61f1c463b60
+  port.colombo.sell.result: aa4efe6989b5
   port.colombo.story: 594b0367383b
-  port.colombo.terms: 3f8530875cb9
+  port.colombo.terms: dd6d36031254
 ---
 
 ## city.colombo.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.colombo.act1.result
 
-地上渐渐有了半座海湾。两人各自找到了自家船上的人，临走时还替你添了一笔。
+两幅海湾一画出来，等货的人就各自认出了同船的伙伴。掌柜按港口翻出留底的两片叶子，叶脉都接上了。两人各领一捆货，临走替你把避风的湾口也画了出来。
 
 ## port.colombo.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.colombo.ask.result
 
-你在图上标出了加勒。
+两个往南走的水手各指了一处湾口。你以为他们在争，仔细一听才明白，一处是中途添水的地方，另一处才是加勒。你都记上了。
 
 ## port.colombo.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.colombo.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你称完最后一包，领了一银。门口一排深浅分明的包袱，这回连伙计的小儿子也认得清。
 
 ## port.colombo.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.colombo.scene
 
-两位水手各捧着半片刻过字的棕榈叶，说是领货凭据。把叶片拼到一处，中间足足缺了一指宽。
+两名水手各拿半片刻字的棕榈叶来领货。掌柜叫他们把叶片拼在一起，中间却缺了一指宽。“我还当你俩同船。糟了，货栈里的另一半凭据怕是也配错了。”
+
+他愿出钱挨片查叶脉。水手不会写船名，倒能在地上画出发港的样子。
 
 ## port.colombo.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.colombo.sell.result
 
-掌柜划掉了这笔订单。
+掌柜验明颜色，付了货款。两家来取货时，一家喊“天亮”，另一家应“天黑”，伙计捧着包就知道该往哪边走。
 
 ## port.colombo.story
 
 对不上的半片叶
 
 ## port.colombo.terms
+
+两家人用一样的棕榈叶认货，掌柜索性要裁两色棉布分头包扎。柜上只缺浅色的了。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

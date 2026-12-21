@@ -50,9 +50,9 @@ A Purse Under the Table
 
 ## ev.alexandria.welcome.meal.body
 
-A hand brushes your knee beneath the table. Your host holds out a small purse.
+Someone at supper asks if you can afford the road to Cairo. Before you answer the host nudges your knee and slips you a small purse under the table.
 
-“You won’t get all the way to Cairo on water alone.”
+“Take it. Someone did the same for me on my first journey. Water alone won’t see you to Cairo.”
 
 ## ev.alexandria.welcome.meal.aid
 
@@ -68,7 +68,7 @@ Take the purse under the table
 
 ## ev.alexandria.welcome.meal.aid_result
 
-You spend the day sharing a meal and learning the road to Cairo. That night you count 12 silver in the purse.
+Your host lays out the Cairo caravan’s way out of town in crumbs. “Buy more bread at the last well.” Only when the guests leave that night do you open the purse. Twelve silver.
 
 ## ev.alexandria.welcome.meal.food_result
 

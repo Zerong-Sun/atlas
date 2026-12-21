@@ -2,7 +2,7 @@
 unit: babylonia-cairus
 lang: zh
 source: en
-source_rev: 982d4ac66ad6
+source_rev: 39a9d6cce640
 status: draft
 translator: 人工校译
 notes: >
@@ -15,22 +15,22 @@ stamps:
   city.babylonia-cairus.name: 62af713f580c
   ev.babylonia-cairus.entry.choice.look: 48b7e34b968c
   ev.babylonia-cairus.entry.choice.pass: e0af324ae895
-  ev.babylonia-cairus.entry.body: 68ca62cf8cf6
+  ev.babylonia-cairus.entry.body: 82d0859d1cfb
   ev.babylonia-cairus.entry.title: a3e404fea481
   ev.ev_babylonia_cairus_entry.choice_1_result: 4e92f90781df
   ev.ev_babylonia_cairus_entry.choice_2_result: 0549f0da6c91
   ev.gap.babylonia-cairus.scene.title: e8dc7e64dba5
-  ev.gap.babylonia-cairus.scene.body: e5146470de73
+  ev.gap.babylonia-cairus.scene.body: 7d937825b9ae
   ev.gap.babylonia-cairus.scene.choice.talk: e9a4fae45f99
   ev.gap.babylonia-cairus.scene.choice.route: cf9751418ee5
   ev.gap.babylonia-cairus.scene.result.talk: 87a2e5a33d9f
-  ev.gap.babylonia-cairus.scene.result.route: 1426d486b8b2
+  ev.gap.babylonia-cairus.scene.result.route: 7dbd40ec540e
   ev.cairo.caravan.title: 78963905f399
-  ev.cairo.caravan.body: 0c2069ab94e4
+  ev.cairo.caravan.body: dfdf07ef368b
   ev.cairo.caravan.choice.baskets: b4a71e4e9964
   ev.cairo.caravan.choice.bethlehem: d047981433f8
-  ev.cairo.caravan.result.baskets: c32802cf5f0a
-  ev.cairo.caravan.result.bethlehem: 4472aaf16dc5
+  ev.cairo.caravan.result.baskets: 6e94e354daf1
+  ev.cairo.caravan.result.bethlehem: 70219150084b
 ---
 
 ## city.babylonia-cairus.name
@@ -47,7 +47,7 @@ stamps:
 
 ## ev.babylonia-cairus.entry.body
 
-开罗的街道从河岸一直挤到山脚。新来的先看高塔，挑夫却盯着自家门槛上的水印。问路最好跟着送水的驴走，它认得每一户肯开门的人家。
+开罗高塔近得像一抬手就能摸着，你却跟着送水的驴绕回了河岸。挑夫笑得扁担都在颤。“它认的是肯开门买水的人家。你要找去佩特拉的商队，往高塔下头卖驼鞍的地方走。”
 
 ## ev.babylonia-cairus.entry.title
 
@@ -67,7 +67,7 @@ stamps:
 
 ## ev.gap.babylonia-cairus.scene.body
 
-水手拿湿手指在墙上划了一道。“昨天到这儿。”
+水手把靠墙那排货往上搬了一级台阶。伙计嫌他多事，他拿湿手指在墙上划了一道。“昨天尼罗河才到这儿。你照这道印再放一夜试试。”
 
 ## ev.gap.babylonia-cairus.scene.choice.talk
 
@@ -83,7 +83,7 @@ stamps:
 
 ## ev.gap.babylonia-cairus.scene.result.route
 
-你把通往阿历山德里亚的转弯处记了下来。
+水手把最后一捆扛上肩。“去阿历山德里亚，跟这批货走。沿河往下游，过了前头的船棚，拐进大路等车。”
 
 ## ev.cairo.caravan.title
 
@@ -91,7 +91,9 @@ stamps:
 
 ## ev.cairo.caravan.body
 
-姐妹俩各认一筐，偏有三筐枣。
+姐妹俩来接爹捎来的枣，各认一筐，车上还剩一筐。赶车人急着回去装货。
+
+“你俩把名字写给我，我对对单子。上回你们分得倒快，我白跑了三家！”
 
 ## ev.cairo.caravan.choice.baskets
 
@@ -103,8 +105,8 @@ stamps:
 
 ## ev.cairo.caravan.result.baskets
 
-第三筐给的是她们的母亲。
+你把姐妹俩的名字写在筐上，车夫念出单子上剩下的名字。妹妹一把抱起第三筐。“娘！爹这回给你单留了一筐！”
 
 ## ev.cairo.caravan.result.bethlehem
 
-她们在门槛上画出了往伯利恒的车辙。
+姐妹俩把第三筐也抬进屋。“明早去伯利恒的车还来咱们这儿装货。从门口沿这两道车辙走，先到车场，也能在那里等。”

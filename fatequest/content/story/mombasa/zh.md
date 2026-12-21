@@ -2,8 +2,9 @@
 unit: mombasa
 lang: zh
 source: en
-source_rev: 3b779ee7bfaa
+source_rev: d1b4a335aaf1
 status: draft
+
 stamps:
   city.mombasa.market.desc: 0dce366ec1d6
   city.mombasa.market.name: 156f31d178bb
@@ -11,21 +12,21 @@ stamps:
   port.mombasa.act0: f64b7bd3b294
   port.mombasa.act0.result: e2cebf69aa40
   port.mombasa.act1: 8da82f4b3ecf
-  port.mombasa.act1.result: ae22643ce97b
+  port.mombasa.act1.result: ae0af09c890c
   port.mombasa.ask: d8e8890a9a3c
-  port.mombasa.ask.result: 995b119ae7d3
+  port.mombasa.ask.result: e03d86f9f7f6
   port.mombasa.finish: 009286abfe8c
   port.mombasa.finish.result: 8612d7473b4a
   port.mombasa.labor: f260ca61b998
-  port.mombasa.labor.result: 20b9bd59f382
+  port.mombasa.labor.result: a26ca81f6882
   port.mombasa.later: da4b37f7138d
   port.mombasa.order: b9a75a65743b
   port.mombasa.return: e9f50c7002bc
   port.mombasa.scene: 51b9c2dc773a
   port.mombasa.sell: a0b2a2e65189
-  port.mombasa.sell.result: c61f1c463b60
+  port.mombasa.sell.result: c49a80dc40d5
   port.mombasa.story: efea574427d4
-  port.mombasa.terms: b1942cca4f7e
+  port.mombasa.terms: ced338b1c497
 ---
 
 ## city.mombasa.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.mombasa.act1.result
 
-袋子卡在舱板下，线头正挂在钉子上。姑娘沿街分柠檬，分到你面前留了个最大的。
+袋子卡在舱板下，红线挂在钉子上。你提起破口，谷子正好漏进姑娘搁果篮的地方。粮商亲自把果篮扛上岸。姑娘沿街分柠檬，给你留了个最大的。
 
 ## port.mombasa.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.mombasa.ask.result
 
-你在图上标出了马林迪。
+卖柠檬的姑娘指给你看刚从马林迪回来的船。问清航路，你在图上给它添了一笔，笔尖沾上一点柠檬汁。
 
 ## port.mombasa.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.mombasa.labor.result
 
-打烊时，秤盘上放着你的工钱。
+收秤时，掌柜用两根手指捏着一银，另一只手里端着新调的甜浆。他让你自己挑，先接哪只手。
 
 ## port.mombasa.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.mombasa.sell.result
 
-掌柜划掉了这笔订单。
+掌柜嘴还噘着就付了钱。糖霜化开后，他又把碗递了出去。
 
 ## port.mombasa.story
 
 柠檬底下的谷子
 
 ## port.mombasa.terms
+
+水果摊今天收到的柠檬格外酸，摊主打算用糖霜做一锅甜浆，端来第一碗请掌柜尝。
 
 只收一份糖霜，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

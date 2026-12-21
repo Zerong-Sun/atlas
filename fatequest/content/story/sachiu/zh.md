@@ -2,7 +2,7 @@
 unit: sachiu
 lang: zh
 source: en
-source_rev: 658eb768074f
+source_rev: 0da4187d86c3
 status: translated
 translator: 人工校译
 notes: >
@@ -13,18 +13,18 @@ notes: >
 stamps:
   city.sachiu.name: caaa32f3055d
   ev.sachiu.entry.choice.arrive: 01b86cdd21fb
-  ev.sachiu.entry.body: d3b80696ecae
+  ev.sachiu.entry.body: f2d9dbb8c735
   ev.sachiu.entry.title: f701121160dc
   ev.ev_sachiu_entry.choice_1_result: d77900e73228
   codex.cx-tangut-rites.body: da5c1d3cdb4f
   ev.sachiu.site_gap.title: 50f260f79c38
-  ev.sachiu.site_gap.body: f1c989ec1003
+  ev.sachiu.site_gap.body: e8758bab0226
   ev.sachiu.site_gap.choice.route: 680af0050bab
-  ev.ev_sachiu_site_gap.choice_1_result: 01c0f0d0484e
+  ev.ev_sachiu_site_gap.choice_1_result: 06c162fe7c7b
   ev.sachiu.site_gap.choice.interact: 9a6dd5d0ac63
   ev.ev_sachiu_site_gap.choice_2_result: 3aedb0da28ec
   ev.sachiu.trough.title: d3db0809b3df
-  ev.sachiu.trough.body: 7149bb85eaa5
+  ev.sachiu.trough.body: 51942d07082f
   ev.sachiu.trough.choice.stay: 4770abc59ef7
   ev.sachiu.trough.result.stay: d9d620162cde
   ev.sachiu.trough.choice.tell: 8c4f409a8be0
@@ -41,7 +41,7 @@ stamps:
 
 ## ev.sachiu.entry.body
 
-沙州窟前画工爱问来客故乡的衣样。肯站一会儿，就能换碗面。
+沙州洞窟前，画工端着一碗面拦住你。他身后的壁上画了十来个远客，人人穿着同一件袍子。“你这衣襟我没见过，容我描两笔。画完这碗面就归你。”徒弟正拿小碟子试衣裳的颜色。
 
 ## ev.sachiu.entry.title
 
@@ -61,7 +61,9 @@ stamps:
 
 ## ev.sachiu.site_gap.body
 
-驿卒要把草料分得一样重。
+驿卒把一天的草料分作早晚两袋。徒弟往晚上的袋里又塞了一把。“它昨晚冲着我叫了半宿，准是没吃饱。”
+
+驿卒递来一根横杆。“先称称你早上分的那袋。”
 
 ## ev.sachiu.site_gap.choice.route
 
@@ -69,7 +71,7 @@ stamps:
 
 ## ev.ev_sachiu_site_gap.choice_1_result
 
-他指点去亦集乃的路。
+“下一站往亦集乃去。天亮前出发，认准驿门外那排草车。分早料的时候，你就该去找领队了。”
 
 ## ev.sachiu.site_gap.choice.interact
 
@@ -85,7 +87,9 @@ stamps:
 
 ## ev.sachiu.trough.body
 
-母马嘴角有伤，一碰草就偏头。
+赶来换马的骑手嫌母马挑食。马夫拨开草料，拣出一根带刺的硬梗。母马嘴角破了，一碰草就躲。
+
+“她平时抢着吃呢。替我跟下一位说一声，先别上鞍。”
 
 ## ev.sachiu.trough.choice.stay
 

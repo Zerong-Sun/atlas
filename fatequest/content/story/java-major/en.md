@@ -15,7 +15,7 @@ Java Major
 
 ## ev.java-major.entry.body
 
-In Java traders ask when to sail. Rice sellers ask when to cook. Headwinds feed a port.
+Off Java the ships wait for a fair wind. A rice seller drums on a pot. “Champa passengers! No sailing today. Hands up for another meal!” A captain squats nearby laying out a chart with a fistful of rice.
 
 ## ev.java-major.entry.choice.look
 
@@ -43,7 +43,9 @@ Leaky case
 
 ## ev.java-major.reed-case.body
 
-A needle drops at every step.
+A sailmaker sheds needles with every step across the gangplank. You pick up the third before he spots the split in the reed at his belt.
+
+“Please check underfoot once more. Those barefoot lads on board are about to finish work!”
 
 ## ev.java-major.reed-case.choice.repair
 
@@ -59,4 +61,4 @@ Watch his timing
 
 ## ev.java-major.reed-case.result.stay
 
-A lull lets him pierce both layers.
+You gather the needles and wait beside the sail. At dusk the cloth finally slackens. He pinches a fold and passes the needle through both layers. “Now my hands can keep up.”

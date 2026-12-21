@@ -24,14 +24,20 @@ func _wait(s: WorldState, days: int) -> void:
 	executor.execute(s, [{"op":"days", "value":days, "reason":"test"}])
 
 
-func _journey(copy: int, gift: int) -> void:
+func _journey(source: String, index: int, kind: String, copy: int, gift: int) -> void:
 	var s := WorldState.new()
 	s.seed = "letters"
 	s.city = "kinsay"
 	s.jdn = GameDate.from_gregorian(1292, 3, 8).jdn
 	var original := s.jdn
-	var first := db.get_record("ev-thread-kinsay")
-	check(events.choose(first, 0, s, rng).resolved, "real encounter")
+	if source == "ev-thread-kinsay":
+		check(events.choose(db.get_record(source), index, s, rng).resolved, "real encounter")
+		# One route spends a day listening under bridges. The dispatch is
+		# dated at the end of that decision, unlike the notebook entry.
+		original = s.jdn
+	else:
+		# Exercise dispatch independently of the starting event's prerequisites.
+		executor.execute(s, Letters.on_choice(source, index, s))
 	s.notebook.clear()
 	_wait(s, 4)
 	s.city = "zayton"
@@ -44,8 +50,8 @@ func _journey(copy: int, gift: int) -> void:
 	check(Letters.offer(s).is_empty(), "no post in transit")
 	s.active_journey.clear()
 	s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state
-	var letter := events.site("ev-mail:chorus", s)
-	check(letter.get("sender") == "kinsay" and letter.get("written") == original, "origin and date")
+	var letter := events.site(Letters.PREFIX + kind, s)
+	check(letter.get("sender") == "kinsay" and letter.get("written") == original, kind + " origin and date")
 	if letter.is_empty():
 		return
 	s.city = "tauris"
@@ -64,7 +70,7 @@ func _journey(copy: int, gift: int) -> void:
 	check(Letters.offer(s).is_empty(), "must move again")
 	s.city = "tauris"
 	var follow := Letters.offer(s)
-	check(follow.get("id") == ["ev-mail:copies:chorus", "ev-mail:private:chorus"][copy], "dispatch matters")
+	check(follow.get("id") == Letters.PREFIX + Letters.REPLIES[copy] + ":" + kind, kind + " dispatch matters")
 	if follow.is_empty():
 		return
 	var before := s.coins
@@ -98,8 +104,13 @@ func _run() -> void:
 						check(I18n.has(action.label) and I18n.has(action.resultText), action.label)
 	for invalid in ["ev-mail:", "ev-mail:copies", "ev-mail:bait", "ev-mail:private:private", "ev-mail:knot:more"]:
 		check(Letters.page(invalid).is_empty(), "bad mail id")
-	for copy in 2:
-		for gift in 2:
-			_journey(copy, gift)
-	print("LETTERS checks=", checks, " failures=", failures)
+	var paths := 0
+	for source in sources:
+		for index in sources[source].size():
+			for copy in 2:
+				for gift in 2:
+					_journey(source, index, sources[source][index], copy, gift)
+					paths += 1
+	check(paths == 84, "all dispatches")
+	print("LETTERS paths=", paths, " checks=", checks, " failures=", failures)
 	quit(int(failures > 0))

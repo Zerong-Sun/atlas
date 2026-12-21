@@ -2,7 +2,7 @@
 unit: fuju
 lang: zh
 source: en
-source_rev: c282a02bb4af
+source_rev: afe93e17712f
 status: translated
 translator: 人工校译
 notes: >
@@ -14,20 +14,20 @@ stamps:
   city.fuju.name: d277e9a9669e
   ev.fuju.entry.choice.look: 482b3ca7ea64
   ev.fuju.entry.choice.pass: 57607d7e8364
-  ev.fuju.entry.body: 9708d178d0b5
+  ev.fuju.entry.body: c90d4b40d4cf
   ev.fuju.entry.title: ff01cbdd56a5
   ev.ev_fuju_entry.choice_1_result: 024457c1b741
   ev.ev_fuju_entry.choice_2_result: 28bd4184b044
   ev.ev_gap_fuju.title: cf2220833b73
-  ev.ev_gap_fuju.body: 4f7bbe03e91c
+  ev.ev_gap_fuju.body: 750a4fecf623
   ev.ev_gap_fuju.choice.route: 1ad6ef4a7679
-  ev.ev_gap_fuju.choice.route_result: 1426d486b8b2
+  ev.ev_gap_fuju.choice.route_result: 7dd538a0c93c
   ev.ev_gap_fuju.choice.scene: 00fc62dc8d1b
   ev.ev_gap_fuju.choice.scene_result: 1c175fd2cd4c
   ev.fuju.sugar-jar.title: f6efc2ab6a8b
-  ev.fuju.sugar-jar.body: b025ea0b5f32
+  ev.fuju.sugar-jar.body: 59de55836e63
   ev.fuju.sugar-jar.choice.taste: 0ba46084d135
-  ev.fuju.sugar-jar.result.taste: 555fc5741dd0
+  ev.fuju.sugar-jar.result.taste: 064ff06672fc
   ev.fuju.sugar-jar.choice.stir: 970bb16725e1
   ev.fuju.sugar-jar.result.stir: 070d05d1419a
 ---
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.fuju.entry.body
 
-福州沿河有码头，往山里走又是果园。挑夫肯领生客上船，最怕客人在湿滑的跳板上停下来还价。
+福州河边，挑山果的脚夫把头一担放到你面前。“想上船就跟紧我，走后巷近。要买果子现在谈价，别到跳板上才还价。昨儿掉下水那位，捞上来还不肯松口。”
 
 ## ev.fuju.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_fuju.body
 
-船匠把耳朵贴在木头上。
+船匠把耳朵贴在一根长木料上。徒弟挑了它做桅杆，师傅却瞧见木头中段有条细缝。“劳驾，在另一头轻敲一下。我得听听响声传不传得过来。”
 
 ## ev.ev_gap_fuju.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_fuju.choice.route_result
 
-你把通往刺桐（泉州）的转弯处记了下来。
+“刺桐就是泉州，沿岸往南。去木场后头找领船的老陈，他天天来催这根桅杆。见了他，先别提那条缝。”
 
 ## ev.ev_gap_fuju.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.fuju.sugar-jar.body
 
-糖贩让你猜哪罐先出锅。
+糖贩的儿子洗过罐子，偏把两张纸签贴反了又揭掉。糖贩掀开两只黑罐。
+
+“我头一锅装得浅，第二锅快满到口了。离这么远瞧，倒像一样满。你来猜猜？”
 
 ## ev.fuju.sugar-jar.choice.taste
 
@@ -98,7 +100,7 @@ stamps:
 
 ## ev.fuju.sugar-jar.result.taste
 
-罐深糖浅，你猜中了老锅。
+你从两罐各拈几粒迎光一照，都是雪白的。可从左罐抽手时，袖口沾了一圈黑灰。“对啦，就这只得把胳膊伸到底。”
 
 ## ev.fuju.sugar-jar.choice.stir
 

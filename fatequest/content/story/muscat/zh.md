@@ -2,8 +2,9 @@
 unit: muscat
 lang: zh
 source: en
-source_rev: ac63de4f6e6f
+source_rev: ae30e76557ad
 status: draft
+
 stamps:
   city.muscat.market.desc: 0b3bb69dec91
   city.muscat.market.name: 70866c1304a7
@@ -13,19 +14,19 @@ stamps:
   port.muscat.act1: 75b95df89da4
   port.muscat.act1.result: 56248551a890
   port.muscat.ask: ca529679c9a3
-  port.muscat.ask.result: 5f207fcce05a
+  port.muscat.ask.result: cb04ceb24a0d
   port.muscat.finish: c7affaac2f6c
   port.muscat.finish.result: a28fb26ef452
   port.muscat.labor: f260ca61b998
-  port.muscat.labor.result: 20b9bd59f382
+  port.muscat.labor.result: b51983eff89c
   port.muscat.later: 8b53cb1df4cf
   port.muscat.order: a09fc96c4d1d
   port.muscat.return: 03c7631272aa
-  port.muscat.scene: 287ff7e7cb19
+  port.muscat.scene: e9bd1f4c25e5
   port.muscat.sell: 34e0ba42c2d6
-  port.muscat.sell.result: c61f1c463b60
+  port.muscat.sell.result: 6f726974467b
   port.muscat.story: fa767a83e076
-  port.muscat.terms: 3f8530875cb9
+  port.muscat.terms: e905408313f3
 ---
 
 ## city.muscat.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.muscat.ask.result
 
-你在图上标出了哈剌图（盖勒哈特）。
+运水人停下来给你看去盖勒哈特的航图。你忙着记航路，他忙着在图上替你点出哪几处上岸找得到淡水。
 
 ## port.muscat.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.muscat.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你领过一天工钱，挑水人扛着空担回来，还给你带了半罐清凉的淡水。
 
 ## port.muscat.later
 
@@ -94,7 +95,7 @@ stamps:
 
 ## port.muscat.scene
 
-水罐一抬就吱吱叫。运水人说是扁担，船家偏说罐底裂了。两人抬着半罐水僵在跳板上。
+运水人刚挑上跳板，水罐就吱吱叫。船家一听，怕罐底裂了，过海没水喝，愿意雇人把一船罐子全试一遍。运水人却不肯卸肩。“我空着扁担也响。借根绳单吊这只罐，听听是谁在唱！”后头已经排起长队。
 
 ## port.muscat.sell
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.muscat.sell.result
 
-掌柜划掉了这笔订单。
+掌柜当着挑水人的面付清棉布钱。裹好肩垫，他把扁担从左肩换到右肩，又换回来。“这下两边都能使了。”
 
 ## port.muscat.story
 
 会唱歌的水罐
 
 ## port.muscat.terms
+
+挑水人的肩垫浸透了，掌柜答应赶在下一担出门前找块干棉布替他裹上。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

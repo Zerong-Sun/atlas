@@ -4,10 +4,16 @@
 
 单幕内用字面量 `\n\n` 分段，生成时展开为段落，避免把八句船歌拆成新场次。原有每条线在 routes.txt 中占一行。分组名和组内顺序决定存档编号，发布后仅在各组末尾追加。每一组的同名 psv 为双语源稿。修改源稿后从 fatequest 目录运行下列命令。
 
+在改稿前运行 `python3 tools/lore/campaign.py --check`，可只读比较双语源稿、游戏词典、事件与索引。如有差异，先核实哪一份是新稿。直接修改 `content/story/voyages` 会在下次编译时被覆盖。
+
+续幕指引在 [voyage-directions](../../content/story/voyage-directions/) 中，首发四人沿用各自的 `first.*.todo`。编辑指引后先编译词典，再生成引用这些句子的正文。沿海故事的结果第二段需同步相应指引。路线回放会比较结果、存档恢复后的追踪目标和实际抵达的场次。
+
 ```sh
+node tools/lore/story.mjs build
 python3 tools/lore/campaign.py
 node tools/lore/story.mjs stamp zh
 node tools/lore/story.mjs build
+python3 tools/lore/campaign.py --check
 node tools/validate/validate.mjs
 node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_log.gd

@@ -144,9 +144,7 @@ You spend the day knocking on doors with the porter. At dusk one woman still wai
 
 ## ev.ev_tauris_entry.choice_3_result
 
-Farah counts the money and hires a rider. At dusk you collect the steel. A young man with a limp is dressing the mule’s wound.
-
-“Sis, do we have to send someone to find the man looking for me?”
+Farah counts the money and hires a rider. At dusk you collect the steel. A limping youth is dressing the mule's wound. “Cart overturned in the pass. I cut her free and she beat me home.” Hooves sound outside. He looks at his sister. “Sending someone to look for the man looking for me?”
 
 ## ev.ev_tauris_mentor_tarot.choice_1_result
 
@@ -154,7 +152,7 @@ You pay 60 silver. For ten days Lucia has you read for everyone passing through.
 
 ## ev.ev_tauris_mentor_tarot.choice_2_result
 
-You pay the dice master 70 silver. On the seventh day you can read all three dice together. He lets you choose the question.
+You pay the dice master 70 silver. By the seventh day you can read all three dice together. Travellers at the door want company heading south. He clears coins off the table to make room for your throw. “Thinking of going along?”
 
 ## ev.ev_tauris_mentor_tarot.choice_3_result
 
@@ -162,7 +160,7 @@ You pay the dice master 70 silver. On the seventh day you can read all three dic
 
 ## ev.ev_tauris_mentor_astrodice.choice_1_result
 
-He pockets 70 silver and helps you up. “First lesson. Find a tray.” Seven days later you are ready to read alone.
+He pockets 70 silver and helps you up. “First lesson. Find a tray.” Seven days later you're ready to read alone. Someone at the door asks you to join a party heading south. He wipes the tray. “Try a reading for that journey?”
 
 ## ev.ev_tauris_mentor_astrodice.choice_2_result
 
@@ -210,13 +208,11 @@ One Letter, Seven Ropes
 
 ## ev.ev_tauris_consequence_a.body
 
-“A cart tipped over in the pass. Farah’s brother cut the animals loose before they trampled anyone. Six stitches in his hand and he drove the cart home himself.”
+A young man with a bandaged hand limps off towards the market. “Farah’s brother,” says Daud the broker. “Gone to tell her he’s safe. Cart tipped in the pass. He cut the animals free, saved the owner’s life. Six stitches.”
 
-Daud the broker fishes a letter from beneath the cart. The broken seal exposes half a line.
+Daud picks a letter out from under the cart. The broken seal exposes half a line. “…pay the bearer…”
 
-“…pay the bearer on presentation…”
-
-Daud slips it up your sleeve. “Half for you if you take it in.”
+He slips it up your sleeve. “Owner wrote it. Collect for me and we’ll split it.”
 
 ## ev.ev_tauris_consequence_a.choice_1
 
@@ -232,7 +228,7 @@ Hand it back to the sender and walk away
 
 ## ev.ev_tauris_consequence_a.choice_2_result
 
-The sender tears it up. One scrap carries the rest of the line. “…the wages due for making seven pack ropes.”
+The owner tears up the letter with the broken seal. On the new one he specifies that only the rope maker may collect payment for seven ropes. Daud says no more about a split.
 
 ## ev.ev_tauris_consequence_a_resolution.title
 
@@ -240,9 +236,11 @@ Pay the Bearer
 
 ## ev.ev_tauris_consequence_a_resolution.body
 
-The sender laughs until he coughs. “Half the price of seven ropes? That lad saved my life cutting them loose. Help me add a line.”
+The cart owner reads the hidden words. “Collect payment for seven ropes at the money shop. For the rope maker. His son lost the letter in the wreck.”
 
-Before both witnesses he doubles the sum due to the rope maker and seals the letter again. Outside, the courier is already in the saddle.
+Before the witnesses he adds, “Pay for seven more ropes to be sent to Farah’s brother. I won’t have him paying for the ones he cut to save me.”
+
+Outside, the young courier is already mounted.
 
 ## ev.ev_tauris_consequence_a_resolution.choice_1
 
@@ -276,7 +274,7 @@ Follow the wet line while you can
 
 ## ev.ev_tauris_consequence_b.choice_1_result
 
-A wall blocks the end of East Lane. From the other side comes an indignant bray.
+You follow the lane she drew with a wet finger. It ends in a wall. Beyond it a mule paws the ground, one quick scrape after another.
 
 ## ev.ev_tauris_consequence_b.choice_2
 
@@ -330,7 +328,7 @@ Which well lies on the way to Ctesiphon?
 
 ## ev.ev_tauris_a_merchants_followup.choice_1_result
 
-The man from Baldacum traces the river to Ctesiphon. “Turn towards the bank at the twin trees. We’ll skirt the well.”
+The merchant from Baudas joins the maps. “For Ctesiphon take the side with two trees. Follow the river up and leave the well by the grave alone.” The other pins down the circle at the grave. “That’s the one I climbed into.”
 
 ## ev.ev_tauris_a_merchants_followup.choice_2
 
@@ -374,7 +372,7 @@ Ask the clerk for directions to Nineveh
 
 ## ev.ev_tauris_b_followup.choice_2_result
 
-The clerk lifts the tax roll to reveal an itinerary underneath. You find Nineveh just before the roll snaps shut.
+The clerk lifts his ledger to show a caravan map. “For Ninive look for the southwest caravan waiting at the tax shelter. See this line bend by the river?”
 
 ## ev.ev_tauris_b_followup.choice_3
 
@@ -390,11 +388,11 @@ The Silent Night
 
 ## ev.ev_tauris_c_followup.body
 
-Upstream in the dark you find a stone pinning the sluice shut. A muddy girl sits on it.
+Upstream in the dark you find a stone weighing down the sluice. A muddy girl sits on it.
 
-“Our pomegranates are splitting. Can we borrow half a night’s water?”
+“Our orchard’s waited days for water. The pomegranates are splitting. Can we borrow half a night?”
 
-Shirin hands you the lamp. “The carts for Ispahan leave at dawn. I’ve packed provisions if you’re going. Stay another day and you can help us divide the hours.”
+Shirin hands you the lamp. “The carts for Ispahan leave at dawn. I’ve packed dried fruit if you’re going. If you can stay another day, time a share of water for each of us.”
 
 ## ev.ev_tauris_c_followup.choice_1
 
@@ -406,11 +404,11 @@ For 5 silver you get layers of dried apricots and raisins, cushioned by a corner
 
 ## ev.ev_tauris_c_followup.choice_2
 
-Ask Shirin the way to Ispahan
+Ask Shirin to point out the road to Ispahan
 
 ## ev.ev_tauris_c_followup.choice_2_result
 
-Shirin raises the lamp. A string of lights begins to move. “Follow the last one. Those carts are bound for Ispahan.”
+Shirin raises her lamp. A string of flames in the distance starts to move. “Catch the last one outside the garden gate. Those carts are going to Ispahan.”
 
 ## ev.ev_tauris_c_followup.choice_3
 
@@ -446,7 +444,7 @@ Ask his companions about Ormus
 
 ## ev.ev_tauris_mentor_followup.choice_2_result
 
-An old sailor shows you where Ormus lies. He remembers the man taking off his shoes the moment he saw the sea.
+An old sailor taps Ormus on the chart. “He took his shoes off here. Said it didn’t count till his feet were in the sea. Asked me to tell Lucia he’d beaten her to it at last.”
 
 ## ev.ev_tauris_mentor_followup.choice_3
 
@@ -482,7 +480,7 @@ You sketch the rim too. After some thought the master dips his pen and adds a re
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_2_result
 
-The sailor turns the tray over and draws the way south to Ormus in the flour on its back.
+The passenger turns the dish over to draw a southern road in the flour underneath. “For Ormus follow the pearl carts south. Ask the drivers yourself once you catch them, in case you think I’m sending you astray to win my bet.”
 
 ## ev.ev_tauris_mentor_astrodice_followup.choice_3
 

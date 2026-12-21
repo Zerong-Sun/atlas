@@ -15,7 +15,7 @@ Cambaet
 
 ## ev.cambaet.entry.body
 
-Cambay tides outrun men. Porters ask newcomers about weight first and settle prices ashore.
+A porter on the Cambay flats reaches for your baggage. “Heavy? Light I can run with. Heavy we'll carry together. Talk price ashore.” He lifts his heel. Water already covers the spot that was dry a moment ago.
 
 ## ev.cambaet.entry.choice.look
 
@@ -43,7 +43,9 @@ Blue directions
 
 ## ev.cambaet.site_gap.body
 
-Dyed cloth turns an alley blue.
+The dyer has hung the entire lane in blue. The buyer passes twice and peers through the cloth. “Back here again?”
+
+The dyer lifts a corner. “Look for the last length. Still a white strip along the bottom.”
 
 ## ev.cambaet.site_gap.choice.route
 
@@ -67,7 +69,9 @@ Moving pier
 
 ## ev.cambaet.tidemark.body
 
-A drifting stake leads the queue downstream.
+“Boat’s coming in at the white post! Everyone to the white post!”
+
+By the time the ferryman turns round, the passengers are halfway to the next village. The rising water has lifted his post clean out of the mud.
 
 ## ev.cambaet.tidemark.choice.help
 
@@ -83,4 +87,4 @@ Ask for Thana
 
 ## ev.cambaet.tidemark.result.route
 
-The boatman reads the current by the stake.
+“For Tana, wait till the post clears that black rock. See it circling close to shore? Push off now and I’ll come round to pick you up a second time.”

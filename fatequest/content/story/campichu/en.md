@@ -15,7 +15,7 @@ Campichu
 
 ## ev.campichu.entry.body
 
-Campichu has monasteries and churches. Pilgrims asking directions struggle to make themselves understood. Wick sellers need only see the lamp.
+Pilgrims in Ganzhou gesture between temple and church. One has lost even his inn. The wick seller calls for their lamps. “I can tell where you worship by the lamp. Who's serving dinner you'll have to ask yourselves.”
 
 ## ev.campichu.entry.choice.market
 
@@ -39,7 +39,9 @@ First through
 
 ## ev.campichu.a.body
 
-Tea carts and camels jostle at Ganzhou’s north gate.
+At the north gate of Campichu a tea carter and a camel driver each wave an identical pass for first place.
+
+The clerk wipes off the dust. “Who brought yesterday’s pass? Hold that camel back a bit. I can’t see the writing!”
 
 ## ev.campichu.a.choice.clerks
 
@@ -59,7 +61,7 @@ Two bells
 
 ## ev.campichu.b.body
 
-Hymns cross a wall to meet a wooden temple drum.
+Two courtyards in Campichu share a wall. Singing comes over one way, a wooden drum the other. A young monk carrying oil sees you stop. “For hymns go that way. For the golden image come with me.”
 
 ## ev.campichu.b.choice.churches
 
@@ -87,7 +89,7 @@ He blesses you at the inn door. You recognise your name.
 
 ## ev.ev_campichu_a.choice_1_result
 
-Etzina camels first. The clerk offers a pass.
+The cart has yesterday’s pass. The Etzina camels go first. The clerk issues a new pass for Caracoron to the driver and beckons you over. “Need one yourself?”
 
 ## ev.ev_campichu_a.choice_2_result
 
@@ -103,7 +105,7 @@ You rise with the congregation on the chime.
 
 ## ev.ev_campichu_b.choice_2_result
 
-A recluse points east towards another statue.
+The monk points at the pattern on the base. “There’s another outside the east gate on the road to Egrigaia. Guides know to turn there.”
 
 ## ev.ev_campichu_b.choice_3_result
 
@@ -115,7 +117,7 @@ Wet seal
 
 ## ev.ev_campichu_a_followup.body
 
-The clerk frees a sheet. “How far?”
+The clerk draws out a pass, stamp still wet. “How far? For Caracoron, catch that tea cart. If you want tea, tell them to give you the convoy price.”
 
 ## ev.ev_campichu_a_followup.choice_1
 
@@ -123,7 +125,7 @@ Request a seal
 
 ## ev.ev_campichu_a_followup.choice_1_result
 
-The pass to Karakorum folds to a palm’s width.
+The clerk stamps the pass beside the name Caracoron. “Catch the tea cart outside the north gate. At inspection just unfold this flap.”
 
 ## ev.ev_campichu_a_followup.choice_2
 
@@ -147,7 +149,9 @@ Going in circles
 
 ## ev.campichu.cart-axle.body
 
-The donkey goes straight. The cart wants home.
+The carter replaced the packing on just one end of the axle. The donkey walks straight but the empty cart veers left.
+
+His wife puts a sack of flour on the right. The cart straightens. “Looks like you’ll need a sack of flour for company on every trip.”
 
 ## ev.campichu.cart-axle.choice.repair
 

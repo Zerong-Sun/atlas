@@ -2,8 +2,9 @@
 unit: pisa
 lang: zh
 source: en
-source_rev: e95adeb010d9
+source_rev: 5372162df5e5
 status: draft
+
 stamps:
   city.pisa.market.desc: bc4cb7f4f8c3
   city.pisa.market.name: 826f8c5d5bcb
@@ -11,21 +12,21 @@ stamps:
   port.pisa.act0: 4f25c3d9853b
   port.pisa.act0.result: ef1e3f43bc05
   port.pisa.act1: c7c18c61380c
-  port.pisa.act1.result: b19f69e958be
+  port.pisa.act1.result: 44773d995f0c
   port.pisa.ask: 796b758ac898
-  port.pisa.ask.result: e5366efdf9de
+  port.pisa.ask.result: 1a12fa7888d6
   port.pisa.finish: d22b2639369d
   port.pisa.finish.result: 25935a121307
   port.pisa.labor: f260ca61b998
-  port.pisa.labor.result: 20b9bd59f382
+  port.pisa.labor.result: 8e9a030d5293
   port.pisa.later: 82a5646b2516
   port.pisa.order: 71123594b252
   port.pisa.return: 6a6d6fc1416f
   port.pisa.scene: 06fd34e8489c
   port.pisa.sell: a0b2a2e65189
-  port.pisa.sell.result: c61f1c463b60
+  port.pisa.sell.result: 5c1bc9c93fb9
   port.pisa.story: e9fc14a45d21
-  port.pisa.terms: be288599b5e4
+  port.pisa.terms: 5d60d664978f
 ---
 
 ## city.pisa.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.pisa.act1.result
 
-入夜还有船来。学徒举着火把，第一次独自报出了水深。
+你陪学徒在滩边立起水尺，再给船边留了一掌宽的记号。入夜他举着火把报水深。掌柜又要添盐，他把掌柜领到舷边。“滩是过得去了。您瞧，袋子再往上一搁，水就从这儿进来了。”
 
 ## port.pisa.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.pisa.ask.result
 
-你在图上标出了热那亚。
+船工用篙尖在泥地上画出通往热那亚的路。你刚抄完，水就漫上来。他把篙一收。“今儿还算涨得慢的。”
 
 ## port.pisa.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.pisa.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你称了一天货。打烊时修带人把秤盘上那条旧皮带也换了，掌柜把工钱放上去让你试秤。
 
 ## port.pisa.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.pisa.sell.result
 
-掌柜划掉了这笔订单。
+验过皮革，修带人接过货，掌柜付了钱。门外那袋盐总算从两个小伙子的肩上卸了下来。
 
 ## port.pisa.story
 
 吃水线
 
 ## port.pisa.terms
+
+搬盐的吊带磨穿了，修带人捏着断口来铺里找结实的皮革。“这回要撑过整船。”
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

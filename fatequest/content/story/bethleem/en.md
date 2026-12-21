@@ -14,7 +14,7 @@ Bethlehem
 
 ## ev.bethleem.entry.body
 
-Stone houses crowd Bethlehem’s slope. Pilgrims seek the church. Shepherds need a way through before dark. When someone makes way for you, check for sheep behind you.
+People part in a stone lane in Bethlehem. Just as you step through, a wet nose nudges your hand. A shepherd racing the sunset passes his flute to his son. “Give your mother two notes so she knows to clear the roof bedding. We've company.”
 
 ## ev.bethleem.entry.choice.pass
 
@@ -42,7 +42,7 @@ Hill star
 
 ## ev.gap.bethleem.scene.body
 
-A pilgrim follows a star and loses it by day.
+A pilgrim arranged to meet friends under a star lamp on the hillside. By daylight the doors look alike. A candle seller stops. “Tell me how many points it had. I’ll know it.”
 
 ## ev.gap.bethleem.scene.choice.talk
 
@@ -54,11 +54,11 @@ Ask about Alexandria
 
 ## ev.gap.bethleem.scene.result.talk
 
-He knows every lamp.
+“Six points? Up here.” The seller leads you uphill and uncovers a white star. Inside they’ve been waiting long enough to light a second candle.
 
 ## ev.gap.bethleem.scene.result.route
 
-You mark the turn on your map.
+“For Alexandria walk downhill to the donkey market. Ask the drivers of the white-covered carts. They carry my candles that way.”
 
 ## ev.bethleem.stool.title
 
@@ -66,7 +66,9 @@ Fourth leg
 
 ## ev.bethleem.stool.body
 
-Hanna nearly rolls downhill on her new stool.
+Hanna nearly rolls downhill on the stool her son made. Isaac catches her and blames the slope of the yard.
+
+“Fine, then. Take it along to Jerusalem and find some level ground to sit on.”
 
 ## ev.bethleem.stool.choice.sand
 

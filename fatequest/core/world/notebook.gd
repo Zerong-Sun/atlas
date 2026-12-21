@@ -2,6 +2,7 @@ extends RefCounted
 
 ## A personal account of decisions that were actually taken. Never use the
 ## notebook as a trigger, payment ledger or source of unlocks.
+const FirstFour = preload("res://core/character/first_four.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 const LAST_CIVIL_DAY := 5373484  # 9999-12-31
 const QUOTE_MEDIA := ["seen", "reported_high", "reported_low", "guess_high",
@@ -57,6 +58,11 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 			if not source is String or date < 0 or date > latest_jdn or int(date) != date or int(choice) != choice:
 				continue
 			var note := entry(row.kind, row.id, row.city, int(date), maxi(-1, int(choice)), source)
+			if row.kind == "event" and row.has("coin_delta"):
+				var delta: Variant = row.coin_delta
+				if (delta is int or delta is float) and absf(float(delta)) <= EffectExecutor.COIN_MAX \
+						and delta != 0 and int(delta) == delta and int(delta) % 50 == 0:
+					note["coin_delta"] = int(delta)
 			if row.kind == "quote":
 				var medium: Variant = row.get("medium")
 				if medium not in QUOTE_MEDIA or row.city.is_empty() or source.is_empty() or date <= 0:
@@ -74,6 +80,12 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 ## visited. Never infer an option from the event title or from available funds.
 static func _legacy_choice(state: WorldState, event: Dictionary) -> int:
 	var id: String = event.id
+	# Both actions reach the same city. Only the personal flag identifies
+	# the extra work when an older save has lost its dated notebook row.
+	if id.begins_with("ev-voyage-") and id.get_slice("-", 3) in ["2a", "2b", "3a", "3b"]:
+		var line := FirstFour.line_of(state.character)
+		if line == id.get_slice("-", 2) and state.flags.get("first." + line + "." + id.get_slice("-", 3), false):
+			return 1
 	var found := -1
 	for index in event.choices.size():
 		var known := false

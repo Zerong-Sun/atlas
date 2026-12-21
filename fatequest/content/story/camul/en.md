@@ -15,7 +15,7 @@ Camul
 
 ## ev.camul.entry.body
 
-Camul growers share melons with travellers and save the seeds they spit.
+A Hami grower slices melons for passersby and watches every mouth. “Sweet ones, spit the seeds into their own saucers. My grandson mixed them last year. Had to cut every melon open this summer before I dared sell it!”
 
 ## ev.camul.entry.choice.market
 
@@ -39,7 +39,9 @@ Price on the rind
 
 ## ev.camul.a.body
 
-The grower offers the half without a price.
+The melon grower carves a price in the rind and hands you the unmarked half. “My sister says folks see the price and leave. I say she forgot to offer a taste.”
+
+Beside her, a single cut sends her sister’s drying strip round three turns.
 
 ## ev.camul.a.choice.walk
 
@@ -59,7 +61,9 @@ Where do guests sleep?
 
 ## ev.camul.b.body
 
-A made bed stands in the courtyard.
+Three households hold three corners of a freshly made bed. The fourth rests on a stool.
+
+The elder offers a travelling monk a seat. “You stayed with us last year. Whose turn now? Don’t make our guest follow the bed round the village.”
 
 ## ev.camul.b.choice.listen
 
@@ -95,11 +99,11 @@ One wraps your flask three times.
 
 ## ev.ev_camul_a.choice_3_result
 
-Seeds mark caravan stops.
+The merchant lays melon seeds in two lines. “For Lop, stop at the wells. The Sachiu caravan splits off here and takes the other line.”
 
 ## ev.ev_camul_b.choice_1_result
 
-He recalls giving up a whole house for guests.
+The elder tugs the sheet. “One year a caravan was caught in the wind. We gave up even the bridal room. The groom spent the night at his father-in-law’s door with his bedding. Since then three houses take turns and we skip whoever’s holding a wedding.”
 
 ## ev.ev_camul_b.choice_2_result
 
@@ -115,7 +119,9 @@ Which half?
 
 ## ev.ev_camul_a_followup.body
 
-She fits the melon together again.
+The grower fits the two rinds together. A trail of holes runs past the price.
+
+“Camel men from the east pricked those in for watering stops. For the road I’ll pick whole melons. A hundred and eight silver a lot.”
 
 ## ev.ev_camul_a_followup.choice_1
 
@@ -131,7 +137,7 @@ Ask about Lop wells
 
 ## ev.ev_camul_a_followup.choice_2_result
 
-Holes in rind mark each one.
+She threads a stalk through a row of holes. “Count these wells for Lop. The next row belongs to the road to Sachiu. Don’t count on both sets.”
 
 ## ev.ev_camul_a_followup.choice_3
 
@@ -147,7 +153,9 @@ Names afloat
 
 ## ev.camul.waterboard.body
 
-The water roster floats downstream.
+The water roster has fallen off the sluice and floated to your feet. Upstream, two neighbours stand their ground with spades.
+
+“Have a look for us. What comes after the house under the date tree, a melon or grapes?”
 
 ## ev.camul.waterboard.choice.restore
 
@@ -155,7 +163,7 @@ Hang it back
 
 ## ev.camul.waterboard.result.restore
 
-Neighbours resume their turns.
+You hang the board back up. Melons follow dates, grapes come last. Once the vineyard gets its water, the neighbours drive an extra nail through the board together.
 
 ## ev.camul.waterboard.choice.learn
 
@@ -163,4 +171,4 @@ Read the cuts
 
 ## ev.camul.waterboard.result.learn
 
-One long for two short.
+One long cut by the melon vine, two short ones by the grapes. “Equal time for both. The vineyard’s in two plots, so they take two turns.”

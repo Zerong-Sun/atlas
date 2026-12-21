@@ -2,7 +2,7 @@
 unit: kerman
 lang: zh
 source: en
-source_rev: 712742cb1d42
+source_rev: 35d3ffa5a09b
 status: draft
 translator: 人工校译
 notes: >
@@ -11,7 +11,7 @@ notes: >
 stamps:
   city.kerman.name: b0e9e69876e6
   ev.kerman.entry.title: bf5f04111abc
-  ev.kerman.entry.body: b9ba76be7ba3
+  ev.kerman.entry.body: 39a5af34d1a5
   ev.kerman.entry.choice.pass: 50c741b464a0
   ev.kerman.entry.choice.market: 4daf0e33b88a
   ev.kerman.entry.choice.shrine: 1c7f33aece97
@@ -19,31 +19,31 @@ stamps:
   ev.ev_kerman_entry.choice_2_result: 1da703d5ea33
   ev.ev_kerman_entry.choice_3_result: 57ce0eb5f69b
   ev.kerman.a.title: 77d1962a3509
-  ev.kerman.a.body: 5f3b88bcc82a
+  ev.kerman.a.body: 48646a9d6d55
   ev.kerman.a.choice.watch-forge: a71e75732446
   ev.kerman.a.choice.buy-turquoise: 972f3428591f
   ev.kerman.a.choice.ask-roads: 0bf750acc439
   ev.ev_kerman_a.choice_1_result: a603d31b1add
   ev.ev_kerman_a.choice_2_result: 33d6c56d3b39
-  ev.ev_kerman_a.choice_3_result: 1323ca51acc3
+  ev.ev_kerman_a.choice_3_result: f767c736079e
   ev.kerman.b.title: be412cc8dcc9
-  ev.kerman.b.body: 7bfdcf4350d8
+  ev.kerman.b.body: 39092d23a77d
   ev.kerman.b.choice.browse: c4df01e1ce96
   ev.kerman.b.choice.buy-silk: 2a4a1e00f2da
   ev.kerman.b.choice.visit-mews: ae7317c4c8a7
   ev.ev_kerman_b.choice_1_result: 86e81afcadef
   ev.ev_kerman_b.choice_2_result: 12778d14b5e4
-  ev.ev_kerman_b.choice_3_result: 28f6bad2baf2
+  ev.ev_kerman_b.choice_3_result: b80216132ddd
   ev.ev_kerman_a_followup.title: 3428d8f2cda1
-  ev.ev_kerman_a_followup.body: 15d5a82e847e
+  ev.ev_kerman_a_followup.body: 753e94adce30
   ev.ev_kerman_a_followup.choice_1: 64b606e8e319
-  ev.ev_kerman_a_followup.choice_1_result: 4f150f4a5a93
+  ev.ev_kerman_a_followup.choice_1_result: 88baeb8a4c30
   ev.ev_kerman_a_followup.choice_2: 6a8c23ffc265
-  ev.ev_kerman_a_followup.choice_2_result: cfed41a76129
+  ev.ev_kerman_a_followup.choice_2_result: d0215263a658
   ev.ev_kerman_a_followup.choice_3: ae910877815a
   ev.ev_kerman_a_followup.choice_3_result: 7d2a499b0d92
   ev.kerman.patternbook.title: ea324d8447e3
-  ev.kerman.patternbook.body: 630e88299486
+  ev.kerman.patternbook.body: 1d95974df46e
   ev.kerman.patternbook.choice.copy: 31106782ebb7
   ev.kerman.patternbook.choice.thread: e9a79ca07fe0
   ev.kerman.patternbook.result.copy: 4f9d516cf011
@@ -60,7 +60,7 @@ stamps:
 
 ## ev.kerman.entry.body
 
-克尔曼的绣娘爱看外乡人的衣领。遇见新针法，半条街都会请你进屋喝水。
+你在克尔曼刚转过街角，几位绣娘就端着水迎上来。领头的一直往你脖子后头看。“别转，刚才那一针藏哪儿去了？把领子翻出来给我瞧瞧，兴许赶得上给今儿的帕子添个花样。”
 
 ## ev.kerman.entry.choice.pass
 
@@ -92,7 +92,9 @@ stamps:
 
 ## ev.kerman.a.body
 
-铁匠拉希德敲着一块发亮的钢。
+铁匠拉希德朝隔壁石贩喊，“别光卖石头，给人看看能装在哪儿！”
+
+石贩从摊上挑了颗绿松石，等拉希德把锤下的花纹钢敲成一枚马扣。
 
 ## ev.kerman.a.choice.watch-forge
 
@@ -116,7 +118,7 @@ stamps:
 
 ## ev.ev_kerman_a.choice_3_result
 
-一队北上，一队往海湾，各留了路标。
+两人各指一支商队。石贩说，“我的货往北去耶兹德。”拉希德指着海湾那队，“我的钢往忽鲁谟斯去。路上见着，替我问声好。”
 
 ## ev.kerman.b.title
 
@@ -124,7 +126,9 @@ stamps:
 
 ## ev.kerman.b.body
 
-绣架上的鹰和架上的真鹰对眼了。
+送礼的人要买一只鹰，绣娘和鹰师各拿来一只。架上的真鹰歪着头打量绣架上的同伴。
+
+“我这只带回家不用喂。”绣娘先报了价，“一百银。”
 
 ## ev.kerman.b.choice.browse
 
@@ -148,7 +152,7 @@ stamps:
 
 ## ev.ev_kerman_b.choice_3_result
 
-鹰师指点你从东边山口放飞。
+鹰师把鹰交到你臂上。“头一次放它，往东找去卡马迪的山口。那里开阔，人在坡上也能看清它落在哪儿。”
 
 ## ev.ev_kerman_a_followup.title
 
@@ -156,7 +160,7 @@ stamps:
 
 ## ev.ev_kerman_a_followup.body
 
-拉希德翻转马扣，背面能嵌宝石。
+拉希德翻转马扣，背后有个空座，绿松石恰好能从背面嵌进去。“石头另算。这一件大马士革花纹钢，连我打的扣，收你一百四十六银。”
 
 ## ev.ev_kerman_a_followup.choice_1
 
@@ -164,7 +168,7 @@ stamps:
 
 ## ev.ev_kerman_a_followup.choice_1_result
 
-他教你把石座合紧。
+拉希德把花纹钢扣递给你，叫你亲手试了一次。“从背面合紧，再翻过来看。四个角都压住了，颠起来才不掉石头。”
 
 ## ev.ev_kerman_a_followup.choice_2
 
@@ -172,7 +176,7 @@ stamps:
 
 ## ev.ev_kerman_a_followup.choice_2_result
 
-他画出通往忽鲁谟斯的宝石路。
+拉希德用炭条从克尔曼画到忽鲁谟斯。“想卖绿松石，跟运钢的驮队下山。进港先问做首饰的，船上那几位只肯出原石的价。”
 
 ## ev.ev_kerman_a_followup.choice_3
 
@@ -188,7 +192,9 @@ stamps:
 
 ## ev.kerman.patternbook.body
 
-索拉雅的弟弟把花样描反了。
+索拉雅要在新袍的右襟绣只鸟，弟弟把花样描反了。线贩已经收拾好担子，催他们快选颜色。
+
+“我去耶兹德一个来回，你们这只鸟总能转过身了吧？”
 
 ## ev.kerman.patternbook.choice.copy
 

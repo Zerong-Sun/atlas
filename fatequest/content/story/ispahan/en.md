@@ -17,7 +17,7 @@ Ispahan · Arrival
 
 ## ev.ispahan.entry.body
 
-Orchards take turns at the canals of Isfahan. Drink your fill, but ask downstream before walking a mule in.
+At an orchard sluice in Isfahan a gardener calls, “Drink up. When the sun hits that white brick it's the neighbours' turn for water. If you're staying till ours comes round again, there's a hammock.”
 
 ## ev.ispahan.entry.choice.pass
 
@@ -41,7 +41,9 @@ Dyers
 
 ## ev.gap.ispahan.scene.body
 
-Scarlet water at noon.
+When they rinse red cloth upstream, people below call it an early sunset. Parvin waits by the bridge. “Keep my sister’s blue cloth out of that water. I’ve a letter to sew into it.”
+
+Two red arms wave upstairs. “Yours dried hours ago!”
 
 ## ev.gap.ispahan.scene.choice.talk
 
@@ -57,7 +59,7 @@ Red beyond the elbows.
 
 ## ev.gap.ispahan.scene.result.route
 
-You mark the turn on your map.
+Parvin takes the blue cloth and points across the bridge. “For Basora, Basra, follow those carts over the bridge. I’ve a parcel for them too.”
 
 ## ev.ispahan.clothnote.title
 
@@ -65,7 +67,9 @@ Words in the hem
 
 ## ev.ispahan.clothnote.body
 
-Parvin fears a tailor will cut her letter in two.
+Parvin has stitched a letter into the edge of some cloth for her sister. As the caravan comes to collect it, she remembers her sister always trims both ends first.
+
+“Three nights I spent writing that. How can I mark the spot?”
 
 ## ev.ispahan.clothnote.choice.carry
 
@@ -77,8 +81,8 @@ Stitch an arrow
 
 ## ev.ispahan.clothnote.result.carry
 
-The Basra leader unpicks it for safekeeping.
+The caravan leader unpicks the letter from the blue cloth. “Southwest with us for Basora. I’ll deliver the letter first and have the men unload once your sister has opened it.”
 
 ## ev.ispahan.clothnote.result.stitch
 
-The shears stop short of the letter.
+You finish the arrow just as the tailor collecting the cloth raises his shears to trim the ends. He follows the arrow to the paper. “Close one. She learnt that habit from me.”

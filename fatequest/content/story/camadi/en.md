@@ -17,7 +17,7 @@ Camadi · Arrival
 
 ## ev.camadi.entry.body
 
-Many mud walls in Camadi have fallen. The palms still bear dates. Locals offer travellers shade, then point out which low walls are still somebody’s front door.
+Low mud walls are all that show of an old street in Camadi. As you take a shortcut someone calls from a date palm. “That's my doorstep! Come in for shade, but help prop this branch before it comes down in the neighbour's yard.”
 
 ## ev.camadi.entry.choice.pass
 
@@ -49,7 +49,9 @@ How tall at seven
 
 ## ev.camadi.a.body
 
-Banu finds her childhood height mark on a ruin.
+Banu finds a notch below your chest on a ruined wall. “Father measured me here at seven. Then the raiders came and we scattered.”
+
+She points to a roll under a date palm. “I’m drawing the old street. One doorway left. Ours.”
 
 ## ev.camadi.a.choice.walk_ruins
 
@@ -81,7 +83,9 @@ An inch of shade
 
 ## ev.camadi.b.body
 
-The caravan crowds a ditch, boots hot in the sun.
+There’s an inch of shade by the channel. Even with feet tucked in, everyone’s boots are hot. The cotton merchant shifts a bale over.
+
+“Room for one more on top. Whoever buys the cloth gets the seat.”
 
 ## ev.camadi.b.choice.rest_shade
 
@@ -93,7 +97,7 @@ Ask the descent
 
 ## ev.camadi.b.choice.buy_cotton
 
-Buy cotton
+Buy a bale of cotton cloth
 
 ## ev.ev_camadi_b.choice_1_result
 
@@ -101,7 +105,7 @@ Shade reaches you as the flask returns.
 
 ## ev.ev_camadi_b.choice_2_result
 
-A guide draws the pass, Hormuz and Calatu across the water.
+The guide draws the pass in the sand. “From Kerman you come this way. Downhill to Ormus, then find a ship across to Calatu.”
 
 ## ev.ev_camadi_b.choice_3_result
 
@@ -113,7 +117,7 @@ Four corners
 
 ## ev.ev_camadi_a_followup.body
 
-Date pits hold down Banu’s map.
+Banu weighs the curling corners down with date stones. Long roads run from a street no bigger than a fingernail. “I took to selling provisions here. Travellers added a stretch apiece. Someone’s come home along each one.”
 
 ## ev.ev_camadi_a_followup.choice_1
 
@@ -129,7 +133,7 @@ Trace the sea
 
 ## ev.ev_camadi_a_followup.choice_2_result
 
-Your finger crosses from Hormuz to Calatu.
+Banu shifts two date stones. “Down from Camadi with the caravan, then board at Ormus. That point across the water is Calatu.” She pins the two shores down again.
 
 ## ev.ev_camadi_a_followup.choice_3
 
@@ -137,7 +141,7 @@ Find her old street
 
 ## ev.ev_camadi_a_followup.choice_3_result
 
-She removes a pit. “The fire started here.”
+You walk the street with her all day. Back at the tree she moves a date stone from a half-drawn door. “The fire started here. At least the wall where he measured me survived.”
 
 ## ev.camadi.oldwell.title
 
@@ -145,7 +149,7 @@ A bucket of leaves
 
 ## ev.camadi.oldwell.body
 
-The well smells of rotten dates.
+Last night’s wind blew date branches into the well. Your bucket comes up full of sour-smelling leaves. A water carrier approaches with a donkey hung all over with empty buckets.
 
 ## ev.camadi.oldwell.choice.clear
 
@@ -157,8 +161,8 @@ Warn the carrier
 
 ## ev.camadi.oldwell.result.clear
 
-The third bucket tastes good.
+By dusk every leaf is in a basket. The carrier shares a cup of his own fresh water and points to the donkey. “Today it can take the leaves home.”
 
 ## ev.camadi.oldwell.result.tell
 
-He sets an upturned ladle beside it.
+He turns the dipper upside down and sends the other carriers elsewhere. Then he doubles back to leave a long-handled net at the well.

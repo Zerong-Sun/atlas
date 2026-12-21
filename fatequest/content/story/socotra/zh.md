@@ -2,8 +2,9 @@
 unit: socotra
 lang: zh
 source: en
-source_rev: f35e002c70f3
+source_rev: 800e5adb275a
 status: draft
+
 stamps:
   city.socotra.market.desc: 6337b17f556f
   city.socotra.market.name: 2927d6625e1e
@@ -11,21 +12,21 @@ stamps:
   port.socotra.act0: c65553f8b8df
   port.socotra.act0.result: a9070ae525cf
   port.socotra.act1: 4bf9a494871c
-  port.socotra.act1.result: befe60f98d3f
+  port.socotra.act1.result: a68107a8b407
   port.socotra.ask: 21ad28787878
-  port.socotra.ask.result: da65c6456575
+  port.socotra.ask.result: cbdf9c9439cb
   port.socotra.finish: 8c98e420df8c
   port.socotra.finish.result: 5f9f2a645c43
   port.socotra.labor: f260ca61b998
-  port.socotra.labor.result: 20b9bd59f382
+  port.socotra.labor.result: f2e3434711a6
   port.socotra.later: 308a1de58f7e
   port.socotra.order: a09fc96c4d1d
   port.socotra.return: 1680d3d341cc
-  port.socotra.scene: 559fd0308886
+  port.socotra.scene: e440465be5bc
   port.socotra.sell: 34e0ba42c2d6
-  port.socotra.sell.result: c61f1c463b60
+  port.socotra.sell.result: 59604a1d1fcc
   port.socotra.story: c423399ca2e7
-  port.socotra.terms: 3f8530875cb9
+  port.socotra.terms: 123da87f7e83
 ---
 
 ## city.socotra.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.socotra.act1.result
 
-等日头落下，架上只剩几根鱼骨。船工替她把空架一直抬回家。
+船主落下帆，船工挑走一架鱼干，替她把空架往家抬。最肥的那一尾她却用围裙一裹，谁来问价都不肯撒手。
 
 ## port.socotra.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.socotra.ask.result
 
-你在图上标出了亚丁。
+鱼贩替你叫住亚丁来的船主。船主用两根竹条指明航向，等你记进图里，鱼贩才把竹条拿回去架鱼。
 
 ## port.socotra.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.socotra.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你替他称完一天的鱼，领到一银。海鸟落在蒙布的篓上，只啄到一截布头。
 
 ## port.socotra.later
 
@@ -94,7 +95,7 @@ stamps:
 
 ## port.socotra.scene
 
-鱼贩每天挪三次竹架，追着一小块阳光跑。今天挡住光的是一面刚升起来的船帆。
+鱼贩一天挪三回竹架，追着一小块阳光晒鱼。今天船帆刚升，架子又全落进阴影里。“我答应闺女，今天早点回去尝她头一回做的饭。劳你帮我搬上坡，我给工钱。或者请船家把帆落一会儿，来挑明天吃的鱼？”
 
 ## port.socotra.sell
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.socotra.sell.result
 
-掌柜划掉了这笔订单。
+掌柜付清布钱，叫伙计把鱼篓一只只蒙好。等在架上的海鸟扑下来，叼走了一小截线头。
 
 ## port.socotra.story
 
 晒场上的影子
 
 ## port.socotra.terms
+
+晒场收鱼时，掌柜要给每一篓蒙上一层棉布。上次少盖了一篓，海鸟倒比买主先尝了鲜。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

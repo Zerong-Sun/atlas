@@ -15,7 +15,7 @@ Taican
 
 ## ev.taican.entry.body
 
-Taican porters welcome visitors with baskets. Salt blocks wear through wicker fast.
+In the Taloqan salt market a porter lifts a worn basket. “Spare a basket? Lighter the better. Or take one end for me. Any more leaks and folk will find the salt shop by my footprints.”
 
 ## ev.taican.entry.choice.market
 
@@ -39,7 +39,9 @@ Double prices
 
 ## ev.taican.a.body
 
-Hamza lists grain twice at very different prices.
+Hamza keeps two ledgers. The same sack of wheat costs twice as much in one. The cloth seller next door slips a sheet into a bale.
+
+“Put the carriage both ways on there too. People keep coming to me to ask.”
 
 ## ev.taican.a.choice.walk_market
 
@@ -47,7 +49,7 @@ Compare stalls
 
 ## ev.taican.a.choice.buy_cotton
 
-Buy cotton
+Buy a bale of cotton cloth for the road
 
 ## ev.taican.a.choice.ask_balc
 
@@ -59,7 +61,9 @@ White mountain
 
 ## ev.taican.b.body
 
-White flakes dissolve in water.
+The train shakes out its felt. White flecks dissolve in the basin. A child thinks it’s snow from the mountains. A salt worker cracks open a white lump.
+
+“Feel that. Could snow come all this way without melting?”
 
 ## ev.taican.b.choice.buy_salt
 
@@ -115,11 +119,13 @@ Camels eat too
 
 ## ev.ev_taican_a_followup.body
 
-Each extra day costs feed.
+Hamza opens the freight book. Every extra day means more feed.
+
+“I share the camels with my neighbour. Same reckoning for his cotton cloth. Carry it yourself and we’ll take off the freight before we weigh it.”
 
 ## ev.ev_taican_a_followup.choice_1
 
-Buy cotton by weight
+Buy cotton cloth by net weight
 
 ## ev.ev_taican_a_followup.choice_1_result
 
@@ -131,7 +137,7 @@ Compare routes
 
 ## ev.ev_taican_a_followup.choice_2_result
 
-Balkh and Badakhshan need different rations.
+“On my Balkh run I can buy feed along the way. For Badakhshan I have to carry feed for the last stretch up from the foot.” His second feed bill is twice the first.
 
 ## ev.ev_taican_a_followup.choice_3
 
@@ -147,7 +153,9 @@ Missing blue thread
 
 ## ev.taican.sackmark.body
 
-Layla lacks a sack. A child has a new blue braid.
+Two households bought grain together. Layla marked her sacks with blue thread. Now one sack is unmarked and a child sports a blue braid.
+
+“Mum, I only took the long bit out. Look, the ends are still there!”
 
 ## ev.taican.sackmark.choice.deliver
 
@@ -155,7 +163,7 @@ Match frayed ends
 
 ## ev.taican.sackmark.result.deliver
 
-The thread fits. Grain delivered.
+The blue ends on the sack match the braid in thickness. You deliver it to Layla. She pays a silver for carriage and stitches the braid onto the sack.
 
 ## ev.taican.sackmark.choice.stay
 

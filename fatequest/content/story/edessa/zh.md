@@ -2,7 +2,7 @@
 unit: edessa
 lang: zh
 source: en
-source_rev: 600a8f73ef9a
+source_rev: 41e5f702478c
 status: draft
 translator: 人工校译
 notes: >
@@ -13,18 +13,18 @@ stamps:
   city.edessa.name: 6dee5632e505
   ev.edessa.entry.choice.pass: 54affc86afe8
   ev.edessa.entry.choice.rest: 63afc60bab1a
-  ev.edessa.entry.body: 3ca0dd18beef
+  ev.edessa.entry.body: 5673d766e273
   ev.edessa.entry.title: 1e0e16da54e9
   ev.ev_edessa_entry.choice_1_result: f2157197ba37
   ev.ev_edessa_entry.choice_2_result: ae4c2aed650c
   ev.gap.edessa.scene.title: b8ace978b1f0
-  ev.gap.edessa.scene.body: 2bfffd7744f7
+  ev.gap.edessa.scene.body: e95c186ee76e
   ev.gap.edessa.scene.choice.talk: b06410cd4416
   ev.gap.edessa.scene.choice.route: 48e5600efbcf
   ev.gap.edessa.scene.result.talk: 41aaed050459
-  ev.gap.edessa.scene.result.route: 1426d486b8b2
+  ev.gap.edessa.scene.result.route: c47d98bf6e37
   ev.edessa.clayletter.title: 78940d8f299c
-  ev.edessa.clayletter.body: 32333cab1e80
+  ev.edessa.clayletter.body: 37edbcb4c1ba
   ev.edessa.clayletter.choice.copy: 56bc14ed44b9
   ev.edessa.clayletter.choice.work: 45596755d05d
   ev.edessa.clayletter.result.copy: 5d716af6bafc
@@ -45,7 +45,7 @@ stamps:
 
 ## ev.edessa.entry.body
 
-埃德萨的泉池边聚着卖菜人和赶路的香客。有人把池里的鱼当作圣迹，有人天天来数新添的小鱼。外人伸手之前，岸上总有好几双眼睛盯着。
+埃德萨泉池旁，一个卖菜人跪在岸边伸长胳膊。香客们拦住他，说池里的鱼碰不得。他指着水底一道青影朝你喊。“你手干净，来帮我看看，哪条鱼还带着根须？”
 
 ## ev.edessa.entry.title
 
@@ -65,7 +65,7 @@ stamps:
 
 ## ev.gap.edessa.scene.body
 
-池边的老人把面包分成两半。
+老人每天坐在池边分面包。今天你刚一落座，他就掰成大小两半。“小的给你够吗？我坐的这个位子，底下可有几十张嘴等着呢。”
 
 ## ev.gap.edessa.scene.choice.talk
 
@@ -81,7 +81,7 @@ stamps:
 
 ## ev.gap.edessa.scene.result.route
 
-你把通往备鲁亚（阿勒颇）的转弯处记了下来。
+“去备鲁亚，顺池边这条街往西。卖饼那家每天给阿勒颇的商队送早饭，赶早去问，准找得着人。”
 
 ## ev.edessa.clayletter.title
 
@@ -89,7 +89,9 @@ stamps:
 
 ## ev.edessa.clayletter.body
 
-萨法差点把父亲的来信扫进碎陶堆。
+萨法正给新到的陶器腾地方，差点把父亲的信扫进碎陶堆。父亲在一片破罐底上刻了字。
+
+“他说路上颠坏了一车罐子。好在现在有的是地方写信了。”
 
 ## ev.edessa.clayletter.choice.copy
 

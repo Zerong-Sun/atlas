@@ -17,7 +17,7 @@ Moscovia · Arrival
 
 ## ev.moscovia.entry.body
 
-Timber houses crowd Moscow. There is room for a freezing carter once the hosts have taken charge of the embers.
+A row of fire steels hangs outside a Moscow timber house. Seeing you rub your hands the owner beckons, palm out. “Leave the tinder with me. Light one stove and all the neighbours come to warm up. Lose one spark and the whole row could burn.”
 
 ## ev.moscovia.entry.choice.pass
 
@@ -41,7 +41,9 @@ Plank street
 
 ## ev.gap.moscovia.scene.body
 
-Rain gives each plank a voice.
+After rain the timber street rings. An old bridge builder stamps from board to board, hunting a drain hidden by new planks.
+
+“Sound carries farther over a hollow. Try the other end.”
 
 ## ev.gap.moscovia.scene.choice.talk
 
@@ -57,7 +59,7 @@ Water runs under the hollow ones.
 
 ## ev.gap.moscovia.scene.result.route
 
-You mark the turn on your map.
+“For Kiovia, follow the boards to the drain, then south. The Kyiv carts go slowly on planks. If you can hear them, you can catch them.”
 
 ## ev.moscovia.birchletter.title
 
@@ -65,7 +67,9 @@ Upside down
 
 ## ev.moscovia.birchletter.body
 
-A child puzzles over Granny’s bark letter.
+A boy wants you to carry his reply to Granny at the end of the street. She’ll pay. He’s scratched a grin on birch bark, with a gap for a front tooth.
+
+“I wanted to write too, but even when I trace Granny’s letters I can’t make them out.”
 
 ## ev.moscovia.birchletter.choice.read
 
@@ -81,4 +85,4 @@ Deliver the reply
 
 ## ev.moscovia.birchletter.result.deliver
 
-Granny traces the marks and guesses a tooth is missing.
+Granny’s finger finds the gap in the grin. She pays you with a smile. “Last time he was here he cracked pine nuts for me with that tooth.”

@@ -31,7 +31,7 @@ Seek out the local recipients first
 
 ## port.tripoli-libya.act1.result
 
-An apprentice gets his mother’s letter and fetches a sketch of both harbours to hang where you asked directions.
+You ask when the Tunis caravan leaves. An apprentice recognises the meeting his mother arranged. The other letter sails east. He hangs a chart outside with both ports circled.
 
 ## port.tripoli-libya.ask
 
@@ -39,7 +39,7 @@ Ask the way to Kairouan
 
 ## port.tripoli-libya.ask.result
 
-You mark Kairouan on the map.
+The water seller marks Kairouan in charcoal and adds “west” to this Tripoli. “My brother left that out. His letter made two sea voyages.”
 
 ## port.tripoli-libya.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.tripoli-libya.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your wage the maker is down inspecting the sand. After a day's work the dark patch has dried back to gold.
 
 ## port.tripoli-libya.later
 
@@ -71,7 +71,9 @@ A courier for two towns
 
 ## port.tripoli-libya.scene
 
-One letter mentions the Damascus road, another the Tunis caravan. Both wrappers bear the same city name.
+The captain has two envelopes marked Tripoli. “Two ports by that name and our mailbags got mixed. One letter mentions the Damascus road, the other a caravan to Tunis. Which stays here?”
+
+He’ll pay to sort the mail. Families on shore might help identify letters first.
 
 ## port.tripoli-libya.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.tripoli-libya.sell.result
 
-The buyer crosses the order off the list.
+The maker flexes the leather and the keeper pays. The skin hangs over dry sand for the travellers to check in the morning.
 
 ## port.tripoli-libya.story
 
 The two Tripolis
 
 ## port.tripoli-libya.terms
+
+Eastbound travellers refill their skins. A puddle spreads underfoot. The maker needs to replace an entire leather panel.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

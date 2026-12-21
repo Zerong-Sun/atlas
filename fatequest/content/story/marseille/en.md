@@ -23,7 +23,7 @@ Test seals on the shop's shipping jars
 
 ## port.marseille.act0.result
 
-You stand the jars upside down on white cloth. By evening only the woman's jar has left no stain.
+You stand the sealed jars upside down on white cloth. By evening only the woman’s patch is dry. The owner takes her jar aboard. The oil shop pays two silver and asks her to show everyone how she tied the cover.
 
 ## port.marseille.act1
 
@@ -39,7 +39,7 @@ Ask the way to Paris
 
 ## port.marseille.ask.result
 
-You mark Paris on the map.
+The oil seller's lad lists three shipowners. At Paris he points out back. “That's Mother. She drives a cart.” A woman with oily cuffs fills in your route.
 
 ## port.marseille.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.marseille.labor.result
 
-Your pay sits on the scales at closing.
+The boy watches you weigh all day. As you're paid he finally lets go of the pan. Matching red lines mark his palms.
 
 ## port.marseille.later
 
-The old woman sits by the water hugging a familiar jar. “My girl used to call this Big Belly. Let's see what's in its belly now.”
+A returning sailor brings the jar back from her daughter. The old woman cradles it on the quay. “She called this one Big Belly when she was little. Oil’s gone. What’s rattling inside?”
 
 ## port.marseille.order
 
@@ -79,12 +79,14 @@ Deliver one lot for 10 silver
 
 ## port.marseille.sell.result
 
-The buyer crosses the order off the list.
+You get paid for the salt. The boy releases the pan at last and stretches aching arms round the sack.
 
 ## port.marseille.story
 
 Passage for a jar of oil
 
 ## port.marseille.terms
+
+A fishmonger sends his son to wait for salt. The boy grips the scale pan and vows he won't go home empty-handed.
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

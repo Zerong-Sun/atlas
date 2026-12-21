@@ -2,8 +2,9 @@
 unit: zeila
 lang: zh
 source: en
-source_rev: ec95b99ef4a9
+source_rev: 46bd69318dd9
 status: draft
+
 stamps:
   city.zeila.market.desc: eb3922fbc3fd
   city.zeila.market.name: 7a1d454246d5
@@ -13,19 +14,19 @@ stamps:
   port.zeila.act1: 458a3fe75fb3
   port.zeila.act1.result: d96f90d6e01b
   port.zeila.ask: de02b35895a2
-  port.zeila.ask.result: da6281b8e853
+  port.zeila.ask.result: 37a1556a8143
   port.zeila.finish: 3d309d23acb1
   port.zeila.finish.result: 33f7840d6a0a
   port.zeila.labor: f260ca61b998
-  port.zeila.labor.result: 20b9bd59f382
+  port.zeila.labor.result: 2dedda753799
   port.zeila.later: b11dd58931b5
   port.zeila.order: 71123594b252
   port.zeila.return: 4e3cc9e678c8
-  port.zeila.scene: 7ed16c17dcd3
+  port.zeila.scene: d208e189b56c
   port.zeila.sell: a0b2a2e65189
-  port.zeila.sell.result: c61f1c463b60
+  port.zeila.sell.result: 93953c70ae23
   port.zeila.story: cb83e7ef0e82
-  port.zeila.terms: be288599b5e4
+  port.zeila.terms: 6822b53d2a9a
 ---
 
 ## city.zeila.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.zeila.ask.result
 
-你在图上标出了柏培拉。
+“找去柏培拉的人？卖鱼的那头。”你绕了一圈回来，驼夫才想起来。“对不住，是买鱼的那头。”这回他直接画出柏培拉的路。
 
 ## port.zeila.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.zeila.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你守秤到天黑，领钱时驼夫还在等。他把空鞍子端上秤，非要你替他看一眼。“湿了就比这沉。”
 
 ## port.zeila.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.zeila.scene
 
-驼夫用鞋尖拨开一条鱼。“到井边算一程。你这鱼要是一路往下滴，回来我这副鞍子还怎么用？”鱼贩把两张旧皮摊到你面前。
+鱼贩想拿一筐鲜鱼抵到井边的脚钱。驼夫用鞋尖拨开一条滑出来的鱼。“一筐算一程。可要是一路往下滴，我这副鞍子还怎么用？”
+
+鱼贩摊开两张旧皮。“替我缝个底，回来分你工钱。要是篓底没破，咱们就得走一趟看哪儿漏。”
 
 ## port.zeila.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.zeila.sell.result
 
-掌柜划掉了这笔订单。
+鱼贩把皮往篓底一比，点点头。掌柜付你货钱，另借他一根针。
 
 ## port.zeila.story
 
 一篓鱼换几程
 
 ## port.zeila.terms
+
+驼夫不肯让湿鱼沾着鞍子，鱼贩只好来找一块皮，把篓底包严实。
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

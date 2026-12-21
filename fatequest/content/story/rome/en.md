@@ -23,7 +23,7 @@ Follow the early guests along the river for the keeper
 
 ## port.rome.act0.result
 
-You hear a click below the bridge. The man in the wrong shoes has blisters and is glad to come back.
+Under the bridge a right heel rings at every step. The blistered traveller gladly comes back to swap. The keeper pays two silver and a cobbler offers the old man a quick repair.
 
 ## port.rome.act1
 
@@ -31,7 +31,7 @@ Tie ownership tags to the shoes left in the yard
 
 ## port.rome.act1.result
 
-Those who cannot write lend a hand too. A round coin marks the old man's strip.
+You draw a coin on the old man’s tag. At dusk a blistered guest limps back and spots it. Everyone helps reunite the pairs. Even the cobbler offers to add something for the old man.
 
 ## port.rome.ask
 
@@ -39,7 +39,7 @@ Ask the way to Florence
 
 ## port.rome.ask.result
 
-You mark Florence on the map.
+A pilgrim reverses his staff and draws his way here from Florence by the Tiber. “Follow it back. If you find the brass cap off this staff, keep it for me.”
 
 ## port.rome.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.rome.labor.result
 
-Your pay sits on the scales at closing.
+Your last customer wants a letter too. At closing you collect your wage. He's still working on the greeting.
 
 ## port.rome.later
 
-The old man stamps twice. Two bright clicks. “The cobbler evened them up. How will my wife know it's me coming up the path now?”
+With the shoes sorted out the cobbler fits a coin to each of the old man’s heels. He stamps twice. Two sharp rings. “Oh dear. How will my wife know me coming by my step now?”
 
 ## port.rome.order
 
@@ -71,7 +71,9 @@ A coin in each heel
 
 ## port.rome.scene
 
-Shoes dry in the hostel yard. A barefoot man says a copper coin is nailed to one heel of his pair. On stone it rings every other step.
+Shoes dry in the hostel yard. An early guest has taken a mismatched pair. A barefoot old man holds two left shoes and taps the coin in his heel. “On stone you hear me every other step.”
+
+The keeper offers two silver to recover the shoe. He could also use help marking pairs.
 
 ## port.rome.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 20 silver
 
 ## port.rome.sell.result
 
-The buyer crosses the order off the list.
+The scribe approves the paper and the keeper pays. Three people volunteer to carry the first letter home.
 
 ## port.rome.story
 
 A pair short
 
 ## port.rome.terms
+
+The inn's letter writer spreads inky hands. “Six families still waiting to send word home and I'm out of paper.”
 
 One lot of Paper wanted. Pay on inspection, 20 silver. A day at the scales pays 1 silver instead.

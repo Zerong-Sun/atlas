@@ -39,7 +39,7 @@ Ask the way to Zanzibar Island
 
 ## port.kilwa.ask.result
 
-You mark Zanzibar Island on the map.
+The keeper scatters small coins on the counter. The far one is Zanzibar Island. Only when you've joined the islands on your chart does he give the coins in change.
 
 ## port.kilwa.finish
 
@@ -55,11 +55,11 @@ Tend the scales for 1 silver
 
 ## port.kilwa.labor.result
 
-Your pay sits on the scales at closing.
+As you take your day's pay a clink comes from the crate. The dealer lifts the lid. His own purse fell in.
 
 ## port.kilwa.later
 
-The carrier has polished a shard into a disc. “Does this count as merchandise?” asks the owner.
+Even after paying for twelve bowls the skipper sorts shards. He lays a polished blue ring of porcelain on the counter. “Your counting sticks keep falling on the floor. Try this?” The owner looks at you. “Does this count as merchandise?”
 
 ## port.kilwa.order
 
@@ -81,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.kilwa.sell.result
 
-The buyer crosses the order off the list.
+He knocks two bowls together through the cotton. The dull sound satisfies him and the keeper pays.
 
 ## port.kilwa.story
 
 How many bowls?
 
 ## port.kilwa.terms
+
+A pottery dealer surveys a crate of bare bowls. This time he wants cotton between every pair.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

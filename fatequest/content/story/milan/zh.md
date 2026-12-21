@@ -2,30 +2,31 @@
 unit: milan
 lang: zh
 source: en
-source_rev: 942923faa99b
+source_rev: 91fc1cdd5d0d
 status: draft
+
 stamps:
   city.milan.market.desc: a358ede9c800
   city.milan.market.name: f5a435fd505b
   city.milan.name: ec3ae6550b94
   port.milan.act0: 0dc9124899fa
-  port.milan.act0.result: 626de95a0982
+  port.milan.act0.result: fe5584d2af87
   port.milan.act1: 33da92bfd781
   port.milan.act1.result: ceb78d4ae9a3
   port.milan.ask: 1971d1090ce3
-  port.milan.ask.result: 4ba931773354
+  port.milan.ask.result: 68947b1a0809
   port.milan.finish: ef1f00ff9d16
   port.milan.finish.result: 730e4b18fc3f
   port.milan.labor: f260ca61b998
-  port.milan.labor.result: 20b9bd59f382
+  port.milan.labor.result: 21a8496b1033
   port.milan.later: 48e274fff16e
   port.milan.order: cdbb954b3456
   port.milan.return: 4d308afd9e30
   port.milan.scene: 24a2e4cff312
   port.milan.sell: fcbb7d16bb8f
-  port.milan.sell.result: c61f1c463b60
+  port.milan.sell.result: c4adb9a5a690
   port.milan.story: d55f447e7352
-  port.milan.terms: 7116e9b6aa88
+  port.milan.terms: f879fbc18ecb
 ---
 
 ## city.milan.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.milan.act0.result
 
-第一辆车出门时响了一声。第二辆悄无声息，车夫还以为忘了装货。
+你把干草搓成圈，逐只铜盆隔开。第一辆出门还响了一声，第二辆悄无声息，车夫险些掉头回来装货。铜匠掏出两银。“缺个报信的，先别垫最上头那只。”
 
 ## port.milan.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.milan.ask.result
 
-你在图上标出了威尼斯。
+卸粮的车夫用手背抹出一块干净的车板，给你画了去威尼斯的路。“照着抄吧。待会儿工匠来装货，这块地方也没了。”
 
 ## port.milan.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.milan.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你看了一天秤，赶车的终于赶到。掌柜取出原封未动的盐袋，把压在底下的一银递给你。
 
 ## port.milan.later
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.milan.sell.result
 
-掌柜划掉了这笔订单。
+掌柜捻过盐付清了钱。两位客人各抱一袋出门，倒上了同一辆车。
 
 ## port.milan.story
 
 空车不空
 
 ## port.milan.terms
+
+奶酪匠催着要盐，柜上最后一袋却早给赶车的订下了。掌柜宁可再买一袋也不肯拆封。
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

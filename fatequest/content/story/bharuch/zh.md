@@ -2,8 +2,9 @@
 unit: bharuch
 lang: zh
 source: en
-source_rev: 7ac953388d3d
+source_rev: a3ac36255c8b
 status: draft
+
 stamps:
   city.bharuch.market.desc: da34eeb86b14
   city.bharuch.market.name: 456bdd0ae3ac
@@ -13,19 +14,19 @@ stamps:
   port.bharuch.act1: 1f8620306d1d
   port.bharuch.act1.result: 3e811c5928b1
   port.bharuch.ask: 43c62d37a905
-  port.bharuch.ask.result: 626ccfb67e63
+  port.bharuch.ask.result: 492159b45cf6
   port.bharuch.finish: ac988fd7e415
   port.bharuch.finish.result: f4eb81077f01
   port.bharuch.labor: f260ca61b998
-  port.bharuch.labor.result: 20b9bd59f382
+  port.bharuch.labor.result: a4646e8bbcd8
   port.bharuch.later: afda62168690
   port.bharuch.order: b9a75a65743b
   port.bharuch.return: 524ee10a7e9e
-  port.bharuch.scene: 38332a12c0ab
+  port.bharuch.scene: 8b0afc21a60e
   port.bharuch.sell: a0b2a2e65189
-  port.bharuch.sell.result: c61f1c463b60
+  port.bharuch.sell.result: 307a03856b18
   port.bharuch.story: ae17ac5b8714
-  port.bharuch.terms: b1942cca4f7e
+  port.bharuch.terms: 16f192e480ce
 ---
 
 ## city.bharuch.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.bharuch.ask.result
 
-你在图上标出了坎巴叶（坎贝）。
+河船说了半段，海船又补半段。你把两边的记号拼在同一张图里，总算看清了去坎贝的路。
 
 ## port.bharuch.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.bharuch.labor.result
 
-打烊时，秤盘上放着你的工钱。
+船开时你也领到了一天的工钱。甜食贩抖了抖筛子，给你的钱袋也落了一层白。
 
 ## port.bharuch.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.bharuch.scene
 
-拆包人的右手食指染蓝了一半。布商急着问是哪包靛蓝漏了。他指指货堆，“拆到哪儿，忘了。”
+拆包人伸出半截染蓝的食指。布商急得去翻包。“白布马上也得装船。哪包蓝靛漏了？”
+
+拆包人只记得方才这根指头勾住过一道湿缝。布商愿出两银查清漏处，船工却急着先把白布挪远些，免得整船赔钱。
 
 ## port.bharuch.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.bharuch.sell.result
 
-掌柜划掉了这笔订单。
+掌柜验过糖霜，付清货款，又把留给海船的那份封好。这回字条直接贴在盖上。“潮来再开。”
 
 ## port.bharuch.story
 
 半截蓝指头
 
 ## port.bharuch.terms
+
+送船的甜食分成两盘，河船拿了自己的份，海船却要等下一班潮。糖霜得留一份现撒。
 
 只收一份糖霜，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

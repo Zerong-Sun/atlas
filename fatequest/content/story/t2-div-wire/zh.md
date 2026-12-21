@@ -34,31 +34,31 @@ stamps:
   ev.alexandria.mentor_geomancy.choice.learn: 94cc33a444fb
   ev.alexandria.mentor_geomancy.choice.ask: a52be8fb801c
   ev.kiovia.mentor_runes.title: eb25e8553243
-  ev.kiovia.mentor_runes.body: d705fe675eaa
-  ev.kiovia.mentor_runes.choice.learn: f00681882027
+  ev.kiovia.mentor_runes.body: 362182cef771
+  ev.kiovia.mentor_runes.choice.learn: 8ed0adf9d62a
   ev.kiovia.mentor_runes.choice.ask: 6f00beb36c9b
   ev.caffa.mentor_runes.title: 900fdfaa1555
-  ev.caffa.mentor_runes.body: 83751dcdd335
-  ev.caffa.mentor_runes.choice.learn: f00681882027
+  ev.caffa.mentor_runes.body: 983833d101dc
+  ev.caffa.mentor_runes.choice.learn: 99e8ebdb5ccc
   ev.caffa.mentor_runes.choice.ask: 2a100a22775e
   ev.road.jiaobei_counsel.title: d88a10e96cc7
-  ev.road.jiaobei_counsel.body: 0c27965e44b9
+  ev.road.jiaobei_counsel.body: 4f8d04fd0e3b
   ev.road.jiaobei_counsel.choice.cast: cb254e6e2db4
   ev.road.jiaobei_counsel.choice.walk: 4531d8a95361
   ev.road.astrodice_counsel.title: c3ced6167851
-  ev.road.astrodice_counsel.body: b2639f2e0e62
+  ev.road.astrodice_counsel.body: 859bba2cf1ca
   ev.road.astrodice_counsel.choice.cast: 625fb095c289
   ev.road.astrodice_counsel.choice.walk: 10858f57f413
   ev.road.geomancy_counsel.title: af8203b4a369
-  ev.road.geomancy_counsel.body: e98589c418b9
+  ev.road.geomancy_counsel.body: b020757e8847
   ev.road.geomancy_counsel.choice.cast: c66479f31cd8
   ev.road.geomancy_counsel.choice.walk: 3d2758bb075c
   ev.road.runes_counsel.title: 5aab4adf9681
-  ev.road.runes_counsel.body: 8ade09e8bb7f
+  ev.road.runes_counsel.body: ff6019a834e2
   ev.road.runes_counsel.choice.cast: 0e2d6443501d
   ev.road.runes_counsel.choice.walk: 19cee8acb063
   ev.zayton.jiaobei_ask.title: be9cd3195b2f
-  ev.zayton.jiaobei_ask.body: c52e4aa641c3
+  ev.zayton.jiaobei_ask.body: 4037e13a3553
   ev.zayton.jiaobei_ask.choice.cast: 3f84f84be2f4
   ev.zayton.jiaobei_ask.choice.leave: 682c20396263
   ev.ormus.astrodice_tide.title: a5186b85aa1c
@@ -66,27 +66,27 @@ stamps:
   ev.ormus.astrodice_tide.choice.cast: 7962494633f6
   ev.ormus.astrodice_tide.choice.sail: 677172a983e7
   ev.baldacum.geomancy_court.title: 2f8d7e910f32
-  ev.baldacum.geomancy_court.body: 929a8ffa4bc6
+  ev.baldacum.geomancy_court.body: 6703a7549a8e
   ev.baldacum.geomancy_court.choice.cast: 14d2f07ec4de
   ev.baldacum.geomancy_court.choice.leave: d9cd172192b3
   ev.kiovia.runes_ford.title: 615554b2f5a7
-  ev.kiovia.runes_ford.body: 7929e84df30f
+  ev.kiovia.runes_ford.body: 7f20cd8de83f
   ev.kiovia.runes_ford.choice.cast: 27efb7274c77
   ev.kiovia.runes_ford.choice.ford: fc54c7e152fb
   ev.road.bazi_counsel.title: f59e6bf7629a
-  ev.road.bazi_counsel.body: c9af4e1e1e60
+  ev.road.bazi_counsel.body: 03a145bb4fed
   ev.road.bazi_counsel.choice.cast: f33c09382454
   ev.road.bazi_counsel.choice.walk: ef28672911fb
-  ev.ev_alexandria_mentor_geomancy.choice_1_result: 596a68633369
+  ev.ev_alexandria_mentor_geomancy.choice_1_result: aec05aecbf98
   ev.ev_alexandria_mentor_geomancy.choice_2_result: 1b4d9b2aed6b
-  ev.ev_kiovia_mentor_runes.choice_1_result: dcb342534a95
-  ev.ev_kiovia_mentor_runes.choice_2_result: 0f76b840cd8a
-  ev.ev_caffa_mentor_runes.choice_1_result: adf5fd809c7b
-  ev.ev_caffa_mentor_runes.choice_2_result: 7c37417f32e9
+  ev.ev_kiovia_mentor_runes.choice_1_result: b63aef0ab62b
+  ev.ev_kiovia_mentor_runes.choice_2_result: 1cce9a679511
+  ev.ev_caffa_mentor_runes.choice_1_result: 9f851b38e48c
+  ev.ev_caffa_mentor_runes.choice_2_result: f695969e7102
   ev.ev_road_jiaobei_counsel.choice_2_result: 98cc2c1875b7
   ev.ev_road_astrodice_counsel.choice_2_result: 6c92c2da0c89
-  ev.ev_road_geomancy_counsel.choice_2_result: bcb46415a7eb
-  ev.ev_road_runes_counsel.choice_2_result: 038d66066860
+  ev.ev_road_geomancy_counsel.choice_2_result: 73667ecd7c53
+  ev.ev_road_runes_counsel.choice_2_result: 7db1e1b4229d
   ev.ev_kiovia_runes_ford.choice_2_result: 16d8965fecde
   ev.ev_road_bazi_counsel.choice_2_result: 1c3ce9a6df49
   codex.cx-astrodice.name: 8654548e8518
@@ -226,11 +226,13 @@ stamps:
 
 ## ev.kiovia.mentor_runes.body
 
-老人把卢恩符文排成一条河。
+乞瓦渡口的老人把一排桦木片摆成弯弯的河。一个赶车的抽了一片，看过符文，又放了回去。
+
+“他想知道今天能不能走冰路。河上的冰我叫他自己去看。至于这二十四个卢恩符文，给我七天，我教你认。”
 
 ## ev.kiovia.mentor_runes.choice.learn
 
-交学费入座
+学七天卢恩符文（50 银）
 
 ## ev.kiovia.mentor_runes.choice.ask
 
@@ -242,11 +244,13 @@ stamps:
 
 ## ev.caffa.mentor_runes.body
 
-老人撒下几枚卢恩木筹。“哪枚像你的船？”
+喀法的北方商人把几枚卢恩木筹撒在海图上。“哪枚像你的船？”
+
+你挑了一枚像帆的。他把图卷起来，下面露出一幅草原图。“换成明早要出发的马队，这枚你又怎么读？”
 
 ## ev.caffa.mentor_runes.choice.learn
 
-付钱学认符文
+跟商人学七天卢恩符文（50 银）
 
 ## ev.caffa.mentor_runes.choice.ask
 
@@ -258,7 +262,9 @@ stamps:
 
 ## ev.road.jiaobei_counsel.body
 
-船家等你一句准话。庙门外两枚筊杯已经磨得发亮。
+船家追到庙阶下，手里还攥着系船的绳。“我给你留了靠篷的位子。到底今天走不走？要是还问不出准话，下一班可得等到明天了。”
+
+借筊的妇人把两枚磨亮的木筊递给你。
 
 ## ev.road.jiaobei_counsel.choice.cast
 
@@ -274,7 +280,7 @@ stamps:
 
 ## ev.road.astrodice_counsel.body
 
-船晃得厉害，星骰一落桌就要滚进海里。
+船晃得厉害，星骰一落桌就要滚进海里。厨子把汤碗倒扣在桌边，及时拦住最后一枚。“你要问今天还赶不赶下一程，借我的碗掷。看不清就先歇一天，我可得拿它盛饭了。”
 
 ## ev.road.astrodice_counsel.choice.cast
 
@@ -290,7 +296,7 @@ stamps:
 
 ## ev.road.geomancy_counsel.body
 
-墙根避风，细沙刚好铺平一掌宽。
+商队在土墙下躲风。领头的用手拂平一掌宽的细沙，把树枝递给你。“你会点沙占路吗？问问咱们今天走不走。要是风连这里都吹得乱，索性等明天。”
 
 ## ev.road.geomancy_counsel.choice.cast
 
@@ -306,7 +312,7 @@ stamps:
 
 ## ev.road.runes_counsel.body
 
-渡船上，刻符的小石头在袋底撞个不停。
+渡船靠岸，刻符的小石头在袋底撞个不停。身旁的牧人想知道，带羊上岸后该不该接着赶路。“劳你摸一枚看看。要是看不分明，我宁愿在岸边多歇一天。”
 
 ## ev.road.runes_counsel.choice.cast
 
@@ -322,7 +328,7 @@ stamps:
 
 ## ev.zayton.jiaobei_ask.body
 
-庙门快关了。林婆婆从门缝伸出一只手，掌心托着一对筊。“若是笑筊，明儿才能再问。来不来？”
+庙门快关了。你在阶下看了看天色，林婆婆从门缝伸出一只手，托着一对筊。“还拿不准哪天走？趁我没上闩，还来得及问一回。两枚都平面朝上就是笑筊，那可得等明天才能再问了。”
 
 ## ev.zayton.jiaobei_ask.choice.cast
 
@@ -356,9 +362,11 @@ stamps:
 
 ## ev.baldacum.geomancy_court.body
 
-院里只剩一只空沙盘。沙盘师把细枝递给你，拉着女儿背过身去。
+院里的沙盘刚刚抹平。沙盘师把细枝递给你，拉着女儿背过身去。
 
-“这回轮到你问。要是不想叫人听见，就在心里说。”
+“客人的事你听了半天，这回轮到你问了。不想叫人听见，就在心里说。”
+
+女儿也赶快捂上了耳朵。
 
 ## ev.baldacum.geomancy_court.choice.cast
 
@@ -374,7 +382,7 @@ stamps:
 
 ## ev.kiovia.runes_ford.body
 
-渡夫捞起一块刻了符文的木板。
+乞瓦的渡夫捞起一块刻了符文的木板，断绳上还缠着水草。“上游渡口原来有两块，一块立在深水边，一块立在浅滩头。你帮我读读，这回冲掉的是哪块？”
 
 ## ev.kiovia.runes_ford.choice.cast
 
@@ -390,7 +398,9 @@ stamps:
 
 ## ev.road.bazi_counsel.body
 
-鸡叫了三遍。同行的人还在等个好时辰。
+鸡叫了三遍，车上只有行李。车夫的弟弟翻着从东边带来的历书，非要挑个好时辰才肯走。
+
+“这里年、月、日我都找到了，时辰这一柱怎么排？赶不上今天这趟，明天还得重算。”
 
 ## ev.road.bazi_counsel.choice.cast
 
@@ -402,9 +412,11 @@ stamps:
 
 ## ev.ev_alexandria_mentor_geomancy.choice_1_result
 
-第十天，你已经能独自排出一盘卦。老人在门外喊：“下一个！”
+你交了 80 银。第十天，你已能独自排出一盘卦。老人在门外喊：“下一个！”
 
-进来的又是那个水手。这回他问，儿子还肯不肯上第二趟船。
+进来的又是那个水手，身后跟着个晒得黝黑的小伙子。“这回问问，他还肯不肯跑第二趟。”
+
+小伙子探过头来。“爹，你倒是问我呀。”
 
 ## ev.ev_alexandria_mentor_geomancy.choice_2_result
 
@@ -414,19 +426,19 @@ stamps:
 
 ## ev.ev_kiovia_mentor_runes.choice_1_result
 
-几日后，你能从符文里挑出渡口。
+你交了 50 银。第七天，赶车的又来了。这回你独自念出木片上的符名，替他解答过河的事。老人收起木片，赶车的却在桌上摆了枚石子。“渡口还得往下游挪一点儿。”
 
 ## ev.ev_kiovia_mentor_runes.choice_2_result
 
-老人念了一遍符名。
+老人念过一遍符名，拿起刻着 Raidho 的木片。“有人想到车轮，刚才那位只想着今天能走几里。”
 
 ## ev.ev_caffa_mentor_runes.choice_1_result
 
-几日后，老人让你替下一位水手解签。
+你交了 50 银，跟他学了七天。轮到你替水手解筹，那人偏挑中像帆的一枚。“船我已经卖了。我想问，改跟马队走成不成？”
 
 ## ev.ev_caffa_mentor_runes.choice_2_result
 
-他让你记住那枚像帆的符文。
+他把像帆的木筹留到最后，教你记下符名，又把自己头一回骑马上路前问的那桩事讲给你听。
 
 ## ev.ev_road_jiaobei_counsel.choice_2_result
 
@@ -438,11 +450,11 @@ stamps:
 
 ## ev.ev_road_geomancy_counsel.choice_2_result
 
-一串脚印留在墙下。
+你跨过沙地跟上前队，领头的把树枝一折，当了拴袋口的销子。
 
 ## ev.ev_road_runes_counsel.choice_2_result
 
-你空出手来扶住船舷。
+你系紧袋口，空出手来抓住船舷。牧人望了望已经往岸上蹦的羊，笑着跟了过去。
 
 ## ev.ev_kiovia_runes_ford.choice_2_result
 

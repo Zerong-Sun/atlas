@@ -2,7 +2,7 @@
 unit: camadi
 lang: zh
 source: en
-source_rev: 50686b9dedf6
+source_rev: b7e9a07d44df
 status: draft
 translator: 人工校译
 notes: >
@@ -11,7 +11,7 @@ notes: >
 stamps:
   city.camadi.name: a26c563705df
   ev.camadi.entry.title: 8363e623776f
-  ev.camadi.entry.body: a5a08a765f98
+  ev.camadi.entry.body: a7fc843796e5
   ev.camadi.entry.choice.pass: 4d8972179e17
   ev.camadi.entry.choice.market: 4d96de61f4bc
   ev.camadi.entry.choice.shrine: 515ed9beecef
@@ -19,7 +19,7 @@ stamps:
   ev.ev_camadi_entry.choice_2_result: d4439486f93b
   ev.ev_camadi_entry.choice_3_result: af4b68d09529
   ev.camadi.a.title: c28bbc0225d7
-  ev.camadi.a.body: 7396fa51abea
+  ev.camadi.a.body: b6ca61fda533
   ev.camadi.a.choice.walk_ruins: 3e2aa86455c7
   ev.camadi.a.choice.buy_dates: 0f3618fc52d2
   ev.camadi.a.choice.ask_raids: e02f8499483b
@@ -27,27 +27,27 @@ stamps:
   ev.ev_camadi_a.choice_2_result: 80704ac140dc
   ev.ev_camadi_a.choice_3_result: 957efd1b4bd1
   ev.camadi.b.title: 99a5123ff788
-  ev.camadi.b.body: 1b843adb2781
+  ev.camadi.b.body: 545f531f3f62
   ev.camadi.b.choice.rest_shade: 58b0408800af
   ev.camadi.b.choice.ask_calatu: 1b1b1c272979
-  ev.camadi.b.choice.buy_cotton: 45a988f6c163
+  ev.camadi.b.choice.buy_cotton: cf2a53e14721
   ev.ev_camadi_b.choice_1_result: 6969dd3072db
-  ev.ev_camadi_b.choice_2_result: 4fbcbd624837
+  ev.ev_camadi_b.choice_2_result: 98a1cc52714f
   ev.ev_camadi_b.choice_3_result: cbeeb856a04a
   ev.ev_camadi_a_followup.title: 27d881426718
-  ev.ev_camadi_a_followup.body: f96c323a1287
+  ev.ev_camadi_a_followup.body: 5475ff429cd4
   ev.ev_camadi_a_followup.choice_1: 646865e67ebb
   ev.ev_camadi_a_followup.choice_1_result: 7b89b7738cb1
   ev.ev_camadi_a_followup.choice_2: e2dd98d0c88e
-  ev.ev_camadi_a_followup.choice_2_result: d1262a61f664
+  ev.ev_camadi_a_followup.choice_2_result: 5c4e9cca1006
   ev.ev_camadi_a_followup.choice_3: 72478106af66
-  ev.ev_camadi_a_followup.choice_3_result: 52cfdda2f349
+  ev.ev_camadi_a_followup.choice_3_result: eb20132f7154
   ev.camadi.oldwell.title: bdca06592b71
-  ev.camadi.oldwell.body: 8bb1f10d14f4
+  ev.camadi.oldwell.body: d336b303a642
   ev.camadi.oldwell.choice.clear: 582b7eec0d35
   ev.camadi.oldwell.choice.tell: 9741a98595a3
-  ev.camadi.oldwell.result.clear: ca6dfe08a29d
-  ev.camadi.oldwell.result.tell: 6e6a1b9aba15
+  ev.camadi.oldwell.result.clear: 5e1508b72b19
+  ev.camadi.oldwell.result.tell: 06fef9c85624
 ---
 
 ## city.camadi.name
@@ -60,7 +60,7 @@ stamps:
 
 ## ev.camadi.entry.body
 
-卡马迪的土墙塌了不少，枣树照旧结果。赶路人常把旧街当成空地。当地人肯借你一块阴凉，却会先指给你看，哪几道矮墙还是别人家的门。
+卡马迪的旧街只剩几段低矮土墙。你正想抄近路，枣树下有人喊。“脚底下是我家门槛！进来乘凉倒好，劳你先帮我把枝架扶正，这一枝快压到邻居院里了。”
 
 ## ev.camadi.entry.choice.pass
 
@@ -92,7 +92,9 @@ stamps:
 
 ## ev.camadi.a.body
 
-巴努在废墙上找到自己七岁时的刻痕。
+巴努在废墙上找到一道刻痕，离地还不到你胸口。“七岁那年爹给我量的。后来骑兵进城，家里人分头跑散了。”
+
+她指指枣树下的纸卷。“我一直在画老街。再找到我家那扇门，就画全了。”
 
 ## ev.camadi.a.choice.walk_ruins
 
@@ -124,7 +126,9 @@ stamps:
 
 ## ev.camadi.b.body
 
-商队挤在渠边，靴尖晒得发烫。
+渠边只剩一寸树荫，驮队里人人缩着脚，还是晒得靴尖发烫。卖棉布的把货包往阴凉里一挪。
+
+“这上头倒还能坐一个。谁肯买我的布，位子就归谁。”
 
 ## ev.camadi.b.choice.rest_shade
 
@@ -136,7 +140,7 @@ stamps:
 
 ## ev.camadi.b.choice.buy_cotton
 
-买棉花
+买一包棉布
 
 ## ev.ev_camadi_b.choice_1_result
 
@@ -144,7 +148,7 @@ stamps:
 
 ## ev.ev_camadi_b.choice_2_result
 
-向导在沙上描出山口、忽鲁谟斯和对岸的哈剌图。
+向导在沙上划出山口。“克尔曼来的走这头。下山去忽鲁谟斯，到了海边再找船，渡过去就是哈剌图。”
 
 ## ev.ev_camadi_b.choice_3_result
 
@@ -156,7 +160,7 @@ stamps:
 
 ## ev.ev_camadi_a_followup.body
 
-巴努用枣核压住地图的四角。
+巴努用枣核压住卷边的地图。街口画得只有指甲大，往外却接着好几条长路。“后来我在这儿卖路粮，过路的人一人替我添了一段。哪条路都有人回过家。”
 
 ## ev.ev_camadi_a_followup.choice_1
 
@@ -172,7 +176,7 @@ stamps:
 
 ## ev.ev_camadi_a_followup.choice_2_result
 
-指尖从忽鲁谟斯渡到哈剌图。
+巴努挪开两颗枣核。“从卡马迪跟驮队下山，到忽鲁谟斯再换船。海对岸这个角就是哈剌图。”说完她把两颗枣核压回海图两头。
 
 ## ev.ev_camadi_a_followup.choice_3
 
@@ -180,7 +184,7 @@ stamps:
 
 ## ev.ev_camadi_a_followup.choice_3_result
 
-她抽去一颗核。“那年火就从这里起。”
+你陪她沿街走了一天。回到树下，她挪开一颗枣核，露出画到一半的门框。“那年火就从这里起。还好量身高那堵墙留下了。”
 
 ## ev.camadi.oldwell.title
 
@@ -188,7 +192,7 @@ stamps:
 
 ## ev.camadi.oldwell.body
 
-井口飘出烂枣味。
+昨夜的风把枣树枝刮进井里。你打上来一桶烂叶，井口一股酸味。挑水人正赶着驴从街那头过来，驴背上挂满了空桶。
 
 ## ev.camadi.oldwell.choice.clear
 
@@ -200,8 +204,8 @@ stamps:
 
 ## ev.camadi.oldwell.result.clear
 
-第三桶水终于能喝。
+忙到傍晚，落叶全捞进了筐。挑水人把自带的清水分你一碗，朝驴指了指。“今天这趟让它驮树叶回去。”
 
 ## ev.camadi.oldwell.result.tell
 
-他给井边竖了一把倒扣的勺。
+他把水勺倒扣在井边，叫同行先去别处打水。临走又折回来，把捞叶子的长柄网靠在了井沿。

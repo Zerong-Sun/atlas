@@ -2,7 +2,7 @@
 unit: bochara
 lang: zh
 source: en
-source_rev: e7aad0615242
+source_rev: b3f8f022d6b3
 status: translated
 translator: 人工校译
 notes: >
@@ -14,12 +14,12 @@ stamps:
   city.bochara.name: 61d048de58ec
   ev.bochara.entry.choice.pass: 1916151297d6
   ev.bochara.entry.choice.rest: 947656bb6d44
-  ev.bochara.entry.body: e33e4baace66
+  ev.bochara.entry.body: d801dfabd208
   ev.bochara.entry.title: ee4a44294183
   ev.ev_bochara_entry.choice_1_result: e1cbc9cc4d1a
   ev.ev_bochara_entry.choice_2_result: d48cda1573b5
   ev.bochara.recipe.title: b876502be8c0
-  ev.bochara.recipe.body: 3c500a91e7ee
+  ev.bochara.recipe.body: 1dd9706a72d0
   ev.bochara.recipe.choice.work: 538ae49db7c8
   ev.bochara.recipe.result.work: 4a483685d360
   ev.bochara.recipe.choice.eat: afc58849b6bc
@@ -40,7 +40,7 @@ stamps:
 
 ## ev.bochara.entry.body
 
-布哈拉书铺让生客坐读，抄手却盯着你沾油的袖口。
+布哈拉书铺门前正炸着饼，铺里摊开一本写到一半的官司。你想翻过一页看看谁赢了，抄手按住书角，目光落到你沾油的袖口。“慢着！原告这张脸，我已经给他换过两回了。”
 
 ## ev.bochara.entry.title
 
@@ -60,7 +60,9 @@ stamps:
 
 ## ev.bochara.recipe.body
 
-饼师招呼你接饼，手上连块布都没有。
+饼师朝你喊了声“接饼”，回头才发现帮工已经去送货了。
+
+“想接他的活儿？一天一银，厚布在凳上。要是来吃饼的，半银一张。”
 
 ## ev.bochara.recipe.choice.work
 

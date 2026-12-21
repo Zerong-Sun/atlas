@@ -15,7 +15,9 @@ Chandu
 
 ## ev.chandu.a.body
 
-Batar loads a house onto a horse.
+Bater’s family is moving to fresh pasture. Their house goes onto the horses roll by roll. Grandfather sits in his usual place sipping tea.
+
+“Five silver to see the whole house come down,” says Bater. He glances at Grandfather. “Well, all but one wall.”
 
 ## ev.chandu.a.choice.admire
 
@@ -35,7 +37,9 @@ House to go
 
 ## ev.chandu.b.body
 
-Grass parts. A young falcon skims your knees.
+A young falcon skims past your knees. The falconer’s child reaches out and off it goes.
+
+“Promised you a lesson in watching today.” The father looks at you. “Eight silver if you’d like to join us. We start when it comes back.”
 
 ## ev.chandu.b.choice.falcon
 
@@ -55,7 +59,9 @@ Low flight
 
 ## ev.chandu.c.body
 
-Empty bowls beside a white mare. Children wait.
+The children pour a little water into each wooden bowl by the white mare. Everyone shares the first milk. The youngest watches an old bowl.
+
+“It leaked yesterday. I lost half a mouthful. Today I’m checking first.”
 
 ## ev.chandu.c.choice.listen
 
@@ -75,11 +81,11 @@ First milk
 
 ## ev.chandu.entry.body
 
-Outside the Shangdu paddock a groom fingers an empty rein. “Three days, he said. How long has it been?”
+Outside the stud at Shangdu a groom dangles an empty rein. “He took the mare yesterday for three days. Can someone mind the stall while I ask which day he starts counting from?”
 
-A whistle. The falconer jumps up and knocks over a bolt of camel wool.
+A sharp whistle. A falconer leaps up, scattering camel cloth. “I know that call.”
 
-The seller catches your eye. “Stretch out that end for me. See how it hangs.”
+The dealer waves you over. “Hold this end. Might as well see the cloth.”
 
 ## ev.chandu.entry.choice.customs
 
@@ -175,7 +181,7 @@ Two returned
 
 ## ev.ev_chandu_consequence_a_resolution.body
 
-In the creek pen a wet foal stands beside the borrowed mare.
+The mare lies in the creek pen beside a wet foal trying to straighten its forelegs. The borrower arrives with water. “She wouldn’t go any farther. Before he charges me an extra day, have the groom meet this little one.”
 
 ## ev.ev_chandu_consequence_a_resolution.choice_1
 
@@ -223,7 +229,9 @@ The rider’s tune
 
 ## ev.ev_chandu_consequence_b_resolution.body
 
-A rider copies the boy’s whistle while the boy holds his saddle.
+In the stable yard the boy steadies the saddle while a rider whistles two short notes and a wavering long one.
+
+“One lesson and he wants Dad to hear him.” The boy hands you a receipt. “Ask him to stop before the bird comes.”
 
 ## ev.ev_chandu_consequence_b_resolution.choice_1
 
@@ -231,7 +239,7 @@ Bring both back
 
 ## ev.ev_chandu_consequence_b_resolution.choice_1_result
 
-Two whistles convince the keeper of his mistake.
+The boy presents the receipt, then whistles. The rider’s last note wavers again. The falconer laughs. “That’s the one I heard. Son, I owe you an apology.”
 
 ## ev.ev_chandu_consequence_b_resolution.choice_2
 
@@ -247,15 +255,17 @@ Ears only
 
 ## ev.chandu.mentor_closure.body
 
-Orina’s friend asks which horse will lift its head first.
+Orina takes you to the rail. A horse keeper makes two little strokes for every name he calls.
+
+“The hay cart comes from the south, still a hill away. Pick one. Who'll hear it first? Don't watch the mouths. They're all chewing.”
 
 ## ev.chandu.mentor_closure.choice_1
 
-Introduce yourself
+Get to know the horses
 
 ## ev.chandu.mentor_closure.choice_1_result
 
-He introduces every horse.
+You give your name and he introduces the horses. At the last he asks you the first one's name. It pokes its head between you before you can answer.
 
 ## ev.chandu.mentor_closure.choice_2
 
@@ -263,7 +273,7 @@ Take a lesson
 
 ## ev.chandu.mentor_closure.choice_2_result
 
-Ears turn first. He invites you back.
+After a day by the rail you see a little grey turn both ears south without lifting its head. The keeper loads his pen. “Watch closely. Nine more.”
 
 ## ev.chandu.mentor_closure.choice_3
 
@@ -279,7 +289,7 @@ One wall short
 
 ## ev.ev_chandu_a_followup.body
 
-Batar’s spare frame shelters you from the wind.
+Bater has left the last frame for Grandfather. Its reed mat keeps out the wind. A cup of tea comes round the edge. “He wants me to drink up so he can pack the wall. I’ve just brewed another pot.”
 
 ## ev.ev_chandu_a_followup.choice_1
 
@@ -299,7 +309,7 @@ He traces the road to Cacanfu.
 
 ## ev.ev_chandu_a_followup.choice_3
 
-Raise the frame
+Help put up the wall at the new camp
 
 ## ev.ev_chandu_a_followup.choice_3_result
 
@@ -311,7 +321,7 @@ Hands behind you
 
 ## ev.ev_chandu_b_followup.body
 
-“No pointing,” says the keeper.
+At dawn the falconer has you and the child put your hands behind your backs. “Every time you pointed yesterday, a rabbit ran. Eyes only today. Let’s see who spots the rabbit first, you or the bird.”
 
 ## ev.ev_chandu_b_followup.choice_1
 
@@ -327,7 +337,7 @@ Ask a courier
 
 ## ev.ev_chandu_b_followup.choice_2_result
 
-He points east. First to fail.
+“East for Dadu!” The messenger points and a rabbit bolts from the grass. The child hastily pushes his hand down too.
 
 ## ev.ev_chandu_b_followup.choice_3
 
@@ -335,7 +345,7 @@ Watch the youngster
 
 ## ev.ev_chandu_b_followup.choice_3_result
 
-You catch the instant its wings fold.
+Near dusk the falcon alights on the fence. Feet out, wings cupped forward for a moment, then folded against its sides once its claws grip the rail.
 
 ## ev.ev_chandu_c_followup.title
 
@@ -343,7 +353,7 @@ A river of milk
 
 ## ev.ev_chandu_c_followup.body
 
-A crack makes a river towards the table edge.
+Before the host notices your wet little finger, half a ladle of milk goes into the old bowl. Milk trickles down the split to the table edge. The children rush up, each holding a little bowl aloft.
 
 ## ev.ev_chandu_c_followup.choice_1
 
@@ -375,7 +385,7 @@ Ears south
 
 ## ev.ev_chandu_mentor_followup.body
 
-Horses look south. Their keeper keeps counting.
+The groom is still counting when every ear turns south. He offers you the pen. “See which one turned first this time? Draw a pair beside her name.” There’s a distant rumble on the post road.
 
 ## ev.ev_chandu_mentor_followup.choice_1
 
@@ -391,7 +401,7 @@ Ask his helper
 
 ## ev.ev_chandu_mentor_followup.choice_2_result
 
-A post road. He marks it for you.
+“The post road to Chinangli runs south. That’s where the fodder cart comes from. First mare to hear it gets the first bundle.” The helper draws the fork in the dust.
 
 ## ev.ev_chandu_mentor_followup.choice_3
 
@@ -407,7 +417,9 @@ Four holes
 
 ## ev.chandu.mareblanket.body
 
-Saran spreads a blanket patched three times in each corner.
+Saran spreads out her mare’s blanket. Three patches at every corner. The family is making fresh felt, but she can’t bring herself to cut the old one.
+
+“There used to be two creases where my hands gripped it. Where did they go?”
 
 ## ev.chandu.mareblanket.choice.mark
 
@@ -419,7 +431,7 @@ Make a blanket together
 
 ## ev.chandu.mareblanket.result.mark
 
-She grips a corner recalling her first solo ride.
+“My first ride alone, I dropped the reins and clutched the corners. She took me halfway across the pasture and stopped to wait for Mum.” Saran lifts a patch. “Here! The first one Mum sewed.”
 
 ## ev.chandu.mareblanket.result.felt
 

@@ -12,11 +12,11 @@ stamps:
   ev.alexandria.welcome.gate.tears_result: 8cba5a783c65
   ev.alexandria.welcome.gate.leave_result: bcffa8916528
   ev.alexandria.welcome.meal.title: 64c19d3fef67
-  ev.alexandria.welcome.meal.body: 1c6e98ac6ac9
+  ev.alexandria.welcome.meal.body: f6d560d275c1
   ev.alexandria.welcome.meal.aid: d454fee1f76b
   ev.alexandria.welcome.meal.food: a8c3a7409c82
   ev.alexandria.welcome.meal.decline: f0811866f603
-  ev.alexandria.welcome.meal.aid_result: 48cff6b3b9a2
+  ev.alexandria.welcome.meal.aid_result: 22a731baeff3
   ev.alexandria.welcome.meal.food_result: 2a7c89073df1
   ev.alexandria.welcome.meal.decline_result: f253139f9ccf
   good.glass-bead.name: 09d27ad47f54
@@ -76,9 +76,9 @@ stamps:
 
 ## ev.alexandria.welcome.meal.body
 
-桌下一只手碰了碰你的膝盖。主人悄悄递来一小袋银子。
+饭桌上有人问你去开罗够不够盘缠。你还没开口，主人已在桌下碰了碰你的膝盖，悄悄递来一小袋银子。
 
-“去开罗的路上，光喝水可撑不到头。”
+“收着。我头一回出门，也有人这么帮过我。去开罗的路上光喝水可撑不到头。”
 
 ## ev.alexandria.welcome.meal.aid
 
@@ -94,7 +94,7 @@ stamps:
 
 ## ev.alexandria.welcome.meal.aid_result
 
-你留下吃饭，听主人讲了一天去开罗的路。夜里解开袋口，里面有 12 银。
+主人掰开饼，拿碎屑摆出开罗驮队出城的路。“过了最后一口井，记得添干粮。”夜里客人散尽，你才解开袋口，里头有十二银。
 
 ## ev.alexandria.welcome.meal.food_result
 

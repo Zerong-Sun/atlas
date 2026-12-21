@@ -15,7 +15,7 @@ Cachanfu
 
 ## ev.cachanfu.entry.body
 
-Sacks of ginger line the Yellow River at Cachanfu. Skippers take strangers aboard for company. In flood even their own sons must wait.
+Sacks of ginger reach the Yellow River in Hezhong. As you try to board, the boatman puts even his son ashore. “Water's rising. Ginger goes first. Save a crock by the stalls. I'll pickle some too when I'm done.”
 
 ## ev.cachanfu.entry.choice.look
 
@@ -43,7 +43,7 @@ Ginger market
 
 ## ev.ev_gap_cachanfu.body
 
-A seller grades by scent.
+A basket bursts. The seller sniffs each piece of ginger. “My buyer picked out the hottest ones. Now they’re mixed up with my soup ginger. Break a couple open for me.”
 
 ## ev.ev_gap_cachanfu.choice.route
 
@@ -51,7 +51,7 @@ Ask about Sindafu
 
 ## ev.ev_gap_cachanfu.choice.route_result
 
-You mark the turn on your map.
+“Sindafu? That’s where this ginger’s going. Take the cart track uphill out of the market and follow the mules with straw under their panniers.”
 
 ## ev.ev_gap_cachanfu.choice.scene
 
@@ -67,7 +67,9 @@ Tug of war
 
 ## ev.cachanfu.rope.body
 
-The mooring line falls short.
+The current has pushed the boat off the steps. Twice the boatwoman casts her line a yard short of the post. A neighbour holds out a length of rope.
+
+“You on shore, catch! When the current turns we’ll be knocking hulls together.”
 
 ## ev.cachanfu.rope.choice.splice
 
@@ -83,4 +85,4 @@ Test the pull
 
 ## ev.cachanfu.rope.result.learn
 
-The boatwoman teaches you to feel the current turn through hemp.
+At dusk the rope goes slack. The boatwoman stays your hand. “Don’t haul it in. Wait.” A moment later it pulls tight on the other side of the post.

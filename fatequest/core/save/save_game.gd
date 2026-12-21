@@ -551,7 +551,7 @@ static func _same_traveller(a: Dictionary, b: Dictionary) -> bool:
 	var second: Dictionary = b.get("character", {})
 	if a.get("seed", "") != b.get("seed", "") or int(a.get("birthdate_jdn", -1)) != int(b.get("birthdate_jdn", -1)):
 		return false
-	for key in ["person_name", "archetype_id", "start_city", "era_id"]:
+	for key in ["person_name", "archetype_id", "start_city", "era_id", "first_line"]:
 		if first.get(key, "") != second.get(key, ""):
 			return false
 	return true

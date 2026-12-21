@@ -2,7 +2,7 @@
 unit: unique-site-linju
 lang: zh
 source: en
-source_rev: b87c2228eb13
+source_rev: f82c7f82c8eb
 status: translated
 translator: 人工校译
 notes: >
@@ -10,7 +10,7 @@ notes: >
 
 stamps:
   ev.ev_unique_linju.title: dfd8348a0cf8
-  ev.ev_unique_linju.body: dd84dde18dc7
+  ev.ev_unique_linju.body: 5b32325d1742
   ev.ev_unique_linju.choice_a: 04503018dc31
   ev.ev_unique_linju.choice_a_result: dd0e85c129e3
   ev.ev_unique_linju.choice_b: ba5dcfe7e96a
@@ -23,7 +23,9 @@ stamps:
 
 ## ev.ev_unique_linju.body
 
-彭叔说看鞋就知道客人从哪儿来。
+猎户在路口卖热饭，彭叔坐在旁边，客人还没开口，他先报出人家从哪条路来。
+
+“你也坐这儿试试。我只看鞋，不许你扭头偷看背后的路。”
 
 ## ev.ev_unique_linju.choice_a
 

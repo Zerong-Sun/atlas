@@ -15,7 +15,7 @@ Chamba
 
 ## ev.chamba.entry.body
 
-Champa mahouts keep strangers back. Children peel cane beside elephant feet.
+On the Champa shore young elephants nose after sugar cane. The handler waves strangers under a tree but lets one child peel cane at their feet. “My daughter. Clear her a path and she'll coax them all the way back.”
 
 ## ev.chamba.entry.choice.market
 
@@ -39,7 +39,9 @@ Who ate the hay?
 
 ## ev.chamba.a.body
 
-One passenger’s meals fill half a page.
+In Chamba’s ledger one guest’s meals fill half a page. A boatload of grass alone.
+
+The steward stops a boy striking out the entry. “Last time it waited here for passage it ate on my account longer than you have. Fetch the old elephant book.”
 
 ## ev.chamba.a.choice.hear_tribute
 
@@ -59,7 +61,9 @@ Sneeze test
 
 ## ev.chamba.b.body
 
-A broker refuses inspection. His clerk sneezes thrice.
+A clerk asks to inspect the pepper for Fuju. The broker hugs a bale. “Before I can stitch this shut again the boat’ll be gone. If you doubt what’s inside…”
+
+The clerk sneezes three times.
 
 ## ev.chamba.b.choice.visit_court
 
@@ -91,7 +95,7 @@ A long trunk bound for Zayton.
 
 ## ev.ev_chamba_a.choice_2_result
 
-Pilots add two Bintan entries.
+At closing the pilot corrects two omissions under Pentam, fodder and return freight. “The sandalwood boat for Pentam just put an elephant ashore. Look at all the room now.”
 
 ## ev.ev_chamba_a.choice_3_result
 
@@ -115,7 +119,7 @@ After the elephant
 
 ## ev.ev_chamba_a_followup.body
 
-A huge space opens aboard.
+This time the elephant has just landed. The skipper paces the straw in the empty hold. “One more lot of sandalwood will cover the fodder. Where’s the pilot? I need the course to Zayton next trip.”
 
 ## ev.ev_chamba_a_followup.choice_1
 
@@ -131,7 +135,7 @@ Map Zayton
 
 ## ev.ev_chamba_a_followup.choice_2_result
 
-The pilot draws across the deck.
+The pilot sketches the coast of Chamba on the deck. “North along here to Zayton, Quanzhou. Before you enter, ask which channel will take a ship this size.”
 
 ## ev.ev_chamba_a_followup.choice_3
 
@@ -147,7 +151,7 @@ Last sailing
 
 ## ev.ev_chamba_b_followup.body
 
-The broker tears down a fresh notice.
+The broker tears down the new sailing notice. “Pilot says the wind’s changed. Last boat leaves early. Anyone for pepper? A hundred and eight silver for the last lot. Anyone who can write, stay. We need a new notice.”
 
 ## ev.ev_chamba_b_followup.choice_1
 
@@ -163,7 +167,7 @@ Ask about Fuzhou winds
 
 ## ev.ev_chamba_b_followup.choice_2_result
 
-He marks fair months on the back.
+He circles the months when he sailed north to Fuju on southerly winds in years past. “This year watch the flag at the mouth of the bay. I’ll change the date as soon as it turns.”
 
 ## ev.ev_chamba_b_followup.choice_3
 
@@ -179,7 +183,9 @@ Moon in a net
 
 ## ev.chamba.net.body
 
-One patch of moonlight shines too bright.
+Waiting for the tide, a fisher asks you to lie under the drying rack. “Check my son’s mending for me. Look towards the moon.”
+
+Moonlight filters through in little pinpricks except for one patch big enough to see the whole moon.
 
 ## ev.chamba.net.choice.mend
 

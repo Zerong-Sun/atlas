@@ -100,6 +100,8 @@ Xiuniang lifts the lid. Pairs of fish cover the bowls on top. A pair of mandarin
 
 To a crash of gongs the first bridal boat shoots out from under the bridge. Xiuniang eyes the endless line at the freight desk. “Waiting to land your goods too?”
 
+She lifts out the fish bowls and fishes up a water-stained slip. “Fish for one wedding, ducks for the other. I can't even read which end of the island each family lives on.”
+
 ## ev.kinsay.entry.choice.customs
 
 Join the customs queue on the quay
@@ -130,7 +132,7 @@ Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 
-The first day you ask. The second her aunt laughs. On the third the girl finally tells the truth. The person she’s chasing never boarded.
+On the first day her aunt has you separate your questions. On the second you cast them one by one. At “Is he aboard?” the aunt laughs. On the third the girl admits the person she's chasing never boarded.
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_2_result
 
@@ -178,9 +180,9 @@ Two Bowls Short
 
 ## ev.ev_kinsay_consequence_a.body
 
-Both families have complained. One got two extra fish bowls. The other is short a pair of ducks. The porter swore the count was right and vanished.
+Xiu opens a bundle returned after the wedding. Two fish bowls among the mandarin ducks. A pair of duck bowls missing. The porter swore the count was right, then vanished.
 
-Wu squats on the steps eating noodles. “Want the porter? Try the noodle stall. Want compensation? Find the man who witnessed the loading. Here, he left a note.”
+Wu squats on the steps eating noodles. “For the porter try the noodle stall. To learn where the switch happened, find the witness at loading. He left a note.”
 
 ## ev.ev_kinsay_consequence_a.choice_1
 
@@ -196,7 +198,7 @@ Catch the porter at the noodle stall
 
 ## ev.ev_kinsay_consequence_a.choice_2_result
 
-There he is. He unties a bundle from each end of his pole. “Broke two. Bought these to replace them. Do the ducks look right?”
+There he is with a new bowl at each end of his pole. “Broke two duck bowls changing boats. Used two fish bowls from the other basket to keep the count right. Took me three streets to find replacements. Do the ducks match?”
 
 ## ev.ev_kinsay_consequence_a_resolution.title
 
@@ -222,7 +224,7 @@ Spend a day following a transfer
 
 ## ev.ev_kinsay_consequence_a_resolution.choice_2_result
 
-Freight off in the east, passengers aboard in the west. In a day among the baskets you watch one load change shoulders twice without touching the ground.
+At the west landing you catch the porter tucking two broken bowls away. “Broke in the transfer. I used fish bowls to make up the count. I meant to buy two ducks today.” Xiu hands him the pieces. “Take these. Get the pattern right.”
 
 ## ev.ev_kinsay_consequence_b.title
 
@@ -284,13 +286,13 @@ The Eighth Bridge
 
 ## ev.ev_kinsay_a_followup.body
 
-Ming claps the hat on his head.
+The boatman gives the rescued hat to Ming, who claps it on his head.
 
 “Wasn’t that the driver’s?”
 
-“Mine! He knocked it off with his whip.”
+“Mine! Knocked it off with his whip. Blocked the bridge fishing for it because he didn’t want to pay me for another.”
 
-His daughter waits by the eighth bridge with a bag of wedges. The board beside her is crowded with boat names.
+His daughter waves from the eighth bridge, wedges in her bag. A board lists dozens of boat names.
 
 ## ev.ev_kinsay_a_followup.choice_1
 
@@ -366,7 +368,7 @@ Hum a lullaby from home
 
 ## ev.ev_kinsay_c_followup.choice_1_result
 
-On the second round you forget the words. Her aunt takes over in the local tongue without missing a note.
+You forget the words the second time round. In the Kinsay dialect Auntie sings on, “Under the bridge the moon hangs low. Lift the pole and let the fish sleep so.” Lan stills the strings. The child inside is asleep.
 
 ## ev.ev_kinsay_c_followup.choice_2
 

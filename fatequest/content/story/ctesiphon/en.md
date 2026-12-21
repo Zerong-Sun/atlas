@@ -17,7 +17,7 @@ Ctesiphon · Arrival
 
 ## ev.ctesiphon.entry.body
 
-Ctesiphon’s great arch shades the flocks. Visitors ask who once sat here. Children know which brick to stand on to hear their name come back three times.
+A herder steers sheep into the shade of the Ctesiphon arch. Children take turns shouting from one brick. “You hear your name three times here. Spread your blanket a little farther over. The sheep need a path too.”
 
 ## ev.ctesiphon.entry.choice.pass
 
@@ -41,7 +41,7 @@ Arch echo
 
 ## ev.gap.ctesiphon.scene.body
 
-A boy points under the palace vault.
+A shepherd boy is hoarse from shouting under the palace arch. “Every time I call, it answers. I wonder if it knows anybody else’s voice. Will you call a name for me?”
 
 ## ev.gap.ctesiphon.scene.choice.talk
 
@@ -57,7 +57,7 @@ The palace calls back.
 
 ## ev.gap.ctesiphon.scene.result.route
 
-You mark the turn on your map.
+“Baudas? Towards the river, just beyond the arch. Sheep for Baghdad take the outer path. The inside one brings you right back to me.”
 
 ## ev.ctesiphon.shelter.title
 
@@ -65,7 +65,9 @@ Footprint
 
 ## ev.ctesiphon.shelter.body
 
-Farid’s brick bears Grandmother’s childhood footprint.
+Farid is paving the porch with bricks from Grandmother’s old stove. His youngest brings her one with a little footprint.
+
+“What a scolding I got for stepping on that brick! Who slipped it into the stove after all?”
 
 ## ev.ctesiphon.shelter.choice.fit
 

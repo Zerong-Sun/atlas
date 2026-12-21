@@ -15,7 +15,7 @@ Sapurgan
 
 ## ev.sapurgan.entry.body
 
-Sapurgan offers visitors melon trimmings. Children wait for spoiled whole slices.
+A dried melon seller in Sapurgan pushes trimmings your way. Children watch his knife. “Any slice he breaks is ours. Talk to him, will you? Get him to look away.”
 
 ## ev.sapurgan.entry.choice.look
 
@@ -43,7 +43,9 @@ Unequal twins
 
 ## ev.sapurgan.site_gap.body
 
-A smith weighs identical-looking weights.
+A smith promised two brothers a weight apiece. They look identical. One tips the balance.
+
+“Good thing you saw that. If the elder takes the heavier one, the younger will say I have a favourite.”
 
 ## ev.sapurgan.site_gap.choice.route
 
@@ -67,7 +69,7 @@ Wandering cup
 
 ## ev.sapurgan.cupseal.body
 
-A drinker nearly takes the shared cup home.
+A traveller hangs the well cup on his belt after drinking. The girl tending the well hurries after him. “Feel the broken cord on the handle. If you take our cup, what’ll the others drink from?”
 
 ## ev.sapurgan.cupseal.choice.cord
 

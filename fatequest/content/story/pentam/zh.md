@@ -2,7 +2,7 @@
 unit: pentam
 lang: zh
 source: en
-source_rev: 19ec252f50c6
+source_rev: eaeb56e493ce
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.pentam.name: 92e39982bbc1
   ev.pentam.entry.choice.look: 24e1ab4178d6
   ev.pentam.entry.choice.pass: c0446f12e323
-  ev.pentam.entry.body: cab469d9ebbd
+  ev.pentam.entry.body: 0791918c8894
   ev.pentam.entry.title: 300450aa179a
   ev.ev_pentam_entry.choice_1_result: e309efd4865b
   ev.ev_pentam_entry.choice_2_result: ab5ddc906698
   ev.ev_gap_pentam.title: 9929b43e5aba
-  ev.ev_gap_pentam.body: 78537dde9917
+  ev.ev_gap_pentam.body: 79c87bd20fd8
   ev.ev_gap_pentam.choice.route: 581a4ba80ce8
-  ev.ev_gap_pentam.choice.route_result: 1426d486b8b2
+  ev.ev_gap_pentam.choice.route_result: c115b6842568
   ev.ev_gap_pentam.choice.scene: 7dd84c3c8cb1
   ev.ev_gap_pentam.choice.scene_result: cf0291a66a6b
   ev.pentam.well.title: 25ecbdb07135
-  ev.pentam.well.body: 5a6e3100c4de
+  ev.pentam.well.body: 11b50db7f11b
   ev.pentam.well.choice.carry: a0bbd73d0eec
   ev.pentam.well.result.carry: 28819d5a894c
   ev.pentam.well.choice.rest: 700f8e155720
-  ev.pentam.well.result.rest: 0ee13f01b71b
+  ev.pentam.well.result.rest: 24aa0634141f
 ---
 
 ## city.pentam.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.pentam.entry.body
 
-宾坦海峡里小船穿梭。岛民乐给外船送椰子，碰上急流，连熟客也得等。
+宾坦海峡水流正急，一只送椰子的小船绕了三圈也没靠上来。船上的人举起一个椰子比画着要扔，边上的伙伴赶快按住他的手。“先问问人家接不接！”
 
 ## ev.pentam.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_pentam.body
 
-船头的小伙子一直数浪。
+船头的小伙子一直数浪。船主催他下篙，他却盯着前方的白沫。“等我数到三。刚才每过三道浪，有个地方总是先白起来。怕是底下有沙。”
 
 ## ev.ev_gap_pentam.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_pentam.choice.route_result
 
-你把通往大爪哇的转弯处记了下来。
+“大爪哇的船走外头那道深水。”船主让你看远处的帆。“看它从沙洲哪头绕出去，咱们就跟哪头。”
 
 ## ev.ev_gap_pentam.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.pentam.well.body
 
-守井人给没人排队的那家也灌了水。
+井边的人散了，守井人还给空着的那根扁担灌满两桶水。
+
+“对巷那位老人逢涨潮就来这儿打水，今天腿疼。女儿啊，你陪我看井，咱们请这位客人帮忙跑一趟好不好？”
 
 ## ev.pentam.well.choice.carry
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.pentam.well.result.rest
 
-他女儿教你从潮味分辨哪口井能喝。
+涨潮后，女儿打来两碗水。靠海那口井的水有股咸味。“所以爷爷一到这个时辰就得多走两条巷。”她挑起那担水，往老人家里去了。

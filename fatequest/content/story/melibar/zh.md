@@ -2,7 +2,7 @@
 unit: melibar
 lang: zh
 source: en
-source_rev: 25e993351754
+source_rev: 0cf899ea9b1f
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.melibar.entry.choice.market: 38730f4be8fd
   ev.melibar.entry.choice.pass: 8f0a3cc36e31
   ev.melibar.entry.choice.shrine: b66cce389fe8
-  ev.melibar.entry.body: 747aa371c40f
+  ev.melibar.entry.body: 95ca524ebada
   ev.melibar.entry.title: efd22811fdb8
   ev.melibar.a.title: 3c214a49f9ae
-  ev.melibar.a.body: c927da54c678
+  ev.melibar.a.body: 6a02357ccf71
   ev.melibar.a.choice.watch: da0a637cffb0
   ev.melibar.a.choice.buy-pepper: 3579642e4b4b
   ev.melibar.a.choice.ask-south: a445f981e3b2
   ev.melibar.b.title: cd50154876c9
-  ev.melibar.b.body: 7d920c7544fa
+  ev.melibar.b.body: 6b0f8c0bd9eb
   ev.melibar.b.choice.observe: 6800213804ca
   ev.melibar.b.choice.measure-star: a4a5f9eb5f35
   ev.melibar.b.choice.buy-pearls: d9223c5776d1
@@ -31,13 +31,13 @@ stamps:
   ev.ev_melibar_entry.choice_2_result: ea298e7b732d
   ev.ev_melibar_entry.choice_3_result: 17042a21be36
   ev.ev_melibar_a.choice_1_result: 280324565625
-  ev.ev_melibar_a.choice_2_result: 07b9e1a98cde
-  ev.ev_melibar_a.choice_3_result: 75928d9246c2
+  ev.ev_melibar_a.choice_2_result: 54843db97ccc
+  ev.ev_melibar_a.choice_3_result: 1829cc7b7e7d
   ev.ev_melibar_b.choice_1_result: d86c04c455b4
   ev.ev_melibar_b.choice_2_result: ccb11b361950
   ev.ev_melibar_b.choice_3_result: a4ee9e1b6ef0
   ev.ev_melibar_a_followup.title: 01032bce15d6
-  ev.ev_melibar_a_followup.body: d6634e519e20
+  ev.ev_melibar_a_followup.body: 9e9571fe12cc
   ev.ev_melibar_a_followup.choice_1: e1d88f22b22e
   ev.ev_melibar_a_followup.choice_1_result: 37fbceff5d56
   ev.ev_melibar_a_followup.choice_2: aa7776c25858
@@ -45,7 +45,7 @@ stamps:
   ev.ev_melibar_a_followup.choice_3: cd388f5cbaf5
   ev.ev_melibar_a_followup.choice_3_result: 014a30f26ade
   ev.melibar.seedlings.title: 5dfea0ebfd3f
-  ev.melibar.seedlings.body: 1d56e3444047
+  ev.melibar.seedlings.body: 8a5379354dfe
   ev.melibar.seedlings.choice.plant: 7526ea079407
   ev.melibar.seedlings.result.plant: 557b89b63de5
   ev.melibar.seedlings.choice.stay: d631e67f957b
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.melibar.entry.body
 
-马拉巴尔海岸的雨说来就来。胡椒农让远商住楼上，把干燥的中间那间留给货。
+马拉巴尔海岸又飘起雨，店主一手拽晾席，一手把客人往楼上赶。“劳你把湿衣提上去，别从中间那间穿！昨晚有位客人把门踢开，今早我多晒了两袋胡椒。”
 
 ## ev.melibar.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.melibar.a.body
 
-远处一声哨响，搬夫失手撒出半袋胡椒。
+望风人一声长哨，搬夫失手撒了半袋胡椒进海。商人跑上码头，眯眼望着岬角外的帆。“是咱们雇的货船，还是上回追它的海盗船？先把岸上那几袋扎牢！”
 
 ## ev.melibar.a.choice.watch
 
@@ -102,7 +102,7 @@ stamps:
 
 ## ev.melibar.b.body
 
-香客把珍珠举到星光里。
+香客把一串珍珠举向北星。领航人伸出胳膊，珠串的影子垂在袖口上。“他说星星离海面有两肘高。每回量我俩都差一点儿，劳驾你也伸只手。”
 
 ## ev.melibar.b.choice.observe
 
@@ -134,11 +134,11 @@ stamps:
 
 ## ev.ev_melibar_a.choice_2_result
 
-商人报出北港名字，约你再来找承运人。
+你挑了袋完好的胡椒。商人收钱时还盯着海面。“加异勒那艘货船该到了。你等等，等它靠了岸，我再给你引见船主。”
 
 ## ev.ev_melibar_a.choice_3_result
 
-他描出南港胡椒船与海盗船交错的航路。
+领航员在沙上画了个岬角。“去俱蓝、马八儿的船都得绕过这儿。上回海盗就躲在岬角背面。转弯前先看岸上有没有人招手示警。”
 
 ## ev.ev_melibar_b.choice_1_result
 
@@ -158,7 +158,9 @@ stamps:
 
 ## ev.ev_melibar_a_followup.body
 
-承运人的船刚绕过岬角。
+岬角后又转出一张帆，顶上补了两块布。望风人松开含在嘴里的哨子。“认得了！这两块还是我娘替他们补的。”
+
+船刚靠稳，承运人就来问岸上还剩几袋胡椒。
 
 ## ev.ev_melibar_a_followup.choice_1
 
@@ -190,7 +192,9 @@ stamps:
 
 ## ev.melibar.seedlings.body
 
-园丁怀里抱着一捆胡椒苗。
+园丁抱着一捆胡椒苗赶你往树荫里站。“当心脚底下！我刚插下去两棵，还没来得及把藤尖搭上树。等它们爬到你肩膀高，我就敢请人进园吃饭了。”
+
+灶边有人喊，“饭今天就熟了！”
 
 ## ev.melibar.seedlings.choice.plant
 

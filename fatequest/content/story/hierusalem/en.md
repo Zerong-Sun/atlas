@@ -18,7 +18,7 @@ Jerusalem · Arrival
 
 ## ev.hierusalem.entry.body
 
-Stone lanes carry different prayers into a single courtyard in Jerusalem. Pilgrims hurry to shrines. Residents hurry supper home. Make way for a laden stranger and you may gain a guide.
+A crowd of pilgrims traps an old man with a pot of supper in a Jerusalem lane. As you make room he calls his granddaughter. “Show our guest inside. Anyone asking about Petra, tell them where we rested on the way up.”
 
 ## ev.hierusalem.entry.choice.pass
 
@@ -42,7 +42,7 @@ Lamp stall
 
 ## ev.gap.hierusalem.scene.body
 
-Three buyers, one lamp.
+Three customers want the last lamp. They’ll part tomorrow, but tonight they share a windowless room. The assistant guards the lamp. “Master promised one apiece. Please fetch him.”
 
 ## ev.gap.hierusalem.scene.choice.talk
 
@@ -58,7 +58,7 @@ He adds his own two.
 
 ## ev.gap.hierusalem.scene.result.route
 
-You mark the turn on your map.
+“I’m going to Acre.” One customer steps aside. “West gate tomorrow morning. At the fork take the coast road with the oil carriers.”
 
 ## ev.jerusalem.sandals.title
 
@@ -66,7 +66,9 @@ Left and right
 
 ## ev.jerusalem.sandals.body
 
-Maria has four shoes and two barefoot guests to catch.
+Two travellers asked Maria to loosen the straps that chafed their feet. She bent to bite off the thread and off they went with a party bound for Bethlehem.
+
+“You up ahead, please stop them! I’ve got four shoes here and I can’t catch two pairs of bare feet!”
 
 ## ev.jerusalem.sandals.choice.sort
 
@@ -82,4 +84,4 @@ Shod, they walk even faster.
 
 ## ev.jerusalem.sandals.result.road
 
-Both point to Bethlehem.
+You stop them to ask the way to Bethlehem. Both point uphill after the party. Maria catches up and thrusts a pair of shoes into each man’s hands.

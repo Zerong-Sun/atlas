@@ -69,6 +69,8 @@ Esen, the innkeeper, puts a hand on the pot to still it.
 
 The man by the door sits up, clutching one boot.
 
+“There are two springs east of here.” He hops down, one foot bare. “Which one do you mean?”
+
 ## ev.lop.entry.choice.ask
 
 Get to the well keeper before the crowd
@@ -83,11 +85,11 @@ Six Days Short
 
 ## ev.lop.shrine.body
 
-Tuma lowers a lamp almost to the floor of the cave. A line of tiny footprints rises out of the stone.
+Tuma lowers the lamp to the cave floor. A line of little footprints stands out on the wall.
 
-“Who carved them?”
+“Who carved those?”
 
-“A little more oil and I can show you his name.”
+“A child setting out for the first time. He was afraid he wouldn’t know this cave on the way back. I told him to leave a mark inside the door. A little more oil and I can show you what he wrote.”
 
 ## ev.lop.shrine.choice.offer
 
@@ -143,9 +145,11 @@ Two Wells
 
 ## ev.ev_lop_consequence_a.body
 
-“Not even a donkey will drink from the one on the left. The one on the right will serve fifty.” Esen taps the two circles.
+Esen taps the ash circles. “First night towards Sachiu, two springs. Even a donkey won’t drink at the well on the left. The right one serves fifty.”
 
-The man by the door has found his other boot. “You’ve got them backwards.”
+Boots on at last, the man approaches from across the table. “Backwards. Last year I drew water on the left.”
+
+Esen upends the pot and copies the circles on its base.
 
 ## ev.ev_lop_consequence_a.choice_1
 
@@ -153,7 +157,7 @@ Go round to his side of the table
 
 ## ev.ev_lop_consequence_a.choice_1_result
 
-From here east has become west. You turn the pot halfway round. Both men grab the handle.
+You take the man’s side of the table. His left is Esen’s right. You turn the pot halfway round. Both men grab the handle.
 
 ## ev.ev_lop_consequence_a.choice_2
 
@@ -169,9 +173,9 @@ Handle to the East
 
 ## ev.ev_lop_consequence_a_resolution.body
 
-Esen points the handle towards sunrise. Two fingers finally settle on the same well.
+Esen points the handle towards sunrise and has both men face east. Two fingers finally settle in one circle.
 
-“Good,” says the man. “Let’s take the pot.”
+“Sweet water’s on the south side.” The man pulls the pot close. “We’ll bring this tomorrow. Saves us arguing all night.”
 
 ## ev.ev_lop_consequence_a_resolution.choice_1
 
@@ -195,11 +199,9 @@ The Donkey’s Verdict
 
 ## ev.ev_lop_consequence_b.body
 
-The bucket smells of brine. The cook drinks a ladleful without blinking.
+The bucket smells of brine. The cook swallows a ladleful. “Eastern well’s always like this. Saves salting the soup.”
 
-“The eastern well always tastes like this.”
-
-The keeper eyes him. “Yesterday you said it saved you salting the soup.”
+The keeper stares. “Yesterday you borrowed a handful of salt from me. Said the soup was flat. Both loads came from the east?”
 
 ## ev.ev_lop_consequence_b.choice_1
 
@@ -207,7 +209,7 @@ The keeper eyes him. “Yesterday you said it saved you salting the soup.”
 
 ## ev.ev_lop_consequence_b.choice_1_result
 
-In the kitchen the cook lifts the lids off two identical jars. One lid bears a sun inside, the other a moon.
+“Yesterday’s soup’s gone. Half the water’s left.” The cook leads you inside. The only way to tell the jars apart is by marks inside their lids.
 
 ## ev.ev_lop_consequence_b.choice_2
 
@@ -243,7 +245,7 @@ Watch the next delivery (1 day)
 
 ## ev.ev_lop_consequence_b_resolution.choice_2_result
 
-Two brothers bring the water next day, each with a donkey. Asked about the eastern well, they point in different directions.
+Next day the brothers arrive with separate donkeys, one from the north, one the south. You taste both buckets. The southern one is sweet. The cook marks the jar itself and hands you the lids to swap.
 
 ## ev.lop.mentor_closure.title
 
@@ -269,7 +271,7 @@ Watch the wind with them for a day
 
 ## ev.lop.mentor_closure.choice_2_result
 
-By dusk you’ve changed places. You scatter sand from the roof. Mergen stands below. His niece has taken cover under the eaves.
+You take turns watching where the sand falls. At dusk, to settle tomorrow's departure, Mergen sends you up to scatter one last handful and stands below. His niece wraps her hair and takes cover under the eaves.
 
 ## ev.lop.mentor_closure.choice_3
 
@@ -285,11 +287,11 @@ The Missing Point
 
 ## ev.ev_lop_bazaar_followup.body
 
-A white stone in the second sack bears the very same star. Mira’s daughter clicks the two together.
+The second parcel holds another white stone with a chipped star. Mira’s daughter sets them together. “That first one’s mine. My knife slipped at the point. Dad promised he’d copy it and send one home for each parcel he sold.”
 
-“He’s still trading! He said he’d send me one for every sack he sold.”
+The driver nods. “Saw him carving it while he packed the second lot.”
 
-Mira closes her eyes. “Would it kill the man to send a word?”
+Mira closes her eyes. “Would a word home have killed him?”
 
 ## ev.ev_lop_bazaar_followup.choice_1
 
@@ -369,7 +371,7 @@ Ask Tuma to read the old inscription
 
 ## ev.ev_lop_shrine_followup.choice_1_result
 
-“When I grow up I’ll take Father with me.” Tuma reads the last word twice. “He came for me today.”
+“My son’s name at the bottom. As a boy he asked me to carve this line for him. ‘When I’m grown, I’ll take Father along.’” Tuma beckons to a young man waiting in new boots at the entrance. “He came for me today.”
 
 ## ev.ev_lop_shrine_followup.choice_2
 
@@ -419,7 +421,7 @@ Ask her to point out the road to Sachiu
 
 ## ev.ev_lop_mentor_followup.choice_3_result
 
-From the wall she picks out the first marker on the road to Sachiu. Everyone waiting below climbs up to see.
+She takes you up the wall. “For Sachiu, look for the shortest marker. That taller thing beside it is a half-buried cart shaft. Still visible today. Tomorrow, who knows?” The people waiting below start climbing too.
 
 ## codex.cx-desert-of-lop.body
 

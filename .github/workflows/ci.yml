@@ -31,6 +31,10 @@ jobs:
       - run: node tests/test_story_cli.mjs
       - run: node tests/test_story_viewpoint.mjs
       - run: node tests/test_story_copy.mjs
+      - run: node tests/test_confirmed_feedback.mjs
+      - run: python3 tools/lore/continuity.py
+      - run: python3 tools/lore/campaign.py --check
+      - run: python3 tools/lore/handoff_inquiry.py
       - run: node tests/test_story_generator_ownership.mjs
       - run: node tools/lore/story.mjs build && git diff --exit-code -- content/i18n/en.json content/i18n/zh.json
       - run: node tests/test_i18n_lines.mjs
@@ -130,7 +134,9 @@ jobs:
       - name: Voyage branches, save recovery and bilingual finales
         working-directory: fatequest
         run: |
+          node tools/test/run_isolated_godot.mjs tests/test_story_continuity.gd
           node tools/test/run_isolated_godot.mjs tests/test_voyages.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_voyage_log.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_voyage_finales.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
           FQ_VOYAGE_BATCH=11 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
@@ -153,6 +159,13 @@ jobs:
             node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
             # Save errors may be reported even when the Godot process exits cleanly.
             if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
+          done
+          for batch in 1 2 3 4; do
+            # Alternate both personal actions with the four single-action variants.
+            FQ_TRAVELLER_SINGLE=$((batch % 2)) FQ_TRAVELLER_BATCH="$batch" \
+              node tools/test/run_isolated_godot.mjs tests/smoke_first_four.gd 2>&1 | tee "$logs/desk-$batch"
+            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/desk-$batch"; then exit 1; fi
+            grep -q 'PLAY_ENDINGS OK' "$logs/desk-$batch"
           done
           sed -n 's/^CSV //p' "$logs/test_exploration_matrix" > "$logs/matrix.csv"
           diff -u docs/qa/exploration_matrix.csv "$logs/matrix.csv"

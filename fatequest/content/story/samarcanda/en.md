@@ -97,6 +97,8 @@ Two carters are red in the face. A third cart blocking the gate actually carries
 
 Shirin taps her window frame. “Buyers to the right. For entry papers, come to me.”
 
+Seeing you look back, Shirin whispers, “They're talking about a stone borrowed to prop up a church column. If we wait for those two to agree when it was returned, we'll never clear the street.”
+
 ## ev.samarcanda.entry.choice.customs
 
 Ask Shirin to arrange your entry
@@ -225,9 +227,9 @@ Two Identical Letters
 
 ## ev.ev_samarcanda_consequence_b.body
 
-Yusuf produces two letters in the same hand. “My daughter sent a copy with each caravan in case one got lost. Both came back.”
+Yusuf the papermaker invites you in. “Two things that seem impossible together can both be true. Look at my daughter’s returned letters.”
 
-One says the family moved. The other says the street never existed.
+To be sure her sister got word, Maryam entrusted a copy to each of two caravans. One came back marked “Moved away”. The other says there’s no such street.
 
 ## ev.ev_samarcanda_consequence_b.choice_1
 
@@ -251,9 +253,9 @@ The Lazy Courier
 
 ## ev.ev_samarcanda_consequence_b_resolution.body
 
-Both caravans hired the same courier. Maryam knows his tailless bird at a glance.
+Maryam recognises the bird stamp with its tail missing and fetches the driver. Both caravans hired him.
 
-He sinks onto a stool. “I went twice! By the second trip they’d renamed the street Pomegranate Lane. Ask the students from the west!”
+“First time, a neighbour said your sister had moved to the far end of the street. Next trip, that whole street had become Pomegranate Lane. Ask the students from the west!”
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1
 
@@ -261,7 +263,7 @@ Send word with a westbound student
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_1_result
 
-The student repeats “Pomegranate Lane” twice. The carter runs after him to teach him the old name too.
+The student repeats “far end of Pomegranate Lane” twice. The driver runs after him. “Tell her her sister wrote twice. I’m the one who didn’t get the letters there.”
 
 ## ev.ev_samarcanda_consequence_b_resolution.choice_2
 
@@ -287,7 +289,7 @@ Bashir the mapmaker draws the same street twice. On one sheet the bridge is ten 
 
 ## ev.samarcanda.mentor_closure.choice_1_result
 
-“Depends who’s paying.” He measures your pack with the shaft of his pen.
+“Depends who's paying.” He measures your pack with his brush. “You could run across. My sister's caravan had to unpack two baskets just to back out.”
 
 ## ev.samarcanda.mentor_closure.choice_2
 
@@ -311,9 +313,9 @@ A Clock Without the Sun
 
 ## ev.ev_samarcanda_a_followup.body
 
-“What if they move the dial again tonight?”
+The east garden puts the dial back and agrees to turn the water over on time at night too. The gardener worries. “What if they move it again after dark?”
 
-Hamid lays an astrolabe in your palm. “Then they’ll have to move the stars as well.”
+Hamid puts the astrolabe in your hands and looks up. “Then they’ll have to move the stars as well.”
 
 ## ev.ev_samarcanda_a_followup.choice_1
 
@@ -391,7 +393,7 @@ Slip a hand beneath the stone and ask her to go on
 
 ## ev.ev_samarcanda_c_followup.choice_1_result
 
-She stacks two more hands on yours. Rain begins to fall. Nobody wants to be the first to let go.
+The old woman stacks three hands beneath the stone. “That year the rain kept the children inside. Their father balanced a stone on their palms and had them slip their hands out one by one. Rashid went last. The stone landed in my bowl. Soup all over my face.”
 
 ## ev.ev_samarcanda_c_followup.choice_2
 

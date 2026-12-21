@@ -2,16 +2,16 @@
 unit: threads
 lang: zh
 source: en
-source_rev: 0c39200f77b0
+source_rev: 2b3affb7390f
 status: draft
 
 stamps:
   ev.thread.cacanfu_return.title: 275c34042cd0
-  ev.thread.cacanfu_return.body: 21e30732be2b
+  ev.thread.cacanfu_return.body: 37be571d1e20
   ev.thread.cacanfu_return.c0: e4a770bf60d4
   ev.thread.cacanfu_return.c0.end: f4e3537aa7bc
   ev.thread.cacanfu.title: ed9ff4ac2ba5
-  ev.thread.cacanfu.body: 581a049aace6
+  ev.thread.cacanfu.body: 0ee85fc2dd1c
   ev.thread.cacanfu.c0: 9c1bc0004376
   ev.thread.cacanfu.c0.end: 44986278862b
   ev.thread.cacanfu.c1: a00ec539dfaa
@@ -21,11 +21,11 @@ stamps:
   ev.thread.cacanfu_view.c0: 54a3a077f4c9
   ev.thread.cacanfu_view.c0.end: 88019349c52e
   ev.thread.cachanfu_return.title: f1b666ec8c96
-  ev.thread.cachanfu_return.body: 1821089e63cd
-  ev.thread.cachanfu_return.c0: a0b3f05cbfc7
+  ev.thread.cachanfu_return.body: 5d441a56a7f5
+  ev.thread.cachanfu_return.c0: 17b289d5b057
   ev.thread.cachanfu_return.c0.end: ead894ce0fac
   ev.thread.cachanfu.title: bd205207d5e3
-  ev.thread.cachanfu.body: 5aa2f4d19aa1
+  ev.thread.cachanfu.body: bef7739768c1
   ev.thread.cachanfu.c0: d67980aeccd7
   ev.thread.cachanfu.c0.end: 95dd70ad27c0
   ev.thread.cachanfu.c1: 8730ca683acd
@@ -35,11 +35,11 @@ stamps:
   ev.thread.cachanfu_view.c0: 54a3a077f4c9
   ev.thread.cachanfu_view.c0.end: 88019349c52e
   ev.thread.caiju_return.title: f469e9629c18
-  ev.thread.caiju_return.body: 0b0709bb00fe
+  ev.thread.caiju_return.body: 6d5c58b57938
   ev.thread.caiju_return.c0: 773eb1f76b5d
-  ev.thread.caiju_return.c0.end: 8ed1efda3af7
+  ev.thread.caiju_return.c0.end: 9274b978e1f6
   ev.thread.caiju.title: 55b36f5cb159
-  ev.thread.caiju.body: c132c008d2c6
+  ev.thread.caiju.body: 5ec6c3de1673
   ev.thread.caiju.c0: 7bb26b4606f6
   ev.thread.caiju.c0.end: a28caf83f9a9
   ev.thread.caiju.c1: 511358a92a8f
@@ -53,9 +53,9 @@ stamps:
   ev.thread.cambaluc_return.c0: 4d48fa7a657b
   ev.thread.cambaluc_return.c0.end: 9716fdb063ae
   ev.thread.cambaluc.title: 4cd9f92e87d7
-  ev.thread.cambaluc.body: 13531bf1cb8a
+  ev.thread.cambaluc.body: eb445ee7e4b3
   ev.thread.cambaluc.c0: 63698adfc1ad
-  ev.thread.cambaluc.c0.end: e51c0b84e7d7
+  ev.thread.cambaluc.c0.end: dad37ab508ab
   ev.thread.cambaluc.c1: f82f563d2a34
   ev.thread.cambaluc.c1.end: c8bbb0316acf
   ev.thread.cambaluc_view.title: 25918abd93d8
@@ -67,7 +67,7 @@ stamps:
   ev.thread.campichu_return.c0: dbd5b8b69e9d
   ev.thread.campichu_return.c0.end: fec1fa7d8457
   ev.thread.campichu.title: 2f936d0c44d5
-  ev.thread.campichu.body: 53e4b103d843
+  ev.thread.campichu.body: 47d2319a405a
   ev.thread.campichu.c0: 2f44308299ee
   ev.thread.campichu.c0.end: a937a7b1447b
   ev.thread.campichu.c1: 7030eefe45e2
@@ -77,11 +77,11 @@ stamps:
   ev.thread.campichu_view.c0: 54a3a077f4c9
   ev.thread.campichu_view.c0.end: 88019349c52e
   ev.thread.chinangli_return.title: c514b43db4e5
-  ev.thread.chinangli_return.body: 6810ce116ae7
+  ev.thread.chinangli_return.body: 3373c71e58a0
   ev.thread.chinangli_return.c0: b43b05163e18
   ev.thread.chinangli_return.c0.end: 0404084c4b4f
   ev.thread.chinangli.title: c8502bb1fdce
-  ev.thread.chinangli.body: a84f82c53c62
+  ev.thread.chinangli.body: 270f81646cfd
   ev.thread.chinangli.c0: 6523a0908528
   ev.thread.chinangli.c0.end: 556130474ddd
   ev.thread.chinangli.c1: 89335debc84c
@@ -91,11 +91,11 @@ stamps:
   ev.thread.chinangli_view.c0: 54a3a077f4c9
   ev.thread.chinangli_view.c0.end: 88019349c52e
   ev.thread.chinghianfu_return.title: d71760557277
-  ev.thread.chinghianfu_return.body: 1976b4720b0e
+  ev.thread.chinghianfu_return.body: 3d2ce81aa4dd
   ev.thread.chinghianfu_return.c0: 146711337345
   ev.thread.chinghianfu_return.c0.end: 809e835b7374
   ev.thread.chinghianfu.title: ff125b4f1ebb
-  ev.thread.chinghianfu.body: becc6e1d4cf1
+  ev.thread.chinghianfu.body: 28546034f9f9
   ev.thread.chinghianfu.c0: 9887bfda12d8
   ev.thread.chinghianfu.c0.end: 8835ca4d4ca0
   ev.thread.chinghianfu.c1: 7aa117f08b20
@@ -105,11 +105,11 @@ stamps:
   ev.thread.chinghianfu_view.c0: 54a3a077f4c9
   ev.thread.chinghianfu_view.c0.end: 88019349c52e
   ev.thread.chinginju_return.title: 85093211dfe6
-  ev.thread.chinginju_return.body: 951c1ea71168
+  ev.thread.chinginju_return.body: 7941fc3b1bfd
   ev.thread.chinginju_return.c0: 84e1f45dc3df
   ev.thread.chinginju_return.c0.end: 626b2cab80c6
   ev.thread.chinginju.title: 656c8a3b92b4
-  ev.thread.chinginju.body: fc17a797060b
+  ev.thread.chinginju.body: 0cc6ff47c699
   ev.thread.chinginju.c0: 9e1ecf038ca6
   ev.thread.chinginju.c0.end: 400aa37e3b7f
   ev.thread.chinginju.c1: 4e56f260a250
@@ -119,11 +119,11 @@ stamps:
   ev.thread.chinginju_view.c0: 54a3a077f4c9
   ev.thread.chinginju_view.c0.end: 88019349c52e
   ev.thread.coigangiu_return.title: 64eb6feff2c5
-  ev.thread.coigangiu_return.body: 8b55a8fd3142
+  ev.thread.coigangiu_return.body: 71428a9fe842
   ev.thread.coigangiu_return.c0: 628f94a2a819
   ev.thread.coigangiu_return.c0.end: 071ee7d4570b
   ev.thread.coigangiu.title: 1b1ca797e12b
-  ev.thread.coigangiu.body: 1da16cf4427c
+  ev.thread.coigangiu.body: a7f50937be1a
   ev.thread.coigangiu.c0: df2117f8ea2a
   ev.thread.coigangiu.c0.end: d9e6a0c3236c
   ev.thread.coigangiu.c1: 2e975d94325e
@@ -133,11 +133,11 @@ stamps:
   ev.thread.coigangiu_view.c0: 54a3a077f4c9
   ev.thread.coigangiu_view.c0.end: 88019349c52e
   ev.thread.coiganju_return.title: 3103064c04ae
-  ev.thread.coiganju_return.body: 0df2a0f0bf7c
+  ev.thread.coiganju_return.body: d1934b3b0499
   ev.thread.coiganju_return.c0: 954a3155524f
   ev.thread.coiganju_return.c0.end: 616188b20e49
   ev.thread.coiganju.title: 94aa660147e3
-  ev.thread.coiganju.body: 1853625f13a8
+  ev.thread.coiganju.body: 935fac134359
   ev.thread.coiganju.c0: e5ec8e135332
   ev.thread.coiganju.c0.end: 696431a26b40
   ev.thread.coiganju.c1: 2676afed4108
@@ -151,23 +151,23 @@ stamps:
   ev.thread.etzina_return.c0: 0ca9c32e2997
   ev.thread.etzina_return.c0.end: 534fcc60f04b
   ev.thread.etzina.title: 9a266ff74a70
-  ev.thread.etzina.body: d3dec25dce37
+  ev.thread.etzina.body: ab8566e1f70d
   ev.thread.etzina.c0: 6b2e43314025
   ev.thread.etzina.c0.end: 1d962d0c70cb
   ev.thread.etzina.c1: 8cfc9876f5f8
-  ev.thread.etzina.c1.end: f22bed069fc5
+  ev.thread.etzina.c1.end: 0520580358a4
   ev.thread.etzina_view.title: afc711c9fde4
   ev.thread.etzina_view.body: c334eec06cde
   ev.thread.etzina_view.c0: 54a3a077f4c9
   ev.thread.etzina_view.c0.end: 88019349c52e
   ev.thread.fuju_return.title: 03a28e7caa21
-  ev.thread.fuju_return.body: f65ae9491436
+  ev.thread.fuju_return.body: e8a732b1308c
   ev.thread.fuju_return.c0: 303b5a040720
   ev.thread.fuju_return.c0.end: 386c1ed9d416
   ev.thread.fuju.title: 4f6ab57d5ef4
-  ev.thread.fuju.body: b92258762fb1
+  ev.thread.fuju.body: d12d3636fc21
   ev.thread.fuju.c0: 11fcbe52a5a0
-  ev.thread.fuju.c0.end: a3f969ddc5d5
+  ev.thread.fuju.c0.end: 1a8911618ddc
   ev.thread.fuju.c1: 5491156f6191
   ev.thread.fuju.c1.end: a8c8f6196dbb
   ev.thread.fuju_view.title: fc591db01def
@@ -175,11 +175,11 @@ stamps:
   ev.thread.fuju_view.c0: 54a3a077f4c9
   ev.thread.fuju_view.c0.end: 88019349c52e
   ev.thread.kenjanfu_return.title: 72068b535357
-  ev.thread.kenjanfu_return.body: 80b798aaf63d
+  ev.thread.kenjanfu_return.body: 01d55d00ffa9
   ev.thread.kenjanfu_return.c0: c1a7153067ec
   ev.thread.kenjanfu_return.c0.end: 8a4a53a92d31
   ev.thread.kenjanfu.title: 6e8e23d2b1c1
-  ev.thread.kenjanfu.body: 967c6286183f
+  ev.thread.kenjanfu.body: 4578f86c37af
   ev.thread.kenjanfu.c0: 4ca7fa6b7cf0
   ev.thread.kenjanfu.c0.end: 2226f9d8b39d
   ev.thread.kenjanfu.c1: d714bcbfdd35
@@ -189,11 +189,11 @@ stamps:
   ev.thread.kenjanfu_view.c0: 54a3a077f4c9
   ev.thread.kenjanfu_view.c0.end: 88019349c52e
   ev.thread.kinsay_return.title: a10d07756197
-  ev.thread.kinsay_return.body: 19f10a76a372
+  ev.thread.kinsay_return.body: e173675a9ab2
   ev.thread.kinsay_return.c0: 515901be891b
-  ev.thread.kinsay_return.c0.end: 45e474460d70
+  ev.thread.kinsay_return.c0.end: 865a7cf8ec45
   ev.thread.kinsay.title: c5296078b4f5
-  ev.thread.kinsay.body: 379a556b7202
+  ev.thread.kinsay.body: 0f3de2fcdcc1
   ev.thread.kinsay.c0: 62e1c6f07779
   ev.thread.kinsay.c0.end: a6bf57fd8375
   ev.thread.kinsay.c1: f6519232d370
@@ -203,11 +203,11 @@ stamps:
   ev.thread.kinsay_view.c0: 54a3a077f4c9
   ev.thread.kinsay_view.c0.end: 88019349c52e
   ev.thread.linju_return.title: dd3755670ba9
-  ev.thread.linju_return.body: 3b32be17fe6e
+  ev.thread.linju_return.body: b5ab81c9accd
   ev.thread.linju_return.c0: fe5a17cbab2a
   ev.thread.linju_return.c0.end: d336252a44e1
   ev.thread.linju.title: e7e0e246b1fe
-  ev.thread.linju.body: ec8cb889532d
+  ev.thread.linju.body: de5a8c6192ec
   ev.thread.linju.c0: 818ce89bc1b9
   ev.thread.linju.c0.end: 3379d4b7d015
   ev.thread.linju.c1: 1d6ab4db6f4f
@@ -221,21 +221,21 @@ stamps:
   ev.thread.mien_return.c0: e33c5e1f2461
   ev.thread.mien_return.c0.end: 0cf3cf515d0b
   ev.thread.mien.title: 8ecbeef2d30f
-  ev.thread.mien.body: 2b07c48d65a0
+  ev.thread.mien.body: 487daab0118a
   ev.thread.mien.c0: 478891efbd43
   ev.thread.mien.c0.end: 0e9bd765b8e3
   ev.thread.mien.c1: 7d24f555cc7a
-  ev.thread.mien.c1.end: 6d17f20fffcb
+  ev.thread.mien.c1.end: 4d13abbc6547
   ev.thread.mien_view.title: 7aa885721eb3
   ev.thread.mien_view.body: c2559c7a38ba
   ev.thread.mien_view.c0: 54a3a077f4c9
   ev.thread.mien_view.c0.end: 88019349c52e
   ev.thread.nanghin_return.title: 24cb15d451b7
-  ev.thread.nanghin_return.body: 84af6fa37555
-  ev.thread.nanghin_return.c0: e664b4af288e
+  ev.thread.nanghin_return.body: 56598eb38314
+  ev.thread.nanghin_return.c0: 5898cff9429a
   ev.thread.nanghin_return.c0.end: e0e8784ea54c
   ev.thread.nanghin.title: e88f8811b79a
-  ev.thread.nanghin.body: 10067ec5a7a0
+  ev.thread.nanghin.body: b5c20e7e75b1
   ev.thread.nanghin.c0: cb202e320ac0
   ev.thread.nanghin.c0.end: 05b8604de980
   ev.thread.nanghin.c1: d1e789942e0d
@@ -245,11 +245,11 @@ stamps:
   ev.thread.nanghin_view.c0: 54a3a077f4c9
   ev.thread.nanghin_view.c0.end: 88019349c52e
   ev.thread.paukin_return.title: 06ef16b88ce6
-  ev.thread.paukin_return.body: 44d12a9340b0
+  ev.thread.paukin_return.body: 3a4bca0e8745
   ev.thread.paukin_return.c0: 100cf47fe96e
   ev.thread.paukin_return.c0.end: 321b76b32739
   ev.thread.paukin.title: 36b13b250bb0
-  ev.thread.paukin.body: 784a54129d36
+  ev.thread.paukin.body: 10bf43ab5716
   ev.thread.paukin.c0: 9d655af77332
   ev.thread.paukin.c0.end: c43639a2e9d3
   ev.thread.paukin.c1: 364868601278
@@ -259,7 +259,7 @@ stamps:
   ev.thread.paukin_view.c0: 54a3a077f4c9
   ev.thread.paukin_view.c0.end: 88019349c52e
   ev.thread.saianfu_return.title: 6a59ae98fb98
-  ev.thread.saianfu_return.body: cdb210ea8508
+  ev.thread.saianfu_return.body: 2b8f0b6649e6
   ev.thread.saianfu_return.c0: 138bfe72c32b
   ev.thread.saianfu_return.c0.end: 20218ccf0028
   ev.thread.saianfu.title: 21bdc07f8058
@@ -273,7 +273,7 @@ stamps:
   ev.thread.saianfu_view.c0: 54a3a077f4c9
   ev.thread.saianfu_view.c0.end: 88019349c52e
   ev.thread.siju_return.title: abb0a0f661f9
-  ev.thread.siju_return.body: 6f1f04468d83
+  ev.thread.siju_return.body: 994a3a32fed3
   ev.thread.siju_return.c0: 6e77417d8916
   ev.thread.siju_return.c0.end: 9c1bc9260857
   ev.thread.siju.title: 229d1d8e9acb
@@ -288,10 +288,10 @@ stamps:
   ev.thread.siju_view.c0.end: 88019349c52e
   ev.thread.sindafu_return.title: be0ef43a85ff
   ev.thread.sindafu_return.body: 3e43d4a325c6
-  ev.thread.sindafu_return.c0: 29c7556715ee
-  ev.thread.sindafu_return.c0.end: 1ae90f31baf6
+  ev.thread.sindafu_return.c0: 689f8c3578aa
+  ev.thread.sindafu_return.c0.end: 907446b949e1
   ev.thread.sindafu.title: 11412f8ac5cd
-  ev.thread.sindafu.body: fed8ea1c8d2f
+  ev.thread.sindafu.body: 80810c2b64bc
   ev.thread.sindafu.c0: 8b5c48227caa
   ev.thread.sindafu.c0.end: 637fe32c0106
   ev.thread.sindafu.c1: 8844f6cdc5b1
@@ -301,11 +301,11 @@ stamps:
   ev.thread.sindafu_view.c0: 54a3a077f4c9
   ev.thread.sindafu_view.c0.end: 88019349c52e
   ev.thread.sinju_return.title: 150961412c55
-  ev.thread.sinju_return.body: a123ccb2a738
+  ev.thread.sinju_return.body: 57feb37d0fd9
   ev.thread.sinju_return.c0: ab65bc063ce0
   ev.thread.sinju_return.c0.end: 685733f796fc
   ev.thread.sinju.title: ba499baec26b
-  ev.thread.sinju.body: 3a8c1b1c1c01
+  ev.thread.sinju.body: 960c602a5681
   ev.thread.sinju.c0: a3c23e3ba979
   ev.thread.sinju.c0.end: 17750c98e481
   ev.thread.sinju.c1: caa2931fe66f
@@ -315,11 +315,11 @@ stamps:
   ev.thread.sinju_view.c0: 54a3a077f4c9
   ev.thread.sinju_view.c0.end: 88019349c52e
   ev.thread.sinjumatu_return.title: 4b3fbb232e6e
-  ev.thread.sinjumatu_return.body: 1b9ec4b8c0e5
+  ev.thread.sinjumatu_return.body: e52afef6f79b
   ev.thread.sinjumatu_return.c0: 5048ba7ef410
   ev.thread.sinjumatu_return.c0.end: b4d78e03f731
   ev.thread.sinjumatu.title: cba9f53c6251
-  ev.thread.sinjumatu.body: 5482056927d9
+  ev.thread.sinjumatu.body: d24c12270977
   ev.thread.sinjumatu.c0: 67e1c993644f
   ev.thread.sinjumatu.c0.end: d0118392de27
   ev.thread.sinjumatu.c1: ed48fb3478da
@@ -333,7 +333,7 @@ stamps:
   ev.thread.suju_return.c0: 7ed180834fe9
   ev.thread.suju_return.c0.end: 1b6fb61df2a4
   ev.thread.suju.title: 56dda8c1ddd7
-  ev.thread.suju.body: 485d55469b58
+  ev.thread.suju.body: 83b5a13968df
   ev.thread.suju.c0: 24a61527c239
   ev.thread.suju.c0.end: c6dfa65f2fd2
   ev.thread.suju.c1: 59cdde3a24d7
@@ -343,11 +343,11 @@ stamps:
   ev.thread.suju_view.c0: 54a3a077f4c9
   ev.thread.suju_view.c0.end: 88019349c52e
   ev.thread.tanpiju_return.title: 9fa87007588f
-  ev.thread.tanpiju_return.body: d6af5820e056
+  ev.thread.tanpiju_return.body: a476e45829ed
   ev.thread.tanpiju_return.c0: 9d730a8ebd88
-  ev.thread.tanpiju_return.c0.end: df85acd3d0f1
+  ev.thread.tanpiju_return.c0.end: 4416886cf8f4
   ev.thread.tanpiju.title: f2d2825fe0bf
-  ev.thread.tanpiju.body: 5af795742a0c
+  ev.thread.tanpiju.body: 53afc3ddda0d
   ev.thread.tanpiju.c0: f8322030cbea
   ev.thread.tanpiju.c0.end: d6b20bad2c7d
   ev.thread.tanpiju.c1: 2876db55295c
@@ -357,11 +357,11 @@ stamps:
   ev.thread.tanpiju_view.c0: 54a3a077f4c9
   ev.thread.tanpiju_view.c0.end: 88019349c52e
   ev.thread.tiju_return.title: 94fd2ded2d33
-  ev.thread.tiju_return.body: 049b17c7c944
+  ev.thread.tiju_return.body: adcc218eead5
   ev.thread.tiju_return.c0: c7a202e44ba5
   ev.thread.tiju_return.c0.end: 50970be8b4b9
   ev.thread.tiju.title: 46aeb5abfd6b
-  ev.thread.tiju.body: c4f4e1c5b4c6
+  ev.thread.tiju.body: caa10609e679
   ev.thread.tiju.c0: 084e7d53c57d
   ev.thread.tiju.c0.end: cf19f564d619
   ev.thread.tiju.c1: 96e660f3774e
@@ -371,11 +371,11 @@ stamps:
   ev.thread.tiju_view.c0: 54a3a077f4c9
   ev.thread.tiju_view.c0.end: 88019349c52e
   ev.thread.zayton_return.title: 1b36885af19d
-  ev.thread.zayton_return.body: 774d076bc41e
+  ev.thread.zayton_return.body: 3a0d5ad340bb
   ev.thread.zayton_return.c0: 6a977d80f645
   ev.thread.zayton_return.c0.end: d0186b067626
   ev.thread.zayton.title: 4ebb8cdf171d
-  ev.thread.zayton.body: 4c22c0f15f0a
+  ev.thread.zayton.body: 549e2dab6902
   ev.thread.zayton.c0: 5b50612495fa
   ev.thread.zayton.c0.end: 1e48324b7752
   ev.thread.zayton.c1: d4c3bf701dbb
@@ -385,11 +385,11 @@ stamps:
   ev.thread.zayton_view.c0: 54a3a077f4c9
   ev.thread.zayton_view.c0.end: 88019349c52e
   ev.thread.caracoron_return.title: 4b3768bcb149
-  ev.thread.caracoron_return.body: bc3b820210c1
+  ev.thread.caracoron_return.body: 7653b35f3a8e
   ev.thread.caracoron_return.c0: ba89c5d9fa24
   ev.thread.caracoron_return.c0.end: 8e30053725c9
   ev.thread.caracoron.title: a57cc8a59263
-  ev.thread.caracoron.body: 92c0b89c9df1
+  ev.thread.caracoron.body: 1b39741d4030
   ev.thread.caracoron.c0: ee15a8c5cfef
   ev.thread.caracoron.c0.end: 315dcc29eb11
   ev.thread.caracoron.c1: a5d9c402812a
@@ -403,7 +403,7 @@ stamps:
   ev.thread.chandu_return.c0: 500e1e8dea29
   ev.thread.chandu_return.c0.end: c47aa7b8bcbf
   ev.thread.chandu.title: f38698e2f26d
-  ev.thread.chandu.body: 568edd114c82
+  ev.thread.chandu.body: 16c54464a677
   ev.thread.chandu.c0: 8a4ba9c08138
   ev.thread.chandu.c0.end: 6efcecd1331e
   ev.thread.chandu.c1: 3c305f8a435e
@@ -417,7 +417,7 @@ stamps:
   ev.thread.egrigaia_return.c0: 23a3ef2614ce
   ev.thread.egrigaia_return.c0.end: 0f79a814e028
   ev.thread.egrigaia.title: 2a8312f884d1
-  ev.thread.egrigaia.body: 56536a0adcbf
+  ev.thread.egrigaia.body: 29d89e92d91d
   ev.thread.egrigaia.c0: 3ddf23ca6784
   ev.thread.egrigaia.c0.end: e12abc1298e1
   ev.thread.egrigaia.c1: aab57e4acce5
@@ -431,7 +431,7 @@ stamps:
   ev.thread.tenduc_return.c0: 0797b256981d
   ev.thread.tenduc_return.c0.end: 209f52cf5c69
   ev.thread.tenduc.title: 1aa48da15887
-  ev.thread.tenduc.body: d357413d96f0
+  ev.thread.tenduc.body: 0652d7c56d16
   ev.thread.tenduc.c0: 69f138d8580e
   ev.thread.tenduc.c0.end: 880b6be55b2a
   ev.thread.tenduc.c1: e011bf993d57
@@ -441,11 +441,11 @@ stamps:
   ev.thread.tenduc_view.c0: 54a3a077f4c9
   ev.thread.tenduc_view.c0.end: 88019349c52e
   ev.thread.accon_return.title: 41bf445f5543
-  ev.thread.accon_return.body: 66d15387543a
+  ev.thread.accon_return.body: fb329a263603
   ev.thread.accon_return.c0: 1e83905b6cec
   ev.thread.accon_return.c0.end: e1eb3a575adf
   ev.thread.accon.title: a2394d09284d
-  ev.thread.accon.body: 1731d2229d5f
+  ev.thread.accon.body: a395cab34bfd
   ev.thread.accon.c0: bf8c5b4bf8a6
   ev.thread.accon.c0.end: 1cd9ce875873
   ev.thread.accon.c1: 6702d22b81d4
@@ -455,11 +455,11 @@ stamps:
   ev.thread.accon_view.c0: 54a3a077f4c9
   ev.thread.accon_view.c0.end: 88019349c52e
   ev.thread.alexandria_return.title: 9de4db960023
-  ev.thread.alexandria_return.body: 408225fd38f5
+  ev.thread.alexandria_return.body: 03baedc1fd12
   ev.thread.alexandria_return.c0: 81fa022d56dd
   ev.thread.alexandria_return.c0.end: 1870f7a01bd8
   ev.thread.alexandria.title: c4d58ba536f2
-  ev.thread.alexandria.body: fbcb09a6f17a
+  ev.thread.alexandria.body: f287982375de
   ev.thread.alexandria.c0: a7501b74a885
   ev.thread.alexandria.c0.end: 6bb4f8e7bc0a
   ev.thread.alexandria.c1: a9dcf50a568d
@@ -469,11 +469,11 @@ stamps:
   ev.thread.alexandria_view.c0: 54a3a077f4c9
   ev.thread.alexandria_view.c0.end: 88019349c52e
   ev.thread.antiochia_return.title: c62bb7cee4fe
-  ev.thread.antiochia_return.body: 975c1a25b89b
+  ev.thread.antiochia_return.body: 8e77b97f7bbb
   ev.thread.antiochia_return.c0: 4b48e23c8743
   ev.thread.antiochia_return.c0.end: 1272bc7fb304
   ev.thread.antiochia.title: a3bd4b83f8e6
-  ev.thread.antiochia.body: 353edb138700
+  ev.thread.antiochia.body: 24529bbff629
   ev.thread.antiochia.c0: fbb76d2348ec
   ev.thread.antiochia.c0.end: 6bc50548309d
   ev.thread.antiochia.c1: 80c6739febdd
@@ -487,7 +487,7 @@ stamps:
   ev.thread.babylonia_cairus_return.c0: 97744e0a02f8
   ev.thread.babylonia_cairus_return.c0.end: fb046d544f9f
   ev.thread.babylonia_cairus.title: 14c872ee0fad
-  ev.thread.babylonia_cairus.body: 0d391ac99587
+  ev.thread.babylonia_cairus.body: 86b9f22ca597
   ev.thread.babylonia_cairus.c0: fdccf8950b59
   ev.thread.babylonia_cairus.c0.end: a2e88ed3d4c3
   ev.thread.babylonia_cairus.c1: 9fd16d717edc
@@ -497,11 +497,11 @@ stamps:
   ev.thread.babylonia_cairus_view.c0: 54a3a077f4c9
   ev.thread.babylonia_cairus_view.c0.end: 88019349c52e
   ev.thread.baldacum_return.title: a0f88a132e6a
-  ev.thread.baldacum_return.body: 5cc3d79789ac
+  ev.thread.baldacum_return.body: 8401cfa195de
   ev.thread.baldacum_return.c0: a5ec870432aa
   ev.thread.baldacum_return.c0.end: 436f34d09769
   ev.thread.baldacum.title: c4537d9986e8
-  ev.thread.baldacum.body: 2a41703d7ba8
+  ev.thread.baldacum.body: 16f0dd9d5285
   ev.thread.baldacum.c0: c21ffc68fd45
   ev.thread.baldacum.c0.end: 158a801187bd
   ev.thread.baldacum.c1: db90035c6a9e
@@ -511,11 +511,11 @@ stamps:
   ev.thread.baldacum_view.c0: 54a3a077f4c9
   ev.thread.baldacum_view.c0.end: 88019349c52e
   ev.thread.basora_return.title: 610476702f45
-  ev.thread.basora_return.body: f8e15000f602
+  ev.thread.basora_return.body: b91fd51e8d99
   ev.thread.basora_return.c0: 829bafcd3e1d
   ev.thread.basora_return.c0.end: 712f02c2e687
   ev.thread.basora.title: c09549b93907
-  ev.thread.basora.body: 0de93cea4d11
+  ev.thread.basora.body: f87e71a5ebe5
   ev.thread.basora.c0: c606c787216c
   ev.thread.basora.c0.end: 9fdceb6786ee
   ev.thread.basora.c1: b218d2b30824
@@ -529,7 +529,7 @@ stamps:
   ev.thread.berrhoea_return.c0: 4b3c129fc3a8
   ev.thread.berrhoea_return.c0.end: da6974da2ec0
   ev.thread.berrhoea.title: 7e27893b70ac
-  ev.thread.berrhoea.body: 85848edeacb8
+  ev.thread.berrhoea.body: 3c2d7695b5df
   ev.thread.berrhoea.c0: 4186777edf0d
   ev.thread.berrhoea.c0.end: 0df648dbc9b4
   ev.thread.berrhoea.c1: dba342968ff8
@@ -543,7 +543,7 @@ stamps:
   ev.thread.bethleem_return.c0: 8d34c7e9bc4b
   ev.thread.bethleem_return.c0.end: 15ade5a0df3e
   ev.thread.bethleem.title: df6c9e3d3412
-  ev.thread.bethleem.body: eb153ed595c0
+  ev.thread.bethleem.body: 79fa4843a114
   ev.thread.bethleem.c0: 83bfea51f0ac
   ev.thread.bethleem.c0.end: 0ba7522cc336
   ev.thread.bethleem.c1: 7f17003647c3
@@ -553,13 +553,13 @@ stamps:
   ev.thread.bethleem_view.c0: 54a3a077f4c9
   ev.thread.bethleem_view.c0.end: 88019349c52e
   ev.thread.caffa_return.title: 75bb7cf440a3
-  ev.thread.caffa_return.body: 59d390044428
+  ev.thread.caffa_return.body: 9e688f307565
   ev.thread.caffa_return.c0: d8446f538c4f
   ev.thread.caffa_return.c0.end: 858d9882a1e6
   ev.thread.caffa.title: e4c576989052
-  ev.thread.caffa.body: 63dc82232460
-  ev.thread.caffa.c0: a2471d374558
-  ev.thread.caffa.c0.end: 4ccf30056b02
+  ev.thread.caffa.body: a73144c2c86e
+  ev.thread.caffa.c0: 937d9bbe273c
+  ev.thread.caffa.c0.end: 8bd5c35ecc21
   ev.thread.caffa.c1: 03c9f403e80a
   ev.thread.caffa.c1.end: a2864627f4ec
   ev.thread.caffa_view.title: 4cebd5be9229
@@ -567,11 +567,11 @@ stamps:
   ev.thread.caffa_view.c0: 54a3a077f4c9
   ev.thread.caffa_view.c0.end: 88019349c52e
   ev.thread.camadi_return.title: e7e90e458772
-  ev.thread.camadi_return.body: a17d3a80b84a
+  ev.thread.camadi_return.body: 91351d9566ce
   ev.thread.camadi_return.c0: 5421f69fcc25
   ev.thread.camadi_return.c0.end: 03fb20097296
   ev.thread.camadi.title: 769a8fb9b338
-  ev.thread.camadi.body: 66a63818c8ac
+  ev.thread.camadi.body: e8ddc87ab16c
   ev.thread.camadi.c0: fb903d1013cc
   ev.thread.camadi.c0.end: e1fc3045f3ac
   ev.thread.camadi.c1: d505b4e9aef4
@@ -581,11 +581,11 @@ stamps:
   ev.thread.camadi_view.c0: 54a3a077f4c9
   ev.thread.camadi_view.c0.end: 88019349c52e
   ev.thread.cobinan_return.title: 307e9b1d3fd5
-  ev.thread.cobinan_return.body: 03976f4073d4
+  ev.thread.cobinan_return.body: d2c87e7edf45
   ev.thread.cobinan_return.c0: 295a0a5678f9
   ev.thread.cobinan_return.c0.end: 66fe1ee1b8fe
   ev.thread.cobinan.title: 9d7e92dcd6f0
-  ev.thread.cobinan.body: 500eef9d8bde
+  ev.thread.cobinan.body: d67d30639a52
   ev.thread.cobinan.c0: c2aeb8be297c
   ev.thread.cobinan.c0.end: 02ccce93bb74
   ev.thread.cobinan.c1: abfe30f067d5
@@ -599,7 +599,7 @@ stamps:
   ev.thread.constantinopolis_return.c0: 979c8e751658
   ev.thread.constantinopolis_return.c0.end: d3cf10e0a1fa
   ev.thread.constantinopolis.title: a1d2b34cc48c
-  ev.thread.constantinopolis.body: 8ddd79df58bd
+  ev.thread.constantinopolis.body: 659724229a40
   ev.thread.constantinopolis.c0: 4a890d4fb36e
   ev.thread.constantinopolis.c0.end: daaab6ae0ef2
   ev.thread.constantinopolis.c1: 0b83456715b8
@@ -609,11 +609,11 @@ stamps:
   ev.thread.constantinopolis_view.c0: 54a3a077f4c9
   ev.thread.constantinopolis_view.c0.end: 88019349c52e
   ev.thread.ctesiphon_return.title: 0cb110cfc1ab
-  ev.thread.ctesiphon_return.body: b82469e6d444
+  ev.thread.ctesiphon_return.body: 4854e07b80cd
   ev.thread.ctesiphon_return.c0: 3e24ec8b3b56
   ev.thread.ctesiphon_return.c0.end: 2b1d9281b63f
   ev.thread.ctesiphon.title: a08852191043
-  ev.thread.ctesiphon.body: c6bdbff829cb
+  ev.thread.ctesiphon.body: ba70af593d65
   ev.thread.ctesiphon.c0: 796c20266731
   ev.thread.ctesiphon.c0.end: dbcc1fe2ad49
   ev.thread.ctesiphon.c1: 2f7a437ec7b8
@@ -623,11 +623,11 @@ stamps:
   ev.thread.ctesiphon_view.c0: 54a3a077f4c9
   ev.thread.ctesiphon_view.c0.end: 88019349c52e
   ev.thread.damascus_return.title: 9eb539213473
-  ev.thread.damascus_return.body: a06d4076269c
+  ev.thread.damascus_return.body: 43e5b3f7e529
   ev.thread.damascus_return.c0: 09ae1b359a19
   ev.thread.damascus_return.c0.end: 56595bfd7ad6
   ev.thread.damascus.title: 165f06439abe
-  ev.thread.damascus.body: 342e7305df1b
+  ev.thread.damascus.body: 8367e88e1db7
   ev.thread.damascus.c0: ad16bc01a935
   ev.thread.damascus.c0.end: bc0e10b0bd03
   ev.thread.damascus.c1: 4f6414b9a1a4
@@ -637,11 +637,11 @@ stamps:
   ev.thread.damascus_view.c0: 54a3a077f4c9
   ev.thread.damascus_view.c0.end: 88019349c52e
   ev.thread.edessa_return.title: 1ec5d9c324e8
-  ev.thread.edessa_return.body: a3f6dff264b2
+  ev.thread.edessa_return.body: e7f6684df157
   ev.thread.edessa_return.c0: ac66926af62c
   ev.thread.edessa_return.c0.end: 18c1d7de72c3
   ev.thread.edessa.title: aa9873e90411
-  ev.thread.edessa.body: d09927be8f0a
+  ev.thread.edessa.body: a4d5f053c9c8
   ev.thread.edessa.c0: d86e5c401a3e
   ev.thread.edessa.c0.end: 0bccb0841805
   ev.thread.edessa.c1: 9bd7f64c59bf
@@ -651,11 +651,11 @@ stamps:
   ev.thread.edessa_view.c0: 54a3a077f4c9
   ev.thread.edessa_view.c0.end: 88019349c52e
   ev.thread.ephesus_return.title: cc291f6c65ae
-  ev.thread.ephesus_return.body: 0fc9f8868691
+  ev.thread.ephesus_return.body: 30cac402ce43
   ev.thread.ephesus_return.c0: 063070d52c6b
   ev.thread.ephesus_return.c0.end: 120735c4cc39
   ev.thread.ephesus.title: 34661ff06d70
-  ev.thread.ephesus.body: aa62d131a4e3
+  ev.thread.ephesus.body: 96f122458f68
   ev.thread.ephesus.c0: 68538e724c7e
   ev.thread.ephesus.c0.end: 9dc90c696a09
   ev.thread.ephesus.c1: 009f07c570a3
@@ -669,7 +669,7 @@ stamps:
   ev.thread.hierusalem_return.c0: 1591ef8a1af2
   ev.thread.hierusalem_return.c0.end: 97161d14d792
   ev.thread.hierusalem.title: da6fc14c8e73
-  ev.thread.hierusalem.body: 45539230d486
+  ev.thread.hierusalem.body: aa2c4f6ffc53
   ev.thread.hierusalem.c0: de8528a913f0
   ev.thread.hierusalem.c0.end: 3e947296f695
   ev.thread.hierusalem.c1: 636e1815e14d
@@ -679,13 +679,13 @@ stamps:
   ev.thread.hierusalem_view.c0: 54a3a077f4c9
   ev.thread.hierusalem_view.c0.end: 88019349c52e
   ev.thread.ispahan_return.title: f40dc03835c8
-  ev.thread.ispahan_return.body: ead0a68a71ee
+  ev.thread.ispahan_return.body: d17c3a6be255
   ev.thread.ispahan_return.c0: 22c2effb807f
   ev.thread.ispahan_return.c0.end: ce4d242f9306
   ev.thread.ispahan.title: 2b5ed19ed5a3
-  ev.thread.ispahan.body: adac6cb82678
+  ev.thread.ispahan.body: 73e0e9ae0143
   ev.thread.ispahan.c0: c071b89d0cc0
-  ev.thread.ispahan.c0.end: 19ec8f677e2d
+  ev.thread.ispahan.c0.end: 7c3cf71735c1
   ev.thread.ispahan.c1: 014363ab23cf
   ev.thread.ispahan.c1.end: 70cd23546d80
   ev.thread.ispahan_view.title: ffd279403499
@@ -697,7 +697,7 @@ stamps:
   ev.thread.kerman_return.c0: d323bcb8dcce
   ev.thread.kerman_return.c0.end: 289e23656c5b
   ev.thread.kerman.title: 8d8af42db8a4
-  ev.thread.kerman.body: 8ae6f1ff9491
+  ev.thread.kerman.body: b9fc7ac88572
   ev.thread.kerman.c0: 93e978132e38
   ev.thread.kerman.c0.end: 3a3bda55ab2d
   ev.thread.kerman.c1: 330a284f6947
@@ -707,11 +707,11 @@ stamps:
   ev.thread.kerman_view.c0: 54a3a077f4c9
   ev.thread.kerman_view.c0.end: 88019349c52e
   ev.thread.kiovia_return.title: 895ebf82c559
-  ev.thread.kiovia_return.body: ba94a1328028
+  ev.thread.kiovia_return.body: 16d79471ab12
   ev.thread.kiovia_return.c0: 9e9b99cfd7b9
-  ev.thread.kiovia_return.c0.end: 376444cd08fb
+  ev.thread.kiovia_return.c0.end: 1a9b567a34cb
   ev.thread.kiovia.title: 252b3c024e85
-  ev.thread.kiovia.body: 93b2600a0e5c
+  ev.thread.kiovia.body: 6fc8c30bf9bf
   ev.thread.kiovia.c0: 6c7173f15fe0
   ev.thread.kiovia.c0.end: 4716a7cc71dc
   ev.thread.kiovia.c1: c86ace84bd99
@@ -725,7 +725,7 @@ stamps:
   ev.thread.moscovia_return.c0: decc909ad0df
   ev.thread.moscovia_return.c0.end: 187ec2a13f59
   ev.thread.moscovia.title: fb3acd399c28
-  ev.thread.moscovia.body: 2f491a313a5d
+  ev.thread.moscovia.body: 2331aebb3f86
   ev.thread.moscovia.c0: 8aec971aa479
   ev.thread.moscovia.c0.end: b14c1b8339e0
   ev.thread.moscovia.c1: c2d0517d631a
@@ -739,7 +739,7 @@ stamps:
   ev.thread.nicaea_return.c0: 2a72c7f973db
   ev.thread.nicaea_return.c0.end: d2cd3eaebf16
   ev.thread.nicaea.title: 410048e63405
-  ev.thread.nicaea.body: c308a7035423
+  ev.thread.nicaea.body: 598a1ebdf163
   ev.thread.nicaea.c0: aa76debbe67f
   ev.thread.nicaea.c0.end: 4e741e637491
   ev.thread.nicaea.c1: a798cf6e51e6
@@ -749,11 +749,11 @@ stamps:
   ev.thread.nicaea_view.c0: 54a3a077f4c9
   ev.thread.nicaea_view.c0.end: 88019349c52e
   ev.thread.ninive_return.title: 88d3f517f538
-  ev.thread.ninive_return.body: 5db9516939fa
+  ev.thread.ninive_return.body: ad114a415816
   ev.thread.ninive_return.c0: 0e0d18e90cdd
   ev.thread.ninive_return.c0.end: 0c3732cc8e23
   ev.thread.ninive.title: d16b9e2134e1
-  ev.thread.ninive.body: a533edaf7c0a
+  ev.thread.ninive.body: f3c8e6cd346d
   ev.thread.ninive.c0: fe6fb6874f2a
   ev.thread.ninive.c0.end: fd1b608080cb
   ev.thread.ninive.c1: e2173419e9e2
@@ -763,11 +763,11 @@ stamps:
   ev.thread.ninive_view.c0: 54a3a077f4c9
   ev.thread.ninive_view.c0.end: 88019349c52e
   ev.thread.novogardia_return.title: 28db7472ae9d
-  ev.thread.novogardia_return.body: 69c5de95dd6a
-  ev.thread.novogardia_return.c0: 23c1e47d4927
+  ev.thread.novogardia_return.body: 068ec99269b6
+  ev.thread.novogardia_return.c0: 4fc1fe5cd524
   ev.thread.novogardia_return.c0.end: 3109283a37b6
   ev.thread.novogardia.title: df9ce80ee38b
-  ev.thread.novogardia.body: 24e3fcd468b5
+  ev.thread.novogardia.body: dffca45562e6
   ev.thread.novogardia.c0: 1e2c5d9ae019
   ev.thread.novogardia.c0.end: 58fc076ba0b6
   ev.thread.novogardia.c1: 91dfdd297b18
@@ -781,7 +781,7 @@ stamps:
   ev.thread.ormus_return.c0: 4f7f56ee3234
   ev.thread.ormus_return.c0.end: c378e4a39161
   ev.thread.ormus.title: 07c087562547
-  ev.thread.ormus.body: cbb779978e12
+  ev.thread.ormus.body: 0712c66e4a31
   ev.thread.ormus.c0: 9e46eeb6d230
   ev.thread.ormus.c0.end: c15706c93b4b
   ev.thread.ormus.c1: 1e79cc234837
@@ -795,7 +795,7 @@ stamps:
   ev.thread.petra_return.c0: 53aa7bf52dfa
   ev.thread.petra_return.c0.end: 89fadf491e94
   ev.thread.petra.title: 21ba2f9aa84c
-  ev.thread.petra.body: e81af4358a12
+  ev.thread.petra.body: 0944e820f2df
   ev.thread.petra.c0: 0ff27b96b9a5
   ev.thread.petra.c0.end: 34dcf0959801
   ev.thread.petra.c1: 22d96be56a9e
@@ -809,7 +809,7 @@ stamps:
   ev.thread.smyrna_return.c0: 46b06351761a
   ev.thread.smyrna_return.c0.end: b66066f60b4e
   ev.thread.smyrna.title: b88a073d2973
-  ev.thread.smyrna.body: 400ef6de95ec
+  ev.thread.smyrna.body: 815dfd867fb7
   ev.thread.smyrna.c0: c0c1704ff2a3
   ev.thread.smyrna.c0.end: feaf670405b7
   ev.thread.smyrna.c1: f4affc15adf6
@@ -821,9 +821,9 @@ stamps:
   ev.thread.tana_azov_return.title: 3273c1a095ad
   ev.thread.tana_azov_return.body: 202b9595099e
   ev.thread.tana_azov_return.c0: b1a95337ae3c
-  ev.thread.tana_azov_return.c0.end: 48a6982791ff
+  ev.thread.tana_azov_return.c0.end: 560a2838be9d
   ev.thread.tana_azov.title: 66ada68695f6
-  ev.thread.tana_azov.body: 7cc6a1dbf359
+  ev.thread.tana_azov.body: 545d9d7d7692
   ev.thread.tana_azov.c0: 8bd5e92354f6
   ev.thread.tana_azov.c0.end: c464350c973b
   ev.thread.tana_azov.c1: 24d4f02e0774
@@ -833,14 +833,14 @@ stamps:
   ev.thread.tana_azov_view.c0: 54a3a077f4c9
   ev.thread.tana_azov_view.c0.end: 88019349c52e
   ev.thread.tarsus_return.title: 4bca5b13b726
-  ev.thread.tarsus_return.body: 2c6147405ba3
+  ev.thread.tarsus_return.body: d5f526e48be3
   ev.thread.tarsus_return.c0: b4bf059e180c
   ev.thread.tarsus_return.c0.end: d8ad11d49833
   ev.thread.tarsus.title: 5b2e9dbe79b4
-  ev.thread.tarsus.body: 34c7daf70afe
+  ev.thread.tarsus.body: 93cdd4e10c24
   ev.thread.tarsus.c0: 06bf1cea6d01
   ev.thread.tarsus.c0.end: 0aa55df7e024
-  ev.thread.tarsus.c1: 06cfdbbe4dee
+  ev.thread.tarsus.c1: f443bd1dd205
   ev.thread.tarsus.c1.end: 03d7f2080b59
   ev.thread.tarsus_view.title: 8b721bf74797
   ev.thread.tarsus_view.body: f66d1ae6f5a9
@@ -851,7 +851,7 @@ stamps:
   ev.thread.tauris_return.c0: 6168ae680ef7
   ev.thread.tauris_return.c0.end: 2ecd65370602
   ev.thread.tauris.title: 2a97be03535c
-  ev.thread.tauris.body: f2ca72d4983c
+  ev.thread.tauris.body: 978f7959ed27
   ev.thread.tauris.c0: bc7d463bef9d
   ev.thread.tauris.c0.end: 6cd593e06ad9
   ev.thread.tauris.c1: 08d5bbb3488e
@@ -861,11 +861,11 @@ stamps:
   ev.thread.tauris_view.c0: 54a3a077f4c9
   ev.thread.tauris_view.c0.end: 88019349c52e
   ev.thread.trapezus_return.title: cc65d3ef770f
-  ev.thread.trapezus_return.body: 9582f1fbe2d3
+  ev.thread.trapezus_return.body: 447a686d9bd1
   ev.thread.trapezus_return.c0: 8c5ddfe74c51
   ev.thread.trapezus_return.c0.end: 02234bdea377
   ev.thread.trapezus.title: ece20810bfbb
-  ev.thread.trapezus.body: 4436b71d3d48
+  ev.thread.trapezus.body: ef0b83c4f123
   ev.thread.trapezus.c0: f30281b40bc0
   ev.thread.trapezus.c0.end: 6be0cd7eed46
   ev.thread.trapezus.c1: e86c31289b3d
@@ -879,7 +879,7 @@ stamps:
   ev.thread.tripolis_return.c0: ab58450de2b2
   ev.thread.tripolis_return.c0.end: 4c239ffe8e81
   ev.thread.tripolis.title: aae698a0d955
-  ev.thread.tripolis.body: ce32bbc22d6a
+  ev.thread.tripolis.body: d33ed6beaf6d
   ev.thread.tripolis.c0: d6129ee49ba7
   ev.thread.tripolis.c0.end: a3d4a377c432
   ev.thread.tripolis.c1: dea2022bc4ba
@@ -893,7 +893,7 @@ stamps:
   ev.thread.tyrus_return.c0: aa373a184660
   ev.thread.tyrus_return.c0.end: 8642f3f9928b
   ev.thread.tyrus.title: aee46fcb626d
-  ev.thread.tyrus.body: 599aa0d5b5ef
+  ev.thread.tyrus.body: 0628465dd695
   ev.thread.tyrus.c0: 48b576c5cda2
   ev.thread.tyrus.c0.end: 71f5e8add02e
   ev.thread.tyrus.c1: e99cd2b2ddcd
@@ -907,7 +907,7 @@ stamps:
   ev.thread.yasdi_return.c0: 84409143549c
   ev.thread.yasdi_return.c0.end: e4e087dbdb22
   ev.thread.yasdi.title: cd05f18ea2d5
-  ev.thread.yasdi.body: fd54053c193c
+  ev.thread.yasdi.body: d4390573f584
   ev.thread.yasdi.c0: 3d5158359ee7
   ev.thread.yasdi.c0.end: 8e3dd18c11a5
   ev.thread.yasdi.c1: 17b9056dc52f
@@ -917,11 +917,11 @@ stamps:
   ev.thread.yasdi_view.c0: 54a3a077f4c9
   ev.thread.yasdi_view.c0.end: 88019349c52e
   ev.thread.badashan_return.title: 833a8a639525
-  ev.thread.badashan_return.body: a36560530940
+  ev.thread.badashan_return.body: fdb49888c6fe
   ev.thread.badashan_return.c0: 54ec7a2eaa13
   ev.thread.badashan_return.c0.end: 168e13704ca6
   ev.thread.badashan.title: ac7ed74357e3
-  ev.thread.badashan.body: 12de0f7a5ac7
+  ev.thread.badashan.body: e2bf6cbba12d
   ev.thread.badashan.c0: e2169701225d
   ev.thread.badashan.c0.end: 08cbd6c235c4
   ev.thread.badashan.c1: 273b4d7668be
@@ -931,13 +931,13 @@ stamps:
   ev.thread.badashan_view.c0: 54a3a077f4c9
   ev.thread.badashan_view.c0.end: 88019349c52e
   ev.thread.balc_return.title: 6a74b7bbb47e
-  ev.thread.balc_return.body: afbd53f5f4c9
+  ev.thread.balc_return.body: 2aac74206509
   ev.thread.balc_return.c0: 363db8ed473d
   ev.thread.balc_return.c0.end: bec469b0a60b
   ev.thread.balc.title: 5ece90f905b0
-  ev.thread.balc.body: 837349f84755
+  ev.thread.balc.body: 05316544839d
   ev.thread.balc.c0: ab72d6ac2670
-  ev.thread.balc.c0.end: f2093d9e5285
+  ev.thread.balc.c0.end: 6f4947f2a54e
   ev.thread.balc.c1: 63d1c03765be
   ev.thread.balc.c1.end: b39e4eebfaea
   ev.thread.balc_view.title: b72a0a30dfe4
@@ -945,11 +945,11 @@ stamps:
   ev.thread.balc_view.c0: 54a3a077f4c9
   ev.thread.balc_view.c0.end: 88019349c52e
   ev.thread.bochara_return.title: 1fac7a69efc8
-  ev.thread.bochara_return.body: d61852bc188f
+  ev.thread.bochara_return.body: b0b75e5b94b3
   ev.thread.bochara_return.c0: 21b611739360
-  ev.thread.bochara_return.c0.end: 9be2a19f5418
+  ev.thread.bochara_return.c0.end: a91f92c1ff86
   ev.thread.bochara.title: 4bc3f28d7e11
-  ev.thread.bochara.body: 2b515a1c23a0
+  ev.thread.bochara.body: 1d7229a756a6
   ev.thread.bochara.c0: 3a7768da9960
   ev.thread.bochara.c0.end: c6aceb213c00
   ev.thread.bochara.c1: a771f647dd67
@@ -959,11 +959,11 @@ stamps:
   ev.thread.bochara_view.c0: 54a3a077f4c9
   ev.thread.bochara_view.c0.end: 88019349c52e
   ev.thread.cabul_return.title: 6d1194cf0a9b
-  ev.thread.cabul_return.body: 3fcd31b4225e
+  ev.thread.cabul_return.body: 963c26191546
   ev.thread.cabul_return.c0: 2bbec03f2c88
   ev.thread.cabul_return.c0.end: c13b9139d6e9
   ev.thread.cabul.title: efa811fd052f
-  ev.thread.cabul.body: 64da10d1bbe6
+  ev.thread.cabul.body: 5f0dd4955038
   ev.thread.cabul.c0: efc20be88f4c
   ev.thread.cabul.c0.end: ae476a0201f8
   ev.thread.cabul.c1: 0c95d3b7a581
@@ -973,11 +973,11 @@ stamps:
   ev.thread.cabul_view.c0: 54a3a077f4c9
   ev.thread.cabul_view.c0.end: 88019349c52e
   ev.thread.camul_return.title: f955b77f86f5
-  ev.thread.camul_return.body: 3c93d83d5a16
+  ev.thread.camul_return.body: 318c48fb2b98
   ev.thread.camul_return.c0: 1be7577b9378
   ev.thread.camul_return.c0.end: cace4f245075
   ev.thread.camul.title: 528929b6c002
-  ev.thread.camul.body: 0e70e08ea276
+  ev.thread.camul.body: 42e3c1a07de0
   ev.thread.camul.c0: b7fb13f9431e
   ev.thread.camul.c0.end: b401873b3ed5
   ev.thread.camul.c1: 4b2060b3f263
@@ -987,11 +987,11 @@ stamps:
   ev.thread.camul_view.c0: 54a3a077f4c9
   ev.thread.camul_view.c0.end: 88019349c52e
   ev.thread.cascar_return.title: 01fb93068ba0
-  ev.thread.cascar_return.body: 38b3c6515f34
+  ev.thread.cascar_return.body: 1d6861229b03
   ev.thread.cascar_return.c0: e68c7d2cb3c8
   ev.thread.cascar_return.c0.end: b9b041ce3973
   ev.thread.cascar.title: 2873d7c82759
-  ev.thread.cascar.body: ba8adfc743a7
+  ev.thread.cascar.body: cd03434bda8a
   ev.thread.cascar.c0: aa4c2539b8ff
   ev.thread.cascar.c0.end: cd62a0a1aeb3
   ev.thread.cascar.c1: 4b3bceeec621
@@ -1001,11 +1001,11 @@ stamps:
   ev.thread.cascar_view.c0: 54a3a077f4c9
   ev.thread.cascar_view.c0.end: 88019349c52e
   ev.thread.charchan_return.title: 35b85806edf2
-  ev.thread.charchan_return.body: 1eb2a7d5a39a
+  ev.thread.charchan_return.body: db47d747a9ec
   ev.thread.charchan_return.c0: 1dd0bb291859
   ev.thread.charchan_return.c0.end: 279965b66ba8
   ev.thread.charchan.title: 105e27271c75
-  ev.thread.charchan.body: 2f1b6b1550d4
+  ev.thread.charchan.body: 0ece2629cf6c
   ev.thread.charchan.c0: 143b3bf5c5ee
   ev.thread.charchan.c0.end: 05b730a52793
   ev.thread.charchan.c1: 921792567fc3
@@ -1015,11 +1015,11 @@ stamps:
   ev.thread.charchan_view.c0: 54a3a077f4c9
   ev.thread.charchan_view.c0.end: 88019349c52e
   ev.thread.cotan_return.title: e891ef19e5d6
-  ev.thread.cotan_return.body: b8249fb1587e
+  ev.thread.cotan_return.body: 3582a24263a3
   ev.thread.cotan_return.c0: 3bdb7e4ccf18
   ev.thread.cotan_return.c0.end: 0d79566097d6
   ev.thread.cotan.title: 31f6d4f356ea
-  ev.thread.cotan.body: 7b9ebccef4b1
+  ev.thread.cotan.body: 985f5d62dd89
   ev.thread.cotan.c0: 385056fefb11
   ev.thread.cotan.c0.end: 3a366b711462
   ev.thread.cotan.c1: 9a0e40ef1b0a
@@ -1029,12 +1029,12 @@ stamps:
   ev.thread.cotan_view.c0: 54a3a077f4c9
   ev.thread.cotan_view.c0.end: 88019349c52e
   ev.thread.delli_return.title: 6f006939c9c3
-  ev.thread.delli_return.body: 2bb586992a07
+  ev.thread.delli_return.body: 2654c4f237c4
   ev.thread.delli_return.c0: 1347b44902d9
   ev.thread.delli_return.c0.end: cd4bc982b6f5
   ev.thread.delli.title: 7a9952c6d493
-  ev.thread.delli.body: 71a17d3b2b8e
-  ev.thread.delli.c0: b8485237cb6b
+  ev.thread.delli.body: 858986300743
+  ev.thread.delli.c0: 6f30680b8396
   ev.thread.delli.c0.end: c553a16edd19
   ev.thread.delli.c1: 2d6d134c6020
   ev.thread.delli.c1.end: f1f0de7ec00f
@@ -1047,7 +1047,7 @@ stamps:
   ev.thread.keshimur_return.c0: 2ca640074954
   ev.thread.keshimur_return.c0.end: 8de24fdfda72
   ev.thread.keshimur.title: a01838b88fc7
-  ev.thread.keshimur.body: 7887c2553494
+  ev.thread.keshimur.body: cf8dff3864c0
   ev.thread.keshimur.c0: 739b60932230
   ev.thread.keshimur.c0.end: 3bab1f729290
   ev.thread.keshimur.c1: 38c31847e63a
@@ -1057,11 +1057,11 @@ stamps:
   ev.thread.keshimur_view.c0: 54a3a077f4c9
   ev.thread.keshimur_view.c0.end: 88019349c52e
   ev.thread.lop_return.title: f58d66726ca2
-  ev.thread.lop_return.body: 3bffcb993c74
+  ev.thread.lop_return.body: 695f1a7c3507
   ev.thread.lop_return.c0: 6b14422e302c
   ev.thread.lop_return.c0.end: 0f7c4077559a
   ev.thread.lop.title: 7174d80329c9
-  ev.thread.lop.body: 09712e338c93
+  ev.thread.lop.body: 602edf610da1
   ev.thread.lop.c0: c3c1b2b9f6e4
   ev.thread.lop.c0.end: b061f4a01900
   ev.thread.lop.c1: 04b4670e304e
@@ -1071,11 +1071,11 @@ stamps:
   ev.thread.lop_view.c0: 54a3a077f4c9
   ev.thread.lop_view.c0.end: 88019349c52e
   ev.thread.merva_return.title: b053918751bf
-  ev.thread.merva_return.body: 0c8f5907e0d1
+  ev.thread.merva_return.body: fa7389d31fb4
   ev.thread.merva_return.c0: 287efa65ef4e
   ev.thread.merva_return.c0.end: d8b93c1825e5
   ev.thread.merva.title: c57439222706
-  ev.thread.merva.body: dd9d2e0cb840
+  ev.thread.merva.body: d4b884fd6d3b
   ev.thread.merva.c0: fcc83b4a9924
   ev.thread.merva.c0.end: 6da5a3075908
   ev.thread.merva.c1: 2b5f72cbc327
@@ -1085,11 +1085,11 @@ stamps:
   ev.thread.merva_view.c0: 54a3a077f4c9
   ev.thread.merva_view.c0.end: 88019349c52e
   ev.thread.pein_return.title: 33a686971b03
-  ev.thread.pein_return.body: 35a5de17b1e5
+  ev.thread.pein_return.body: abe1eae116ea
   ev.thread.pein_return.c0: a428c6ae126e
   ev.thread.pein_return.c0.end: 9f94beb6b7c6
   ev.thread.pein.title: 7c922fadd4d4
-  ev.thread.pein.body: 2f0392e8e368
+  ev.thread.pein.body: 5b9b7a05e051
   ev.thread.pein.c0: 2b9f19c80202
   ev.thread.pein.c0.end: 63005bdc3645
   ev.thread.pein.c1: b17b479c436f
@@ -1103,7 +1103,7 @@ stamps:
   ev.thread.sachiu_return.c0: 0f4f981aa7f8
   ev.thread.sachiu_return.c0.end: fb840c35e050
   ev.thread.sachiu.title: 96747d94463c
-  ev.thread.sachiu.body: d5cdb356466f
+  ev.thread.sachiu.body: 39dde81be809
   ev.thread.sachiu.c0: ca5ebd672c0f
   ev.thread.sachiu.c0.end: f4e58771fd84
   ev.thread.sachiu.c1: 14da7e61ef58
@@ -1117,7 +1117,7 @@ stamps:
   ev.thread.samara_return.c0: 6f80b7892a26
   ev.thread.samara_return.c0.end: 2aa4843474f8
   ev.thread.samara.title: 3d61afaaf4d9
-  ev.thread.samara.body: 11ca3c45bd65
+  ev.thread.samara.body: 4b45876850a5
   ev.thread.samara.c0: 6a9d0e164ee5
   ev.thread.samara.c0.end: 2f3e7737861c
   ev.thread.samara.c1: 3ce161b1f9a5
@@ -1127,11 +1127,11 @@ stamps:
   ev.thread.samara_view.c0: 54a3a077f4c9
   ev.thread.samara_view.c0.end: 88019349c52e
   ev.thread.samarcanda_return.title: 7cdebb367dca
-  ev.thread.samarcanda_return.body: 1d9cf2034003
-  ev.thread.samarcanda_return.c0: d993bd49f11b
-  ev.thread.samarcanda_return.c0.end: f74905a5dafc
+  ev.thread.samarcanda_return.body: 64a89ea0498e
+  ev.thread.samarcanda_return.c0: 1ada2fb4c65a
+  ev.thread.samarcanda_return.c0.end: 7d2db5c2a188
   ev.thread.samarcanda.title: d5977a9036a7
-  ev.thread.samarcanda.body: c2316aa7f354
+  ev.thread.samarcanda.body: d3fbf2cffa05
   ev.thread.samarcanda.c0: 5307ac8dd3c6
   ev.thread.samarcanda.c0.end: ddb50ed24158
   ev.thread.samarcanda.c1: d26e41fd1f7d
@@ -1145,7 +1145,7 @@ stamps:
   ev.thread.sapurgan_return.c0: 5f65aa467e15
   ev.thread.sapurgan_return.c0.end: 5ae66a4d3078
   ev.thread.sapurgan.title: 80ddcec98a66
-  ev.thread.sapurgan.body: c79ddfed9500
+  ev.thread.sapurgan.body: 5e258726e563
   ev.thread.sapurgan.c0: 0a88559628bf
   ev.thread.sapurgan.c0.end: 327319313fa1
   ev.thread.sapurgan.c1: 6e4018282440
@@ -1155,12 +1155,12 @@ stamps:
   ev.thread.sapurgan_view.c0: 54a3a077f4c9
   ev.thread.sapurgan_view.c0.end: 88019349c52e
   ev.thread.taican_return.title: 4de76ee7554e
-  ev.thread.taican_return.body: d50e1e18b6f1
+  ev.thread.taican_return.body: 4109ec4e8469
   ev.thread.taican_return.c0: 8524925a1a4b
   ev.thread.taican_return.c0.end: 1859927a5b6e
   ev.thread.taican.title: ae430c287853
-  ev.thread.taican.body: 79d53aac8126
-  ev.thread.taican.c0: 10ca67c642c9
+  ev.thread.taican.body: 492c9a6c6221
+  ev.thread.taican.c0: 23591a74e086
   ev.thread.taican.c0.end: 7334592d4f6e
   ev.thread.taican.c1: d43826e1170e
   ev.thread.taican.c1.end: 498aab05793b
@@ -1173,7 +1173,7 @@ stamps:
   ev.thread.yarcan_return.c0: c0f93116c5f6
   ev.thread.yarcan_return.c0.end: 09690ce4e4b2
   ev.thread.yarcan.title: d802df7e2a03
-  ev.thread.yarcan.body: 48c303e02dbd
+  ev.thread.yarcan.body: d1ef6f3d45f4
   ev.thread.yarcan.c0: 4b9a9f64cf29
   ev.thread.yarcan.c0.end: 2cf3cf5845c5
   ev.thread.yarcan.c1: 38908e97bd01
@@ -1183,11 +1183,11 @@ stamps:
   ev.thread.yarcan_view.c0: 54a3a077f4c9
   ev.thread.yarcan_view.c0.end: 88019349c52e
   ev.thread.aden_return.title: 53f00b29b8f7
-  ev.thread.aden_return.body: dfc83eee6f94
+  ev.thread.aden_return.body: 44f5557fa560
   ev.thread.aden_return.c0: 13c0cd8e7db7
   ev.thread.aden_return.c0.end: c0da383df976
   ev.thread.aden.title: 924a2a1f46cd
-  ev.thread.aden.body: df5729a5046e
+  ev.thread.aden.body: ec26a594238a
   ev.thread.aden.c0: 1f86e5aa0eba
   ev.thread.aden.c0.end: 422aee7a3047
   ev.thread.aden.c1: d92769f758f4
@@ -1201,7 +1201,7 @@ stamps:
   ev.thread.axuma_return.c0: b72169fad723
   ev.thread.axuma_return.c0.end: 0ce1ce19f379
   ev.thread.axuma.title: fcc4fcf385da
-  ev.thread.axuma.body: 220dbf583cca
+  ev.thread.axuma.body: 74487deee1dc
   ev.thread.axuma.c0: d83063cb3434
   ev.thread.axuma.c0.end: 681017c9ab67
   ev.thread.axuma.c1: d487b4b7d0fb
@@ -1215,21 +1215,21 @@ stamps:
   ev.thread.cail_return.c0: aa95dd3223e4
   ev.thread.cail_return.c0.end: 63706e447e9c
   ev.thread.cail.title: c060b86ff912
-  ev.thread.cail.body: 491a8e05946b
+  ev.thread.cail.body: bd8ad98a5039
   ev.thread.cail.c0: 955c79bc2ecb
   ev.thread.cail.c0.end: 3771f5639021
   ev.thread.cail.c1: a440dc2c0496
-  ev.thread.cail.c1.end: f3bd0a64d92f
+  ev.thread.cail.c1.end: bbc346c13f9b
   ev.thread.cail_view.title: c43c6b18e656
   ev.thread.cail_view.body: b46fff45ac93
   ev.thread.cail_view.c0: 54a3a077f4c9
   ev.thread.cail_view.c0.end: 88019349c52e
   ev.thread.calatu_return.title: d04e7962e994
-  ev.thread.calatu_return.body: 2a9a0b751e23
+  ev.thread.calatu_return.body: 9046c37884bd
   ev.thread.calatu_return.c0: b627cd49d25a
   ev.thread.calatu_return.c0.end: 44163e941792
   ev.thread.calatu.title: 5f822d26e204
-  ev.thread.calatu.body: 7a77876be371
+  ev.thread.calatu.body: 13454f80d8d5
   ev.thread.calatu.c0: b142af8a94d5
   ev.thread.calatu.c0.end: 58c42a0c17e0
   ev.thread.calatu.c1: 6783b1763343
@@ -1240,10 +1240,10 @@ stamps:
   ev.thread.calatu_view.c0.end: 88019349c52e
   ev.thread.cambaet_return.title: b17fe7cf23a5
   ev.thread.cambaet_return.body: 9c5cd0ab4a84
-  ev.thread.cambaet_return.c0: 8cac5424aae2
+  ev.thread.cambaet_return.c0: 84c5ee9ef378
   ev.thread.cambaet_return.c0.end: ecb6daa64107
   ev.thread.cambaet.title: 41782b25d2a8
-  ev.thread.cambaet.body: 5da125bee077
+  ev.thread.cambaet.body: b0b67b432159
   ev.thread.cambaet.c0: 686fff50cc0b
   ev.thread.cambaet.c0.end: 2877f56a9e6c
   ev.thread.cambaet.c1: f54100da46f5
@@ -1257,7 +1257,7 @@ stamps:
   ev.thread.coilum_return.c0: b4606deb5f8b
   ev.thread.coilum_return.c0.end: 752674569dbd
   ev.thread.coilum.title: db383640fe94
-  ev.thread.coilum.body: 55d914a60bdb
+  ev.thread.coilum.body: 6479d001edc0
   ev.thread.coilum.c0: b2084e10f8e7
   ev.thread.coilum.c0.end: e438316ab6b0
   ev.thread.coilum.c1: d1fc234eca83
@@ -1271,7 +1271,7 @@ stamps:
   ev.thread.dongola_return.c0: f2ce74cdc117
   ev.thread.dongola_return.c0.end: 74923bed4089
   ev.thread.dongola.title: 2ec7f34b02f9
-  ev.thread.dongola.body: eb88d4396ac2
+  ev.thread.dongola.body: 752f0939010a
   ev.thread.dongola.c0: e11382f12d46
   ev.thread.dongola.c0.end: 2fb924fd315d
   ev.thread.dongola.c1: 4f988c84d31c
@@ -1285,7 +1285,7 @@ stamps:
   ev.thread.dufar_return.c0: 8a80e06f124e
   ev.thread.dufar_return.c0.end: cd4019fa3566
   ev.thread.dufar.title: 41d2c1b52e58
-  ev.thread.dufar.body: 70ec5a59be0c
+  ev.thread.dufar.body: 172e5aed930f
   ev.thread.dufar.c0: f5b200945d7f
   ev.thread.dufar.c0.end: aab9698e3bad
   ev.thread.dufar.c1: ff3887a1e307
@@ -1299,7 +1299,7 @@ stamps:
   ev.thread.esher_return.c0: 6724081922d6
   ev.thread.esher_return.c0.end: d5f9208ebbf8
   ev.thread.esher.title: 31f547bf5ea2
-  ev.thread.esher.body: 6dade9c64617
+  ev.thread.esher.body: a80332f808f7
   ev.thread.esher.c0: c946f9e1a3d6
   ev.thread.esher.c0.end: d01f5e1bd8b1
   ev.thread.esher.c1: 4c5824e415ad
@@ -1309,11 +1309,11 @@ stamps:
   ev.thread.esher_view.c0: 54a3a077f4c9
   ev.thread.esher_view.c0.end: 88019349c52e
   ev.thread.maabar_return.title: 4df56a28e1d2
-  ev.thread.maabar_return.body: 3c045123c842
+  ev.thread.maabar_return.body: 356adfbfadb2
   ev.thread.maabar_return.c0: c1192722348d
   ev.thread.maabar_return.c0.end: 4fb7a13561f0
   ev.thread.maabar.title: ab755929388b
-  ev.thread.maabar.body: 3913dc0fbca5
+  ev.thread.maabar.body: b0f0a5994b01
   ev.thread.maabar.c0: df80352a9ece
   ev.thread.maabar.c0.end: bee3fa38b26b
   ev.thread.maabar.c1: a93ce8637348
@@ -1323,11 +1323,11 @@ stamps:
   ev.thread.maabar_view.c0: 54a3a077f4c9
   ev.thread.maabar_view.c0.end: 88019349c52e
   ev.thread.mecha_return.title: 2c8f314e1a71
-  ev.thread.mecha_return.body: 37e69a56eb36
-  ev.thread.mecha_return.c0: d428147d6cd6
+  ev.thread.mecha_return.body: f63971ecfa86
+  ev.thread.mecha_return.c0: fdb07b8e86b8
   ev.thread.mecha_return.c0.end: 3b190bedc7df
   ev.thread.mecha.title: 729acdead436
-  ev.thread.mecha.body: 462f23016c60
+  ev.thread.mecha.body: 85b2b9089f15
   ev.thread.mecha.c0: 33314db715f1
   ev.thread.mecha.c0.end: 19f7b325998a
   ev.thread.mecha.c1: f5d7545a8b31
@@ -1341,7 +1341,7 @@ stamps:
   ev.thread.medina_return.c0: 004a0b48996d
   ev.thread.medina_return.c0.end: 74104b15b77b
   ev.thread.medina.title: 3c3be6a0fda2
-  ev.thread.medina.body: 589d4b53412a
+  ev.thread.medina.body: 782568b9d472
   ev.thread.medina.c0: 955c79bc2ecb
   ev.thread.medina.c0.end: b947651ca45e
   ev.thread.medina.c1: 42329c2910af
@@ -1355,7 +1355,7 @@ stamps:
   ev.thread.melibar_return.c0: fe4dd6cb4e3f
   ev.thread.melibar_return.c0.end: 0aad3737df85
   ev.thread.melibar.title: f7a8351a00b0
-  ev.thread.melibar.body: 6c582a90259f
+  ev.thread.melibar.body: 670d39e24765
   ev.thread.melibar.c0: 124fde5397b9
   ev.thread.melibar.c0.end: 0b30f34c40ac
   ev.thread.melibar.c1: 8deee31c9410
@@ -1365,11 +1365,11 @@ stamps:
   ev.thread.melibar_view.c0: 54a3a077f4c9
   ev.thread.melibar_view.c0.end: 88019349c52e
   ev.thread.semenat_return.title: 121a5a2e4120
-  ev.thread.semenat_return.body: 757334a85f15
+  ev.thread.semenat_return.body: ef6398054da8
   ev.thread.semenat_return.c0: 5487bf014026
   ev.thread.semenat_return.c0.end: 08d1468787f3
   ev.thread.semenat.title: 81f4d5e8164e
-  ev.thread.semenat.body: 93aefaffb23c
+  ev.thread.semenat.body: fa84727a96e9
   ev.thread.semenat.c0: 67345da7e4f7
   ev.thread.semenat.c0.end: e82ad55000bb
   ev.thread.semenat.c1: f0f0c98a525e
@@ -1383,7 +1383,7 @@ stamps:
   ev.thread.tana_return.c0: ddc0a75dff4c
   ev.thread.tana_return.c0.end: 111d32b6a674
   ev.thread.tana.title: 145787c5b101
-  ev.thread.tana.body: 22a24063f116
+  ev.thread.tana.body: d45ac85e69ee
   ev.thread.tana.c0: 7461d68c8365
   ev.thread.tana.c0.end: d230a64d7728
   ev.thread.tana.c1: 46c4de2ce486
@@ -1393,11 +1393,11 @@ stamps:
   ev.thread.tana_view.c0: 54a3a077f4c9
   ev.thread.tana_view.c0.end: 88019349c52e
   ev.thread.maldive_return.title: 59dd08ea5574
-  ev.thread.maldive_return.body: 728f67fba7dc
+  ev.thread.maldive_return.body: da93c97422a8
   ev.thread.maldive_return.c0: 84be4d7e5186
   ev.thread.maldive_return.c0.end: 1b0be5ed8131
   ev.thread.maldive.title: 58ff1d7cda80
-  ev.thread.maldive.body: 58e2dac72fc3
+  ev.thread.maldive.body: 8df422998571
   ev.thread.maldive.c0: 4a0afd036f94
   ev.thread.maldive.c0.end: e104d52e784c
   ev.thread.maldive.c1: ad0212d70dd5
@@ -1411,7 +1411,7 @@ stamps:
   ev.thread.chamba_return.c0: 0f6daa98bed1
   ev.thread.chamba_return.c0.end: b9d00e2f8cad
   ev.thread.chamba.title: 1e4ed1fd87c9
-  ev.thread.chamba.body: 812650e5064d
+  ev.thread.chamba.body: 167dee47548e
   ev.thread.chamba.c0: 100a1e196642
   ev.thread.chamba.c0.end: 360ac37981b4
   ev.thread.chamba.c1: 4b8385ad1c42
@@ -1421,11 +1421,11 @@ stamps:
   ev.thread.chamba_view.c0: 54a3a077f4c9
   ev.thread.chamba_view.c0.end: 88019349c52e
   ev.thread.java_major_return.title: a2541ea742c6
-  ev.thread.java_major_return.body: 5e04eac64d6f
+  ev.thread.java_major_return.body: dd612e408e60
   ev.thread.java_major_return.c0: 419910b07eb0
   ev.thread.java_major_return.c0.end: caf7f4daa7f5
   ev.thread.java_major.title: ed08238ff6b4
-  ev.thread.java_major.body: 57eb5aa69d46
+  ev.thread.java_major.body: 4ab597eae2b1
   ev.thread.java_major.c0: 2fbd986b9896
   ev.thread.java_major.c0.end: f8068a2e5204
   ev.thread.java_major.c1: fe846aa11c8d
@@ -1435,11 +1435,11 @@ stamps:
   ev.thread.java_major_view.c0: 54a3a077f4c9
   ev.thread.java_major_view.c0.end: 88019349c52e
   ev.thread.pentam_return.title: dc3011d6ab9a
-  ev.thread.pentam_return.body: a5a1a51c24c3
+  ev.thread.pentam_return.body: 4850fc503b29
   ev.thread.pentam_return.c0: af222249a65d
   ev.thread.pentam_return.c0.end: 7f5f5a268019
   ev.thread.pentam.title: ad7b321a1be3
-  ev.thread.pentam.body: 2f3dd85dc023
+  ev.thread.pentam.body: e8a9cc5da174
   ev.thread.pentam.c0: 7dbfd9f74070
   ev.thread.pentam.c0.end: d1440be42ae0
   ev.thread.pentam.c1: e99c826ffe44
@@ -1449,672 +1449,672 @@ stamps:
   ev.thread.pentam_view.c0: 54a3a077f4c9
   ev.thread.pentam_view.c0.end: 88019349c52e
   ev.thread.p0_000.title: 5fac2574be44
-  ev.thread.p0_000.body: 52629a7242f7
+  ev.thread.p0_000.body: 84e851051448
   ev.thread.p0_000.c0: cff266636c1f
   ev.thread.p0_000.c0.end: e76e4ee87edc
   ev.thread.p0_001.title: f7c1136b36f4
-  ev.thread.p0_001.body: 7e3dc3885603
+  ev.thread.p0_001.body: f32d5b389c15
   ev.thread.p0_001.c0: 7c1d78a1f1f0
   ev.thread.p0_001.c0.end: e501279ad316
   ev.thread.p0_002.title: e6ddac1ec134
-  ev.thread.p0_002.body: 2843437d34bf
+  ev.thread.p0_002.body: 46d0a51d381e
   ev.thread.p0_002.c0: fd84eb733a05
   ev.thread.p0_002.c0.end: 988909eaa95f
   ev.thread.p0_003.title: 71ff676d919a
-  ev.thread.p0_003.body: 12910e399f15
+  ev.thread.p0_003.body: 3cc86a0d5823
   ev.thread.p0_003.c0: 27969f4de0bd
   ev.thread.p0_003.c0.end: 931aedc29568
   ev.thread.p0_004.title: e5399792e193
-  ev.thread.p0_004.body: 4abee2e45a79
+  ev.thread.p0_004.body: 0927e7bf3cc1
   ev.thread.p0_004.c0: 8db127cef1b1
   ev.thread.p0_004.c0.end: 6e1ebcae6950
   ev.thread.p0_005.title: 27865a119bfc
-  ev.thread.p0_005.body: 2a991cc6b10c
+  ev.thread.p0_005.body: 164573fc36f6
   ev.thread.p0_005.c0: 98e57149f3a3
   ev.thread.p0_005.c0.end: 3b120c3cd77f
   ev.thread.p0_006.title: 06cd4842fffe
-  ev.thread.p0_006.body: b6b96416c5a0
+  ev.thread.p0_006.body: b98af0a384e5
   ev.thread.p0_006.c0: a0bebb6233ab
   ev.thread.p0_006.c0.end: 1998022357a7
   ev.thread.p0_006.c1: 3db98de10aa3
   ev.thread.p0_006.c1.end: 92e68d182e96
   ev.thread.p0_007.title: 1469189ccb04
-  ev.thread.p0_007.body: 2f74ba871a91
+  ev.thread.p0_007.body: a09e153d7174
   ev.thread.p0_007.c0: 48403ca6c3a6
   ev.thread.p0_007.c0.end: 42785ee74f37
   ev.thread.p0_008.title: c119ab47b042
-  ev.thread.p0_008.body: f2f5def5eedd
+  ev.thread.p0_008.body: a8bc3ff48062
   ev.thread.p0_008.c0: 0e2966afd235
   ev.thread.p0_008.c0.end: ecbfae7d8734
   ev.thread.p0_008.c1: b831e5b3c19b
   ev.thread.p0_008.c1.end: 515b149969e9
   ev.thread.p0_009.title: 7ce50d445ece
-  ev.thread.p0_009.body: 885224261ec7
+  ev.thread.p0_009.body: 9dcf2fa16549
   ev.thread.p0_009.c0: e7a190e0d6f5
   ev.thread.p0_009.c0.end: e4d6a2d62e98
   ev.thread.p0_010.title: b7416a669c6b
   ev.thread.p0_010.body: 1d7c05646056
   ev.thread.p0_010.c0: 48f47662208d
-  ev.thread.p0_010.c0.end: ad9af59a164d
+  ev.thread.p0_010.c0.end: c73fadd36c46
   ev.thread.p0_011.title: a0385580b1e2
-  ev.thread.p0_011.body: 8ecc8a60e80b
+  ev.thread.p0_011.body: 22ba3590dcaa
   ev.thread.p0_011.c0: d8e4a6d1e61b
   ev.thread.p0_011.c0.end: 46d72f20cb5f
   ev.thread.p0_012.title: 593ab80a949e
-  ev.thread.p0_012.body: 0467b3136122
+  ev.thread.p0_012.body: b78713c16d76
   ev.thread.p0_012.c0: 423a59896671
   ev.thread.p0_012.c0.end: f9ad4f0a7fbe
   ev.thread.p0_013.title: 7600472a50d2
-  ev.thread.p0_013.body: e734ba3a7884
+  ev.thread.p0_013.body: 06009ffb4553
   ev.thread.p0_013.c0: 7bf4e87f390d
   ev.thread.p0_013.c0.end: 9b7688642c96
   ev.thread.p0_014.title: a9db427ec579
-  ev.thread.p0_014.body: 4b9cc30e1039
+  ev.thread.p0_014.body: f49b6c60755f
   ev.thread.p0_014.c0: 9303926d968d
-  ev.thread.p0_014.c0.end: 7edceaac4a9d
+  ev.thread.p0_014.c0.end: 20d132bc34e7
   ev.thread.p0_015.title: f1a79e961ec4
-  ev.thread.p0_015.body: 210083dd58a9
+  ev.thread.p0_015.body: a87f3431180c
   ev.thread.p0_015.c0: 4e3e639a3063
   ev.thread.p0_015.c0.end: 19d93b308401
   ev.thread.p0_016.title: b4d421856fef
-  ev.thread.p0_016.body: 7d83cd67a9cf
+  ev.thread.p0_016.body: 1a826af9a3f1
   ev.thread.p0_016.c0: f57d7528f8c7
   ev.thread.p0_016.c0.end: 348e416fc781
   ev.thread.p0_017.title: c05d843fa3b5
-  ev.thread.p0_017.body: da4e3049f505
+  ev.thread.p0_017.body: 2e0e9870705e
   ev.thread.p0_017.c0: e228141888fc
   ev.thread.p0_017.c0.end: 1727a78d15d3
   ev.thread.p0_018.title: 1cc521e7fd0a
-  ev.thread.p0_018.body: 681c1cf78cb6
+  ev.thread.p0_018.body: 22fa60d1d5f5
   ev.thread.p0_018.c0: f3a47c123a92
   ev.thread.p0_018.c0.end: 21666722aa64
   ev.thread.p0_019.title: 9db3af418506
-  ev.thread.p0_019.body: 2a884339fb9d
+  ev.thread.p0_019.body: 280d51c7d5d0
   ev.thread.p0_019.c0: 9cb8fee466f8
   ev.thread.p0_019.c0.end: 33d5f3f93954
   ev.thread.p0_020.title: 6344fc0d8e8a
-  ev.thread.p0_020.body: 3404f50cf22b
+  ev.thread.p0_020.body: ef6705a10509
   ev.thread.p0_020.c0: 1811dd86ac08
   ev.thread.p0_020.c0.end: 90a3856971c1
   ev.thread.p0_021.title: b124bc7c56f4
-  ev.thread.p0_021.body: 03f2cbb21a45
+  ev.thread.p0_021.body: 671f2a7cbfde
   ev.thread.p0_021.c0: 6c59c702e78b
   ev.thread.p0_021.c0.end: fcd823e655cc
   ev.thread.p0_022.title: d9d757af8750
-  ev.thread.p0_022.body: e70070647190
+  ev.thread.p0_022.body: b50fb400b37e
   ev.thread.p0_022.c0: 78cdeaf1bd55
   ev.thread.p0_022.c0.end: 17bf41859582
   ev.thread.p0_023.title: d3135933fc64
-  ev.thread.p0_023.body: d7d809df3688
+  ev.thread.p0_023.body: eb684536c300
   ev.thread.p0_023.c0: a4b2418db0a4
   ev.thread.p0_023.c0.end: afd3d4b75270
   ev.thread.p0_024.title: 4af313e2409e
-  ev.thread.p0_024.body: e58e0227815d
+  ev.thread.p0_024.body: a81ff1fc46f0
   ev.thread.p0_024.c0: 6d6561094dd1
   ev.thread.p0_024.c0.end: 47b8c9acd2cf
   ev.thread.p0_025.title: bfa957e033c6
-  ev.thread.p0_025.body: d9859c532585
+  ev.thread.p0_025.body: 154e729da0e7
   ev.thread.p0_025.c0: 08670b200b2d
   ev.thread.p0_025.c0.end: 79b09daa05f4
   ev.thread.p0_026.title: dabe17c1317e
-  ev.thread.p0_026.body: e4d2cb286ac3
+  ev.thread.p0_026.body: 51bcd5dd0558
   ev.thread.p0_026.c0: b8110b169add
   ev.thread.p0_026.c0.end: 9808e1b89891
   ev.thread.p0_027.title: e9e332506d13
-  ev.thread.p0_027.body: b6e9ab1f113f
+  ev.thread.p0_027.body: bab2444d9300
   ev.thread.p0_027.c0: 5f1b76f730af
   ev.thread.p0_027.c0.end: d38cf81f0bfc
   ev.thread.p0_028.title: 98a48e17a29b
-  ev.thread.p0_028.body: 02d4cbe8ff31
+  ev.thread.p0_028.body: e10e9c98361d
   ev.thread.p0_028.c0: e1e75d227a2e
   ev.thread.p0_028.c0.end: c3adf0bfcd7b
   ev.thread.p0_029.title: 0f2271260e76
-  ev.thread.p0_029.body: 3290f76bffe3
+  ev.thread.p0_029.body: d12076bcb42f
   ev.thread.p0_029.c0: 483b82fad770
   ev.thread.p0_029.c0.end: 4654981752ac
   ev.thread.p0_030.title: 8fdcb62c70a4
-  ev.thread.p0_030.body: e583f784ee94
+  ev.thread.p0_030.body: 2633e5e0e826
   ev.thread.p0_030.c0: 46ee53812a5b
   ev.thread.p0_030.c0.end: 94096bb15e0b
   ev.thread.p0_031.title: ea33fb08ac39
-  ev.thread.p0_031.body: 56b01a56e753
+  ev.thread.p0_031.body: af30ac3193d0
   ev.thread.p0_031.c0: 90e36266abe2
   ev.thread.p0_031.c0.end: c6768825aff4
   ev.thread.p0_032.title: 1974b00e9d06
-  ev.thread.p0_032.body: 78f5359c9ffa
+  ev.thread.p0_032.body: c213f55e0cac
   ev.thread.p0_032.c0: c0aaabfab243
   ev.thread.p0_032.c0.end: d10218bcef64
   ev.thread.p0_033.title: c7d9ce89031b
-  ev.thread.p0_033.body: 7acf29134b93
+  ev.thread.p0_033.body: 52c556b08308
   ev.thread.p0_033.c0: 3c59e63b2c37
   ev.thread.p0_033.c0.end: 8d0922cef02d
   ev.thread.p0_034.title: d60a318dd8a0
-  ev.thread.p0_034.body: 59f685c9912d
+  ev.thread.p0_034.body: cbb94787adae
   ev.thread.p0_034.c0: 398847c6a9c5
   ev.thread.p0_034.c0.end: 3f8fdf76be65
   ev.thread.p0_035.title: 94cbec3b0775
-  ev.thread.p0_035.body: ccf58616555d
+  ev.thread.p0_035.body: f9e9af87d0fa
   ev.thread.p0_035.c0: 048828be0f81
   ev.thread.p0_035.c0.end: 20b959f81137
   ev.thread.p0_036.title: bed2e876dd6e
-  ev.thread.p0_036.body: 50df7a581e8f
+  ev.thread.p0_036.body: 150368445af9
   ev.thread.p0_036.c0: b97f2dcbf957
   ev.thread.p0_036.c0.end: 71abe0a3ad0f
   ev.thread.p0_037.title: 6d4945249c9f
-  ev.thread.p0_037.body: fea847fe0790
+  ev.thread.p0_037.body: 82a4d80483de
   ev.thread.p0_037.c0: 987e6f49ab8c
   ev.thread.p0_037.c0.end: 46074c796f69
   ev.thread.p0_038.title: 56e55f28d635
-  ev.thread.p0_038.body: 714158eca2c4
+  ev.thread.p0_038.body: 81766513c64e
   ev.thread.p0_038.c0: 5fba0add285c
   ev.thread.p0_038.c0.end: dec99b9f1ce3
   ev.thread.p0_039.title: ab5cd4a7814f
-  ev.thread.p0_039.body: 5de2a706396d
+  ev.thread.p0_039.body: f7ad09d352bc
   ev.thread.p0_039.c0: 383d529af386
   ev.thread.p0_039.c0.end: 9a6255127d06
   ev.thread.p0_040.title: db5f766c46ec
-  ev.thread.p0_040.body: 29c8023cff91
+  ev.thread.p0_040.body: 3e27b9e2891d
   ev.thread.p0_040.c0: c452224b3083
   ev.thread.p0_040.c0.end: d1d9c31753fe
   ev.thread.p0_041.title: 63f5a0ffd3bf
-  ev.thread.p0_041.body: dc878901f527
+  ev.thread.p0_041.body: 22960208656a
   ev.thread.p0_041.c0: 991aeecfdd7f
   ev.thread.p0_041.c0.end: 9a1d81123a9b
   ev.thread.p0_042.title: 23caa7b6d766
-  ev.thread.p0_042.body: f9644247f9de
+  ev.thread.p0_042.body: cf7a98c2c697
   ev.thread.p0_042.c0: 850736dd0135
   ev.thread.p0_042.c0.end: 26d03719f662
   ev.thread.p0_043.title: 044e644a59b4
-  ev.thread.p0_043.body: d502e5e44b6f
+  ev.thread.p0_043.body: 3abbfb15341e
   ev.thread.p0_043.c0: c25f63d31fbd
   ev.thread.p0_043.c0.end: 77fc0c7b6333
   ev.thread.p0_044.title: 2aea38630bda
-  ev.thread.p0_044.body: d293727348fd
+  ev.thread.p0_044.body: 48e649d14d2d
   ev.thread.p0_044.c0: 5cd9c1752566
   ev.thread.p0_044.c0.end: cbfcfa8af83a
   ev.thread.p0_045.title: 4d5758f15aef
-  ev.thread.p0_045.body: 56118f6e9b62
+  ev.thread.p0_045.body: 91cae576f255
   ev.thread.p0_045.c0: a941f804ffc1
   ev.thread.p0_045.c0.end: c3c399240db8
   ev.thread.p0_046.title: 391f7dc040b2
-  ev.thread.p0_046.body: 4597fb7170ed
+  ev.thread.p0_046.body: 0b2def5b1c07
   ev.thread.p0_046.c0: 51bf471d584c
   ev.thread.p0_046.c0.end: 935d3a9bfbe2
   ev.thread.p0_047.title: 07f95560321e
-  ev.thread.p0_047.body: 7e3c7094db87
+  ev.thread.p0_047.body: d3c0c645258b
   ev.thread.p0_047.c0: 0950e9c86526
   ev.thread.p0_047.c0.end: 0940d66bb92a
   ev.thread.p0_048.title: 5cf0d2ea5ee2
-  ev.thread.p0_048.body: 80c29335454e
+  ev.thread.p0_048.body: 9024e745c937
   ev.thread.p0_048.c0: ac53c85cf639
   ev.thread.p0_048.c0.end: e5137a2229eb
   ev.thread.p0_049.title: 7d607317a5e4
-  ev.thread.p0_049.body: 2ec2c4862a95
+  ev.thread.p0_049.body: ed0d16fb8312
   ev.thread.p0_049.c0: 78f3eee17461
   ev.thread.p0_049.c0.end: 1b349441a561
   ev.thread.p0_050.title: 72c47fd0b242
-  ev.thread.p0_050.body: 8081d5171c1e
+  ev.thread.p0_050.body: af307686a41e
   ev.thread.p0_050.c0: 81396f457ed7
   ev.thread.p0_050.c0.end: 6e641685fc48
   ev.thread.p0_051.title: bf96d2804067
-  ev.thread.p0_051.body: c35cc3ab6dc6
+  ev.thread.p0_051.body: 0a5147ba35a9
   ev.thread.p0_051.c0: 8d133289fc18
   ev.thread.p0_051.c0.end: 66721881fd16
   ev.thread.p0_052.title: 204d78f731bb
-  ev.thread.p0_052.body: f79850cc122f
+  ev.thread.p0_052.body: 43e146226c17
   ev.thread.p0_052.c0: e98933e75446
   ev.thread.p0_052.c0.end: 174d3d56c8f5
   ev.thread.p0_053.title: c9c9ddac4d0d
-  ev.thread.p0_053.body: 5f7325ebfcae
+  ev.thread.p0_053.body: 9336ea5392ed
   ev.thread.p0_053.c0: 00a0b917f909
   ev.thread.p0_053.c0.end: f642f1e32d56
   ev.thread.p0_054.title: 8a5c866ffb51
-  ev.thread.p0_054.body: e50450c8c716
+  ev.thread.p0_054.body: f42ce344e3fb
   ev.thread.p0_054.c0: 4546a0cd8c65
   ev.thread.p0_054.c0.end: 6700e36febb1
   ev.thread.p0_055.title: 56b8bbaf21be
-  ev.thread.p0_055.body: 95f4bf3d268b
+  ev.thread.p0_055.body: ea3df7fbc2f4
   ev.thread.p0_055.c0: b32d6071b073
   ev.thread.p0_055.c0.end: 32baba394631
   ev.thread.p0_056.title: e95440c158a7
-  ev.thread.p0_056.body: fdd911a84ee1
+  ev.thread.p0_056.body: d309ac7f2b9d
   ev.thread.p0_056.c0: 75e1443e656c
   ev.thread.p0_056.c0.end: 170e1aaa16ee
   ev.thread.p0_057.title: cd714bdab9bb
-  ev.thread.p0_057.body: 6ec3fab77709
+  ev.thread.p0_057.body: 24db5f36b997
   ev.thread.p0_057.c0: a2e5e505195e
   ev.thread.p0_057.c0.end: a4ac231bf878
   ev.thread.p0_058.title: 7e468f567117
-  ev.thread.p0_058.body: e5284142ae9a
+  ev.thread.p0_058.body: 601f36ad05ab
   ev.thread.p0_058.c0: 862c175deec2
   ev.thread.p0_058.c0.end: 4d0aae618497
   ev.thread.p0_059.title: 8e9a35dd83e9
-  ev.thread.p0_059.body: 4aa057dc876a
+  ev.thread.p0_059.body: 8eedae8253d6
   ev.thread.p0_059.c0: 91514c371ef2
-  ev.thread.p0_059.c0.end: 40ab8f8a4c77
+  ev.thread.p0_059.c0.end: 8972db1e2373
   ev.thread.p0_060.title: ebc82f9865f5
-  ev.thread.p0_060.body: dbc8c13ffacc
+  ev.thread.p0_060.body: 499d5c4ade4c
   ev.thread.p0_060.c0: aafdf5e35bab
   ev.thread.p0_060.c0.end: d56711e21e9a
   ev.thread.p0_061.title: f0b429f0dc12
-  ev.thread.p0_061.body: 6b405cd701bd
+  ev.thread.p0_061.body: f251c55b31ba
   ev.thread.p0_061.c0: e092c0593d88
   ev.thread.p0_061.c0.end: 09f8fe1fc5dc
   ev.thread.p0_062.title: 96d176271102
-  ev.thread.p0_062.body: d8ee8f188891
+  ev.thread.p0_062.body: e61d2b92f2fc
   ev.thread.p0_062.c0: 622a2dbb58d0
   ev.thread.p0_062.c0.end: 998c11e67270
   ev.thread.p0_063.title: 010d87e7ab1f
-  ev.thread.p0_063.body: 443f5a8bb61f
+  ev.thread.p0_063.body: be5c5e9995f5
   ev.thread.p0_063.c0: fb13776bbc53
   ev.thread.p0_063.c0.end: 8f9231549f1c
   ev.thread.p0_064.title: d672243a0ea1
   ev.thread.p0_064.body: 155c5b9abd42
   ev.thread.p0_064.c0: d559ca34f7c5
-  ev.thread.p0_064.c0.end: 50502b4794ac
+  ev.thread.p0_064.c0.end: 2667308fb7db
   ev.thread.p0_065.title: 97df3f6a2acc
-  ev.thread.p0_065.body: e68a11916d91
+  ev.thread.p0_065.body: 59286162f0b8
   ev.thread.p0_065.c0: b3a090f19e26
   ev.thread.p0_065.c0.end: 61ddb410dcda
   ev.thread.p0_066.title: 5d67adf10296
-  ev.thread.p0_066.body: 885c4c0a4a3d
+  ev.thread.p0_066.body: 18b26e017f0d
   ev.thread.p0_066.c0: 5f6be02f6ea9
   ev.thread.p0_066.c0.end: 4cffb41a8c86
   ev.thread.p0_067.title: 7b2f37af26b4
-  ev.thread.p0_067.body: 125147f9cc97
+  ev.thread.p0_067.body: c60e4750693d
   ev.thread.p0_067.c0: fe047aa1ffc3
   ev.thread.p0_067.c0.end: 34399ce988d7
   ev.thread.p0_068.title: deaeb16f3303
-  ev.thread.p0_068.body: aa7d43439196
+  ev.thread.p0_068.body: 585495b0b2fb
   ev.thread.p0_068.c0: a29d884aa367
   ev.thread.p0_068.c0.end: a66d14dee50d
   ev.thread.p0_069.title: 9ad9972f6769
-  ev.thread.p0_069.body: 45373af85d4c
+  ev.thread.p0_069.body: 6c81107c42f8
   ev.thread.p0_069.c0: 8bcb431bc3ed
   ev.thread.p0_069.c0.end: 4a4ba7a57f73
   ev.thread.p0_070.title: 0fc4becf4f8a
-  ev.thread.p0_070.body: f8e79e044420
+  ev.thread.p0_070.body: 40e5c1050b1d
   ev.thread.p0_070.c0: 224808b2b3a3
   ev.thread.p0_070.c0.end: f606cb59572c
   ev.thread.p0_071.title: 2046b352e1cb
-  ev.thread.p0_071.body: 63cbcc83c1be
+  ev.thread.p0_071.body: 981f685e5665
   ev.thread.p0_071.c0: 6a6d7468003b
   ev.thread.p0_071.c0.end: b6eee03aaadb
   ev.thread.p0_072.title: 788fcd16c7c4
-  ev.thread.p0_072.body: 6ce10026d07f
+  ev.thread.p0_072.body: 3fa7f70a6485
   ev.thread.p0_072.c0: a8ce138d0c48
   ev.thread.p0_072.c0.end: 3f7d44f3b5d6
   ev.thread.p0_073.title: 67c25e497061
-  ev.thread.p0_073.body: 1a59a98f6822
+  ev.thread.p0_073.body: 8b69e42221ef
   ev.thread.p0_073.c0: 6c304d423020
   ev.thread.p0_073.c0.end: 63a33e2252cd
   ev.thread.p0_074.title: 464dcfc35d2a
-  ev.thread.p0_074.body: 7e50e117ba20
+  ev.thread.p0_074.body: 91ac6d5d5b39
   ev.thread.p0_074.c0: 697b8ba66981
   ev.thread.p0_074.c0.end: 9db9c145e6fc
   ev.thread.p0_075.title: 99d97b81a943
-  ev.thread.p0_075.body: ae18195f82a2
+  ev.thread.p0_075.body: b27db4289818
   ev.thread.p0_075.c0: c652534700dc
   ev.thread.p0_075.c0.end: 0957a3f5d34e
   ev.thread.p0_076.title: 5bda9b5db358
-  ev.thread.p0_076.body: fa31ac1be559
+  ev.thread.p0_076.body: f538409ed6f5
   ev.thread.p0_076.c0: 6276c47f7311
   ev.thread.p0_076.c0.end: b55cf4cb3708
   ev.thread.p0_077.title: 95bff419a3b2
-  ev.thread.p0_077.body: 2e820de345b6
+  ev.thread.p0_077.body: 8ca1e6bf0905
   ev.thread.p0_077.c0: c403123d30e8
   ev.thread.p0_077.c0.end: a4fa2d1f0521
   ev.thread.p0_078.title: ca2696ba26e3
-  ev.thread.p0_078.body: 6c8f9c550917
+  ev.thread.p0_078.body: f916a782a6e6
   ev.thread.p0_078.c0: 26d8448f2bf4
   ev.thread.p0_078.c0.end: d400933f05d4
   ev.thread.p0_079.title: e623785532ae
   ev.thread.p0_079.body: 19eef42257c2
   ev.thread.p0_079.c0: e872071a58f1
-  ev.thread.p0_079.c0.end: fe168853c1e4
+  ev.thread.p0_079.c0.end: 2906b97a379f
   ev.thread.p0_080.title: 2e9fd785c114
-  ev.thread.p0_080.body: 30130f3e5e1e
+  ev.thread.p0_080.body: c10939599f3c
   ev.thread.p0_080.c0: 3b13a5f7e1e7
   ev.thread.p0_080.c0.end: 6b32ca34d15e
   ev.thread.p0_081.title: f992a60cb7e1
-  ev.thread.p0_081.body: 9d25ee883130
+  ev.thread.p0_081.body: 4e722a6e3a3b
   ev.thread.p0_081.c0: 56f631332145
   ev.thread.p0_081.c0.end: 31874aca6758
   ev.thread.p0_082.title: 7d18e9a76cf6
-  ev.thread.p0_082.body: b57d1d6b0d63
+  ev.thread.p0_082.body: 6dec813af059
   ev.thread.p0_082.c0: 88d6e417305a
   ev.thread.p0_082.c0.end: 34fa5140e0c4
   ev.thread.p0_083.title: 9ca09c8a2e25
   ev.thread.p0_083.body: d99e0c01617e
   ev.thread.p0_083.c0: 3b272e3ef46c
-  ev.thread.p0_083.c0.end: c541474bf8ff
+  ev.thread.p0_083.c0.end: 625effc0f066
   ev.thread.p0_084.title: 94d18733c385
-  ev.thread.p0_084.body: 70125dfe7ffe
+  ev.thread.p0_084.body: 64220fbf7411
   ev.thread.p0_084.c0: e837c0ccd9d3
   ev.thread.p0_084.c0.end: 153e72de7bcd
   ev.thread.p0_085.title: 61f3ae11e03e
-  ev.thread.p0_085.body: 0960cb944657
+  ev.thread.p0_085.body: 737ac30f69d6
   ev.thread.p0_085.c0: a83161085f94
   ev.thread.p0_085.c0.end: 6817fd26cbef
   ev.thread.p0_086.title: d0e8da2c384c
-  ev.thread.p0_086.body: 44c323baa105
+  ev.thread.p0_086.body: 5e6cb9ef8c08
   ev.thread.p0_086.c0: e615274233cd
   ev.thread.p0_086.c0.end: 863975f4133d
   ev.thread.p0_087.title: b9c07832f68b
-  ev.thread.p0_087.body: 2dde608f831b
+  ev.thread.p0_087.body: ba367515fb2b
   ev.thread.p0_087.c0: a3dc873fb60f
   ev.thread.p0_087.c0.end: ff056e98b34b
   ev.thread.p0_088.title: 5f7b6dc6d102
-  ev.thread.p0_088.body: 5e17e85d4cdf
+  ev.thread.p0_088.body: 98b59cff65bc
   ev.thread.p0_088.c0: 7ec83fc199f6
   ev.thread.p0_088.c0.end: facdae92048d
   ev.thread.p0_089.title: 38b163f9be7c
-  ev.thread.p0_089.body: 38e2e8a1d873
+  ev.thread.p0_089.body: 1ad1b3d89c63
   ev.thread.p0_089.c0: 1641f08f9a08
   ev.thread.p0_089.c0.end: bd5b0c4d1c84
   ev.thread.p0_090.title: 83ccfb16cdf0
-  ev.thread.p0_090.body: ffb4498cd4d3
+  ev.thread.p0_090.body: e2ecb83400a7
   ev.thread.p0_090.c0: 0a5f4306e6e5
   ev.thread.p0_090.c0.end: 048ce04c63db
   ev.thread.p0_091.title: 5771e6a18e7f
-  ev.thread.p0_091.body: 4641fd3248a0
+  ev.thread.p0_091.body: 7854dc7ddfc0
   ev.thread.p0_091.c0: 904253c1d722
   ev.thread.p0_091.c0.end: ad785abed3fa
   ev.thread.p0_092.title: 1455165c419b
-  ev.thread.p0_092.body: fbbd4eea6d09
+  ev.thread.p0_092.body: ed9ff661a97e
   ev.thread.p0_092.c0: 72ebfdcb5e6c
   ev.thread.p0_092.c0.end: d02b46280510
   ev.thread.p0_093.title: f595d6d61f70
-  ev.thread.p0_093.body: e8063c8f4313
+  ev.thread.p0_093.body: 0956968ea32f
   ev.thread.p0_093.c0: 076272687058
   ev.thread.p0_093.c0.end: 4ddbc7402716
   ev.thread.p0_094.title: ffcf3b6248eb
   ev.thread.p0_094.body: d624e2b9a63e
   ev.thread.p0_094.c0: 9c931d24816f
-  ev.thread.p0_094.c0.end: b934f0bc7c84
+  ev.thread.p0_094.c0.end: 5a765c6deba4
   ev.thread.p0_095.title: b593ab3810bd
-  ev.thread.p0_095.body: face22a6616f
+  ev.thread.p0_095.body: ac8648737381
   ev.thread.p0_095.c0: ff2d11171ada
   ev.thread.p0_095.c0.end: e37ac6a7da16
   ev.thread.p0_096.title: 1ee2c588eccf
-  ev.thread.p0_096.body: 66082e71dc27
+  ev.thread.p0_096.body: 8c2e32c13ebe
   ev.thread.p0_096.c0: 0f4b1b2f90a0
   ev.thread.p0_096.c0.end: 0795facd3c01
   ev.thread.p0_097.title: c185633dd414
-  ev.thread.p0_097.body: 88d5bf755278
+  ev.thread.p0_097.body: 06d7bcca7e20
   ev.thread.p0_097.c0: 428c620ef87d
   ev.thread.p0_097.c0.end: 7b419ad149ec
   ev.thread.p1_000.title: 90eb0f2e5177
-  ev.thread.p1_000.body: c423613bb230
+  ev.thread.p1_000.body: 56165e4a74a7
   ev.thread.p1_000.c0: 0f0397fe2884
   ev.thread.p1_000.c0.end: 6035bbdd1f29
   ev.thread.p1_001.title: bce6e1519e72
-  ev.thread.p1_001.body: b8c224e9eea7
+  ev.thread.p1_001.body: c58dae5275c7
   ev.thread.p1_001.c0: 518a3e56adf8
   ev.thread.p1_001.c0.end: 4fdef728984d
   ev.thread.p1_002.title: f04028a58406
-  ev.thread.p1_002.body: e2cd94b1d269
+  ev.thread.p1_002.body: ea74c82c8129
   ev.thread.p1_002.c0: d5f0cdfe4d54
   ev.thread.p1_002.c0.end: 99f5329f9c15
   ev.thread.p1_003.title: 3038d48c17e8
-  ev.thread.p1_003.body: 2f8c59549257
+  ev.thread.p1_003.body: 4557795c4d11
   ev.thread.p1_003.c0: e43eacfe35cb
   ev.thread.p1_003.c0.end: f3c77d63427a
   ev.thread.p1_004.title: 976b390d3210
-  ev.thread.p1_004.body: 7399f35c5456
+  ev.thread.p1_004.body: 1802235da0e6
   ev.thread.p1_004.c0: 8564de616315
   ev.thread.p1_004.c0.end: c1079fd9dd45
   ev.thread.p1_005.title: 27f95c8b0359
-  ev.thread.p1_005.body: 8efbbf212bd9
+  ev.thread.p1_005.body: 595e7283833d
   ev.thread.p1_005.c0: 87a471cf6a9b
   ev.thread.p1_005.c0.end: b2aa820c020d
   ev.thread.p1_006.title: 1ce73dc6220c
-  ev.thread.p1_006.body: 7ce95156c590
+  ev.thread.p1_006.body: d8e4051ced21
   ev.thread.p1_006.c0: e3892e9df6a5
   ev.thread.p1_006.c0.end: 608fe8caedcd
   ev.thread.p1_007.title: ebed9b6ee022
-  ev.thread.p1_007.body: e1eedd7f1a3c
+  ev.thread.p1_007.body: f7478da3fdae
   ev.thread.p1_007.c0: f0ec0deb4236
   ev.thread.p1_007.c0.end: 17b17cca1fcb
   ev.thread.p1_008.title: e0cfc476ff02
-  ev.thread.p1_008.body: 7393a95b5cda
+  ev.thread.p1_008.body: 91b7633d52b0
   ev.thread.p1_008.c0: 7c08b66d9684
   ev.thread.p1_008.c0.end: c8983a745195
   ev.thread.p1_009.title: fc1a0eff08d4
-  ev.thread.p1_009.body: 1319e154ee8d
+  ev.thread.p1_009.body: cb26d959e38a
   ev.thread.p1_009.c0: 8230c52810e6
   ev.thread.p1_009.c0.end: ac168c0173ec
   ev.thread.p1_010.title: c75374b5aaba
-  ev.thread.p1_010.body: 10ff2b8fd47e
+  ev.thread.p1_010.body: b34785f532e7
   ev.thread.p1_010.c0: 935fd68f68f3
   ev.thread.p1_010.c0.end: 81007489e23e
   ev.thread.p1_011.title: f4ea3f071c70
-  ev.thread.p1_011.body: 7bd57b2df9c3
+  ev.thread.p1_011.body: 85009fd62fdb
   ev.thread.p1_011.c0: 2caa27f69851
   ev.thread.p1_011.c0.end: c79bc8cff078
   ev.thread.p1_012.title: d0fdbdd42d21
-  ev.thread.p1_012.body: 4dcdaa4b123e
+  ev.thread.p1_012.body: 831755018c8d
   ev.thread.p1_012.c0: b84b7fe0f3d4
   ev.thread.p1_012.c0.end: a31067ff8e10
   ev.thread.p1_013.title: cba20b9440be
-  ev.thread.p1_013.body: 02fe0feda08a
+  ev.thread.p1_013.body: 0950c7f6094c
   ev.thread.p1_013.c0: ce1d3a4801c4
   ev.thread.p1_013.c0.end: 3f9fbf1a8172
   ev.thread.p1_014.title: 8ede061c24dc
-  ev.thread.p1_014.body: 6799b6eec530
+  ev.thread.p1_014.body: a379690385b8
   ev.thread.p1_014.c0: 3e9ef403144f
   ev.thread.p1_014.c0.end: 3c5f445f8e7f
   ev.thread.p1_015.title: 236b7e8bbb73
-  ev.thread.p1_015.body: 18692daec459
+  ev.thread.p1_015.body: 548b7f1ebfa0
   ev.thread.p1_015.c0: 2c735db07b2d
   ev.thread.p1_015.c0.end: ff0bf34ad4e4
   ev.thread.p1_016.title: f540a3182e1e
-  ev.thread.p1_016.body: 1de29f611dd1
-  ev.thread.p1_016.c0: 0d842b6b50ca
-  ev.thread.p1_016.c0.end: b47c6eda352f
+  ev.thread.p1_016.body: 4b99db4d7f1f
+  ev.thread.p1_016.c0: a6edf3b2ae7c
+  ev.thread.p1_016.c0.end: 2c90daef7695
   ev.thread.p1_017.title: 46162311562e
-  ev.thread.p1_017.body: 26ec70dda7c0
+  ev.thread.p1_017.body: c76c5c7f1369
   ev.thread.p1_017.c0: da6f3c7cffe2
-  ev.thread.p1_017.c0.end: 0fc6c3f2715a
+  ev.thread.p1_017.c0.end: 966dfdda3399
   ev.thread.p2_000.title: c7c92634e474
-  ev.thread.p2_000.body: c7e82e4fa4fb
+  ev.thread.p2_000.body: 27ee438a9ed6
   ev.thread.p2_000.c0: 560bec16d349
   ev.thread.p2_000.c0.end: e7f0dda3f203
   ev.thread.p2_001.title: 24413aa4ff74
-  ev.thread.p2_001.body: 0d62649ca63e
+  ev.thread.p2_001.body: a2bd7c56bf23
   ev.thread.p2_001.c0: b63d96025150
   ev.thread.p2_001.c0.end: ad7cc28ae2d5
   ev.thread.p2_002.title: 1fe32d16ccbd
-  ev.thread.p2_002.body: b694b0d33aa5
+  ev.thread.p2_002.body: 1b29c041128b
   ev.thread.p2_002.c0: 17f9839a664f
   ev.thread.p2_002.c0.end: 9e28d081f3f8
   ev.thread.p2_003.title: d808e88eeaec
-  ev.thread.p2_003.body: 928536e14231
+  ev.thread.p2_003.body: a69ea3dde6f7
   ev.thread.p2_003.c0: fb8a309645f3
   ev.thread.p2_003.c0.end: 0059e56fb340
   ev.thread.p2_004.title: 580004babf05
-  ev.thread.p2_004.body: c5ffc6c92331
+  ev.thread.p2_004.body: b0444ef5f7a9
   ev.thread.p2_004.c0: 8c5d741bcf9b
   ev.thread.p2_004.c0.end: cfb87f72afe3
   ev.thread.p2_005.title: 36d696934158
-  ev.thread.p2_005.body: 15f5e15576b6
+  ev.thread.p2_005.body: 5f0230c3d699
   ev.thread.p2_005.c0: 9b5fdb503fd5
   ev.thread.p2_005.c0.end: 73c95786e0e7
   ev.thread.p2_006.title: ec2e57828b78
-  ev.thread.p2_006.body: f17c25e8fe30
+  ev.thread.p2_006.body: ded41051d247
   ev.thread.p2_006.c0: f0ba094e6f2f
   ev.thread.p2_006.c0.end: b2edb361a07b
   ev.thread.p2_007.title: cec1de91fc26
-  ev.thread.p2_007.body: cd3e1329d597
+  ev.thread.p2_007.body: 216c02a08047
   ev.thread.p2_007.c0: e4896b5b4dc6
   ev.thread.p2_007.c0.end: 3db988405fc9
   ev.thread.p2_008.title: cc53fb0112e5
-  ev.thread.p2_008.body: ddfe5562ecbe
+  ev.thread.p2_008.body: 604e6582914e
   ev.thread.p2_008.c0: c3aea6623141
   ev.thread.p2_008.c0.end: f36467d10d75
   ev.thread.p2_009.title: 7f165f4c6d4a
-  ev.thread.p2_009.body: 57b3b6273eb1
+  ev.thread.p2_009.body: b44b8c6c6659
   ev.thread.p2_009.c0: 6f5c6e2ff123
   ev.thread.p2_009.c0.end: 87c1a3281dc1
   ev.thread.p2_010.title: 188d2c5541c6
-  ev.thread.p2_010.body: 816ab0ac4f0c
+  ev.thread.p2_010.body: 1b9a1999a347
   ev.thread.p2_010.c0: 6a97ffe07dbb
   ev.thread.p2_010.c0.end: 0220b89533a7
   ev.thread.p2_011.title: 3ac7820ed3cc
-  ev.thread.p2_011.body: 2e8985c49f4b
+  ev.thread.p2_011.body: 429547d2fabe
   ev.thread.p2_011.c0: d9afde188327
   ev.thread.p2_011.c0.end: c746851bd350
   ev.thread.p2_012.title: 14761fc7f89f
-  ev.thread.p2_012.body: c18ff6c05d98
+  ev.thread.p2_012.body: d8074e916d56
   ev.thread.p2_012.c0: 364e0990fa47
   ev.thread.p2_012.c0.end: 4534596f7b42
   ev.thread.p2_013.title: e2ffd9e3b558
-  ev.thread.p2_013.body: eda96ae94cc7
+  ev.thread.p2_013.body: 381da4c48782
   ev.thread.p2_013.c0: af1b7c57192d
   ev.thread.p2_013.c0.end: ed3146456c5f
   ev.thread.p2_014.title: 2dc26cacc4aa
-  ev.thread.p2_014.body: 08de30c18e90
+  ev.thread.p2_014.body: ff58d562cf3b
   ev.thread.p2_014.c0: 7de85c663a3d
   ev.thread.p2_014.c0.end: 75b07d291f51
   ev.thread.p2_015.title: 6c2e4c89746f
-  ev.thread.p2_015.body: 18de04793cbb
+  ev.thread.p2_015.body: ffd0a9c33f4e
   ev.thread.p2_015.c0: 70e79c91eb2f
   ev.thread.p2_015.c0.end: 2af98aa7ed72
   ev.thread.p2_016.title: f10c20479583
-  ev.thread.p2_016.body: 3a7b7a42660c
+  ev.thread.p2_016.body: 080a2ba8a82c
   ev.thread.p2_016.c0: ca4c5251411c
   ev.thread.p2_016.c0.end: 392bfdec8ef6
   ev.thread.p2_017.title: f83430c47197
-  ev.thread.p2_017.body: 5ab6526eaf69
+  ev.thread.p2_017.body: af54596d33cd
   ev.thread.p2_017.c0: a1c04dac2a43
   ev.thread.p2_017.c0.end: 6bd613b545a5
   ev.thread.p2_018.title: 1ff9cbae3223
-  ev.thread.p2_018.body: e7fc4b7250d8
+  ev.thread.p2_018.body: 726e97d4dfbf
   ev.thread.p2_018.c0: 6ef78c2f66f4
   ev.thread.p2_018.c0.end: b1a38f17378a
   ev.thread.p2_019.title: 790e19bf31f5
-  ev.thread.p2_019.body: 61a9245a22c6
+  ev.thread.p2_019.body: bb475e9f1523
   ev.thread.p2_019.c0: 707d67e3a6c6
   ev.thread.p2_019.c0.end: b5b87c4c3f04
   ev.thread.p2_020.title: 57b7f155344a
-  ev.thread.p2_020.body: 6c7ac8cd6045
+  ev.thread.p2_020.body: 720a2f402d97
   ev.thread.p2_020.c0: 88d15c2eed79
   ev.thread.p2_020.c0.end: fbc874203b8e
   ev.thread.p2_021.title: cdbc3625b083
-  ev.thread.p2_021.body: efb348822d80
+  ev.thread.p2_021.body: 160821d2e0aa
   ev.thread.p2_021.c0: c9d3e0712117
   ev.thread.p2_021.c0.end: 0ddafb6e8873
   ev.thread.p2_022.title: 3fb6d5dbed39
-  ev.thread.p2_022.body: 43f04a40f723
+  ev.thread.p2_022.body: d52ae1d74a51
   ev.thread.p2_022.c0: 68cc1a23f0f3
   ev.thread.p2_022.c0.end: ba45ada95493
   ev.thread.p2_023.title: 80c80fbf72ec
-  ev.thread.p2_023.body: f472b056a9cf
+  ev.thread.p2_023.body: e0e97dcc8807
   ev.thread.p2_023.c0: c209e6424df8
   ev.thread.p2_023.c0.end: f8f1f94e67ed
   ev.thread.p2_024.title: e59d8b049e65
-  ev.thread.p2_024.body: 871faddd7717
+  ev.thread.p2_024.body: e56f237195d5
   ev.thread.p2_024.c0: 00d2b0a77432
   ev.thread.p2_024.c0.end: 50249a90e086
   ev.thread.p2_025.title: f60fc9535dba
-  ev.thread.p2_025.body: 391aaa087ce0
+  ev.thread.p2_025.body: a153345775e5
   ev.thread.p2_025.c0: 7b037e928277
   ev.thread.p2_025.c0.end: da3eba2a5b47
   ev.thread.p2_026.title: b3981196b2bf
-  ev.thread.p2_026.body: 284ae3271ddc
+  ev.thread.p2_026.body: 6fab0a1b5584
   ev.thread.p2_026.c0: 8cb1f0324d77
   ev.thread.p2_026.c0.end: 6681e9b1d729
   ev.thread.p2_027.title: 75bd6bd2732a
-  ev.thread.p2_027.body: b6bc8bc691cd
+  ev.thread.p2_027.body: ba9828e6a27d
   ev.thread.p2_027.c0: 292799ae3287
   ev.thread.p2_027.c0.end: cd35e3812827
   ev.thread.p2_028.title: 9698e6e386dc
-  ev.thread.p2_028.body: b5b73d3b4dd1
+  ev.thread.p2_028.body: fcafac432af6
   ev.thread.p2_028.c0: 1f4f63da7a29
   ev.thread.p2_028.c0.end: d486ee5718dd
   ev.thread.p2_029.title: 13fa99f598bf
-  ev.thread.p2_029.body: a071908f3c57
+  ev.thread.p2_029.body: 4eb12cefe5df
   ev.thread.p2_029.c0: 55bdb0c50ac9
   ev.thread.p2_029.c0.end: 0898b79b855c
   ev.thread.p2_030.title: b53a900a59fd
-  ev.thread.p2_030.body: 0fb7f893edc9
+  ev.thread.p2_030.body: 429bff5c460c
   ev.thread.p2_030.c0: 27c496179267
   ev.thread.p2_030.c0.end: ec9a6f751bcb
   ev.thread.p2_031.title: db2a5e5d8a92
-  ev.thread.p2_031.body: 7d05c6449661
+  ev.thread.p2_031.body: e1deb53a19a4
   ev.thread.p2_031.c0: 47d671e0b982
   ev.thread.p2_031.c0.end: 8347ef55918c
   ev.thread.p2_032.title: d1a9cd2cf207
-  ev.thread.p2_032.body: f4826cb582b2
+  ev.thread.p2_032.body: a0ffe16edc26
   ev.thread.p2_032.c0: e71ab20d5314
   ev.thread.p2_032.c0.end: 08217de6c2c1
   ev.thread.p2_033.title: 7c1882668ab6
-  ev.thread.p2_033.body: 53a746939bf6
+  ev.thread.p2_033.body: 9774f5dbbb94
   ev.thread.p2_033.c0: 037e105237e5
   ev.thread.p2_033.c0.end: 7d66856afb7b
   ev.thread.p3_000.title: 79b4f9f7dbe8
-  ev.thread.p3_000.body: 478b260f08bd
+  ev.thread.p3_000.body: c2027081d01e
   ev.thread.p3_000.c0: c3363bf9df0e
   ev.thread.p3_000.c0.end: d7a4e6937528
   ev.thread.p3_001.title: 329b6f49e263
-  ev.thread.p3_001.body: 927723c8ea6a
+  ev.thread.p3_001.body: d52f18948e51
   ev.thread.p3_001.c0: 15e093cefad1
   ev.thread.p3_001.c0.end: 7fb723be78b2
   ev.thread.p3_002.title: 813cce523fe1
-  ev.thread.p3_002.body: 68f888805a88
+  ev.thread.p3_002.body: 6b703c7f56b2
   ev.thread.p3_002.c0: 200af8191e25
   ev.thread.p3_002.c0.end: 823e60f8f7b5
   ev.thread.p3_003.title: c0999b71ae47
-  ev.thread.p3_003.body: 45357200e254
+  ev.thread.p3_003.body: b12d90c15c33
   ev.thread.p3_003.c0: 3ee076ae3a70
   ev.thread.p3_003.c0.end: 9dabb8b65558
   ev.thread.p3_004.title: b0f161a14fbc
-  ev.thread.p3_004.body: 143f65312cb7
+  ev.thread.p3_004.body: 8dadce0794a4
   ev.thread.p3_004.c0: 293c49c4b03a
   ev.thread.p3_004.c0.end: 120ca4a134d0
   ev.thread.p3_005.title: c573507ac393
-  ev.thread.p3_005.body: ba347ec5ed00
+  ev.thread.p3_005.body: d312adf51de7
   ev.thread.p3_005.c0: 127675b5e398
   ev.thread.p3_005.c0.end: e0f27d2ba727
   ev.thread.p3_006.title: 6b5c5b32b23c
-  ev.thread.p3_006.body: a72d46739bc0
+  ev.thread.p3_006.body: da925fab1f7e
   ev.thread.p3_006.c0: 8268ff14ca42
   ev.thread.p3_006.c0.end: 91c65a82c8d9
   ev.thread.p3_007.title: 8279b5bfeffb
-  ev.thread.p3_007.body: bde7731223d9
+  ev.thread.p3_007.body: 939b23a39123
   ev.thread.p3_007.c0: a8a4fb9b3d95
   ev.thread.p3_007.c0.end: 83ff78680382
   ev.thread.p3_008.title: 6fe4bef78986
-  ev.thread.p3_008.body: eb77970b35a7
+  ev.thread.p3_008.body: 69a9432a26a4
   ev.thread.p3_008.c0: 1336b6559dbd
   ev.thread.p3_008.c0.end: e8737dae5cef
   ev.thread.p3_009.title: 396b3b3f0a5e
-  ev.thread.p3_009.body: fef54a855240
+  ev.thread.p3_009.body: d11d18a29a6b
   ev.thread.p3_009.c0: 439e7193d1db
   ev.thread.p3_009.c0.end: e8d7552fb1b9
   ev.thread.p3_010.title: 200f92bdf871
-  ev.thread.p3_010.body: 98f58eeab612
+  ev.thread.p3_010.body: 35a0ba943043
   ev.thread.p3_010.c0: 82fed9698755
   ev.thread.p3_010.c0.end: 3b427cec0a9c
   ev.thread.p3_011.title: ad7718a682ff
-  ev.thread.p3_011.body: ce08408b1863
+  ev.thread.p3_011.body: 8ff27d7518ca
   ev.thread.p3_011.c0: b043bd6b3c7d
   ev.thread.p3_011.c0.end: ca850146f8a9
   ev.thread.p3_012.title: c96699cb3677
-  ev.thread.p3_012.body: a7296970fad7
+  ev.thread.p3_012.body: c44eb7755069
   ev.thread.p3_012.c0: d451dd6f94ea
   ev.thread.p3_012.c0.end: 43379c442f0e
   ev.thread.p3_013.title: 29edb588fb03
-  ev.thread.p3_013.body: 15d011ea7035
+  ev.thread.p3_013.body: 2a376355cc1e
   ev.thread.p3_013.c0: 26fd04991eca
   ev.thread.p3_013.c0.end: da03aafe982f
   ev.thread.p3_014.title: 6734759aa28b
-  ev.thread.p3_014.body: 7907095c3cbc
+  ev.thread.p3_014.body: 5804edcd91e5
   ev.thread.p3_014.c0: 96cdefdbb58e
   ev.thread.p3_014.c0.end: 16ab8acd7077
   ev.thread.arrival.accon: 9c8223a7fad5
   ev.thread.arrival.aden: 89781b32b4f0
-  ev.thread.arrival.alexandria: 9b2f1f3882df
+  ev.thread.arrival.alexandria: 3e5d2146df22
   ev.thread.arrival.antiochia: bb438b887c21
   ev.thread.arrival.axuma: de853fdd6759
   ev.thread.arrival.babylonia_cairus: 49ed97129719
@@ -2214,7 +2214,7 @@ stamps:
   ev.thread.arrival.yarcan: 73ef1838f297
   ev.thread.arrival.yasdi: 1806592b12e8
   ev.thread.arrival.maldive: 01d12901cb20
-  ev.thread.arrival.zayton: 871dcd1ab583
+  ev.thread.arrival.zayton: f7e8ebfc6596
 ---
 
 ## ev.thread.cacanfu_return.title
@@ -2223,7 +2223,7 @@ stamps:
 
 ## ev.thread.cacanfu_return.body
 
-买主的轿子又来了。这回他带来一扇纸窗，要给卧病的女儿糊上会走的鹿。
+听说要斜着照才看得见鹿，买主又把轿子抬回来了，轿顶还绑了个窗框。“我女儿病了，下不了地。把锦绷在床对面的西窗上，下午她就能见着鹿了。先让她在轿里试试。”
 
 ## ev.thread.cacanfu_return.c0
 
@@ -2241,7 +2241,9 @@ stamps:
 
 ## ev.thread.cacanfu.body
 
-槐娘接了亡夫的织机，头一匹锦就遭退货。“说好有鹿。你倒找找。”
+买主把锦往槐娘膝头一扔。“我闺女点名要九头鹿，你给我一片空林子？”
+
+槐娘接手亡夫的织机，头一笔货钱就指着付丝账。她把窗纸捅开一点。“昨儿收工，我明明瞧见鹿了。劳你帮我找找，金线得怎么迎着光？”
 
 ## ev.thread.cacanfu.c0
 
@@ -2285,7 +2287,7 @@ stamps:
 
 ## ev.thread.cachanfu_return.body
 
-老人带回一竿湿泥。“你娘留下的浅滩记号。河又走回老道了。”
+老人拖回来一根沾满湿泥的老竹竿。“你娘刻的水线，瞧，还在。昨儿看见旧竿露头，我去旁边插了两排新的。河又走回老道了。石头，这回你来刻，我教你。”
 
 ## ev.thread.cachanfu_return.c0
 
@@ -2303,7 +2305,9 @@ stamps:
 
 ## ev.thread.cachanfu.body
 
-石头从小跟爹摆渡。今天他爹把空船撑到了对岸。“糟了，他还以为娘在那头等他。”
+石头往空船上追了两步，险些踩进水里。“爹！那渡口早搬了！”
+
+他娘在世时，每逢河水改道，就去对岸插竹竿给丈夫指路。如今对岸芦苇里又冒出了竹竿。“糟了，爹怕是以为娘还在那儿等他。你帮我叫他回来！”
 
 ## ev.thread.cachanfu.c0
 
@@ -2347,7 +2351,7 @@ stamps:
 
 ## ev.thread.caiju_return.body
 
-一根断笛管穿过米袋，米正顺着管子漏进船板下的缝里。
+船头一沉，几袋米往下一挤，一截竹管又响了。满仓拨开袋子。“我上月踩断的笛子！原来扎这儿了。”米粒正沿着管子往船板缝里滚。
 
 ## ev.thread.caiju_return.c0
 
@@ -2355,7 +2359,7 @@ stamps:
 
 ## ev.thread.caiju_return.c0.end
 
-你拿布堵上窟窿。满仓抽出断笛，接上自己的，吹出一个低得吓人的长音。
+你按住破口，船工拿布堵紧。满仓拔出断笛，米粒倒了他一脚。他把空管接在新笛尾巴上，试出一个低得吓人的长音。“好，往后停船就用这声。”
 
 路标  ·  镇江府
 
@@ -2365,7 +2369,7 @@ stamps:
 
 ## ev.thread.caiju.body
 
-满仓原在戏班吹笛，如今在粮船上喊号子。“我一吹，舱里就有人跟着吹。你听！”
+满仓撂下笛子，舱里还有一声尖响。他赶紧拦你。“我从戏班来粮船上喊号子，人人都说我爱编戏。你替我听听，每回船一晃，底下就有人学我吹笛。要真有人躲在里面，这车米可不能往下倒！”
 
 ## ev.thread.caiju.c0
 
@@ -2427,7 +2431,9 @@ stamps:
 
 ## ev.thread.cambaluc.body
 
-冬青随戏班走遍十二座城门，偏在布景上多画了一座。“师父说找不到这扇门，就别演回乡。”
+冬青要演个离乡多年的姑娘。戏班在大都十二座城门外都搭过台，她照着画了十二座门，师父却在布景一角添了扇小门。
+
+“他说我回家走得不像，得找到这扇门，跨一回才懂。你瞧，门边还有个卖油饼的摊子，谁认得这地方？”
 
 ## ev.thread.cambaluc.c0
 
@@ -2435,7 +2441,7 @@ stamps:
 
 ## ev.thread.cambaluc.c0.end
 
-半条街都来认门。车夫们争着说你推到了自己老家。
+卖油饼的老汉从人堆里挤出来。“画我哪能少了这颗痣！走，我带你们去。那院子拆得只剩门槛了。”
 
 接着去「一尺高的门槛」。
 
@@ -2489,7 +2495,9 @@ stamps:
 
 ## ev.thread.campichu.body
 
-安生替两家供灯，从不赊账。今晚他把最后一束灯芯剪成两截。“我妹妹两边都许了愿。”
+安生给街两头的两家铺子供灯，向来钱货两清。妹妹今晚竟拿他的名头赊了两排灯，还跟两家都许了愿，说要点到天亮。
+
+安生把最后一束灯芯剪成两截。“这点儿顶多亮到半夜。帮我凑些灯芯，或者替我问问，这丫头到底求什么？”
 
 ## ev.thread.campichu.c0
 
@@ -2533,7 +2541,7 @@ stamps:
 
 ## ev.thread.chinangli_return.body
 
-袋底缝着半张烧焦的旧帆。小满嗅了嗅你的袖子。“这回闻着像桂皮。”
+船家拆开袋底，抽出半张烧焦的旧帆。“怕袋子磨破，垫了一层。”换只干净袋子，小满终于闻到了胡椒味。她又凑到你袖边。“慢着。你还藏了桂皮？”
 
 ## ev.thread.chinangli_return.c0
 
@@ -2551,7 +2559,9 @@ stamps:
 
 ## ev.thread.chinangli.body
 
-小满从前专替商行辨香，病后闻什么都是焦味。“偏赶上今天要收头一批胡椒。”
+小满把一粒胡椒咬得咯嘣响。“辣得很，可我闻着全是焦味。”
+
+她替商行验香料，病才好，今天头一回回来收货。船家催她签字。“签了，烧坏的货算我的。退了，要真是我鼻子坏了呢？你帮我看看袋底。”
 
 ## ev.thread.chinangli.c0
 
@@ -2595,7 +2605,7 @@ stamps:
 
 ## ev.thread.chinghianfu_return.body
 
-阿缃把鱼样掉进水里。倒影和真鱼一碰，凑成了一对。
+一阵风掀落了鱼样。纸鱼落水时恰好对上一尾来啄纸的红鲤。阿缃拍了拍脑门。“我给两个儿子做衣裳，连扣子都买双份，怎么偏在这儿省起鱼来了？”
 
 ## ev.thread.chinghianfu_return.c0
 
@@ -2613,7 +2623,7 @@ stamps:
 
 ## ev.thread.chinghianfu.body
 
-阿缃靠给人织嫁衣养大两个儿子。“新娘要鱼往娘家游，新郎偏要它朝江里去。”
+阿缃织嫁衣养大了两个儿子，如今小儿子成亲，倒叫一幅船帘难住了。“媳妇想让帘上的鱼游回娘家，我那小子要它领船出江。两家隔着道湾，站哪边看才好？来，帮我举着这张鱼样。”
 
 ## ev.thread.chinghianfu.c0
 
@@ -2657,7 +2667,7 @@ stamps:
 
 ## ev.thread.chinginju_return.body
 
-六个掏井人浑身是泥，怕踩脏了店。最小的那个从怀里掏出一串洗得发亮的铜钱。
+掌灯时，六个掏井人伸勺来讨粥。最小的掏出一串洗得发亮的铜钱。“白天街坊要打水，夜里才轮到我们下井。这会儿刚起床，婆婆管这顿叫早饭。我们脚上都是泥，就不进去了。”
 
 ## ev.thread.chinginju_return.c0
 
@@ -2675,7 +2685,9 @@ stamps:
 
 ## ev.thread.chinginju.body
 
-陶娘接手婆婆的食摊，头一天就撤了灶火。“她天天多煮六碗，今天我得看看是谁来吃。”
+陶娘接下婆婆的粥摊，翻了三遍账，天天煮的都比卖的多六碗。她索性撤了灶火，守住昨天多出来的六只空碗。“婆婆回乡前只说，给早班的留着。这都晌午了，人呢？”
+
+门外已有熟客在敲碗。
 
 ## ev.thread.chinginju.c0
 
@@ -2719,7 +2731,7 @@ stamps:
 
 ## ev.thread.coigangiu_return.body
 
-旧桥桩间挂着渔网，网那头正拴着阿蒲家的小船。
+旧桥桩间挂着渔网，网绳一头缠住了船底，另一头拖着阿蒲家的小船。他爹正躲在小船上，手里还攥着半截绳。“我就跟来看看你会不会停。”
 
 ## ev.thread.coigangiu_return.c0
 
@@ -2737,7 +2749,7 @@ stamps:
 
 ## ev.thread.coigangiu.body
 
-阿蒲头一回掌船，竟要全船人脱鞋。“我爹说过，这段水得用脚听。”
+阿蒲头一回掌船，刚到断桥就叫全船人脱草鞋。客人笑他要偷鞋，他急得把自己的往岸上一甩。“我爹说水下还留着桥桩，船底一擦着，脚心先知道。劳你试试，再撑一篙怕要撞上去！”
 
 ## ev.thread.coigangiu.c0
 
@@ -2781,7 +2793,9 @@ stamps:
 
 ## ev.thread.coiganju_return.body
 
-双喜低头看自己的新袍。“掌柜借我的。说今天凉。”
+老脚夫指着双喜的红袖口。“穿这个的替掌柜接货，手抬到鼻尖就是全要。你们掌柜每回都嫌卸得慢。”
+
+双喜低头瞧瞧借来的袍子。“他只说今天凉。”
 
 ## ev.thread.coiganju_return.c0
 
@@ -2799,7 +2813,9 @@ stamps:
 
 ## ev.thread.coiganju.body
 
-双喜给船行跑腿十年，刚接第一单生意。“我挠了下鼻子，他们就把三船布都卸给我了！”
+双喜给船行跑腿十年，今儿掌柜借他一件体面袍子，叫他独自去码头收半船布。
+
+“这儿吵得听不清，买卖全靠手势。我就挠了下鼻子，他们把三船布都卸给我了！你给看看，我到底比了个什么价？”
 
 ## ev.thread.coiganju.c0
 
@@ -2861,7 +2877,7 @@ stamps:
 
 ## ev.thread.etzina.body
 
-放驼女萨日从小驯鹰。“我那只鹰今天只跟着你的影子走。你身上藏了什么？”
+放驼女萨日把鹰从你肩头赶开。“它小时候偷过我的肉干，往后只要跟着谁走，我准能从他身上翻出吃的。今天怪了，它就盯着你脚边的影子。能让我们瞧瞧你包里有什么吗？”
 
 ## ev.thread.etzina.c0
 
@@ -2879,7 +2895,7 @@ stamps:
 
 ## ev.thread.etzina.c1.end
 
-暮色里，你停下脚步，那道小影子却继续向前跑。
+绕到日头西斜，萨日让你站住。脚边那道小影子却还在动，两只长耳朵从毡毯卷里探出来，一晃又缩了回去。
 
 接着去「毡毯下的耳朵」。
 
@@ -2905,7 +2921,9 @@ stamps:
 
 ## ev.thread.fuju_return.body
 
-学徒承认早些时候丢过一枚假砣。“怕您气坏了身子。”
+学徒把两根线都交出来。“我看见有人冒咱家铺号卖假砣，怕师父生气，趁拴绳换回个真的，把假砣也扔下去了。”
+
+三叔伸手向他要刀。“把两个都拿来，得让买鱼的看个明白。”
 
 ## ev.thread.fuju_return.c0
 
@@ -2923,7 +2941,7 @@ stamps:
 
 ## ev.thread.fuju.body
 
-三叔做了半辈子秤，今天却把秤砣扔进河里。“有人说我坑人。看它浮不浮！”
+三叔做了半辈子秤，卖鱼的今天拎着一枚刻着他铺号的秤砣上门，说称足了斤两，回家总要短一条鱼。三叔叫学徒用细绳拴牢秤砣，抛进河里。“他说我拿木头包了层铁皮糊弄人。你们瞧它浮不浮！”
 
 ## ev.thread.fuju.c0
 
@@ -2931,7 +2949,7 @@ stamps:
 
 ## ev.thread.fuju.c0.end
 
-秤砣沉了。你替三叔洗清一桩嫌疑，他却急得跺脚。
+砣一沉，船上人都说三叔做的是真货。三叔一跺脚。“刚才谁抢着替我拴绳的？这绳头上怎么还系着一根线？”
 
 接着去「河里的假砣」。
 
@@ -2967,7 +2985,7 @@ stamps:
 
 ## ev.thread.kenjanfu_return.body
 
-磨坊新换的布袋裂了，面粉从屋檐下往外喷。
+磨坊新换的布袋裂了，磨工一开门，穿堂风就把面粉送进东头的桑园。春嫂叫孩子们去西头摘叶，自己揪住磨工。“别动，一低头又要下一场！”
 
 ## ev.thread.kenjanfu_return.c0
 
@@ -2985,7 +3003,9 @@ stamps:
 
 ## ev.thread.kenjanfu.body
 
-春嫂养了二十年蚕，今天头一次关上院门。“桑叶上落了雪。五月里！”
+孩子们挎着筐，叫春嫂一把拦在院外。“你们看叶背。昨晚还好好的，怎么一早落了雪？五月里！”
+
+她养了二十年蚕，头回见这白粉。蚕匾里的嫩叶快吃尽了，她托你帮着找来处，好知道哪几棵树还摘得。
 
 ## ev.thread.kenjanfu.c0
 
@@ -3029,7 +3049,7 @@ stamps:
 
 ## ev.thread.kinsay_return.body
 
-洗衣女是当年给戏班缝衣的小徒弟。“师父，那句到底唱什么？”
+洗衣石旁的姑娘从前给戏班缝衣裳。“桂师父！那年我躲在帘后头学，就那一句，外头笑得太响，我只听清个鱼字。到底该唱什么？”
 
 ## ev.thread.kinsay_return.c0
 
@@ -3037,7 +3057,7 @@ stamps:
 
 ## ev.thread.kinsay_return.c0.end
 
-你替两人稳住船。桂姐唱了三遍，每遍错得都不一样。
+你稳住船。桂姐头遍唱鱼，二遍唱虾，第三遍姑娘先抢了句“螃蟹上柳梢”。桂姐笑得差点落水。“月亮！是月亮！”
 
 路标  ·  燕京／大都（北京）
 
@@ -3047,7 +3067,7 @@ stamps:
 
 ## ev.thread.kinsay.body
 
-桂姐从戏船退下来，靠摆渡过日子。“昨晚桥底下有人唱我的旧戏，连唱错的地方都一样。”
+桂姐收了船钱，偏不肯把船摇出桥洞。“我从前在戏船上唱《过桥》，把‘月上柳梢’唱成了‘鱼上柳梢’，叫人笑了半年。昨夜有人在这儿唱，鱼又上树了。你坐船头替我听听，是哪条船上的旧相识？”
 
 ## ev.thread.kinsay.c0
 
@@ -3091,7 +3111,7 @@ stamps:
 
 ## ev.thread.linju_return.body
 
-隔壁老裁缝腿脚不便，天天等外客坐下讲故事。
+隔壁老裁缝腿脚不便，够不着高窗。他听见凳子响就知道来了外客，故意咳嗽招呼人。“上回讲到那条船撞了礁，你们就挪到里屋去了。我等了半个月，那人到底游上岸没有？”
 
 ## ev.thread.linju_return.c0
 
@@ -3109,7 +3129,9 @@ stamps:
 
 ## ev.thread.linju.body
 
-邱伯做了一辈子木匠，自己的凳子却一坐就响。“每回响，隔壁就有人咳嗽。”
+木匠邱伯把刨子搁在长凳上。“自家的凳子响了半年，我今儿总得修修了。”
+
+你刚一坐，凳子吱了一声，窗外有人咳了一声。邱伯压低嗓子。“每回都这样。帮我试试，究竟是哪条腿吵着人家？”
 
 ## ev.thread.linju.c0
 
@@ -3171,7 +3193,9 @@ stamps:
 
 ## ev.thread.mien.body
 
-敏家三代烧砖。她从车上抢下一块。“这是我女儿留下的最后一个手印，不能砌进去。”
+敏家三代烧砖。她女儿每长一岁，就在新砖上按一回手。今早车夫把窑边一摞留作陪嫁的砖装错了车，眼看要砌进别人家的墙。
+
+敏追着车抢下一块。“这是她出门前按的最后一个。劳你帮我找齐了，我还赶着去喝喜酒呢。”
 
 ## ev.thread.mien.c0
 
@@ -3189,7 +3213,7 @@ stamps:
 
 ## ev.thread.mien.c1.end
 
-烧到第二炉，你看见越来越大的手印，一路排到窑门外。
+你在窑里翻到第二炉的旧砖，手印从小到大，正好排到窑门外。敏挑出去年那一块。“这会儿连小指头上扎的布都看得出来。”
 
 接着去「最后一块小砖」。
 
@@ -3215,7 +3239,7 @@ stamps:
 
 ## ev.thread.nanghin_return.body
 
-小伙计把泡淡的茶水留下煮饭。“我娘病时只肯吃这个。”
+茶楼后院，徒弟正拿缺耳锅去接最后一道淡茶。“我娘病时只肯吃茶水饭。我想试试别人爱不爱吃，怕您不许，就借了您那口旧锅。”
 
 ## ev.thread.nanghin_return.c0
 
@@ -3233,7 +3257,7 @@ stamps:
 
 ## ev.thread.nanghin.body
 
-柳婆婆昔日替富商掌勺，如今卖米。“同一袋米煮出两种香。有人偷换了我的锅？”
+柳婆婆当年替富商掌勺，如今在茶楼旁摆饭摊。今早她叫徒弟把一袋米分两锅煮，揭盖时一锅竟透着茶香。“伙计说水是一起挑来的。我那口缺耳锅什么时候学会泡茶了？劳你尝尝，明儿还这么煮不？”
 
 ## ev.thread.nanghin.c0
 
@@ -3277,7 +3301,9 @@ stamps:
 
 ## ev.thread.paukin_return.body
 
-车夫们赌谁今天不用倒车。桂生的女儿收赌钱，收得比爹还多。
+桂生的女儿把赌钱的规矩念给你听。“谁倒车，工钱就归没倒的分。我替他们看着，每袋抽一文。”
+
+闷在巷子里的车夫们听见了，纷纷来问，赌钱的几位肯不肯把耽搁的工钱也赔一赔。
 
 ## ev.thread.paukin_return.c0
 
@@ -3295,7 +3321,9 @@ stamps:
 
 ## ev.thread.paukin.body
 
-桂生自小赶车，偏不肯后退半步。“退到那棵柳树下，今天的工钱就没了。”
+两辆车顶在窄巷里。后头催得凶，桂生倒往车轮底下塞了块石头。“倒两步就能让他过去，我知道。可退到那棵柳树下，今儿的工钱就没了。你能搭把手，让他把车横过来吗？”
+
+柳树底下有个小姑娘，正拿炭条往树上画圈。
 
 ## ev.thread.paukin.c0
 
@@ -3339,7 +3367,7 @@ stamps:
 
 ## ev.thread.saianfu_return.body
 
-新郎的祖母一眼认出那只锅。“他欠我一锅饭。锅是我送他的！”
+寿巷住的正是新郎的祖母。她认出锅底那个寿字，笑着拉住石老爹。“围城那年你抱着个奶娃娃来讨粥，说等她出嫁，一定请我吃顿喜饭。你欠我一锅饭。锅是我送你的！”
 
 ## ev.thread.saianfu_return.c0
 
@@ -3401,7 +3429,7 @@ stamps:
 
 ## ev.thread.siju_return.body
 
-柳七剖开提梁，里头藏着弟弟削的小哨子。“说是哄娃娃的。”
+柳七捏住提梁摇了两下，喘气声没了。剖开一看，弟弟把削好的小哨塞在空心的柳条里。“我吹的时候明明像只黄莺。哥，你怎么把出气眼儿也编进去了？”
 
 ## ev.thread.siju_return.c0
 
@@ -3471,7 +3499,7 @@ stamps:
 
 ## ev.thread.sindafu_return.c0.end
 
-你替春桃支起早摊。她把第一面镜子转向江面，让船上的姑娘挑发式。
+你替春桃支起清早的梳头摊。她把头一面镜子转向江面，叫船上的姑娘们挑发式。“午后还想照镜子，就跟这位大哥买一面吧。”
 
 路标  ·  缅甸（蒲甘）
 
@@ -3481,7 +3509,9 @@ stamps:
 
 ## ev.thread.sindafu.body
 
-“我师父连铺子一起留给我的。”春桃背着一箱梳子，桥上人人都说没见过那间铺。“那我这几年是在哪儿学的徒？”
+春桃背着一箱梳子回桥头接师父留下的铺子，摊贩们却都说没见过梳头铺。“那我这几年是在哪儿学的徒？”
+
+她翻开箱盖。师父画的摊位就在第三根桥柱旁，如今那儿明晃晃摆着一排镜子。“我从前天不亮就来，晌午就走，没见过这位卖镜子的大哥呀。”
 
 ## ev.thread.sindafu.c0
 
@@ -3525,7 +3555,9 @@ stamps:
 
 ## ev.thread.sinju_return.body
 
-班主正四下找人。“要送到骆驼那儿去的，是牵骆驼的工钱！”阿骆听出了失散多年的师兄的嗓音。
+顺着红缰绳上的戏班名号，班主找来了。“我叫那小子把牵骆驼的工钱送给骆驼！你回来唱一场，行不行？”
+
+阿骆一听就认出了多年没见的师兄。“你倒说说，它跟谁学的，一听见人叫我就下跪？”
 
 ## ev.thread.sinju_return.c0
 
@@ -3543,7 +3575,9 @@ stamps:
 
 ## ev.thread.sinju.body
 
-“它认得我，我不认得它。”阿骆靠替人背包挣了个外号，今早有人真给他牵来一头骆驼，说运费已付。
+阿骆从前跟戏班牵骆驼，后来在码头背货，外号还叫骆驼。今早竟有人把一头真骆驼交给他，丢下一句“班主说给骆驼的”就跑了。
+
+它往跳板上一跪，堵住半船人。阿骆挠挠它的下巴。“它认得我，我可不认得它。帮我找找系这红缰绳的人。”
 
 ## ev.thread.sinju.c0
 
@@ -3587,7 +3621,7 @@ stamps:
 
 ## ev.thread.sinjumatu_return.body
 
-磨坊小学徒会唱整套号子。老韩张嘴想夸她，喉咙里只挤出一声牛叫。
+磨坊窗里响起一声“起哟”，两岸的纤夫齐齐迈了步。小学徒探出头来。“我天天跟着你们唱，喊一趟船，够我磨完一斗麦。”老韩张嘴想夸她，只挤出一声牛叫。
 
 ## ev.thread.sinjumatu_return.c0
 
@@ -3605,7 +3639,9 @@ stamps:
 
 ## ev.thread.sinjumatu.body
 
-“替我喊完这趟。”领唱的老韩把调子写在你手心。他从前给人赶牛，画的高低全是牛角。
+闸门开了，纤绳绷得笔直，领唱的老韩偏在这时哑了嗓子。两岸的人听不见号子，一个劲儿往自己这边拽。
+
+“替我喊完这趟。角尖朝上就拉，朝下就歇气。”他从前放牛，连往你手心里画的曲调都是一对对牛角。
 
 ## ev.thread.sinjumatu.c0
 
@@ -3667,7 +3703,7 @@ stamps:
 
 ## ev.thread.suju.body
 
-“这鸟往哪儿飞？”锦娘眼力渐差，靠摸线教孙女织锦。祖孙俩各摸一头，说的方向正相反。
+“这鸟往哪儿飞？”锦娘眼力渐差，靠摸丝线教孙女织锦。今儿交货，买主特意嘱咐燕子得朝屋里飞，讨个归家的好彩头。祖孙俩各摸一头，竟谁也说不准哪头该朝门挂。“你来瞧，剪开做门帘，可就接不回去了。”
 
 ## ev.thread.suju.c0
 
@@ -3711,7 +3747,7 @@ stamps:
 
 ## ev.thread.tanpiju_return.body
 
-撑筏人用右脚蹬岸，出发前就把右鞋挂在树上。树下有个光脚的小孩，正等人送左鞋来。
+筏客说，撑筏前得用右脚蹬岸，怕打滑，便脱了右鞋挂在上游树上。下水时，左鞋倒常叫水带走。树下一个光脚孩子怀里抱着两只旧右鞋。“爹说这双小了，谁捡着左边就送谁。”
 
 ## ev.thread.tanpiju_return.c0
 
@@ -3719,7 +3755,7 @@ stamps:
 
 ## ev.thread.tanpiju_return.c0.end
 
-你把阿笋带到树下。他给孩子挑了双合脚的，把摊子也搬了过来。
+你带阿笋去树下，试着把筐里的左鞋一只只配过去。阿笋和那孩子各得了一双。他把摊子也搬了过来，牌上添了一行，“缺哪只就挂哪根枝。”
 
 路标  ·  福州
 
@@ -3729,7 +3765,7 @@ stamps:
 
 ## ev.thread.tanpiju.body
 
-“来，左脚的随你挑。”阿笋从小在滩头捡鞋，攒了满筐，偏没一只能配上自己的左鞋。
+阿笋在滩头摆了个招领摊，筐里全是水冲来的左脚鞋。“我那只右鞋磨穿了，守了这么些年，硬是没捡着一只右脚的。劳你替我问问，这条溪上撑筏的，右脚都长钩子不成？”
 
 ## ev.thread.tanpiju.c0
 
@@ -3773,7 +3809,7 @@ stamps:
 
 ## ev.thread.tiju_return.body
 
-罐里一团暗红。娘每晚都偷偷埋下一份火种。“当年你外婆也不放心我。”
+灰底下埋着只带盖陶罐，罐里一团暗红。娘披衣站在她身后。“别慌。我每晚都多埋一份火种。当年你外婆也不放心我。”说完打了个呵欠，又回去睡了。
 
 ## ev.thread.tiju_return.c0
 
@@ -3791,7 +3827,9 @@ stamps:
 
 ## ev.thread.tiju.body
 
-“借点火，别惊动我娘。”周姑接手家里的盐灶才三天，守了两代的火种就熄了。
+周姑往盐灶里吹了半天，吹了一脸灰。“接灶才三天，守了两代的火种就叫我弄熄了。天亮前还得起锅熬盐，你能借点火吗？轻点儿，我娘刚睡。”
+
+她用火钳拨着灰，里头叮的一响，像是碰着了瓦片。
 
 ## ev.thread.tiju.c0
 
@@ -3835,7 +3873,9 @@ stamps:
 
 ## ev.thread.zayton_return.body
 
-船长摆出一把黑白石子。“他说，姐姐还欠我一步。”纸一铺开，玛丽安就记起了临别的棋局。
+船长认出折痕，拿出包信的方格布，照布上的墨点摆好黑白石子。“他嘱咐，等姐姐写完别人的信再摆，不然全船人都得等。”
+
+玛丽安把纸盖在棋局上，摸着一处空格。“临走那盘棋，他还惦记着呢。”
 
 ## ev.thread.zayton_return.c0
 
@@ -3853,7 +3893,7 @@ stamps:
 
 ## ev.thread.zayton.body
 
-“我弟弟托人从海那头带回来的。”玛丽安替船客写了半辈子家书，轮到自己，只收到一张折好的白纸。
+玛丽安替船客写了半辈子家书，轮到自己，只收到一张白纸，折痕方方正正。“弟弟托人从海那头带回来的。递信的说，临开船他还趴在船尾画什么。是画在包信的布上了，还是他有话让水手带给我？”
 
 ## ev.thread.zayton.c0
 
@@ -3897,7 +3937,7 @@ stamps:
 
 ## ev.thread.caracoron_return.body
 
-碗沿两排细孔，正好能穿绳。父亲早留好了地方，让银套可以解下来。
+牵马人把碗翻过来，指着碗沿的两排细孔。“你爹还给我包过一只。拿银片做个套子，穿绳绑上，想看碗底，解个结就成。”
 
 ## ev.thread.caracoron_return.c0
 
@@ -3915,7 +3955,7 @@ stamps:
 
 ## ev.thread.caracoron.body
 
-“他们要我拿银子包起来。”别克随父亲辗转来到这里，碗底刻着沿途的地名。“包完我就回不了家了。”
+银匠别克小时候跟父亲一路迁来，每过一处，父亲就往木碗底刻个地名。“如今家里催我给碗包银，说木头要裂了。可我回家还得照着这条路走。最后一行字我又不认得。替我看看，爹叫我往哪儿拐？”
 
 ## ev.thread.caracoron.c0
 
@@ -3977,7 +4017,7 @@ stamps:
 
 ## ev.thread.chandu.body
 
-“从小是我挤的奶，它今天偏不让我近身。”乌兰提着空桶。母马朝一片拆空的营地嘶鸣。
+邻帐刚搬走，乌兰家的母马就冲着空地嘶鸣，不肯让她挤奶。乌兰把桶递给你，拨开马群。“咦，跟在它身边这小家伙怎么四只脚都是白的？我家那匹只有一只白脚。快帮我瞧瞧它跑哪儿去了。”
 
 ## ev.thread.chandu.c0
 
@@ -4039,7 +4079,9 @@ stamps:
 
 ## ev.thread.egrigaia.body
 
-“说好给我做件薄的。”白婆婆在驼队走了四十年，第一次收徒弟的礼，衣裳厚得她抬不起手。
+白婆婆在驼队走了四十年，头回收徒弟的礼。她说想要件轻薄的夏衣，穿上身却连手都举不起。
+
+“这小子今天头回独自带货，临走连包袱都不敢亲手递我。来，你试试，这袖子里还藏着什么？”
 
 ## ev.thread.egrigaia.c0
 
@@ -4101,7 +4143,9 @@ stamps:
 
 ## ev.thread.tenduc.body
 
-“看，我家麦子长腿了。”染匠青指接了岳父的地，昨夜田界往东挪了十步，今天又挪回来五步。
+染匠青指刚接下岳父的地，隔壁牧人就来扯他的衣领，说他夜里偷挪界桩，占了十步草场。今早再看，桩又退回去五步。
+
+“我家麦子还长腿了？你来作个证，量清楚也好，在桩底留个记号也好，省得明天我们俩又得打一架。”
 
 ## ev.thread.tenduc.c0
 
@@ -4145,7 +4189,7 @@ stamps:
 
 ## ev.thread.accon_return.body
 
-隔壁理发师偷偷抽掉了一块砖，好把刮脸的水煨热。“她的船明天走，我的客人可天天来。”
+玛塔顺着灌进炉膛的冷风找去，炉墙上居然搁着一壶水。隔壁理发师抽掉了一块砖，好把刮脸的水煨热。“她的船明天走，我的客人可天天来。”
 
 ## ev.thread.accon_return.c0
 
@@ -4163,7 +4207,9 @@ stamps:
 
 ## ev.thread.accon.body
 
-玛塔从前随船做饭。她拿起一块饼敲敲炉门。“听见没？船长想拿这批饼撑过一个月。掰开给他瞧瞧。”
+玛塔从前随船做饭。船长听她敲了敲饼壳，吩咐把这批饼全搬上船。“够硬了，够当一个月的口粮！”
+
+玛塔递给你一块。“你摸摸，心还是沉的。上趟我就为这么一筐发了霉的饼挨过饿。帮我劝他再等一炉。”
 
 ## ev.thread.accon.c0
 
@@ -4207,7 +4253,7 @@ stamps:
 
 ## ev.thread.alexandria_return.body
 
-船家的女儿把手指伸到舱板下。一声细细的啾鸣。她叹了口气。“爹还等着开船呢。”
+退潮搁浅的引水船上，船家的女儿解开白鸽脚上缠的旗边。她伸手去摸舱板下的草窝，里头啾啾直叫。“爹还等着涨潮开船。小家伙们，你们娘在岸上哪儿找你们去？”
 
 ## ev.thread.alexandria_return.c0
 
@@ -4225,7 +4271,9 @@ stamps:
 
 ## ev.thread.alexandria.body
 
-“替我按住门！”尤素福小时候靠替船商放鸽子糊口。今天一只陌生的白鸽闯进笼子，脚上拴着半截蓝绸。
+“替我按住门！”尤素福把笼里的信鸽赶到一边。刚闯进来的白鸽脚缠蓝绸，叼一口谷子就拼命往外钻。
+
+“这只不归我养。瞧它一粒也不肯咽，怕是有小的等着吃。你帮我找到它的窝，别让那截绸子挂住它。”
 
 ## ev.thread.alexandria.c0
 
@@ -4269,7 +4317,7 @@ stamps:
 
 ## ev.thread.antiochia_return.body
 
-纺线人跟萨巴的姐姐学过手艺。那两拍空白，恰好够把断线接上。
+纺线的女人跟萨巴的姐姐学过手艺。“唱到‘半边送我哥’，停两拍，接好了断线，再唱‘半边照着我’。她说弟弟眼睛看不见，怎么也得让他分到半个月亮。”
 
 ## ev.thread.antiochia_return.c0
 
@@ -4287,7 +4335,7 @@ stamps:
 
 ## ev.thread.antiochia.body
 
-萨巴七岁起就给摆渡人领唱。“昨晚河对岸有人唱我姐姐编的歌。她出嫁以后，我就没再听过那一段。”
+盲歌手萨巴七岁起就给摆渡人领唱。“姐姐编的歌，头一句我还记得，‘一篙撑开半边月’。她出嫁后，末一句我怎么唱都凑不够拍子。昨晚对岸倒有人唱全了。过河时帮我听听，谁还记着？”
 
 ## ev.thread.antiochia.c0
 
@@ -4349,7 +4397,9 @@ stamps:
 
 ## ev.thread.babylonia_cairus.body
 
-法蒂玛跟父亲学了十年皮影。今晚她头回独自唱戏，幕布上却伸出一只多余的手。“我两只手都在这儿呢！”
+屋顶的白幕上，一条小船划到月亮底下，就该轮到鳄鱼出场。法蒂玛跟父亲学了十年皮影，头回独自演，左手举月亮，右手划船，哪还有手拿鳄鱼？
+
+台下的孩子忽然喊了起来。幕边伸出第三只手，五根指头一开一合。法蒂玛小声催你。“快，替我招呼它！”
 
 ## ev.thread.babylonia_cairus.c0
 
@@ -4393,7 +4443,7 @@ stamps:
 
 ## ev.thread.baldacum_return.body
 
-画框背后藏着另外六首。最后一首开头写道，“小女莱拉今日掉了第一颗牙。”
+老邻居把墙上的像倒过来。“你爹就教过我们这么找下半首。”画框背后贴着六首同样笔迹的诗，署名全是长鼻子。最后一首写道，“小女莱拉今日掉了第一颗牙，笑起来正好搁支笔。”
 
 ## ev.thread.baldacum_return.c0
 
@@ -4411,7 +4461,9 @@ stamps:
 
 ## ev.thread.baldacum.body
 
-“有人把我爹骂进诗里了。”莱拉继承了父亲的小铺。她翻开一本诗集，页边画着个长鼻子老头，活像墙上那幅小像。
+装订铺的莱拉翻开一册送来补线的旧诗集。“‘长鼻子，短眼光，订好书，封皮倒着装。’这不是骂我爹吗？”
+
+页边的长鼻子老头活像墙上那幅小像。落款偏偏缝进了书脊。“替我找找是谁写的。我爹可从没装反过封皮。”
 
 ## ev.thread.baldacum.c0
 
@@ -4455,7 +4507,7 @@ stamps:
 
 ## ev.thread.basora_return.body
 
-纳吉掀开棋盘，底下整齐码着几排空枣筒。男孩说：“叔叔，这可是你教我的。”
+棋盘底下垫着几排长短不一的空竹筒。男孩闭眼敲了一圈。“长筒响得沉，短筒脆。叔叔，去年你躺着陪我下棋，听声就能堵住我的路。我练了一冬天。”
 
 ## ev.thread.basora_return.c0
 
@@ -4473,7 +4525,7 @@ stamps:
 
 ## ev.thread.basora.body
 
-纳吉替人撑船，输棋就得白送赢家过河。“我连输九回。那小子连棋盘都没看！”
+纳吉的棋盘钉在船头。两人轮流往格子里投枣核，先连成一排的赢，赢了他就能白过河。“那小子送一趟羊，过一回河，我连输九回了。瞧，他连棋盘都不看。你坐他旁边，帮我瞧瞧谁在递眼色。”
 
 ## ev.thread.basora.c0
 
@@ -4535,7 +4587,7 @@ stamps:
 
 ## ev.thread.berrhoea.body
 
-哈娜是煮皂人的遗孀。她递来一块香皂，正中凹着一只猫爪印。“这批要送去婚宴。你说我怎么交货？”
+哈娜接下亡夫的煮皂锅，头笔大生意就是给新娘做回礼。她递来一块香皂，正中凹着一只猫爪印。“我都把猫关起来了，今早又多了五块。婚宴近了，替我看看，这批还能卖吗？”
 
 ## ev.thread.berrhoea.c0
 
@@ -4597,7 +4649,7 @@ stamps:
 
 ## ev.thread.bethleem.body
 
-伊利亚替三户人家放羊。笛子一响，三群羊全跟着他走。“我今天只想把自家的带回去。”
+伊利亚替邻居两家连同自家放了三群羊。今儿祖母要替自家的羊剪毛，他一吹笛，三群全往她的小院里挤。“她说再带错，就连我的头发一块儿剪。你认得我家羊听哪个声儿吗？”
 
 ## ev.thread.bethleem.c0
 
@@ -4641,7 +4693,7 @@ stamps:
 
 ## ev.thread.caffa_return.body
 
-弟弟只有一只右脚，哥哥却只有左脚。领舞的把靴子递过来。“我们托他各做两只。”
+弟弟只有右脚，哥哥只有左脚。领舞的哥哥把肩上的靴子放到弟弟膝头。“一人订两只，好轮换着穿。我的两只还在铺里呢。”他朝伊万伸出手。“把那两根拐杖借来，给我们打拍子。”
 
 ## ev.thread.caffa_return.c0
 
@@ -4659,15 +4711,15 @@ stamps:
 
 ## ev.thread.caffa.body
 
-伊万从草原来，在码头替人补靴。“刚才一个客人取走两只右靴。剩下这两只，叫我怎么交差？”
+吹笛声一起，领舞的水手就从伊万铺里提了两只右靴上船。伊万从草原来码头补靴，头回接舞队的活。“两人订了四只，剩下全是左脚。趁没开船，替我问问他们，真要这么穿？”
 
 ## ev.thread.caffa.c0
 
-在跳舞的水手里找瘸腿的 · 声望 +1
+去跳舞的水手中找那两只右靴 · 声望 +1
 
 ## ev.thread.caffa.c0.end
 
-水手们笑着抬腿给你看。领舞的光着脚，肩上搭着两只右靴。
+舞队早散了。你请水手们亮亮鞋底，领舞的笑着从人群里举起两只右靴。“要找这两只？得去问我弟弟。”
 
 接着去「甲板上的一双人」。
 
@@ -4703,7 +4755,7 @@ stamps:
 
 ## ev.thread.camadi_return.body
 
-清渠人正在地下找一段堵住的水道。他们认得巴努父亲约定的敲门声。
+井盖下有人喊。“三下是问上头能不能开井！从前你爹总拿门环敲回来。”清渠人摸到了堵住水道的碎砖，正等着院里有人搭手。
 
 ## ev.thread.camadi_return.c0
 
@@ -4721,7 +4773,7 @@ stamps:
 
 ## ev.thread.camadi.body
 
-巴努在废院里长大。她把一只门环挂在树上。“昨晚有人敲了三下。可我家二十年没门了。”
+巴努在废院里长大。父亲拆门那年，特地把铜门环挂在树上，说要给井底的人留个响儿。“昨晚真有人敲了三下。我提灯出去，树下一个人也没有。你陪我听听，谁还记得我家这扇门？”
 
 ## ev.thread.camadi.c0
 
@@ -4765,7 +4817,7 @@ stamps:
 
 ## ev.thread.cobinan_return.body
 
-徒弟用袖子擦过石头，袖口全是细砂。他把一小块干净的羊毛递给师父，没敢抬头。
+徒弟把袖口翻给师父看，缝里全是细砂。“我昨天就这么擦了一下。泡在水里那道白痕就没了，一干又回来。”他递来一块干净羊毛。“我陪您重新磨。”
 
 ## ev.thread.cobinan_return.c0
 
@@ -4783,7 +4835,7 @@ stamps:
 
 ## ev.thread.cobinan.body
 
-拉希德年老眼花，靠一颗磨圆的透石看细纹。“谁把我的石头换了？昨天它还能把蚂蚁放得像甲虫。”
+炉匠拉希德年老眼花，靠一颗磨圆的透石辨认模子上的细纹。“昨儿隔着它看蚂蚁，个个都有甲虫大。今天正当中就剩条白河。帮我瞧瞧，有人换了我的石头，还是我这双眼又不济了？”
 
 ## ev.thread.cobinan.c0
 
@@ -4845,7 +4897,7 @@ stamps:
 
 ## ev.thread.constantinopolis.body
 
-安娜替修墙的父亲拣碎石。一小块金色玻璃从墙里落进她手心。“我放回原处，那张脸反倒黑了。”
+安娜替修墙的父亲拣碎石。一小块金色玻璃从墙画上掉下来，正落进她手心。她把玻璃按回缺口，隔街卖花的老头却说那张脸暗了。“我得趁灰浆没干把它贴好。你能到远处看看，该往哪边偏一点？”
 
 ## ev.thread.constantinopolis.c0
 
@@ -4889,7 +4941,7 @@ stamps:
 
 ## ev.thread.ctesiphon_return.body
 
-米娜的小弟弟在墙后练吹苇哨。他想让走远的羊听见母亲平常唤它们的声音。
+米娜的弟弟躲在墙后，先喊一声“玛丽雅”，再用苇哨学母亲唤羊的调子。“娘说叫它们只认她。我报了娘的名字，怎么还不来？”
 
 ## ev.thread.ctesiphon_return.c0
 
@@ -4907,7 +4959,7 @@ stamps:
 
 ## ev.thread.ctesiphon.body
 
-牧羊女米娜从小在拱下玩。“我喊我的名字，最后一声却叫我娘。听！”
+米娜赶羊经过拱门，总要冲着空处喊两声，听自己的名字来回跑。今儿她拉你停在拱下。“我娘玛丽雅回家做饭去了，可我一喊米娜，第三声偏偏叫她。你也听见了，还是我该跟羊一块儿回去吃饭了？”
 
 ## ev.thread.ctesiphon.c0
 
@@ -4951,7 +5003,7 @@ stamps:
 
 ## ev.thread.damascus_return.body
 
-母亲把最后一批瓶塞存进了蜡罐，塞头都裹着薄薄一层蜡。萨利姆新买的全是光木头。
+萨利姆把样瓶的塞子和新塞子摆在一起。母亲给旧塞头裹过一层蜡，新塞子却把玫瑰水吸了个透。“得，明天我这铺子改卖香木头吧。”
 
 ## ev.thread.damascus_return.c0
 
@@ -4969,7 +5021,7 @@ stamps:
 
 ## ev.thread.damascus.body
 
-萨利姆接手母亲的香铺才三天。“客人说我兑了井水。你闻闻，这瓶明明香得很。”
+萨利姆接手母亲的香铺才三天，已有三家客人来退玫瑰水，说他兑了井水。他拔开铺里那只老样瓶，玫瑰香直扑鼻子。“同一坛里倒出来的呀。能帮我查查，从这儿到人家手里，香味跑哪儿去了？”
 
 ## ev.thread.damascus.c0
 
@@ -5013,7 +5065,7 @@ stamps:
 
 ## ev.thread.edessa_return.body
 
-一枚刻着莎拉的名字，另一枚刻着她丈夫的。他站在人群最后，脸红到了耳根。
+两枚银环缠在一棵水草上。莎拉的丈夫赶来，指了指较大的那枚。“我那只内圈刻着我的名字。你替我挑上来，先别念……”
 
 ## ev.thread.edessa_return.c0
 
@@ -5031,7 +5083,7 @@ stamps:
 
 ## ev.thread.edessa.body
 
-莎拉把菜篮往地上一放。“我成亲时戴的银环掉进池里了。要是下水捞，整条街都以为我要抓鱼。”
+莎拉把菜篮往地上一放。“我弯腰洗手，成亲时戴的银环滑进池里了。上回有个小子在这儿捞鱼，叫街坊追了两条街。你来时看见我空着手吧？帮我作个证，或者等人散了替我照照水底。”
 
 ## ev.thread.edessa.c0
 
@@ -5075,7 +5127,7 @@ stamps:
 
 ## ev.thread.ephesus_return.body
 
-两环之间有一道磨得发亮的弧线。狄奥推着木门比了比，正好。
+两只铁环之间有一道磨亮的石坎，一头留着个圆窝。狄奥把旧门下头的木轴往里一搁，门顺着石上的弧线转了半圈。“船拴哪儿还得问祖父，门倒是找着家了。”
 
 ## ev.thread.ephesus_return.c0
 
@@ -5093,7 +5145,7 @@ stamps:
 
 ## ev.thread.ephesus.body
 
-狄奥祖孙三代都种这块地。他刨出一只粗铁环。“祖父说船曾拴在这里。那我家的门朝哪边开？”
+狄奥要把祖屋那扇旧门搬到豆田边，锄头却勾出一只粗铁环。“祖父说，船曾拴在这儿。可我爹说，这儿从前是咱家门口。你替我找找老门槛，真在这儿，我就把门安回去。”
 
 ## ev.thread.ephesus.c0
 
@@ -5155,7 +5207,7 @@ stamps:
 
 ## ev.thread.hierusalem.body
 
-玛丽安替香客做灯。“那位老伯走了半年，想带一滴灯油回家。他的瓶子漏了，手又抖，偏偏不肯换。”
+灯匠玛丽安把一排新瓶推到柜边，老香客一只也不肯挑。“他走了半年，只想带一滴灯油回去。偏偏这只旧瓶漏油，手又抖。你帮我扶一扶，看看漏在哪儿，好留住他这只宝贝。”
 
 ## ev.thread.hierusalem.c0
 
@@ -5199,7 +5251,7 @@ stamps:
 
 ## ev.thread.ispahan_return.body
 
-一条旧陶管往外吐水，尽头是间空磨坊。阿扎德认出了爹烧的瓦。
+杏树背后一片泥泞。岔口一根陶管正往空磨坊里送水，旁边还搁着阿扎德父亲烧的瓦。“从前磨坊一停，爹就用这块瓦把水拨进瓜田。分家那天，谁也没想到分这块瓦。”
 
 ## ev.thread.ispahan_return.c0
 
@@ -5217,7 +5269,7 @@ stamps:
 
 ## ev.thread.ispahan.body
 
-阿扎德分家只得了半亩瓜田。“水到我这儿只剩一股细线。你瞧，蚂蚁都过得去。”
+阿扎德分家只得了半亩瓜田。轮到他引水，他把上头闸板全抽了，田边却只来了一股细流。“蚂蚁都能蹚过去。明早又该邻居用水了，得赶紧看看是渠里堵了，还是半道上漏了。”
 
 ## ev.thread.ispahan.c0
 
@@ -5225,7 +5277,7 @@ stamps:
 
 ## ev.thread.ispahan.c0.end
 
-泥里拖出三条破席，邻居们端了甜瓜来切。
+泥里拖出三张破席，邻人端来甜瓜犒劳你们。渠水一畅，田里却还只剩细细一股。阿扎德放下吃了一半的瓜。“听，杏树背后怎么也在响？”
 
 接着去「杏树背后」。
 
@@ -5279,7 +5331,7 @@ stamps:
 
 ## ev.thread.kerman.body
 
-“拆一针就行。”萨妲给人绣了十年花，头一回见你袖上这样的结。
+萨妲给人绣了十年花，偏看上了你袖口那颗布扣。你一拉线头，袖口就收紧了，连结都藏进了布里。“能拆一针给我看吗？我闺女什么扣子都能揪下来，眼下正缺个她找不着的。”
 
 ## ev.thread.kerman.c0
 
@@ -5323,7 +5375,7 @@ stamps:
 
 ## ev.thread.kiovia_return.body
 
-雪橇底板刻着尤里小时候的小名。妹妹正给滑木上油，好让他冬天也能下坡。
+木槽边搁着一副雪橇，底板上刻着尤里的小名。妹妹正忙着擦油。“想着天冷了，你坐这个也能下坡。哪知道油全淌进槽里了。哥哥，桶钱我赔。”
 
 ## ev.thread.kiovia_return.c0
 
@@ -5331,7 +5383,7 @@ stamps:
 
 ## ev.thread.kiovia_return.c0.end
 
-你们把雪橇搬离木槽。尤里试坐了一回，扯着妹妹的袖子要她坐到后头。
+你们把雪橇搬离木槽，拿滑木上的皮带捆住桶。河边传来一声“三桶都在”，尤里这才肯坐上雪橇试一回，扯着妹妹的袖子要她也坐上来。
 
 路标  ·  喀法（费奥多西亚）
 
@@ -5341,7 +5393,7 @@ stamps:
 
 ## ev.thread.kiovia.body
 
-尤里从前靠肩膀挣钱，摔伤后改收过路费。“有人把我的木槽抹了油，三桶蜜全下河了！”
+脚夫从坡顶往下滚蜜桶，尤里坐在木槽尽头收费。他摔伤后腿脚不便，今天连拦了三次，桶都滑进了河。“谁把木槽抹得这么油？赶紧帮我捞，或者上去看看，可别再往下放了！”
 
 ## ev.thread.kiovia.c0
 
@@ -5403,7 +5455,7 @@ stamps:
 
 ## ev.thread.moscovia.body
 
-“别坐！那是我的床。”守寡的柳芭把炉上暖处让给了客人，今早却闻到焦味。
+柳芭一把拉住你。“先别坐！炉台是我的床，昨晚借给投宿的客人睡了。今早老有焦味，我怕是哪床褥子烧着了。你鼻子灵，帮我闻闻，是褥子底下，还是墙缝里？”
 
 ## ev.thread.moscovia.c0
 
@@ -5465,7 +5517,7 @@ stamps:
 
 ## ev.thread.nicaea.body
 
-安娜替修院种豆。她指着空架子说：“一夜之间，连藤带豆全上天了。”
+安娜答应给修院送一筐嫩豆，睡醒一瞧，挨着城墙那排架子倒了，豆藤一根都没剩。高墙顶上却凉飕飕地晃着几片豆叶。“一夜工夫就上了天？你帮我支支架子，瞧瞧谁还能摘到这么高的豆。”
 
 ## ev.thread.nicaea.c0
 
@@ -5509,7 +5561,7 @@ stamps:
 
 ## ev.thread.ninive_return.body
 
-蓝靛袋卡在桥下。袋口还拴着送货人的铜铃，哈米德一摸腰，自己的那只也不见了。
+破了口的蓝靛袋卡在桥下，袋口拴着一枚送货人系在腰间的铜铃。哈米德刚要喊人去追货郎，伸手往自家腰上一摸，脸就红了。
 
 ## ev.thread.ninive_return.c0
 
@@ -5527,7 +5579,9 @@ stamps:
 
 ## ev.thread.ninive.body
 
-哈米德才接手岳父的染坊，半河水都蓝了。“我开张第一天，鱼贩就要来索赔。”
+哈米德接下岳父的染坊，头天开门，鱼贩就提着染蓝的鱼篓来索赔。窗外半条河都变了颜色。
+
+“我昨儿才运来几袋蓝靛，一缸都还没开。你先帮他挪挪鱼，顺便替我查查，这蓝水从哪儿流下来的？”
 
 ## ev.thread.ninive.c0
 
@@ -5571,7 +5625,7 @@ stamps:
 
 ## ev.thread.novogardia_return.body
 
-船长摆出一把算筹。“谁来算算我这三年欠女儿多少工钱？”米拉红了脸。
+船尾的账板上钉着张告示，招一名随船账房。父亲看见米拉就把算筹摆开了。“来，应这份差先算一道题。我这三年欠女儿多少工钱？”
 
 ## ev.thread.novogardia_return.c0
 
@@ -5589,7 +5643,7 @@ stamps:
 
 ## ev.thread.novogardia.body
 
-“替我写，别叫我爹认出笔迹。”米拉给父亲跑了三年腿，头一次想跟船出门。
+米拉给当船长的爹跑了三年腿，每回船一开，爹就叫她留在岸上替他记账。她递来一片桦树皮。“这趟我要上船挣工钱。替我写封求工信，别叫他认出笔迹。他肯看完第一行，我就有戏。”
 
 ## ev.thread.novogardia.c0
 
@@ -5651,7 +5705,7 @@ stamps:
 
 ## ev.thread.ormus.body
 
-“她过得了山口，偏怕这三步路。”玛丽娅跟马队走到海边，卖马的钱得分给山里的三个弟弟。
+玛丽娅牵灰母马翻过山口，到了海边却走不动了。接马的驳船就隔着三步跳板。买主在大船上等着，卖马的钱还得捎回去给三个弟弟。“劳你帮我看看。她是嫌板子窄，还是惦记岸上什么东西？”
 
 ## ev.thread.ormus.c0
 
@@ -5713,7 +5767,7 @@ stamps:
 
 ## ev.thread.petra.body
 
-老哈拉靠铃声认羊。“数来数去多一头，就在石壁里响。”
+老哈拉闭着眼也能听出自家的羊。今天各家的羊挤在红崖下喝水，她听了三遍，总多出一声铜铃响。“那是我年轻时挂在儿子摇篮上的铃，掉在这山沟里几十年了。帮我把羊分开，听听是哪头捡去了。”
 
 ## ev.thread.petra.c0
 
@@ -5775,7 +5829,7 @@ stamps:
 
 ## ev.thread.smyrna.body
 
-莱翁是个离船的厨子。“我许了船上每人一包。谁把果子一颗颗剪开了？”
+莱翁离船上岸那天，许给老伙计们每人一包自家晒的无花果。船今天回港，晒席上的果子却全叫人剪成了两半。“好端端的，谁舍得挨个剪？你帮我看看，还来得及赶在起锚前装包吗？”
 
 ## ev.thread.smyrna.c0
 
@@ -5827,7 +5881,7 @@ stamps:
 
 ## ev.thread.tana_azov_return.c0.end
 
-你拆掉招手的草臂，和塔莎沿浅滩拉起红绳。他弟弟把最后一截扎进了自己的头发。
+你拆下草人的招手臂，和塔莎沿浅滩拉起红绳。船家远远看见绳子，掉头绕开了鸟窝。她弟弟拿最后一截红绳扎进了自己的头发。
 
 路标  ·  喀法（费奥多西亚）
 
@@ -5837,7 +5891,7 @@ stamps:
 
 ## ev.thread.tana_azov.body
 
-渔家姑娘塔莎把工钱全编进了头发。“有人照我的样子扎了个草人，今早两条船跟着它进了泥塘。”
+塔莎站在浅滩上给船引路，工钱全换成红线编在辫子里。“船户远远看见这条辫子就知道往哪儿划。今早我还在梳头，两条船已经跟着个红辫子草人进了泥塘！你帮我救救急，我得把这些冒牌货找全。”
 
 ## ev.thread.tana_azov.c0
 
@@ -5881,7 +5935,7 @@ stamps:
 
 ## ev.thread.tarsus_return.body
 
-夹层里滚出一筒铜钱，筒上刻着历任车夫的名字，最下头一行是达乌德。
+车底夹层里滚出一筒铜钱。盖内刻着小字，“半路断轴，取钱修车，用过补足。”筒上历任车夫的名字下，新添了达乌德一行，系钱筒的旧皮带已经松脱。
 
 ## ev.thread.tarsus_return.c0
 
@@ -5899,7 +5953,7 @@ stamps:
 
 ## ev.thread.tarsus.body
 
-驿夫达乌德买下东家的旧车。“跑空车都响，叫我怎么接头一单？”
+达乌德买下东家的旧车，拉着空车去接第一单瓷器。一下坡，车底哐啷一响，货主立刻抱回了箱子。“师父说刚修过车轮。你帮我试试，哪儿还松着？不找出来，连个空罐子都没人敢托我运。”
 
 ## ev.thread.tarsus.c0
 
@@ -5961,7 +6015,7 @@ stamps:
 
 ## ev.thread.tauris.body
 
-希琳靠给商人传话养活两个姐姐。“我把一匹锦卖了两回。两位买主都说要有孔雀的那半匹。”
+希琳替两位客商传话，各许了人家半匹孔雀锦。布一打开，孔雀只有一只，两位都要那半匹。“织工明明说了，一边一只。我养两个姐姐的工钱全押在这桩买卖里了。你替我量量，是不是送短了？”
 
 ## ev.thread.tauris.c0
 
@@ -6005,7 +6059,7 @@ stamps:
 
 ## ev.thread.trapezus_return.body
 
-库门合上，科斯马把螺口扣在耳边。隔墙有人推车，螺里顿时起了风暴。
+螺贩领科斯马进了盐仓，把螺口扣在他耳边。“你娘是要听，谁让你吹了？”隔墙有人推车，螺里顿时起了风暴。
 
 ## ev.thread.trapezus_return.c0
 
@@ -6023,7 +6077,7 @@ stamps:
 
 ## ev.thread.trapezus.body
 
-山里长大的科斯马头一回赶队下海。“我娘要听浪声。我吹这螺，骡子就跑。”
+科斯马头一回带骡队下山，临走答应让没见过海的娘也听一听浪声。螺贩说买个海螺就行。他鼓足了气一吹，头骡直奔菜摊。“你帮我拦一拦！早知道海是这个动静，我还不如给她带头骡子。”
 
 ## ev.thread.trapezus.c0
 
@@ -6085,7 +6139,7 @@ stamps:
 
 ## ev.thread.tripolis.body
 
-纳迪姆从小给人搬糖，婚宴上偏想露一手。“看，给新娘堆的塔，已经往她舅舅那头倒了。”
+纳迪姆从小替人搬糖，成亲这天想让新娘瞧瞧自己的手艺。他拿方糖搭了座高塔，才摆好塔尖，底下就往一边歪。“怎么又往她舅舅那边倒？快帮我挪个地方，趁他还没来，兴许还赶得及重搭。”
 
 ## ev.thread.tripolis.c0
 
@@ -6147,7 +6201,7 @@ stamps:
 
 ## ev.thread.tyrus.body
 
-玻璃匠萨利姆眼睛花了。“徒弟说这条鱼做歪了。你替我瞧瞧，它下水怎么只往左游？”
+玻璃匠萨利姆近来眼睛花了，叫徒弟替他挑出烧歪的玻璃鱼。小伙子把鱼系上细线，一条条放到石柱旁的水里试，挑了整整一篮出来。“他说往左偏的都歪了。劳你再试试，难道我每回都歪在一边？”
 
 ## ev.thread.tyrus.c0
 
@@ -6209,7 +6263,7 @@ stamps:
 
 ## ev.thread.yasdi.body
 
-芭努替街坊养蚕，楼上热得人头晕。“往年坐在这儿，头巾都得捂住。”
+芭努替街坊养蚕，往年在楼上干活，风口底下得用一只手按住头巾。隔壁砌了新墙，今天蚕房却热得人发晕。“楼下门廊还凉快。劳你帮我挪挪蚕盘，再瞧瞧原来那股风上哪儿去了。”
 
 ## ev.thread.yasdi.c0
 
@@ -6253,7 +6307,7 @@ stamps:
 
 ## ev.thread.badashan_return.body
 
-镜里，新娘左耳只有一道旧疤。她只戴得了一只。
+姐姐撩开头巾，镜里左耳垂上只有道旧疤。“傻丫头，我只能戴一只。另一只我请爹在背后点了黑漆，配你的黑头发。明儿出门，你可得挨着我走。”
 
 ## ev.thread.badashan_return.c0
 
@@ -6271,7 +6325,7 @@ stamps:
 
 ## ev.thread.badashan.body
 
-米娜替父亲磨宝石。“姐姐出嫁要一对，只有一颗能见光。”
+米娜替父亲磨宝石，姐姐出嫁，特地要她做一对红耳坠。两颗石头从同一块料上切下来，一颗透亮，另一颗却发乌。“我再磨下去，就磨成两粒米了。你帮我瞧瞧，戴上去看得出来吗？”
 
 ## ev.thread.badashan.c0
 
@@ -6315,7 +6369,7 @@ stamps:
 
 ## ev.thread.balc_return.body
 
-墙外的修渠工被断了炊水，哈桑替他们煮饭。
+墙外的沟刚挖开，修渠工喝不上热汤。哈桑每天留一桶水，在土灶上熬薄荷汤。他把雇约摊在孙儿面前。“当初谁答应管饭的？”
 
 ## ev.thread.balc_return.c0
 
@@ -6333,7 +6387,7 @@ stamps:
 
 ## ev.thread.balc.body
 
-老园丁被孙儿赶出来。“他说我偷水。闻闻这瓢。”
+管园子的孙儿数水桶，天天少一桶，一气之下收了老园丁哈桑的钥匙。哈桑举起水瓢。“他说我偷水浇自己的菜。你闻闻，我舍得拿这个浇菜？帮我找个识字的，把修渠的雇约念给他听。”
 
 ## ev.thread.balc.c0
 
@@ -6341,7 +6395,7 @@ stamps:
 
 ## ev.thread.balc.c0.end
 
-“薄荷汤！”大家送来空碗。
+一位邻居接过水瓢，闻到薄荷汤的味道，笑着递过一摞碗。“墙外那几位正等着开饭。你们要看雇约，去管事那儿取。”
 
 接着去「墙洞里的晚饭」。
 
@@ -6377,7 +6431,7 @@ stamps:
 
 ## ev.thread.bochara_return.body
 
-新娘伸手讨笔。“他念一句，我答一句。谁让你写完的？”
+新娘伸手讨笔。“我早和师父说好了，他念一句我答一句。‘白马留给我，你走路来。’你看，我不也押上韵了？”
 
 ## ev.thread.bochara_return.c0
 
@@ -6385,7 +6439,7 @@ stamps:
 
 ## ev.thread.bochara_return.c0.end
 
-你把纸折成两栏。萨比尔画朵小花，留给她开头。
+你把纸折成两栏，萨比尔在空白那边画朵花，递笔给新娘。她写完第一句，又叫他别装订。“我得给他留一匹马回去，许他再答一回。”
 
 路标  ·  木鹿（梅尔夫）
 
@@ -6395,7 +6449,7 @@ stamps:
 
 ## ev.thread.bochara.body
 
-小学徒急坏了。“新郎明早要念的诗，少一句！”
+抄书学徒萨比尔接过师父留的婚诗，末页足足空了半张。“新郎明早就要当众念。前头一句‘我牵一匹白马来’，怎么连新娘上不上马都没写？你帮我想想，还是去翻翻师父的草稿？”
 
 ## ev.thread.bochara.c0
 
@@ -6439,7 +6493,7 @@ stamps:
 
 ## ev.thread.cabul_return.body
 
-阶上两个坑正合凳脚。有人搬走了她熟悉的凳子。
+石阶上有两个凹坑，正合凳脚。贾马尔试着在平地上踩了一脚，凳子立刻翘起一头。“我还当她嫌我老了。原来她记得上次我怎么摔的。”
 
 ## ev.thread.cabul_return.c0
 
@@ -6457,7 +6511,7 @@ stamps:
 
 ## ev.thread.cabul.body
 
-老信使的马会躲凳子。“我这条腿跳不上去。”
+老信使贾马尔伤了腿，得踩凳上马。驿院刚把矮凳从石阶搬到平地，他那匹老母马一见凳子就往旁边躲。“信得送出去。你先托我一把，或者陪她走走，让她领咱们去个中意的地方。”
 
 ## ev.thread.cabul.c0
 
@@ -6501,7 +6555,7 @@ stamps:
 
 ## ev.thread.camul_return.body
 
-上层盐袋受潮，卤水滴进切开的瓜里。
+下层瓜片边结了圈白霜。阿依摸到架子后头一只受潮的盐袋，卤水正顺着架脚滴进底盘。“娘还嘱咐我，出门把盐带上，路上好送人。全送给他了。”
 
 ## ev.thread.camul_return.c0
 
@@ -6519,7 +6573,7 @@ stamps:
 
 ## ev.thread.camul.body
 
-阿依刚接手母亲的瓜田。“他们说瓜苦。尝尝？”
+阿依刚接手母亲的瓜摊。一个客人吐了满嘴瓜瓤，说苦得像药，整支驼队都绕开了摊子。她从上层盘子里切下一片。“我吃着甜呀。劳你替我尝尝，上下两盘都是同一个瓜。”
 
 ## ev.thread.camul.c0
 
@@ -6563,7 +6617,7 @@ stamps:
 
 ## ev.thread.cascar_return.body
 
-失踪的骡子拉着一车杏，父亲在车下补轴。“谁摘了铃？”
+后门外，大骡拉着杏车，父亲正趴在车下补轴。“嫌它低头吃草吵得慌，我顺手把铃挂小骡子脖上了。小子，你怎么哭成这样？”
 
 ## ev.thread.cascar_return.c0
 
@@ -6581,7 +6635,7 @@ stamps:
 
 ## ev.thread.cascar.body
 
-果农之子哭了。“少一头扣一年工钱。明明有两串铃响！”
+玉素甫替父亲守杏园，低头捡了几颗杏核，拉车的大骡就不见了。“爹说少一头得扣我一年工钱。明明隔着树还能听见两串铃响。你帮我拦住摘杏的队伍，我去后门瞧瞧。”
 
 ## ev.thread.cascar.c0
 
@@ -6625,7 +6679,7 @@ stamps:
 
 ## ev.thread.charchan_return.body
 
-老太太从烟孔爬出来，正用门板往坡下运被子。
+烟孔边留着两只光脚印。老太太早从那儿爬了出来，趁邻人扒开门前的沙，又卸下门板，正往坡下运被褥。“还好这回你把门做得宽。上来搭把手！”
 
 ## ev.thread.charchan_return.c0
 
@@ -6643,7 +6697,7 @@ stamps:
 
 ## ev.thread.charchan.body
 
-苏兰随全家迁过三次。“风一夜就埋了门。娘还在里头。”
+苏兰上集回来，沙丘底下只露着自家一点屋脊。这已是全家第三回搬家，新门才装了两天。“娘又得骂我挑错地方了。她还在里头！你帮我喊几个人来挖，瞧瞧屋后有没有出路。”
 
 ## ev.thread.charchan.c0
 
@@ -6687,7 +6741,7 @@ stamps:
 
 ## ev.thread.cotan_return.body
 
-整串白玉压在轮下补漏，工头拿阿满的料省了修渠钱。
+顺着青纹碎屑找到水轮底下，阿满扯住一截串玉的绳头。工头还拿木槌往漏水的渠缝里敲。“买石料得停磨半天，先借你这袋顶一顶……”
 
 ## ev.thread.cotan_return.c0
 
@@ -6705,7 +6759,7 @@ stamps:
 
 ## ev.thread.cotan.body
 
-阿满是磨坊的哑工。他摊开一张字条。“我的玉，让人换了。”
+磨坊的阿满不会说话。他把一袋河卵石倒在你面前，又摊开字条。“攒了三年才凑齐一串白玉，准备给妹妹做嫁妆。今早袋子里的石头全换了。每颗都有条青线，您帮我认认这块碎片。”
 
 ## ev.thread.cotan.c0
 
@@ -6749,7 +6803,7 @@ stamps:
 
 ## ev.thread.delli_return.body
 
-账上每日多领四袋，原来管事把厨娘的工钱算成了米。
+管事的账上天天多领四袋米，旁边写着“抵厨娘工钱”。莱拉问娘哪天领过米，娘把两只手伸给她看。“我连装米的袋都没见着。”
 
 ## ev.thread.delli_return.c0
 
@@ -6767,7 +6821,7 @@ stamps:
 
 ## ev.thread.delli.body
 
-厨娘之女莱拉想进府做账。“他们看见我娘的名字就让我去洗锅。”
+莱拉想进府做账。门房看见她娘是厨娘，递来一把刷锅的刷子。她拿刷柄指着送米的车。“账房先生说，这些米够吃一个月。我娘却说月底总得赊。劳你陪我算一遍，看他肯不肯收我。”
 
 ## ev.thread.delli.c0
 
@@ -6829,7 +6883,7 @@ stamps:
 
 ## ev.thread.keshimur.body
 
-失明的努尔还在织。“这条少了一行。替我看看。”
+努尔失明后，照旧摸着纬线织披肩。女儿明天远嫁，他想让她带走一幅家乡的雪山。“完工那天我数得好好的，今早山谷里怎么少了一行？趁她娘还没收箱，替我看看。”
 
 ## ev.thread.keshimur.c0
 
@@ -6873,7 +6927,7 @@ stamps:
 
 ## ev.thread.lop_return.body
 
-破车上吊着母亲留下的竹哨。风一吹，长短正像他的名字。
+破车歪在旧驼道上，车辕底下吊着母亲那支竹哨，风一吹，哨尾敲着木头，一长一短。阿山认出了自己歪歪扭扭刻的名字。“那年车坏了，我还以为她把哨子丢在井边了。”
 
 ## ev.thread.lop_return.c0
 
@@ -6891,7 +6945,7 @@ stamps:
 
 ## ev.thread.lop.body
 
-驼夫阿山从小跟着娘的驼队走沙路。“她死了三年，昨晚还喊我回来。”
+驼夫阿山夜里差点落在驼队后面，同行的人还笑他睡糊涂了。他指着山口一辆陷进沙里的破车。“我娘领队时就这么叫，阿——山，后头那声短。她走了三年了。今夜再听见，你帮我拦住跟着声音走的人。”
 
 ## ev.thread.lop.c0
 
@@ -6935,7 +6989,7 @@ stamps:
 
 ## ev.thread.merva_return.body
 
-根须穿破旧缸，染匠一直以为是学徒偷靛。
+西闸旁的桑根顶破了染坊的旧缸。染匠正训学徒偷蓝靛，法蒂玛敲敲缸底。“您说的贼长在我家。把这根捉回去，放了那孩子吧。”
 
 ## ev.thread.merva_return.c0
 
@@ -6953,7 +7007,7 @@ stamps:
 
 ## ev.thread.merva.body
 
-洗衣妇守寡后独自养蚕。“谁把我的桑叶染蓝了？”
+法蒂玛守寡后，白天替人洗衣，傍晚摘桑叶喂蚕。今天渠水涨上桑田，低处的叶子都蓝了。“白衫子倒有人出钱叫我染蓝，可这蓝叶子谁敢喂蚕？帮我瞧瞧，哪道闸来的水还能用。”
 
 ## ev.thread.merva.c0
 
@@ -6997,7 +7051,7 @@ stamps:
 
 ## ev.thread.pein_return.body
 
-箱里一串旧玉珠缺了十二颗。母亲把珠子一颗颗裹进丝里，防路上遭窃。
+莎娜把陪嫁的半串旧玉珠取来，缺了十二颗。挑出的十二枚响茧里，剪开头一枚，一颗珠子骨碌碌滚到婆婆脚下。“娘怕路上遭抢，亏她想得出来！”
 
 ## ev.thread.pein_return.c0
 
@@ -7015,7 +7069,7 @@ stamps:
 
 ## ev.thread.pein.body
 
-莎娜去年嫁到河东。“婆婆不收我娘送的茧，说里头响。”
+莎娜嫁到河东那天，娘只给了她半串玉珠，说剩下的等路上太平再捎来。今天娘托人送来一箱缫丝用的蚕茧，婆婆却连门都不让进。“她说里头有东西响，别把虫带进缫丝房。你听听，像什么？”
 
 ## ev.thread.pein.c0
 
@@ -7077,7 +7131,7 @@ stamps:
 
 ## ev.thread.sachiu.body
 
-石郎从小替师父调色。“画里的客商光着脚。师父说我画的靴子走不了路。”
+石郎替师父调了几年颜色，头回轮到自己画个上坡的客商，师父却把他画的靴子擦掉了。“说这双靴子走不了路。你也背着行李，让我瞧瞧，你往上走时脚下哪儿先使劲？”
 
 ## ev.thread.sachiu.c0
 
@@ -7139,7 +7193,7 @@ stamps:
 
 ## ev.thread.samara.body
 
-玛雅从丈夫手里接过船。“孩子们给的鱼，怎么每天都是同一条？”
+玛雅接过丈夫的渡船，照旧让孙子领着孩子们拿鱼抵船钱。她捏起一条尾巴豁了口的鱼。“昨天它坐了四回船，今天又来两回。我明明每回都收进篓里了。帮我盯着点，看它怎么上岸的。”
 
 ## ev.thread.samara.c0
 
@@ -7183,15 +7237,17 @@ stamps:
 
 ## ev.thread.samarcanda_return.body
 
-父亲寄住这里替人写信。那件袍子是客人付的笔润。
+自家磨坊对面的客店里，一位老抄手抬起头。“那件袍子？客人抵笔钱给的。昨天嫌它破，卖给收旧布的了。”
+
+伊萨把信递过去。老人站起来时打翻了墨碟。“我托他们去老家找你，你怎么就在对门？”
 
 ## ev.thread.samarcanda_return.c0
 
-用半封信换地址
+请老抄手在半封信上补全地址
 
 ## ev.thread.samarcanda_return.c0.end
 
-你拿半封信换他写个地址。伊萨在旁添了一行。“过街第三家，儿子管饭。”
+老人一笔一画补上客店的名号。伊萨在旁添了一行。“过街第三家，儿子管饭。”
 
 路标  ·  巴里黑
 
@@ -7201,7 +7257,7 @@ stamps:
 
 ## ev.thread.samarcanda.body
 
-捣浆人伊萨从旧袍里摸出半封家书。“这字是我爹写的。他还活着？”
+伊萨正把旧袍撕开捣纸浆，夹层里掉出半封信。“‘儿啊，爹在磨坊对面……’这笔迹我认得！爹当年出去做抄手，再没消息。磨坊那么多，能不能替我问问，这袍子从哪儿收来的？”
 
 ## ev.thread.samarcanda.c0
 
@@ -7263,7 +7319,7 @@ stamps:
 
 ## ev.thread.sapurgan.body
 
-比比给三个哥哥管瓜铺。“每串少一片，他们要搜孩子的嘴。”
+比比给三个哥哥管瓜铺。孩子们串好瓜片，每挂满一串就交一根竹签。竹签没少，晾架上却每串少了最靠梁的一片。“我哥哥们要挨个查孩子的嘴了。你替我们数数，昨晚收摊前就少了吗？”
 
 ## ev.thread.sapurgan.c0
 
@@ -7307,7 +7363,7 @@ stamps:
 
 ## ev.thread.taican_return.body
 
-儿子每天只洗右边，怕弄湿父亲藏在左边的旧信。
+左边皮衬里藏着老伴写来的第一封信。儿子怕把字洗花，每天只冲右边，左边积了厚厚一层盐。库尔班把信贴在胸口。“我说怎么这些年，她说的话越来越有分量。”
 
 ## ev.thread.taican_return.c0
 
@@ -7325,7 +7381,7 @@ stamps:
 
 ## ev.thread.taican.body
 
-老脚夫露出两道勒痕。“儿子说我背不动了。这一筐怎么偏沉？”
+老脚夫库尔班从肩头褪下盐篓，左肩一道紫印，右肩只有浅浅一条。“儿子说我老了，背不了盐。可你看，明明空着，怎么还往左倒？你找个人背背看，先别把左边皮衬弄湿。”
 
 ## ev.thread.taican.c0
 
@@ -7387,7 +7443,7 @@ stamps:
 
 ## ev.thread.yarcan.body
 
-古丽从祖母那里分到一棵藤。“根在我家，果子全在叔叔家。”
+古丽分到祖母留下的葡萄藤，叔叔分到隔墙的小院。到了收果的日子，古丽提着剪子在藤下转了三圈。“根在我这儿，每一串果子都在他那头。我不想为点葡萄跟叔叔吵。你帮我看看藤是怎么爬过去的？”
 
 ## ev.thread.yarcan.c0
 
@@ -7431,7 +7487,7 @@ stamps:
 
 ## ev.thread.aden_return.body
 
-船主把末桶算作给穷人的施舍，却记在自己名下。
+那只眼睛是船主家的记号。穷人提着空罐等在船尾，水桶旁的牌子写着船主的大名。萨利赫把欠账簿翻开。“我也愿意送他们一桶，可这位好心人还欠我们每人一桶的钱呢。”
 
 ## ev.thread.aden_return.c0
 
@@ -7449,7 +7505,7 @@ stamps:
 
 ## ev.thread.aden.body
 
-萨利赫靠挑水供弟弟念书。“船上签收十桶，只付九桶的钱。”
+萨利赫挑水供弟弟念书，今天把交货的字据拿给弟弟练字，才发现船上签收十桶，只付九桶的钱。“我去讨，他们指着末桶上那只眼睛，叫我去问好心的船主。你能替我作个见证吗？”
 
 ## ev.thread.aden.c0
 
@@ -7511,7 +7567,7 @@ stamps:
 
 ## ev.thread.axuma.body
 
-塞拉新分了家。“我的蜂跟姐姐过日子去了。”
+姐妹俩分家时，姐姐要了草地，塞拉要了蜂箱。今天一早，蜂群竟跟着姐姐的草篓上了集市。“姐站在石碑后头，动也不敢动。替我请人让条路，我得弄明白蜂箱里少了什么。”
 
 ## ev.thread.axuma.c0
 
@@ -7573,7 +7629,7 @@ stamps:
 
 ## ev.thread.cail.body
 
-孤儿罗摩领你看马厩。“马都有毯子，怎么还抢我的？”
+孤儿罗摩给上岸的马添草，夜里就裹着旧毯睡在厩门边。今早醒来，毯子又不见了，地上一撮灰马毛。“这些马一头一条新毯，怎么偏来抢我的？帮我找找，今晚我还得睡呢。”
 
 ## ev.thread.cail.c0
 
@@ -7591,7 +7647,7 @@ stamps:
 
 ## ev.thread.cail.c1.end
 
-一匹灰马叼走毯子往海边跑。
+守到退潮，那匹灰马从草垛后拖出罗摩的毯子，叼着一角往海边跑。
 
 接着去「搁浅的驳船」。
 
@@ -7617,7 +7673,7 @@ stamps:
 
 ## ev.thread.calatu_return.body
 
-从这里看得见浅滩，也看得见父亲手里两块布，一红一白。
+山腰台地上，浅滩黄澄澄的一大片。晒布人送来了白布。父亲在船头一手举红，一手举白，指着两边水道，等玛琳替他认一认。
 
 ## ev.thread.calatu_return.c0
 
@@ -7635,7 +7691,7 @@ stamps:
 
 ## ev.thread.calatu.body
 
-领港人的女儿把嗓子喊哑了。“爹在船上，听不见！”
+玛琳站在岸上，冲进港的船喊哑了嗓子。“我爹在船上引路。昨晚这边堆起一片新沙，他从船上看不见。约好我举白布就让他慢下来，再换红布指给他看哪儿浅。偏偏白布叫人收去洗了！”
 
 ## ev.thread.calatu.c0
 
@@ -7697,7 +7753,7 @@ stamps:
 
 ## ev.thread.cambaet.body
 
-钻珠匠迪帕跪在泥里。“这盘红珠是全家一个月的活。”
+一辆板车擦着钻珠匠迪帕的摊子过去，整盘红珠翻进泥水沟里。“全家钻了一个月才钻完！沟底通海，水一退全得冲走。快帮我拦住。咦，怎么又是这个坑？”
 
 ## ev.thread.cambaet.c0
 
@@ -7759,7 +7815,7 @@ stamps:
 
 ## ev.thread.coilum.body
 
-曼妮替病父发工钱。“收过钱的再排一次，我可认不清这些脸。”
+曼妮替病父给码头工人发钱，手里只有一根打了结的计工绳。“爹说每人干完一趟打一结。掌柜却说领过钱的都赶走。那几个掌心还沾着铜绿，怎么又来排了？你陪我去船边核一核。”
 
 ## ev.thread.coilum.c0
 
@@ -7821,7 +7877,7 @@ stamps:
 
 ## ev.thread.dongola.body
 
-塔拉出嫁时分到一棵树。“河改道，我的树如今归谁？”
+塔拉出嫁时，爹在陪嫁的枣树上刻了她的名字。河水改道后，两岸的兄弟都说替她收了枣，却谁也没送来。“一棵树怎能分在两岸？你陪我去看看，这些年到底谁在吃我的枣。”
 
 ## ev.thread.dongola.c0
 
@@ -7883,7 +7939,7 @@ stamps:
 
 ## ev.thread.dufar.body
 
-采香人哈娜捡起一粒乳香。“我娘留的树，今年怎么只出沙子？”
+哈娜捡起树下最后一粒完整的乳香，裙摆上全沾着淡黄的沙粒。“娘从前带我来，树底下一捡一把。如今这些树怎么只出沙子？商人在等今年头一批货，劳你替我把这点碎末也带去闻闻。”
 
 ## ev.thread.dufar.c0
 
@@ -7945,7 +8001,7 @@ stamps:
 
 ## ev.thread.esher.body
 
-奥马尔替叔父养牲口。“牛不吃了。叔叔说我偷了最肥的鱼。”
+奥马尔替叔父养牛，天天从右边晒席收一筐鱼干拌草。今天牛闻了就走，叔父掂了掂筐，说最肥的几条让他偷吃了。“你瞧，连隔壁的牛都馋得伸长脖子。拿这筐试试，看它肯不肯吃。”
 
 ## ev.thread.esher.c0
 
@@ -7989,7 +8045,7 @@ stamps:
 
 ## ev.thread.maabar_return.body
 
-哥哥在隔船替伤了手的朋友开贝。朋友靠在他背后打盹，盖着他的衣服。
+顺着搭在隔船的绳子望去，哥哥正帮朋友开贝。“他划伤了手，我还没下水就过来帮忙了。两条船上都叫了我的名字，我还以为你听见了。”朋友靠着他打盹，身上盖着他的衣服。
 
 ## ev.thread.maabar_return.c0
 
@@ -8007,7 +8063,7 @@ stamps:
 
 ## ev.thread.maabar.body
 
-帕尔第一次随兄下海。“我先上来了。他的石头怎么还在船上？”
+帕尔头回跟哥哥出海采珠，两人各带一块坠脚的石头，约好出水就在船头碰面。帕尔抱着湿绳探头看水。“我先上来的。哥哥那块石头还干着，他从哪条船下的水？劳你快替我喊一声。”
 
 ## ev.thread.maabar.c0
 
@@ -8051,7 +8107,7 @@ stamps:
 
 ## ev.thread.mecha_return.body
 
-儿子正握着一截空绳。萨法早晨借走了杯子。
+井边有个年轻人攥着一截空绳。“我明明写了，找挂着蓝杯的井！”萨法一拍自己腰间的杯子。“糟了，今早我爹忘带杯子，我借走了。”
 
 ## ev.thread.mecha_return.c0
 
@@ -8069,7 +8125,7 @@ stamps:
 
 ## ev.thread.mecha.body
 
-萨法给父亲送水已有十年。“有位老太太坐在这儿等儿子，可她说的巷子我没听过。”
+萨法给父亲送了十年水，自认熟悉附近每条巷子。今早却有个老太太拿着儿子的信等在路口，指着一句外乡话直摇头。“她儿子约她到这儿碰头。我只听懂一个‘蓝’字。你能替我们问问路吗？”
 
 ## ev.thread.mecha.c0
 
@@ -8131,7 +8187,7 @@ stamps:
 
 ## ev.thread.medina.body
 
-年轻的园丁摊开父亲编的席子。“昨夜借出去一张，今天还回三张。”
+园丁哈立德在门边摊开三张席子。“昨晚有人来借爹编的席子，给病人垫背。只借一张，今天门口却多出三张，四角还全打了孔。你能帮我找找昨晚那队客人吗？他们怕是落了东西。”
 
 ## ev.thread.medina.c0
 
@@ -8193,7 +8249,7 @@ stamps:
 
 ## ev.thread.melibar.body
 
-拉妮靠晒胡椒赎回了家里的地。“下雨了，楼下却说屋里掉胡椒。”
+拉妮靠晒胡椒赎回了家里的地，今天头回请街坊来吃饭。外头一下雨，楼下就有人拿锅盖来告状。“说我把胡椒往他们碗里撒。可晒席早卷好了，哪儿来的？帮我接着点，别都掉进鱼汤里。”
 
 ## ev.thread.melibar.c0
 
@@ -8237,7 +8293,7 @@ stamps:
 
 ## ev.thread.semenat_return.body
 
-老人捧出巴掌大的木船。失踪的长子小时候亲手做的。
+老人掀开箱盖，捧出巴掌大的木船。“你伯父小时候削的，连帆都是他自己缝的。他的大船要是也这么好认，我哪用天天去码头挨个问。”
 
 ## ev.thread.semenat_return.c0
 
@@ -8255,7 +8311,7 @@ stamps:
 
 ## ev.thread.semenat.body
 
-德维给祖父串花。“他说要一条够绕船一周的。家里只剩这点。”
+祖父年年这天都去港口等大儿子的船，今年头回叫德维串条花环，说要够绕船一圈。她把篮底翻给你看。“伯父出海那年我还没出生，谁也说不清船有多大。你替我量量，得再讨多少花？”
 
 ## ev.thread.semenat.c0
 
@@ -8317,7 +8373,7 @@ stamps:
 
 ## ev.thread.tana.body
 
-守仓人维贾原是歌手。“今夜女儿成亲，我一张嘴就打喷嚏。”
+守仓人维贾从前是歌手。今夜女儿成亲，他坐在仓门口练了一早晨，唱到“闺女呀”就打喷嚏。他从胡子里拈下一团白絮。“别叫她以为爹在哭。劳你帮我找找，哪包棉花漏了？”
 
 ## ev.thread.tana.c0
 
@@ -8361,7 +8417,7 @@ stamps:
 
 ## ev.thread.maldive_return.body
 
-小妹拿贝钱试新绳，旧袋子却漏了。绳上系着第一位买主的木牌。
+小妹两手攥紧新绳。“买主怕绳子下水就散，叫我吊点沉东西试试。绳子好好的，袋底却开了！”绳头还系着买主订货的木牌。
 
 ## ev.thread.maldive_return.c0
 
@@ -8379,7 +8435,7 @@ stamps:
 
 ## ev.thread.maldive.body
 
-阿米娜带大三个妹妹。“小妹说要自己挣钱，怎么把我一袋贝钱倒海里了？”
+阿米娜带大三个妹妹，小妹近来学着搓椰绳，夸口今天起就能自己挣钱。她刚走，浅滩上就漂起阿米娜装贝钱的袋子。“她借去时说只用一会儿。快帮我看看，怎么连我明天买米的钱都下海了？”
 
 ## ev.thread.maldive.c0
 
@@ -8441,7 +8497,7 @@ stamps:
 
 ## ev.thread.chamba.body
 
-象夫的女儿守着空筐。“这头象是我奶奶养大的。今天连蔗都不要。”
+象夫的女儿莉莎守着一只空筐，脚边散了一地甘蔗。“奶奶养大的这头象，隔着院墙都能闻见蔗味。今天却把蔗从筐里全挑出来了，吃也不吃，直往林子那头瞧。劳你帮我腾条路，看她要带我们去哪儿。”
 
 ## ev.thread.chamba.c0
 
@@ -8485,7 +8541,7 @@ stamps:
 
 ## ev.thread.java_major_return.body
 
-船主留下整袋米抵伙食费，搬夫们守着生米饿了一天。
+搬夫从跳板底下拖出一袋生米，袋上写着“抵饭钱”。“船主说你见了米就知道怎么办。我们守着它饿了一天，连生火的锅都没一口。”
 
 ## ev.thread.java_major_return.c0
 
@@ -8503,7 +8559,7 @@ stamps:
 
 ## ev.thread.java_major.body
 
-苏里刚从船厨改行摆摊。“船说走就走，这锅饭卖给谁？”
+苏里头一天上岸摆饭摊，老船主就订了一锅饭，说给卸货的人吃，钱找船上的账房领。饭熟了，船却走了。“这些人还在码头搬箱子呢。你帮我叫他们来，还是先去找账房问问，饭钱给谁了？”
 
 ## ev.thread.java_major.c0
 
@@ -8547,7 +8603,7 @@ stamps:
 
 ## ev.thread.pentam_return.body
 
-一串椰壳还连着半截渔网，断绳上挂着姨母的铜镯。
+椰壳下拖着半截渔网，断绳上还挂着姨母的铜镯。姨母划船赶来，老远就举起空手腕。“收网时缠住了，我一割绳，镯子跟着掉下去。怎么把浮标也割走了！”
 
 ## ev.thread.pentam_return.c0
 
@@ -8565,7 +8621,7 @@ stamps:
 
 ## ev.thread.pentam.body
 
-达拉跟姨母摆渡。“昨天还在东边的礁，今天跑到西边去了！”
+达拉跟姨母摆渡，天天认准一串椰壳绕开东边的暗礁。今天椰壳却浮在西边水道正中。“姨母天不亮就去收网了。她回来还得从这儿过。你帮我拦拦船，得弄清是礁挪了，还是浮标跑了。”
 
 ## ev.thread.pentam.c0
 
@@ -8609,7 +8665,9 @@ stamps:
 
 ## ev.thread.p0_000.body
 
-码头上，尼科洛卖掉最后一包货，扛钱的脚夫还没来得及歇口气，他弟弟已经领着珠宝商上了船。
+君士坦丁堡的码头上，账房拿一把沉甸甸的铜钱给你掂。“照这分量，赚得越多，越得多雇条船。你猜波罗兄弟当年怎么走的？”
+
+他指着船说起旧事。尼科洛刚卖掉最后一包货，脚夫还没歇气，他弟弟已经领着珠宝商上船了。
 
 ## ev.thread.p0_000.c0
 
@@ -8625,7 +8683,9 @@ stamps:
 
 ## ev.thread.p0_001.body
 
-一根线从索尔达亚牵到别儿哥帐下。说书人拿手指压住来路。
+说书人在毡上拉了根线，从索尔达亚一直牵到别儿哥帐下。“波罗兄弟带来的珠宝在这儿换了好价钱。够回威尼斯过好日子了吧？”
+
+他用手指压住来路，示意你牵线试试。
 
 ## ev.thread.p0_001.c0
 
@@ -8641,7 +8701,9 @@ stamps:
 
 ## ev.thread.p0_002.body
 
-客舍里，一个使者听见威尼斯人用当地话还价。兄弟俩已经困在这里三年。
+布哈拉的店主指给你看一张长桌。“听说波罗兄弟当年让战事堵在这城里，住满了三年，连还价都不用通译了。”
+
+有一天，邻桌一个要去见大汗的使者听出了他们的威尼斯口音，端着自己的盘子过来了。
 
 ## ev.thread.p0_002.c0
 
@@ -8659,7 +8721,7 @@ stamps:
 
 ## ev.thread.p0_003.body
 
-兄弟俩答应跟使者走。驼夫说，算脚程可不能光数里数。
+店里的驼夫拿枣核排出使者东去的路。波罗兄弟跟着他，走完这一路，竟要备足一年的盘缠。你数数枣核，还差得远。驼夫把手伸进水碗里。“你只算了脚底下动的日子。”
 
 ## ev.thread.p0_003.c0
 
@@ -8675,7 +8737,7 @@ stamps:
 
 ## ev.thread.p0_004.body
 
-说书人把两个胡桃摆到大汗跟前，权当波罗兄弟。
+上都的说书人把两个胡桃摆在一只大碗跟前，权当波罗兄弟头一回觐见大汗。“两人远道而来，带着做买卖的本事。要是你坐在汗位上，开口先问哪样货值钱，还是先问他们老家谁做主？”
 
 ## ev.thread.p0_004.c0
 
@@ -8693,7 +8755,7 @@ stamps:
 
 ## ev.thread.p0_005.body
 
-大汗把话头转到教皇身上。席间有人等着听翻译。
+听完西方君王的事，大汗又问起罗马的教皇。说书人把两颗胡桃挪得几乎碰上了大碗。“这下说到教会的规矩，少说错一个字都难。你给我找找，席上谁替兄弟俩传话？”
 
 ## ev.thread.p0_005.c0
 
@@ -8711,9 +8773,9 @@ stamps:
 
 ## ev.thread.p0_006.body
 
-守灯人一眼认出纸角那盏灯。“这老头，还记得大汗的单子呢！一百位学者，外加一小瓶圣墓的灯油。”
+耶路撒冷，守灯人一眼认出了老书记画在纸角的小灯。“阿卡那位船主还想带一瓶圣墓的灯油回去？老书记常说，波罗兄弟替大汗跑的那趟差，可还得请一百位学者同行呢。”
 
-他把灯举高。油只剩个底了。
+他把灯举高。“今晚只剩个底。急着赶船，我给你封上一滴。要装满，得等明早添油。”
 
 ## ev.thread.p0_006.c0
 
@@ -8737,7 +8799,7 @@ stamps:
 
 ## ev.thread.p0_007.body
 
-兄弟俩辞行，手里多了一块金牌。马夫笑你盯着金子。
+说书人把一块描金的木片递给你演波罗兄弟。大汗要他们带信去见教皇，路上得换许多回马。你刚要把牌子往钱袋里塞，扮马夫的孩子就笑了。“拿稳了。你当是给你换马的钱？”
 
 ## ev.thread.p0_007.c0
 
@@ -8753,9 +8815,9 @@ stamps:
 
 ## ev.thread.p0_008.body
 
-“你这封信，送晚了。”阿卡的门房把信推回来。“收信人上月就过世了。”
+你替人从海那头带信到阿卡，送到本人手里，拿到签过字的回执，才能领回垫付的船钱。门房却把信退了回来。“晚了一步，收信人上月就过世了。”
 
-你还指望拿回执换船钱。门房瞧了眼信封。“波罗兄弟当年也在这儿碰过壁。他们从汗廷捎信回来，死的是教皇。”
+他瞧瞧信封。“波罗兄弟当年从汗廷捎信回来，也碰过这道难关。他们等的那位是教皇。后院的老书记还记着这事。”
 
 ## ev.thread.p0_008.c0
 
@@ -8783,9 +8845,9 @@ stamps:
 
 ## ev.thread.p0_009.body
 
-老书记从箱底翻出一页旧稿。“波罗兄弟等了两年，带着小马可回来，教皇的椅子还空着。使节只证明他们来过。我也只能替你写到这儿。”
+老书记翻出旧稿。“波罗兄弟等了两年，带着小马可回来，教皇的椅子还空着。使节只能证明他们来过。我也只能替你写到这儿。”
 
-他指指窗外的船。“不过，船主在等一瓶耶路撒冷的灯油。你替他跑一趟，船钱就有了。”
+他把笔尖悬在纸角。“窗外那条船的主人肯出十五银，托人从耶路撒冷捎一瓶圣墓的灯油。够你补船钱。我给守灯人画个记号？”
 
 ## ev.thread.p0_009.c0
 
@@ -8811,7 +8873,9 @@ stamps:
 
 ## ev.thread.p0_010.c0.end
 
-船主把钱数在你手里。老书记偏不肯走。“他们折回来以后还多带了两个人，你猜是谁？”
+船主接过封好的灯油，把十五银数在你手里。“老先生摇白布摇得那么急，我还当教皇又请他来追船了。”
+
+老书记把布叠好。“当年那条船折回来，还多带了两个人。你猜是谁？”
 
 接着去「同行的修士」。
 
@@ -8821,7 +8885,7 @@ stamps:
 
 ## ev.thread.p0_011.body
 
-新教皇派了两名修士随行。船家拿出一张短得可怜的同行名单。
+“两个修士。”老书记在纸上写下波罗父子和叔父的名字，又添了两笔。“新教皇派他们跟着去见大汗。可你看，后来那张名单怎么又只剩三个威尼斯人？”
 
 ## ev.thread.p0_011.c0
 
@@ -8837,7 +8901,9 @@ stamps:
 
 ## ev.thread.p0_012.body
 
-一家人走了三年半，迎面来了个骑手，开口就问马可长高了多少。马可扯了扯短了一截的衣袖。“你见过我？”
+客店里演到波罗一家带着教皇的信东行，马可和父亲、叔父已经走了三年半。迎面一个骑手开口就问马可长高了多少。
+
+少年把短了一截的衣袖往下一扯。“你见过我？咱们离汗廷还远着呢。”
 
 ## ev.thread.p0_012.c0
 
@@ -8855,7 +8921,9 @@ stamps:
 
 ## ev.thread.p0_013.body
 
-呈上信和灯油之后，大汗指了指尼科洛身后的年轻人。
+波罗兄弟把信和从耶路撒冷带来的灯油一并呈上。演大汗的人一手接过小瓶，一手指着尼科洛身后。“我送走了两个人，怎么回来了三个？”
+
+马可往父亲身边挪了一步，等他替自己开口。
 
 ## ev.thread.p0_013.c0
 
@@ -8871,7 +8939,7 @@ stamps:
 
 ## ev.thread.p0_014.body
 
-年轻的马可见大汗听完公事就皱眉。头一回出使，他多带了一本空册子。
+大都书摊上，抄手摊开一本空册。“马可头一回替大汗出使，多带了这么一本。他见过别的使者回来，只管报完公事就告退。大汗皱起眉头，追着问他们一路上都长着眼睛没有。”
 
 ## ev.thread.p0_014.c0
 
@@ -8879,7 +8947,7 @@ stamps:
 
 ## ev.thread.p0_014.c0.end
 
-沿途的风俗、怪事都记了进去。别的使者说完就走，他知道大汗还想听什么。
+抄手提笔画了两只水桶。“打个比方，公文上只写到了哪座城。他还会问，城里人门口都有河，为什么偏要划船去湖里打水。一路的风俗和奇事，够他回去讲上几晚了。”
 
 接着去「散不了的席」。
 
@@ -8889,7 +8957,9 @@ stamps:
 
 ## ev.thread.p0_015.body
 
-马可回朝复命，公事早说完了，侍从却迟迟收不了杯子。
+茶摊上有人学马可复命，先用一口茶的工夫把差事交代完，再学大汗叫住他。“回来！你说船上还住着一家老小。孩子学走路的时候，床是朝哪头摆的？”
+
+有人要收杯子，听客把茶盘一把按住。
 
 ## ev.thread.p0_015.c0
 
@@ -8905,7 +8975,7 @@ stamps:
 
 ## ev.thread.p0_016.body
 
-大汗舍不得放波罗一家走。偏有一位要远嫁的公主，陆路又走不通。
+刺桐的送亲船旁，水手说起旧事。波罗一家想回威尼斯，大汗总不肯放人。偏在这时，阔阔真公主要远嫁阿鲁浑，送亲队伍走陆路又过不去。“你猜，谁刚走过那条海路，正等个出门的由头？”
 
 ## ev.thread.p0_016.c0
 
@@ -8923,7 +8993,9 @@ stamps:
 
 ## ev.thread.p0_017.body
 
-船靠了岸，接亲的人却迟迟不来。阔阔真把预备见阿鲁浑时戴的耳坠摘下来，叫你先去岸上问个明白。
+船靠忽鲁谟斯，迎亲的人却迟迟不来。讲到波罗一家护送公主的这一段，船娘把一只耳坠递给你，要你充一回问路的使者。
+
+“阔阔真一路上就备着这对耳坠，想等见阿鲁浑时戴。你上岸问问，他怎么还没到？”
 
 ## ev.thread.p0_017.c0
 
@@ -8939,7 +9011,7 @@ stamps:
 
 ## ev.thread.p0_018.body
 
-鞋铺里讲着巴格达的老传说。哈里发读到经里说，一粒芥子那么大的信心就能移山。
+巴格达鞋铺里，师傅把一粒芥子放在掌心，给孩子们讲城里的老传说。“哈里发读到经里说，有这么大一点信心就能移山。他要是指着窗外那座山，叫人搬给他看呢？”
 
 ## ev.thread.p0_018.c0
 
@@ -8957,7 +9029,7 @@ stamps:
 
 ## ev.thread.p0_019.body
 
-传说中，众人守夜祷告，山影纹丝不动。一位主教在梦里得了指点。
+鞋匠把鞋钉一枚枚立在桌边，立到第八枚就停了。“只剩两天。传说人们夜夜祈祷，山影却纹丝不动。就在第八夜，一位主教梦见有人告诉他，城里还有个人能帮忙。”
 
 ## ev.thread.p0_019.c0
 
@@ -8975,7 +9047,7 @@ stamps:
 
 ## ev.thread.p0_020.body
 
-几位主教挤进小铺，请独眼鞋匠替全城人祈祷。
+几位主教照梦里的指点挨家寻找，总算找着了独眼鞋匠。小铺里连转身都难，大家挤在鞋楦旁，求他替全城祷告。讲故事的师傅放慢了手上的活。“换你坐这张凳子，敢接这么重的托付吗？”
 
 ## ev.thread.p0_020.c0
 
@@ -8993,7 +9065,9 @@ stamps:
 
 ## ev.thread.p0_021.body
 
-到了第十天，鞋匠跪在山前。铺里几个孩子争着讲结尾。
+鞋匠把桌上十枚鞋钉推到一块儿。“限期到了。传说那天，独眼鞋匠走到山前，跪下来祈祷。”
+
+几个孩子早分好了角色。哥哥扮哈里发，最小的紧抱一只大鞋楦，等着演那座山。
 
 ## ev.thread.p0_021.c0
 
@@ -9009,7 +9083,7 @@ stamps:
 
 ## ev.thread.p0_022.body
 
-香客说，三王从圣婴那里带回一个盒子，打开只有一块石头。
+一位香客捧着小匣给同行人讲三王的传说。三人带礼物去见圣婴，临走也得了个盒子。拆开层层包裹，里面只一块石头。“要是你带着这么重的东西走了几天，打开来一瞧，舍得再背一路吗？”
 
 ## ev.thread.p0_022.c0
 
@@ -9025,7 +9099,9 @@ stamps:
 
 ## ev.thread.p0_023.body
 
-茶客说起山中老人的花园。年轻人醒在流水与歌声中，再醒来却又到了园外。
+茶客把两只碗扣在桌上，底下藏了颗枣核。“我听来的山中老人那座花园，就是这么个谜。小伙子一觉醒来，身边有流水有歌声。再一觉，又回了山外。”
+
+他飞快调换碗的位置。“他自己找不到路，只晓得谁带他进去过。”
 
 ## ev.thread.p0_023.c0
 
@@ -9043,7 +9119,9 @@ stamps:
 
 ## ev.thread.p0_024.body
 
-说到旭烈兀围山，满桌人都等着听老人如何使出神通。
+茶客把藏着枣核的碗捧得老高，权当山堡。“故事传到旭烈兀围山，大伙都说，既然这位老人能把人送进乐园，总能给山上送点吃的吧？”
+
+桌边有人伸手去添枣，叫他轻轻挡了回去。
 
 ## ev.thread.p0_024.c0
 
@@ -9059,7 +9137,7 @@ stamps:
 
 ## ev.thread.p0_025.body
 
-牧人唱起成吉思汗求娶约翰长老女儿的故事。来使带回一番羞辱。
+牧人唱起成吉思汗向约翰长老家求亲的旧歌。唱到使者回来，另一人接腔，扮起拒婚的长老。来客手里的酒还没斟满，两位歌手已从一张毡子上站起来，各自退到火堆一边。
 
 ## ev.thread.p0_025.c0
 
@@ -9077,7 +9155,7 @@ stamps:
 
 ## ev.thread.p0_026.body
 
-成吉思汗请人占胜负。唱歌的人把两根草茎一左一右摆在毡子上。
+唱歌的人从毡上拾起两根草茎。“求亲不成，两家人马都已到了。歌里说，成吉思汗临战前想问问胜负，占卜的人就借了这么两根草。可别看漏了，我在这一根上写的是谁？”
 
 ## ev.thread.p0_026.c0
 
@@ -9095,7 +9173,7 @@ stamps:
 
 ## ev.thread.p0_027.body
 
-歌里两军相遇，扮约翰长老的歌手忽然住了口。
+歌唱到两军相遇，两位歌手轮流接唱，起初一句换一人，后来一个字也要抢。忽然，扮约翰长老的那位把自己的草茎搁在地上，闭了口。火边只剩一个人的声音。
 
 ## ev.thread.p0_027.c0
 
@@ -9111,7 +9189,7 @@ stamps:
 
 ## ev.thread.p0_028.body
 
-从和林往北，地平线空得让人以为再没有什么可看。马可却记下了鸟。
+商人摊开一幅画到和林以北的地图。最后一处水草边上，竟画着半只鸟。“我以为纸够大了。马可记到草原尽头，偏又添上一种海东青，说它每到夏天还要往北去。”
 
 ## ev.thread.p0_028.c0
 
@@ -9127,7 +9205,7 @@ stamps:
 
 ## ev.thread.p0_029.body
 
-马夫把两封信捧到你面前。乃颜约海都一道起事，还敢走官驿？
+上都驿舍有人演乃颜起兵的旧事，马夫把两封信捧到你面前，要你演今夜当值的驿卒。“这封约海都一道起事，那封是回话。敢把这样的信送进大汗的官驿，来人胆子不小啊。”
 
 ## ev.thread.p0_029.c0
 
@@ -9145,7 +9223,7 @@ stamps:
 
 ## ev.thread.p0_030.body
 
-一夜之间，驿里的马全没了。你的行李还挂在槽边。
+驿丞叫你守着乃颜那两封抄信，天亮送往下一站。你把行李挂在马槽边，打了个盹。再睁眼，槽里草料还是满的，连马带鞍却一副都没了。后院传来马夫压着嗓子的吆喝。
 
 ## ev.thread.p0_030.c0
 
@@ -9163,7 +9241,7 @@ stamps:
 
 ## ev.thread.p0_031.body
 
-溃兵挤进驿院，争说战场上有座会走的楼。
+驿院里挤进几个从战场逃回来的人。有人要水，有人拉着马夫说亲眼见一座楼朝乃颜的旗子走过去。马夫直摇头。“人还能逃，楼怎么走？先给他找条凳子，叫他喘口气再讲。”
 
 ## ev.thread.p0_031.c0
 
@@ -9181,7 +9259,7 @@ stamps:
 
 ## ev.thread.p0_032.body
 
-乃颜伏诛，有人拿他旗上的十字取笑同桌的教徒。
+驿院晚饭时传来乃颜被处死的消息。有人提起他旗上缝着十字，竟拿同桌的基督徒取笑。那人捧着碗要走，门口忽然响起传令官的声音。“关于这面旗，大汗有话。”
 
 ## ev.thread.p0_032.c0
 
@@ -9197,7 +9275,7 @@ stamps:
 
 ## ev.thread.p0_033.body
 
-城门外挤满了等大汗凯旋的人。有人愿出钱买你的位置。
+听说大汗亲自领兵打败乃颜，城门外挤满了迎接车驾的人。你占着块垫脚的石头，有人捏着钱来买。身后一个孩子却急得直拽娘的袖子。“你说他去了那么远，怎么你都看得见，我还看不见？”
 
 ## ev.thread.p0_033.c0
 
@@ -9215,7 +9293,7 @@ stamps:
 
 ## ev.thread.p0_034.body
 
-一个军官拿着旧牌来找你，说领赏得先交还它。
+凯旋回来，军官领赏却得先交还腰牌。他把磨得发亮的旧牌搁在你手心。“靠它领兵这么多年，昨天还好端端的，今早库吏说用不得了。陪我看看，功劳簿上可还有我的名字？”
 
 ## ev.thread.p0_034.c0
 
@@ -9233,7 +9311,7 @@ stamps:
 
 ## ev.thread.p0_035.body
 
-昨日替你看包的宿卫今天又不在。
+昨天不许带包进门，一名宿卫替你收了，叫你回来报第四班。今早守门的人全换了。你从早等到晌午，卖饭的见你还在，拿汤勺往旁边一指。“第四班可没这么快轮回来。去问交班的铺子。”
 
 ## ev.thread.p0_035.c0
 
@@ -9251,7 +9329,7 @@ stamps:
 
 ## ev.thread.p0_036.body
 
-宫宴上，你刚端起酒壶，侍者便往下指。
+宫宴上，你替邻座递酒，隔着桌子只瞧见下首那位客人举起的杯沿。你把壶嘴往金光闪闪的地方一挪，侍者赶忙往下指，自己也弯了腰。“再低点儿看，那金边是谁的？”
 
 ## ev.thread.p0_036.c0
 
@@ -9269,7 +9347,7 @@ stamps:
 
 ## ev.thread.p0_037.body
 
-正月来贺岁，门房偏偏拦住你那匹枣红马。
+正月入城贺岁，同行的人赶着一队还没披挂的马，门房单把你的枣红马拦下来。你给他看鞍上的礼物，他连连摆手。“礼尽管带进去。等那一队过来，你看看今儿是什么日子。”
 
 ## ev.thread.p0_037.c0
 
@@ -9287,7 +9365,7 @@ stamps:
 
 ## ev.thread.p0_038.body
 
-裁缝急着追回你送错的袍子。明天一万多人得穿同色。
+送衣的车才停稳，裁缝就追上来，气喘得一句话分了三回说。“明天一万多人得穿同色的袍子。你刚才送进去的，偏偏是下回穿的颜色。趁还没分下去，快替我换回来！”
 
 ## ev.thread.p0_038.c0
 
@@ -9303,7 +9381,9 @@ stamps:
 
 ## ev.thread.p0_039.body
 
-送冬贡的人把一张张兽皮摊到你面前。收货的小吏提笔就要记一笔欠账。“肉呢？”赶车的气得直拍车辕。
+赶车人把冬贡的兽皮一张张铺开，小吏问他要肉，提笔就要记欠账。“从我家一路运肉过来，等到这儿，您还肯吃吗？”
+
+赶车人请你翻开行程簿。小吏那张单子上，恰好也有一栏填远近。
 
 ## ev.thread.p0_039.c0
 
@@ -9321,7 +9401,7 @@ stamps:
 
 ## ev.thread.p0_040.body
 
-春猎散了。一只走失的鹰落在你的车篷上。
+春猎的人散尽了，一只鹰偏在你的车篷上安了家。它一脚踩着你留作晚饭的肉，另一只脚上系着块小牌。车夫不让你靠近。“找丢马的、丢狗的都往那顶帐篷去。也许他们认得这块牌。”
 
 ## ev.thread.p0_040.c0
 
@@ -9339,7 +9419,7 @@ stamps:
 
 ## ev.thread.p0_041.body
 
-你要送一批冰，买主却跟着大汗走了。
+你替人送一车冰，问到大都，买主跟着大汗出了猎。赶到猎场，又听说他要去避暑了。车底一路滴水，脚夫递来一本翻得起毛的历书。“别再追车辙了。算算这时候宫里的人都在哪儿。”
 
 ## ev.thread.p0_041.c0
 
@@ -9355,7 +9435,7 @@ stamps:
 
 ## ev.thread.p0_042.body
 
-阿合马死后，城门边到处有人盘问。一个巡夜的认出你手里那本更簿。“那晚，是谁说太子回来了？”
+昨晚更夫急着去换班，把记着夜里谁进出城门的更簿寄在你这儿。今早阿合马遇害的消息传开，守门人一眼认出你手里的册子。“那晚有人说太子回城，门才开的。上头写没写，是谁来传的话？”
 
 ## ev.thread.p0_042.c0
 
@@ -9373,7 +9453,7 @@ stamps:
 
 ## ev.thread.p0_043.body
 
-一张桑皮钞裂了两半，摊主连你的货也扣了。
+摊主和你各执一角，一张旧桑皮钞从折痕处裂成了两半。他赶紧把货按住。“半张谁敢收？凑齐了去问换钞的，认得出上头的印，兴许还能换张新的。我替你看着货。”
 
 ## ev.thread.p0_043.c0
 
@@ -9391,7 +9471,7 @@ stamps:
 
 ## ev.thread.p0_044.body
 
-你替外任的朋友催问委任书，书吏叫你别去宫门。
+朋友听说要外放做官，连行李都打好了，却一直等不到委任书。你替他去宫门打听，书吏拦住你。“听说大汗点个头就行，你就直奔这儿来了？先去数数我们署里那排椅子。”
 
 ## ev.thread.p0_044.c0
 
@@ -9407,7 +9487,7 @@ stamps:
 
 ## ev.thread.p0_045.body
 
-桥上响铃，你正要拦一个跑得气喘的人问路。
+桥上人听见背后响铃，纷纷贴着栏杆站。你正想拦住那个跑得上气不接下气的人问路，桥头另一个人却已经伸手来接东西。“劳驾，把中间让出来！他这封信一刻都停不得。”
 
 ## ev.thread.p0_045.c0
 
@@ -9425,7 +9505,7 @@ stamps:
 
 ## ev.thread.p0_046.body
 
-灾后点户，里正只问收成。寡妇拉住你，指着空栏。
+灾后登记损失，里正挨家问少收了几袋谷。寡妇指指空牛栏。“我靠给人犁地糊口，地是别人的，死的那头牛才是我的。你替我看看，他册上有没有地方写这个？”
 
 ## ev.thread.p0_046.c0
 
@@ -9443,7 +9523,7 @@ stamps:
 
 ## ev.thread.p0_047.body
 
-官道两边种着树，过了沙地却突然断了。
+车夫说只要跟着两排树走，闭着眼也能找到官道。刚进沙地，两排树忽然断了，车辙也分成好几股。他跳下车，装作去扶歪了的车辕。“你眼神好，前头那几堆石头，是不是隔得一样远？”
 
 ## ev.thread.p0_047.c0
 
@@ -9459,7 +9539,7 @@ stamps:
 
 ## ev.thread.p0_048.body
 
-丰年谷贱，粮仓却还在买。同行笑你白跑一趟。
+丰年里谷价一跌再跌，市上没人肯接最后一车。同行笑你往粮仓跑也是白费脚力，仓门前却还有人支着秤。仓吏冲你招手。“去年闹荒，你上哪儿排队买的便宜谷子，还记得吗？”
 
 ## ev.thread.p0_048.c0
 
@@ -9475,7 +9555,7 @@ stamps:
 
 ## ev.thread.p0_049.body
 
-领粮的小孩伸出五根指头，又怯怯地添了一根。
+施粮的人按家里吃饭的人头发米。轮到个小男孩，他伸出五根指头，又怯怯地添了一根。“她还没吃过饭，只喝过奶。你替我问问，这一根该不该算？”
 
 ## ev.thread.p0_049.c0
 
@@ -9493,7 +9573,7 @@ stamps:
 
 ## ev.thread.p0_050.body
 
-两个星家各卖你一本历，同一天，一本说晴，一本说雨。
+你要挑一天晒货，两位星家各递来一本历书。翻到今天，一本说晴，一本说雨。两人都催你买，卖伞的却往檐下挪了条凳子。“坐吧。等会儿再看哪家舍得照原价卖。”
 
 ## ev.thread.p0_050.c0
 
@@ -9511,7 +9591,7 @@ stamps:
 
 ## ev.thread.p0_051.body
 
-主人赶开一条狗，又端了饭出去，说起人死以后还能托生。
+一条瘦狗循着炖肉味钻进来，主人拿勺把它赶出门，转身却又盛了满满一碗送出去。“我舅舅生前，隔两条街都能闻出我家开饭。你听没听过，人走了以后还能托生？”
 
 ## ev.thread.p0_051.c0
 
@@ -9529,7 +9609,7 @@ stamps:
 
 ## ev.thread.p0_052.body
 
-出了涿州，路分成两股。你跟同伴各走了一段，才发现栓在两匹驮马之间的绳子绷直了。
+出涿州时同伴把两匹驮马拴在一起，怕后头那匹见了青草就跑。到岔口，他往东牵，你循着卖葡萄人指的方向往西走。直到绳子绷直，两人才停下来。“他说沿着葡萄园走就有地方住，哪边能看见架子？”
 
 ## ev.thread.p0_052.c0
 
@@ -9545,7 +9625,7 @@ stamps:
 
 ## ev.thread.p0_053.body
 
-从太原来的客人催你收起猎犬。路边明明连道墙也没有。
+猎犬从车底钻出来追兔子，太原来的客人赶紧催你收绳。路旁没有墙，也没人看守，他却站在一块石头前不肯再往前挪。“这狗认得兔子，可不认得谁的名字写在猎册上。”
 
 ## ev.thread.p0_053.c0
 
@@ -9563,7 +9643,7 @@ stamps:
 
 ## ev.thread.p0_054.body
 
-牧童和你打赌，约翰长老俘了金王，给他派过什么活？
+牧童正把一头离群的牛往回赶，听见有人讲金王的传说，立刻挤过来。“约翰长老俘了金王，给他派过什么差事？猜对了，饼还你。先说好，你得看着我干完这趟活再猜。”
 
 ## ev.thread.p0_054.c0
 
@@ -9579,7 +9659,7 @@ stamps:
 
 ## ev.thread.p0_055.body
 
-往吐蕃去的客人翻遍你的货箱，黄金摆在眼前也不要。
+往吐蕃去的客人替山里的亲友挑礼物，翻遍货箱，金子也没多看一眼。他用指尖在颈下比了比。“我要一串红的，跟树枝一样分杈，偏偏长在海里。你从海边来，见过吗？”
 
 ## ev.thread.p0_055.c0
 
@@ -9595,7 +9675,7 @@ stamps:
 
 ## ev.thread.p0_056.body
 
-缅王要报复大汗，象夫今夜就得走。他的小女儿还在渡口等。
+渡口有人唱起缅王发兵的旧事。唱到象夫奉命连夜出发，小女儿还牵着他的衣角不肯松手。演象夫的人向你欠了欠身。“劳你送她回去。她认得我这头象，左耳缺了个角。”
 
 ## ev.thread.p0_056.c0
 
@@ -9613,7 +9693,9 @@ stamps:
 
 ## ev.thread.p0_057.body
 
-渡口那孩子指给你看，回来的象背上没人。
+渡口的歌唱到象群从战场上跑散了。小姑娘忽然拉住你。“你看，左耳缺了个角，那是爹的象。”
+
+象背上空着，牵象的绳子断了一截，地上除了象脚印，还有一行拖着走的人脚印。
 
 ## ev.thread.p0_057.c0
 
@@ -9629,7 +9711,7 @@ stamps:
 
 ## ev.thread.p0_058.body
 
-从交趾方向来的客人请你替他画只鸟，却没带布。
+从交趾方向来的客人请你照着船头的鸟画个样子，偏偏没带一寸布。他卷起衣袖，转了半天脖子也看不见肩后那朵花。“画小些。得让它刚好停在这根枝上。”
 
 ## ev.thread.p0_058.c0
 
@@ -9647,7 +9729,7 @@ stamps:
 
 ## ev.thread.p0_059.body
 
-船娘考你，城里老人说百眼之人才能取江南，一个人哪来百只眼？
+船娘叫客人猜江南旧事。“城里老人讲，当年有人断言，得等长着一百只眼的人来，江南才会换主人。可带兵进城那位，明明也只长了两只。你把他名字念给我听听？”
 
 ## ev.thread.p0_059.c0
 
@@ -9655,7 +9737,7 @@ stamps:
 
 ## ev.thread.p0_059.c0.end
 
-伯颜。船娘笑了，把老传言里那一场改朝换代讲给一船人听。
+“伯颜。百眼。”船娘把两个音挨着念了一遍。“据说当初听这话的人，还笑世上找不出这么张脸。等军队到了城边，问起主帅的名字，才有人把旧话又翻出来。”
 
 接着去「一城两种水」。
 
@@ -9665,7 +9747,7 @@ stamps:
 
 ## ev.thread.p0_060.body
 
-茶坊学徒连桶带扁担塞给你。你刚要往河埠下，他急得一把捞住桶把。“上回我图近，师父叫我把整缸水都挑回去了。”
+茶坊学徒连桶带扁担塞给你。你刚要往河埠下，他急得一把捞住桶把。“上回我图近，师父叫我把整缸水都挑回去了。客人在楼上喝茶，一低头就能看见河里在洗什么。帮我撑趟船，得去湖心取水。”
 
 ## ev.thread.p0_060.c0
 
@@ -9683,7 +9765,7 @@ stamps:
 
 ## ev.thread.p0_061.body
 
-账房要你猜哪一项税入值得单列一页。你写了丝。
+账房请你替他誊税簿。余下几宗买卖，只有一样进项多得另占一整页。他拿咸菜压住折角让你猜。隔窗望出去，运丝船排满了河道，你便在纸头写了个“丝”字。
 
 ## ev.thread.p0_061.c0
 
@@ -9699,7 +9781,7 @@ stamps:
 
 ## ev.thread.p0_062.body
 
-东征的船遇了风。码头上，一个父亲拦住每个下船的人，问他儿子还活着没有。轮到你时，他摊开一张湿透的纸，指着墨里一处空白。
+东征的船队在去日本的路上遇了风。码头上，一个父亲拦住每个下船的人，打听儿子的下落。他指着漂到岛上的人名册。“雨把这行墨冲了。那小子写自己的名字，末笔总要拖得老长。你帮我问问，有谁见过？”
 
 ## ev.thread.p0_062.c0
 
@@ -9715,7 +9797,7 @@ stamps:
 
 ## ev.thread.p0_063.body
 
-过了两座小岛，领航人拒绝带你去罗斛腹地。
+过了两座小岛，你把探路的钱搁在领航人跟前，请他领你去罗斛腹地找卖金子的人。他把船头掉向海边一排木料堆。“要苏木，我能带你去挑。再往里走，多少钱我也不挣。”
 
 ## ev.thread.p0_063.c0
 
@@ -9739,7 +9821,7 @@ stamps:
 
 ## ev.thread.p0_064.c0.end
 
-树枝下挂着盛汁的罐子。困在这里的第五个月，你也分到一只。
+天亮，你跟他走进林子。树枝下挂着盛汁的罐子，昨晚那种叶子正盖着罐口。“天天问我船哪天能走，不如先给你留棵树。”困在这里的第五个月，你也分到一只罐子。
 
 ## ev.thread.p0_065.title
 
@@ -9747,7 +9829,7 @@ stamps:
 
 ## ev.thread.p0_065.body
 
-去锡兰的船上，孩子请你扮赶车人。戏里的王子头一回见到老人和死者。
+去锡兰的船上，孩子们排演听来的王子出游的故事，推你赶车。扮王子的孩子头一回见到老人和死者，拉住你手里的缰绳。“先别走。回了宫，我就不会老吗？”
 
 ## ev.thread.p0_065.c0
 
@@ -9763,7 +9845,7 @@ stamps:
 
 ## ev.thread.p0_066.body
 
-珠商要你把最大的一颗藏进出海的包袱。
+珠商从一把小珠里拈出最大的一颗，要你藏进出海的包袱。王家的买手从摊前走过，他赶忙合拢你的手。“到了海那头，兴许能卖个好价钱。先别让那位瞧见尺寸。”
 
 ## ev.thread.p0_066.c0
 
@@ -9781,7 +9863,7 @@ stamps:
 
 ## ev.thread.p0_067.body
 
-圣多马墓前的屋子堆满了稻谷，朝圣客只好睡在门外。
+圣多马墓旁，给朝圣客住的屋子堆满了稻谷。后来的人只好在门外铺席。守墓人卷起袖子。“我听过一桩跟这满屋稻子很像的旧事。来，咱俩抬一袋，我讲给你听。”
 
 ## ev.thread.p0_067.c0
 
@@ -9797,7 +9879,9 @@ stamps:
 
 ## ev.thread.p0_068.body
 
-船客画了两座岛，男人住一座，女人住另一座。你在图上画了条船。
+船客说听过一桩海上奇闻，蘸着茶水画出两座岛，男人住一座，女人住另一座。“两边也有夫妻，也生儿育女。”
+
+你替他在水迹中间添了条小船。掌舵的女人探过头来，等他说出航期。
 
 ## ev.thread.p0_068.c0
 
@@ -9813,7 +9897,7 @@ stamps:
 
 ## ev.thread.p0_069.body
 
-你送来朝圣行囊，王座旁却只有一位主教等着。
+讲朝圣旧事的人递给你一只行囊，叫你扮送行的仆人。袋上绣着国王的名字，里面是去耶路撒冷路上要用的衣物。你送到王座前，等着接行囊的却是位主教。他把一截线递给你。“得改几个字。”
 
 ## ev.thread.p0_069.c0
 
@@ -9829,7 +9913,9 @@ stamps:
 
 ## ev.thread.p0_070.body
 
-客栈闷得没法睡，主人叫你上屋顶把一张草席卷起来。
+客栈里闷得人睡不着。主人叫你上屋顶把一张草席卷起来，旁边客商一把抱紧铺盖。“我都热成这样了，还要收席子？”
+
+主人指指屋顶那座小塔。“白天挡沙，把进风的口子也蒙住了。”
 
 ## ev.thread.p0_070.c0
 
@@ -9845,7 +9931,7 @@ stamps:
 
 ## ev.thread.p0_071.body
 
-驼队停在界外。海都和也速答儿正在攻打自家亲戚的领地。
+驼队走到界外，老驼夫把两包同姓人家的货卸在地上。“托人捎货时还是一家子。如今海都跟也速答儿带兵打自家亲戚，收货的人分在两边。这张单子要过两边的关，你替我瞧瞧，该盖谁的印？”
 
 ## ev.thread.p0_071.c0
 
@@ -9863,7 +9949,7 @@ stamps:
 
 ## ev.thread.p0_072.body
 
-译官念完大汗对海都的责备，叫你搁笔。
+为查清路上能不能送货，你帮译官抄一封大汗责备海都的信。译官读到“顾念你我同宗”便叫停，自己却把余下那句看了两遍。“这信还得从亲戚家门前过。末一句，能空着吗？”
 
 ## ev.thread.p0_072.c0
 
@@ -9879,7 +9965,7 @@ stamps:
 
 ## ev.thread.p0_073.body
 
-阿八哈派儿子阿鲁浑守边。渡船的回执却全写着八剌的名字。
+船家拿一沓没收回钱的渡河凭据请你讨账。听说阿八哈派儿子阿鲁浑来守边，你正要去找他，翻开凭据一看，欠钱的却是对岸的八剌。“这几天两岸的人马都坐过我的船。你先去看看，回来的有谁。”
 
 ## ev.thread.p0_073.c0
 
@@ -9897,7 +9983,7 @@ stamps:
 
 ## ev.thread.p0_074.body
 
-庆功酒刚摆上，阿鲁浑收到父亲的死讯。
+八剌败退，阿鲁浑刚摆下庆功酒，还叫人给远方的父亲阿八哈留着首席。送信的人连尘土也顾不上拍，低声禀报阿八哈已经去世。你手里那壶酒还悬在首席的空杯上方。
 
 ## ev.thread.p0_074.c0
 
@@ -9913,7 +9999,7 @@ stamps:
 
 ## ev.thread.p0_075.body
 
-帖古迭儿把首领们召来。帘外马嘶一声，席上十几个人齐刷刷地扭过头去。
+新继位的帖古迭儿召来首领，等侄子阿鲁浑从边地回来的消息。席上有人问，要预备迎客的酒，还是备齐马鞍。帐帘外一声马嘶，十几个人同时扭过头来。
 
 ## ev.thread.p0_075.c0
 
@@ -9931,7 +10017,7 @@ stamps:
 
 ## ev.thread.p0_076.body
 
-另一头，阿鲁浑听说叔父到了，叫你再添一圈坐垫。
+赶路的马还喘着气，信使已把叔父迎面而来的消息报给了阿鲁浑。侍从才铺好几张坐垫，又被叫去请随行的老人。“都进来吧。父亲的位置让叔父坐了，这一趟，听听大家怎么说。”
 
 ## ev.thread.p0_076.c0
 
@@ -9949,7 +10035,7 @@ stamps:
 
 ## ev.thread.p0_077.body
 
-老臣主张立刻动身。两名使者却在门口等你替他们收拾文书。
+老臣在末座开口，劝阿鲁浑趁叔父还没站稳脚跟，立刻进军。门口等着抄凭信的两位使者却没有走。“马能先动身。哪怕两营碰上了，叔侄俩也还有话要带。”
 
 ## ev.thread.p0_077.c0
 
@@ -9965,7 +10051,7 @@ stamps:
 
 ## ev.thread.p0_078.body
 
-信使请你誊一份副本。开头还是问安，写到末尾连称呼都变了。
+两名使者要把阿鲁浑的信送进叔父营里，临走请你留个副本，免得答复回来时对不上。开头一句还问叔父起居，越到后面，字迹越重。末行那几个字，笔尖几乎划穿了纸。
 
 ## ev.thread.p0_078.c0
 
@@ -9991,7 +10077,7 @@ stamps:
 
 ## ev.thread.p0_079.c0.end
 
-只要活着，决不改口。你照实记下，阿鲁浑听完拂袖而去。
+两人把客套话都省了，这回倒说得一样。“帖古迭儿说，只要他还活着，就不会把王位交给侄子。”你照实记下，阿鲁浑听完拂袖而去。
 
 接着去「换主人」。
 
@@ -10001,7 +10087,7 @@ stamps:
 
 ## ev.thread.p0_080.body
 
-阿鲁浑败了。押送的人要你把客房从里面腾空。
+叔侄两军交战，阿鲁浑败了。押送的人指着驿舍最好的客房，叫你把桌椅全搬走，连砚台都不许留下。“昨儿那封要王位的信还在不在？带出去。今晚这间得从外头上锁。”
 
 ## ev.thread.p0_080.c0
 
@@ -10017,7 +10103,9 @@ stamps:
 
 ## ev.thread.p0_081.body
 
-孛合带着几位大臣深夜来见被囚的阿鲁浑。你被叫去掌灯。
+帖古迭儿赴宴去了，半夜来敲牢门的却是大臣孛合，身后跟着几位贵人。你提灯领路，阿鲁浑隔门喊道，“叔父还有什么吩咐？”
+
+孛合请你把灯挪近。“让他看清楚，今晚是谁给谁行礼。”
 
 ## ev.thread.p0_081.c0
 
@@ -10035,7 +10123,7 @@ stamps:
 
 ## ev.thread.p0_082.body
 
-阿鲁浑疑心是圈套，迟迟不肯跨出门。
+孛合已经向阿鲁浑俯身行过礼，牢门也开了。阿鲁浑一只脚跨过门槛，又收了回去。“叔父留下看守我的人呢？这院子里要有一把刀冲着我，我往哪儿逃？”
 
 ## ev.thread.p0_082.c0
 
@@ -10061,7 +10149,7 @@ stamps:
 
 ## ev.thread.p0_083.c0.end
 
-守关人把他扣下了。车里的叔父要去见刚脱身的侄子。
+文书上写着守关人扣下帖古迭儿的经过。帘后又叫了一遍。这回你听清了，车里的叔父盼着侄子还记得小时候那个称呼。
 
 接着去「撤掉一副碗」。
 
@@ -10071,7 +10159,7 @@ stamps:
 
 ## ev.thread.p0_084.body
 
-你替叔侄摆好饭，阿鲁浑却叫人把叔父带下去。
+昨夜被关在客房里的还是阿鲁浑。今天你给叔侄摆饭，坐在上首的是他，门边等着问话的成了叔父。帖古迭儿还没坐下，阿鲁浑就叫人把他带走。厨子悄声问你。“这副碗还留不留？”
 
 ## ev.thread.p0_084.c0
 
@@ -10089,7 +10177,7 @@ stamps:
 
 ## ev.thread.p0_085.body
 
-阿鲁浑受众人拥立。你接到新朝的第一封边信。
+众人拥立阿鲁浑。新印才蘸过头一回印泥，驿使就把一封边信递到你跟前。“又有人要送儿子去守边了。上回这路我跟着阿鲁浑走的。瞧瞧，这回该去接谁？”
 
 ## ev.thread.p0_085.c0
 
@@ -10105,7 +10193,7 @@ stamps:
 
 ## ev.thread.p0_086.body
 
-阿鲁浑死后，驿站备马等合赞回朝。
+阿鲁浑去世的消息传到驿站，马夫连夜备好了换乘的马，等他的儿子合赞从边地回朝。第一匹快马进门却没换马。信使把鞍袋往你手里一递。“拆开念吧。咱们好像白忙了一宿。”
 
 ## ev.thread.p0_086.c0
 
@@ -10123,7 +10211,7 @@ stamps:
 
 ## ev.thread.p0_087.body
 
-海合都死了，拜都的印刚送进驿站，你又得换一次。
+驿吏拿了三张公函来认印。头一张说海合都已死，第二张带着拜都的新印，第三张的印泥还沾手。他把新刻好的印样往柜里一丢。“这回先瞧清楚，合赞还守不守边？”
 
 ## ev.thread.p0_087.c0
 
@@ -10139,7 +10227,7 @@ stamps:
 
 ## ev.thread.p0_088.body
 
-船客口述海峡见闻，才说西岸有座灯塔就不说了。
+船客叫你替他画海峡图，说是好给东去的商人估脚钱。你画上西岸的灯塔，他却忽然住口，看着纸上空白的内陆直叹气。“光算海路倒容易。上岸以后这笔钱，该交给哪位汗呢？”
 
 ## ev.thread.p0_088.c0
 
@@ -10157,7 +10245,9 @@ stamps:
 
 ## ev.thread.p0_089.body
 
-旭烈兀与别儿哥都说边省归自己。船客在纸上涂了两遍。
+船客在纸背画出旭烈兀的地界，换个颜色，又画出别儿哥的。“这块边地，两位汗都说是自己的。”
+
+你刚替商人算好沿途的税钱，墨色未干。船客把图往窗边一推。“先看看，你打算从哪儿过？”
 
 ## ev.thread.p0_089.c0
 
@@ -10173,7 +10263,7 @@ stamps:
 
 ## ev.thread.p0_090.body
 
-别儿哥叫大家安心等三天。他说自己占理，人也更多。
+赶车人接了个送草料的活，想着送到营门就能收钱回家。别儿哥却让人等上三天，说自己占理，兵马也多，等着对面来回话。“他等得起，我这车牲口还得吃呢。你替我算算。”
 
 ## ev.thread.p0_090.c0
 
@@ -10191,7 +10281,7 @@ stamps:
 
 ## ev.thread.p0_091.body
 
-旭烈兀也召集了贵人。一个跑腿的请你记下到会的人。
+别儿哥的大营等着回话，旭烈兀也召集了贵人。跑腿的拿两面空白的纸请你帮忙。“一面记到会的人，一面记他们商量的答复。两边都催着要，劳你写得小些。”
 
 ## ev.thread.p0_091.c0
 
@@ -10209,7 +10299,7 @@ stamps:
 
 ## ev.thread.p0_092.body
 
-等到两军散去，你雇的车夫回来了，车里全是伤员。
+两军交战过后，你雇的车夫终于赶来，车上却躺满了伤员。他腾出一小块地方，一个裹着血布的人又顺着车轮滑了下来。“渡口还远。他要撑到那儿，得把腿平放着。”
 
 ## ev.thread.p0_092.c0
 
@@ -10225,7 +10315,7 @@ stamps:
 
 ## ev.thread.p0_093.body
 
-两个年轻人求脱脱为父亲讨回公道，指名要见那海。
+两个年轻人到脱脱帐前告状，说父亲的死要找那海讨个公道。脱脱已经派人去传那海来对质。天快黑了，回来那两匹马后头连个人影也没有。兄弟俩把缰绳递给你，想先听听答复。
 
 ## ev.thread.p0_093.c0
 
@@ -10251,7 +10341,7 @@ stamps:
 
 ## ev.thread.p0_094.c0.end
 
-那海不肯出面。回信上墨色未干，两边就开始征马了。
+使者把那海的回话学了一遍。“拿出兵来吓我，也要我亲自去听两个小子告状？”脱脱听完，命人备马。你写到最后一行，帐外已经在点数了。
 
 ## ev.thread.p0_095.title
 
@@ -10259,7 +10349,7 @@ stamps:
 
 ## ev.thread.p0_095.body
 
-平原上，两位告状的兄弟带人投了脱脱。你要找的亲友也跟来了。
+告状的兄弟带人投了脱脱。平原上多出几百顶一般颜色的帐篷，你怀里揣着一封家信，只知道收信的朋友也跟了来。送水人听你报了名字，拍拍桶沿。“跟我走。新到的人都得来我这儿领水。”
 
 ## ev.thread.p0_095.c0
 
@@ -10277,7 +10367,7 @@ stamps:
 
 ## ev.thread.p0_096.body
 
-两位首领各自训话，天亮就要交战。朋友问你能不能再等一会。
+两边营里传来训话声，天一亮就要交战。朋友拆了家信，读到母亲问他几时回去，向你借笔。“能再等一会儿吗？她认得我的字。哪怕只写一行，也比你替我捎句话强。”
 
 ## ev.thread.p0_096.c0
 
@@ -10295,7 +10385,7 @@ stamps:
 
 ## ev.thread.p0_097.body
 
-那海赢了。朋友家门前站着许多人，眼睛都盯着你手里的信。
+那海赢了。你把朋友没写完的回信带到他家门前，邻人围了上来。他母亲隔着人群认出信纸上的字，扶着门框，请你从头念一遍。“念慢些，少了半句的地方也别跳过去。”
 
 ## ev.thread.p0_097.c0
 
@@ -10311,7 +10401,7 @@ stamps:
 
 ## ev.thread.p1_000.body
 
-城门快关了，穷书生还蹲在门外等吉兆。你喊他三回，他只说：“再等等。”
+守门人讲起一位穷书生等吉兆的旧事，非要你演那个进城的人。城门快关了，书生还蹲在外头。“娘说，我进城前听见别人怎么称呼我，将来就做什么。求你别再叫我穷小子了。”
 
 ## ev.thread.p1_000.c0
 
@@ -10329,7 +10419,9 @@ stamps:
 
 ## ev.thread.p1_001.body
 
-跛足长老问你爱不爱赶路。你刚点了头，他就托你捎三声问好。
+跛足长老听你说爱赶路，把你刚扎好的行囊又按了回去。“我有三位故人，分住三个地方。见着一个，就替我道一声平安。”
+
+他把你手里的纸展开，笑着摇头。“地名写得下，画路可不够。”
 
 ## ev.thread.p1_001.c0
 
@@ -10345,7 +10437,7 @@ stamps:
 
 ## ev.thread.p1_002.body
 
-果园里演着阿布·雅各布点铜成金的戏。邻家姑娘借来的嫁妆还差一只盆。
+果园里演着阿布·雅各布点铜成金的传说。戏里邻家姑娘就要出嫁，家里借遍了嫁妆，还差一只盆。扮父亲的人向台下伸手。“铜的就行！等会儿帘子一落，可得记清楚，里头那道磕痕在哪边。”
 
 ## ev.thread.p1_002.c0
 
@@ -10361,7 +10453,7 @@ stamps:
 
 ## ev.thread.p1_003.body
 
-过高山的第三天，歇脚屋照例给行客备了饭。你揭开锅盖，只够盛一碗。门口又来个跛脚人。
+过高山的第三天，你照前两回的样子，进了石路旁敞着门的歇脚屋。桌上三只空碗，锅里只够盛一碗。正要找人问问还添不添饭，一个跛脚人扶着门框喘气，眼睛也盯着锅。
 
 ## ev.thread.p1_003.c0
 
@@ -10377,7 +10469,9 @@ stamps:
 
 ## ev.thread.p1_004.body
 
-残墙下一群孩子演成吉思汗的传说。演铁匠的孩子没人追随。
+布哈拉的残墙下，一群孩子在演听来的成吉思汗传说。轮到铁匠召集人马，演铁匠的小个子喊破了嗓子也没人来。
+
+“他们说得先请客才肯跟我走。我连张桌子也没有。”他盯上你膝头那包瓜干。
 
 ## ev.thread.p1_004.c0
 
@@ -10393,7 +10487,7 @@ stamps:
 
 ## ev.thread.p1_005.body
 
-去德里的路上，人群跟着一位即将殉夫的寡妇看热闹。她的姐妹停在路边。
+去德里的路上，鼓声一响，人群就跟着一位即将殉夫的寡妇往前涌。她妹妹停在路边，手里还攥着姐姐刚交给她的钥匙。有人挤过来问姐姐临走说了什么。她往后退了两步，已经退到沟边。
 
 ## ev.thread.p1_005.c0
 
@@ -10411,7 +10505,9 @@ stamps:
 
 ## ev.thread.p1_006.body
 
-德里的书记抄到一页旧王表，手一抖，纸角碎了。“四年。整整四年，骑马巡营的那位，名字叫油灯燎没了。”
+德里的书记抄到一页旧王表，纸角在手里碎了。“火燎了一个名字。前后两位之间整整四年，可不能空着。”
+
+旁边老马夫拿鞭梢点着空处。“那四年我在马厩里当差。骑马巡视军营的那位女王，谁还记得她的名字？”
 
 ## ev.thread.p1_006.c0
 
@@ -10429,7 +10525,9 @@ stamps:
 
 ## ev.thread.p1_007.body
 
-瓜廖尔戏班让你演守井的隐士。扮领主的人喝完水，跪下来求你准他扩井，在山上筑城。
+瓜廖尔戏班让你扮守井的隐士。提词的小孩叮嘱你，一定要给来人取个末尾带“帕尔”的名字，往后领地传给子孙，全看能不能留住这两个字。
+
+台上，喝过井水的领主已经跪下，请你准他扩井，在山上筑城。
 
 ## ev.thread.p1_007.c0
 
@@ -10447,7 +10545,7 @@ stamps:
 
 ## ev.thread.p1_008.body
 
-新来的远客失了女儿。宰相案头搁着两封公文，一封记粮秣，一封报丧。苏丹远在十站之外。
+新到德里的远客失了女儿，身边连个能帮着料理葬事的亲人都没有。宰相案头两封公文，一封记粮秣，一封替远客报丧。送急信的已经到了门口。苏丹还隔着十站路，明早就要下葬，哪封先走？
 
 ## ev.thread.p1_008.c0
 
@@ -10465,7 +10563,9 @@ stamps:
 
 ## ev.thread.p1_009.body
 
-德里新任法官说自己不通本地话，所习教法也与此地不同。苏丹给他两名学者做副手。“签文书的，还是你。”
+德里新任法官一再推辞，说自己听不懂本地话，所习教法也与此地不同。苏丹拨来两名学者做副手。“签文书的，还是你。”
+
+头一桩就是欠债。两名学者抢着替债主说话，法官把申诉书递给你。“劳驾，叫他们一个一个来。”
 
 ## ev.thread.p1_009.c0
 
@@ -10483,7 +10583,7 @@ stamps:
 
 ## ev.thread.p1_010.body
 
-去中国的使团走散了。七天后，一个衣衫褴褛的人从树丛里钻出来，问你叫什么。
+出使中国的人马在路上失散，带给中国皇帝的礼物也没了下落。第七天，一个衣衫褴褛的人钻出树丛，自称是使者。他从怀里摸出几粒豆子，干得咽不下去。“给我口水吧。日后有人问起谁救了我，该报什么名字？”
 
 ## ev.thread.p1_010.c0
 
@@ -10499,7 +10599,7 @@ stamps:
 
 ## ev.thread.p1_011.body
 
-古里港里十三条大船。使团的礼物装上了指定的船，使者嫌舱小，把行李和随从换到小船上，自己留在岸上等周五礼拜。
+古里港口十三条大船，使团的礼物已装上了指定的那条。使者嫌舱小，把随从和行李挪到旁边一条小船上，自己留在岸上等周五礼拜。夜里海上起风，他把礼拜毯卷进怀里。“替我盯着小的。两条一错开，我怕认不出来。”
 
 ## ev.thread.p1_011.c0
 
@@ -10515,7 +10615,7 @@ stamps:
 
 ## ev.thread.p1_012.body
 
-岛上那位曾破例骑马出门的外来法官要走了。他有过三位妻子。替他写离婚文书时，你数来数去，只有两个名字。
+岛上破例获准骑马出门的外来法官要走了，临行托你誊离婚文书。他有三位妻子，你把草稿读了两遍，只找到两个名字。你多裁一行纸，抱孩子的女人却伸手压住了笔杆。
 
 ## ev.thread.p1_012.c0
 
@@ -10531,7 +10631,7 @@ stamps:
 
 ## ev.thread.p1_013.body
 
-往锡兰的船被风吹偏。九天水路之外，一道烟柱立在海上。
+船让风吹偏了，连日望不见岸。舵手指着海上一道烟柱，说离那儿还得走九天。“你说想去锡兰看山顶的足印。趁天还没黑，帮我看看，那道烟怎么风一吹也不动？”
 
 ## ev.thread.p1_013.c0
 
@@ -10547,7 +10647,7 @@ stamps:
 
 ## ev.thread.p1_014.body
 
-海客请你演远访塔瓦利西的旅人。女侍捧着公文站成一排，演国王女儿的姑娘竟用突厥语问了声好，伸手要纸。
+海客排演听来的塔瓦利西见闻，请你扮上岸拜访的旅人。演国王女儿的姑娘身边排着一列捧公文的侍女。你正要找通译，她先用突厥语向你问好，伸手来讨纸笔。“说我只会这一句的，过来看我写。”
 
 ## ev.thread.p1_014.c0
 
@@ -10563,7 +10663,9 @@ stamps:
 
 ## ev.thread.p1_015.body
 
-再到泉州，你刚兑完纸钞，就看见街墙上贴着上回同船那几张脸。认到缺了半道眉毛的那个，你摸了摸自己的眉骨。
+再到泉州，你刚换好纸钞，就看见街墙上贴着上回同船那几张脸。认出缺了半道眉毛的那个，你摸了摸自己的眉骨。
+
+船家跑过来拉你。“出港时画的。回来的时候少了一个人，得找船簿作证。你记不记得谁在半道下的船？”
 
 ## ev.thread.p1_015.c0
 
@@ -10579,15 +10681,15 @@ stamps:
 
 ## ev.thread.p1_016.body
 
-从泉州搭归船，风暴把船推向一座海图上没有的山。水手开始互道永别。
+从泉州搭船归来，水手们讲起上趟险些撞山的经历。风暴中，船头正对一座海图上找不着的黑山，大家已经互道永别，偏有个小伙子趴在甲板上，叫众人也把头低下来。“你们看，山脚底下是什么？”
 
 ## ev.thread.p1_016.c0
 
-趴到甲板上看山脚
+俯下身，照水手说的角度看山脚
 
 ## ev.thread.p1_016.c0.end
 
-天亮，山底和海面之间透出一线光。“大鹏！”水手喊。风把船送远了。直到那团黑影消失，你也没看清它究竟长什么样。
+水手把手掌悬在桌面上，底下透出一线光。“天一亮我们就见着这条缝。有人大叫，是大鹏！风一转，船给送远了。到底长的什么翅膀？我可没看清。”
 
 ## ev.thread.p1_017.title
 
@@ -10595,7 +10697,7 @@ stamps:
 
 ## ev.thread.p1_017.body
 
-从马里回来的客人拿盐块搭起塔加扎的模型。骆驼皮屋顶下，连墙都是盐。
+从马里回来的客人拿盐块搭起塔加扎的模型，骆驼皮屋顶底下，连墙都是盐。他把一碟椰枣搁在小屋门口，请你来买。“钱袋收起来。就用这座房子，挑一块你舍得拆的地方。”
 
 ## ev.thread.p1_017.c0
 
@@ -10603,7 +10705,7 @@ stamps:
 
 ## ev.thread.p1_017.c0.end
 
-他掰下一角墙，称过才递给你。“盐从那儿驮出去，到了买卖人手里，就按分量当钱花。”你再看那座盐屋，少了半扇门。
+他掰下一角墙，称过才收下，抓了把椰枣递给你。“盐从那儿驮出去，到了买卖人手里，就按分量当钱花。”再看那座盐屋，已经少了半扇门。
 
 ## ev.thread.p2_000.title
 
@@ -10611,7 +10713,7 @@ stamps:
 
 ## ev.thread.p2_000.body
 
-扮演法德兰的学徒正要离开巴格达，老师却把他的驮马牵走了。礼单少了一件东西。
+老师用一幅幅画讲法德兰北行的故事。扮使者的学徒刚要出巴格达，老师就把他的驮马牵走了。“礼单少了一样。保加尔国王托人求来的，装在小瓶里。你倒先说说，送到了北方，谁等着要它治病？”
 
 ## ev.thread.p2_000.c0
 
@@ -10629,7 +10731,9 @@ stamps:
 
 ## ev.thread.p2_001.body
 
-一辆大车横在茶铺门前。车夫拿杰浑河封冻的故事打赌，说河面能走三个月的车。
+车夫拿大车堵住茶铺门，说起杰浑河封冻的旧闻。“听北来的客人说，那冰能走三个月的车，足有十七拃厚。”
+
+茶客不信，叫他比给大伙看。他把你拉到门边。“借你的手。省得他们说我的指头短。”
 
 ## ev.thread.p2_001.c0
 
@@ -10647,7 +10751,7 @@ stamps:
 
 ## ev.thread.p2_002.body
 
-去突厥地界的向导用一盘面粉考你。他把木骆驼按进去，白粉刚没过驼膝。“还赶路吗？”
+去突厥地界的向导拿面粉当雪，把一头木骆驼按进盘里，白粉没过驼膝。“路上碰见这么厚的雪，后头还有整支驼队等你发话。你再往前拨一拨，能给第二头骆驼留条路吗？”
 
 ## ev.thread.p2_002.c0
 
@@ -10665,7 +10769,7 @@ stamps:
 
 ## ev.thread.p2_003.body
 
-北来的孩子指着薄暮的红云喊马。云下的人忙着挂帘，怕短夜里睡不着。
+北来的孩子望着薄暮的红云喊马。他爹说家乡人爱讲天上骑手交战的故事，孩子每晚都要看个输赢。屋里的人却忙着挂帘，怕夏夜太短，眼还没闭上天就又亮了。
 
 ## ev.thread.p2_003.c0
 
@@ -10683,7 +10787,9 @@ stamps:
 
 ## ev.thread.p2_004.body
 
-一截长骨冲到脚边。船工说，从前伏尔加河闹水，商人们看见水里有个巨人。等赶去问的人到了，只剩骨头可看。
+退水后，一截长骨滚到你脚边。船工说他听过更大的。“据说伏尔加河闹水，商人们瞧见个巨人。等打听的人赶到，只剩骨头了。”
+
+他在沙地上画出一只脚，长得够你躺下。“照这个个头，咱们拼得出多高？”
 
 ## ev.thread.p2_004.c0
 
@@ -10701,7 +10807,9 @@ stamps:
 
 ## ev.thread.p2_005.body
 
-绣娘赶制一件亡者穿的袍子。她桌边的小船上，扮作“死亡天使”的木偶握着一个女奴的手。
+绣娘给木偶戏缝丧袍，戏里已经是送葬的第十天。她把亡者安放在小船上。扮作“死亡天使”的木偶握住一个女奴的手，眼看要把她也带上去。
+
+绣娘停住了针。“旧故事讲到这儿，孩子们老问我，能不能让她留在岸上。”
 
 ## ev.thread.p2_005.c0
 
@@ -10719,7 +10827,9 @@ stamps:
 
 ## ev.thread.p2_006.body
 
-里海来的水手让你闭眼从袋里摸一件奇珍。袋口画着蛇岛。
+里海水手把一只画着蛇岛的袋子放在桌上。“我说带了座岛回来，你不信吧？黑的软，黄的轻。闭着眼摸一块，别怕，我可没把蛇一块儿装来。”
+
+桌边的小孩已经挪开碗，给他的岛腾地方。
 
 ## ev.thread.p2_006.c0
 
@@ -10737,7 +10847,9 @@ stamps:
 
 ## ev.thread.p2_007.body
 
-商人指着大牙说是阿德巨人的遗骨，又指着海狸皮上的白梳子说：“这个嘛，是北边地下掘出来的。”
+商人给一根巨牙开了高价，说是阿德巨人的遗骨。旁边海狸皮上压着把同样雪白的梳子，他倒只收个手工钱。“那个嘛，北边地下挖出来的。”
+
+梳匠在旁边听了好一会儿，终于朝你挤挤眼。
 
 ## ev.thread.p2_007.c0
 
@@ -10753,7 +10865,7 @@ stamps:
 
 ## ev.thread.p2_008.body
 
-去黑暗之海的客商在雪上搁了几根羊骨，自己却退得老远。
+去黑暗之海的客商把羊骨搁在雪上，自己却退到树丛后，说山那边的人愿意来换货。他递给你两块两头翘起的木板。“雪深，绑在脚上。等我点头再去收，别急着回头找人。”
 
 ## ev.thread.p2_008.c0
 
@@ -10771,7 +10883,7 @@ stamps:
 
 ## ev.thread.p2_009.body
 
-孩子们用泥捏出伊兰城的巨人，少了一个敢顶撞首领的拉姆。
+孩子们捏了一座泥城，照传说把伊兰的巨人一个个请进去。唯独拉姆顶撞了首领，得赶在追兵出发前躲好。扮拉姆的小孩拉住你。“他们把活人的屋子都搜遍了。你给我造个谁都不会找的地方吧。”
 
 ## ev.thread.p2_009.c0
 
@@ -10787,7 +10899,7 @@ stamps:
 
 ## ev.thread.p2_010.body
 
-从花剌子模来的果商春天照样挂满一架红白葡萄。他叫你挑一串冬天摘的。“挑出来，归你。”
+眼下是春天，花剌子模果商的架上却挂满了红白葡萄。旁边有人嫌是去冬的陈果，果商索性把新旧两串挨在一处。“说我这手艺唬人？来个过路的尝尝。挑得出去冬摘的那串，归你。”
 
 ## ev.thread.p2_010.c0
 
@@ -10805,7 +10917,7 @@ stamps:
 
 ## ev.thread.p2_011.body
 
-戏班让你扮东行的亚历山大。吐蕃王已经伸出了手。后台，扮中国国王的孩子抱着一大卷丝绸，快站不住了。
+戏班少了个人，请你演东行的亚历山大。领班交代，下一场到哪儿，得看台上谁肯替你引路。扮吐蕃王的已经向你伸手。幕后还有个扮中国国王的孩子，抱着整卷丝绸，等得两条腿直抖。
 
 ## ev.thread.p2_011.c0
 
@@ -10821,7 +10933,7 @@ stamps:
 
 ## ev.thread.p2_012.body
 
-驿站铺着一幅寻找亚历山大长墙的棋图。你手里只有一封给下一位国王的信。
+驿站铺着一张棋图，照萨拉姆寻找亚历山大长墙的传说画的。棋子出了头一座城就没了路。驿卒递来一封给邻国国王的信。“先把信送到。见着肯给你向导的人，棋盘后头那一折才能打开。”
 
 ## ev.thread.p2_012.c0
 
@@ -10839,7 +10951,7 @@ stamps:
 
 ## ev.thread.p2_013.body
 
-西来的画师翻开八四四年那一页。里斯本送来的消息，他只画了五十四艘大船。“还缺什么？”
+西来的画师按港口送信的先后画一支旧船队。翻到里斯本报信那页，海上五十四艘大船排得齐齐整整。画师读着信，敲敲纸面。“明明说大大小小共一百零八条。还缺什么？”
 
 ## ev.thread.p2_013.c0
 
@@ -10857,7 +10969,7 @@ stamps:
 
 ## ev.thread.p2_014.body
 
-水盆里的北海船模撞上了岸。造船人赌你没地方掉头。
+造船人把北海来的船模放进水盆。船头顶住盆沿，两侧还塞了两个小碗，半点掉头的地方都没有。“押一把杏仁。你能让它自己退回港里去吗？手可别把船提起来。”
 
 ## ev.thread.p2_014.c0
 
@@ -10873,7 +10985,7 @@ stamps:
 
 ## ev.thread.p2_015.body
 
-拉达尼亚商人托你给去中国的船分包。旁边罗斯人的黑狐皮也混进来了。
+拉达尼亚商人托你替去中国的船分包。码头上两家人同时拆货，一不留神，罗斯人的黑狐皮也滚进了东去的货堆。皮商伸手来拦。“我这批往西走。还有一份要在这儿缴税，可别一股脑儿都给我装走。”
 
 ## ev.thread.p2_015.c0
 
@@ -10889,7 +11001,7 @@ stamps:
 
 ## ev.thread.p2_016.body
 
-安条克的挑夫找不到那两包麝香和沉香。拉达尼亚商人急着赶往巴格达，朝你晃了晃写满几种字的账页。
+安条克的挑夫把驮袋倒了个底朝天，找不着货单上的麝香和沉香。他怕要照价赔，拦着骆驼不放行。拉达尼亚商人赶着去巴格达，指着写满几种文字的账页。“劳你念给他听。别只看货名，把旁边那两个小字也念上。”
 
 ## ev.thread.p2_016.c0
 
@@ -10905,7 +11017,7 @@ stamps:
 
 ## ev.thread.p2_017.body
 
-西海货箱里混着香脂、海狸皮和几枝鲜红的“小树”。
+西海货箱里混着香脂、海狸皮和几枝鲜红的小树。收货人照着木料的价钱拨算筹，送货的忙把枝子抢回来。“法兰西那边从水下捞起来的，你见过哪棵树这么沉？不信拿去问磨珠的。”
 
 ## ev.thread.p2_017.c0
 
@@ -10921,7 +11033,7 @@ stamps:
 
 ## ev.thread.p2_018.body
 
-可萨旧戏开演，台上牵来两匹马，只有执政的王出来。
+戏班连唱两场可萨旧戏。上回台上两副马鞍，可汗和执政的王一人一匹。今儿叫你帮着牵马，帘子开了半天，却只有执政的王出来。台下已经有人催问，另一位什么时候出门。
 
 ## ev.thread.p2_018.c0
 
@@ -10939,7 +11051,7 @@ stamps:
 
 ## ev.thread.p2_019.body
 
-从保加尔来的厨子跟你赌，家乡夏夜短得煮不开水。
+保加尔来的厨子说家乡的夏夜短得煮不开一锅水。客人起哄要试，他就把自己的漏壶摆到灶边。“水线到这儿算天黑，落尽算天亮。你守着，谁都别往壶里添水。输了的添柴。”
 
 ## ev.thread.p2_019.c0
 
@@ -10957,7 +11069,9 @@ stamps:
 
 ## ev.thread.p2_020.body
 
-旧河图上，罗斯船队从顿河往里海去。孩子们争着给扮可萨王的人交过路钱。
+孩子们拿旧河图当棋盘，罗斯船队从顿河往里海走。扮可萨王的孩子压住河口。“说好了，放你们过去，抢回来的东西分我一半。”
+
+几只小船满载玻璃珠回来了。扮岸上村民的孩子还在岸边等。
 
 ## ev.thread.p2_020.c0
 
@@ -10975,7 +11089,7 @@ stamps:
 
 ## ev.thread.p2_021.body
 
-织工要把罗斯人占领巴尔达的往事织进毯子。城门外只剩一匹马没配主人。
+织工把罗斯人占领巴尔达的往事织进毯子。城门就要合拢，画样上却空出一匹马，门里还有个人在徒步追赶。织工把一团线递给你。“这一行得你帮我定。让他追上，还是留在城里？”
 
 ## ev.thread.p2_021.c0
 
@@ -10991,7 +11105,7 @@ stamps:
 
 ## ev.thread.p2_022.body
 
-皮商给祖母挑袖筒，想试试老哈里发的办法。他把几瓶水搁在雪地上，瓶口还空着。
+祖母催着要一副暖和的袖筒。皮商却在雪地上摆了一排水瓶，说要试试听来的哈里发选皮子的法子。“一只瓶口塞一种毛。天亮了，哪瓶水摇得响，就照那一张皮给她做。”
 
 ## ev.thread.p2_022.c0
 
@@ -11009,7 +11123,7 @@ stamps:
 
 ## ev.thread.p2_023.body
 
-保加尔货单上写着鱼牙，货箱里只有蜂蜡、榛子和一根长长的白牙。
+伙计拿保加尔货单点货，蜂蜡、榛子都对，独独少了鱼牙。箱底一根长白牙却无人认领。他翻过那根牙，拿手掌量了又量。“我倒想看看，哪条鱼能长这么长的牙。要把它算在哪一堆？”
 
 ## ev.thread.p2_023.c0
 
@@ -11025,7 +11139,7 @@ stamps:
 
 ## ev.thread.p2_024.body
 
-旧契把两个被贩卖的少年都记成了宫中宦官。一人指着西边的安达卢斯，一人指着保加尔。
+旧契上，两个被贩卖的少年都记作宫中宦官，连名字都没留下。你问起他们各自的来路，一个指着西边的安达卢斯，另一个指着保加尔。书记刚要照契书重抄，后一个少年握住了笔杆。
 
 ## ev.thread.p2_024.c0
 
@@ -11041,7 +11155,7 @@ stamps:
 
 ## ev.thread.p2_025.body
 
-商人指着旧签上的伊提尔，硬说皮子就在那里猎得。
+一张海狸皮裹着两道绳。商人指着外层旧签上的伊提尔，硬说皮子就在那里猎得。跟他来的小徒弟小声嘀咕。“里头还有一张。收货时师父说，那张画的是下套的河湾。”
 
 ## ev.thread.p2_025.c0
 
@@ -11057,7 +11171,9 @@ stamps:
 
 ## ev.thread.p2_026.body
 
-旧驿簿上写着罗斯人洗劫伊提尔后只剩残垣。一个妇人却要往那里寄信。
+妇人拿着给哥哥的家信来寄，驿吏指着旧簿上的伊提尔不肯收。“罗斯人洗劫过，簿上说只剩断墙，信送给谁？”
+
+她把信封压在簿上。“我哥说过还要回去。劳你查查，后来回去的人记在哪一册？”
 
 ## ev.thread.p2_026.c0
 
@@ -11073,7 +11189,7 @@ stamps:
 
 ## ev.thread.p2_027.body
 
-狗橇停在林边。向导给你一双骨冰鞋，示意你别出声。
+狗橇停在林边。向导递来一双骨冰鞋，示意你别喊买主。“我们把货留在空地上，等一等再去瞧。看中他们的价钱，你就点头。嫌少，东西别动，咱们再等。”
 
 ## ev.thread.p2_027.c0
 
@@ -11089,7 +11205,7 @@ stamps:
 
 ## ev.thread.p2_028.body
 
-雪山木偶戏开场，一只手从岩缝伸出来。商人说山后住着亚历山大封住的族人。
+雪山木偶戏里，一只手从岩缝伸出来，金子送到指头尖上也不接。扮商人的孩子说，山后住着传说中被亚历山大封住的族人。“他们想换点打得成刀剪的东西。你身上有没有？”
 
 ## ev.thread.p2_028.c0
 
@@ -11107,7 +11223,7 @@ stamps:
 
 ## ev.thread.p2_029.body
 
-画师说雅朱者和马朱者吃的怪鱼，得走十天才从头到尾。纸上只画了个头。
+画师讲起雅朱者和马朱者吃的怪鱼，夸口说从头走到尾得花十天。偏偏有人请他画出来。铺子里最大的纸上只搁得下鱼头。他瞄上你手里那卷驿路图。“一天一张，借我往后铺铺看？”
 
 ## ev.thread.p2_029.c0
 
@@ -11123,7 +11239,7 @@ stamps:
 
 ## ev.thread.p2_030.body
 
-北来的驿使在泥盘里摆了一辆小车。车轮陷得死死的。“两山之间十三日路。你替我送完第一站。”
+北来的驿使拿两块石头当山，中间抹满泥，往里推了一辆小车。车轮立刻陷住。“听说谷底全程得走十三天。信可不能扔在泥里。来，替我送头一站，车底下的木板也归你用。”
 
 ## ev.thread.p2_030.c0
 
@@ -11141,7 +11257,7 @@ stamps:
 
 ## ev.thread.p2_031.body
 
-四条狗停在锅前。赶车人说要演一回商旅口中的黑暗之地。“我也没到过。只听说头狗认路，开饭得听它的。”
+四条狗守着肉汤锅，三条摇尾巴，领头那条盯着勺子不动。赶车人说要给你演一趟商人嘴里的黑暗之地。“我也没去过。听说没了日头，全靠头狗认路。你先讨好谁，它们才肯拉咱们走？”
 
 ## ev.thread.p2_031.c0
 
@@ -11157,7 +11273,7 @@ stamps:
 
 ## ev.thread.p2_032.body
 
-同行人怕你冻坏，照北上新萨莱的穿法给你套了三件皮衣和两条裤子。
+去新萨莱的冬路还没走出院门，同行人就说你穿得太薄。他们把三件皮衣两条裤子全套到你身上，还举来一双外靴。你试着弯腰去够，领头的先笑了。“别弯，我给你穿。待会儿你自己上马试试。”
 
 ## ev.thread.p2_032.c0
 
@@ -11173,7 +11289,7 @@ stamps:
 
 ## ev.thread.p2_033.body
 
-厨娘听说西伯利亚有人把同一袋骨头煮七回，偏要试试。灶前的绳子上，一锅一个结，已经六个了。
+厨娘听北来的商人说，西伯利亚有人把同一袋骨头煮七回，每回都能熬出汤。她灶前挂着一根绳，一锅一个结，已经六个了。她拿勺子敲敲锅沿。“上回那碗我还能尝出肉味。你来熬末一锅，盐先归我管。”
 
 ## ev.thread.p2_033.c0
 
@@ -11189,7 +11305,7 @@ stamps:
 
 ## ev.thread.p3_000.body
 
-格拉纳达来的朝客在船账上指了三座岛。“船家要多算一天。你看，周五我们还在伊维萨，周日已经到梅诺卡了。”
+亚历山大港口，格拉纳达来的朝客为一天的船钱争红了脸。船账上三座岛，写账人却把望见中间那座的日子空了两格。“周五我们还在伊维萨，周日已经到梅诺卡。你帮我排排，这中间能有两个周六吗？”
 
 ## ev.thread.p3_000.c0
 
@@ -11207,7 +11323,7 @@ stamps:
 
 ## ev.thread.p3_001.body
 
-搜船过后，一个马格里布来的穷学生连钱袋也找不到了。他在学舍门口兜售唯一的一本书。
+搜船过后，一个马格里布来的穷学生连钱袋也找不到了。他捧着唯一的一本书在学舍门口叫卖，价钱从几枚钱一路降到两张饼。门里有人探头问他。“你从西边来，还没上管事那儿领饭？”
 
 ## ev.thread.p3_001.c0
 
@@ -11225,7 +11341,7 @@ stamps:
 
 ## ev.thread.p3_002.body
 
-开罗的驼商招你替他试装去红海的行李。三只皮囊只挂上两只，驼鞍就歪了。
+开罗的驼商请你试装往红海去的行李。鞍子一边是香料，另一边要挂三大囊水。才挂上两只就歪了，伙计把第三只往地上一扔。驼商拦住他。“货少一捆我认了。你敢叫人路上少喝一天？”
 
 ## ev.thread.p3_002.c0
 
@@ -11241,7 +11357,7 @@ stamps:
 
 ## ev.thread.p3_003.body
 
-绕行的人群里，一位眼力不济的朝客怕自己踩出铺石，手一直攥着你的袖口。
+朝客眼力不好，绕行时怕走出铺石，又怕攥紧你的袖子把你也带偏。走出几步，他用脚尖轻轻试了试。“这儿石缝摸得着。你把接下来的几段路说给我听，我想自己走完这一圈。”
 
 ## ev.thread.p3_003.c0
 
@@ -11259,7 +11375,7 @@ stamps:
 
 ## ev.thread.p3_004.body
 
-斋月里，巷底这家人听不见催吃封斋饭的喊声。主人把一碗热粥递给你，指指屋顶。
+斋月里，巷底这家人听不清远处的喊声，不知道手里的封斋饭还能吃多久。主人递给你一碗热粥，指指屋顶。“那儿看得见东角塔上的两盏灯。一起落下，就该停勺了。劳你敲一声碗，叫我们也听见。”
 
 ## ev.thread.p3_004.c0
 
@@ -11275,7 +11391,7 @@ stamps:
 
 ## ev.thread.p3_005.body
 
-往伊拉克的驼队半夜就开拔。一个脚夫解开铺盖，求你日出再叫他。
+去伊拉克的驼队改在半夜动身，跑了一天的脚夫偏偏倒头就睡，嘴里还嘟囔着“日出再叫我”。你拍了他三回肩膀，他只翻了个身。领驼甩甩脖子，铃铛震得连地上的空碗都响了。
 
 ## ev.thread.p3_005.c0
 
@@ -11291,7 +11407,7 @@ stamps:
 
 ## ev.thread.p3_006.body
 
-天刚亮，河边的向导指着远处一片白，说穿过那座城就能买到早饭。
+你舍不得吃最后一块饼，一路问向导几时能进城买早饭。天亮时，河岸那头一片白墙在日头下亮得晃眼。向导指着最高的那截。“听过路的说，这里从前有座大市集。咱们穿过城去瞧瞧。”
 
 ## ev.thread.p3_006.c0
 
@@ -11307,7 +11423,7 @@ stamps:
 
 ## ev.thread.p3_007.body
 
-倭马亚清真寺外，卖墨人说燕子从来不进寺院。你刚付了墨钱，一只燕子就贴着檐角飞来。
+倭马亚清真寺外，卖墨人说自己在这儿坐了许多年，从没见燕子飞进寺院。你刚付完钱，一只燕子就贴着檐角飞来。他连忙腾出半张桌子。“画下来，画下来。等它飞过去，咱俩又该争那一下算在墙里还是墙外了。”
 
 ## ev.thread.p3_007.c0
 
@@ -11323,7 +11439,7 @@ stamps:
 
 ## ev.thread.p3_008.body
 
-去阿卡的路上，迎面来了一队俘虏。头一回过境的小伙吓得把自己的行囊扔上了布商的货车。“算我一捆布吧。”
+去阿卡的路上迎面来了一队俘虏。头回过境的小伙听说两头都有人收钱，吓得把行囊扔上布商的货车。“算我一捆布吧。付过这边，那头要是再问我拿钱，我可一文也不剩了。”
 
 ## ev.thread.p3_008.c0
 
@@ -11341,7 +11457,7 @@ stamps:
 
 ## ev.thread.p3_009.body
 
-昨晚你睡在阿卡岸上，水袋、口粮和鞋都在船上。天一亮，泊位空了。
+你昨夜在阿卡上岸借宿，怕错过开船，特地叫同舱的人把鞋留在舱口，看见鞋就来叫你。天亮时泊位空了，鞋、水袋、口粮全在船上。隔壁一个光脚的旅客摸出几枚钱。“再凑一点，够雇条四桨船了。”
 
 ## ev.thread.p3_009.c0
 
@@ -11359,7 +11475,7 @@ stamps:
 
 ## ev.thread.p3_010.body
 
-阿卡港的船长拿水盆教新手认去西西里的路。核桃壳刚驶过代表克里特的石头，一阵风又把它吹了回来。
+阿卡港船长拿水盆教新手认去西西里的路。核桃壳刚驶过代表克里特的石头，帆上换了风，船又给吹了回来。船长蒙住小徒弟的眼睛，把盆掉了个头。“一夜没瞧见岸，天亮怎么认出这座山？”
 
 ## ev.thread.p3_010.c0
 
@@ -11377,7 +11493,7 @@ stamps:
 
 ## ev.thread.p3_011.body
 
-亚历山大港客舍里，墨西拿海难的幸存者要凑钱还救命的船资。一个老妇人不肯掏第二回。“早有人替我付了。”
+墨西拿遇险那夜，有小船把人接上岸。如今幸存者又在亚历山大港客舍碰头，凑钱还那笔救命的船资。轮到一位老妇人，她把衣角攥得紧紧的。“早有人替我付了。你问问，谁跟我同一条船？”
 
 ## ev.thread.p3_011.c0
 
@@ -11395,7 +11511,7 @@ stamps:
 
 ## ev.thread.p3_012.body
 
-西西里绣工托你捎信。封皮上只写了“麦地那”，去红海的伙计已经伸手来接，绣工却一个劲儿摆手。
+西西里绣工托你捎封家书，封皮上只写了“麦地那”。去红海的伙计刚要接，绣工连连摆手。“我说的是我家那座城。来时你还说过，回去要替我看看城里的河水涨了没有，怎么往东送？”
 
 ## ev.thread.p3_012.c0
 
@@ -11413,7 +11529,7 @@ stamps:
 
 ## ev.thread.p3_013.body
 
-特拉帕尼来信，说国王不许船离港。等船的客人猜在备三百艘大船，隔壁桌又添了一百艘运粮的。
+特拉帕尼来信，说国王不许船离港。等船的人都在猜缘故。有人说正备三百艘大船，隔壁桌又添了一百艘运粮的。客店催你定今晚的铺位，船上的熟人却说也许明早就有船。“把信拿来比比，看哪封最新。”
 
 ## ev.thread.p3_013.c0
 
@@ -11429,7 +11545,7 @@ stamps:
 
 ## ev.thread.p3_014.body
 
-格拉纳达来的老船客请你给他儿子画一张回家的路线图。画到伊维萨南边，他握住你的手腕。“别把那对老人家落下。”
+格拉纳达来的老船客托你给儿子画张回家的路图。画到伊维萨南边，他握住你的手腕。“别把那对老人家落下。那趟我离家太久，一眼瞧见他俩还隔着港口面对面站着，就知道回去的路认不错了。”
 
 ## ev.thread.p3_014.c0
 
@@ -11449,7 +11565,7 @@ stamps:
 
 ## ev.thread.arrival.alexandria
 
-叫城门外的书生一起进城
+听守门人讲书生在城外等吉兆的旧事
 
 ## ev.thread.arrival.antiochia
 
@@ -11849,4 +11965,4 @@ stamps:
 
 ## ev.thread.arrival.zayton
 
-打听送亲船还缺什么人
+去送亲船边，听水手讲那趟远航

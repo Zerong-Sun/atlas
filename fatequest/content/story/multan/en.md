@@ -23,7 +23,7 @@ Check the inn's luggage tags for hire
 
 ## port.multan.act0.result
 
-The ninth left three bags and went to stay with kin. The copyist puts away his knife and pays you.
+Three luggage tags for the ninth man. “Visiting family. Back tonight.” You show the clerk just as the gate opens. The man’s back. The leader pays you and keeps his bed.
 
 ## port.multan.act1
 
@@ -39,7 +39,7 @@ Ask the way to Bharuch
 
 ## port.multan.ask.result
 
-You mark Bharuch on the map.
+Among those waiting for letters a traveller shares his stops from Bharuch. You've just copied the route when the porter calls him in.
 
 ## port.multan.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.multan.labor.result
 
-Your pay sits on the scales at closing.
+You earn your pay at closing. The tailor folds the scrap and puts a matching patch on the other shoulder. From a distance it looks deliberate.
 
 ## port.multan.later
 
@@ -71,7 +71,9 @@ A tenth name
 
 ## port.multan.scene
 
-Nine names on the caravan letter, eight people in the yard. The copyist wets his pen. “Scrape off the last line and we're done.”
+Nine names on the caravan letter. Eight people in the yard. The clerk takes his knife. “Inn charges by the head. Scratch the last name and save a bed.”
+
+The leader stops him. “His bags are here. Some hands are still out back. I’ll pay to check.”
 
 ## port.multan.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.multan.sell.result
 
-The buyer crosses the order off the list.
+The tailor overlaps the pieces and nods for payment. “When you meet him remember to turn your left shoulder his way.”
 
 ## port.multan.story
 
 One name too many
 
 ## port.multan.terms
+
+A caravan is due to meet its sponsor but a pack hook tore a robe. The tailor brings a scrap to match in cotton.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

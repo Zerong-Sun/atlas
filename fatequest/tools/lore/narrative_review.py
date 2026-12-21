@@ -179,5 +179,5 @@ for i,e in sorted(E.items(),key=lambda t:(list(K).index(t[1]['kind']),t[0])):
  p('<details><summary>事件触发条件</summary><pre>'+j(e.get('when',{}))+'</pre></details></details></article>')
 p('<script>const wave='+json.dumps(list(wave))+';</script>')
 p('''<script>const rows=[...document.querySelectorAll('article')],texts=rows.map(r=>r.textContent.toLowerCase());function filter(){let n=0;rows.forEach((r,i)=>{r.hidden=!!((region.value && (region.value==="wave" ? !wave.includes(r.dataset.city) : r.dataset.city!==region.value))||(a.value&&r.dataset.a!==a.value)||(v.value&&r.dataset.v!==v.value)||(k.value&&r.dataset.k!==k.value)||!texts[i].includes(q.value.trim().toLowerCase()));if(!r.hidden)n++});count.textContent=n+' / '+rows.length}function resetAll(){region.value=v.value=a.value=k.value=q.value='';filter()}function jump(){let r=document.getElementById(location.hash.slice(1));if(r){resetAll();r.firstChild.open=true;r.scrollIntoView({block:'center'})}}onhashchange=jump;document.oninput=filter;if(location.hash==="#seven")region.value="wave";filter();jump()</script>''')
-Path('docs/story-review-zh.html').write_text(out.getvalue())
+Path('docs/story-review-zh.html').write_text(re.sub(r'[ \t]+$', '', out.getvalue(), flags=re.M))
 print(len(notes),len(E),matched,Counter(verdict(e)[0] for e in E.values()))

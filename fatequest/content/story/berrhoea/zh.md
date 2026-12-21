@@ -2,7 +2,7 @@
 unit: berrhoea
 lang: zh
 source: en
-source_rev: 31e5e3eb20f9
+source_rev: 9563372f8684
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.berrhoea.name: c773ebb3e68f
   ev.berrhoea.entry.choice.pass: a910d02008b8
   ev.berrhoea.entry.choice.look: ff963850b8c7
-  ev.berrhoea.entry.body: bcb15f4709e6
+  ev.berrhoea.entry.body: 06c61a28bb33
   ev.berrhoea.entry.title: a0d6652936f1
   ev.ev_berrhoea_entry.choice_1_result: a334258749bd
   ev.ev_berrhoea_entry.choice_2_result: 2499cdd5cecb
   ev.gap.berrhoea.scene.title: ff4388f60fc3
-  ev.gap.berrhoea.scene.body: 37a6d8885515
+  ev.gap.berrhoea.scene.body: 0080f8fc670e
   ev.gap.berrhoea.scene.choice.talk: e4c58c29eb22
   ev.gap.berrhoea.scene.choice.route: e16c28f019da
   ev.gap.berrhoea.scene.result.talk: d0802ba6d897
-  ev.gap.berrhoea.scene.result.route: 1426d486b8b2
+  ev.gap.berrhoea.scene.result.route: 2358de6e206f
   ev.berrhoea.lentilpot.title: 0aba3d2193ab
-  ev.berrhoea.lentilpot.body: 5e7ba8492cf1
+  ev.berrhoea.lentilpot.body: 4aad7608fc3b
   ev.berrhoea.lentilpot.choice.buy: 1dd6d3fea829
   ev.berrhoea.lentilpot.choice.stay: da3680d5a530
   ev.berrhoea.lentilpot.result.buy: ba775900bcac
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.berrhoea.entry.body
 
-阿勒颇的商队院把沙尘关在厚门外，把各地口音留在院里。老行商愿让新客挨着货堆睡，前提是半夜驼铃一响，你也得起来看。
+阿勒颇的商队客栈一关门，满院的人都朝你手里的包看。老行商在货堆旁拍出一块空地。“等特拉佩宗来信呢。找那边的骡帮，三个院都得问一问。今晚睡我这儿，驼铃一响，劳你也起来听听。”
 
 ## ev.berrhoea.entry.title
 
@@ -64,7 +64,9 @@ stamps:
 
 ## ev.gap.berrhoea.scene.body
 
-孩子把皂块当砖，垒了座小城。
+孩子拿皂块砌了半座城。他爹每卖出一块，他就得挪一次城墙。
+
+“你住哪家客店？趁这条街还在，我给你找。”
 
 ## ev.gap.berrhoea.scene.choice.talk
 
@@ -80,7 +82,7 @@ stamps:
 
 ## ev.gap.berrhoea.scene.result.route
 
-你把通往昂都城（安条克）的转弯处记了下来。
+孩子挪开一块皂，给车队腾出一条路。“去昂都城，也叫安条克，从这道门出，跟着运皂的车往西走。”
 
 ## ev.berrhoea.lentilpot.title
 
@@ -88,7 +90,9 @@ stamps:
 
 ## ev.berrhoea.lentilpot.body
 
-纳德瓦揭开锅盖。扁豆汤熬得能立住勺子。
+两个脚夫带着最后两只碗走了。纳德瓦揭开锅盖，扁豆汤浓得能立住勺子。
+
+“正好。把面包掏个窝，一银一份。谁替我把这盆葱切了，今天管饭。”
 
 ## ev.berrhoea.lentilpot.choice.buy
 

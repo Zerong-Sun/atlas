@@ -21,7 +21,7 @@ Ask at the port about Caffa
 
 ## ev.trapezus.entry.body
 
-Trebizond has mountains at its back and sea at its feet. Muleteers carry visitors’ bags uphill and tell them plainly when they dawdle.
+A Trebizond mule train has barely dropped its baggage uphill when it's needed back at the harbour. At the mention of Caffa the leader swings up an empty basket. “Keep up! A ship's just in. Catch the captain before he reaches the tavern.”
 
 ## ev.trapezus.entry.title
 
@@ -41,7 +41,7 @@ Uphill
 
 ## ev.gap.trapezus.scene.body
 
-A mule heads uphill from port.
+A mule trots uphill straight off the boat, before anyone can tie on a lead. The skipper coils the rope. “Even keener to see old friends than I am. Want to see who?”
 
 ## ev.gap.trapezus.scene.choice.talk
 
@@ -57,7 +57,7 @@ A train awaits its load.
 
 ## ev.gap.trapezus.scene.result.route
 
-You mark the turn on your map.
+The skipper points out to sea. “Caffa’s across the Black Sea. Once those mules bring the goods down, ask the crews which boat’s going back.”
 
 ## ev.trapezus.tworoads.title
 
@@ -65,7 +65,9 @@ A family divides
 
 ## ev.trapezus.tworoads.body
 
-Even the cat has picked a sibling.
+Anna is marrying in Aleppo. Her brother Davit is off to learn his uncle’s trade in Edessa. They’ve divided everything but the cat.
+
+Anna opens an empty basket. The cat considers it, then dives into Davit’s saddlebag of cured meat.
 
 ## ev.trapezus.tworoads.choice.ana
 
@@ -77,8 +79,8 @@ Join Davit
 
 ## ev.trapezus.tworoads.result.ana
 
-A day together teaches you the Aleppo road.
+You spend the day on the mountain road with Anna. At the fork she finds cured meat at the bottom of her basket. “This way for Aleppo. If I’d known the cat was choosing meat I’d have put this on top.”
 
 ## ev.trapezus.tworoads.result.davit
 
-By dusk even the cat knows the Edessa road.
+At sunset the cat pokes its head out. Davit rescues the meat. “Camp here. South for Edessa and Uncle’s house tomorrow. Fair warning, he keeps a dog.”

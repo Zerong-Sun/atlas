@@ -22,7 +22,7 @@ Rest against a column
 
 ## ev.ephesus.entry.body
 
-The sea has left the old streets of Ephesus. Sheep bells ring among columns. Ask a villager for the old port and you may get a field and a warning about the beans.
+Ask for the old harbour in Ephesus and a farmer draws a wide circle around herself. “Right under my feet. Follow the bells to the old street. And don't copy the sheep and cut through my beans!”
 
 ## ev.ephesus.entry.title
 
@@ -42,7 +42,7 @@ Empty harbour
 
 ## ev.gap.ephesus.scene.body
 
-Ships once lay in this grass.
+An old sailor mends sails in the grass. “Grandfather brought me here and said ships used to tie up right under our feet. I gave him that same look. He told me to kneel and feel along the stone.”
 
 ## ev.gap.ephesus.scene.choice.talk
 
@@ -58,7 +58,7 @@ A mooring hole in stone.
 
 ## ev.gap.ephesus.scene.result.route
 
-You mark the turn on your map.
+“For Constantinopolis look for a ship going north. Travel with this sail. Someone’s coming for it at dusk. Take one end and he’ll gladly show you the way.”
 
 ## ev.ephesus.olivejar.title
 
@@ -66,7 +66,9 @@ Liquid gold
 
 ## ev.ephesus.olivejar.body
 
-Marika puts fresh oil on your hand.
+Petros is driving to Smyrna to buy oil. Marika insists he smell hers first. She drips fresh olive oil on the back of your hand.
+
+“You try too. A hundred and twenty silver a jar. If you still want to go, I’ll let the cart through.”
 
 ## ev.ephesus.olivejar.choice.buy
 

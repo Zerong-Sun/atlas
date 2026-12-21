@@ -15,7 +15,7 @@ Tana
 
 ## ev.tana.entry.body
 
-Cotton bales fill Thana. Captains hire visitors for night watch. Lint keeps even porters awake.
+Cotton bales tower over Tana's quay. A captain wants help for the night watch. A porter covers his nose. “Try sleeping here. One sneeze from all that lint and even the fellow tending the stove next door wakes up.”
 
 ## ev.tana.entry.choice.look
 
@@ -43,7 +43,7 @@ Bubbling sugar
 
 ## ev.tana.site_gap.body
 
-A spoon lifts a thread of palm sugar.
+The sugar maker trades places with his apprentice at the stove. “Lift a thread with the back of the spoon. They want blocks for the ship. Last time you stopped early and they had to ladle it out on the quay.”
 
 ## ev.tana.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Ten or eleven
 
 ## ev.tana.receipt.body
 
-A corrected receipt falls out of cotton.
+The stallholder sold ten lengths of cotton. His assistant changed the receipt to eleven. The buyer shook it out of a roll and came straight back.
+
+“We had eleven on the shelf,” says the assistant. “Hang on. Whose cloth is shading the window?”
 
 ## ev.tana.receipt.choice.count
 
@@ -75,7 +77,7 @@ Recount for pay
 
 ## ev.tana.receipt.result.count
 
-One too many. The seller pays you.
+Ten lengths with the customer and one at the window make eleven. The stallholder pays you for the count and has the assistant list the shade separately.
 
 ## ev.tana.receipt.choice.carry
 

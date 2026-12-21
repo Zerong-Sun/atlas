@@ -2,7 +2,7 @@
 unit: java-major
 lang: zh
 source: en
-source_rev: b9d303f9c324
+source_rev: 75d03cbd3fa3
 status: translated
 translator: 人工校译
 notes: >
@@ -15,16 +15,16 @@ stamps:
   city.java-major.name: 0b8296a70ad0
   ev.java-major.entry.choice.look: 115622dcc358
   ev.java-major.entry.choice.pass: c4cf889f89da
-  ev.java-major.entry.body: 38eac36776cd
+  ev.java-major.entry.body: 63219b802675
   ev.java-major.entry.title: 9a3d6b706c8e
   ev.ev_java_major_entry.choice_1_result: 12fbf0d229a3
   ev.ev_java_major_entry.choice_2_result: b3f7e846d172
   ev.java-major.reed-case.title: bbf19603b620
-  ev.java-major.reed-case.body: c26538818732
+  ev.java-major.reed-case.body: e02813520cb9
   ev.java-major.reed-case.choice.repair: 0dbba19595c6
   ev.java-major.reed-case.result.repair: a4bb6e58be34
   ev.java-major.reed-case.choice.stay: e41e27b3928b
-  ev.java-major.reed-case.result.stay: 29ce426c8c38
+  ev.java-major.reed-case.result.stay: 5cd365693f6b
 ---
 
 ## city.java-major.name
@@ -41,7 +41,7 @@ stamps:
 
 ## ev.java-major.entry.body
 
-爪哇港里，外商问几时开船，米贩问几时开锅。逆风一久，全港都得添饭。
+爪哇港外的船都在等顺风。米贩把空锅翻过来敲得咚咚响。“去占城的过来！今天又走不了，添饭的自己报个数。”一个船主握着把米蹲在地上，正在给旅客摆海图。
 
 ## ev.java-major.entry.title
 
@@ -61,7 +61,9 @@ stamps:
 
 ## ev.java-major.reed-case.body
 
-补帆匠每走一步就掉一根针。
+补帆匠走过跳板，身后每隔一步就落下一根针。你捡起第三根时，他才发现腰间那节芦管裂了。
+
+“劳驾再看看脚下。船上那几个光脚的小子就要下工了！”
 
 ## ev.java-major.reed-case.choice.repair
 
@@ -77,4 +79,4 @@ stamps:
 
 ## ev.java-major.reed-case.result.stay
 
-等风松下来，一针能穿两层帆。
+你们拾齐针，守着帆等风。傍晚帆布终于松下来，他捏起一道折边，一针穿过两层。“这时候下针，手才跟得上。”

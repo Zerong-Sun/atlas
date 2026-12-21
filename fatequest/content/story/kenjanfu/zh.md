@@ -2,7 +2,7 @@
 unit: kenjanfu
 lang: zh
 source: en
-source_rev: 902c76436c1f
+source_rev: f2ad49412b85
 status: translated
 translator: 人工校译
 notes: >
@@ -15,37 +15,37 @@ stamps:
   ev.kenjanfu.entry.choice.market: cc7e43107cb6
   ev.kenjanfu.entry.choice.pass: 245affae12d4
   ev.kenjanfu.entry.choice.shrine: 4d78ce281aff
-  ev.kenjanfu.entry.body: 3a2f6d33d452
+  ev.kenjanfu.entry.body: d721c2eb545d
   ev.kenjanfu.entry.title: 07deff8facb2
   ev.kenjanfu.a.title: 8040a84648e6
-  ev.kenjanfu.a.body: 8e8683fa3f38
+  ev.kenjanfu.a.body: e0fc4872e63e
   ev.kenjanfu.a.choice.gardens: a739c816b045
   ev.kenjanfu.a.choice.silk: 48bca48fe750
   ev.kenjanfu.a.choice.watch: 9d577062c189
   ev.kenjanfu.b.title: b2461622bba4
-  ev.kenjanfu.b.body: 9e40b6538f27
+  ev.kenjanfu.b.body: 70de08dfa272
   ev.kenjanfu.b.choice.workshops: 53b6082f0685
   ev.kenjanfu.b.choice.lacquer: 1198621ef8c6
   ev.kenjanfu.b.choice.palace: b077e90c3962
   ev.ev_kenjanfu_entry.choice_1_result: b5047eef0ca7
   ev.ev_kenjanfu_entry.choice_2_result: 1464e2eb15f7
   ev.ev_kenjanfu_entry.choice_3_result: 45ea311d7c4d
-  ev.ev_kenjanfu_a.choice_1_result: 88fc0a5bb705
-  ev.ev_kenjanfu_a.choice_2_result: db5b0568dc60
+  ev.ev_kenjanfu_a.choice_1_result: 66bc84d03ebb
+  ev.ev_kenjanfu_a.choice_2_result: 2e92d2a8d1f6
   ev.ev_kenjanfu_a.choice_3_result: e1b9ec341188
-  ev.ev_kenjanfu_b.choice_1_result: c5850571f4e3
+  ev.ev_kenjanfu_b.choice_1_result: 8606f6b93e7b
   ev.ev_kenjanfu_b.choice_2_result: a413b4d31447
-  ev.ev_kenjanfu_b.choice_3_result: 103de566697d
+  ev.ev_kenjanfu_b.choice_3_result: 6333265a9ac0
   ev.ev_kenjanfu_a_followup.title: 9a6ee1c4f6b9
-  ev.ev_kenjanfu_a_followup.body: dfdccc14a651
+  ev.ev_kenjanfu_a_followup.body: 99eeedb15bd9
   ev.ev_kenjanfu_a_followup.choice_1: ab86b69bb4f1
   ev.ev_kenjanfu_a_followup.choice_1_result: a349ef7de8e5
   ev.ev_kenjanfu_a_followup.choice_2: 01475b843649
-  ev.ev_kenjanfu_a_followup.choice_2_result: 152aece11cd4
+  ev.ev_kenjanfu_a_followup.choice_2_result: 6f541d7c382c
   ev.ev_kenjanfu_a_followup.choice_3: b760f14f78cc
   ev.ev_kenjanfu_a_followup.choice_3_result: bfba32ead99d
   ev.kenjanfu.oilcloth.title: bb4f36a15ce5
-  ev.kenjanfu.oilcloth.body: 147d81690edc
+  ev.kenjanfu.oilcloth.body: 4fb25c559063
   ev.kenjanfu.oilcloth.choice.sew: c397d7b54449
   ev.kenjanfu.oilcloth.result.sew: 71635d46df53
   ev.kenjanfu.oilcloth.choice.stay: 139e5f63c89f
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.kenjanfu.entry.body
 
-京兆府的桑园挨着大路。商队爱在树下歇脚，养蚕人却要客人抖净衣裳才肯放行。
+京兆府桑园门口，商队的行李堆得只剩一条缝。养蚕人拿空筐试了试，怎么也挤不过去。“帮我挪挪，新叶得趁嫩送进院。想进去看看，先把衣裳上的尘土抖干净。”
 
 ## ev.kenjanfu.entry.title
 
@@ -82,7 +82,9 @@ stamps:
 
 ## ev.kenjanfu.a.body
 
-没下雨。几千张小嘴在啃桑叶。
+园里沙沙响，车夫刚撑开伞，养蚕人就往他手里塞了张啃剩的桑叶。
+
+“下的是这场雨。快收了伞吧，东边送茧的和北边收丝的都在等你的车。”
 
 ## ev.kenjanfu.a.choice.gardens
 
@@ -102,7 +104,7 @@ stamps:
 
 ## ev.kenjanfu.b.body
 
-漆匣盖上晃动着隔壁织机的倒影。
+漆匣盖上晃着一架金丝织机的倒影。做匣的师傅擦了又擦，想让你看清匣上的花，隔壁却偏在这时把织好的金丝料抖开了。“这下好了，连我都想过去看。”
 
 ## ev.kenjanfu.b.choice.workshops
 
@@ -130,11 +132,11 @@ stamps:
 
 ## ev.ev_kenjanfu_a.choice_1_result
 
-养蚕人指明东路，让你回来赶收茧。
+往东是去河中府的路。你陪养蚕人送完一车桑叶，日头已经偏西。“快回去吧，新茧这会儿该过秤了。”
 
 ## ev.ev_kenjanfu_a.choice_2_result
 
-车夫收了钱，约你下一车再来。
+车夫把额里合牙客人挑剩的生丝交给你。“别急着走。下一车有新茧，也有咱们自家缫好的丝。”
 
 ## ev.ev_kenjanfu_a.choice_3_result
 
@@ -142,7 +144,7 @@ stamps:
 
 ## ev.ev_kenjanfu_b.choice_1_result
 
-师傅边织边报出南路各铺。
+你在织坊看了两天。师傅收梭时把金丝料分成两包。“这包往南送襄阳府，铺子在城门里。小包留给隔壁，他想照着织纹描漆。”
 
 ## ev.ev_kenjanfu_b.choice_2_result
 
@@ -150,7 +152,7 @@ stamps:
 
 ## ev.ev_kenjanfu_b.choice_3_result
 
-候差的人讲起忙哥剌治下的规矩。
+候差的匠人捧着一只漆匣。“我师父在忙哥剌手下当差，交活儿都叫人当面把匣盖开合一遍。花描得再好，合不拢也得带回家重做。”
 
 ## ev.ev_kenjanfu_a_followup.title
 
@@ -158,7 +160,7 @@ stamps:
 
 ## ev.ev_kenjanfu_a_followup.body
 
-车夫拿帽子接住滚落的茧。“要赶这一车？”
+一只茧从车顶滚下来，车夫拿帽子接住。“这一车先到作坊过秤。想买丝的，绞好的都在车尾，就剩最后一束了。想卖茧的……劳驾，先帮我把帽子腾出来。”
 
 ## ev.ev_kenjanfu_a_followup.choice_1
 
@@ -174,7 +176,7 @@ stamps:
 
 ## ev.ev_kenjanfu_a_followup.choice_2_result
 
-管事给你画到襄阳。
+“绸先到南边的襄阳府，生丝也搭那队车。”管事把襄阳写在货签背后，吩咐车夫给你指出城的路。
 
 ## ev.ev_kenjanfu_a_followup.choice_3
 
@@ -190,7 +192,9 @@ stamps:
 
 ## ev.kenjanfu.oilcloth.body
 
-油布盖得住前箱，后箱还露着个角。
+车夫把油布往后一扯，前箱露了头。往前一拉，后箱又露了个角。
+
+“这回送的是纸。伙计，把你补车篷剩的布找来，咱们在院里试到不漏为止。”
 
 ## ev.kenjanfu.oilcloth.choice.sew
 

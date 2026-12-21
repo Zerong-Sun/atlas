@@ -23,7 +23,7 @@ The traveller describes a wealthy province west of Yangiu, rich in silk and wove
 
 ## ev.nanghin.entry.body
 
-Grain prices draw distant buyers to Nanghin. Dealers give strangers a handful to cook at home. Neighbouring rivals get none.
+An Anqing merchant offers you a handful of new rice. “Cook some. Come back if you like it. Last man said he was a visitor too. Three different hats for three helpings. Just recognised my neighbour.”
 
 ## ev.nanghin.entry.choice.look
 
@@ -51,7 +51,7 @@ Gate seal
 
 ## ev.ev_gap_nanghin.body
 
-A corner never prints.
+Grain carriers wait for clearance. Three strikes of the new seal and the same corner is missing. The clerk pushes back the paste. “Who put grain on my desk? Is something stuck underneath?”
 
 ## ev.ev_gap_nanghin.choice.route
 
@@ -59,7 +59,7 @@ Ask about Caiju
 
 ## ev.ev_gap_nanghin.choice.route_result
 
-You mark the turn on your map.
+“Caiju boats are outside the gate. Downhill towards the granary. First in line is a skipper heading back to Caiju as soon as I stamp his pass.”
 
 ## ev.ev_gap_nanghin.choice.scene
 
@@ -75,7 +75,9 @@ An inch of sea
 
 ## ev.nanghin.bluehem.body
 
-Two sisters want a blue hem.
+The bride’s sister wants an inch of sea blue on every white skirt. The bride marks them with thread, but at the vat four hands can’t spread the first wide hem.
+
+“Lend us your hands! Hold it where the thread sticks out.”
 
 ## ev.nanghin.bluehem.choice.hold
 

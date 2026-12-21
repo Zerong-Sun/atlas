@@ -2,8 +2,9 @@
 unit: satgaon
 lang: zh
 source: en
-source_rev: 502e99fb7319
+source_rev: a7f00bf0b6cb
 status: draft
+
 stamps:
   city.satgaon.market.desc: 2cceaae98582
   city.satgaon.market.name: 5f20a58215a1
@@ -13,19 +14,19 @@ stamps:
   port.satgaon.act1: 62e876661358
   port.satgaon.act1.result: 53280577230a
   port.satgaon.ask: 745773db5988
-  port.satgaon.ask.result: c857730a186c
+  port.satgaon.ask.result: 8b9e28899397
   port.satgaon.finish: 350a805470c3
   port.satgaon.finish.result: 2244f42a521e
   port.satgaon.labor: f260ca61b998
-  port.satgaon.labor.result: 20b9bd59f382
+  port.satgaon.labor.result: 4661bbfcc88d
   port.satgaon.later: e00c296275ed
   port.satgaon.order: a09fc96c4d1d
   port.satgaon.return: 72b56faf8b8f
-  port.satgaon.scene: 8cc126103306
+  port.satgaon.scene: 42e1709ddcdf
   port.satgaon.sell: 34e0ba42c2d6
-  port.satgaon.sell.result: c61f1c463b60
+  port.satgaon.sell.result: ced33b60c2d6
   port.satgaon.story: be1c92725ac8
-  port.satgaon.terms: 3f8530875cb9
+  port.satgaon.terms: 58d2a5b0d79d
 ---
 
 ## city.satgaon.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.satgaon.ask.result
 
-你在图上标出了迦尸（瓦拉纳西）。
+船主用半截断桨指给你看该从哪个弯出去。你把迦尸标好，他才肯把断桨收起来。“我第一次找这条水道，折的就是它。”
 
 ## port.satgaon.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.satgaon.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你忙到日落，掌柜付了工钱。船主回来又量了一遍，拍着脑袋说忘了给缝边留地方。
 
 ## port.satgaon.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.satgaon.scene
 
-船夫把一片叶子放进河里。叶子转个圈，浮回原处。“看见了？我在这儿划了半天。”
+船夫往水里放了片叶子，叶子绕个圈又碰回船头。“收了客人的渡钱，划半天还在这儿。后头还有三条船往这湾里来。”
+
+他愿按船给钱，请人从岸上拉出这股回流。岸边新折的柳条正好能插在水里，给后船指出往哪儿绕。
 
 ## port.satgaon.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.satgaon.sell.result
 
-掌柜划掉了这笔订单。
+船主对着纸样裁布，掌柜把货款交给你。裁到中途，船主又往外多留了一指宽的缝边。
 
 ## port.satgaon.story
 
 船头朝哪边
 
 ## port.satgaon.terms
+
+船头遮阳的布叫树枝钩破了。船主照着破洞剪了张纸样，来铺里比着买棉布。
 
 只收一份棉布，验过货，当面付 29 银。若没带货，替铺子看一天秤也能领 1 银。

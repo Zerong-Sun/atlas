@@ -2,7 +2,7 @@
 unit: campichu
 lang: zh
 source: en
-source_rev: d863e721fcf0
+source_rev: 698c2f4fff9b
 status: translated
 translator: 人工校译
 notes: >
@@ -15,37 +15,37 @@ stamps:
   ev.campichu.entry.choice.market: 6f8421a9edcf
   ev.campichu.entry.choice.pass: 650368d54a8a
   ev.campichu.entry.choice.shrine: c6a38fa88b0b
-  ev.campichu.entry.body: 181ff1a93442
+  ev.campichu.entry.body: 0100cc283245
   ev.campichu.entry.title: 566f3e8339cd
   ev.campichu.a.title: 8399a6ecd8e0
-  ev.campichu.a.body: 4bae805703ce
+  ev.campichu.a.body: 48455810d053
   ev.campichu.a.choice.clerks: 6405e633f77d
   ev.campichu.a.choice.caravan: d59ba5b738de
   ev.campichu.a.choice.pass: 140a72c6b1a6
   ev.campichu.b.title: 5821dc14d34c
-  ev.campichu.b.body: 9d6dacbc39b0
+  ev.campichu.b.body: 782b52b1e8c8
   ev.campichu.b.choice.churches: 1273d9fbf279
   ev.campichu.b.choice.abbey: 4a90f11b5543
   ev.campichu.b.choice.offering: 3e6a6b505ce0
   ev.ev_campichu_entry.choice_1_result: 7c15d5dd480e
   ev.ev_campichu_entry.choice_2_result: 14164c340a8d
   ev.ev_campichu_entry.choice_3_result: fc64e8ddd9cf
-  ev.ev_campichu_a.choice_1_result: e3b691a43271
+  ev.ev_campichu_a.choice_1_result: e7b98d370013
   ev.ev_campichu_a.choice_2_result: 42edb3e594ed
   ev.ev_campichu_a.choice_3_result: 6f71cab61be5
   ev.ev_campichu_b.choice_1_result: 9d0c3d5260e2
-  ev.ev_campichu_b.choice_2_result: 7d67ed3f7c39
+  ev.ev_campichu_b.choice_2_result: a2e2ef6bed77
   ev.ev_campichu_b.choice_3_result: eadef43fd35a
   ev.ev_campichu_a_followup.title: 271c5614a6cf
-  ev.ev_campichu_a_followup.body: 0f8c3b93b943
+  ev.ev_campichu_a_followup.body: 066309bc1e8d
   ev.ev_campichu_a_followup.choice_1: 6317ea319b08
-  ev.ev_campichu_a_followup.choice_1_result: ba19ae1b2125
+  ev.ev_campichu_a_followup.choice_1_result: 9bdf08a318b0
   ev.ev_campichu_a_followup.choice_2: 84fe00227f20
   ev.ev_campichu_a_followup.choice_2_result: 017acd2a1a73
   ev.ev_campichu_a_followup.choice_3: 3d17e934dd2a
   ev.ev_campichu_a_followup.choice_3_result: 9665ad69a590
   ev.campichu.cart-axle.title: ee1e914f05b1
-  ev.campichu.cart-axle.body: a7f8be4fb664
+  ev.campichu.cart-axle.body: 8785afd7616a
   ev.campichu.cart-axle.choice.repair: 3114a76ea5cd
   ev.campichu.cart-axle.result.repair: f5453450d715
   ev.campichu.cart-axle.choice.stay: 6bbba5621b77
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.campichu.entry.body
 
-甘州有寺院，也有教堂。香客相互问路时常听不懂，卖灯芯的人只需看一眼客人带来的灯盏。
+甘州香客在寺院和教堂之间来回比画，有一位连客店也找不着了。灯芯摊主叫他们各自拿出灯盏。“给谁家供的灯，我一看就知道。至于哪家管饭，劳你们自己问。”
 
 ## ev.campichu.entry.title
 
@@ -82,7 +82,9 @@ stamps:
 
 ## ev.campichu.a.body
 
-甘州北门，茶车和驼队争着先过。
+甘州北门，茶车和驼队争着先过。车夫举起一块木牌，驼夫举起一块一模一样的。
+
+书吏抹去牌上的尘土。“谁拿了昨天的牌？劳驾替我挡一挡这头骆驼，我看不清字！”
 
 ## ev.campichu.a.choice.clerks
 
@@ -102,7 +104,7 @@ stamps:
 
 ## ev.campichu.b.body
 
-唱诗声越过院墙，墙那边传来木鱼声。
+甘州的两座院子隔着一道墙。唱诗声越过来，木鱼声越过去。你在巷口停步，送灯油的小僧以为你迷了路。“听唱诗往这边。看金像，跟我去另一头。”
 
 ## ev.campichu.b.choice.churches
 
@@ -130,7 +132,7 @@ stamps:
 
 ## ev.ev_campichu_a.choice_1_result
 
-去亦集乃的驼队先行。书吏招你来领路条。
+茶车拿的是旧牌。去亦集乃的驼队先过，书吏给车夫换好去哈剌和林的新牌，又冲你招手。“你也领张路条吧。”
 
 ## ev.ev_campichu_a.choice_2_result
 
@@ -146,7 +148,7 @@ stamps:
 
 ## ev.ev_campichu_b.choice_2_result
 
-静修的老僧指了指东门，那里还有一尊。
+老僧指了指金像底座的花纹。“出东门去额里合牙的路上还有一尊。带路人认得，走到那儿就知道该转弯了。”
 
 ## ev.ev_campichu_b.choice_3_result
 
@@ -158,7 +160,7 @@ stamps:
 
 ## ev.ev_campichu_a_followup.body
 
-书吏把肘下的纸抽出来。“走多远？”
+书吏从肘下抽出一张路条，朱印还没干。“走多远？到哈剌和林，得赶前头那辆茶车。你要跟他们添茶，叫他们照同行的价卖你。”
 
 ## ev.ev_campichu_a_followup.choice_1
 
@@ -166,7 +168,7 @@ stamps:
 
 ## ev.ev_campichu_a_followup.choice_1_result
 
-到和林的路条折好，正合掌宽。
+书吏把通行印盖在哈剌和林四个字旁。“出了北门追上茶车，到了查验处，展开这一折就够了。”
 
 ## ev.ev_campichu_a_followup.choice_2
 
@@ -190,7 +192,9 @@ stamps:
 
 ## ev.campichu.cart-axle.body
 
-驴直走，车却要回家。
+车夫只换了半边轴垫。驴照旧直走，空车却一路往左拐。
+
+他媳妇把一袋面往右边一搁，车就直了。“你瞧，往后回回都得留袋面陪你坐车。”
 
 ## ev.campichu.cart-axle.choice.repair
 

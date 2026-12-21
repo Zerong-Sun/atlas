@@ -94,6 +94,8 @@ The carter laughs. “Twelve gates. My aunt keeps an inn outside every one.”
 
 A woman lifts the curtain. “I own exactly one. Declaring goods? Join that line. Buying porcelain? Hurry, before the seller sobers up.”
 
+She peers at your baggage. “Put your name inside. Thousands pass the gate every day. More people know your name round here than know your face.”
+
 ## ev.cambaluc.entry.choice.customs
 
 Declare your goods and learn the gates
@@ -144,7 +146,7 @@ You pay 146 silver. It takes the seller all day to unwrap one piece of white por
 
 ## ev.ev_cambaluc_mentor_iching.choice_1_result
 
-For 80 silver you spend fourteen days reading hexagrams. Rain pours down on the last lesson. The teacher hugs his book and grins at you.
+For 80 silver you spend fourteen days reading hexagrams. Your first practice sheets go to the bookshop opposite for binding. Rain pours down on the last lesson. The teacher hugs his book and grins at you.
 
 ## ev.ev_cambaluc_mentor_iching.choice_2_result
 
@@ -308,7 +310,7 @@ Ask for separate receipts and keep yours
 
 ## ev.ev_cambaluc_a_followup.choice_1_result
 
-The steward writes, “Creature spoke for itself. Request understood.” The boy slips his half inside his coat.
+The steward asks which village and writes a separate receipt. “Received one petition for rain with one frog.” The boy tucks it to his chest. Your copy lists thirty silver of brocade and bears half a wet footprint.
 
 ## ev.ev_cambaluc_a_followup.choice_2
 
@@ -316,7 +318,7 @@ The steward writes, “Creature spoke for itself. Request understood.” The boy
 
 ## ev.ev_cambaluc_a_followup.choice_2_result
 
-The steward shows you Kinsay embroidered on a southbound mailbag. The boy hastily rescues his letter from the gift box.
+“Kinsay letters in the southern bag. Petitions for rain to the old clerk on the west side.” At the second half the boy runs off with the cage. You spot Kinsay stitched round the mouth of the bag.
 
 ## ev.ev_cambaluc_a_followup.choice_3
 
@@ -332,9 +334,9 @@ Cart Number 1,001
 
 ## ev.ev_cambaluc_b_followup.body
 
-“You’re a customer. Be my witness.” The girl drags out a second bale marked 1,001.
+The girl drags out a second bale marked 1,001. “Dad bet the neighbours a thousand carts of silk would come through the gate today. He pays a man to bring this one in the south gate and out the north.”
 
-“Father pays men to bring goods into town and cart them out the north gate again. Which way do I count this one?”
+She points to yours. “You can vouch for this one. Does that one count as coming or going?”
 
 ## ev.ev_cambaluc_b_followup.choice_1
 

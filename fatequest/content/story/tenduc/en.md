@@ -15,7 +15,7 @@ Tenduc
 
 ## ev.tenduc.entry.body
 
-Fields and grazing tracks touch outside Tenduc. Lodging comes easily to travellers. Ask whose land this is and expect two answers.
+Outside Fengzhou a cow slips through a gate. The farmer points to crushed seedlings, the shepherd to old tracks across a grazing path. While they argue the cow nudges the gate halfway open again.
 
 ## ev.tenduc.entry.choice.market
 
@@ -39,7 +39,9 @@ Three lamps
 
 ## ev.tenduc.a.body
 
-Tenduc’s church keeps one lamp for travellers.
+In the church at Tenduc the priest moves a third lamp to the door to light a map of post stations.
+
+“For night travellers. The last courier who came fumbling in nearly used my map for a spill.”
 
 ## ev.tenduc.a.choice.attend
 
@@ -59,7 +61,9 @@ One shared measure
 
 ## ev.tenduc.b.body
 
-Three faiths, three calendars, one yardstick.
+Three sellers observe different fasts and share one measuring rod. One shop is shut this morning. The other two wait outside, unwilling to cut a customer’s cloth.
+
+A window opens above. “Look up! I’m lowering it now.”
 
 ## ev.tenduc.b.choice.walk
 
@@ -87,7 +91,7 @@ Across the field someone doffs a hat. The cow outside seems less pleased.
 
 ## ev.ev_tenduc_a.choice_1_result
 
-The priest promises tales of Prester John’s heirs.
+After worship the priest closes his book. “The elders say descendants of Prester John live hereabouts. One traveller went looking at every post. I’ll show you the stations he tried.”
 
 ## ev.ev_tenduc_a.choice_2_result
 
@@ -99,7 +103,7 @@ The third burns till dawn.
 
 ## ev.ev_tenduc_b.choice_1_result
 
-You learn each closing day.
+You stay till closing as they mark the order of their next days off. A sheep for the first stall, cloth for the second, a window for the last. “My turn, fetch it here.”
 
 ## ev.ev_tenduc_b.choice_2_result
 
@@ -107,7 +111,7 @@ Full measure plus trim.
 
 ## ev.ev_tenduc_b.choice_3_result
 
-Three hands point to grassland.
+Three hands point north. “For Egrigaia follow the cloth train out onto the grassland. Look for the packs marked with a window.”
 
 ## ev.ev_tenduc_a_followup.title
 
@@ -115,7 +119,7 @@ Wax stations
 
 ## ev.ev_tenduc_a_followup.body
 
-A priest dots paper with wax.
+The priest tilts the lamp. A drop of wax for each station he names. “From Tenduc, stop wherever you get to by nightfall. Even without a lamp you can feel how many stops remain.”
 
 ## ev.ev_tenduc_a_followup.choice_1
 
@@ -123,7 +127,7 @@ Join the dots
 
 ## ev.ev_tenduc_a_followup.choice_1_result
 
-South by post to Cambaluc.
+He joins the drops as far as Dadu and adds another stretch. “Keep it out if you continue south. These dots will see you on to Cacanfu.”
 
 ## ev.ev_tenduc_a_followup.choice_2
 
@@ -147,7 +151,9 @@ Dressing the wind
 
 ## ev.tenduc.ribbons.body
 
-Ribbons on a cairn came from a neighbour’s coat.
+The children wanted to see which way the wind blew through the pass. A neighbour tore his snagged coat into streamers for the cairn.
+
+“They started out asking for a thread.” He gathers what’s left of the coat across his chest.
 
 ## ev.tenduc.ribbons.choice.sew
 

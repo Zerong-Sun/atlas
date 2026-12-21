@@ -163,6 +163,19 @@ func restored_boundaries() -> bool:
 	check(s.notebook.size() == 1, "hearing the same lead again preserves its first date")
 	var doc := SaveGame.serialize(s, WorldClock.new(s.jdn))
 	var valid := Notebook.entry("event", opening, "kinsay", day, 1)
+	for invalid in [0, 0.5, 13, "50", null, [], EffectExecutor.COIN_MAX + 50]:
+		var bad := valid.duplicate()
+		bad["coin_delta"] = invalid
+		check(Notebook.restore([bad]) == [valid], "ignore malformed payment without losing the page")
+	var capped := fresh("aden")
+	capped.coins = EffectExecutor.COIN_MAX - 50
+	var ctx := {"event_id":"ev-test-payment", "notebook_choice":0}
+	executor.execute(capped, [{"op":"coins", "value":100, "reason":"test"}], ctx)
+	check(Notebook.restore(capped.notebook)[0].get("coin_delta") == 50, "store only the actual payment")
+	capped.coins = 0
+	ctx.notebook_choice = 1
+	executor.execute(capped, [{"op":"coins", "value":-50, "reason":"test"}], ctx)
+	check(not capped.notebook.back().has("coin_delta"), "no charge when the payment fails")
 	doc.state.notebook = [valid, valid, Notebook.entry("lead", "ev-voyage-east6-extra-1", "kinsay"),
 		Notebook.entry("event", opening, "kinsay", day + 100, 1),
 		{"kind":"event","id":opening,"city":"kinsay","choice":0.5}]

@@ -167,6 +167,9 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 		var dctx := DivinationContext.new(state, rng.fork("divcast:%s:%s" % [ev.get("id", "?"), str(index)]))
 		dctx.jdn = state.jdn
 		dctx.subject = String(ch.get("subject", ctx.get("subject", state.city)))
+		if dctx.subject == "$to":
+			# Road encounters can survive a save between departure and arrival.
+			dctx.subject = str(state.active_journey.get("destination", ctx.get("to", state.city)))
 		dctx.question = String(ch.get("question", ""))
 		dctx.spread = String(ch.get("spread", ""))
 		dctx.exit_a = String(ch.get("exit_a", ctx.get("exit_a", "")))

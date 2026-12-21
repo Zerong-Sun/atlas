@@ -14,7 +14,9 @@ Acre
 
 ## ev.accon.entry.body
 
-Salt blows over Acre’s walls. Passengers ask where to land. Bakers ask how many mouths are aboard. Carry some firewood and even a stranger gets a seat by the oven.
+Sea wind blows ash into the Acre baker's face. The pilgrims are counting heads. He's counting firewood outside the awning.
+
+“Everyone for Jerusalem's waiting here for bread. Want to hear where the wells are? Bring in a load of wood and I'll save you a seat.”
 
 ## ev.accon.entry.choice.look
 
@@ -42,7 +44,9 @@ A tree for supper
 
 ## ev.accon.netmaker.body
 
-Ilya sighs. “Yesterday we caught a tree.”
+Ilya hangs his net from a hook. You could walk right through it.
+
+“We caught a tree yesterday. Grandfather says we’ll have it mended by dinner. I reckon he plans to skip a couple of meals.”
 
 ## ev.accon.netmaker.choice.help
 
@@ -58,4 +62,4 @@ The last hole fits a finger.
 
 ## ev.accon.netmaker.result.visit
 
-He knots a noodle and calls you to supper.
+Grandfather crosses two noodles into a loop and pulls the short end through. “Join each broken strand like that. Now eat. We’ve all afternoon to mend it.”

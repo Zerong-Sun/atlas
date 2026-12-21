@@ -12,13 +12,13 @@ stamps:
   ev.alexandria.judge_return.choice.ask: b9849b9238c9
   ev.alexandria.judge_return.result.ask: d4e2b22143c7
   ev.zayton.greeting.title: 7349c5d4f669
-  ev.zayton.greeting.body: 26d14366a4f1
+  ev.zayton.greeting.body: 06c4efd44fb9
   ev.zayton.greeting.choice.say: 71caf31ca6af
   ev.zayton.greeting.result.say: d737e0db41be
   ev.zayton.greeting.choice.ask: 2b767b75df1d
-  ev.zayton.greeting.result.ask: 82b00757352a
+  ev.zayton.greeting.result.ask: 15fa45be8c60
   ev.alexandria.greeting_home.title: 76d02b659255
-  ev.alexandria.greeting_home.body: 330ba5c1a8a2
+  ev.alexandria.greeting_home.body: f1e537e0adee
   ev.alexandria.greeting_home.choice.say: d4c30f4849fe
   ev.alexandria.greeting_home.result.say: 8621065c5917
   ev.alexandria.greeting_home.choice.ask: 8a33ba606e08
@@ -61,11 +61,9 @@ stamps:
 
 ## ev.zayton.greeting.body
 
-桥下有人用阿拉伯语喊了一声“布尔罕丁”。你当年背到天黑的第三个名字。
+刺桐桥下，有人用阿拉伯语喊了一声“布尔罕丁”。你在亚历山大背到天黑的第三个名字。
 
-一个老人从船舱探出头来。你试着念出亚历山大那位伊玛目的名字。老人立刻笑了。
-
-“他还把最远的那个留到最后才说吗？”
+一位老人从船舱探出头来。你才说出那位伊玛目的名字，老人就笑了。“我哥哥还跟从前一样，先托人去印度和信德问好，把我这个最远的留在最后说吗？”
 
 ## ev.zayton.greeting.choice.say
 
@@ -81,7 +79,7 @@ stamps:
 
 ## ev.zayton.greeting.result.ask
 
-“我也叫人给他捎过话。走了六年才到。”老人把你拉上船，逢人便夸你守信。
+“上回捎话的人说，他念完前两个名字，等人家点了头才敢提我。那人走了六年才找到这条船。”老人拉你上船，逢人便夸你守信。
 
 ## ev.alexandria.greeting_home.title
 
@@ -89,9 +87,9 @@ stamps:
 
 ## ev.alexandria.greeting_home.body
 
-伊玛目正吃鱼。你说起刺桐桥下那条船，他停了嘴。
+回到亚历山大，伊玛目正吃鱼。你才提起刺桐桥下那条船，他就放下了手里的鱼。
 
-“这么多年，他就捎回来一句话？”
+“布尔罕丁小时候老跟我比吃鱼，看谁碗里剩的刺少。快说，他捎了什么话回来？”
 
 ## ev.alexandria.greeting_home.choice.say
 

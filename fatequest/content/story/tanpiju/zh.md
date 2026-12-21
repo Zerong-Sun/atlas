@@ -2,7 +2,7 @@
 unit: tanpiju
 lang: zh
 source: en
-source_rev: 5b2a2892fb60
+source_rev: 48fc385615ac
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.tanpiju.entry.choice.market: b6b5aec0af78
   ev.tanpiju.entry.choice.pass: 5865359405e3
   ev.tanpiju.entry.choice.shrine: 8e69b7ee1271
-  ev.tanpiju.entry.body: 7a42ca6ea9ff
+  ev.tanpiju.entry.body: 142984e141b3
   ev.tanpiju.entry.title: 8df9cbd2494d
   ev.tanpiju.a.title: eeccd189051b
-  ev.tanpiju.a.body: 674aa8927d3d
+  ev.tanpiju.a.body: e539150d13ad
   ev.tanpiju.a.choice.gardens: 518a81bffb40
   ev.tanpiju.a.choice.tea: fac361ae4783
   ev.tanpiju.a.choice.mulberry: b6611cf1cf06
   ev.tanpiju.b.title: 1144d21713b8
-  ev.tanpiju.b.body: e03e57a4cc03
+  ev.tanpiju.b.body: 3099bf504cfa
   ev.tanpiju.b.choice.market: b4cf58a2e7ee
   ev.tanpiju.b.choice.funeral: 85c314a2b13c
   ev.tanpiju.b.choice.lacquer: 741297ee7ed6
@@ -31,29 +31,29 @@ stamps:
   ev.ev_tanpiju_entry.choice_2_result: e46d676e94a0
   ev.ev_tanpiju_entry.choice_3_result: a0927f5eda38
   ev.ev_tanpiju_a.choice_1_result: d4fbf6fec087
-  ev.ev_tanpiju_a.choice_2_result: d1d2426c71b4
-  ev.ev_tanpiju_a.choice_3_result: 0d00c49ab866
+  ev.ev_tanpiju_a.choice_2_result: 400afe01a080
+  ev.ev_tanpiju_a.choice_3_result: 8cd682dee0f0
   ev.ev_tanpiju_b.choice_1_result: 3d5d2064b422
-  ev.ev_tanpiju_b.choice_2_result: 0e9a56d42366
+  ev.ev_tanpiju_b.choice_2_result: fd8068e6f65b
   ev.ev_tanpiju_b.choice_3_result: af725f2b3481
   ev.ev_tanpiju_a_followup.title: 0327ac741014
-  ev.ev_tanpiju_a_followup.body: 5f793fe64714
+  ev.ev_tanpiju_a_followup.body: 76abdadcbc5b
   ev.ev_tanpiju_a_followup.choice_1: a2a41800e452
   ev.ev_tanpiju_a_followup.choice_1_result: 43129fe33393
   ev.ev_tanpiju_a_followup.choice_2: c5de6595bb96
-  ev.ev_tanpiju_a_followup.choice_2_result: 8b001c8c9dcf
+  ev.ev_tanpiju_a_followup.choice_2_result: c5edef2ab3f9
   ev.ev_tanpiju_a_followup.choice_3: b760f14f78cc
   ev.ev_tanpiju_a_followup.choice_3_result: 3799ffb71027
   ev.ev_tanpiju_b_followup.title: 306b10bdca83
-  ev.ev_tanpiju_b_followup.body: 58218f105560
+  ev.ev_tanpiju_b_followup.body: 4455fdf21894
   ev.ev_tanpiju_b_followup.choice_1: 1198621ef8c6
   ev.ev_tanpiju_b_followup.choice_1_result: 7ed85972d9b7
   ev.ev_tanpiju_b_followup.choice_2: 3e2a8ce10e4f
   ev.ev_tanpiju_b_followup.choice_2_result: 0f87c067c788
   ev.ev_tanpiju_b_followup.choice_3: bb831b32bfba
-  ev.ev_tanpiju_b_followup.choice_3_result: 0ad205c84e75
+  ev.ev_tanpiju_b_followup.choice_3_result: f707010dfb3b
   ev.tanpiju.mulberrybasket.title: 5b3cd8e065a4
-  ev.tanpiju.mulberrybasket.body: 0e1d8d90eb50
+  ev.tanpiju.mulberrybasket.body: 67547b621546
   ev.tanpiju.mulberrybasket.choice.bind: a42b1d122199
   ev.tanpiju.mulberrybasket.choice.day: 016e98d09378
   ev.tanpiju.mulberrybasket.result.bind: dafd901a81ae
@@ -78,7 +78,7 @@ stamps:
 
 ## ev.tanpiju.entry.body
 
-桐庐山溪汇入大江，山里人乘筏下市。新客尽管搭个便筏，得自己管好鞋。
+桐庐山溪汇进大江，一排竹筏顺水下来。撑筏人远远朝你抛过缆绳。“搭个便筏去赶集？鞋先脱下来系好。你瞧见滩头那个卖单只鞋的没有？他天天等我的筏子。”
 
 ## ev.tanpiju.entry.title
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.tanpiju.a.body
 
-桑树下晾着茶，闻香赶来的客人却要摘桑叶。
+园丁在桑树下晾茶。客人循香赶来，伸手就要摘树上的叶子。“你这是要给自己泡一壶，还是要给我家蚕添一顿？”
+
+他赶紧腾出两只手，一手护树，一手护茶。
 
 ## ev.tanpiju.a.choice.gardens
 
@@ -110,7 +112,9 @@ stamps:
 
 ## ev.tanpiju.b.body
 
-送葬队经过，扇摊上所有扇子都收了起来。
+送葬的队伍经过，扇摊上所有白扇都收了起来。摊主捧着一把杭州来的扇子，拇指来回抚着扇骨上的花。
+
+“这是师傅教我的头一样。直到今天，我还刻不出他那个花心。”
 
 ## ev.tanpiju.b.choice.market
 
@@ -142,11 +146,11 @@ stamps:
 
 ## ev.ev_tanpiju_a.choice_2_result
 
-挑夫约你等下一担好价。
+挑夫把从福州捎来的新茶递给你。“下一担也是福州货。你还要添，等园丁给你算个园里的价。”
 
 ## ev.ev_tanpiju_a.choice_3_result
 
-往东几个镇子都是养蚕人家。
+“往东看，去常州的路上多的是养蚕人家。你瞧那几个挎筐的孩子，放下桑叶就来帮我拣茶。”
 
 ## ev.ev_tanpiju_b.choice_1_result
 
@@ -154,7 +158,7 @@ stamps:
 
 ## ev.ev_tanpiju_b.choice_2_result
 
-他指给你看灰里一朵木花。
+老人陪你等到火光亮起。“那小伙子想把木花一块儿送去，又舍不得。你去看看，兴许还能帮他拿个主意。”
 
 ## ev.ev_tanpiju_b.choice_3_result
 
@@ -166,7 +170,11 @@ stamps:
 
 ## ev.ev_tanpiju_a_followup.body
 
-园丁笑着给两种叶子各竖了一块牌。
+园丁拿了两块木牌，一块写茶，一块写桑。孩子从背后蒙住他的眼睛。
+
+“爹，风把茶香刮过来，你蒙着眼也认得吗？”
+
+“摸着叶边有小齿的……慢着，怎么两边都有？”
 
 ## ev.ev_tanpiju_a_followup.choice_1
 
@@ -182,7 +190,7 @@ stamps:
 
 ## ev.ev_tanpiju_a_followup.choice_2_result
 
-福州走海边，常州另走一条。
+园丁翻过两块牌。“去福州，问南边挑茶的人，从那头接海边的路。上常州，问东边来收桑叶的，跟他们走另一条。”
 
 ## ev.ev_tanpiju_a_followup.choice_3
 
@@ -198,7 +206,9 @@ stamps:
 
 ## ev.ev_tanpiju_b_followup.body
 
-漆匣、扇骨、木花，同一双手刻的。老师傅今日出殡。
+徒弟把漆匣、扇骨和一捧木花并排放好。每一朵花心都留着个小窝。
+
+“师傅刻到这儿，就让我往里点漆。今天他出殡，我想给他留一朵，剩下的放到摊上。”
 
 ## ev.ev_tanpiju_b_followup.choice_1
 
@@ -222,7 +232,7 @@ stamps:
 
 ## ev.ev_tanpiju_b_followup.choice_3_result
 
-徒弟说走一天便能到师傅故乡杭州。
+徒弟从扇骨上认出师傅刻的花心。“杭州是他故乡。你要去，带着这扇子问那边做漆匣的人，他们认得这朵花。”
 
 ## ev.tanpiju.mulberrybasket.title
 
@@ -230,7 +240,9 @@ stamps:
 
 ## ev.tanpiju.mulberrybasket.body
 
-林家孩子手里只剩筐把。
+林家孩子抢着给蚕送头一筐桑叶，跑到半路手里只剩筐把。桑叶飞了满园，妹妹还在给第二只筐使劲添叶子。
+
+“先别装啦！这一批筐都是我绑的。”
 
 ## ev.tanpiju.mulberrybasket.choice.bind
 

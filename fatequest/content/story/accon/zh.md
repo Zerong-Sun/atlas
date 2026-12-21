@@ -2,7 +2,7 @@
 unit: accon
 lang: zh
 source: en
-source_rev: fd1f41af2872
+source_rev: 2b27b3134d6f
 status: draft
 translator: 人工校译
 notes: >
@@ -12,16 +12,16 @@ stamps:
   city.accon.name: 009d492f0f15
   ev.accon.entry.choice.look: 9cb823c35b17
   ev.accon.entry.choice.pass: 00091c96361e
-  ev.accon.entry.body: a0c210dd8072
+  ev.accon.entry.body: 5bfff951fa0b
   ev.accon.entry.title: 6239e6c5777f
   ev.ev_accon_entry.choice_1_result: 23471c4861a1
   ev.ev_accon_entry.choice_2_result: 375819604137
   ev.accon.netmaker.title: 1e55137f5e66
-  ev.accon.netmaker.body: 6d962c1ae8b2
+  ev.accon.netmaker.body: 3e17ddd8e191
   ev.accon.netmaker.choice.help: 7d15ea891a5f
   ev.accon.netmaker.choice.visit: f09fa7a7de60
   ev.accon.netmaker.result.help: 427cea4b82cb
-  ev.accon.netmaker.result.visit: 84dc11f279f9
+  ev.accon.netmaker.result.visit: 3887316f348c
 ---
 
 ## city.accon.name
@@ -38,7 +38,9 @@ stamps:
 
 ## ev.accon.entry.body
 
-阿卡的海风把盐吹到城墙背后。船客只管问哪儿能上岸，卖面包的人先问来了几张嘴。只要肯搭手搬柴，陌生人也能在炉边占个位子。
+阿卡的海风把炉灰吹了面包师一脸。门口的朝圣客还在数人，他已数起了堆在雨棚外的柴。
+
+“去耶路撒冷的都在这儿等饼呢。想听他们讲哪儿有水，帮我搬趟柴，给你留个靠炉的座儿。”
 
 ## ev.accon.entry.title
 
@@ -58,7 +60,9 @@ stamps:
 
 ## ev.accon.netmaker.body
 
-伊利亚叹气。“昨天捞起一截树。”
+伊利亚把渔网挂上门钩，你一眼就能从网里钻过去。
+
+“昨天捞起一截树。祖父说饭前能补好，看样子他是打算少吃两顿。”
 
 ## ev.accon.netmaker.choice.help
 
@@ -74,4 +78,4 @@ stamps:
 
 ## ev.accon.netmaker.result.visit
 
-他用面条打了个结，招呼你吃饭。
+祖父夹起两根面条，交叉绕了个圈，把短头从圈里挑出来。“每个破眼都这么接。行了，先吃，下午慢慢补。”

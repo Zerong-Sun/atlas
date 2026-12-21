@@ -15,7 +15,7 @@ Salt tears
 
 ## ev.ev_unique_tiju.body
 
-Rui’s sacks drip.
+Rui’s salt sacks drip all the way from the boat. The clerk still charges by the weight at loading. “Water’s down my collar and I’m paying salt prices for it? Two silver to help carry these back for another weighing!”
 
 ## ev.ev_unique_tiju.choice_a
 
@@ -23,7 +23,7 @@ Weigh again
 
 ## ev.ev_unique_tiju.choice_a_result
 
-Fresh weights on dry paper.
+Once the dripping stops you haul the sacks back. The fresh slip shows a few catties less. Rui counts two silver from the refund into your hand and wrings out his collar.
 
 ## ev.ev_unique_tiju.choice_b
 
@@ -31,4 +31,4 @@ Pay for directions
 
 ## ev.ev_unique_tiju.choice_b_result
 
-The carrier points towards Zhenzhou.
+For two silver the salt carrier takes you to the cart yard. “Follow the salt carts along the river to Sinju, Yizheng. They weigh us again just outside town.”

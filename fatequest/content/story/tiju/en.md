@@ -23,7 +23,7 @@ The account places Tiju a day's ride southeast of Cayu (Gaoyou). Its vessels car
 
 ## ev.tiju.entry.body
 
-Children in Taizhou judge salt loads by a boat’s draft. Saltmakers spare salt for guests more readily than fuel. Come early for hot food.
+At Taizhou children crouch on the steps watching a salt boat's waterline. “Guess the load! We'll know when she's empty.” A salt maker calls them to supper. “Latecomers eat it cold. I'm not burning another bundle of wood.”
 
 ## ev.tiju.entry.choice.look
 
@@ -51,7 +51,7 @@ Salt sacks
 
 ## ev.ev_gap_tiju.body
 
-White rims after a damp night.
+The merchant lifts a salt sack. A white ring at the mouth and more salt on his shoes. “Damp last night. Loose cord. Hold this shut while I find a dry tie. It’s bound for Sinju.”
 
 ## ev.ev_gap_tiju.choice.route
 
@@ -59,7 +59,7 @@ Ask about Sinju
 
 ## ev.ev_gap_tiju.choice.route_result
 
-You mark the turn on your map.
+“Sinju’s Yizheng. Follow the salt carts to the river. Whoever takes my sack aboard can show you the way.”
 
 ## ev.ev_gap_tiju.choice.scene
 
@@ -75,7 +75,9 @@ Silent salt
 
 ## ev.tiju.saltbasket.body
 
-One sample rattles. One stays quiet.
+A customer wants to know why one basket of equally white salt costs more. The merchant tips out a handful of each. One rustles. The other sticks.
+
+“Ask this traveller which basket makes you pay for water too.”
 
 ## ev.tiju.saltbasket.choice.labels
 

@@ -2,30 +2,31 @@
 unit: marseille
 lang: zh
 source: en
-source_rev: 9efbf864749f
+source_rev: bae9ae8c0832
 status: draft
+
 stamps:
   city.marseille.market.desc: 095854bc3649
   city.marseille.market.name: 1b2c08db8ca5
   city.marseille.name: 859534104ec1
   port.marseille.act0: b7b662dec4d8
-  port.marseille.act0.result: 9f6e4f8cc2e0
+  port.marseille.act0.result: ca0ce76a56de
   port.marseille.act1: c4d3ea10e284
   port.marseille.act1.result: e351a68987ee
   port.marseille.ask: 83f18eec4bb0
-  port.marseille.ask.result: 693dcaef7d7a
+  port.marseille.ask.result: c3878a8edc2f
   port.marseille.finish: fa1ad9700d16
   port.marseille.finish.result: 5aa16134ef98
   port.marseille.labor: f260ca61b998
-  port.marseille.labor.result: 20b9bd59f382
-  port.marseille.later: 01bbb7e91763
+  port.marseille.labor.result: ca0639e000a3
+  port.marseille.later: 906d64b96b97
   port.marseille.order: cdbb954b3456
   port.marseille.return: 92ea6fc40e28
   port.marseille.scene: 89361796d712
   port.marseille.sell: fcbb7d16bb8f
-  port.marseille.sell.result: c61f1c463b60
+  port.marseille.sell.result: 153cacda2cc0
   port.marseille.story: 805037468457
-  port.marseille.terms: 7116e9b6aa88
+  port.marseille.terms: 86dff466f82f
 ---
 
 ## city.marseille.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.marseille.act0.result
 
-你把罐子倒放在白布上。到傍晚，只有老妇那罐底下干干净净。
+你把封好的油罐倒放在白布上。傍晚，只有老妇那罐底下干干净净。船东点头让它上船，油铺付了你两银，又请老妇坐下，当众再扎一遍罐口。
 
 ## port.marseille.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.marseille.ask.result
 
-你在图上标出了巴黎。
+油铺伙计扳着指头报了三位船东。听清你要去巴黎，他改指后门。“那得找我娘，她赶车。”一位袖口沾油的妇人替你补全了路图。
 
 ## port.marseille.finish
 
@@ -78,11 +79,11 @@ stamps:
 
 ## port.marseille.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你在小伙子的注视下称了一天货。掌柜把工钱递来，他赶紧松手让你收秤，两只手压出了一模一样的红印。
 
 ## port.marseille.later
 
-老妇抱着一只眼熟的油罐坐在岸边。“我闺女小时候管它叫大肚子。今儿我倒想看看，它肚子里藏了什么。”
+女儿托回航的水手捎回了那只罐。老妇抱着它坐在岸边。“我闺女小时候管它叫大肚子。油吃光了，里头怎么还有东西在响？”
 
 ## port.marseille.order
 
@@ -102,12 +103,14 @@ stamps:
 
 ## port.marseille.sell.result
 
-掌柜划掉了这笔订单。
+你交了盐，掌柜付清货款。小伙子终于肯松开秤盘，伸出酸麻的胳膊去抱盐袋。
 
 ## port.marseille.story
 
 一罐油的船钱
 
 ## port.marseille.terms
+
+港里的鱼铺催盐催得紧，店主派儿子来等。小伙子抱定秤盘，说再也不肯空手回去。
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

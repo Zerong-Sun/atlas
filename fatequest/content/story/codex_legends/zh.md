@@ -2,7 +2,7 @@
 unit: codex_legends
 lang: zh
 source: en
-source_rev: 9ecd954717bd
+source_rev: f6bc02347f33
 status: translated
 translator: 人工校译
 notes: >
@@ -24,7 +24,7 @@ stamps:
   codex.chr-yelu-xiyou.name: e605afe1fe5e
   codex.chr-yelu-xiyou.body: 2e631243579f
   ev.codex_legend_seed.title: 6b55a059f3a7
-  ev.codex_legend_seed.body: 7d0e13563d79
+  ev.codex_legend_seed.body: 1f421d8a0f3f
   ev.codex_legend_seed.choice_1: 5472a6e39a43
   ev.codex_legend_seed.choice_1_result: 56003c7a2a72
   ev.codex_legend_seed.choice_2: ad06236d1745
@@ -92,7 +92,9 @@ stamps:
 
 ## ev.codex_legend_seed.body
 
-学者摊开两张纸。一张画了乐园的门，另一张密密麻麻记着沿海的港口。“一个说自己进过天堂，一个连哪儿能打水都记着。你信谁？”
+学者把两页抄纸铺平。一页画着乐园的门，一页列着沿海的港口，末尾各有一枚手印。
+
+“按手印的两个人我都见过。头一位说自己进过乐园，里头的泉水甜得像蜜。第二位每到一港，连打水的井在哪儿都写得清清楚楚。你要抄哪一份？”
 
 ## ev.codex_legend_seed.choice_1
 

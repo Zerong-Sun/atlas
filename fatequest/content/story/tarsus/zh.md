@@ -2,7 +2,7 @@
 unit: tarsus
 lang: zh
 source: en
-source_rev: 91625b832d7f
+source_rev: 6e27870ad69e
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.tarsus.name: 0c7d6d0143cf
   ev.tarsus.entry.choice.pass: 34de8f2bd0d7
   ev.tarsus.entry.choice.rest: 237e09f6392d
-  ev.tarsus.entry.body: f66d1ae6f5a9
+  ev.tarsus.entry.body: e9ff26144120
   ev.tarsus.entry.title: 7a6732027efe
   ev.ev_tarsus_entry.choice_1_result: 4e9651e95ab6
   ev.ev_tarsus_entry.choice_2_result: 3fe11c197cf7
   ev.gap.tarsus.scene.title: f920b1d14de2
-  ev.gap.tarsus.scene.body: 1fc6bc50deab
+  ev.gap.tarsus.scene.body: b3da3578cbe5
   ev.gap.tarsus.scene.choice.talk: 26b83994dca8
   ev.gap.tarsus.scene.choice.route: e16c28f019da
   ev.gap.tarsus.scene.result.talk: 08c6bb917276
-  ev.gap.tarsus.scene.result.route: 1426d486b8b2
+  ev.gap.tarsus.scene.result.route: 76481186752f
   ev.tarsus.reedbasket.title: 95d5c5eb5aaa
-  ev.tarsus.reedbasket.body: 1df3ea1c1424
+  ev.tarsus.reedbasket.body: a1d0a1d40d3e
   ev.tarsus.reedbasket.choice.work: b3783821b8a9
   ev.tarsus.reedbasket.choice.meal: d631e67f957b
   ev.tarsus.reedbasket.result.work: 5d2de2ccb523
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.tarsus.entry.body
 
-过塔尔苏斯去山口，外乡人忙着换牲口，本地车夫忙着摸车轴。平地上不响的毛病，上山就响了。
+塔尔苏斯换马院里，旅人都忙着挑上山的牲口，车夫却挨个趴下来听车轴。“平地上还能凑合，到了山口才响，就得卸车了。劳你往前赶一步，别挡着后头的驴。”
 
 ## ev.tarsus.entry.title
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.tarsus.scene.body
 
-脚夫把瓜放进河水里，叫你数到一百。
+脚夫替一队赶路人冰着瓜，偏有个孩子挨个伸手去捞。他把一只新瓜搁进河里。“替我数到一百。数完了我就切最先放进去的那个。”
 
 ## ev.gap.tarsus.scene.choice.talk
 
@@ -80,7 +80,7 @@ stamps:
 
 ## ev.gap.tarsus.scene.result.route
 
-你把通往昂都城（安条克）的转弯处记了下来。
+“去昂都城，从桥头上岸往东走。这几位也是去安条克的。你要肯等他们吃完瓜，路上就有伴了。”
 
 ## ev.tarsus.reedbasket.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.tarsus.reedbasket.body
 
-希芭接了个怪订单，篮子得装下一整条鱼。
+希芭从肩头量到指尖。客人给她送来一条大鱼，要她照着编个篮子。
+
+“鱼算定钱。你看咱俩今天能不能编完？再不下锅，我可拿什么请客呀。”
 
 ## ev.tarsus.reedbasket.choice.work
 

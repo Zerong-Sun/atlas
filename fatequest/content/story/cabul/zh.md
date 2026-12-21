@@ -2,7 +2,7 @@
 unit: cabul
 lang: zh
 source: en
-source_rev: e5aea6109cb2
+source_rev: 9d22b84e0645
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.cabul.name: 917c4500d911
   ev.cabul.entry.choice.pass: 4d756aa790fb
   ev.cabul.entry.choice.rest: e29c4672a5f1
-  ev.cabul.entry.body: 61c7590958ef
+  ev.cabul.entry.body: 47e2b2d9ef42
   ev.cabul.entry.title: 90b170c101d4
   ev.ev_cabul_entry.choice_1_result: 491c05bfe9ad
   ev.ev_cabul_entry.choice_2_result: c8ecfdd99c57
   ev.cabul.site_gap.title: 912f49b73554
-  ev.cabul.site_gap.body: aafa4bee123f
+  ev.cabul.site_gap.body: 3169a924c700
   ev.cabul.site_gap.choice.route: a08a8d36415a
   ev.ev_cabul_site_gap.choice_1_result: c32f6e976adb
   ev.cabul.site_gap.choice.interact: 9a1d9a6afbb0
   ev.ev_cabul_site_gap.choice_2_result: e1db0936545d
   ev.cabul.bellstrap.title: d0ab05130247
-  ev.cabul.bellstrap.body: f848184a350f
+  ev.cabul.bellstrap.body: dd61b778fb56
   ev.cabul.bellstrap.choice.test: 995c9133f843
   ev.cabul.bellstrap.result.test: e9ef94193e46
   ev.cabul.bellstrap.choice.learn: aefa7aebf990
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.cabul.entry.body
 
-喀布尔鞍商肯赊外客，马夫要先看你上马。
+喀布尔鞍商把最软的一副鞍架到马上，答应先试后付。马夫却把梯子扶好，瞧着你僵直的两条腿。“上得去？刚才那位骑了整天才到，坐上我这鞍，就睡着了。”
 
 ## ev.cabul.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.cabul.site_gap.body
 
-毡匠拍了两下靴底，桌上白了一层。
+毡匠拍了两下旧靴底，桌上白了一层。“替盐商赶了一趟骡子，回来连脚底都带着塔里寒的盐。正要换底，你也来踩两脚羊毛？”
 
 ## ev.cabul.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.cabul.bellstrap.body
 
-铃匠蒙上眼，要你猜哪头骡子掉队。
+铃匠蒙起眼，听完一队骡子从门前经过，笃定有一头掉了队。徒弟却说一头不少。
+
+“那就有一只铃不响了。谁能替我找出来，我付一银。”
 
 ## ev.cabul.bellstrap.choice.test
 

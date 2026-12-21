@@ -75,11 +75,12 @@ func cast(ctx: DivinationContext) -> Dictionary:
 
 func to_effects(raw: Dictionary, ctx: DivinationContext) -> Array:
 	var subject: String = ctx.subject if ctx.subject != "" else ctx.state.city
-	return [
-		{"op": "reveal_birth", "value": 1, "reason": "bazi-read-the-pillars"},
-		{"op": "reveal_map", "value": subject, "reason": "bazi-named-a-season-window"},
-		{"op": "codex", "value": "cx-four-pillars", "reason": "bazi-recorded-the-chart"},
-	]
+	var effects := [{"op": "codex", "value": "cx-four-pillars", "reason": "bazi-recorded-the-chart"}]
+	if not subject.is_empty() and ctx.state.retainers.any(func(r): return r.get("id") == subject):
+		effects.append({"op": "reveal_birth", "id": subject, "value": 1, "reason": "bazi-read-the-pillars"})
+	elif not subject.is_empty():
+		effects.append({"op": "reveal_map", "value": subject, "reason": "bazi-named-a-season-window"})
+	return effects
 
 
 func reading_keys(raw: Dictionary, _ctx: DivinationContext) -> Array:

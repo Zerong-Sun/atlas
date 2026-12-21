@@ -2,8 +2,9 @@
 unit: tripoli-libya
 lang: zh
 source: en
-source_rev: 72bf77513c3d
+source_rev: 42bc32fe9cd2
 status: draft
+
 stamps:
   city.tripoli-libya.market.desc: f6849e7b2512
   city.tripoli-libya.market.name: c21e6596e089
@@ -11,21 +12,21 @@ stamps:
   port.tripoli-libya.act0: 7e793bff90e5
   port.tripoli-libya.act0.result: e34374050286
   port.tripoli-libya.act1: 4b1730933d73
-  port.tripoli-libya.act1.result: 5aa347c5f1e1
+  port.tripoli-libya.act1.result: 208dcf6b9818
   port.tripoli-libya.ask: 5d6ad23a7b7d
-  port.tripoli-libya.ask.result: cf4b633dd467
+  port.tripoli-libya.ask.result: d80383fb782e
   port.tripoli-libya.finish: a1a9725da0e1
   port.tripoli-libya.finish.result: 4152adeb51d7
   port.tripoli-libya.labor: f260ca61b998
-  port.tripoli-libya.labor.result: 20b9bd59f382
+  port.tripoli-libya.labor.result: 56c8844b0f16
   port.tripoli-libya.later: 5c30dae0f9b2
   port.tripoli-libya.order: 71123594b252
   port.tripoli-libya.return: f84302f054c6
-  port.tripoli-libya.scene: f20e9dafeaba
+  port.tripoli-libya.scene: 5f58b7107267
   port.tripoli-libya.sell: a0b2a2e65189
-  port.tripoli-libya.sell.result: c61f1c463b60
+  port.tripoli-libya.sell.result: ceed1052d4d7
   port.tripoli-libya.story: 58ef3a4f5327
-  port.tripoli-libya.terms: be288599b5e4
+  port.tripoli-libya.terms: e214a6c87e55
 ---
 
 ## city.tripoli-libya.market.desc
@@ -54,7 +55,7 @@ stamps:
 
 ## port.tripoli-libya.act1.result
 
-一名学徒拿到母亲的信，跑回铺里取来一张画着两处港湾的图，挂在了你刚才问路的门口。
+你沿街问去突尼斯的驮队何时出发，一个学徒立刻认出母亲信里的约定。另一封随船东去。学徒在铺门口挂了张海图，把两个同名的港口都圈了出来。
 
 ## port.tripoli-libya.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.tripoli-libya.ask.result
 
-你在图上标出了凯鲁万。
+水囊铺的伙计拿炭条标出凯鲁万的方向，又给图上这座的黎波里添了个“西”字。“别学我哥，家信坐船跑了两趟。”
 
 ## port.tripoli-libya.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.tripoli-libya.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你领到工钱时，水囊匠正趴在地上看沙子。忙了一天，那一小片沙地总算从早上的湿黑变回了浅黄。
 
 ## port.tripoli-libya.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.tripoli-libya.scene
 
-一封信说收信人住在大马士革来的商路旁，另一封提到往突尼斯的驮队。两只信套上只写了同一个城名。
+船主拿着两只写着“的黎波里”的信套发愁。“两座港都叫这个名字，信袋还混了。拆开这两封，一封说住在大马士革来的商路旁，一封要跟驮队去突尼斯。哪封该留在咱们这儿？”
+
+他愿付工钱重分信袋。岸上有人等家信，也可以先沿街找他们核实。
 
 ## port.tripoli-libya.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.tripoli-libya.sell.result
 
-掌柜划掉了这笔订单。
+水囊匠弯了弯皮子，掌柜当即付钱。这一回他把水囊悬在干沙上，叫客人明早再验。
 
 ## port.tripoli-libya.story
 
 送错的两封信
 
 ## port.tripoli-libya.terms
+
+一队东行的客人正添水，脚下却洇湿了一片。做水囊的要把漏水的那面皮整个换掉。
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

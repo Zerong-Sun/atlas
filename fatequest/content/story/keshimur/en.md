@@ -15,7 +15,7 @@ Keshimur
 
 ## ev.keshimur.entry.body
 
-Kashmir weavers share fires with guests once their boots are clear of burrs.
+A Kashmiri weaver invites you to the fire and hands you a brush. “Get those burrs off your boots. Once they get in the wool my wife picks for hours and the customer still finds one with his neck.”
 
 ## ev.keshimur.entry.choice.market
 
@@ -39,7 +39,9 @@ Talking idol
 
 ## ev.keshimur.a.body
 
-A second voice answers your question.
+A pilgrim asks where you’re going. You ask for the road out of the valley. Your words ring through the shrine, with what sounds like an extra syllable.
+
+The keeper peers out from behind the image. “Clear enough? The last fellow came round again.”
 
 ## ev.keshimur.a.choice.listen_tales
 
@@ -59,7 +61,9 @@ Fog bargain
 
 ## ev.keshimur.b.body
 
-A guide claims he can shout fog away.
+Fog hides the pack train. The guide still wants six silver. “I can shout the fog away. Give me seven days and you’ll see the road.”
+
+The turquoise seller chuckles. “Give me a week and I can do it quietly.”
 
 ## ev.keshimur.b.choice.hire_guide
 
@@ -115,7 +119,9 @@ Extra word
 
 ## ev.ev_keshimur_a_followup.body
 
-The keeper leads you behind the idol.
+Behind the image the keeper shows you a tiny window over a fork.
+
+“A man bound for Kabul followed the Delhi train. I shouted after him. They heard me twice in the valley. Inside the shrine only the last word carries.”
 
 ## ev.ev_keshimur_a_followup.choice_1
 
@@ -147,7 +153,9 @@ Missing step
 
 ## ev.keshimur.bridgeplank.body
 
-A plank is gone.
+A merchant draws back from a gap in the middle of the bridge. Below, a worker shoulders a fresh plank.
+
+“Old one rotted through. Help me rest this end on the crosspiece. The gentleman waiting to cross offered to pay.”
 
 ## ev.keshimur.bridgeplank.choice.fit
 

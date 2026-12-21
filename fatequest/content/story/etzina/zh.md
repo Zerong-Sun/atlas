@@ -2,7 +2,7 @@
 unit: etzina
 lang: zh
 source: en
-source_rev: e8ce24355833
+source_rev: f4a6a95f8d4e
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.etzina.name: 01f49823fd7d
   ev.etzina.entry.choice.look: 3b59bfcd8f9c
   ev.etzina.entry.choice.pass: aef5fbbdc787
-  ev.etzina.entry.body: c334eec06cde
+  ev.etzina.entry.body: 8bc0d51c2499
   ev.etzina.entry.title: 258214bf5868
   ev.ev_etzina_entry.choice_1_result: 574e4d908d04
   ev.ev_etzina_entry.choice_2_result: 4d10c6a3c5ba
   ev.ev_gap_etzina.title: 15d4f364322a
-  ev.ev_gap_etzina.body: 169e543e413c
+  ev.ev_gap_etzina.body: 6fe2dba31efa
   ev.ev_gap_etzina.choice.route: c4a256657099
-  ev.ev_gap_etzina.choice.route_result: 1426d486b8b2
+  ev.ev_gap_etzina.choice.route_result: fa6ebfc66e2b
   ev.ev_gap_etzina.choice.scene: 08e525cef885
   ev.ev_gap_etzina.choice.scene_result: a165100e2fe5
   ev.etzina.falcon-hood.title: e7537d87c4ab
-  ev.etzina.falcon-hood.body: 9cf1ba31f612
+  ev.etzina.falcon-hood.body: fd6287131ed8
   ev.etzina.falcon-hood.choice.stitch: 47e61b9a4408
   ev.etzina.falcon-hood.result.stitch: 4978d015f242
   ev.etzina.falcon-hood.choice.watch: e60c963c934f
-  ev.etzina.falcon-hood.result.watch: 3c1dbbbd7e80
+  ev.etzina.falcon-hood.result.watch: 8ac0b5b9cac3
 ---
 
 ## city.etzina.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.etzina.entry.body
 
-亦集乃的农户靠绿洲养活牛驼。过路人能借到阴凉，想买走一袋草料，却得先让主人点完自己的牲口。
+亦集乃的树荫下，一头骆驼独占了最凉快的地方。农户抱着草料往牛群那边张望。“想歇就挤一挤。想买草可得等等，我儿子出去放牛，回回都多带几张嘴回来。”
 
 ## ev.etzina.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_etzina.body
 
-驼夫闭眼听自己的骆驼。
+井边挤满了驼队，驼夫索性闭上眼。旁边的孩子见你张望，悄声说，“他跟我赌一碗茶，光听铃声就知道咱家哪头先喝上水。”
 
 ## ev.ev_gap_etzina.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_etzina.choice.route_result
 
-你把通往额里合牙（宁夏）的转弯处记了下来。
+“去额里合牙，等铃声最低那头喝足了，跟它的队伍走。”他睁眼一指。“宁夏那边来的驼队，认准鞍上那床白毡。”
 
 ## ev.ev_gap_etzina.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.etzina.falcon-hood.body
 
-幼隼一低头，皮帽落进草里。
+养隼人给幼隼戴上它哥哥留下的皮帽。幼隼一低头，帽子就掉进草里。
+
+“我给它缝小一点，它就啄我的线。劳驾，你会使针吗？”
 
 ## ev.etzina.falcon-hood.choice.stitch
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.etzina.falcon-hood.result.watch
 
-你的腿先坐麻了。
+直到夕阳把你的影子拖过草地，幼隼才收起爪子站稳。养隼人悄悄缝完最后一针。你想站起来，两条腿全麻了。

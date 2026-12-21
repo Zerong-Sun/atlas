@@ -2,8 +2,9 @@
 unit: mangalore
 lang: zh
 source: en
-source_rev: a7f582ccbf11
+source_rev: 61c45ed25a7e
 status: draft
+
 stamps:
   city.mangalore.market.desc: da8956c26676
   city.mangalore.market.name: 90e58c35e10f
@@ -13,19 +14,19 @@ stamps:
   port.mangalore.act1: 646c4c7218ba
   port.mangalore.act1.result: 800a5313d544
   port.mangalore.ask: e84eeaa55e90
-  port.mangalore.ask.result: ce8cd6e79a33
+  port.mangalore.ask.result: ba0478d126fa
   port.mangalore.finish: 8883cc1311a8
   port.mangalore.finish.result: b1b043dda2b2
   port.mangalore.labor: f260ca61b998
-  port.mangalore.labor.result: 20b9bd59f382
-  port.mangalore.later: ab5432eb121a
+  port.mangalore.labor.result: 21422ff08456
+  port.mangalore.later: 6f6bbf76e5b5
   port.mangalore.order: 8c384ea3203c
   port.mangalore.return: 8a18b7d85ec7
   port.mangalore.scene: fb75e56a5da0
   port.mangalore.sell: ad3319a9541f
-  port.mangalore.sell.result: c61f1c463b60
+  port.mangalore.sell.result: 60e952745a76
   port.mangalore.story: 441e7b4acd81
-  port.mangalore.terms: 25f47660d0e0
+  port.mangalore.terms: ca8cb7684a3c
 ---
 
 ## city.mangalore.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.mangalore.ask.result
 
-你在图上标出了霍纳瓦尔。
+栈房里三种口音都在喊霍纳瓦尔。你找来一位听得懂的伙计，等他把路画到图上才知道，三家雇的是同一条船。
 
 ## port.mangalore.finish
 
@@ -78,11 +79,11 @@ stamps:
 
 ## port.mangalore.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你花一天领到一银。旁边那筐姜也终于上了秤，刮下的泥另占一盘。
 
 ## port.mangalore.later
 
-种姜人把上回落在秤缝里的碎姜抠了出来。顶上竟抽了一点嫩绿。他问该算谁的。
+秤缝里卡着块碎姜，顶上冒了点嫩绿。种姜人掰不清这块是今天刷落的，还是上回过秤就掉进去的。“刷下来的泥归我，买走的姜归他。这棵活的该归谁？”
 
 ## port.mangalore.order
 
@@ -104,12 +105,14 @@ stamps:
 
 ## port.mangalore.sell.result
 
-掌柜划掉了这笔订单。
+掌柜叫你把姜放到另一台秤上，当着买主的面付清货款。种姜人把你的空筐翻过来，连泥星也没找着。
 
 ## port.mangalore.story
 
 姜上的泥
 
 ## port.mangalore.terms
+
+买主同种姜人争了半天泥土的分量，掌柜怕误了交期，决定先另收一份。
 
 只收一份生姜，验过货，当面付 13 银。若没带货，替铺子看一天秤也能领 1 银。

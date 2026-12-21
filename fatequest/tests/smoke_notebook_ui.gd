@@ -113,6 +113,24 @@ func _run() -> void:
 	var step := {"kind":"blocked", "target":"zayton", "reasons":["travel.needs_item:it-paiza"]}
 	var advice: String = main._journey_guide_text(main.db.get_record("cambaluc"), false, step)
 	check(advice.contains(I18n.t("item.it-paiza")), "guide names the missing permit")
+	main._bag.layer.hide()
+	main.state.city = "aden"
+	main.state.coins = 15000
+	main._show_event(main.db.get_record("ev-aden-a"))
+	main._on_dialog_choice(1)
+	await frames()
+	check(main.state.coins == 4200 and main._dialog._receipt.text.contains("You paid 108 silver"), "pepper price on receipt")
+	I18n.load_lang("zh")
+	main._restyle_all()
+	check(main._dialog._receipt.text.contains("付出 108 银"), "payment switches language")
+	check(main._load("auto") and main.state.coins == 4200, "load without paying twice")
+	var payment_notes: Array = main.state.notebook.filter(func(n): return n.id == "ev-aden-a")
+	check(payment_notes.size() == 1, "one stored transaction")
+	if not payment_notes.is_empty():
+		var detail := VBoxContainer.new()
+		View._read(main, detail, payment_notes[0])
+		check(detail.get_children().any(func(n): return n is Label and n.text == "付出 108 银"), "saved price in notebook")
+		detail.free()
 	check(I18n.missing_keys().is_empty(), "no untranslated notes")
 	print("NOTEBOOK UI failures=",failures)
 	quit(int(failures > 0))

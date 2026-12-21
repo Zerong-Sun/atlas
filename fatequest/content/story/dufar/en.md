@@ -15,7 +15,7 @@ Dufar
 
 ## ev.dufar.entry.body
 
-When mist covers Dhofar, incense dealers shelter strangers but fret over damp.
+As mist gathers over Dhofar a frankincense trader ushers you inside but hangs your wet cloak out. “I can lend you dry clothes. If this gets damp, the buyer hears it the moment it breaks.” He picks out a piece.
 
 ## ev.dufar.entry.choice.look
 
@@ -43,7 +43,7 @@ Sticky paper
 
 ## ev.dufar.site_gap.body
 
-Resin seals a parcel.
+The resin sticks to its wrapper. The seller asks you to catch the grains before they fall in the sand. “I’ll fold another sheet. A tiny leak on a trip this long and all they’ll get is scented paper.”
 
 ## ev.dufar.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Sunspot
 
 ## ev.dufar.sail.body
 
-Light through canvas lands on a brow.
+Waiting for the tide, a sailor holds up an old sail to find a tear. He’s been at it for ages. A shaft of light shines through onto his brow.
+
+“Captain says whoever finds the hole gets the mending job. See anything?”
 
 ## ev.dufar.sail.choice.sew
 
@@ -83,4 +85,4 @@ Ask where to wait
 
 ## ev.dufar.sail.result.tide
 
-He marks a tidal cove by Aden.
+The sailor bends a patch into a little bay. “On the Aden coast I wait in here. I weigh anchor when the tide covers the stones across the mouth.”

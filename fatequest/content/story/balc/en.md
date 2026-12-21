@@ -15,7 +15,9 @@ Balc
 
 ## ev.balc.a.body
 
-A wink from the ruins turns out to be carved.
+The keeper cleans this half a stone face every day. A blade of grass brushes its eyelid in the wind. It winks.
+
+“My granddaughter says he’s Alexander. If I find the other eye, perhaps she’ll believe me.”
 
 ## ev.balc.a.choice.explore
 
@@ -35,7 +37,11 @@ Half a face
 
 ## ev.balc.b.body
 
-Two gem sacks occupy two beds.
+Lapis on one bed, rubies on the other. The caravan chief dozes on the floor with his ledger.
+
+The innkeeper wakes him. “Extra charge for the beds. Perhaps this guest would buy a sack?”
+
+“A hundred and thirty-five silver. Either one.”
 
 ## ev.balc.b.choice.lapis
 
@@ -55,7 +61,9 @@ Stones in bed
 
 ## ev.balc.c.body
 
-The flame stays awake longer than its keeper.
+Someone tends the mountain shrine’s lights all night. Tonight the keeper nods off but his grandson lies awake in the doorway.
+
+“Who keeps calling outside? I answered once and Grandpa said I was dreaming.”
 
 ## ev.balc.c.choice.chant
 
@@ -75,13 +83,11 @@ Before dawn
 
 ## ev.balc.entry.body
 
-A scribe under the old wall of Balkh waves you over. “Know Hasan? Writes with his left hand. Family grows mint.”
+By the old wall in Balkh a scribe slips a letter up his sleeve and beckons. “Help me find a Hasan who writes letters for people. Left-handed, family grows mint. Keep it quiet at his door.”
 
-Half the lane grows mint.
+Half the lane grows mint. Layla, who teaches writing next door, laughs. “Ask him whether it's Big Hasan or Little Hasan.”
 
-Layla, who teaches next door, laughs. “Ask him which one. Big Hasan or Little Hasan?”
-
-The jade dealer leans in. “I’m Hasan. Care to look?”
+A jade seller joins in. “I'm Hasan. Care to see my stock?”
 
 ## ev.balc.entry.choice.customs
 
@@ -113,15 +119,15 @@ Hasan wraps your jade in felt and writes a receipt. You stare so long at his rig
 
 ## ev.ev_balc_a.choice_1_result
 
-Old roads cross below.
+You spend two days tracing old streets with the keeper. Under a broken wall by the Samarkand road lie chips of stone as white as the face.
 
 ## ev.ev_balc_a.choice_2_result
 
-The other eye rests in your hand.
+A stone eye with a little flower at its corner lies under the grass. The keeper calls his granddaughter over. “Still think it’s a king? That’s just how your mother draws flowers.” He lets you keep the fragment.
 
 ## ev.ev_balc_a.choice_3_result
 
-He begins with Alexander.
+“She heard Alexander married here and now every face with flowers is the groom. I can feel petals at the corner of the eye. Help me sort these stones.”
 
 ## ev.ev_balc_b.choice_1_result
 
@@ -133,7 +139,7 @@ The innkeeper changes linen at last.
 
 ## ev.ev_balc_b.choice_3_result
 
-Traders trace the mine road.
+“Lapis from Badakhshan. Still a few tolls to Samarkand. Let me see if I can afford any more sleep.” He starts counting on his beads.
 
 ## ev.ev_balc_c.choice_1_result
 
@@ -153,7 +159,9 @@ Two names alike
 
 ## ev.ev_balc_consequence_a.body
 
-The brothers work at different shops but live here. The letter says “To Hasan, who wrote for me once.” The sender wanted it kept from the family.
+Both brothers grow mint in the yard but work at different shops. The letter says only “For Hasan, who wrote home for me.”
+
+The scribe lowers his voice. “Now he wants Hasan to write a marriage proposal. Neither family’s to know till there’s an answer. We can at least spot that left hand, can’t we?”
 
 ## ev.ev_balc_consequence_a.choice_1
 
@@ -177,7 +185,9 @@ Left-handed
 
 ## ev.ev_balc_consequence_a_resolution.body
 
-You offer a pen. Both reach with their left hands. “You need a letter writer? Only one of us can write.”
+You offer a pen. Both brothers reach with their left hands.
+
+“My brother writes. I prick out mint seedlings with the shaft. Letters are his job.” The younger one tucks the pen behind his ear.
 
 ## ev.ev_balc_consequence_a_resolution.choice_1
 
@@ -185,7 +195,7 @@ Ask for a word on your palm
 
 ## ev.ev_balc_consequence_a_resolution.choice_1_result
 
-He writes “fragrant”. While his brother bends to cut mint, you slip the letter up his sleeve.
+The elder brother retrieves the pen and writes “fragrant” on your palm. While the younger cuts mint, you hand his brother the letter. He reads one line and slips it up his sleeve. “I’ll take extra care with this one.”
 
 ## ev.ev_balc_consequence_a_resolution.choice_2
 
@@ -193,7 +203,7 @@ Ask their mother where to have a letter written
 
 ## ev.ev_balc_consequence_a_resolution.choice_2_result
 
-Next day she shows you to her elder son. Once she is gone, he lowers his voice. “Ah, him. I wrote his very first letter home.”
+Their mother takes you to her elder son’s shop. Once she’s gone you give him the letter. “Ah, I wrote his very first letter home. So this time he’s too shy to put his sweetheart’s name on the outside?”
 
 ## ev.ev_balc_consequence_b.title
 
@@ -225,7 +235,7 @@ First stroke
 
 ## ev.ev_balc_consequence_b_resolution.body
 
-He turns the bowl over and points to the white rim. “Room for my sister’s name here?”
+The boy turns the bowl over and points to its white rim. “Room for my sister’s name here? Last time I used her pen I went right through the paper. I want her to see how lightly I can write now.”
 
 ## ev.ev_balc_consequence_b_resolution.choice_1
 
@@ -249,15 +259,17 @@ A costly stroke
 
 ## ev.balc.mentor_closure.body
 
-Nadir circles an error in a route book.
+Nadir the copyist sets a coin on a road book. A muleteer points at one word and pockets it.
+
+“I pay for mistakes. Came over from the north and says I've put the pass on the wrong side.” Nadir offers an older copy. “One stroke different. Spend a day tracking it down with me?”
 
 ## ev.balc.mentor_closure.choice_1
 
-Introduce yourself
+Ask who usually finds the mistakes
 
 ## ev.balc.mentor_closure.choice_1_result
 
-He pushes the lamp closer.
+Nadir slides the lamp over. The muleteer hunts errors on every visit. “He's earned enough here to buy the whole book.”
 
 ## ev.balc.mentor_closure.choice_2
 
@@ -265,7 +277,7 @@ Study corrections
 
 ## ev.balc.mentor_closure.choice_2_result
 
-One stroke moves a pass back north.
+All day you check the muleteer's stops against the old copy. One stroke puts the pass north again. Nadir turns to the last page. “Room for one more stretch.”
 
 ## ev.balc.mentor_closure.choice_3
 
@@ -273,7 +285,7 @@ Move on
 
 ## ev.balc.mentor_closure.choice_3_result
 
-Light for another guest.
+You leave the seat to the next traveller. Nadir feels his purse and lays another coin on the book.
 
 ## ev.ev_balc_a_followup.title
 
@@ -281,7 +293,9 @@ Lost eye
 
 ## ev.ev_balc_a_followup.body
 
-Only one fragment bears lashes.
+Only one chip in the keeper’s spread of stones bears lashes. His granddaughter rubs it with her sleeve and uncovers blue.
+
+“Grandpa! They even painted the groom’s eyes!”
 
 ## ev.ev_balc_a_followup.choice_1
 
@@ -289,7 +303,7 @@ Match the corner
 
 ## ev.ev_balc_a_followup.choice_1_result
 
-The joined face prompts tales of Bactra.
+The eyes line up beside a blue flower. Still no name. The keeper gives you the piece. “My mother called this the old flower market. Show it to a flower seller sometime.”
 
 ## ev.ev_balc_a_followup.choice_2
 
@@ -297,7 +311,7 @@ Ask about lapis
 
 ## ev.ev_balc_a_followup.choice_2_result
 
-He points deep into the hills.
+“Into the hills, to Badakhshan. I’ve seen lapis from there ground to just that blue. You’ll need a painter to tell you what they used here.”
 
 ## ev.ev_balc_a_followup.choice_3
 
@@ -313,7 +327,7 @@ Silent sums
 
 ## ev.ev_balc_b_followup.body
 
-The caravan master dozes over his books.
+The beads go quiet. The chief is asleep again. The innkeeper spreads a blank map beside the counting frame. “Ask him how many tolls to the east. He can talk money in his sleep.”
 
 ## ev.ev_balc_b_followup.choice_1
 
@@ -329,7 +343,7 @@ Request the eastern road
 
 ## ev.ev_balc_b_followup.choice_2_result
 
-He knows the tolls with eyes shut.
+Eyes shut, he draws two bars. “On the Samarkand road, first they count loads, then heads. Don’t let them count your packs as passengers.”
 
 ## ev.ev_balc_b_followup.choice_3
 
@@ -345,7 +359,9 @@ Who called?
 
 ## ev.ev_balc_c_followup.body
 
-The grandson heard his name too.
+At dawn you mention the voice in your dream. The boy tugs at Grandpa. “Believe me now? Someone called Snowy a dozen times before dawn!”
+
+The old man rubs his eyes. “The woman next door gave him that name.”
 
 ## ev.ev_balc_c_followup.choice_1
 
@@ -369,7 +385,7 @@ Note the neighbour’s account
 
 ## ev.ev_balc_c_followup.choice_3_result
 
-She spent last night calling her cat.
+“I was calling my cat. They used to sleep on the same white blanket, so I called them both that.” The white cat in her arms answers too.
 
 ## ev.ev_balc_mentor_followup.title
 
@@ -377,7 +393,7 @@ Last oil
 
 ## ev.ev_balc_mentor_followup.body
 
-Nadir spreads his last half sheet.
+Nadir slides the corrected itinerary under the dying lamp and spreads his last half sheet. “The pass is on the north side. That old error cost people a day. Which bit shall I copy for you?”
 
 ## ev.ev_balc_mentor_followup.choice_1
 
@@ -385,7 +401,7 @@ Accept a farewell gift
 
 ## ev.ev_balc_mentor_followup.choice_1_result
 
-It disappears into your cuff.
+The old mistake and its correction sit side by side. “If you meet anyone who copied my book, have them fix theirs too.” He folds it into your sleeve.
 
 ## ev.ev_balc_mentor_followup.choice_2
 
@@ -393,7 +409,7 @@ Ask for mountain paths
 
 ## ev.ev_balc_mentor_followup.choice_2_result
 
-Ink climbs to the corner.
+“For Badakhshan, go round to the north side. Start climbing when you see this gap between the peaks.” Ink climbs to the corner.
 
 ## ev.ev_balc_mentor_followup.choice_3
 
@@ -409,7 +425,9 @@ Runaway spool
 
 ## ev.balc.threadspool.body
 
-Hana’s spools roll away.
+Hana is practising the well keeper’s knot with a spool for a bucket. The knot slips and the spool rolls halfway down the street, trailing white thread.
+
+“Help me wind it back? I’ll pay by the spool.”
 
 ## ev.balc.threadspool.choice.work
 
@@ -425,4 +443,4 @@ Learn the well knot
 
 ## ev.balc.threadspool.result.watch
 
-It holds a full bucket.
+The keeper loops the end through the bucket handle and back between the strands. Hana takes over. You take turns drawing full buckets and the knot holds.

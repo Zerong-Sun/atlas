@@ -15,7 +15,7 @@ Sinju
 
 ## ev.sinju.entry.body
 
-At Zhenzhou, river cargo changes to canal boats. Newcomers often pay twice. Porters say there’s mud to wade through at both ends.
+At Zhenzhou cargo transfers from riverboats to little canal craft. Two porters want paying for one load. Your face gives you away. “Someone takes it off here. Someone lifts it on there. Pass a few baskets and see.”
 
 ## ev.sinju.entry.choice.market
 
@@ -39,7 +39,7 @@ Countless sails
 
 ## ev.sinju.a.body
 
-A pilot bets you can’t count the morning ships.
+A pilot bets you can’t count the boats before noon. “Set aside a bean for each. Win and I’ll ferry your tea over.” A tax clerk passing with an oar slows at the bet.
 
 ## ev.sinju.a.choice.count
 
@@ -59,7 +59,7 @@ Paper outweighs china
 
 ## ev.sinju.b.body
 
-A small crate earns a tall stack.
+A porcelain dealer sells a small crate of bowls for a tall stack of notes. The assistant stops counting. “I know this torn corner. I gave it in change next door this morning. How did it come back?”
 
 ## ev.sinju.b.choice.quay
 
@@ -87,19 +87,19 @@ Basket by basket your name works its way into the boatmen’s chant.
 
 ## ev.ev_sinju_a.choice_1_result
 
-At thirty a clerk offers his ledger.
+At thirty, the Caiju boats are all in. You line the beans up in three rows. The clerk has only twenty-nine. “Bring them over. Let me see.”
 
 ## ev.ev_sinju_a.choice_2_result
 
-Ask for the toll rate next time.
+The seller from Nanghin hands you tea. “For more, ask the clerk for the price with duty paid. Did you count his little boat?” You and the pilot recount the beans.
 
 ## ev.ev_sinju_a.choice_3_result
 
-The clerk adds directions to Zhenjiang.
+The clerk points to his book. “That empty boat you asked about owes nothing downstream. Follow her for Chinghianfu. I’ll count her on the return when she’s laden.”
 
 ## ev.ev_sinju_b.choice_1_result
 
-Even torn corners match.
+Both counts agree. At closing the neighbour borrows a scale and laughs at the torn corner. “Bought a bowl with it and you gave it back as change. Could I have a whole one tonight?”
 
 ## ev.ev_sinju_b.choice_2_result
 
@@ -115,7 +115,9 @@ One extra
 
 ## ev.ev_sinju_a_followup.body
 
-You counted the clerk’s own ferry.
+You have one boat more than the clerk. The pilot is about to concede when the clerk plants his oar. “My ferry too? I haven’t carried a single bundle of tea today.”
+
+“Then take one over for our guest.”
 
 ## ev.ev_sinju_a_followup.choice_1
 
@@ -147,7 +149,9 @@ Sleeve caught
 
 ## ev.sinju.bluecord.body
 
-A driver ties himself to tea.
+The carter ties down tea before the rain. He waves and one end of a bale lifts with his arm.
+
+“Easy with that knot. These sleeves are new. Last time the rope got wet it tightened so much I had to cut the cuff off.”
 
 ## ev.sinju.bluecord.choice.knot
 

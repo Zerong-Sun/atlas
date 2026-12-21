@@ -2,7 +2,7 @@
 unit: tiju
 lang: zh
 source: en
-source_rev: 8a38e1f4f01e
+source_rev: f4d2cdad3c1c
 status: translated
 translator: 人工校译
 notes: >
@@ -16,18 +16,18 @@ stamps:
   codex.cx-tiju.body: f8149f75e63a
   ev.tiju.entry.choice.look: 0b449dedfed6
   ev.tiju.entry.choice.pass: 45d2304eea3c
-  ev.tiju.entry.body: 0557269ad635
+  ev.tiju.entry.body: 8c05a14746dd
   ev.tiju.entry.title: 708e1530a82f
   ev.ev_tiju_entry.choice_1_result: 141776ac16a7
   ev.ev_tiju_entry.choice_2_result: cb5ef24a15cd
   ev.ev_gap_tiju.title: 1088f40804e1
-  ev.ev_gap_tiju.body: f1c4d43e9f6b
+  ev.ev_gap_tiju.body: 25b3e714b20c
   ev.ev_gap_tiju.choice.route: f7388aa4b2c7
-  ev.ev_gap_tiju.choice.route_result: 1426d486b8b2
+  ev.ev_gap_tiju.choice.route_result: 9f18d2876d55
   ev.ev_gap_tiju.choice.scene: bc2467efdabe
   ev.ev_gap_tiju.choice.scene_result: 6d2554983786
   ev.tiju.saltbasket.title: 4dfba6709ce1
-  ev.tiju.saltbasket.body: f923a44be67f
+  ev.tiju.saltbasket.body: 8da3d40236c0
   ev.tiju.saltbasket.choice.labels: 063fa4a15221
   ev.tiju.saltbasket.choice.day: 9cc367fbae28
   ev.tiju.saltbasket.result.labels: 17a062efd5f5
@@ -56,7 +56,7 @@ stamps:
 
 ## ev.tiju.entry.body
 
-泰州盐船吃水深，岸边的孩子会看船身猜斤两。灶户待远客舍得放盐，惜柴，热饭得赶早。
+泰州盐船一靠岸，孩子们就蹲到石阶上比画水印。“猜猜装了几斤盐？等卸空了就知道。”灶户在后头催他们回去吃饭。“再晚就吃凉的。我可舍不得为你们再烧一捆柴。”
 
 ## ev.tiju.entry.title
 
@@ -76,7 +76,7 @@ stamps:
 
 ## ev.ev_gap_tiju.body
 
-袋口白了一圈，掌柜说昨夜返潮。
+掌柜拎起盐袋，袋口白了一圈，脚面又撒上一层。“昨夜返潮，绳子松了。这袋要送去真州，你帮我揪住袋口，我换根干绳试试。”
 
 ## ev.ev_gap_tiju.choice.route
 
@@ -84,7 +84,7 @@ stamps:
 
 ## ev.ev_gap_tiju.choice.route_result
 
-你把通往真州（仪征）的转弯处记了下来。
+“真州就是仪征。你跟送盐的车走到河边，问船上谁收我家这袋盐，谁就能带你去。”
 
 ## ev.ev_gap_tiju.choice.scene
 
@@ -100,7 +100,9 @@ stamps:
 
 ## ev.tiju.saltbasket.body
 
-两篮盐样，一篮倒得响，一篮闷声不响。
+客人说两篮盐样分明一样白，怎么这篮贵些。盐商往他手里各倒一把，一把沙沙响，一把粘在筐底。
+
+“您问这位过路人，哪篮里还得花钱买水？”
 
 ## ev.tiju.saltbasket.choice.labels
 

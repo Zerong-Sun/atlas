@@ -2,7 +2,7 @@
 unit: chandu
 lang: zh
 source: en
-source_rev: 22b299b9ba58
+source_rev: 18190e5da131
 status: translated
 translator: 人工校译
 notes: >
@@ -24,13 +24,13 @@ stamps:
   ev.chandu.entry.choice.customs: dde99e0f5a5c
   ev.chandu.entry.choice.lore: 6dc59ec6e897
   ev.chandu.entry.choice.market: 531c24f1947a
-  ev.chandu.a.body: 331b5bd03303
+  ev.chandu.a.body: 7a3033587412
   ev.chandu.a.title: d4eff9ecf787
-  ev.chandu.b.body: 535bc662a8b2
+  ev.chandu.b.body: 51d327bf9ff5
   ev.chandu.b.title: 681dd5f36aa3
-  ev.chandu.c.body: 3d6e361d2f93
+  ev.chandu.c.body: 59b19c9c1dcf
   ev.chandu.c.title: c9db1e7931ce
-  ev.chandu.entry.body: 8433b4db49a1
+  ev.chandu.entry.body: b7dd9f9809cb
   ev.chandu.entry.title: 40f3449cd690
   ev.ev_chandu_entry.choice_1_result: d31edf142dfe
   ev.ev_chandu_entry.choice_2_result: 32458facc278
@@ -51,7 +51,7 @@ stamps:
   ev.ev_chandu_consequence_a.choice_2: 34956fe3298d
   ev.ev_chandu_consequence_a.choice_2_result: 4986ac6ed6f0
   ev.ev_chandu_consequence_a_resolution.title: 9e5d905bf265
-  ev.ev_chandu_consequence_a_resolution.body: 318efc981db8
+  ev.ev_chandu_consequence_a_resolution.body: 8da30af07b61
   ev.ev_chandu_consequence_a_resolution.choice_1: 6575710b4d7e
   ev.ev_chandu_consequence_a_resolution.choice_1_result: f7e59207ecc5
   ev.ev_chandu_consequence_a_resolution.choice_2: e569767e9d39
@@ -63,37 +63,37 @@ stamps:
   ev.ev_chandu_consequence_b.choice_2: eaa43ee6ca6d
   ev.ev_chandu_consequence_b.choice_2_result: 4daec3c9c0e3
   ev.ev_chandu_consequence_b_resolution.title: f1d3eb551b0a
-  ev.ev_chandu_consequence_b_resolution.body: 864569c593d9
+  ev.ev_chandu_consequence_b_resolution.body: ce2ea926683e
   ev.ev_chandu_consequence_b_resolution.choice_1: c040eaa97341
-  ev.ev_chandu_consequence_b_resolution.choice_1_result: bb5f7f55bfbb
+  ev.ev_chandu_consequence_b_resolution.choice_1_result: 00414264fea3
   ev.ev_chandu_consequence_b_resolution.choice_2: ec2044c67aa3
   ev.ev_chandu_consequence_b_resolution.choice_2_result: 62c4147f0ec7
   ev.chandu.mentor_closure.title: a6a007a5a2f6
-  ev.chandu.mentor_closure.body: cea473e4e248
-  ev.chandu.mentor_closure.choice_1: d0247b12d965
-  ev.chandu.mentor_closure.choice_1_result: b5ead81d4c8d
+  ev.chandu.mentor_closure.body: 558a29df4e4a
+  ev.chandu.mentor_closure.choice_1: 3251b080cabf
+  ev.chandu.mentor_closure.choice_1_result: 8c515e5c56f1
   ev.chandu.mentor_closure.choice_2: 4131f0994bdd
-  ev.chandu.mentor_closure.choice_2_result: 60c43969ba2a
+  ev.chandu.mentor_closure.choice_2_result: 6d8ad5cc0de7
   ev.chandu.mentor_closure.choice_3: fc6e4a408d56
   ev.chandu.mentor_closure.choice_3_result: efb1c62406fe
   ev.ev_chandu_a_followup.title: fc8b8e5e34c2
-  ev.ev_chandu_a_followup.body: 5f64ecfd5ce6
+  ev.ev_chandu_a_followup.body: 9a424102c104
   ev.ev_chandu_a_followup.choice_1: 8cf2bd89fb9f
   ev.ev_chandu_a_followup.choice_1_result: 2256ec6ab9a5
   ev.ev_chandu_a_followup.choice_2: 88f4497ec884
   ev.ev_chandu_a_followup.choice_2_result: de443afcf677
-  ev.ev_chandu_a_followup.choice_3: d265a9c344fa
+  ev.ev_chandu_a_followup.choice_3: 5a5d6fa4faf5
   ev.ev_chandu_a_followup.choice_3_result: ec432065f211
   ev.ev_chandu_b_followup.title: d94983bae5c7
-  ev.ev_chandu_b_followup.body: f5bd216b68e0
+  ev.ev_chandu_b_followup.body: b78bea231ea5
   ev.ev_chandu_b_followup.choice_1: 6152d71f75ad
   ev.ev_chandu_b_followup.choice_1_result: e14c404dcbbd
   ev.ev_chandu_b_followup.choice_2: f628208ac2dc
-  ev.ev_chandu_b_followup.choice_2_result: 406737d47c7d
+  ev.ev_chandu_b_followup.choice_2_result: 9d0875066a00
   ev.ev_chandu_b_followup.choice_3: 4ca08c6ae6c8
-  ev.ev_chandu_b_followup.choice_3_result: c13c1f48a1c4
+  ev.ev_chandu_b_followup.choice_3_result: 036887ae93b2
   ev.ev_chandu_c_followup.title: 3ad07a207af6
-  ev.ev_chandu_c_followup.body: c1c5c79eb2fc
+  ev.ev_chandu_c_followup.body: f63f50fa8006
   ev.ev_chandu_c_followup.choice_1: 0560b5af08f2
   ev.ev_chandu_c_followup.choice_1_result: 091e43f6de8c
   ev.ev_chandu_c_followup.choice_2: f559d78769de
@@ -101,18 +101,18 @@ stamps:
   ev.ev_chandu_c_followup.choice_3: b45c9d8f12ce
   ev.ev_chandu_c_followup.choice_3_result: 13581a687b84
   ev.ev_chandu_mentor_followup.title: da000ac32330
-  ev.ev_chandu_mentor_followup.body: cb90675db526
+  ev.ev_chandu_mentor_followup.body: c08968f5bccc
   ev.ev_chandu_mentor_followup.choice_1: 667a4125bf22
   ev.ev_chandu_mentor_followup.choice_1_result: 914bc9b6f4e6
   ev.ev_chandu_mentor_followup.choice_2: 3b2ef4e492fd
-  ev.ev_chandu_mentor_followup.choice_2_result: ae9bbd3825d7
+  ev.ev_chandu_mentor_followup.choice_2_result: ac1329972570
   ev.ev_chandu_mentor_followup.choice_3: 98c7059bef0e
   ev.ev_chandu_mentor_followup.choice_3_result: e10461eed919
   ev.chandu.mareblanket.title: 5f5e7b44998a
-  ev.chandu.mareblanket.body: 04955a3f6f10
+  ev.chandu.mareblanket.body: e622608084a5
   ev.chandu.mareblanket.choice.mark: 304271967ca3
   ev.chandu.mareblanket.choice.felt: 302d734c7ad3
-  ev.chandu.mareblanket.result.mark: d5edb19a0962
+  ev.chandu.mareblanket.result.mark: d89cab5ebb86
   ev.chandu.mareblanket.result.felt: c374a85548b3
 ---
 
@@ -170,7 +170,9 @@ stamps:
 
 ## ev.chandu.a.body
 
-巴特尔正把一间屋子往马背上捆。
+巴特尔一家要换草场，正把住的屋子拆成卷，一卷卷往马背上捆。只有爷爷还坐在原来的位置喝茶。
+
+“五银能看我拆完整间屋。”巴特尔瞧了眼爷爷。“嗯，得给他留一面墙。”
 
 ## ev.chandu.a.title
 
@@ -178,7 +180,9 @@ stamps:
 
 ## ev.chandu.b.body
 
-草尖忽然分开，一只幼隼从你膝前掠过。
+草尖忽然分开，一只幼隼贴着你膝前掠过。养隼人家的孩子刚一伸手，它又飞远了。
+
+“说好今天教你看鸟的。”父亲看了看你。“你要一起学，八银。等它肯回来就开课。”
 
 ## ev.chandu.b.title
 
@@ -186,7 +190,9 @@ stamps:
 
 ## ev.chandu.c.body
 
-白母马身边摆着一排空碗，孩子们还在等。
+白母马身旁一排木碗，孩子们给每只碗都倒了点水。主人说第一桶晨奶得大家分，最小的孩子却只盯着一只旧碗。
+
+“昨儿它漏了，我还少喝了半口。今儿我先试试。”
 
 ## ev.chandu.c.title
 
@@ -194,9 +200,9 @@ stamps:
 
 ## ev.chandu.entry.body
 
-上都马场外，马夫捏着一根空缰绳。“借马的时候说好三天。今天第几天了？”
+上都马场外，马夫拿着空缰绳问管事。“借母马说好三天，昨儿牵走的。哪位能帮我守一阵，让我去问问他打算从哪天算？”
 
-远处一声尖哨，养鹰人猛地站起来，撞翻了身后的驼绒布。
+远处一声尖哨，养鹰人猛地站起来，撞翻身后的驼绒布。“这哨我听着耳熟。”
 
 卖布的索性招呼你：“替我把这头拉开。正好看看料子。”
 
@@ -282,7 +288,7 @@ stamps:
 
 ## ev.ev_chandu_consequence_a_resolution.body
 
-溪边栏里，借去的母马身旁多了一匹湿漉漉的小马。
+母马卧在溪边的栏里，身旁一匹湿漉漉的小马正试着撑起前腿。借马人端着水赶来。“她走到这儿就不肯动了。马夫要算我迟还一天，得请他先来见见这小家伙。”
 
 ## ev.ev_chandu_consequence_a_resolution.choice_1
 
@@ -330,7 +336,9 @@ stamps:
 
 ## ev.ev_chandu_consequence_b_resolution.body
 
-马院里，一个骑手正学那孩子吹哨，孩子替他扶着鞍。
+马院里，孩子替骑手扶着鞍，骑手正吹两短一长，最后一声却发了颤。
+
+“我才教了他一遍，他就非要吹给我爹听。”孩子把送鞍的收条递给你。“你帮我劝他别吹了，鹰真要来了。”
 
 ## ev.ev_chandu_consequence_b_resolution.choice_1
 
@@ -338,7 +346,7 @@ stamps:
 
 ## ev.ev_chandu_consequence_b_resolution.choice_1_result
 
-养鹰人听完两种哨音，终于认错。
+孩子先交收条，再吹了一遍。骑手吹到末尾，声音又颤起来。养鹰人一听就笑了。“刚才听见的正是这声。儿子，爹错怪你了。”
 
 ## ev.ev_chandu_consequence_b_resolution.choice_2
 
@@ -354,15 +362,17 @@ stamps:
 
 ## ev.chandu.mentor_closure.body
 
-奥日娜领你见养马人。他问哪匹马会先抬头。
+奥日娜领你到马栏边，养马人正给马点名。每叫一声，他就往纸上画两小笔。
+
+“送草的车从南边来，还隔着一座坡呢。你挑一匹，猜猜谁先听到。别光盯着嘴看，嘴都在吃草。”
 
 ## ev.chandu.mentor_closure.choice_1
 
-报个姓名
+跟养马人认一认马
 
 ## ev.chandu.mentor_closure.choice_1_result
 
-他让你先认全马的名字。
+你报过姓名，他领你把马认了一圈。认到末一匹，他问你头一匹叫什么，那匹马倒先把头伸了过来。
 
 ## ev.chandu.mentor_closure.choice_2
 
@@ -370,7 +380,7 @@ stamps:
 
 ## ev.chandu.mentor_closure.choice_2_result
 
-耳尖先转。他约你再来看一遍。
+你在栏边守了一天，终于看见一匹小灰马没抬头，两只耳尖却一齐转向南边。养马人把笔蘸饱了墨。“看好，后面还有九匹。”
 
 ## ev.chandu.mentor_closure.choice_3
 
@@ -386,7 +396,7 @@ stamps:
 
 ## ev.ev_chandu_a_followup.body
 
-巴特尔留出的木框恰好挡住了风。
+巴特尔给爷爷留了最后一副木框，上头的芦席正好挡风。老人从席后递来一碗茶。“他想叫我快些喝完，好拆墙。我偏偏又煮了一壶。”
 
 ## ev.ev_chandu_a_followup.choice_1
 
@@ -406,7 +416,7 @@ stamps:
 
 ## ev.ev_chandu_a_followup.choice_3
 
-搭把手立墙
+到新营地搭把手立墙
 
 ## ev.ev_chandu_a_followup.choice_3_result
 
@@ -418,7 +428,7 @@ stamps:
 
 ## ev.ev_chandu_b_followup.body
 
-养隼人让你把手背在身后。“别急着指。”
+清早，养隼人叫你和孩子都把手背在身后。“昨儿手指往哪儿一伸，草里的兔子就往哪儿跑。今儿试试只用眼睛，瞧瞧是你先看见兔子，还是它先看见。”
 
 ## ev.ev_chandu_b_followup.choice_1
 
@@ -434,7 +444,7 @@ stamps:
 
 ## ev.ev_chandu_b_followup.choice_2_result
 
-他往东一指，先犯了戒。
+“往东，去大都！”信使伸手一指，先把草窠里的兔子惊跑了。孩子连忙把他的手也按下去。
 
 ## ev.ev_chandu_b_followup.choice_3
 
@@ -442,7 +452,7 @@ stamps:
 
 ## ev.ev_chandu_b_followup.choice_3_result
 
-你头一次看清它落地前怎样收翅。
+快到傍晚，幼隼才落在围栏上。它先探出双脚，翅尖向前兜了一下，等爪子握稳才把翅膀贴回身侧。
 
 ## ev.ev_chandu_c_followup.title
 
@@ -450,7 +460,7 @@ stamps:
 
 ## ev.ev_chandu_c_followup.body
 
-木碗的裂纹像条细河，正往桌边流。
+主人没瞧见你湿了的小指，已经往旧碗里倒了半勺奶。奶顺着裂纹流到桌边。孩子们一拥而上，把各自的小碗举得高高的。
 
 ## ev.ev_chandu_c_followup.choice_1
 
@@ -482,7 +492,7 @@ stamps:
 
 ## ev.ev_chandu_mentor_followup.body
 
-马群齐齐望向南边。养马人还在埋头记数。
+养马人还在记数，马群的耳朵却齐齐转向南边。他把笔递给你。“这回看清哪一匹先转耳朵了？替我在它名字旁边画一对。”驿路上远远传来了车声。
 
 ## ev.ev_chandu_mentor_followup.choice_1
 
@@ -498,7 +508,7 @@ stamps:
 
 ## ev.ev_chandu_mentor_followup.choice_2_result
 
-一条驿路。帮工给你标了出来。
+“南边是往长芦的驿路。送草的车打那边来，第一匹听见的总能抢到头一捆。”帮工在地上画了个岔口。
 
 ## ev.ev_chandu_mentor_followup.choice_3
 
@@ -514,7 +524,9 @@ stamps:
 
 ## ev.chandu.mareblanket.body
 
-萨兰把旧马毯铺开，每个洞都补过三次。
+萨兰铺开母马背上的旧毯，四个角各有三层补丁。家人已经在赶新毡了，她还抱着旧的舍不得裁。
+
+“这儿原来有我攥出来的两道印子，怎么找不着了？”
 
 ## ev.chandu.mareblanket.choice.mark
 
@@ -526,7 +538,7 @@ stamps:
 
 ## ev.chandu.mareblanket.result.mark
 
-她说起第一回独自骑马，手还攥着毯角。
+“头回独自骑她，缰绳一松，我就死死攥着毯角。她驮我跑了半个草场，停下来等我娘。”萨兰翻开补丁。“在这儿！我娘替我补的头一层。”
 
 ## ev.chandu.mareblanket.result.felt
 

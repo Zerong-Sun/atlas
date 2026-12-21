@@ -2,7 +2,7 @@
 unit: zayton-bowl
 lang: zh
 source: en
-source_rev: a525d1bc9cb1
+source_rev: 29a71c5dbae9
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: 桥头汤铺一家人修旧木碗；问路分支揭示刺桐至占城的海路。
@@ -13,7 +13,7 @@ stamps:
   ev.zayton.bowl.choice.help: f0bfc6b6a02d
   ev.zayton.bowl.choice.route: 772c98396906
   ev.zayton.bowl.result.help: 3640580ad239
-  ev.zayton.bowl.result.route: b5c025c0b2a4
+  ev.zayton.bowl.result.route: 6fe51d882f3e
 ---
 
 ## ev.zayton.bowl.title
@@ -42,4 +42,4 @@ stamps:
 
 ## ev.zayton.bowl.result.route
 
-舅舅拿一粒米堵住裂缝尽头。“这儿。”接着他在桌上撒了一把米，从刺桐一路排到了占城。
+舅舅拿一粒米堵住裂缝尽头。“这儿是占城。碗沿这儿算刺桐，朝南走。”阿禾把碗倒过来，米掉了。她捡起来按回原处。“娘划的第三道，是你头一回去占城吧？”舅舅摸着刻痕点了点头。

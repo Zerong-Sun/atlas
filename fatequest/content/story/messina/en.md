@@ -23,7 +23,7 @@ Count the nut sacks among the bedding
 
 ## port.messina.act0.result
 
-The last sack takes longest. A child wakes up on it and complains of a hard pillow.
+You squeeze each pillow. The last sack takes longest. A child wakes on it complaining of lumps. The captain counts out two silver and gets the child a soft pillow.
 
 ## port.messina.act1
 
@@ -31,7 +31,7 @@ Form a line to pass the bedding ashore
 
 ## port.messina.act1.result
 
-A quilt passes through twenty pairs of hands. Even the fish seller knows its owner's name now.
+The misplaced nuts turn up under a quilt. You unload the sacks and pass the bedding through twenty pairs of hands. Even the fish sellers know the quilt owner’s name by the end.
 
 ## port.messina.ask
 
@@ -39,7 +39,7 @@ Ask the way to Ragusa
 
 ## port.messina.ask.result
 
-You mark Ragusa on the map.
+You pull a foot from the bedding, uncovering a chart for Ragusa. Its owner smooths the corner and waits for you to copy the course before rolling it up.
 
 ## port.messina.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.messina.labor.result
 
-Your pay sits on the scales at closing.
+You keep separate pages for the two ships all day. Paying your wage, the keeper circles both names.
 
 ## port.messina.later
 
@@ -71,7 +71,7 @@ A pillow in the sack
 
 ## port.messina.scene
 
-One ship unloads hazelnuts while the next takes on pilgrims' bedding. By dawn both crews have more than they started with.
+Two ships share a gangplank, one unloading hazelnuts and one boarding pilgrims. Pillows among the nuts, heavy bags among the bedding. A captain taps your shoulder. “Two silver to count the nuts. Or get everyone passing up the misplaced bedding first.”
 
 ## port.messina.sell
 
@@ -79,12 +79,14 @@ Deliver one lot for 18 silver
 
 ## port.messina.sell.result
 
-The buyer crosses the order off the list.
+One peppercorn and the keeper sneezes as he pays. His boy writes the ships' names on separate lids.
 
 ## port.messina.story
 
 Between two ships
 
 ## port.messina.terms
+
+Two ships at the same quay ordered pepper. The delivery man turned up with one jar.
 
 One lot of Pepper wanted. Pay on inspection, 18 silver. A day at the scales pays 1 silver instead.

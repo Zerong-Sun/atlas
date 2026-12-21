@@ -2,7 +2,7 @@
 unit: maldive
 lang: zh
 source: en
-source_rev: 24da5ebe3625
+source_rev: 8c1ddcf441e4
 status: translated
 translator: 人工校译
 notes: >
@@ -10,7 +10,7 @@ notes: >
 
 stamps:
   ev.maldive.mat.title: 6f40ac9ed48c
-  ev.maldive.mat.body: ea81ebb99a15
+  ev.maldive.mat.body: 4af49126b497
   ev.maldive.mat.choice.weave: 9bc39335b325
   ev.maldive.mat.result.weave: cd81c3b3bcbc
   ev.maldive.mat.choice.carry: 071aa4cc18e5
@@ -23,7 +23,9 @@ stamps:
 
 ## ev.maldive.mat.body
 
-迎亲人的席子短了半截。
+迎亲的席子刚铺好，海边就传来喜讯。新娘在外跑船的姐姐也赶回来了。
+
+主人拿手比了比席尾。“她上回走的时候还坐得下我膝头呢。这回得多编一截了。”
 
 ## ev.maldive.mat.choice.weave
 

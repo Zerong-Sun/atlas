@@ -2,7 +2,7 @@
 unit: kiovia
 lang: zh
 source: en
-source_rev: 8fbb2a49ceda
+source_rev: 10c536c8bed8
 status: draft
 translator: 人工校译
 notes: >
@@ -11,13 +11,13 @@ notes: >
 stamps:
   city.kiovia.name: 5c4220913439
   ev.kiovia.entry.title: 605f60771431
-  ev.kiovia.entry.body: c795e6d7cf7b
+  ev.kiovia.entry.body: 175e0357fccd
   ev.kiovia.entry.choice.pass: 642ca57682a2
   ev.kiovia.entry.choice.look: f948702af473
   ev.ev_kiovia_entry.choice_1_result: 2ae1807223b2
   ev.ev_kiovia_entry.choice_2_result: 2cfb0d95c230
   ev.kiovia.waxcandle.title: d73011e4f10e
-  ev.kiovia.waxcandle.body: 73548dfa70fe
+  ev.kiovia.waxcandle.body: 38ae9237a04c
   ev.kiovia.waxcandle.choice.return: b3bf20d3fcd4
   ev.kiovia.waxcandle.choice.pour: 8db7ecf95c51
   ev.kiovia.waxcandle.result.return: 2b5e85da7d6c
@@ -34,7 +34,7 @@ stamps:
 
 ## ev.kiovia.entry.body
 
-乞瓦的坡路尽头是第聂伯河。船家肯捎陌生人上岸，扛货上坡却得另算一趟。
+乞瓦坡下就是第聂伯河。船家朝上坡的人群喊着要不要搭船，又把正往他怀里塞的包袱推回去。“上岸捎你一程，上坡另算！要问莫斯科维的路，等我把那位北来的车夫叫来。”
 
 ## ev.kiovia.entry.choice.pass
 
@@ -58,7 +58,9 @@ stamps:
 
 ## ev.kiovia.waxcandle.body
 
-奥列娜的蜡烛根根往北弯。
+奥列娜把新蘸的蜡烛挂在窗边晾，午后向阳的一面软了，根根弯向背阴处。
+
+舅舅挑出一根，煞有介事地对准北边。“这根留给我赶路用。”
 
 ## ev.kiovia.waxcandle.choice.return
 

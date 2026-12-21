@@ -2,7 +2,7 @@
 unit: unique-site-sindafu
 lang: zh
 source: en
-source_rev: 19f89da13fb6
+source_rev: 91cd0226ff2e
 status: translated
 translator: 人工校译
 notes: >
@@ -10,7 +10,7 @@ notes: >
 
 stamps:
   ev.ev_unique_sindafu.title: 033791e7e330
-  ev.ev_unique_sindafu.body: 15de2b878180
+  ev.ev_unique_sindafu.body: 06abb563cc1d
   ev.ev_unique_sindafu.choice_a: 7485abff1d3a
   ev.ev_unique_sindafu.choice_a_result: 120d3ab63c68
   ev.ev_unique_sindafu.choice_b: 9d04e744d7c1
@@ -23,7 +23,9 @@ stamps:
 
 ## ev.ev_unique_sindafu.body
 
-渡船一动，旧缆就吱呀作响。
+渡船一动，旧缆就吱呀作响。船娘跟着哼了两句，忽然收了声。缆绳擦过木桩的地方，磨出了好些断丝。
+
+“帮我换缆，给一银半。急着过河就买小船的票，两银，船上还有空铺。”
 
 ## ev.ev_unique_sindafu.choice_a
 

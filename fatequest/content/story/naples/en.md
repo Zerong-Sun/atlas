@@ -23,7 +23,7 @@ Tend each batch and unload in order
 
 ## port.naples.act0.result
 
-The boy breaks open the first loaf and laughs. Inside is the olive his mother tucked away.
+You finish the last batch and line up loaves in baking order. The boy breaks open the first. There’s Mother’s olive. The baker pays two silver. “Tomorrow I’ll ask her for a handful.”
 
 ## port.naples.act1
 
@@ -31,7 +31,7 @@ Help the children draw their family loaves
 
 ## port.naples.act1.result
 
-A grandmother recognises her granddaughter's sketch. “Look, she even drew the edge I always burn.”
+The boy draws both slashes and the baker sets him to watch the first batch. Grandmother next door knows her granddaughter’s sketch at once. “She even drew the edge I burnt.”
 
 ## port.naples.ask
 
@@ -39,7 +39,7 @@ Ask the way to Rome
 
 ## port.naples.ask.result
 
-You mark Rome on the map.
+The baker's apprentice traces the road to Rome on a floury board. At a lift of his master's arm he copies the last stretch for you. “About to be kneaded away again!”
 
 ## port.naples.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.naples.labor.result
 
-Your pay sits on the scales at closing.
+As you collect your pay the apprentice comes to weigh tomorrow's flour. Two customers trail him to ask if he'll make sweet bread again.
 
 ## port.naples.later
 
@@ -71,7 +71,9 @@ My bite
 
 ## port.naples.scene
 
-Every household marks its dough. A boy shows you his. “It had two lines a moment ago.” It has risen into a perfect ball.
+Neighbours share a hot oven, each marking their dough. A boy points. “Mother cut two slashes in ours. It’s risen so round they’re gone. How do we tell?”
+
+The baker offers two silver to bake in order of arrival. The children have charcoal to sketch their loaves.
 
 ## port.naples.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.naples.sell.result
 
-The buyer crosses the order off the list.
+The shopkeeper pays. The apprentice clutches the sugar. “Mind you, this morning's loaves went faster than usual.”
 
 ## port.naples.story
 
 Marks at the oven
 
 ## port.naples.terms
+
+The baker needs sugar for wedding cakes. His apprentice tipped the last of it into the plain bread dough.
 
 One lot of Sugar wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

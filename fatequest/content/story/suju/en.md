@@ -15,7 +15,7 @@ Suju
 
 ## ev.suju.entry.body
 
-Suzhou weavers hear a rush order through the wall. Visitors can ask freely for samples. Even kin leave a deposit for a pattern book.
+Shuttles rattle all along a Suzhou lane. A weaver leans out. “Buying a sample? Borrowing a pattern book takes a deposit. My cousin left nothing and she's knocked three times already. Keep her out till I finish this row?”
 
 ## ev.suju.entry.choice.market
 
@@ -39,7 +39,7 @@ Shuttle sun
 
 ## ev.suju.a.body
 
-Wen’s gold thread lights the room.
+Awen changes to gold thread. Half the room lights up. As the buyer reaches out she stops her shuttle. “Small window. Sun’s right on the flowers. Come to the bridge. Pay me if you like it in the shade too.”
 
 ## ev.suju.a.choice.brocade
 
@@ -59,7 +59,7 @@ Bitter garden
 
 ## ev.suju.b.body
 
-The finest goods lie underground.
+A merchant asks visitors to pick the most valuable thing in his garden. By the time the steward finishes the waterside walk the owner is crouching by broad leaves with a hoe. “You won’t guess looking up at flowers.”
 
 ## ev.suju.b.choice.gardens
 
@@ -95,11 +95,11 @@ She saves a matching sample.
 
 ## ev.ev_suju_a.choice_3_result
 
-Sixty miles, they say. A highway leads west.
+Your fellow rider reckons the walls run sixty li. Outside the west gate he points to carts on the highway. “From Chinghianfu. Even the horses know their bells.”
 
 ## ev.ev_suju_b.choice_1_result
 
-Flowers from eastern towns line the water.
+The steward shows you round till dusk. “This row came from Chinginju. Flower boats come by the eastern channel and tie up just beyond the bridge.”
 
 ## ev.ev_suju_b.choice_2_result
 
@@ -115,7 +115,9 @@ Twin brocade
 
 ## ev.ev_suju_a_followup.body
 
-One bolt on the rail, one in the water.
+At the bridge Awen lays another bolt over the shaded rail. A second appears in the river, its flowers trembling at the touch of an oar.
+
+“Less silk in this one. A hundred silver. Take your time. I’ll throw in the one in the river.”
 
 ## ev.ev_suju_a_followup.choice_1
 
@@ -131,7 +133,7 @@ Ask for Hangzhou
 
 ## ev.ev_suju_a_followup.choice_2_result
 
-Her scissors point bridge by bridge.
+“South along this waterway for Kinsay.” Awen points with her shears. “See that low bridge? Get the awning down before you reach it.”
 
 ## ev.ev_suju_a_followup.choice_3
 
@@ -147,7 +149,9 @@ Talking bridge
 
 ## ev.suju.bridgeplank.body
 
-Board three squeals.
+The third board squeals at every footstep. A carpenter opens his window by the bridge with a baby in his arms.
+
+“Could you put a foot on the far end? This one’s finally asleep. I’d better nail that board down quick.”
 
 ## ev.suju.bridgeplank.choice.fix
 

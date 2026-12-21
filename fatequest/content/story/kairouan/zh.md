@@ -2,8 +2,9 @@
 unit: kairouan
 lang: zh
 source: en
-source_rev: 5cc9f1986369
+source_rev: 0ae69b0e109b
 status: draft
+
 stamps:
   city.kairouan.market.desc: bb444dffe1f7
   city.kairouan.market.name: fe526bd3b290
@@ -13,19 +14,19 @@ stamps:
   port.kairouan.act1: 4718a8a4433a
   port.kairouan.act1.result: 3b2ce22e2eeb
   port.kairouan.ask: 11fe03e59abf
-  port.kairouan.ask.result: ef3d80a71e36
+  port.kairouan.ask.result: e0afc69e66e3
   port.kairouan.finish: cffc2dd77c33
   port.kairouan.finish.result: 0b1430cbca7d
   port.kairouan.labor: f260ca61b998
-  port.kairouan.labor.result: 20b9bd59f382
+  port.kairouan.labor.result: 5bb2d8cd22dd
   port.kairouan.later: d63fe414c30f
   port.kairouan.order: 1eea5cab88b4
   port.kairouan.return: e0f4a0d5a519
-  port.kairouan.scene: 697763cdc31c
+  port.kairouan.scene: 174a35c3c9b0
   port.kairouan.sell: 6e6b177ad8dc
-  port.kairouan.sell.result: c61f1c463b60
+  port.kairouan.sell.result: 563406a81d48
   port.kairouan.story: 79ed28bb858c
-  port.kairouan.terms: 708b8ae2d515
+  port.kairouan.terms: c367f8c25d7d
 ---
 
 ## city.kairouan.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.kairouan.ask.result
 
-你在图上标出了突尼斯城。
+在池边听讲的学生给你画出去突尼斯城的路。讲席上清了清嗓子，他赶紧把笔塞回你手里，坐得笔直。
 
 ## port.kairouan.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.kairouan.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你守秤一天拿到一银。散课时学生们也凑够了枣钱，排成一队来取货。
 
 ## port.kairouan.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.kairouan.scene
 
-一阵风把水罐上的布条吹跑了。罐子排成一溜，学生指着其中一只说，敲起来像先生清嗓子的就是他的。
+大风刮跑了新水罐上的认领布条。陶工要收摊，愿意出钱请你在各家认准的罐子上刻新记号。
+
+一个学生抢先开口。“我那罐子敲起来像先生清嗓子。不信叫同窗都来听，听见那声儿，他们准站起来。”
 
 ## port.kairouan.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.kairouan.sell.result
 
-掌柜划掉了这笔订单。
+先生亲自来接枣，掌柜把钱付给你。这回每人分到几颗，由先生指定的学生算，旁人都得等。
 
 ## port.kairouan.story
 
 水罐不认人
 
 ## port.kairouan.terms
+
+开讲前，先生请学生每人带一把枣，散课后分给远道来的同学。大家都以为别人会带。
 
 只收一份椰枣，验过货，当面付 11 银。若没带货，替铺子看一天秤也能领 1 银。

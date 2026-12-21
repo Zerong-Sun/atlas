@@ -36,6 +36,11 @@ static func brief(main, kind: String, id: String, choice := -1) -> String:
 		"lead": key += "lead." + id.get_slice("-", 2)
 		"soundings": key += "soundings." + id
 		_: key += id
+	# A lead or an undated record may have no reliable choice.
+	if kind == "event" and id.begins_with("ev-voyage-") and choice in [0, 1]:
+		var decision := key + "." + str(choice)
+		if I18n.has(decision):
+			return I18n.t(decision)
 	if I18n.has(key):
 		return I18n.t(key)
 	var title := _title(main, kind, id)
@@ -60,6 +65,14 @@ static func notice(main, kind: String, id: String, choice := -1) -> String:
 	return I18n.t("ui.notebook.saved") % brief(main, kind, id, choice)
 
 
+static func payment(row: Dictionary) -> String:
+	var delta := int(row.get("coin_delta", 0))
+	if delta == 0:
+		return ""
+	var key := "ui.notebook.paid" if delta < 0 else "ui.notebook.received"
+	return I18n.t(key) % Panels.money(absi(delta))
+
+
 static func receipt(main, id: String, choice: int) -> String:
 	var notes := PackedStringArray()
 	var entries: Array = main.state.notebook
@@ -69,6 +82,8 @@ static func receipt(main, id: String, choice: int) -> String:
 			if row.id != id or row.choice != choice:
 				return ""
 			notes.insert(0, notice(main, "event", id, choice))
+			if row.has("coin_delta"):
+				notes.insert(0, payment(row))
 			return "\n".join(notes)
 		if row.kind == "lead" and row.source == id:
 			notes.append(notice(main, "lead", row.id))
@@ -290,9 +305,12 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		if not line.is_empty():
 			main._note(details, I18n.t("first." + line + ".intro"))
 			if FirstFour.finished(main.state):
-				main._note(details, I18n.t("first.unlocked"))
+				if line in FirstFour.STARTERS and FirstFour.unlocked():
+					main._note(details, I18n.t("first.unlocked"))
+				else:
+					main._note(details, I18n.t("first.completed") % main._city_name(target))
 			else:
-				main._note(details, I18n.t("first.goal") % [main._city_name(target), I18n.t("first." + line + ".task")])
+				main._note(details, I18n.t("first." + line + ".task"))
 				var opening := FirstFour.opening(line)
 				var scene := Logbook.pending(main.state, main.db, opening)
 				if not Logbook.started(main.state, opening):
@@ -367,6 +385,8 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 			for key in ["resultText", "next"]:
 				if not str(chosen.get(key, "")).is_empty():
 					main._note(details, I18n.t(chosen[key]))
+			if row.has("coin_delta"):
+				main._note(details, payment(row))
 	if row.has("archive") or not id.begins_with("ev-voyage-") or not CityLife.blocked_reason(main.state).is_empty():
 		return
 	var opening := Logbook.first_id(event)

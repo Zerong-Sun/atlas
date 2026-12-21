@@ -23,7 +23,7 @@ Search old correspondence for the mark
 
 ## port.florence.act0.result
 
-The tail gets shorter year by year. The newest letter says the engraver trimmed it to fit more lettering. The owner checks the date and pays the woman.
+The tail shrinks year by year. The engraver shortened it again to fit more lettering. The clerk pastes three samples in order and pays for your search. Wages in hand, the woman taps the shortest tail. “Next year look here first.”
 
 ## port.florence.act1
 
@@ -39,7 +39,7 @@ Ask the way to Pisa
 
 ## port.florence.ask.result
 
-You mark Pisa on the map.
+A clerk turns over a remittance letter from Pisa. “So afraid I wouldn't get paid he drew the way to his door.” You copy the riverside route.
 
 ## port.florence.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.florence.labor.result
 
-Your pay sits on the scales at closing.
+After a day at the scales you get your wage and a receipt with two faint blue prints.
 
 ## port.florence.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 20 silver
 
 ## port.florence.sell.result
 
-The buyer crosses the order off the list.
+You hand over the paper. The keeper pays and spreads it flat before the blue fingers can touch it.
 
 ## port.florence.story
 
 A sheep in ink
 
 ## port.florence.terms
+
+A dye shop invoice has bled into a blur. The clerk holds up two blue fingers and begs for fresh paper to copy it.
 
 One lot of Paper wanted. Pay on inspection, 20 silver. A day at the scales pays 1 silver instead.

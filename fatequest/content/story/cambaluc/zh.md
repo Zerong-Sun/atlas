@@ -2,7 +2,7 @@
 unit: cambaluc
 lang: zh
 source: en
-source_rev: 9dfc486424f5
+source_rev: 7f16c8bd7772
 status: draft
 notes: >
   据游记中的城市风物取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/。
@@ -31,11 +31,11 @@ stamps:
   ev.cambaluc.b.title: a3a9e51fd1f6
   ev.cambaluc.c.body: be38d43eafba
   ev.cambaluc.c.title: 4efad93aea77
-  ev.cambaluc.entry.body: e9383abea69d
+  ev.cambaluc.entry.body: 29c49c19a57a
   ev.cambaluc.entry.title: 63e197d76fef
   ev.ev_cambaluc_entry.choice_1_result: 335c7143627e
   ev.ev_cambaluc_entry.choice_2_result: 5c1171061663
-  ev.ev_cambaluc_mentor_iching.choice_1_result: 70b97fac7b3f
+  ev.ev_cambaluc_mentor_iching.choice_1_result: c791bba3d691
   ev.ev_cambaluc_mentor_iching.choice_2_result: 9e31133de7c9
   ev.ev_cambaluc_a.choice_1_result: a3e4871971cf
   ev.ev_cambaluc_a.choice_2_result: 3a27063f30b2
@@ -68,13 +68,13 @@ stamps:
   ev.ev_cambaluc_a_followup.title: 67d25360fa80
   ev.ev_cambaluc_a_followup.body: 699ab051d2f6
   ev.ev_cambaluc_a_followup.choice_1: 898493ca04ef
-  ev.ev_cambaluc_a_followup.choice_1_result: 78d03c2cf6f4
+  ev.ev_cambaluc_a_followup.choice_1_result: d726a4b66d3d
   ev.ev_cambaluc_a_followup.choice_2: 20c482313c48
-  ev.ev_cambaluc_a_followup.choice_2_result: 3c90fac5a4f7
+  ev.ev_cambaluc_a_followup.choice_2_result: 7c0929cf6d9f
   ev.ev_cambaluc_a_followup.choice_3: 7a4a345b0a76
   ev.ev_cambaluc_a_followup.choice_3_result: e77738505d2e
   ev.ev_cambaluc_b_followup.title: 9cca385fb37c
-  ev.ev_cambaluc_b_followup.body: 0e815f850f81
+  ev.ev_cambaluc_b_followup.body: d487b0257c5b
   ev.ev_cambaluc_b_followup.choice_1: bd1e607b7e76
   ev.ev_cambaluc_b_followup.choice_1_result: 156aae287614
   ev.ev_cambaluc_b_followup.choice_2: 4bc87d212e72
@@ -231,6 +231,8 @@ stamps:
 
 一个妇人掀开车帘。“听他吹。我就这一家。要报货，去那边排队。要买瓷器，趁卖家还没醒酒。”
 
+她又探头看了看你的行囊。“名字写在包里头。大门口一天过几千人，认得你名字的可比认得你脸的多。”
+
 ## ev.cambaluc.entry.title
 
 进了城，才到城门
@@ -245,7 +247,7 @@ stamps:
 
 ## ev.ev_cambaluc_mentor_iching.choice_1_result
 
-你付了 80 银，跟他读了十四天的卦。最后一课又下大雨。先生把书抱在怀里，笑眯眯地看着你。
+你交了 80 银，跟他读了十四天的卦。头一天的习字纸还送去对街书铺，请掌柜替你装订。最后一课又下大雨，先生把书抱在怀里，笑眯眯地看着你。
 
 ## ev.ev_cambaluc_mentor_iching.choice_2_result
 
@@ -391,7 +393,7 @@ stamps:
 
 ## ev.ev_cambaluc_a_followup.choice_1_result
 
-掌事另起一行。“活物自鸣，来意已知。”少年把那半张纸贴身收好。
+掌事抬头问清村名，另开一张收条。“收到求雨信一封，附蛙一只。”少年把它贴身收好。你那份只列着三十银的锦，旁边多了半个湿脚印。
 
 ## ev.ev_cambaluc_a_followup.choice_2
 
@@ -399,7 +401,7 @@ stamps:
 
 ## ev.ev_cambaluc_a_followup.choice_2_result
 
-掌事教你认南下的信袋，袋口绣着杭州二字。少年低头一看，忙把信从礼盒里抽了出来。
+“去杭州的投进南边的袋子。求雨的交给西边那位老吏。”少年听见后半句，抱起藤笼就跑。你也认出了信袋口绣的“杭州”二字。
 
 ## ev.ev_cambaluc_a_followup.choice_3
 
@@ -415,9 +417,9 @@ stamps:
 
 ## ev.ev_cambaluc_b_followup.body
 
-“买主，你替我做个证。”姑娘拖出第二件丝，包布上赫然写着“一千零一”。
+姑娘拖出第二件丝，包布上写着“一千零一”。“爹跟对门打了赌，今天要有一千车丝过城门。他雇人把这件从南门拉进来，再从北门拉出去。”
 
-“我爹雇人往城里拉货，又从北门拉出来。你说，这件该算进城，还是出城？”
+她指着你买下的丝。“这件有你作证，肯定没白跑。那件到底算进城还是出城？”
 
 ## ev.ev_cambaluc_b_followup.choice_1
 

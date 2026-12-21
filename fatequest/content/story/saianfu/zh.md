@@ -2,7 +2,7 @@
 unit: saianfu
 lang: zh
 source: en
-source_rev: 2ded6e4535a3
+source_rev: 8888d1e38413
 status: translated
 translator: 人工校译
 notes: >
@@ -15,29 +15,29 @@ stamps:
   ev.saianfu.entry.choice.market: e4e197448829
   ev.saianfu.entry.choice.pass: cc6c0c12fc35
   ev.saianfu.entry.choice.shrine: 8921d6c4ce5a
-  ev.saianfu.entry.body: bdbc08d7b68e
+  ev.saianfu.entry.body: 71b73826eb3e
   ev.saianfu.entry.title: 20093cfe7f99
   ev.saianfu.a.title: b4aaaa70cffb
-  ev.saianfu.a.body: 18416981d4c5
+  ev.saianfu.a.body: e1e70bb4d9dc
   ev.saianfu.a.choice.weavers: c2f2d75663d6
   ev.saianfu.a.choice.silk: ce13e68c5126
   ev.saianfu.a.choice.magistrates: 326111d96392
   ev.saianfu.b.title: 8527c6b9ef78
-  ev.saianfu.b.body: 7d3e886a0022
+  ev.saianfu.b.body: eebed89a47d2
   ev.saianfu.b.choice.market: 2790dbeb8707
   ev.saianfu.b.choice.ginger: 393019147e4d
   ev.saianfu.b.choice.walls: 6da549dadd73
   ev.ev_saianfu_entry.choice_1_result: b33652057157
   ev.ev_saianfu_entry.choice_2_result: 5405ebe5355d
   ev.ev_saianfu_entry.choice_3_result: 5649643ef58f
-  ev.ev_saianfu_a.choice_1_result: d7db4345756c
-  ev.ev_saianfu_a.choice_2_result: 3f0c297d022b
+  ev.ev_saianfu_a.choice_1_result: 547602753e67
+  ev.ev_saianfu_a.choice_2_result: eded2d50e23b
   ev.ev_saianfu_a.choice_3_result: ad6bec74cbf0
-  ev.ev_saianfu_b.choice_1_result: e551eaee2fd4
+  ev.ev_saianfu_b.choice_1_result: 0a6572e61b04
   ev.ev_saianfu_b.choice_2_result: b52aecaabe0a
-  ev.ev_saianfu_b.choice_3_result: 6a1ebd6b71e8
+  ev.ev_saianfu_b.choice_3_result: 8ef16108edd4
   ev.ev_saianfu_a_followup.title: 69e4141dfbbb
-  ev.ev_saianfu_a_followup.body: 54e721ac663d
+  ev.ev_saianfu_a_followup.body: b66caaefa9ce
   ev.ev_saianfu_a_followup.choice_1: 7c3281f41263
   ev.ev_saianfu_a_followup.choice_1_result: 0279c1ced8f4
   ev.ev_saianfu_a_followup.choice_2: f49e31d4d6fe
@@ -45,7 +45,7 @@ stamps:
   ev.ev_saianfu_a_followup.choice_3: 14df4efdfbaf
   ev.ev_saianfu_a_followup.choice_3_result: f3661edefb65
   ev.saianfu.shutter.title: 850d9b45482f
-  ev.saianfu.shutter.body: eec369a624c3
+  ev.saianfu.shutter.body: 19108e175844
   ev.saianfu.shutter.choice.peg: 3d7368e6dcee
   ev.saianfu.shutter.choice.day: 2a094d4d38cd
   ev.saianfu.shutter.result.peg: d7fa10f73289
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.saianfu.entry.body
 
-隔着汉水，襄阳人喊一声，樊城就有人应。渡船肯捎外客，船上若有老人，少打听围城的事。
+隔着汉水，樊城船家正朝襄阳这边张望。岸上老人的行李都捆好了，喊了几声也没人听见。身边卖菜的搁下筐子，拿两手拢在嘴边，示意你一块儿喊。
 
 ## ev.saianfu.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.saianfu.a.body
 
-一匹样布竟有十二截，魏叔说每城各织一截。
+魏叔把十二截样布缝在一起，叫你摸摸两头。“每过一城，我就讨一截布边缝上去。如今客人拿着旧衣来配料，摸到哪一截，我就知道该找哪家的织户。”
 
 ## ev.saianfu.a.choice.weavers
 
@@ -102,7 +102,9 @@ stamps:
 
 ## ev.saianfu.b.body
 
-猎户把野味往姜摊旁一摆，老兵打了个喷嚏。
+猎户一放下野味，姜摊上的老兵就打了个喷嚏。他揉揉鼻尖，偏又把姜往跟前拢了拢。
+
+“那几年守城，有这么一小块，就够给我们一锅肉添味了。”
 
 ## ev.saianfu.b.choice.market
 
@@ -130,11 +132,11 @@ stamps:
 
 ## ev.ev_saianfu_a.choice_1_result
 
-沿河各城依次接手，魏叔请你再来认样。
+头一截是济宁织户接的梭，过了一城，布边就宽出一线。你看到收工，魏叔才拿出剪子。“给你留个样。”
 
 ## ev.ev_saianfu_a.choice_2_result
 
-你拿到头一束，魏叔留下货底。
+魏叔递来一束河中府捎来的细丝，又从包底抽出一块布。“这点货底我还得留着给客人摸。”
 
 ## ev.ev_saianfu_a.choice_3_result
 
@@ -142,7 +144,7 @@ stamps:
 
 ## ev.ev_saianfu_b.choice_1_result
 
-卖皮子的领你认了西路。
+卖皮子的猎户收摊时领你走到西门。“这条路通京兆，认准刚才那些驮皮子的骡子。它们比我认路。”
 
 ## ev.ev_saianfu_b.choice_2_result
 
@@ -150,7 +152,7 @@ stamps:
 
 ## ev.ev_saianfu_b.choice_3_result
 
-他说守城那几年，连姜皮都舍不得扔。
+老兵坐下，接过摊主削下的姜皮。“守城那几年，连这个都舍不得扔。拿布包好，吊在肉锅边上，煮完这锅还留给下一班守夜的人。”
 
 ## ev.ev_saianfu_a_followup.title
 
@@ -158,7 +160,9 @@ stamps:
 
 ## ev.ev_saianfu_a_followup.body
 
-魏叔剪下第十三截。“这是给客人摸的。”
+魏叔剪下第十三截，塞进你手里。“这是给客人摸的。你再摸摸头一截。”
+
+手里的硬挺，缝在布上的软得像旧衣。“一个机子上下来的。那截已经给半城人摸过了。”
 
 ## ev.ev_saianfu_a_followup.choice_1
 
@@ -190,7 +194,9 @@ stamps:
 
 ## ev.saianfu.shutter.body
 
-林家客栈的窗一开，晚饭里就多一把沙。
+林家客栈的窗板让风掀掉了半扇。晚饭刚端上来，窗边的客人就从粥里挑出一粒沙。楼上也有人来借筛子。
+
+林掌柜赶紧去找木槌。“今儿这风还长了翅膀！”
 
 ## ev.saianfu.shutter.choice.peg
 

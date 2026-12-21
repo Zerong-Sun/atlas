@@ -15,7 +15,7 @@ Etzina
 
 ## ev.etzina.entry.body
 
-Farmers at Etzina raise cattle and camels on oasis land. Shade is free. Fodder waits until the herd is counted.
+One camel claims the coolest shade in Etzina. A farmer with an armful of fodder watches for his cattle. “Squeeze in for a rest. If you want hay, wait. My boy always brings a few extra mouths back from grazing.”
 
 ## ev.etzina.entry.choice.look
 
@@ -43,7 +43,7 @@ Camel bells
 
 ## ev.ev_gap_etzina.body
 
-A driver listens with eyes closed.
+The well is crowded with camels. A driver closes his eyes. A child whispers, “He bet me a cup of tea he can tell which of ours drinks first by the bells alone.”
 
 ## ev.ev_gap_etzina.choice.route
 
@@ -51,7 +51,7 @@ Ask about Egrigaia
 
 ## ev.ev_gap_etzina.choice.route_result
 
-You mark the turn on your map.
+“For Egrigaia wait till the deep bell has had a drink. Follow that train.” He opens his eyes. “From Ningxia. Look for the white felt on the saddle.”
 
 ## ev.ev_gap_etzina.choice.scene
 
@@ -67,7 +67,9 @@ Oversized
 
 ## ev.etzina.falcon-hood.body
 
-A nod drops the falcon’s hood.
+The falconer tries an older bird’s hood on the young falcon. One dip of its head and the hood drops into the grass.
+
+“Every time I take it in a stitch, it pecks at the thread. Can you handle a needle?”
 
 ## ev.etzina.falcon-hood.choice.stitch
 
@@ -83,4 +85,4 @@ Wait for calm
 
 ## ev.etzina.falcon-hood.result.watch
 
-Your legs go numb first.
+Only when your shadow stretches across the grass does the bird settle on one foot. The falconer slips in the last stitch. You try to stand. Both legs are asleep.

@@ -15,7 +15,7 @@ Sachiu
 
 ## ev.sachiu.entry.body
 
-Shazhou cave painters ask travellers about foreign dress. Pose and earn noodles.
+At the caves of Shazhou a painter stops you with noodles. A dozen travellers on the wall wear identical robes. “Never seen a collar like yours. Sit for a sketch and the noodles are yours.” His apprentice mixes a colour to match.
 
 ## ev.sachiu.entry.choice.arrive
 
@@ -39,7 +39,9 @@ Two feeds
 
 ## ev.sachiu.site_gap.body
 
-A groom divides fodder equally.
+A groom divides the day’s fodder. His apprentice adds a fistful to the evening bag. “She called to me half the night. Must’ve been hungry.”
+
+The groom offers a beam. “Weigh your morning share first.”
 
 ## ev.sachiu.site_gap.choice.route
 
@@ -47,7 +49,7 @@ Ask next stop
 
 ## ev.ev_sachiu_site_gap.choice_1_result
 
-He points towards Etzina.
+“Etzina’s next. We leave before light. See the fodder carts outside the post? Find the leader there when they hand out the morning feed.”
 
 ## ev.sachiu.site_gap.choice.interact
 
@@ -63,7 +65,9 @@ Hard stalks
 
 ## ev.sachiu.trough.body
 
-The mare flinches at hay against a sore lip.
+A rider changing mounts complains the mare is fussy. The groom finds a prickly stalk. The mare flinches when hay touches her cut lip.
+
+“She’d usually push to the front for this. Tell the next rider to hold off saddling her.”
 
 ## ev.sachiu.trough.choice.stay
 

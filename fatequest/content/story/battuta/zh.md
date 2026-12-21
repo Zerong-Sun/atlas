@@ -2,7 +2,7 @@
 unit: battuta
 lang: zh
 source: en
-source_rev: 2387a758fff2
+source_rev: 42a27e2f7025
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -28,92 +28,92 @@ stamps:
   ev.ev_alexandria_battuta_b.choice_2_result: a0668377817a
   ev.ev_alexandria_battuta_b.choice_3_result: 1750aed74fe6
   ev.accon.battuta_a.title: a240c33d0eff
-  ev.accon.battuta_a.body: d6539a813e9c
+  ev.accon.battuta_a.body: 34812ddbbfef
   ev.accon.battuta_a.choice.tomb: 87bbe4fa8274
   ev.accon.battuta_a.choice.harbor: c48d99469ab9
   ev.accon.battuta_a.choice.mat: 64718820f889
   ev.ev_accon_battuta_a.choice_1_result: c87c1c9d974c
   ev.ev_accon_battuta_a.choice_2_result: 6407f4f215eb
-  ev.ev_accon_battuta_a.choice_3_result: 6bee286ab052
+  ev.ev_accon_battuta_a.choice_3_result: f78cce8ec428
   ev.yasdi.battuta_a.title: f9cd9bd30397
-  ev.yasdi.battuta_a.body: abc80cdf9fe6
+  ev.yasdi.battuta_a.body: 05d141153c19
   ev.yasdi.battuta_a.choice.cell: 22df03280265
   ev.yasdi.battuta_a.choice.pray: 04c19c9b07e2
   ev.yasdi.battuta_a.choice.shiraz: 80bbaa3f6578
   ev.ev_yasdi_battuta_a.choice_1_result: d1c79785c171
   ev.ev_yasdi_battuta_a.choice_2_result: e0f3f6a459db
-  ev.ev_yasdi_battuta_a.choice_3_result: 7cf5b15dc3da
+  ev.ev_yasdi_battuta_a.choice_3_result: c31033f73879
   ev.bochara.battuta_a.title: 54e5a0156607
-  ev.bochara.battuta_a.body: 2495c06f4a94
+  ev.bochara.battuta_a.body: 99055ec4dd5c
   ev.bochara.battuta_a.choice.ruins: c390f22de491
   ev.bochara.battuta_a.choice.tale: 32fa1bdd7cb6
   ev.bochara.battuta_a.choice.melon: c14c7e9a7a41
   ev.ev_bochara_battuta_a.choice_1_result: 6d7bba0efcbf
-  ev.ev_bochara_battuta_a.choice_2_result: 671197865b7c
+  ev.ev_bochara_battuta_a.choice_2_result: 7b1d04db8877
   ev.ev_bochara_battuta_a.choice_3_result: e1e10b967b96
   ev.delli.battuta_a.title: 3c5687a16c4f
-  ev.delli.battuta_a.body: 8df6dfbb2632
+  ev.delli.battuta_a.body: 1057cee9ef51
   ev.delli.battuta_a.choice.pyre: ac177ab1875a
   ev.delli.battuta_a.choice.court: b14010f54a35
   ev.delli.battuta_a.choice.ask: a73efeebc285
-  ev.ev_delli_battuta_a.choice_1_result: 627ca9bbe6ba
-  ev.ev_delli_battuta_a.choice_2_result: 209c19fc573e
-  ev.ev_delli_battuta_a.choice_3_result: bc7aee4c654f
+  ev.ev_delli_battuta_a.choice_1_result: a66d9d0f2579
+  ev.ev_delli_battuta_a.choice_2_result: 3e084d8605a7
+  ev.ev_delli_battuta_a.choice_3_result: f5f82537bde0
   ev.delli.battuta_b.title: 68a4a06a0256
-  ev.delli.battuta_b.body: c9c702f37404
+  ev.delli.battuta_b.body: 8d3cf2bb31f1
   ev.delli.battuta_b.choice.house: 217dfb44c4b9
   ev.delli.battuta_b.choice.gwalior: b8b7213d8db3
   ev.delli.battuta_b.choice.embassy: c9361ace64fa
   ev.ev_delli_battuta_b.choice_1_result: 09a850bea153
-  ev.ev_delli_battuta_b.choice_2_result: 419010673565
-  ev.ev_delli_battuta_b.choice_3_result: 6f638ccd2450
+  ev.ev_delli_battuta_b.choice_2_result: 5af907a4da3c
+  ev.ev_delli_battuta_b.choice_3_result: 041b8df4cdb1
   city.maldive.name: a99ff8fcf111
   ev.maldive.entry.title: a2f22cda225b
-  ev.maldive.entry.body: 77c3f0eb1d9c
+  ev.maldive.entry.body: 54caefde93e8
   ev.maldive.entry.choice.arrive: 9c937801549b
   ev.ev_maldive_entry.choice_1_result: 62cab7305933
   ev.maldive.battuta_a.title: 6d195e6dbc42
-  ev.maldive.battuta_a.body: f2642833aa4a
+  ev.maldive.battuta_a.body: 264db0e70c2a
   ev.maldive.battuta_a.choice.judge: 2762d87d107b
   ev.maldive.battuta_a.choice.marry: c32585fc6e51
   ev.maldive.battuta_a.choice.flight: fd154ae4914d
-  ev.ev_maldive_battuta_a.choice_1_result: 4a9e98041ce7
+  ev.ev_maldive_battuta_a.choice_1_result: b69e02ade9de
   ev.ev_maldive_battuta_a.choice_2_result: 54a894dfd392
-  ev.ev_maldive_battuta_a.choice_3_result: b42a0c074c47
+  ev.ev_maldive_battuta_a.choice_3_result: be300609a15e
   arch.battuta.name: 8cd454af9cee
   arch.battuta.obsession: 58b4c7f41c69
   ev.melibar.battuta_a.title: e4a96eddd48c
-  ev.melibar.battuta_a.body: 28342828084c
+  ev.melibar.battuta_a.body: dd11f33a6480
   ev.melibar.battuta_a.choice.junks: 47c3385a47f9
   ev.melibar.battuta_a.choice.trade: 3579642e4b4b
   ev.melibar.battuta_a.choice.prayer: c8cd33a93371
-  ev.ev_melibar_battuta_a.choice_1_result: 98a74be4315e
+  ev.ev_melibar_battuta_a.choice_1_result: fd9f20698d9a
   ev.ev_melibar_battuta_a.choice_2_result: 169b47a1a97e
   ev.ev_melibar_battuta_a.choice_3_result: 6d7a0aa5aa63
   ev.cail.battuta_a.title: 3500d94dea46
-  ev.cail.battuta_a.body: 0c3c66184212
+  ev.cail.battuta_a.body: aca379620715
   ev.cail.battuta_a.choice.baba: 3a61a3fe6245
   ev.cail.battuta_a.choice.foot: 57e1354d9104
   ev.cail.battuta_a.choice.ruby: 03ba11ab3f5a
   ev.ev_cail_battuta_a.choice_1_result: 35ae6a9225e6
-  ev.ev_cail_battuta_a.choice_2_result: ef7dcd27b518
+  ev.ev_cail_battuta_a.choice_2_result: 8c3bde945bc0
   ev.ev_cail_battuta_a.choice_3_result: 5cb6df6ae042
   ev.java-major.battuta_a.title: 6b010ddda761
-  ev.java-major.battuta_a.body: 3a9cd501dd36
+  ev.java-major.battuta_a.body: 26f608979a4c
   ev.java-major.battuta_a.choice.audience: 4adc1bc8718c
   ev.java-major.battuta_a.choice.aloes: 4dae1e13f32b
   ev.java-major.battuta_a.choice.army: 555814c9bb25
   ev.ev_java_major_battuta_a.choice_1_result: 4c1e0517708e
   ev.ev_java_major_battuta_a.choice_2_result: e320f9851df4
-  ev.ev_java_major_battuta_a.choice_3_result: 2bfe599bbf1b
+  ev.ev_java_major_battuta_a.choice_3_result: 641471f3f4a0
   ev.zayton.battuta_a.title: e11ee06db37b
-  ev.zayton.battuta_a.body: 4c06bf358da5
+  ev.zayton.battuta_a.body: 47129ae2597e
   ev.zayton.battuta_a.choice.change: e80386878019
   ev.zayton.battuta_a.choice.painters: 123a176376a7
   ev.zayton.battuta_a.choice.registry: 47ee885691c5
-  ev.ev_zayton_battuta_a.choice_1_result: 6860429ecfef
+  ev.ev_zayton_battuta_a.choice_1_result: 027f6e996757
   ev.ev_zayton_battuta_a.choice_2_result: 8a9bd981eb16
-  ev.ev_zayton_battuta_a.choice_3_result: ae806f811c7f
+  ev.ev_zayton_battuta_a.choice_3_result: 91c4abc70b45
   codex.cx-paper-money.name: 9ca3fc568eeb
   codex.cx-paper-money.body: 4499af1d24d5
   ev.kinsay.battuta_a.title: a549776a6605
@@ -123,7 +123,7 @@ stamps:
   ev.kinsay.battuta_a.choice.rokh: fc71f5bc522a
   ev.ev_kinsay_battuta_a.choice_1_result: 662436b85215
   ev.ev_kinsay_battuta_a.choice_2_result: f62be8b00edc
-  ev.ev_kinsay_battuta_a.choice_3_result: 904c65a3b03f
+  ev.ev_kinsay_battuta_a.choice_3_result: 72b02ccb3149
   ev.cail.entry.choice.battuta: ffeec425506c
   ev.ev_cail_entry.choice_4_result: 80886a63d1bc
   ev.melibar.entry.choice.battuta: 46bb0105d260
@@ -219,7 +219,9 @@ stamps:
 
 ## ev.accon.battuta_a.body
 
-哈米德留了一瓣给肯同走山路的人。
+哈米德把石榴掰成三瓣。自己一瓣，给你一瓣，剩下一瓣留给肯陪他走山路的人。卖席人牵着两头驴走过，他偏又不敢开口。
+
+“上回他来还钱，我还当他是来借的。”
 
 ## ev.accon.battuta_a.choice.tomb
 
@@ -243,7 +245,7 @@ stamps:
 
 ## ev.ev_accon_battuta_a.choice_3_result
 
-他把拾来的钱交给店主，三年后店主竟找到了失主。
+卖席人展开一张旧席。“我在这儿捡了个钱袋，交给店主。过了三年，有位客人来找，连袋口补过几针都说得对。哈米德一核账，才发现是他父亲丢的。”哈米德把最后一瓣石榴递了过去。
 
 ## ev.yasdi.battuta_a.title
 
@@ -251,7 +253,7 @@ stamps:
 
 ## ev.yasdi.battuta_a.body
 
-山中小屋的灯芯快烧完了。
+山屋的灯芯快烧尽了，主人还举着灯站在窗边。“往伊斯法罕走的几个人约好在这儿会合。最后那位头一回来，拐过山口，得先看见我这点亮才找得着门。”
 
 ## ev.yasdi.battuta_a.choice.cell
 
@@ -275,7 +277,7 @@ stamps:
 
 ## ev.ev_yasdi_battuta_a.choice_3_result
 
-来客替你标出伊斯法罕的山道。
+天亮前，最后一位客人循灯找到了门。他把去伊斯法罕的山道标给你。“从山口过去，贴着左边走。拐弯时回头看，还能看见这盏灯。”
 
 ## ev.bochara.battuta_a.title
 
@@ -283,7 +285,7 @@ stamps:
 
 ## ev.bochara.battuta_a.body
 
-废学舍门上还挂着一把锁，旁边却连墙都没了。
+废学舍门上还挂着锁，旁边的墙却早没了。卖瓜干的老人挎起篮子从门旁绕进去。“小时候就坐这儿，听祖父讲打铁的人后来怎么做了大汗。要听，进来坐。”
 
 ## ev.bochara.battuta_a.choice.ruins
 
@@ -303,7 +305,7 @@ stamps:
 
 ## ev.ev_bochara_battuta_a.choice_2_result
 
-讲完，老人指出当年的行军路。
+“祖父听商人说，成吉思汗早年打铁。起先赶马的人来找他修东西，后来肯牵马跟他走，跟的人多了，就拥他做了汗。打铁的事我不敢作准。”日头偏西，老人指向城外。“商队往撒马尔罕走的，还是那条大军走过的路。”
 
 ## ev.ev_bochara_battuta_a.choice_3_result
 
@@ -315,7 +317,9 @@ stamps:
 
 ## ev.delli.battuta_a.body
 
-人群向寡妇让出一条路。她停在柴堆前。
+送葬的人群让开一条路。寡妇在柴堆前停住，有人从后面催她往前。同行的妇人握紧女儿的手，低声请你留下作证。
+
+队尾还有个债主，捏着死者替宫廷运粮的账，想替这家人把欠款讨回来。
 
 ## ev.delli.battuta_a.choice.pyre
 
@@ -331,15 +335,15 @@ stamps:
 
 ## ev.ev_delli_battuta_a.choice_1_result
 
-你记下她停步时谁在催促。
+你站到妇人身旁，指认出方才催促的人。寡妇退到亲友中间。到傍晚，仍有人陪着她。
 
 ## ev.ev_delli_battuta_a.choice_2_result
 
-债主圈出苏丹出征经过的城镇。
+你和债主逐张核对运粮的收条。到日落，只有坎贝那一笔还没销。他沿苏丹出征时运粮的路，画出从德里去坎贝找收货人的走法。
 
 ## ev.ev_delli_battuta_a.choice_3_result
 
-她低声讲完殉葬的规矩，握紧女儿的手。
+“他们说她该随丈夫上火堆。她停下来时，我就在旁边，没听她答应。”妇人把女儿的手交给你，挤回人群，扶着寡妇退了出来。
 
 ## ev.delli.battuta_b.title
 
@@ -347,7 +351,9 @@ stamps:
 
 ## ev.delli.battuta_b.body
 
-希娜从满地公文里拣出一张粮票。
+驿袋撑破了，希娜从公文里拣出一张粮票。“太后拨给来客的口粮，怎么混进南下的信里了？”
+
+她赶紧压住另一沓。“帮我看看，瓜廖尔的往南放，往中国去的单搁一摞。我出一银工钱。”
 
 ## ev.delli.battuta_b.choice.house
 
@@ -367,11 +373,11 @@ stamps:
 
 ## ev.ev_delli_battuta_b.choice_2_result
 
-送信人指明绕过堡垒南下的路。
+送信人接过瓜廖尔的信，把袋子缝好。“跟着南下的驿道走，绕开堡垒，再问去坎贝的商队在哪儿歇。”他把往坎贝的岔路画给你。
 
 ## ev.ev_delli_battuta_b.choice_3_result
 
-希娜付了钱，另描出通往中国的路。
+快到傍晚，东行的信终于另装了一袋。希娜给你一银工钱，指着最上头的封皮。“从德里去中国，先问于阗的路。到了那边，这些信还得换人送。”
 
 ## city.maldive.name
 
@@ -383,7 +389,7 @@ stamps:
 
 ## ev.maldive.entry.body
 
-马尔代夫岛上，远客拿贝壳买鱼。搓椰绳的人知道哪一片浅滩能捡够一顿饭。
+马尔代夫海滩上，搓椰绳的人请你抓紧绳头往后退。“到浅水边可得慢着点。今天鱼贩只肯收小贝壳，退了潮，那一片能凑够咱俩的晚饭。”旁边的船客正蹲在沙上画两座岛。
 
 ## ev.maldive.entry.choice.arrive
 
@@ -399,7 +405,7 @@ stamps:
 
 ## ev.maldive.battuta_a.body
 
-合用渔网的两家今天结亲，账还没算完。
+两家合用一张渔网，今日结亲。新娘带着去年补网的账来，新郎把今年分鱼的账摆上桌。两人一对，差的恰好是婚宴上那一大盘鱼。
 
 ## ev.maldive.battuta_a.choice.judge
 
@@ -415,7 +421,7 @@ stamps:
 
 ## ev.ev_maldive_battuta_a.choice_1_result
 
-三天后账平了，你领到笔资。
+你抄到第三天，发现两家都把婚宴的鱼记成了自家出。新郎新娘各认一半，凑了一银半笔钱。两家终于能把账本收起来了。
 
 ## ev.ev_maldive_battuta_a.choice_2_result
 
@@ -423,7 +429,7 @@ stamps:
 
 ## ev.ev_maldive_battuta_a.choice_3_result
 
-他用鱼骨摆出马拉巴尔的航线。
+你等到宴席散了，领航人才从鱼盘里拣出一根长刺。“明早装好水，赶涨潮开船。”他用短刺接出一段海岸，尖端朝着马拉巴尔。
 
 ## arch.battuta.name
 
@@ -439,7 +445,7 @@ stamps:
 
 ## ev.melibar.battuta_a.body
 
-旅店里一袋胡椒破了口。
+旅店里的领航人正拿胡椒粒摆航路，身后突然哗啦一声。货主的袋子叫门钉勾破了。满屋子人打起喷嚏，领航人伸手护住桌面。“谁还有手巾？先把这条海岸捂住！”
 
 ## ev.melibar.battuta_a.choice.junks
 
@@ -455,7 +461,7 @@ stamps:
 
 ## ev.ev_melibar_battuta_a.choice_1_result
 
-他缓过气，画出俱蓝航线。
+你们拣了一天胡椒，领航人总算能说整句话了。他把漏掉的几粒摆回海岸上。“沿岸往南，下一处靠船就是俱蓝。那家船行给我留了位子。”
 
 ## ev.ev_melibar_battuta_a.choice_2_result
 
@@ -471,7 +477,9 @@ stamps:
 
 ## ev.cail.battuta_a.body
 
-去锡兰的朝客邀你同行。
+要渡海去锡兰的朝客请你同行。有人特意来走陡峭的父亲道，只为上山瞻仰岩上的足印。
+
+岸边卖红宝石的向导摊开手掌。“想看足印的得爬山。想看岛上的石头，眼下就有。”
 
 ## ev.cail.battuta_a.choice.baba
 
@@ -491,7 +499,7 @@ stamps:
 
 ## ev.ev_cail_battuta_a.choice_2_result
 
-向导指给你看下山的缓坡。
+礼拜过后，向导领众人走缓坡下山。等船时，他用桨在沙上比出两岸。“回到加异勒，再沿岸北上，就能到马八儿。”
 
 ## ev.ev_cail_battuta_a.choice_3_result
 
@@ -503,7 +511,7 @@ stamps:
 
 ## ev.java-major.battuta_a.body
 
-管事脚后跟有一圈红。
+管事急着给出港的船盖印，翻遍货堆也找不见印章。水手叫他站住。每走一步，他鞋跟底下就在地上留一道红圈，正好跟印面一样大。
 
 ## ev.java-major.battuta_a.choice.audience
 
@@ -527,7 +535,7 @@ stamps:
 
 ## ev.ev_java_major_battuta_a.choice_3_result
 
-他们在湿沙里划出东航线。
+水手们等印等到落潮，便在湿沙上画出回程。“从大爪哇往须文那，先跟着这股水出湾。你瞧，这一截等涨潮就看不见了。”
 
 ## ev.zayton.battuta_a.title
 
@@ -535,11 +543,13 @@ stamps:
 
 ## ev.zayton.battuta_a.body
 
-画铺墙上钉着一张脸，左眉缺了半截。阿禾说，这就是船主声称失踪的水手。画匠却说，光凭一张脸，谁知道是哪趟船？
+画铺里，阿禾指着一幅左眉断了半截的肖像。“船主说这名水手没回来，要扣我舅舅他们整船人的工钱。可我看见你替他画像了！”
 
-“他下船就来换烂钞，我认得。”隔壁钱铺的伙计探出头来。
+画匠摊开手。“他每回来都找我画。哪一趟，我可说不准。”
 
-街尽头，书吏正卷起出海时留下的船册。要赶在船主扣下工钱以前找到证人，今天就别想赶路了。
+钱铺伙计从隔壁探出头。“今早才来过。拿半张破钞要换整的，我让他回去找齐了再来。”
+
+街尾的书吏正收船册。找水手本人，或去核对上船下船的记录，今天都得留在港里。
 
 ## ev.zayton.battuta_a.choice.change
 
@@ -555,7 +565,9 @@ stamps:
 
 ## ev.ev_zayton_battuta_a.choice_1_result
 
-直到打烊，断眉水手才拿着另一半烂钞回来。两截往柜上一拼，严丝合缝。“都在找我？我还以为今天不发钱了。”阿禾笑弯了腰。
+快打烊时，断眉水手拿着另一半破钞回来了。两截一拼，严丝合缝。阿禾把人一直带到船主面前。
+
+“都等我领钱？我还以为今天不发了。”他伸出手，舅舅把第一串工钱塞给了他。
 
 ## ev.ev_zayton_battuta_a.choice_2_result
 
@@ -563,7 +575,7 @@ stamps:
 
 ## ev.ev_zayton_battuta_a.choice_3_result
 
-船册里夹着张准他中途离船的字据，落款正是船主。书吏把字据交给阿禾，又翻出水手去杭州的路单，许你照着描了一份。
+船册里夹着船主亲批的离船字据。书吏念出日期和姓名，船主只好照册发钱。阿禾陪舅舅去领工钱，你留下抄了水手的下一程路单，从刺桐北上杭州。
 
 ## codex.cx-paper-money.name
 
@@ -607,7 +619,7 @@ stamps:
 
 ## ev.ev_kinsay_battuta_a.choice_3_result
 
-商人把刺桐到坦皮州之间的歇脚处一个个说给你听。少年也凑过来，把路程算了两遍，第二遍算的是姑母回来的日子。
+商人把两只茶碗摆在桌上。“从刺桐出来先跟茶担走，过了头一道岭去河边找客店。往坦皮州的脚商在那里换脚力。”少年算了两遍，第二遍算的是姑母回来的日子。
 
 ## ev.cail.entry.choice.battuta
 

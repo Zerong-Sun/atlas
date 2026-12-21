@@ -15,7 +15,7 @@ Fuju
 
 ## ev.fuju.entry.body
 
-Wharves line the river at Fuju. Orchards climb the hills. Porters welcome newcomers aboard but hate bargaining on slippery planks.
+On the Fuzhou riverbank a porter sets down mountain fruit. “For the boats, follow me through the back lane. Bargain now, before the plank. Yesterday we fished a man out and he was still holding out for less.”
 
 ## ev.fuju.entry.choice.look
 
@@ -43,7 +43,7 @@ Timber
 
 ## ev.ev_gap_fuju.body
 
-An ear against a beam.
+A shipwright puts an ear to a long timber. His apprentice chose it for a mast, but there’s a hairline crack halfway along. “Tap the far end, please. I want to hear how the sound carries.”
 
 ## ev.ev_gap_fuju.choice.route
 
@@ -51,7 +51,7 @@ Ask about Zayton
 
 ## ev.ev_gap_fuju.choice.route_result
 
-You mark the turn on your map.
+“Zayton, that’s Quanzhou, south along the coast. Pilot Chen’s behind the yard. Comes every day to hurry up this mast. Don’t start with the crack.”
 
 ## ev.ev_gap_fuju.choice.scene
 
@@ -67,7 +67,9 @@ Dark jar
 
 ## ev.fuju.sugar-jar.body
 
-Pick the earlier batch.
+The sugar seller’s son washed the jars, mixed up the labels and peeled them off. His father uncovers two black jars.
+
+“I barely filled the bottom with the first batch. The second came right up to the rim. They look even from here. Which is which?”
 
 ## ev.fuju.sugar-jar.choice.taste
 
@@ -75,7 +77,7 @@ Hold grains to light
 
 ## ev.fuju.sugar-jar.result.taste
 
-Pale sugar in dark clay. Right first try.
+You hold a pinch from each jar to the light. Both are white, but the left jar leaves a black ring on your cuff. “There! That’s the one you have to reach into up to your elbow.”
 
 ## ev.fuju.sugar-jar.choice.stir
 

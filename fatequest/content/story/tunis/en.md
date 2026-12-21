@@ -39,7 +39,7 @@ Ask the way to Béjaïa
 
 ## port.tunis.ask.result
 
-You mark Béjaïa on the map.
+A traveller bound for Béjaïa puts his pack on his knees to make room. By the time you note the route two more people have joined the bench.
 
 ## port.tunis.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.tunis.labor.result
 
-Your pay sits on the scales at closing.
+A day of weighing dates earns your wage. Just as you put away the scales another bench arrives.
 
 ## port.tunis.later
 
@@ -71,7 +71,9 @@ One more seat
 
 ## port.tunis.scene
 
-Travellers pour into the courtyard to cries of welcome. One dusty youth sits stiffly at the end of a bench, gripping his bundle.
+A caravan arrives to cries of welcome. One dusty youth clutches his bundle alone on a bench. “Uncle said to meet in the busiest courtyard. This is the third.”
+
+The keeper needs a paid clerk. Calling names might locate his uncle. The boy makes room for you to wait with him.
 
 ## port.tunis.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 11 silver
 
 ## port.tunis.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays for the dates and counts again. This time he includes the ones sitting on laps.
 
 ## port.tunis.story
 
 The empty bench
 
 ## port.tunis.terms
+
+The inn ordered dates by the bench. When the boats came in, one bench somehow seated four more than this morning.
 
 One lot of Dates wanted. Pay on inspection, 11 silver. A day at the scales pays 1 silver instead.

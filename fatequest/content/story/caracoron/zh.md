@@ -2,7 +2,7 @@
 unit: caracoron
 lang: zh
 source: en
-source_rev: 8b843e1d1bc4
+source_rev: 1f056431871c
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.caracoron.name: 4880f5b9c1d1
   ev.caracoron.entry.choice.look: 8333b5273133
   ev.caracoron.entry.choice.pass: bd8f02fc5d5f
-  ev.caracoron.entry.body: dbe9b7b9bc91
+  ev.caracoron.entry.body: c8cfdbbca7a1
   ev.caracoron.entry.title: 41231f90013b
   ev.ev_caracoron_entry.choice_1_result: 77300e941d49
   ev.ev_caracoron_entry.choice_2_result: 1c1b916de21a
   ev.caracoron.site_gap.title: 7848fbf58165
-  ev.caracoron.site_gap.body: ca3be5fe3619
+  ev.caracoron.site_gap.body: 7c4e2f18ce7a
   ev.caracoron.site_gap.choice.route: 99852b9d66eb
   ev.ev_caracoron_site_gap.choice_1_result: 9a801c42b90b
   ev.caracoron.site_gap.choice.interact: 9c25a3c51316
   ev.ev_caracoron_site_gap.choice_2_result: fd29581d4d24
   ev.caracoron.teapot.title: a6b7b1e554a7
-  ev.caracoron.teapot.body: 9fdc004e42fa
+  ev.caracoron.teapot.body: f7b14cc2414e
   ev.caracoron.teapot.choice.pin: 434d7ba24577
   ev.caracoron.teapot.result.pin: 5538e423fd26
   ev.caracoron.teapot.choice.wagon: ad7b1bd63d3f
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.caracoron.entry.body
 
-哈剌和林的炉火烧到深夜。各地匠人听不懂彼此的乡音，外客只要在沙地上画得出样子，就有人肯接活。
+哈剌和林街角两家铜匠各接了半个盖子的活，隔墙喊了半晌，谁也没听懂谁的尺寸。一个在沙地上画了圆，另一个把绳子塞给你，指着圆边比画起来。
 
 ## ev.caracoron.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.caracoron.site_gap.body
 
-马夫指着一团鬃毛。“这就是我的盘缠。”
+马夫把梳下来的马尾毛分成三股，用膝盖搓成绳。你瞧他把一把乱毛往钱袋里塞，他笑着摊开手。“到了哈密，卖缰绳的钱正够我回家。可不就是盘缠？”
 
 ## ev.caracoron.site_gap.choice.route
 
@@ -90,7 +90,7 @@ stamps:
 
 ## ev.caracoron.teapot.body
 
-巴彦提着壶把来了，壶还在姑妈车上。
+巴彦来给你倒茶，手里只提着个壶把。姑妈从车上喊，“壶还在我这儿！一路颠掉了两颗车钉，现在连壶上的销子也丢了。”
 
 ## ev.caracoron.teapot.choice.pin
 

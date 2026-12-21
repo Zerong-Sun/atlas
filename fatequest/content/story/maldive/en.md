@@ -14,7 +14,9 @@ One seat short
 
 ## ev.maldive.mat.body
 
-The welcome mat falls short.
+The wedding mat is down when good news comes from the shore. The bride’s seafaring sister has made it home too.
+
+The host measures the end of the mat by hand. “She fit on my knee when she left. We’ll need another strip this time.”
 
 ## ev.maldive.mat.choice.weave
 

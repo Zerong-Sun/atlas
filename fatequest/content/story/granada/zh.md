@@ -2,30 +2,31 @@
 unit: granada
 lang: zh
 source: en
-source_rev: 03f8c9cc03ee
+source_rev: 00fdd4bdf58e
 status: draft
+
 stamps:
   city.granada.market.desc: 58e04685a0d8
   city.granada.market.name: 849fc28876a9
   city.granada.name: 3248572c5b6c
   port.granada.act0: fbfdd2c34781
-  port.granada.act0.result: 9b98a1105128
+  port.granada.act0.result: d47e2724aafa
   port.granada.act1: bdfe62fcff98
   port.granada.act1.result: d08f50dc04b4
   port.granada.ask: fc16b29c7da2
-  port.granada.ask.result: f72a2af21e66
+  port.granada.ask.result: c51a60e5f1f0
   port.granada.finish: 6931f4eb78ba
   port.granada.finish.result: a0bdf9887f50
   port.granada.labor: f260ca61b998
-  port.granada.labor.result: 20b9bd59f382
+  port.granada.labor.result: c69c33b3a7fd
   port.granada.later: ce60993e3099
   port.granada.order: b9a75a65743b
   port.granada.return: a89e353480c6
-  port.granada.scene: fa47b7a7fcb3
+  port.granada.scene: 3d4573abb888
   port.granada.sell: a0b2a2e65189
-  port.granada.sell.result: c61f1c463b60
+  port.granada.sell.result: 7a8ff23561b5
   port.granada.story: 6b31e0333dd2
-  port.granada.terms: b1942cca4f7e
+  port.granada.terms: 20502f0dc168
 ---
 
 ## city.granada.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.granada.act0.result
 
-泉水先吐出一颗杏核，随即溅了你一身。巷口有个孩子笑出了声。
+你们拆到最后一节，泉水吐出一颗杏核，溅了你一身。巷口的孩子循声跑回家，还没进门先喊了声爷爷。园丁把工钱递到你手里，连那颗杏核也送了你。
 
 ## port.granada.act1
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.granada.ask.result
 
-你在图上标出了塞维利亚。
+院里人听见你问塞维利亚，没开门，倒从窗子里垂下个小篮子。你把图搁进去。再放下来，路已画好，还多了两颗杏。
 
 ## port.granada.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.granada.labor.result
 
-打烊时，秤盘上放着你的工钱。
+收秤时你从门槛边跨过去领工钱。那位老妇已经回家，门口留着一碟甜杏。
 
 ## port.granada.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.granada.scene
 
-盲眼老人请你站在院门口。“泉声今早停了。我孙子从外头回来，凭什么认家？”男孩也看不见。
+盲眼老人请你站在院门口。“我孙子也看不见，从学堂回来，拐过三道弯就循着泉声认家。今早院里的泉忽然不响了。”
+
+园丁抱来一捆陶管，肯花钱雇个帮手。老人指着巷口。“来不及修的话，邻居家的门环能不能也出点声？”
 
 ## port.granada.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.granada.sell.result
 
-掌柜划掉了这笔订单。
+掌柜验货付钱时，杏核已在门口排出两行。老妇抓了一把给你。“拿去种，看谁家先结果。”
 
 ## port.granada.story
 
 听不见的泉
 
 ## port.granada.terms
+
+做甜杏的老妇照例来取糖霜。掌柜叫她稍等，她便在门槛上坐下，一颗一颗去杏核。
 
 只收一份糖霜，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

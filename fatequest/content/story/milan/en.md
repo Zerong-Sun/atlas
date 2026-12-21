@@ -23,7 +23,7 @@ Pack straw between the basins for the smiths
 
 ## port.milan.act0.result
 
-The first cart clangs once. The second is so quiet the driver thinks he left the load behind.
+Your straw rings separate the basins. One clang from the first cart. The second is so quiet the driver nearly turns back to load. The smith pays two silver. “Leave the top one loose. We need a bell.”
 
 ## port.milan.act1
 
@@ -39,7 +39,7 @@ Ask the way to Venice
 
 ## port.milan.ask.result
 
-You mark Venice on the map.
+A grain carter wipes a board and sketches the road to Venice. “Copy it now. Once the craftsmen load up even this space goes.”
 
 ## port.milan.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.milan.labor.result
 
-Your pay sits on the scales at closing.
+At the end of your shift the carter finally arrives. The seller lifts the sealed sack and hands you the silver beneath.
 
 ## port.milan.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 10 silver
 
 ## port.milan.sell.result
 
-The buyer crosses the order off the list.
+The seller rubs the salt between his fingers and pays. Both men take their sacks out and climb onto the same cart.
 
 ## port.milan.story
 
 An empty cart
 
 ## port.milan.terms
+
+A cheesemaker needs salt but a carter has booked the last sack. The seller would sooner buy more than break that seal.
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

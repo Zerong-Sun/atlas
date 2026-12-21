@@ -2,30 +2,31 @@
 unit: rome
 lang: zh
 source: en
-source_rev: c1e49c4fcdfe
+source_rev: 6a13a82c3c79
 status: draft
+
 stamps:
   city.rome.market.desc: 6cc9b6b654dc
   city.rome.market.name: 9e61a81e4ca8
   city.rome.name: d0d220191865
   port.rome.act0: 4b91e168fa8a
-  port.rome.act0.result: 12e9982ca01a
+  port.rome.act0.result: 0f04c5fea268
   port.rome.act1: f1292005a02a
-  port.rome.act1.result: d59982431ea9
+  port.rome.act1.result: 540b8b2c641c
   port.rome.ask: f2f63f4facc1
-  port.rome.ask.result: 98ff137188c1
+  port.rome.ask.result: 52aa2f6ebe67
   port.rome.finish: 4dc742f8dcf8
   port.rome.finish.result: 34a02b155b76
   port.rome.labor: f260ca61b998
-  port.rome.labor.result: 20b9bd59f382
-  port.rome.later: 50e425c88986
+  port.rome.labor.result: 3549abb24073
+  port.rome.later: 43be92c85058
   port.rome.order: ccc80a44359e
   port.rome.return: 3f912e308f00
-  port.rome.scene: c48eaa4fece4
+  port.rome.scene: 19f308a158d1
   port.rome.sell: 44c0f8157bde
-  port.rome.sell.result: c61f1c463b60
+  port.rome.sell.result: f3a6f60d7b28
   port.rome.story: 4f3d0b60d93f
-  port.rome.terms: a3bede0a10d7
+  port.rome.terms: 4ee5fa16d67e
 ---
 
 ## city.rome.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.rome.act0.result
 
-你在桥下听见一声响。穿错鞋的人早磨出了泡，巴不得跟你走回来。
+追到桥下，你听见右脚一落地就响。穿错鞋的人早磨出了泡，巴不得跟你回来换。店主付了两银，鞋匠说趁这会儿顺手给老人补补鞋。
 
 ## port.rome.act1
 
@@ -54,7 +55,7 @@ stamps:
 
 ## port.rome.act1.result
 
-不会写字的人也来帮忙。老人那条布上画着一枚圆钱。
+你在老人的布条上画了一枚铜钱。傍晚，一个磨破脚的客人一瘸一拐折回来，一眼认出钱记。院里人替两人换回鞋，连鞋匠也凑过来，说要给老人添点东西。
 
 ## port.rome.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.rome.ask.result
 
-你在图上标出了佛罗伦萨。
+朝圣客把拐杖倒过来，在台伯河边画出他从佛罗伦萨来时的路。“你照着往回走。路上要是捡着杖头那只铜帽，替我收着。”
 
 ## port.rome.finish
 
@@ -78,11 +79,11 @@ stamps:
 
 ## port.rome.labor.result
 
-打烊时，秤盘上放着你的工钱。
+最后一个过秤的客人也要写信。等你领钱收摊，他连头一句称呼都没想好。
 
 ## port.rome.later
 
-老人跺了两下脚。两声脆响。“鞋匠说给我补齐了。这下糟了，我那老婆子在屋里听脚步，哪还认得我？”
+客人换回错鞋，鞋匠又给老人两只鞋跟各补了一枚铜钱。老人跺了两下脚。两声脆响。“这下糟了。我那老婆子在屋里听脚步，哪还认得我？”
 
 ## port.rome.order
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.rome.scene
 
-旅舍的鞋在院子里晒了一排。赤脚的老人说他那双鞋跟里钉着一枚铜钱，穿上走石路，隔一步响一次。
+旅舍的鞋晒了一院，早走的客人却多穿走了别人的一只。赤脚老人手提两只左鞋，给店主听自家鞋跟里那枚铜钱的响动。“我走石路，隔一步响一次。”
+
+店主愿出两银追回错鞋，也盼有人帮他给鞋做记号。
 
 ## port.rome.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.rome.sell.result
 
-掌柜划掉了这笔订单。
+代笔人验过纸，掌柜把钱递来。第一封信才写完，等候的人里已有三个抢着替他捎回去。
 
 ## port.rome.story
 
 少了一双鞋
 
 ## port.rome.terms
+
+旅舍里写家书的挤成一排，代笔人摊开两只墨手。“还有六家没报平安，纸先没了。”
 
 只收一份纸，验过货，当面付 20 银。若没带货，替铺子看一天秤也能领 1 银。

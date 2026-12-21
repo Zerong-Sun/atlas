@@ -2,7 +2,7 @@
 unit: bethleem
 lang: zh
 source: en
-source_rev: 91df4f8d71c7
+source_rev: cfb9cae58a72
 status: draft
 translator: 人工校译
 notes: >
@@ -12,18 +12,18 @@ stamps:
   city.bethleem.name: 401df02c4846
   ev.bethleem.entry.choice.pass: 15a20c36bb42
   ev.bethleem.entry.choice.rest: 18a64fadec20
-  ev.bethleem.entry.body: bf5394862822
+  ev.bethleem.entry.body: 74d5414aa7b7
   ev.bethleem.entry.title: d2ee7e73cdb0
   ev.ev_bethleem_entry.choice_1_result: 16a81db73eea
   ev.ev_bethleem_entry.choice_2_result: 586ce0412008
   ev.gap.bethleem.scene.title: 15287fc9dd94
-  ev.gap.bethleem.scene.body: da4b9044f61c
+  ev.gap.bethleem.scene.body: 1f7fe3e40126
   ev.gap.bethleem.scene.choice.talk: c77fdd4c1eda
   ev.gap.bethleem.scene.choice.route: cf9751418ee5
-  ev.gap.bethleem.scene.result.talk: 48511e823a1f
-  ev.gap.bethleem.scene.result.route: 1426d486b8b2
+  ev.gap.bethleem.scene.result.talk: c2134de463e3
+  ev.gap.bethleem.scene.result.route: 0214298f0a19
   ev.bethleem.stool.title: 568af6bd17e4
-  ev.bethleem.stool.body: 72da7793629c
+  ev.bethleem.stool.body: 5b2cde9a0e2c
   ev.bethleem.stool.choice.sand: 7b0d363a13fd
   ev.bethleem.stool.choice.deliver: ea89bce00394
   ev.bethleem.stool.result.sand: 88e80c4b2877
@@ -44,7 +44,7 @@ stamps:
 
 ## ev.bethleem.entry.body
 
-伯利恒的石屋挤在山坡上。朝圣人打听教堂，赶羊人只想在天黑前穿过人群。若有人给你让路，先看看身后有没有一群羊。
+伯利恒的石巷里，人群忽然往两边一分。你以为是给你让路，背后却有个湿鼻子拱了拱你的手。赶羊人急着天黑前上坡，把笛子递给小儿子。“替我吹两声，叫你娘把屋顶那床铺盖收起来，今儿有客。”
 
 ## ev.bethleem.entry.title
 
@@ -64,7 +64,7 @@ stamps:
 
 ## ev.gap.bethleem.scene.body
 
-朝客循星而来，白天却找不到门。
+朝客昨夜看见山坡上有盏星形的灯，约好今早在灯下会合。如今满坡都是一样的门。烛商提着篮子停下脚步。“说说有几个尖，我认得。”
 
 ## ev.gap.bethleem.scene.choice.talk
 
@@ -76,11 +76,11 @@ stamps:
 
 ## ev.gap.bethleem.scene.result.talk
 
-他熟悉每处点灯的地方。
+“六个尖的在上头。”烛商领你们上坡，掀开门边的布罩，露出一颗白星。门里的人已经等得点起了第二支蜡烛。
 
 ## ev.gap.bethleem.scene.result.route
 
-你把通往阿历山德里亚的转弯处记了下来。
+“去阿历山德里亚，沿坡下到驴市。看见搭白篷的车，问赶车的。他们捎我的蜡烛去那边。”
 
 ## ev.bethleem.stool.title
 
@@ -88,7 +88,9 @@ stamps:
 
 ## ev.bethleem.stool.body
 
-汉娜坐上新凳，险些滚下山。
+汉娜坐上儿子新做的凳子，险些滚下坡。伊沙克扶住她，坚称自家院里地不平。
+
+“行啊，等你去耶路撒冷，背上它找块平地坐坐。”
 
 ## ev.bethleem.stool.choice.sand
 

@@ -15,7 +15,7 @@ Cail
 
 ## ev.cail.entry.body
 
-At Cail horse dealers from abroad sleep upstairs. Stable boys sleep on sand.
+A horse ship reaches Cail. The dealer's bedding has gone to the best room while a boy sleeps on the beach clutching reins. One whinny brings him upright. “Round this way! Watch the first horse. He kicks twice coming off.”
 
 ## ev.cail.entry.choice.market
 
@@ -39,7 +39,9 @@ A royal delay
 
 ## ev.cail.a.body
 
-One Arabian horse blocks the gangway.
+Halfway down the plank an Arabian horse snorts at its reflection. The rest are stuck aboard.
+
+The broker offers a lump of sugar. “Coax him down and he’s yours for a hundred and eighty silver. Second horse goes at the agreed price.”
 
 ## ev.cail.a.choice.watch_landing
 
@@ -59,7 +61,9 @@ Clear the street
 
 ## ev.cail.b.body
 
-Cotton carpets the royal route.
+Hearing the royal party is coming, a merchant spreads cotton for the attendants to choose from. The longer the delay, the farther the display spreads.
+
+“Clear the street! Would you roll up that length by your feet?”
 
 ## ev.cail.b.choice.wait_audience
 
@@ -87,7 +91,7 @@ He washes his face and brings five friends to see the traveller who took a groom
 
 ## ev.ev_cail_a.choice_1_result
 
-He backs it off while naming coast stops.
+The groom backs him ashore. Only when the last horse lands does he have breath to speak. “Next buyers along the coast are at Melibar. To choose here, wait for the broker’s second saddle.”
 
 ## ev.ev_cail_a.choice_2_result
 
@@ -95,7 +99,7 @@ It recognises sugar in your hand.
 
 ## ev.ev_cail_a.choice_3_result
 
-The captain sorts them by wind.
+The master tugs at a sheet. “With this wind ask for Coilum first. For Samara, ask that captain taking in sail. He’s just made the run.”
 
 ## ev.ev_cail_b.choice_1_result
 
@@ -103,7 +107,7 @@ An attendant makes room up front.
 
 ## ev.ev_cail_b.choice_2_result
 
-West from Maabar lies pepper country.
+“West from Maabar, ask at Coilum for pepper ships. I sent two lengths on the last one to Melibar.” He puts two selvedges together to show the ports.
 
 ## ev.ev_cail_b.choice_3_result
 
@@ -115,7 +119,9 @@ Empty saddle
 
 ## ev.ev_cail_a_followup.body
 
-A broker dusts an empty saddle.
+The broker dusts the second saddle and whistles towards the last horses ashore.
+
+“This one walks down the plank on his own. A hundred and twenty-four silver as agreed. I know the buyers on the west coast too.”
 
 ## ev.ev_cail_a_followup.choice_1
 
@@ -131,7 +137,7 @@ Ask about the west coast
 
 ## ev.ev_cail_a_followup.choice_2_result
 
-Malabar and Quilon both receive horses.
+“On the west coast ask the Coilum dealer first. If he has enough, try Melibar. Both know this saddle.” The broker shows you the mark underneath.
 
 ## ev.ev_cail_a_followup.choice_3
 
@@ -147,7 +153,9 @@ Noisy bundle
 
 ## ev.cail.drum.body
 
-Wedding cloth fails to silence a family drum.
+To surprise his sister at her wedding the drummer has wrapped the family drum in bridal cloth. Every step brings a boom against his knee.
+
+“She’s known that sound since she was little. Can you shoulder it past her window?”
 
 ## ev.cail.drum.choice.carry
 

@@ -31,7 +31,7 @@ Help her find the sack aboard
 
 ## port.mombasa.act1.result
 
-The sack is wedged beneath a plank, its thread caught on a nail. Handing out lemons down the street, she saves the biggest for you.
+The sack lies trapped under a plank, red thread snagged on a nail. Lift the tear and grain spills where the basket stood. The dealer carries her fruit ashore himself. She saves you the largest lemon.
 
 ## port.mombasa.ask
 
@@ -39,7 +39,7 @@ Ask the way to Malindi
 
 ## port.mombasa.ask.result
 
-You mark Malindi on the map.
+A lemon seller points out a vessel just back from Malindi. You learn the course and mark it with a nib touched with lemon juice.
 
 ## port.mombasa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.mombasa.labor.result
 
-Your pay sits on the scales at closing.
+At closing the keeper offers a silver in one hand and fresh syrup in the other. Your choice which to take first.
 
 ## port.mombasa.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.mombasa.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays with lips still puckered. Once the sugar dissolves he holds his bowl out again.
 
 ## port.mombasa.story
 
 Grain beneath the lemons
 
 ## port.mombasa.terms
+
+Today's lemons are especially sour. The fruit seller wants sugar to make syrup and brings the keeper a first bowl to taste.
 
 One lot of Sugar wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

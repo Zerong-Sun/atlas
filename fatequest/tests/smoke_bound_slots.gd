@@ -43,6 +43,9 @@ func _run() -> void:
 		"first checkpoint contains the selected traveller")
 	check(not SaveGame.exists("auto") and SaveGame.list_slots().size() == 1, "one physical save")
 	check(not main._save("manual-4") and not SaveGame.exists("manual-4"), "cannot copy into empty slot")
+	var detached: WorldState = main.state.duplicate_state()
+	detached.character.erase("first_line")
+	check(not SaveGame.write("manual-3", detached, main.clock), "cannot detach a named story from its save")
 	main.state.coins += 50
 	main._autosave()
 	check(SaveGame.read("manual-3").state.coins == main.state.coins, "automatic save stays in place")

@@ -14,7 +14,7 @@ Petra
 
 ## ev.petra.entry.body
 
-Petra’s rock doors have lost their leaves. Herders let you look inside but whistle frantically if you tread on a cistern lid.
+Petra's stone doorway stands open. One step aside and a shepherd whistles. “Keep to the edge! The cistern lid's thin in the middle. There's a cool chamber inside. Room to sleep once the sheep move.”
 
 ## ev.petra.entry.choice.pass
 
@@ -42,7 +42,9 @@ Cleft
 
 ## ev.gap.petra.scene.body
 
-The cart sticks. The donkey gets through.
+A wheel sticks in a cleft. The driver unhitches the donkey, which trots through the gap. A bell rings beyond.
+
+“It knows the inn yard. If you follow, send someone back with a lever!”
 
 ## ev.gap.petra.scene.choice.talk
 
@@ -54,11 +56,11 @@ Ask about Cairo
 
 ## ev.gap.petra.scene.result.talk
 
-Open ground beyond.
+Round the rock face the donkey leads you into a broad yard. At the news the stable lad grabs a pole by the door. “Left wheel again?”
 
 ## ev.gap.petra.scene.result.route
 
-You mark the turn on your map.
+“Cairo carts go round the outside. Back to the fork and take the wide track. Look where saving half a li got me.”
 
 ## ev.petra.goatbell.title
 
@@ -66,7 +68,9 @@ Beard in a crack
 
 ## ev.petra.goatbell.body
 
-Inan calls the grey goat in vain.
+Inan calls in vain for the grey goat. Its bell hangs on the door, a tuft of grey still caught in the tie.
+
+“It kept everyone up last night. Just once I took that bell off!” Something sneezes in a crack in the rock.
 
 ## ev.petra.goatbell.choice.tracks
 

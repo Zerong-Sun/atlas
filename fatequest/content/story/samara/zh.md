@@ -2,7 +2,7 @@
 unit: samara
 lang: zh
 source: en
-source_rev: 9d7fa928e11c
+source_rev: 4706a84a0372
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.samara.name: 51c82b683cdb
   ev.samara.entry.choice.pass: bcc50f381841
   ev.samara.entry.choice.rest: 8ebabe4f522e
-  ev.samara.entry.body: 96cfbbddb606
+  ev.samara.entry.body: e6d196b381ca
   ev.samara.entry.title: c65dd9734f7d
   ev.ev_samara_entry.choice_1_result: 4c2a4b8b9a52
   ev.ev_samara_entry.choice_2_result: 477cba8a9f55
   ev.samara.site_gap.title: c69dbf36777a
-  ev.samara.site_gap.body: 1d91ddf178dd
+  ev.samara.site_gap.body: f93b946cc64d
   ev.samara.site_gap.choice.route: a445f981e3b2
   ev.ev_samara_site_gap.choice_1_result: faaf1c46b48e
   ev.samara.site_gap.choice.interact: 6e4e1b276d74
   ev.ev_samara_site_gap.choice_2_result: 10bf3ebdc747
   ev.samara.ropebasket.title: 189b13379590
-  ev.samara.ropebasket.body: 7d5f9e888dc7
+  ev.samara.ropebasket.body: f2d9ddc6e751
   ev.samara.ropebasket.choice.deliver: 5b627b9f31f6
   ev.samara.ropebasket.result.deliver: 56ac2e251337
   ev.samara.ropebasket.choice.learn: aeec2be7e284
-  ev.samara.ropebasket.result.learn: 6329a11061d1
+  ev.samara.ropebasket.result.learn: 2da867792d06
 ---
 
 ## city.samara.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.samara.entry.body
 
-须文那渡口的船家收外客现钱，河边孩子拿干鱼就能过河。
+须文那渡口，船家请外客备好零钱，一群孩子却把干鱼往船篷底下塞。船家掀起篷子挨条验过。“早就说好了，一尾鱼过一回。可不许又拿早上那条来！”
 
 ## ev.samara.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.samara.site_gap.body
 
-船匠把碎布绑上桅头。
+海上小风不断，船匠系在桅头的布条却一动也不动。徒弟说该扬帆了，领航人指着绷紧的绳结。“先让那块布转个身，我才知道该往哪边转舵。”
 
 ## ev.samara.site_gap.choice.route
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.samara.ropebasket.body
 
-妮拉的旧缆磨得只剩半股。
+退潮露出了系船石底下一圈毛边。妮拉把缆绳扳过来，没磨断的只剩半股。
+
+“怪不得船老往外跑。新缆在我脚边，谁肯给我送到船头去？一银脚钱。”
 
 ## ev.samara.ropebasket.choice.deliver
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.samara.ropebasket.result.learn
 
-外头光滑，弯过来才见断丝。
+妮拉先换了缆，才把旧的交给你。你们把整根缆逐段弯过来，摸出三处断丝。摊平了再摸，竟一处也摸不出。

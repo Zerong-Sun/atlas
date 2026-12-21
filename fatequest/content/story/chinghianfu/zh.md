@@ -2,7 +2,7 @@
 unit: chinghianfu
 lang: zh
 source: en
-source_rev: e5d9406a99e9
+source_rev: 8cfd4390e5e9
 status: translated
 translator: 人工校译
 notes: >
@@ -14,18 +14,18 @@ stamps:
   city.chinghianfu.name: 01cb0548ff02
   ev.chinghianfu.entry.choice.look: 9ea9e63a19ec
   ev.chinghianfu.entry.choice.pass: 12eacd403892
-  ev.chinghianfu.entry.body: 365800a04ce2
+  ev.chinghianfu.entry.body: dd8264671859
   ev.chinghianfu.entry.title: 0615a9af259b
   ev.ev_chinghianfu_entry.choice_1_result: b5532035c44f
   ev.ev_chinghianfu_entry.choice_2_result: 9cb9db18c39d
   ev.ev_gap_chinghianfu.title: e8f7597453df
-  ev.ev_gap_chinghianfu.body: 0d508f966b12
+  ev.ev_gap_chinghianfu.body: cc90a0328862
   ev.ev_gap_chinghianfu.choice.route: 8c349a4398dd
-  ev.ev_gap_chinghianfu.choice.route_result: 1426d486b8b2
+  ev.ev_gap_chinghianfu.choice.route_result: bd4603b5916c
   ev.ev_gap_chinghianfu.choice.scene: 4dabda061fcf
   ev.ev_gap_chinghianfu.choice.scene_result: f2e0b5c597de
   ev.chinghianfu.binder.title: 037169986e26
-  ev.chinghianfu.binder.body: dca7387c8d97
+  ev.chinghianfu.binder.body: bbb9f83cd512
   ev.chinghianfu.binder.choice.sort: 3257a5ba3904
   ev.chinghianfu.binder.result.sort: 2ea1a4a70915
   ev.chinghianfu.binder.choice.listen: 405217e4738a
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.chinghianfu.entry.body
 
-镇江的船靠岸就有人来兜售金锦。生客常被领去看正面，熟客进门先把料子翻过来。
+船刚靠镇江，卖金锦的便伸手搭上跳板。“客人看看这金线！”旁边买布的妇人叫你翻个面。“正面光顾着看花了。线头收得好不好，得看背后。还有，记住这朵缺了瓣的牡丹。”
 
 ## ev.chinghianfu.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_chinghianfu.body
 
-学徒总把两种黄线混在一起。
+学徒把黄丝线和缠了金箔的线搁在一起，窗一关就分不清了。师傅叫他去给安庆来的客人包货，他赶紧把窗推开。“借过，借过，让我看一眼亮处。”
 
 ## ev.ev_gap_chinghianfu.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_chinghianfu.choice.route_result
 
-你把通往安庆的转弯处记了下来。
+“安庆来的客人刚往渡口去，沿街走到头再下石阶。您要是赶上他，叫他等等，我还欠他一绞金线！”
 
 ## ev.ev_gap_chinghianfu.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.chinghianfu.binder.body
 
-翻过两页，桃子缩回了花苞。
+装订匠照邻家院子里的桃树，给孩子画了本四季图。孩子翻过两页，熟桃子缩回了花苞。
+
+“爹，昨晚起风的时候，你那摞纸是不是又飞了？”
 
 ## ev.chinghianfu.binder.choice.sort
 

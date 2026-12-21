@@ -2,7 +2,7 @@
 unit: mecha
 lang: zh
 source: en
-source_rev: 9c2039f13d46
+source_rev: b8bdadd7251e
 status: translated
 translator: 人工校译
 notes: >
@@ -15,22 +15,22 @@ stamps:
   city.mecha.name: 86c6f21aa41b
   ev.mecha.entry.choice.look: fa78213e89dc
   ev.mecha.entry.choice.pass: 7f1c966ac9b8
-  ev.mecha.entry.body: c662e3f7a57d
+  ev.mecha.entry.body: 430bbba1ae8e
   ev.mecha.entry.title: 11368f39c7ec
   ev.ev_mecha_entry.choice_1_result: 5abb2fc39a9a
   ev.ev_mecha_entry.choice_2_result: a97cc78afe13
   ev.mecha.site_gap.title: 25b5ddaa0856
-  ev.mecha.site_gap.body: 4451a66c7db1
+  ev.mecha.site_gap.body: 934f60608b4f
   ev.mecha.site_gap.choice.route: 1c0597788d32
   ev.ev_mecha_site_gap.choice_1_result: a8595b3f0a86
   ev.mecha.site_gap.choice.interact: bde532c0fd0a
   ev.ev_mecha_site_gap.choice_2_result: 5cf1a296e970
   ev.mecha.cloak.title: 9073187bf84c
-  ev.mecha.cloak.body: 28ef05be82d1
-  ev.mecha.cloak.choice.find: bc2b1c2e9289
+  ev.mecha.cloak.body: 8bd07910eff8
+  ev.mecha.cloak.choice.find: 5669a16164fc
   ev.mecha.cloak.result.find: d01351fecf38
   ev.mecha.cloak.choice.stitch: bc3b643030e4
-  ev.mecha.cloak.result.stitch: 1cc0b4b2b9b5
+  ev.mecha.cloak.result.stitch: c11c86b2367e
 ---
 
 ## city.mecha.name
@@ -47,7 +47,7 @@ stamps:
 
 ## ev.mecha.entry.body
 
-麦加朝季，人们按乡音替初来的朝觐者找同伴。卖水人连小巷的别名都得记熟。
+麦加的卖水人听着朝客们的乡音，往不同的巷子里指。“刚来的先喊声家乡话，有人应了就跟去。要往麦地那走，等我把这罐水挑到饭棚，领队的正在那儿点人。”
 
 ## ev.mecha.entry.title
 
@@ -67,7 +67,9 @@ stamps:
 
 ## ev.mecha.site_gap.body
 
-陶匠把两只罐隔开些。
+陶匠把驮筐里的水罐往两边分开。赶驴人又往中间添了一只，刚走两步就叮当响。
+
+“上回你说路上有个罐子自己裂了。我听见它是怎么裂的了。”
 
 ## ev.mecha.site_gap.choice.route
 
@@ -91,11 +93,13 @@ stamps:
 
 ## ev.mecha.cloak.body
 
-两人来领同一件斗篷。
+你替裁缝看一会儿铺，两名旅人一前一后来取同一件斗篷。一个说名字绣在左边，一个说在右边。
+
+你翻开磨破的衣领。两个人说的都对。
 
 ## ev.mecha.cloak.choice.find
 
-交回给旅人
+把斗篷递给先来的那位
 
 ## ev.mecha.cloak.result.find
 
@@ -107,4 +111,4 @@ stamps:
 
 ## ev.mecha.cloak.result.stitch
 
-兄弟俩讲起父亲怎样把名字绣在两头。
+你拆开领边，露出两行歪斜的针脚。“爹绣的。小时候我们抢着披，他就给一人绣一头，叫我们并排走。”兄弟俩陪你补到天黑。

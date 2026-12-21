@@ -15,7 +15,7 @@ Sindafu
 
 ## ev.sindafu.entry.body
 
-Chengdu’s bridge is all shops by day and river music by night. Tea drinkers love giving strangers directions. Get there before the stalls vanish.
+Three people on a Chengdu bridge tell you the tea shop is past the cloth stall. You count seven cloth stalls. A tea drinker leans out to wave. “Hurry! Tonight you won't find a single one of them.”
 
 ## ev.sindafu.entry.choice.look
 
@@ -43,7 +43,7 @@ Brocade river
 
 ## ev.ev_gap_sindafu.body
 
-Only this river gives such colour.
+A visitor wants two jars of river water. He can’t get such bright red brocade at home. The washer passes you a corner. “Look carefully. Let him see it wrung out before he hires a water cart.”
 
 ## ev.ev_gap_sindafu.choice.route
 
@@ -51,7 +51,7 @@ Ask about Cachanfu
 
 ## ev.ev_gap_sindafu.choice.route_result
 
-You mark the turn on your map.
+“For Cachanfu follow the river to the brocade carts. The leader for Puzhou is there. Don’t take two jars of water over the hills like this fellow.”
 
 ## ev.ev_gap_sindafu.choice.scene
 
@@ -67,7 +67,9 @@ Three legs and a half
 
 ## ev.sindafu.stoolleg.body
 
-Yu’s guest stool bows.
+Young Yu shortened a stool so Grandfather’s feet would reach the ground. His hand slipped on the fourth leg. Now the stool bows to every guest.
+
+The carpenter comes in with a saw. “This time measure from the shortest one.”
 
 ## ev.sindafu.stoolleg.choice.test
 

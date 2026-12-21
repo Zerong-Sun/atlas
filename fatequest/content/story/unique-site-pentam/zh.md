@@ -2,7 +2,7 @@
 unit: unique-site-pentam
 lang: zh
 source: en
-source_rev: 6fd325f10179
+source_rev: a573ad15dd59
 status: translated
 translator: 人工校译
 notes: >
@@ -10,11 +10,11 @@ notes: >
 
 stamps:
   ev.ev_unique_pentam.title: 5f364e147f59
-  ev.ev_unique_pentam.body: 2c5d65fa8579
+  ev.ev_unique_pentam.body: 32b89bdeabfd
   ev.ev_unique_pentam.choice_a: e2f9e71ee006
   ev.ev_unique_pentam.choice_a_result: 465f177946cc
   ev.ev_unique_pentam.choice_b: 59e3f4cd1d6a
-  ev.ev_unique_pentam.choice_b_result: 7b32ffea1928
+  ev.ev_unique_pentam.choice_b_result: 3be046169b9b
 ---
 
 ## ev.ev_unique_pentam.title
@@ -23,7 +23,7 @@ stamps:
 
 ## ev.ev_unique_pentam.body
 
-大船搁了浅，小船趁机涨价。
+往大爪哇去的船在沙洲上搁了浅。大船船主指着舷边水印，劝货主等晚潮。小船船主一听就涨了价。“等得起的尽管等。要我去试哪边水深，两银。”
 
 ## ev.ev_unique_pentam.choice_a
 
@@ -39,4 +39,4 @@ stamps:
 
 ## ev.ev_unique_pentam.choice_b_result
 
-船底擦着沙过了。
+小船擦着沙底绕过浅滩。船主用篙指着外侧深水。“看准这条水道，往大爪哇的船都得从这儿出去。”

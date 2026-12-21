@@ -2,7 +2,7 @@
 unit: hierusalem
 lang: zh
 source: en
-source_rev: 50919b2fd628
+source_rev: 6e9d019e57fe
 status: draft
 translator: 人工校译
 notes: >
@@ -15,22 +15,22 @@ stamps:
   city.hierusalem.name: 451ebbe3f766
   ev.hierusalem.entry.choice.look: 9e571d78e4c1
   ev.hierusalem.entry.choice.pass: 83acdc90bdb2
-  ev.hierusalem.entry.body: 654abcf07247
+  ev.hierusalem.entry.body: db37110b4819
   ev.hierusalem.entry.title: 5c5728633e98
   ev.ev_hierusalem_entry.choice_1_result: df70f0d8881a
   ev.ev_hierusalem_entry.choice_2_result: af37619d18d3
   ev.gap.hierusalem.scene.title: 5ac4b2079a7b
-  ev.gap.hierusalem.scene.body: d2171d742be7
+  ev.gap.hierusalem.scene.body: 72bdf6812931
   ev.gap.hierusalem.scene.choice.talk: d1b21c31df0e
   ev.gap.hierusalem.scene.choice.route: a43a7f1f7a8c
   ev.gap.hierusalem.scene.result.talk: c5bfcef060f6
-  ev.gap.hierusalem.scene.result.route: 1426d486b8b2
+  ev.gap.hierusalem.scene.result.route: 55499a7532da
   ev.jerusalem.sandals.title: fa90d4116ae3
-  ev.jerusalem.sandals.body: 201b3b8d2caf
+  ev.jerusalem.sandals.body: 2a6ac71f1e2e
   ev.jerusalem.sandals.choice.sort: 7382b62b3a46
   ev.jerusalem.sandals.choice.road: c1250e11171f
   ev.jerusalem.sandals.result.sort: bf0841f98e7a
-  ev.jerusalem.sandals.result.road: c516dd9de4b9
+  ev.jerusalem.sandals.result.road: b8127dd1774c
 ---
 
 ## city.hierusalem.name
@@ -47,7 +47,7 @@ stamps:
 
 ## ev.hierusalem.entry.body
 
-耶路撒冷的石巷把几种祈祷声送进同一座院子。香客想赶在门关前抵达圣地，住户却得先把一家的晚饭端过去。陌生人肯贴墙让路，常有人回身领你一程。
+耶路撒冷石巷里，端着一锅晚饭的老人被一群香客堵在门外。你贴墙让出一条缝，他急忙叫住孙女。“领这位客人进院。有人问南去佩特拉的路，你把咱们来的时候歇过的地方也讲讲。”
 
 ## ev.hierusalem.entry.title
 
@@ -67,7 +67,7 @@ stamps:
 
 ## ev.gap.hierusalem.scene.body
 
-三位客人争买架上最后一盏灯。
+三位客人都要买架上最后一盏灯。明早他们各走各的路，今晚却要合住一间没窗的屋。伙计守着灯不敢卖。“掌柜说过，一人一盏。您替我把他请来吧。”
 
 ## ev.gap.hierusalem.scene.choice.talk
 
@@ -83,7 +83,7 @@ stamps:
 
 ## ev.gap.hierusalem.scene.result.route
 
-你把通往阿卡的转弯处记了下来。
+“我就去阿卡。”一位客人让出门口。“明早从西边出城，到了岔路，跟着驮灯油的队伍往海边走。”
 
 ## ev.jerusalem.sandals.title
 
@@ -91,7 +91,9 @@ stamps:
 
 ## ev.jerusalem.sandals.body
 
-玛丽亚提着四只鞋追不上两位赤脚客。
+两位客人嫌鞋磨脚，托玛丽亚把皮带放松些。她一低头咬断线，两人就跟着去伯利恒的队伍走了。
+
+“前面那位，劳驾拦一下！我提着四只鞋还跑不过两双光脚！”
 
 ## ev.jerusalem.sandals.choice.sort
 
@@ -107,4 +109,4 @@ stamps:
 
 ## ev.jerusalem.sandals.result.road
 
-他们一齐指向伯利恒。
+你拦下两人问去伯利恒的路。两只手一齐指向山坡上的队伍，玛丽亚正好追上，把鞋一人塞了一双。

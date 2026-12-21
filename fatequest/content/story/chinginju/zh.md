@@ -2,7 +2,7 @@
 unit: chinginju
 lang: zh
 source: en
-source_rev: 2377fc317e81
+source_rev: 6344667e21eb
 status: translated
 translator: 人工校译
 notes: >
@@ -14,22 +14,22 @@ stamps:
   city.chinginju.name: ae523ae78753
   ev.chinginju.entry.choice.look: 395805791d19
   ev.chinginju.entry.choice.pass: 0ad070f452c7
-  ev.chinginju.entry.body: ac4ac18a9735
+  ev.chinginju.entry.body: d4812d163045
   ev.chinginju.entry.title: 57a2484b9e4b
   ev.ev_chinginju_entry.choice_1_result: 6e461c348392
   ev.ev_chinginju_entry.choice_2_result: 8d5c6d8d244b
   ev.ev_gap_chinginju.title: f71a85030197
-  ev.ev_gap_chinginju.body: 1588a5b588b9
+  ev.ev_gap_chinginju.body: 2b84f0c4dde6
   ev.ev_gap_chinginju.choice.route: 489bc84a769e
-  ev.ev_gap_chinginju.choice.route_result: 1426d486b8b2
+  ev.ev_gap_chinginju.choice.route_result: 61406068e631
   ev.ev_gap_chinginju.choice.scene: 225d29f6201e
   ev.ev_gap_chinginju.choice.scene_result: e8a35d99d841
   ev.chinginju.printer.title: e61bda73d625
-  ev.chinginju.printer.body: 571e7c7e0eb8
+  ev.chinginju.printer.body: 42976a7d0384
   ev.chinginju.printer.choice.help: b8a8d39f6ae6
   ev.chinginju.printer.result.help: 0911be77f399
   ev.chinginju.printer.choice.stay: 1a46677f711e
-  ev.chinginju.printer.result.stay: 915d0380752e
+  ev.chinginju.printer.result.stay: 957c184029f1
 ---
 
 ## city.chinginju.name
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.chinginju.entry.body
 
-常州街市早饭比船开得早。外客端着碗也能挤进灶旁，谈起旧年城里的祸事，锅铲声就盖过了人声。
+常州船上还没人起身，早市的灶火已映红窗纸。老头往你手里塞了只碗。“站外头挡着后边的人了。进来挤一挤，等我换班，就有位子坐了。”
 
 ## ev.chinginju.entry.title
 
@@ -66,7 +66,7 @@ stamps:
 
 ## ev.ev_gap_chinginju.body
 
-小贩闭着眼也知道哪笼熟了。
+小贩闭着眼打盹，徒弟偷偷把最底下一笼挪到上头。老人忽然开口。“换回来。那笼还差一会儿。你当我听不出来？”
 
 ## ev.ev_gap_chinginju.choice.route
 
@@ -74,7 +74,7 @@ stamps:
 
 ## ev.ev_gap_chinginju.choice.route_result
 
-你把通往镇江府的转弯处记了下来。
+“去镇江府，出巷口往河边拐。那几个等着提早饭的就是镇江船上的。再等一笼，跟他们走。”
 
 ## ev.ev_gap_chinginju.choice.scene
 
@@ -90,7 +90,9 @@ stamps:
 
 ## ev.chinginju.printer.body
 
-印铺给糕盒贴上了腌菜签。
+点心铺掌柜抱来一盒桂花糕，盒上赫然写着腌菜。印铺的小伙计正在拆第二摞纸签。
+
+“慢着！你要是把两家都贴反了，咱们倒省得重印。”
 
 ## ev.chinginju.printer.choice.help
 
@@ -106,4 +108,4 @@ stamps:
 
 ## ev.chinginju.printer.result.stay
 
-末张揭起，掌柜放心把版交给你。
+有一半糕签已经沾了腌菜汁。你守到天黑，末张新签揭起，掌柜请你把印版收回架上。“挨着那块刻桂花的放。”

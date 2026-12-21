@@ -15,7 +15,7 @@ Tanpiju
 
 ## ev.tanpiju.entry.body
 
-At Tonglu mountain streams meet the river. Hill folk raft to market. Strangers ride free at their shoes’ peril.
+Bamboo rafts sweep into the river at Tonglu. A man tosses you a line. “Lift to market? Tie your shoes together first. See that fellow selling single shoes on the beach? Waits for my raft every day.”
 
 ## ev.tanpiju.entry.choice.market
 
@@ -39,7 +39,9 @@ Two scents
 
 ## ev.tanpiju.a.body
 
-Tea dries under mulberries. Visitors pick the wrong leaves.
+A gardener dries tea under a mulberry tree. A visitor follows the scent and reaches for a branch. “Brewing yourself a pot or feeding my silkworms?”
+
+He guards the tree with one hand and the tea with the other.
 
 ## ev.tanpiju.a.choice.gardens
 
@@ -59,7 +61,9 @@ Folded fans
 
 ## ev.tanpiju.b.body
 
-Every fan closes for a funeral.
+A funeral passes. Every white fan on the stall folds shut. The seller rubs a blossom on a Kinsay fan rib with his thumb.
+
+“First thing the master taught me. To this day I can’t carve the heart of a flower the way he could.”
 
 ## ev.tanpiju.b.choice.market
 
@@ -91,11 +95,11 @@ More Hangzhou tea soon.
 
 ## ev.ev_tanpiju_a.choice_2_result
 
-Better rates next load.
+The porter hands you new tea from Fuju. “Next load’s from Fuju too. If you want more, wait for the gardener’s own price.”
 
 ## ev.ev_tanpiju_a.choice_3_result
 
-Silkworm farms stretch east.
+“Look east along the Chinginju road. Plenty of families raise silkworms there. Those children with baskets help me sort tea once they put their mulberry leaves down.”
 
 ## ev.ev_tanpiju_b.choice_1_result
 
@@ -103,7 +107,7 @@ A carved flower. The seller asks you to wait.
 
 ## ev.ev_tanpiju_b.choice_2_result
 
-A wooden flower in the ash.
+The old man waits with you until the fire is lit. “The lad wants to send the wooden flowers along. Can’t quite let go of them. Perhaps you can help him decide.”
 
 ## ev.ev_tanpiju_b.choice_3_result
 
@@ -115,7 +119,11 @@ Leaves unmasked
 
 ## ev.ev_tanpiju_a_followup.body
 
-Two signs now stand in the garden.
+The gardener makes signs for tea and mulberry. A child covers his eyes.
+
+“Can you tell them apart when the wind blows tea scent this way, Dad?”
+
+“Feel for tiny teeth on the edge… Wait. They both have teeth.”
 
 ## ev.ev_tanpiju_a_followup.choice_1
 
@@ -131,7 +139,7 @@ Map routes on the back
 
 ## ev.ev_tanpiju_a_followup.choice_2_result
 
-Coast for Fuzhou. Another road for Changzhou.
+He turns both signs over. “For Fuju ask the tea carriers to the south for the coast road. For Chinginju take the other way with the mulberry pickers to the east.”
 
 ## ev.ev_tanpiju_a_followup.choice_3
 
@@ -147,7 +155,9 @@ Where flowers go
 
 ## ev.ev_tanpiju_b_followup.body
 
-One hand carved box, fan and flower. Today they bury his memory in flame.
+The apprentice lays out a lacquer box, fan ribs and carved flowers. A tiny hollow at each heart.
+
+“That’s where he’d let me dab in the lacquer. I’d like one to go with him today. The rest can stay at the stall.”
 
 ## ev.ev_tanpiju_b_followup.choice_1
 
@@ -171,7 +181,7 @@ Buy a fan
 
 ## ev.ev_tanpiju_b_followup.choice_3_result
 
-Hangzhou, his home, lies a day away.
+The apprentice recognises the carved flower. “Kinsay was his home. If you go, show the fan to the lacquer box makers. They’ll know that flower.”
 
 ## ev.tanpiju.mulberrybasket.title
 
@@ -179,7 +189,9 @@ Flying leaves
 
 ## ev.tanpiju.mulberrybasket.body
 
-Lin’s boy holds only a handle.
+The Lin boy races to feed the silkworms. Halfway there he’s holding just a handle. Leaves fly everywhere while his sister stuffs a second basket.
+
+“Stop packing! I tied the handles on that whole lot.”
 
 ## ev.tanpiju.mulberrybasket.choice.bind
 

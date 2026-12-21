@@ -39,7 +39,7 @@ Ask the way to Delli
 
 ## port.varanasi.ask.result
 
-You mark Delli on the map.
+You clear two steps for a man carrying water. He sits down and recounts his road from Delli in reverse. Halfway up the stairs he comes back to add a crossing.
 
 ## port.varanasi.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.varanasi.labor.result
 
-Your pay sits on the scales at closing.
+She divides the rice between pots to keep it warm. Even as you collect your wage and close the scales the last one steams.
 
 ## port.varanasi.later
 
@@ -71,7 +71,9 @@ Two knots
 
 ## port.varanasi.scene
 
-An old garland seller thrusts her basket into your arms. Only thread remains. A trail of petals leads to a boy crying at the water's edge.
+A garland seller hands you an empty basket. “Grandson’s first morning selling. One loose knot and a whole basket of flowers got away.”
+
+Petals lead to the river where the boy weeps. She’ll pay to restring for market or hopes you’ll help him borrow flowers to try again.
 
 ## port.varanasi.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.varanasi.sell.result
 
-The buyer crosses the order off the list.
+The keeper pays and a white layer settles over the hot rice. Children with bowls queue down the steps.
 
 ## port.varanasi.story
 
 A basket of bare thread
 
 ## port.varanasi.terms
+
+A sweet rice seller by the steps has checked her pot three times. The rice is done. The pilgrims' sugar hasn't arrived.
 
 One lot of Sugar wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

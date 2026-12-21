@@ -23,7 +23,7 @@ Row out and check the brands for the owner
 
 ## port.barcelona.act0.result
 
-The third ship has a half moon branded under each crate. Only after seeing your tracing does the owner send porters.
+On the third ship you find a crescent under a crate. The factor checks your tracing, pays two silver and gives the porters both sketch and receipt. “Look for the moon before you ask the name.”
 
 ## port.barcelona.act1
 
@@ -31,7 +31,7 @@ Get the boatmen to hang different colours on the ships
 
 ## port.barcelona.act1.result
 
-Someone on the beach calls for Red Maria. Only one captain answers.
+You hang three colours and find the crescent crates under red. “Red Maria!” Only one captain answers this time. The skiff crews adopt your colours for their passengers.
 
 ## port.barcelona.ask
 
@@ -39,7 +39,7 @@ Ask the way to Valencia
 
 ## port.barcelona.ask.result
 
-You mark Valencia on the map.
+“Red brings people from Valencia. Blue takes you there.” The skipper marks both landings. Looking round, you spot a third colour on another Santa Maria.
 
 ## port.barcelona.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.barcelona.labor.result
 
-Your pay sits on the scales at closing.
+At closing you collect your pay. The painter shows you three pads. You guess two boats' colours correctly.
 
 ## port.barcelona.later
 
@@ -71,7 +71,9 @@ Naming a boat
 
 ## port.barcelona.scene
 
-Your receipt names the Santa Maria. Three captains cross themselves and swear the name belongs to their own ship.
+You collect crates branded underneath with a crescent. The receipt names only the Santa Maria. Three captains claim that name.
+
+The owner offers two silver to check the holds by skiff. On shore other buyers argue. They need a way to tell the ships apart too.
 
 ## port.barcelona.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.barcelona.sell.result
 
-The buyer crosses the order off the list.
+The builder checks the leather against the rail and nods for payment. The painter asks for a scrap to test.
 
 ## port.barcelona.story
 
 Three Santa Marias
 
 ## port.barcelona.terms
+
+The tender scrapes paint off the hull. A builder wants leather pads on the rail. The painter asks if he can paint those too.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

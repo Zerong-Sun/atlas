@@ -9,7 +9,7 @@ notes: docs/narrative/cascar.md
 stamps:
   city.cascar.name: ceacb9fc8d93
   ev.cascar.a.choice.grapes: 94c47a86aeec
-  ev.cascar.a.choice.melon: 7fcd692a10fa
+  ev.cascar.a.choice.melon: 61f2aa4ce702
   ev.cascar.a.choice.orchard: e0956964bec4
   ev.cascar.b.choice.carpet: 83ef0b6cc6be
   ev.cascar.b.choice.dyes: 561c441242a7
@@ -24,9 +24,9 @@ stamps:
   ev.cascar.a.title: a84146144e72
   ev.cascar.b.body: 5d70dad8f7b7
   ev.cascar.b.title: dbd16c3aece8
-  ev.cascar.c.body: e7ee5f43d7b8
+  ev.cascar.c.body: aceb548141ce
   ev.cascar.c.title: ec80ccce3b52
-  ev.cascar.entry.body: 3d5b25c6391f
+  ev.cascar.entry.body: 47a9b3341a20
   ev.cascar.entry.title: 6a91d52a351c
   ev.ev_cascar_entry.choice_1_result: 055db2c31eb5
   ev.ev_cascar_entry.choice_2_result: 4648f319926d
@@ -41,25 +41,25 @@ stamps:
   ev.ev_cascar_c.choice_2_result: ab80d752ff61
   ev.ev_cascar_c.choice_3_result: 431aa6e374ba
   ev.ev_cascar_consequence_a.title: fab864e6456c
-  ev.ev_cascar_consequence_a.body: 789ffc6057dd
+  ev.ev_cascar_consequence_a.body: 470753c17ac4
   ev.ev_cascar_consequence_a.choice_1: 7758f96b5003
   ev.ev_cascar_consequence_a.choice_1_result: 2b03cf623e4b
   ev.ev_cascar_consequence_a.choice_2: c3edcffdce7c
   ev.ev_cascar_consequence_a.choice_2_result: 56089bb47112
   ev.ev_cascar_consequence_a_resolution.title: 10de6f87a035
-  ev.ev_cascar_consequence_a_resolution.body: b1ec90f5e698
+  ev.ev_cascar_consequence_a_resolution.body: 95af7602dd7b
   ev.ev_cascar_consequence_a_resolution.choice_1: 42b442401892
   ev.ev_cascar_consequence_a_resolution.choice_1_result: ca1ca33026cc
   ev.ev_cascar_consequence_a_resolution.choice_2: d0e424f43d78
   ev.ev_cascar_consequence_a_resolution.choice_2_result: 9dda1f1fbba7
   ev.ev_cascar_consequence_b.title: 7bbad8e313b6
-  ev.ev_cascar_consequence_b.body: fd474d92653b
+  ev.ev_cascar_consequence_b.body: 570b18fc5804
   ev.ev_cascar_consequence_b.choice_1: ff245fb09614
   ev.ev_cascar_consequence_b.choice_1_result: 2ec3313f8a52
   ev.ev_cascar_consequence_b.choice_2: 917a84032bcc
   ev.ev_cascar_consequence_b.choice_2_result: 9719ae2e45de
   ev.ev_cascar_consequence_b_resolution.title: f106dd811180
-  ev.ev_cascar_consequence_b_resolution.body: d0564e582b81
+  ev.ev_cascar_consequence_b_resolution.body: 8f151975d9be
   ev.ev_cascar_consequence_b_resolution.choice_1: b5587a8f6cf4
   ev.ev_cascar_consequence_b_resolution.choice_1_result: b4bc0292cf56
   ev.ev_cascar_consequence_b_resolution.choice_2: 9bd87e71561d
@@ -69,7 +69,7 @@ stamps:
   ev.cascar.mentor_closure.choice_1: 9665bd08e3d3
   ev.cascar.mentor_closure.choice_1_result: 2b679fe1875f
   ev.cascar.mentor_closure.choice_2: b31b6611fbdc
-  ev.cascar.mentor_closure.choice_2_result: da6faefc35fb
+  ev.cascar.mentor_closure.choice_2_result: 33b94168ca06
   ev.cascar.mentor_closure.choice_3: 3afd460a0ac0
   ev.cascar.mentor_closure.choice_3_result: bed2b9b08c3b
   ev.ev_cascar_a_followup.title: 739a3727f96a
@@ -89,15 +89,15 @@ stamps:
   ev.ev_cascar_b_followup.choice_3: a3165ee49ed7
   ev.ev_cascar_b_followup.choice_3_result: 7f492acd3438
   ev.ev_cascar_c_followup.title: d9ae807b5cdd
-  ev.ev_cascar_c_followup.body: 7b57346a43cf
+  ev.ev_cascar_c_followup.body: d9d67d445a00
   ev.ev_cascar_c_followup.choice_1: 996e5d08a147
   ev.ev_cascar_c_followup.choice_1_result: 7a06e5812898
   ev.ev_cascar_c_followup.choice_2: 04a784287813
-  ev.ev_cascar_c_followup.choice_2_result: d9b703940c1f
+  ev.ev_cascar_c_followup.choice_2_result: ce7b9c30e07b
   ev.ev_cascar_c_followup.choice_3: 3d14a40aaa72
   ev.ev_cascar_c_followup.choice_3_result: 0c48b27fb73e
   ev.ev_cascar_mentor_followup.title: 91bd00395497
-  ev.ev_cascar_mentor_followup.body: d5a4a60ef090
+  ev.ev_cascar_mentor_followup.body: 308cd89b56ac
   ev.ev_cascar_mentor_followup.choice_1: b65bd9b6b307
   ev.ev_cascar_mentor_followup.choice_1_result: 76cda4001d08
   ev.ev_cascar_mentor_followup.choice_2: 590cab3e71cb
@@ -122,7 +122,7 @@ stamps:
 
 ## ev.cascar.a.choice.melon
 
-挑个最熟的自己吃（0.5 银）
+挑个最熟的留着自己吃（0.5 银）
 
 ## ev.cascar.a.choice.orchard
 
@@ -192,11 +192,9 @@ stamps:
 
 ## ev.cascar.c.body
 
-洞口摆着两盏灯。一个孩子捡了几颗石子，听见一个名字就往地上放一颗。
+洞口点着两盏灯。卖梨的老人说，很久以前，有几个人进洞躲难，一觉睡过了好几代人。孩子听见一个名字就在地上摆一颗石子，摆到第七颗，手心空了。
 
-卖梨的老人讲到第七个人，孩子没石子了。旁边戴十字架的客人刚要开口，孩子赶紧捂住他的嘴。
-
-“等我去捡。你们俩说的名字，一个也不一样。”
+旁边戴十字架的客人刚要讲母亲教他的那一版，孩子赶紧叫住他。“等我再捡几颗。你们俩说的名字，一个也不一样。”
 
 ## ev.cascar.c.title
 
@@ -211,6 +209,8 @@ stamps:
 果园里传来一声口哨。马松开嘴，两只耳朵齐齐转了过去。
 
 塔里克捂着胳膊说：“你要是来收玉的，整包一百三十五银。别问我怎么卸下来。”
+
+他揉揉胳膊，指了指果园那边的后门。“还有件事。领口粮得十二个人齐，我得给少的那个留着饭。”
 
 ## ev.cascar.entry.title
 
@@ -270,9 +270,9 @@ stamps:
 
 ## ev.ev_cascar_consequence_a.body
 
-后门开了一条缝。一只手伸进来，摸向马鞍底下的结绳。你一拉，扯出个小伙子。
+十一名骑手动身后，你守着后门。一只手从门缝伸进来，去摸马鞍底下那根记口粮的结绳。你一拉，扯出个小伙子。
 
-“嘘！我爹以为我跟商队走了。我只想等妹妹出嫁，明早就追。”
+“嘘！爹以为我跟他们走了。我想喝完妹妹的喜酒，明早再追。绳子上要是少我那个结，驿站就知道我没去。”
 
 塔里克在前院喊：“谁在那儿？”
 
@@ -298,11 +298,11 @@ stamps:
 
 ## ev.ev_cascar_consequence_a_resolution.body
 
-塔里克打了个新结。“十三份口粮。明早我跟你一块儿追。”
+塔里克数过绳上的十二个结，又添了一个。“十三份口粮。明早我跟你一块儿追。”
 
-“爹？”
+“爹，您不守驿院了？”
 
-“怎么，你妹妹成亲，我就不能去？”他回头问你要不要一道走。
+“托你舅舅守一夜。你妹妹成亲，我也想喝杯喜酒。”他转过来问你，“你呢，明早一起走吗？”
 
 ## ev.ev_cascar_consequence_a_resolution.choice_1
 
@@ -326,11 +326,9 @@ stamps:
 
 ## ev.ev_cascar_consequence_b.body
 
-姑娘翻身上马，裙子底下露出两只沾满泥的靴子。
+姑娘翻身上马，裙下露出两只泥靴。“我哥说这马给我做嫁妆。他自己怎么追商队？我踩遍了渠边的泥，就问到一头骡子。”
 
-“我哥把马留给我，说是嫁妆。可他自己怎么追上商队？”
-
-渠边的染匠说可以借骡子，只要有人替他守一回水闸。
+染匠扛着锹走过来。“明天轮我去棉田守水闸。有人替班，我就把骡子借给你哥。”
 
 ## ev.ev_cascar_consequence_b.choice_1
 
@@ -354,9 +352,9 @@ stamps:
 
 ## ev.ev_cascar_consequence_b_resolution.body
 
-“我出马，他出骡子。我哥牵两头牲口去追商队，回程替染坊驮棉花。”姑娘掰着指头算给染匠听。
+“我把马借回给哥哥，您再出头骡子。他骑马追上商队，回程用骡子替染坊驮棉花。”姑娘伸手跟染匠讨缰绳。
 
-“好，”染匠说，“闸归谁？”
+“好。可你明天一早还得敬客，我也得赶去染坊。水闸交给谁？”
 
 ## ev.ev_cascar_consequence_b_resolution.choice_1
 
@@ -398,7 +396,7 @@ stamps:
 
 ## ev.cascar.mentor_closure.choice_2_result
 
-早晨你告诉他的那段路，傍晚已卖了六回。第七个人刚坐下就说：“那座桥昨晚塌了。”
+早晨你告诉他的那段路，哈比卜画在一块布上。傍晚已卖了六回。第七个人刚坐下就指着布上的桥说：“昨晚塌了。我游过来的。”
 
 ## ev.cascar.mentor_closure.choice_3
 
@@ -484,11 +482,11 @@ stamps:
 
 ## ev.ev_cascar_c_followup.body
 
-孩子把两排石子一对一地排好，又在洞口搁了一颗。
+两盏灯下，各有七颗石子。孩子把两个故事里买饼的人摆在一起，又把守洞的、最晚醒的挨个配成对。排到末尾，他往洞口又搁了一颗。
 
 “这颗算谁的？”
 
-“狗呀。它总得有个名字吧？”
+“两边都提了那条狗。怎么谁也没给它起个名字？”
 
 ## ev.ev_cascar_c_followup.choice_1
 
@@ -504,7 +502,7 @@ stamps:
 
 ## ev.ev_cascar_c_followup.choice_2_result
 
-他拨开石子摆出于阗的方位。孩子看了一眼，赶紧把狗那颗拿回来。
+“去于阗，先往东走。岭有几道，我没数，车夫叫我下车推过两回。”客人刚要用石子摆出两处坡，孩子连忙护住洞口那颗。
 
 ## ev.ev_cascar_c_followup.choice_3
 
@@ -520,11 +518,7 @@ stamps:
 
 ## ev.ev_cascar_mentor_followup.body
 
-哈比卜把画在布上的桥折进一道褶子里。
-
-“那六个人呢？”
-
-“我得追。你替我照看一会儿摊子？”
+哈比卜把布图上的桥折进一道褶子里。“卖给前六个人的图上都有这座桥。我得追上他们。你看一会儿摊子，先别卖这条路。还有，替我问清楚，他昨晚游过的是上游还是下游？”
 
 ## ev.ev_cascar_mentor_followup.choice_1
 

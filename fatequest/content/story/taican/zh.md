@@ -2,7 +2,7 @@
 unit: taican
 lang: zh
 source: en
-source_rev: a749936ebe34
+source_rev: aa5b2409217e
 status: translated
 translator: 人工校译
 notes: >
@@ -15,15 +15,15 @@ stamps:
   ev.taican.entry.choice.market: e9a11dac45dd
   ev.taican.entry.choice.pass: 27399623cbe5
   ev.taican.entry.choice.shrine: dc642ae7d8ad
-  ev.taican.entry.body: db759c36dfc8
+  ev.taican.entry.body: f085dc5de5f6
   ev.taican.entry.title: db02cb4a46a1
   ev.taican.a.title: c6f9dd5527c0
-  ev.taican.a.body: 51dd7fa5fe61
+  ev.taican.a.body: 9cdb7aa0d802
   ev.taican.a.choice.walk_market: d9a0efbf510d
-  ev.taican.a.choice.buy_cotton: 45a988f6c163
+  ev.taican.a.choice.buy_cotton: 919528d9428d
   ev.taican.a.choice.ask_balc: 309a094b23ef
   ev.taican.b.title: d1fb29a6601b
-  ev.taican.b.body: 2db42a22269a
+  ev.taican.b.body: 5c329ba9ef67
   ev.taican.b.choice.buy_salt: 58f83e1b8dfa
   ev.taican.b.choice.watch_miners: a20eb4f8865b
   ev.taican.b.choice.ask_sapurgan: 9fa2428644eb
@@ -37,17 +37,17 @@ stamps:
   ev.ev_taican_b.choice_2_result: 7431e9f78dd8
   ev.ev_taican_b.choice_3_result: 85477dac2b78
   ev.ev_taican_a_followup.title: 8b2d3822d0b8
-  ev.ev_taican_a_followup.body: 04870021a1b4
-  ev.ev_taican_a_followup.choice_1: 7198b73c076a
+  ev.ev_taican_a_followup.body: f79645d9cfdb
+  ev.ev_taican_a_followup.choice_1: 73a94851b680
   ev.ev_taican_a_followup.choice_1_result: 80e63e63471f
   ev.ev_taican_a_followup.choice_2: e1ca27356c71
-  ev.ev_taican_a_followup.choice_2_result: 9fcb8708863b
+  ev.ev_taican_a_followup.choice_2_result: af7224139303
   ev.ev_taican_a_followup.choice_3: 8b437eb88d38
   ev.ev_taican_a_followup.choice_3_result: 71399debf61f
   ev.taican.sackmark.title: 8a1468f9d789
-  ev.taican.sackmark.body: 66009b15e059
+  ev.taican.sackmark.body: 5e5b619f2f37
   ev.taican.sackmark.choice.deliver: 7090f62f5665
-  ev.taican.sackmark.result.deliver: e56fcb43dfe8
+  ev.taican.sackmark.result.deliver: cd6bc9c78896
   ev.taican.sackmark.choice.stay: cbd8c27c7dc8
   ev.taican.sackmark.result.stay: 2ffe09045fc6
 ---
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.taican.entry.body
 
-塔里寒盐市的脚夫欢迎生客，尤其欢迎自带筐的。这里的盐块磨破过多少背篓！
+塔里寒盐市里，脚夫拎起一只磨破底的背篓，朝你行李上直瞧。“有筐借吗？越轻越好。没有也成，帮我抬一头，再漏下去，后头的人照着我这串脚印就能找到盐铺。”
 
 ## ev.taican.entry.title
 
@@ -82,7 +82,9 @@ stamps:
 
 ## ev.taican.a.body
 
-哈姆扎把粮价写了两遍，相差一倍。
+哈姆扎记两本账。账上同样一袋麦子，价钱竟差了一倍。隔壁卖棉布的嫌他挡住了买主，抽出一本塞到布包里。
+
+“你把来回的脚钱也写上，省得客人又来问我。”
 
 ## ev.taican.a.choice.walk_market
 
@@ -90,7 +92,7 @@ stamps:
 
 ## ev.taican.a.choice.buy_cotton
 
-买棉花备路
+买一包棉布备路
 
 ## ev.taican.a.choice.ask_balc
 
@@ -102,7 +104,9 @@ stamps:
 
 ## ev.taican.b.body
 
-驮队抖落的白屑一碰水就化。
+驮队一抖毡子，白屑落进水盆就化了。孩子以为山上下了雪，盐工敲开一块白石头。
+
+“你摸摸，这么大一块雪，能从山里驮到这儿还不化？”
 
 ## ev.taican.b.choice.buy_salt
 
@@ -158,11 +162,13 @@ stamps:
 
 ## ev.ev_taican_a_followup.body
 
-运账里每多一天就多一份饲料。
+哈姆扎展开运账。路上每多走一天，骆驼就得多吃一份料。
+
+“我跟隔壁合雇的驼队。他的棉布也照这个算法。你要自己驮，咱们把运钱扣掉再称。”
 
 ## ev.ev_taican_a_followup.choice_1
 
-按实重买棉
+按净重买棉布
 
 ## ev.ev_taican_a_followup.choice_1_result
 
@@ -174,7 +180,7 @@ stamps:
 
 ## ev.ev_taican_a_followup.choice_2_result
 
-去巴里黑和巴达哈伤得备不同口粮。
+“我往巴里黑送货，沿途能添料。去巴达哈伤那趟，最后一程的料也得从山脚驮上去。”他指着两笔粮钱，后面那笔多了一倍。
 
 ## ev.ev_taican_a_followup.choice_3
 
@@ -190,7 +196,9 @@ stamps:
 
 ## ev.taican.sackmark.body
 
-莱拉少了一袋粮，孩子手里多了条蓝辫。
+两家一起买了粮，莱拉在自家的袋口缝了蓝线。如今一袋粮没了记号，孩子手里却多了条蓝辫子。
+
+“娘，我只拆了长的那段。你瞧，短的还在！”
 
 ## ev.taican.sackmark.choice.deliver
 
@@ -198,7 +206,7 @@ stamps:
 
 ## ev.taican.sackmark.result.deliver
 
-蓝线对上了，粮也到了。
+袋口剩下的两截蓝线正好和辫子一样粗。你把粮送到莱拉家，她照价付了一银脚钱，顺手把辫子缝回袋口。
 
 ## ev.taican.sackmark.choice.stay
 

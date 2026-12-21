@@ -31,7 +31,7 @@ Invite the queue to draw their home ports and marks
 
 ## port.colombo.act1.result
 
-Half a bay takes shape in the dirt. Both sailors find their crews and add a mark for you before they go.
+Two sketches bring two sets of shipmates forward. By port the keeper finds both matching halves. The veins line up. Each sailor collects his bundle and marks a sheltered cove for you.
 
 ## port.colombo.ask
 
@@ -39,7 +39,7 @@ Ask the way to Galle
 
 ## port.colombo.ask.result
 
-You mark Galle on the map.
+Two southbound sailors point to different bays. They sound at odds until you realise one is a watering stop, the other Galle. You mark both.
 
 ## port.colombo.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.colombo.labor.result
 
-Your pay sits on the scales at closing.
+Your last weighing earns the day's silver. Even the clerk's little boy can sort the light and dark bundles now.
 
 ## port.colombo.later
 
@@ -71,7 +71,9 @@ A third half
 
 ## port.colombo.scene
 
-Two sailors offer halves of an inscribed palm leaf as a claim ticket. A finger's width is missing between them.
+Two sailors present halves of inscribed palm leaves. Fitted together, a finger’s width is missing. “Thought you were shipmates,” says the keeper. “Then I’ve paired the parts we kept wrong too.”
+
+He’ll pay to match veins. The sailors can sketch their home ports even if they can’t write ship names.
 
 ## port.colombo.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.colombo.sell.result
 
-The buyer crosses the order off the list.
+The keeper checks the shade and pays. One family calls “Day!” and the other answers “Night!” His lad knows where each bundle goes.
 
 ## port.colombo.story
 
 Half a leaf
 
 ## port.colombo.terms
+
+Two families use identical palm tags. The keeper wants two colours of cotton wrapping and still needs the paler one.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

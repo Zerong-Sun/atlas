@@ -2,8 +2,9 @@
 unit: fez
 lang: zh
 source: en
-source_rev: e550b71ba52f
+source_rev: ea745c3bbe13
 status: draft
+
 stamps:
   city.fez.market.desc: 5ad457d24d9a
   city.fez.market.name: cc106811078f
@@ -13,19 +14,19 @@ stamps:
   port.fez.act1: 0dd8aa6acc8b
   port.fez.act1.result: 3b74fdc1787e
   port.fez.ask: c247eca66732
-  port.fez.ask.result: 9106cfb5c69a
+  port.fez.ask.result: 39da72c4eb25
   port.fez.finish: f2f76b0bbb81
   port.fez.finish.result: a852aaf3275a
   port.fez.labor: f260ca61b998
-  port.fez.labor.result: 20b9bd59f382
+  port.fez.labor.result: f5302cfb5dab
   port.fez.later: ed4d1f66a736
   port.fez.order: ccc80a44359e
   port.fez.return: 24c3cd483bf9
-  port.fez.scene: 9fd8e32e7cf7
+  port.fez.scene: d1446da59e2a
   port.fez.sell: f6dedefc3ec4
-  port.fez.sell.result: c61f1c463b60
+  port.fez.sell.result: 3967a9fe7bce
   port.fez.story: b21049b7c795
-  port.fez.terms: 1457a0f037ad
+  port.fez.terms: 65ed55282eb2
 ---
 
 ## city.fez.market.desc
@@ -62,7 +63,7 @@ stamps:
 
 ## port.fez.ask.result
 
-你在图上标出了丹吉尔。
+借书人指着册子末页的丹吉尔地名。“我一路从那儿抄到这儿，只漏了睡过头的那站。”他请同行人补上，你这才抄全了路。
 
 ## port.fez.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.fez.labor.result
 
-打烊时，秤盘上放着你的工钱。
+你拿到一天的工钱。书商还在写第一张收条，两个人同时下笔，险些把笔尖碰到一起。
 
 ## port.fez.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.fez.scene
 
-书商把半张收条挨着你手中的纸一比，锯齿般的剪口正合。书名却差了一个字。
+书商拦住你替他看一眼。学生拿来还的书和半张收条，书名差了一个字。两半收条的剪口却完全吻合。
+
+“两卷书长得像，借出去时我就怕拿反。查开篇的年份费工夫，我给钱。若是认得同日借书那几个孩子，领他们回来换也成。”
 
 ## port.fez.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.fez.sell.result
 
-掌柜划掉了这笔订单。
+书商把最长的那个书名在纸上试写一遍，刚好写到边。他结清货款，朝借书人伸手要笔。
 
 ## port.fez.story
 
 借书人的半张纸
 
 ## port.fez.terms
+
+借书的收条要裁成两半，书商手里只剩几片窄得写不下书名的纸边。
 
 只收一份纸，验过货，当面付 16 银。若没带货，替铺子看一天秤也能领 1 银。

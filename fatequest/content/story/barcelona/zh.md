@@ -2,30 +2,31 @@
 unit: barcelona
 lang: zh
 source: en
-source_rev: 426d332fbf7b
+source_rev: cd731fe48015
 status: draft
+
 stamps:
   city.barcelona.market.desc: 13a83ce6d7c4
   city.barcelona.market.name: 4ce8c6236a73
   city.barcelona.name: 062dda15f883
   port.barcelona.act0: 96cec71320a6
-  port.barcelona.act0.result: b9deb48e094c
+  port.barcelona.act0.result: 7bbb9583b6cb
   port.barcelona.act1: 22d36888ddc2
-  port.barcelona.act1.result: 973f504c8311
+  port.barcelona.act1.result: 88417de2695c
   port.barcelona.ask: 012c908ed456
-  port.barcelona.ask.result: 4e13b2d587cc
+  port.barcelona.ask.result: f9c18435a69a
   port.barcelona.finish: 7cc16c710bfe
   port.barcelona.finish.result: 15d8b6dab315
   port.barcelona.labor: f260ca61b998
-  port.barcelona.labor.result: 20b9bd59f382
+  port.barcelona.labor.result: 45f7c0ac31fc
   port.barcelona.later: 7940ee1dbdbe
   port.barcelona.order: 71123594b252
   port.barcelona.return: bc44735cbf8c
-  port.barcelona.scene: eed214ae0b8b
+  port.barcelona.scene: 40712cef21d3
   port.barcelona.sell: a0b2a2e65189
-  port.barcelona.sell.result: c61f1c463b60
+  port.barcelona.sell.result: 7f54e89751e7
   port.barcelona.story: 953ab2ad3d54
-  port.barcelona.terms: be288599b5e4
+  port.barcelona.terms: 66f03a719f67
 ---
 
 ## city.barcelona.market.desc
@@ -46,7 +47,7 @@ stamps:
 
 ## port.barcelona.act0.result
 
-第三条船的箱底烙着半个月亮。掌柜看过你描的样子，这才派人去搬。
+划到第三条船才在箱底找到半个月亮。掌柜仔细核过你描的烙印，付了两银，又把图连同提货单一起交给搬货的人。“先认月亮，再问船名。”
 
 ## port.barcelona.act1
 
@@ -54,7 +55,7 @@ stamps:
 
 ## port.barcelona.act1.result
 
-滩上有人喊“红玛利亚”。这一回只一个船主答应。
+三条船各挂一色布。你在红布下找到烙着半月的箱子，岸上一喊“红玛利亚”，这回只有一个船主答应。小艇争着照你的法子给自家客人报船名。
 
 ## port.barcelona.ask
 
@@ -62,7 +63,7 @@ stamps:
 
 ## port.barcelona.ask.result
 
-你在图上标出了瓦伦西亚。
+“红小艇接瓦伦西亚来的客，蓝的才送你去。”船主把两头的泊处都标在图上。你回头一数，叫圣玛利亚的船上居然还有第三种颜色。
 
 ## port.barcelona.finish
 
@@ -78,7 +79,7 @@ stamps:
 
 ## port.barcelona.labor.result
 
-打烊时，秤盘上放着你的工钱。
+打烊领钱时，漆匠拎着三块皮垫给你看。你猜中了两条船的颜色。
 
 ## port.barcelona.later
 
@@ -94,7 +95,9 @@ stamps:
 
 ## port.barcelona.scene
 
-你手上的提货单写着圣玛利亚。问了三条船，船主都在胸前画了个十字，说正是自家。
+你替货主去领一批箱底烙着半月的木箱。提货单上只写了船名圣玛利亚。问过三条船，船主都说正是自家。
+
+货主肯出两银雇你坐小艇到舱底查烙印。岸上等货的人也在吵，得给这三条同名船各挂个认得出的记号。
 
 ## port.barcelona.sell
 
@@ -102,12 +105,14 @@ stamps:
 
 ## port.barcelona.sell.result
 
-掌柜划掉了这笔订单。
+船匠把皮革压在船舷上比了比，点头叫掌柜付钱。漆匠最先问能不能先给他试一小块。
 
 ## port.barcelona.story
 
 三条圣玛利亚
 
 ## port.barcelona.terms
+
+小艇靠船老把漆蹭花，船匠要给舷边钉上皮垫。漆匠闻讯，也来问垫子能不能涂色。
 
 只收一份皮革，验过货，当面付 17 银。若没带货，替铺子看一天秤也能领 1 银。

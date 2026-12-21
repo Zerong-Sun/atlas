@@ -2,7 +2,7 @@
 unit: charchan
 lang: zh
 source: en
-source_rev: 57f7a1eb2b80
+source_rev: 18383fe1a136
 status: translated
 translator: 人工校译
 notes: >
@@ -14,20 +14,20 @@ stamps:
   city.charchan.name: ece536b0166d
   ev.charchan.entry.choice.look: b64420a1dfef
   ev.charchan.entry.choice.pass: eb628d4d5a57
-  ev.charchan.entry.body: a6c5f0c15d26
+  ev.charchan.entry.body: b54e2254f79d
   ev.charchan.entry.title: 2319c75ee3ef
   ev.ev_charchan_entry.choice_1_result: 964d1ab4c823
   ev.ev_charchan_entry.choice_2_result: be18a3bd1e06
   ev.charchan.site_gap.title: 3f315e89471a
-  ev.charchan.site_gap.body: 56da7e97471c
+  ev.charchan.site_gap.body: 5d50e90233a4
   ev.charchan.site_gap.choice.route: 2be6b0744205
-  ev.ev_charchan_site_gap.choice_1_result: b0b547f5c5c1
+  ev.ev_charchan_site_gap.choice_1_result: 9ce77d8af244
   ev.charchan.site_gap.choice.interact: 63e1b85c3453
   ev.ev_charchan_site_gap.choice_2_result: e3ee1b76bd71
   ev.charchan.stonebag.title: b1d8a719fd75
-  ev.charchan.stonebag.body: ecf0d4eec53a
+  ev.charchan.stonebag.body: 7f91634dff23
   ev.charchan.stonebag.choice.search: 2d639371ecea
-  ev.charchan.stonebag.result.search: 06439b53cfb0
+  ev.charchan.stonebag.result.search: 6eae4769b7ef
   ev.charchan.stonebag.choice.cargo: 76fa67e1a4fc
   ev.charchan.stonebag.result.cargo: b3f01c4df649
 ---
@@ -46,7 +46,7 @@ stamps:
 
 ## ev.charchan.entry.body
 
-且末人请过客进芦棚避沙，临走要帮着压一压棚顶。
+且末芦棚的门帘忽然整个扑到你身上。棚主赶来替你解围，一手还压着棚顶。“进来躲躲！风一掉头我就得挪门。劳你替我压住这一角，别叫屋顶先走了。”
 
 ## ev.charchan.entry.title
 
@@ -66,7 +66,9 @@ stamps:
 
 ## ev.charchan.site_gap.body
 
-井边的绳子只够到昨天的水。
+井主按昨天的深浅裁了井绳。今早一放到底，桶底连个湿印都没有。
+
+“昨儿还笑人家多带一捆芦苇占地方。今天得请他教我接绳了。”
 
 ## ev.charchan.site_gap.choice.route
 
@@ -74,7 +76,7 @@ stamps:
 
 ## ev.ev_charchan_site_gap.choice_1_result
 
-井主报了沿途几个水点。
+“往髣城，先沿芦苇走到浅滩。下一个水点在滩头，过了滩还有一口井。带根长绳，别照我昨天量的裁。”
 
 ## ev.charchan.site_gap.choice.interact
 
@@ -90,7 +92,9 @@ stamps:
 
 ## ev.charchan.stonebag.body
 
-孩子一指芦丛，说那里藏着一袋会唱歌的石头。
+卸粮时，有袋石样跟粮包混在了一起。一家人正挨袋摸，孩子偏说昨晚听见石头在芦苇丛里唱歌。
+
+“爹，我听了两遍。风一停，它也停。”
 
 ## ev.charchan.stonebag.choice.search
 
@@ -98,7 +102,7 @@ stamps:
 
 ## ev.charchan.stonebag.result.search
 
-找到了，风吹袋口才会响。
+一家人找了大半天。风起时，芦苇后的粮堆里果然传来一声长哨。孩子伸手捏住石袋口，歌声就停了。
 
 ## ev.charchan.stonebag.choice.cargo
 

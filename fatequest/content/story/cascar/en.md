@@ -27,7 +27,7 @@ Take raisins for the road instead (1 silver)
 
 ## ev.cascar.a.choice.melon
 
-Buy the ripest one (0.5 silver)
+Pick a ripe one to keep for yourself (0.5 silver)
 
 ## ev.cascar.a.choice.orchard
 
@@ -63,11 +63,9 @@ The One-Legged Bird
 
 ## ev.cascar.c.body
 
-Two lamps burn at the cave mouth. A child lays down a pebble for each sleeper the pear seller names.
+Two lamps burn at the cave mouth. A pear seller tells of people who hid inside long ago and slept for generations. A child lays down a pebble for each name. Seven and his hand is empty.
 
-At seven he runs out. A visitor wearing a cross draws breath. The child puts a hand over his mouth.
-
-“Wait till I get more. You two haven’t said a single name the same.”
+A guest wearing a cross starts the tale his mother taught him. “Wait till I find more stones,” says the child. “None of your names are the same.”
 
 ## ev.cascar.c.choice.both
 
@@ -94,6 +92,8 @@ In the post yard at Cascar, eleven riders scramble out of the way of a riderless
 Someone whistles in the orchard. The horse lets go. Both ears swivel towards the trees.
 
 “If you came for the jade,” says Tariq, nursing his arm, “it’s 135 silver for the lot. Getting it off is your affair.”
+
+He rubs his arm and points to the back gate by the orchard. “One more thing. Twelve men to account for at supper. I've got to save that fellow a place.”
 
 ## ev.cascar.entry.choice.customs
 
@@ -165,11 +165,11 @@ The Missing Rider
 
 ## ev.ev_cascar_consequence_a.body
 
-The back gate cracks open. A hand reaches under the saddle for a knotted cord. You pull a young man through the gap.
+After eleven riders leave, you watch the back gate. A hand slips through for the ration cord under the saddle. You pull a young man into view.
 
-“Hush! Father thinks I left with the caravan. My sister’s getting married. I’ll catch up tomorrow.”
+“Shh! Father thinks I went with them. I’ll catch up tomorrow after my sister’s wedding. If my knot’s missing from that cord the post will know I stayed.”
 
-Tariq calls across the yard. “Who’s there?”
+Tariq calls, “Who’s there?”
 
 ## ev.ev_cascar_consequence_a.choice_1
 
@@ -193,11 +193,11 @@ The Thirteenth Knot
 
 ## ev.ev_cascar_consequence_a_resolution.body
 
-Tariq adds a knot. “Thirteen rations. I’ll ride after them with you tomorrow.”
+Tariq counts twelve knots and ties another. “Thirteen rations. Tomorrow I’ll ride after them with you.”
 
-“Father?”
+“Dad, what about the post?”
 
-“Am I to miss my own daughter’s wedding?” He turns to ask if you want to come along.
+“Your uncle can mind it overnight. I’d like a drink at your sister’s wedding too.” He turns to you. “Coming with us in the morning?”
 
 ## ev.ev_cascar_consequence_a_resolution.choice_1
 
@@ -221,11 +221,9 @@ The Bride’s Mount
 
 ## ev.ev_cascar_consequence_b.body
 
-The girl swings into the saddle. Two muddy boots show under her skirt.
+The girl mounts, muddy boots peeping from her skirt. “My brother gave me this horse for my wedding. How will he catch the caravan? I’ve tramped the whole muddy canal and found one mule.”
 
-“My brother left me his horse as a wedding gift. How’s he going to catch his caravan?”
-
-A dyer by the canal offers his mule if somebody will take a turn at the sluice.
+A dyer approaches with a spade. “Tomorrow I mind the sluice at the cotton field. Find someone to stand in and he can borrow my mule.”
 
 ## ev.ev_cascar_consequence_b.choice_1
 
@@ -249,9 +247,9 @@ Dividing the Dowry
 
 ## ev.ev_cascar_consequence_b_resolution.body
 
-“I put up the horse, you put up the mule. My brother takes both and brings back cotton for you on the return trip.” The bride ticks it off on her fingers.
+“I’ll lend my brother the horse back. You lend him the mule. He’ll ride to catch the caravan and bring cotton back on the mule for your dye shop.” She reaches for the reins.
 
-“Fine,” says the dyer. “Who gets the sluice?”
+“Agreed. But at dawn you’ve guests and I’ve cloth to dye. Who’ll mind the gate?”
 
 ## ev.ev_cascar_consequence_b_resolution.choice_1
 
@@ -293,7 +291,7 @@ Spend a day watching him trade
 
 ## ev.cascar.mentor_closure.choice_2_result
 
-By dusk he has sold your story six times. His seventh customer sits down. “That bridge fell last night.”
+Habib draws your morning directions on cloth and sells them six times by dusk. His seventh customer sits down and points at the bridge. “Came down last night. I swam.”
 
 ## ev.cascar.mentor_closure.choice_3
 
@@ -379,11 +377,11 @@ An Eighth Pebble
 
 ## ev.ev_cascar_c_followup.body
 
-The child pairs off the two rows of stones and sets one more by the entrance.
+Seven stones by each lamp. The child pairs the bread buyers in the two stories, then the watchers and the last to wake. One extra pebble goes at the cave mouth.
 
 “Who’s that for?”
 
-“The dog. It must have a name too.”
+“Both of them mentioned the dog. Didn’t anyone give it a name?”
 
 ## ev.ev_cascar_c_followup.choice_1
 
@@ -399,7 +397,7 @@ Ask about the way to Khotan
 
 ## ev.ev_cascar_c_followup.choice_2_result
 
-He moves the stones to show where Khotan lies. The child quickly rescues the one that stands for the dog.
+“East for Cotan. Didn’t count the ridges, but the driver had me out pushing twice.” As the guest reaches for pebbles to show the slopes the child guards the one at the cave.
 
 ## ev.ev_cascar_c_followup.choice_3
 
@@ -415,11 +413,7 @@ Six Sales of One Bridge
 
 ## ev.ev_cascar_mentor_followup.body
 
-Habib folds the bridge out of sight on his cloth map.
-
-“What about those six people?”
-
-“I’ll have to run. Mind my stall?”
+Habib folds the bridge into a pleat. “That bridge is on all six maps I sold. I’ll have to catch them. Mind the stall and hold off selling that road. And ask the man which crossing he swam last night, upstream or down.”
 
 ## ev.ev_cascar_mentor_followup.choice_1
 

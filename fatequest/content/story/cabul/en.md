@@ -15,7 +15,7 @@ Cabul
 
 ## ev.cabul.entry.body
 
-Kabul saddlers give visitors credit. Grooms want to see them mount.
+A Kabul saddler offers a trial on his softest saddle. The groom steadies a ladder and eyes your stiff legs. “Can you get up? Last man rode all day to get here. Sat on this saddle and fell asleep.”
 
 ## ev.cabul.entry.choice.pass
 
@@ -43,7 +43,7 @@ Salt soles
 
 ## ev.cabul.site_gap.body
 
-Two taps from a felt maker whiten the table.
+The felt maker slaps his old boots. White dust covers the table. “One trip driving mules for a salt merchant and I’m wearing Taican salt underfoot. I need new soles. Help tread some wool?”
 
 ## ev.cabul.site_gap.choice.route
 
@@ -67,7 +67,9 @@ Last chime
 
 ## ev.cabul.bellstrap.body
 
-A bell maker asks you to spot the laggard by ear.
+The bell maker listens blindfolded as a mule train passes. He swears one has fallen behind. His apprentice has counted every mule.
+
+“Then one bell is silent. A silver to whoever finds it.”
 
 ## ev.cabul.bellstrap.choice.test
 

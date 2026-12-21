@@ -31,7 +31,7 @@ Help the apprentice mark the shallows
 
 ## port.pisa.act1.result
 
-Boats still come at nightfall. By torchlight the apprentice calls the depth alone for the first time.
+You set up a depth gauge with the apprentice and mark a hand’s breadth on the hull. He calls the depth by torchlight. When the factor asks for more salt, he points. “We’ll clear the shoal. Add another sack and the water comes in here.”
 
 ## port.pisa.ask
 
@@ -39,7 +39,7 @@ Ask the way to Genoa
 
 ## port.pisa.ask.result
 
-You mark Genoa on the map.
+A boatman draws the way to Genoa in mud with his pole. Water covers it as you finish copying. “Quite a slow rise today.”
 
 ## port.pisa.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.pisa.labor.result
 
-Your pay sits on the scales at closing.
+After a day weighing goods you find a fresh strap on the pan too. The shopkeeper tests it with your wage.
 
 ## port.pisa.later
 
@@ -81,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.pisa.sell.result
 
-The buyer crosses the order off the list.
+The mender takes the leather after inspection. You get paid and two lads outside can finally put down the salt.
 
 ## port.pisa.story
 
 The waterline
 
 ## port.pisa.terms
+
+A sling for hoisting salt has worn through. The mender brings the torn end in for stout leather. “This one's got to last a whole shipload.”
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

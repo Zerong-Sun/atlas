@@ -83,6 +83,18 @@ func run() -> bool:
 	var bazi := DivinationRegistry.cast("bazi", DivinationContext.new(st, Rng.new("bazi-test")))
 	_ok(bazi["raw"].has("pillars"), "bazi returns pillars")
 	_ok(not (bazi["effects"] as Array).is_empty(), "bazi produces effects")
+	_ok(not bazi.effects.any(func(e): return e.op == "reveal_birth"), "a city has no birth seal")
+	var party := WorldState.new()
+	party.learned_divinations = ["bazi"]
+	party.retainers = [{"id":"test-rider", "seal":3}, {"id":"test-writer", "seal":2}]
+	var person := DivinationContext.new(party, Rng.new("named-subject"))
+	person.subject = "test-writer"
+	var executor := EffectExecutor.new()
+	var effects := executor.execute(party, DivinationRegistry.cast("bazi", person).effects)
+	_ok(effects.rejected.is_empty() and party.revealed.is_empty(), "do not mark a retainer on the map")
+	_ok(party.retainers[0].seal == 3 and party.retainers[1].seal == 1, "only the named retainer")
+	_ok(executor.execute(party, [{"op":"reveal_birth", "value":1, "reason":"invalid-target"}]).rejected.size() == 1,
+		"reject an unaddressed birth reading")
 
 	for mid in ["jiaobei", "astrodice", "geomancy", "runes"]:
 		_assert_method(st, mid)
@@ -96,7 +108,6 @@ func run() -> bool:
 	# EventMachine integration: learned tarot at fork changes revealed
 	st.learned_divinations = ["tarot"]
 	st.revealed.clear()
-	var executor := EffectExecutor.new()
 	var conditions := ConditionEvaluator.new()
 	var em := EventMachine.new(db, conditions, executor)
 	var fork := {

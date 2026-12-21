@@ -15,7 +15,9 @@ Ginger boat
 
 ## ev.ev_unique_cachanfu.body
 
-Three sneezes and half a hold left.
+Three sneezes and only half the ginger off the boat. A customer asks if tomorrow’s early sailing is still on.
+
+“A silver and a half for someone to unload the rest. More sneezing and I’ll be refunding tickets.”
 
 ## ev.ev_unique_cachanfu.choice_a
 
@@ -31,4 +33,4 @@ Buy passage
 
 ## ev.ev_unique_cachanfu.choice_b_result
 
-He shows the next stop.
+He takes two silver and points across the river. “Board at those steps tomorrow morning. First we’ll meet the carts for Sindafu. I’ll shift the boat once the ginger’s off.”

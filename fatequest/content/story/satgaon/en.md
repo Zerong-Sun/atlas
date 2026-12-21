@@ -39,7 +39,7 @@ Ask the way to Varanasi
 
 ## port.satgaon.ask.result
 
-You mark Varanasi on the map.
+A skipper points out the bend with half an oar. Once you mark Varanasi he puts it away. “Broke that finding this channel my first time.”
 
 ## port.satgaon.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.satgaon.labor.result
 
-Your pay sits on the scales at closing.
+The keeper pays at sunset. The skipper measures again and slaps his forehead. “Forgot to allow for the seam.”
 
 ## port.satgaon.later
 
@@ -71,7 +71,9 @@ A ticket under a leaf
 
 ## port.satgaon.scene
 
-A boatman drops a leaf in the river. It makes a circle and comes back. “See? I've been rowing here all morning.”
+The boatman drops a leaf. It circles back to the bow. “Fares collected, half a day rowing and still here. Three more boats coming into the bend.”
+
+He offers pay per boat for a tow from shore. Fresh willow switches could show others the edge of the eddy.
 
 ## port.satgaon.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 29 silver
 
 ## port.satgaon.sell.result
 
-The buyer crosses the order off the list.
+The skipper cuts round his pattern as the keeper pays. Halfway round he adds another finger's width for the seam.
 
 ## port.satgaon.story
 
 Which way is the bow pointing?
 
 ## port.satgaon.terms
+
+A branch tore the shade over the bow. The skipper brings a paper pattern cut to the shape of the hole to buy cotton.
 
 One lot of Cotton Cloth wanted. Pay on inspection, 29 silver. A day at the scales pays 1 silver instead.

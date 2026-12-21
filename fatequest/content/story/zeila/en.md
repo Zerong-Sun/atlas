@@ -39,7 +39,7 @@ Ask the way to Berbera
 
 ## port.zeila.ask.result
 
-You mark Berbera on the map.
+“Berbera? Try the fish sellers.” When you return the driver remembers. “Sorry, the buyers.” This time he draws the way to Berbera himself.
 
 ## port.zeila.finish
 
@@ -55,7 +55,7 @@ Tend the scales for 1 silver
 
 ## port.zeila.labor.result
 
-Your pay sits on the scales at closing.
+You collect your wage at dusk. The driver is still waiting. He puts the empty saddle on the scales. “Get the weight. It'll be heavier wet.”
 
 ## port.zeila.later
 
@@ -71,7 +71,9 @@ A dry saddle
 
 ## port.zeila.scene
 
-A driver nudges a fish with his toe. “One stage to the well. If that drips all the way, who’ll sit on my saddle afterwards?” The fish seller offers you two worn hides.
+The seller offers fish for carriage to the well. A driver nudges a loose fish. “A basket buys one stage. But what’s my saddle worth if this drips all the way?”
+
+The seller spreads two hides. “I’ll pay to line it. Or walk with us and see where it leaks.”
 
 ## port.zeila.sell
 
@@ -79,12 +81,14 @@ Deliver one lot for 17 silver
 
 ## port.zeila.sell.result
 
-The buyer crosses the order off the list.
+The seller checks the leather against the basket. The keeper pays you and lends him a needle.
 
 ## port.zeila.story
 
 A basket for a ride
 
 ## port.zeila.terms
+
+The driver won't have wet fish on his saddle. A fish seller needs leather to wrap the basket base.
 
 One lot of Leather wanted. Pay on inspection, 17 silver. A day at the scales pays 1 silver instead.

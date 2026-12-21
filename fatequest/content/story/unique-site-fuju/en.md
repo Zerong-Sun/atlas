@@ -15,7 +15,9 @@ Red paper
 
 ## ev.ev_unique_fuju.body
 
-A shipwright tears up the launch invitation. The ship sticks.
+The shipwright tears the red launch invitation into strips and slips them under the rollers. At the next shove just one strip sticks.
+
+“There’s our jammed roller! Who’ll lend a hand? Two silver when she floats.”
 
 ## ev.ev_unique_fuju.choice_a
 
@@ -23,7 +25,7 @@ Push
 
 ## ev.ev_unique_fuju.choice_a_result
 
-Red scraps float astern.
+You change the roller. It takes till dusk to launch her. The shipwright counts out two silver and laughs. The scrap floating astern still reads “noon”.
 
 ## ev.ev_unique_fuju.choice_b
 
@@ -31,4 +33,4 @@ Pay a driver
 
 ## ev.ev_unique_fuju.choice_b_result
 
-He traces the shore to Zayton.
+The driver takes payment and shows you the coast road at the south end of the yard. “Follow this for Zayton. Carts marked Quanzhou go there too.”

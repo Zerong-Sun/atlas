@@ -21,7 +21,7 @@ Rest behind the hill
 
 ## ev.smyrna.entry.body
 
-A sea breeze in Smyrna sets a hillside turning fruit mats. Visitors who help eat their fill of ripe figs.
+A gust off Smyrna Bay lifts the drying mats. Hands full, a grower calls across the figs. “Hold down a corner with your foot! Eat the ripe ones. Just save a few for the far side of the hill.”
 
 ## ev.smyrna.entry.title
 
@@ -41,7 +41,7 @@ Vine
 
 ## ev.gap.smyrna.scene.body
 
-Grapes hang over the inn.
+A bunch of grapes hangs over the inn door. Whenever you stretch for a look, the keeper taps the frame twice. A head appears above. “Dad, does our guest want grapes or a taste of wine upstairs?”
 
 ## ev.gap.smyrna.scene.choice.talk
 
@@ -57,7 +57,7 @@ A wine stall upstairs.
 
 ## ev.gap.smyrna.scene.result.route
 
-You mark the turn on your map.
+“North for Constantinopolis. That wine cart on the main road’s going there.” Grapes drop from above. “Catch the driver for me. He forgot lunch again.”
 
 ## ev.smyrna.grapes.title
 
@@ -65,7 +65,9 @@ Sun weight
 
 ## ev.smyrna.grapes.body
 
-Esma dries a basket down to a handful.
+Esma wants a silver for a fistful of raisins. “It took a whole basket of grapes to make these!”
+
+Her daughter lifts a mat. “Mum, if we don’t turn the next lot soon, we won’t get even a handful.”
 
 ## ev.smyrna.grapes.choice.buy
 

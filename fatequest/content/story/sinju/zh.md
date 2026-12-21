@@ -2,7 +2,7 @@
 unit: sinju
 lang: zh
 source: en
-source_rev: e53b6605ace0
+source_rev: ca97e6f78a3f
 status: translated
 translator: 人工校译
 notes: >
@@ -15,29 +15,29 @@ stamps:
   ev.sinju.entry.choice.market: 8b87c3860c3c
   ev.sinju.entry.choice.pass: 92cc35e3f2c9
   ev.sinju.entry.choice.shrine: d0becd7fd5a7
-  ev.sinju.entry.body: d9863844024b
+  ev.sinju.entry.body: f25611b3461b
   ev.sinju.entry.title: 032b7ce87566
   ev.sinju.a.title: dd7bd02ef3b5
-  ev.sinju.a.body: fd35771a662e
+  ev.sinju.a.body: d2fcd2f1d858
   ev.sinju.a.choice.count: ecd1d2d0e230
   ev.sinju.a.choice.tea: 4dcdbf197a31
   ev.sinju.a.choice.toll: b342e4013b09
   ev.sinju.b.title: 016ec4a2ef5f
-  ev.sinju.b.body: 19faea8b8e8a
+  ev.sinju.b.body: efb062c77e01
   ev.sinju.b.choice.quay: 96ff0104a627
   ev.sinju.b.choice.porcelain: e8054210150f
   ev.sinju.b.choice.harbour: 67e54a82dfb4
   ev.ev_sinju_entry.choice_1_result: b003601f3926
   ev.ev_sinju_entry.choice_2_result: e555a33aeecc
   ev.ev_sinju_entry.choice_3_result: 02bd4cbd4ac5
-  ev.ev_sinju_a.choice_1_result: 8f543cdc666a
-  ev.ev_sinju_a.choice_2_result: 68f088b9449d
-  ev.ev_sinju_a.choice_3_result: 0609f84b29e1
-  ev.ev_sinju_b.choice_1_result: 4f1083f9e7c4
+  ev.ev_sinju_a.choice_1_result: efd587c85b2f
+  ev.ev_sinju_a.choice_2_result: 4d9d162e2933
+  ev.ev_sinju_a.choice_3_result: bcc26cacb808
+  ev.ev_sinju_b.choice_1_result: e19188d8bc31
   ev.ev_sinju_b.choice_2_result: e7b18f1a042b
   ev.ev_sinju_b.choice_3_result: 7d6c5b0d5179
   ev.ev_sinju_a_followup.title: 712054e7db76
-  ev.ev_sinju_a_followup.body: 7c1f4f1bed5f
+  ev.ev_sinju_a_followup.body: f695a243950a
   ev.ev_sinju_a_followup.choice_1: 34ba9f1bf576
   ev.ev_sinju_a_followup.choice_1_result: 45d3f0b65a14
   ev.ev_sinju_a_followup.choice_2: 583a7c374faf
@@ -45,7 +45,7 @@ stamps:
   ev.ev_sinju_a_followup.choice_3: 99aed6e1a7ac
   ev.ev_sinju_a_followup.choice_3_result: 83f139505275
   ev.sinju.bluecord.title: 61b93994e00d
-  ev.sinju.bluecord.body: b58b90c1b451
+  ev.sinju.bluecord.body: 5877b0f497ce
   ev.sinju.bluecord.choice.knot: 7d83dca172c7
   ev.sinju.bluecord.choice.day: 5d427f09190e
   ev.sinju.bluecord.result.knot: 277b92b1f0e5
@@ -70,7 +70,7 @@ stamps:
 
 ## ev.sinju.entry.body
 
-真州的江船在这里把货交给运河小船。初来的客人容易挨两回搬钱，岸上的脚夫说，两头的泥都得有人踩。
+真州的大江船换成运河小船，一担货要付两头的钱。你才把空筐递过去，脚夫已经认出你是头一回来。“这头搬下去，那头还得搬上来。你替咱们传几只筐就知道了。”
 
 ## ev.sinju.entry.title
 
@@ -82,7 +82,7 @@ stamps:
 
 ## ev.sinju.a.body
 
-引水人赌你数不清午前过的船。
+引水人赌你数不清午前过的船。他把一碗豆子推给你。“过一条拣一粒。赢了，我替你把茶送过江。”税吏扛着桨从面前走过，听见赌注，脚步一顿。
 
 ## ev.sinju.a.choice.count
 
@@ -102,7 +102,7 @@ stamps:
 
 ## ev.sinju.b.body
 
-一小箱瓷，换来高高一叠钞。
+瓷商卖出一小箱碗，换回一大叠交钞。伙计数到一半，忽然停了。“这张破角我认得。早上给隔壁找零，怎么又到咱们这儿来了？”
 
 ## ev.sinju.b.choice.quay
 
@@ -130,19 +130,19 @@ stamps:
 
 ## ev.ev_sinju_a.choice_1_result
 
-数到第三十条，税吏叫你来对账。
+数到第三十条，瓜州来的船都靠了岸。你把豆子排成三行，税吏却只报出二十九条。“拿过来，我看看。”
 
 ## ev.ev_sinju_a.choice_2_result
 
-船家让你下回照税价问。
+安庆来的船家交给你一包茶。“还想再买，问税吏要过了税的价。对了，刚才他那条小船算不算？”你跟引水人把豆子重数了一遍。
 
 ## ev.ev_sinju_a.choice_3_result
 
-税吏报完数字，还报了镇江的路。
+税吏在船簿上指给你看。“你问的那条空船，下游这笔是零。要去镇江，跟它顺流走。等它装上货，回程我再来数。”
 
 ## ev.ev_sinju_b.choice_1_result
 
-两人各点一遍，连破角都对上了。
+两人各点一遍，数目倒是相同。收摊时隔壁来借秤，见了破角就笑。“我拿它买了碗，你们又拿它找给我。今晚换张整的行不行？”
 
 ## ev.ev_sinju_b.choice_2_result
 
@@ -158,7 +158,9 @@ stamps:
 
 ## ev.ev_sinju_a_followup.body
 
-你比税吏多数了一船。那是他的摆渡船。
+你比税吏多数了一条船。引水人正要认输，税吏把桨往地上一杵。“我的摆渡船也算？我今儿一包茶都没运过。”
+
+“那你替客人运一包。”
 
 ## ev.ev_sinju_a_followup.choice_1
 
@@ -190,7 +192,9 @@ stamps:
 
 ## ev.sinju.bluecord.body
 
-车夫把袖子和茶包系到了一起。
+车夫赶着在雨前把茶包捆好，抬手跟你招呼，半包茶也跟着离了车。
+
+“慢点儿解，袖子是新的。上回捆得太紧，绳一沾水，我只好把袖口剪了。”
 
 ## ev.sinju.bluecord.choice.knot
 

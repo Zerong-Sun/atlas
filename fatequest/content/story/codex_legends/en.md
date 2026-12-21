@@ -87,7 +87,9 @@ Leaves of Wonder and Chronicle
 
 ## ev.codex_legend_seed.body
 
-The scholar unfolds two sheets. A gate to paradise on one, a list of ports on the other. “One fellow claims he got into heaven. The other even tells you where to draw water. Which would you trust?”
+The scholar smooths two copies. A gate to paradise on one, a list of coastal ports on the other. Each ends in a thumbprint.
+
+“I met both men. One says he entered paradise and found a spring as sweet as honey. The other gives the well at each port so precisely you could walk straight to it. Which would you copy?”
 
 ## ev.codex_legend_seed.choice_1
 
