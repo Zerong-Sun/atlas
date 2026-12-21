@@ -29,7 +29,7 @@ const STOPS := {
 
 
 static func endings(line: String) -> Array:
-	return ["5aa", "5ab", "5ba", "5bb"] if line.begins_with("coast") else ["5ac", "5ad", "5bc", "5bd"]
+	return Log.endings("ev-voyage-%s-1" % line)
 
 
 static func ending(state: WorldState, line: String) -> String:
@@ -52,6 +52,22 @@ static func choice(state: WorldState, line: String) -> String:
 
 static func stop(line: String, way: String) -> String:
 	return STOPS[line][2 if way == "b" and STOPS[line].size() > 2 else 1]
+
+
+## A second town can corroborate a different story. Distant alternatives
+## are directions from home, not testimony from this particular stop.
+static func corroborates(line: String, way: String, next: String) -> bool:
+	var index := 1 if way == "b" and STOPS[line].size() == 3 else 0
+	return Log.HANDOFFS[line][index] == next
+
+
+static func destination(state: WorldState, line: String) -> String:
+	if line not in STOPS or ending(state, line).is_empty():
+		return ""
+	var way := choice(state, line)
+	if way.is_empty() or seen(state, line, "return_" + way) or (seen(state, line, "a") and seen(state, line, "b")):
+		return ""
+	return STOPS[line][0] if seen(state, line, "verify_" + way) else stop(line, way)
 
 
 static func local(state: WorldState) -> Array[String]:
@@ -79,11 +95,9 @@ static func actions(state: WorldState, line: String) -> Array:
 		if options.size() < 2:
 			options.append_array(["a", "b"])
 		return options
-	var check := "verify_" + way
-	var reply := "return_" + way
-	if state.city == stop(line, way):
-		return [] if seen(state, line, check) else [check]
-	return [reply] if seen(state, line, check) and not seen(state, line, reply) else []
+	if state.city != destination(state, line):
+		return []
+	return [("return_" if state.city == STOPS[line][0] else "verify_") + way]
 
 
 static func act(state: WorldState, executor: EffectExecutor, line: String, action: String) -> bool:
@@ -92,17 +106,21 @@ static func act(state: WorldState, executor: EffectExecutor, line: String, actio
 	var effects := [{"op":"field_note", "id":"handoff.%s.%s" % [line, action], "reason":"handoff-inquiry"}]
 	if action in ["a", "b"]:
 		effects.append({"op":"reveal_city", "value":stop(line, action), "reason":"named-by-witness"})
-	elif action.begins_with("verify_"):
-		# Older saves may have a completed story without a lead. Restore the
-		# invitation, never a meeting or a decision to pursue it.
-		effects.append({"op":"reveal_city", "value":STOPS[line][0], "reason":"return-to-witness"})
+	elif action in ["ask", "look"] or action.begins_with("verify_"):
+		var verifying := action.begins_with("verify_")
+		if verifying:
+			effects.append({"op":"reveal_city", "value":STOPS[line][0], "reason":"return-to-witness"})
+		# Recover missing directions in old saves without accepting a favour.
 		for next in Log.HANDOFFS[line]:
-			if not ending(state, next).is_empty():
-				continue
 			var opening := "ev-voyage-%s-1" % next
-			if not state.once_fired.get(opening, false) and not state.leads.get(opening, {}).has(state.city):
-				effects.append({"op":"lead", "id":opening, "value":"ev-voyage-%s-%s" % [line, ending(state, line)],
-					"reason":"witness-introduction"})
+			if Log.started(state, opening) or not Log.lead_sources(state, opening, state.city).is_empty():
+				continue
+			if verifying and not corroborates(line, choice(state, line), next):
+				continue
+			effects.append({"op":"lead", "id":opening, "value":"ev-voyage-%s-%s" % [line, ending(state, line)],
+				"reason":"witness-introduction"})
+	if not executor.preview(state, effects).rejected.is_empty():
+		return false
 	return executor.execute(state, effects).rejected.is_empty()
 
 
@@ -120,6 +138,6 @@ static func context_key(state: WorldState, event_id: String, result: bool) -> St
 			if line not in Log.HANDOFFS[source] or ending(state, source).is_empty():
 				continue
 			var way := choice(state, source)
-			if not way.is_empty() and seen(state, source, "verify_" + way):
+			if not way.is_empty() and corroborates(source, way, line) and seen(state, source, "verify_" + way):
 				return "ui.field.handoff.%s.verify_%s.body" % [source, way]
 	return ""

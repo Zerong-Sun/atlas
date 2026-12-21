@@ -202,6 +202,14 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 	if row.kind == "field":
 		main._note(details, I18n.t("ui.field." + id + ".body"))
 		var section := id.get_slice(".", 0)
+		if section == "handoff" and not row.has("archive"):
+			var line := id.get_slice(".", 1)
+			var handoff = main.FieldDesk.VIEWS.handoff
+			if not handoff.Case.destination(main.state, line).is_empty():
+				handoff.follow(main, details, line)
+				return
+			if line not in handoff.Case.local(main.state):
+				return
 		if id in ["journey.echo", "journey.sailing", "port.crate"] and main.state.city == row.city:
 			section = "crew"
 		if not row.has("archive") and section in main.FieldDesk.sections(main.state) and main._reading_checkpoint.is_empty():

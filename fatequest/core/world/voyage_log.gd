@@ -1,16 +1,62 @@
 extends RefCounted
 
-## A transition flag names the exact next scene. Keep the flag as a record of
-## the path, and use once_fired to tell an outstanding visit from an old one.
+## Some older saves contain just the final encounter. Its receipt still
+## closes the line, even if the opening and transition flags are absent.
+static func completed(state: WorldState, opening: String) -> bool:
+	var prefix := opening.trim_suffix("1")
+	for suffix in endings(opening):
+		if state.once_fired.get(prefix + suffix, false):
+			return true
+	return false
+
+
+static func endings(opening: String) -> Array:
+	return ["5aa", "5ab", "5ba", "5bb"] if opening.begins_with("ev-voyage-coast") else ["5ac", "5ad", "5bc", "5bd"]
+
+
+static func started(state: WorldState, opening: String) -> bool:
+	if state.once_fired.get(opening, false) or completed(state, opening):
+		return true
+	# Old saves may preserve just the next page or a later receipt.
+	var prefix := opening.trim_suffix("1")
+	var flag := "fl-" + prefix.trim_prefix("ev-")
+	for step in ["2a", "2b", "3a", "3b", "4a", "4b"]:
+		if state.flags.get(flag + step, false) or state.once_fired.get(prefix + step, false):
+			return true
+	for suffix in endings(opening):
+		if state.flags.get(flag + suffix, false):
+			return true
+	return false
+
+
+## Keep the original city index for old saves and one destination in the
+## guide. Independent witnesses at the same quay each have their own receipt.
+static func lead_sources(state: WorldState, opening: String, city: String) -> Array[String]:
+	var sources: Array[String] = []
+	var first: String = state.leads.get(opening, {}).get(city, "")
+	if first.is_empty():
+		return sources
+	sources.append(first)
+	for row in state.notebook:
+		if row.kind == "lead" and row.id == opening and row.city == city and row.source not in sources:
+			sources.append(row.source)
+	return sources
+
+
+## Only a transition flag can open the next page. A finished page is
+## identified by its own once-only receipt, independently of old flags.
 static func entries(state: WorldState, db: ContentDb, finished := false) -> Array[Dictionary]:
 	var out: Array[Dictionary] = []
-	for key in state.flags:
-		var flag := String(key)
-		if not flag.begins_with("fl-voyage-") or not state.flags[key]:
+	var records := state.once_fired if finished else state.flags
+	var prefix := "ev-voyage-" if finished else "fl-voyage-"
+	for key in records:
+		if not str(key).begins_with(prefix) or not records[key]:
 			continue
-		var id := "ev-" + flag.trim_prefix("fl-")
-		var step := id.get_slice("-", 3)
-		if finished != bool(state.once_fired.get(id, false)) or (finished and not step.begins_with("5")):
+		var id := str(key) if finished else "ev-" + str(key).trim_prefix("fl-")
+		if finished:
+			if not id.get_slice("-", 3).begins_with("5"):
+				continue
+		elif state.once_fired.get(id, false) or completed(state, "ev-voyage-" + id.get_slice("-", 2) + "-1"):
 			continue
 		var event := db.get_record(id)
 		if not event.is_empty():
@@ -85,10 +131,14 @@ static func on_choice(scene: Dictionary, state: WorldState, db: ContentDb) -> Ar
 			effects.append(bookmark("none"))
 		for line in HANDOFFS.get(opening.get_slice("-", 2), []):
 			var id := "ev-voyage-%s-1" % line
-			if state.leads.get(id, {}).has(state.city):
+			if started(state, id) or db.get_record(id).is_empty():
 				continue
-			if not state.once_fired.get(id, false) and not db.get_record(id).is_empty():
-				effects.append({"op":"lead","id":id,"value":scene.id,"reason":"heard-after-voyage"})
+			# Local opening already investigated at the same site (e.g.
+			# Kinsay). Two independent endings naming a distant contact
+			# retain both witnesses instead of overwriting the first.
+			if state.leads.get(id, {}).has(state.city) and id in db.get_record(state.city).get("sites", []):
+				continue
+			effects.append({"op":"lead","id":id,"value":scene.id,"reason":"heard-after-voyage"})
 	return effects
 
 
@@ -106,7 +156,7 @@ static func local_leads(state: WorldState, db: ContentDb) -> Array[String]:
 		if not str(id).begins_with("ev-voyage-"):
 			continue
 		var opening := first_id(db.get_record(id))
-		if opening not in out and not state.once_fired.get(opening, false):
+		if opening not in out and not started(state, opening):
 			out.append(opening)
 	return out
 
@@ -121,7 +171,7 @@ static func nearby(state: WorldState, travel: Travel) -> Array[String]:
 		var dest := travel.other_end(road, state.city)
 		for id in travel.db.get_record(dest).get("sites", []):
 			if str(id).begins_with("ev-voyage-") and str(id).ends_with("-1") \
-					and not state.once_fired.get(id, false) and id not in openings:
+					and not started(state, id) and id not in openings:
 				openings.append(id)
 	openings.sort()
 	return openings

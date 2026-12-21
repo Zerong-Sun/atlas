@@ -22,12 +22,21 @@ static func sections(state: WorldState) -> Array[String]:
 	if state.city == "zayton" and not East.examining(state) and "port" in out:
 		out.erase("port")
 		out.push_front("port")
+	if "handoff" in out:
+		for line in Handoff.local(state):
+			if Handoff.destination(state, line) == state.city:
+				out.erase("handoff")
+				out.push_front("handoff")
+				break
 	return out
 
 
 static func context(state: WorldState, id: String, result: bool) -> String:
 	var parts := PackedStringArray()
 	for source in [East, Port, Handoff]:
+		# Leave the farewell intact. The next invitation waits on the quay.
+		if source == Handoff and result:
+			continue
 		var key: String = source.context_key(state, id, result)
 		if not key.is_empty():
 			parts.append(I18n.t(key))

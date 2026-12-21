@@ -18,11 +18,26 @@
 | 方面 | 证据与范围 |
 |---|---|
 | 需求完整性 | 第二阶段覆盖甲乙两套谜题、四个结局、顺逆序、隔日恢复、误判与示范。纯港口调查覆盖无技能、绘图、经商、译者、旧识、同行、瓷货样品、占卜与查验。第三阶段保留手动短工、逐段购票、赌注与合书确认。第四阶段覆盖 7 处远端、11 处同城、18 处邻城。 |
-| 逻辑正确性 | [原远行](../tests/test_voyages.gd) 155 城、396 幕、144 个结局。原有 [502 个偏航与交接场景](qa/exploration_matrix.csv)逐行一致。[交接回归](../tests/test_handoff_inquiry.gd)运行 36 × 4 × 2 共 288 组，另行核对 144 段实际移动。受控交接隔离随机路遇，常规路遇另测。 |
-| 边界情况 | 旧档只有终幕也能继续。重复点击、跳过、同名人、寄出日期缺失、迟到、返程、占卜未习得、已完成或未开篇、读档后再次结算均有检查。寄信时钟用本人生涯日数，日期未知可补寄。笔记仅供查阅。 |
-| 代码质量 | 所有游戏写入通过 EffectExecutor。附加事实使用稳定 ID，旧事件及行号不变。新增调查稿由[独立编译器](../tools/lore/handoff_inquiry.py)核对，每语 907 键。两语 360 个调查短题均配正文，中文各不超过 10 字。原有 12,127 个故事键无过期或缺失。 |
+| 逻辑正确性 | [原远行](../tests/test_voyages.gd) 155 城、396 幕、144 个结局。原有 [502 个偏航与交接场景](qa/exploration_matrix.csv)逐行一致。[交接回归](../tests/test_handoff_inquiry.gd)运行 36 × 4 × 2 共 288 组，每组从终幕存档出发，按需问路、做工并实际购票，往返共 [576 段](qa/voyage_handoffs.csv)，核实与回访前后读档。受控交接隔离随机路遇，常规路遇另测。 |
+| 边界情况 | 旧档只有终幕也能继续。重复点击、跳过、同名人、寄出日期缺失、迟到、返程、占卜未习得、已完成或未开篇、读档后再次结算均有检查。寄信时钟用本人生涯日数，日期未知可补寄。笔记可查看原文和手动追踪，重读不重复发放奖励。 |
+| 代码质量 | 所有游戏写入通过 EffectExecutor。附加事实使用稳定 ID，旧事件及行号不变。新增调查稿由[独立编译器](../tools/lore/handoff_inquiry.py)核对，每语 907 键。两语各 362 个调查短题均配正文，中文各不超过 10 字。原有 12,127 个故事键无过期或缺失。 |
 | 测试覆盖 | [路费与提前抵达](../tests/test_passage_plan.gd)覆盖 301 条路、779 个可用路段与交通方式组合，逐一购票和恢复。票价核对时预先给足路权、行装和旅费。另测普通角色零余额。133 座单线、19 座双线、3 座三线城各以询问和查簿检查线索，两语各 360 次。22 座多线城测试 56 种先后次序。 |
-| 实际运行 | 隔离启动主场景，加载 3,003 条记录。960×600 窗口、大字号、静音、减弱动态下跑中英文[港口与行程](../tests/smoke_p1_exploration.gd)，含聚焦滚动、寄信、同页连读、偏航、自动存档、等候与取消。五城界面另用 OpenGL 验证播放、切页停声、键盘焦点及无声解题。节拍音由程序合成。 |
+| 实际运行 | 隔离启动主场景，加载 3,003 条记录。960×600 窗口、大字号、静音、减弱动态下跑中英文[港口与行程](../tests/smoke_p1_exploration.gd)，含聚焦滚动、寄信、同页连读、偏航、自动存档、等候与取消。五城界面另用 OpenGL 验证播放、切页停声、键盘焦点及无声解题。节拍音由程序合成。[交接界面](../tests/smoke_handoff_ui.gd)在同一窗口和字号下复测双语的暂缓、同地开篇、异地追踪、返回与读档。 |
+
+### 第二轮交接修复清单
+
+本轮从 `ed319f9` 复核。以下各项均已修复并复测。对应的原终幕保留原 ID 与结局，核实和回访沿用附加调查记录。
+
+| 检查方面 | 发现的问题 | 修复及验收依据 |
+|---|---|---|
+| 需求完整性 | 有些交接稿与人物关系、旧物或上一幕不符。索法拉缺少留地址和再登陆后的变化 | 逐行重校 36 条双语稿。改正尤里的妹妹、老裁缝的补丁、玛雅儿子的婚信等。补齐传话、记地址、借副本及两轮回访。[逐线对照](VOYAGE_HANDOFFS.md)与源稿同步 |
+| 逻辑正确性 | 同一城市第二位介绍人会被覆盖，旁证可能传给另一条线，新人物抢占告别页 | 目的地合并，来源各有笔记和标签。分地核实按实选城市带入下一幕。告别页关闭后才可见新邀请。[交叉回归](../tests/test_handoff_crossroads.gd)通过 1,668 项断言，含 46 段购票 |
+| 边界情况 | 只剩终幕或后续标记的旧档会重开首幕，双击或过期按钮可能误触，偏航后约定难找 | 统一识别已有进度，拒绝重复结算和冲突承诺。切页、换城后旧按钮失效。背包与笔记可接回未完调查，结清后撤下入口。[界面测试](../tests/smoke_handoff_ui.gd)覆盖两语 |
+| 代码质量 | 城内和道路面板对同一事件走不同入口，交接记录易随改稿失效 | 道路面板复用城内入口和判定。写入前预演整组效果。编译器校验双语、四个结局、两种不同后话以及文档内的 72 行选择，持续集成比对两份 CSV |
+| 测试覆盖 | 原先只给每条线的首个终幕实际买票，其余跳转城市，无法证明所有回程 | 去掉交接回归里的跳转捷径。288 组各有来回两段，断言两地、两次写入、追踪不变和不重复领取。旧有 502 行场景与基线逐行一致 |
+| 实际运行 | 索法拉健康变化时的短工预览与实际可选工期不一致，合并入口时曾丢失追踪标识 | 对齐健康与路费报价。[实机四次渡海](../tests/smoke_sofala_return.gd)最后一次先做工 10 天筹医费，再做 1 天补船资。追踪按钮恢复稳定标识。Godot 4.7.1 主场景启动正常，图形测试两语均通过 |
+
+**复测统计**　五城调查无窗口 2,198 项、图形模式 2,206 项，瓷货调查 263 项，行程与提前到达 4,782 项，测深 184 项，笔记本 80 项。基础套件返回 `SUITE: PASS`，其中损坏存档、越界选择和非法条件为预期拒绝用例。内容校验 0 错误、5 条既有提示。受控回归使用预置剧情状态，实机点击由脚本驱动。真人试玩尚未采样。
 
 ## 操作对照
 
@@ -49,7 +64,7 @@
 
 ## 复跑
 
-在 fatequest 目录使用隔离运行器。界面测试使用独立存档。最后两条要求图形桌面。港口图形测试将截图放入本地 build/v4-p1。
+在 fatequest 目录使用隔离运行器。界面测试使用独立存档。最后三条要求图形桌面。港口图形测试将截图放入本地 build/v4-p1。
 
 ```sh
 node tools/lore/story.mjs check
@@ -57,12 +72,15 @@ python3 tools/lore/handoff_inquiry.py
 node tools/validate/validate.mjs
 python3 tools/lore/exploration.py
 node tests/test_exploration_research.cjs
-for t in test_east_inquiry test_port_inquiry test_handoff_inquiry test_passage_plan smoke_p1_exploration test_exploration test_voyages smoke_exploration smoke_story_checkpoint smoke_journey_resume; do
+for t in test_east_inquiry test_port_inquiry test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui test_soundings smoke_sofala_return test_passage_plan smoke_p1_exploration test_exploration test_voyages smoke_exploration smoke_story_checkpoint smoke_journey_resume; do
   node tools/test/run_isolated_godot.mjs "tests/$t.gd" || exit 1
 done
 log=$(mktemp)
 node tools/test/run_isolated_godot.mjs tests/test_exploration_matrix.gd > "$log"
 sed -n 's/^CSV //p' "$log" | diff -u docs/qa/exploration_matrix.csv -
+node tools/test/run_isolated_godot.mjs tests/test_handoff_inquiry.gd > "$log"
+sed -n 's/^HANDOFF_CSV //p' "$log" | diff -u docs/qa/voyage_handoffs.csv -
+node tools/test/run_isolated_godot.mjs --gui tests/smoke_handoff_ui.gd
 node tools/test/run_isolated_godot.mjs --gui tests/test_east_inquiry.gd
 node tools/test/run_isolated_godot.mjs --gui tests/smoke_p1_exploration.gd
 ```

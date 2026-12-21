@@ -7,9 +7,45 @@ static func available(state: WorldState) -> bool:
 	return not Case.local(state).is_empty()
 
 
+static func add_pending(main, list: VBoxContainer) -> void:
+	if not CityLife.blocked_reason(main.state).is_empty():
+		return
+	for line in Case.STOPS:
+		follow(main, list, line)
+
+
+static func follow(main, list: VBoxContainer, line: String) -> void:
+	var state: WorldState = main.state
+	var dest := Case.destination(state, line)
+	if dest.is_empty() or not main._reading_checkpoint.is_empty() or not CityLife.blocked_reason(state).is_empty():
+		return
+	var label := I18n.t("ui.follow.return" if dest == Case.STOPS[line][0] else "ui.follow.check")
+	if dest != state.city and not JourneyGuide.valid(state, main.db, "city", dest):
+		return
+	var button: Button = main._action(list, label % [I18n.t("ui.handoff." + line + ".title"), main._city_name(dest)], func():
+		if main.state != state or Case.destination(state, line) != dest or not list.is_visible_in_tree():
+			return
+		if state.city == dest:
+			main._open_field("handoff")
+			for child in main._bag.list.get_children():
+				if child is Button and str(child.get_meta("handoff", "")).begins_with(line + "."):
+					child.grab_focus.call_deferred()
+					break
+		else:
+			main._track("city", dest))
+	button.set_meta("follow_up", line)
+
+
 static func add(main, list: VBoxContainer) -> void:
 	var state: WorldState = main.state
+	list.set_meta("handoff_generation", int(list.get_meta("handoff_generation", 0)) + 1)
 	var offered := {}
+	var kind := str(state.pursuit.get("kind", ""))
+	var current := str(state.pursuit.get("id", ""))
+	if kind in ["voyage", "lead"] and JourneyGuide.valid(state, main.db, kind, current):
+		_button(main, list, I18n.t("ui.follow.resume") % I18n.t(main.db.get_record(current).title),
+			kind + "." + current.get_slice("-", 2), main._track.bind(kind, current))
+		offered[current] = true
 	for line in Case.local(state):
 		var key := "ui.handoff.%s." % line
 		var note := "ui.field.handoff.%s." % line
@@ -31,9 +67,9 @@ static func add(main, list: VBoxContainer) -> void:
 			else:
 				label = I18n.t("ui.handoff.verify" if action.begins_with("verify_") else "ui.handoff.return") % I18n.t(key + "title")
 			_button(main, list, label, line + "." + action, _act.bind(main, list, line, action))
-		if not way.is_empty() and not Case.seen(state, line, "return_" + way):
-			var verified := Case.seen(state, line, "verify_" + way)
-			var dest: String = Case.STOPS[line][0] if verified else Case.stop(line, way)
+		var dest := Case.destination(state, line)
+		if not dest.is_empty():
+			var verified: bool = dest == Case.STOPS[line][0]
 			if not offered.has(dest) and JourneyGuide.valid(state, main.db, "city", dest):
 				offered[dest] = true
 				_button(main, list, I18n.t("ui.handoff.back" if verified else "ui.handoff.go") % main._city_name(dest),
@@ -41,20 +77,33 @@ static func add(main, list: VBoxContainer) -> void:
 		# The original invitation never requires taking the optional errand.
 		for next in Case.Log.HANDOFFS[line]:
 			var opening := "ev-voyage-%s-1" % next
-			if offered.has(opening) or not Case.ending(state, next).is_empty():
+			if Case.Log.completed(state, opening):
 				continue
-			var kind := "voyage" if state.once_fired.get(opening, false) else "lead"
-			if JourneyGuide.valid(state, main.db, kind, opening):
+			var event := main.db.get_record(opening) as Dictionary
+			var target := "voyage" if Case.Log.started(state, opening) else "lead"
+			if target == "lead" and state.city in event.when.cities:
+				if offered.has("site." + next):
+					continue
+				offered["site." + next] = true
+				_button(main, list, I18n.t("ui.follow.meet") % I18n.t(event.title),
+					"site." + next, func(): main._field_site(opening))
+			elif not offered.has(opening) and JourneyGuide.valid(state, main.db, target, opening):
 				offered[opening] = true
-				_button(main, list, I18n.t("ui.handoff." + kind) % I18n.t(main.db.get_record(opening).title),
-					kind + "." + next, main._track.bind(kind, opening))
+				_button(main, list, I18n.t("ui.handoff." + target) % I18n.t(event.title),
+					target + "." + next, main._track.bind(target, opening))
+	_button(main, list, I18n.t("ui.follow.later"), "later", func(): main._bag.layer.hide())
 
 
 static func _button(main, list: VBoxContainer, label: String, id: String, action: Callable) -> void:
 	var state: WorldState = main.state
+	var city := state.city
+	var generation := int(list.get_meta("handoff_generation"))
 	var button: Button = main._action(list, label, func():
-		if list.is_visible_in_tree() and main.state == state and main._bag.get("section") == "handoff":
-			action.call())
+		if not list.is_visible_in_tree() or main.state != state or state.city != city or main._bag.get("section") != "handoff":
+			return
+		if list.get_meta("handoff_generation") != generation or not CityLife.blocked_reason(state).is_empty():
+			return
+		action.call())
 	button.set_meta("handoff", id)
 
 

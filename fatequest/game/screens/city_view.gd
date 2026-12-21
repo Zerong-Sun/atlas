@@ -224,7 +224,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	for site_id in city.get("sites", []):
 		if String(site_id).begins_with("ev-leaf-") or String(site_id).begins_with("ev-thread-") or String(site_id).begins_with("ev-voyage-"):
 			var thread := db.get_record(String(site_id))
-			if state.once_fired.get(site_id, false) or not cond.evaluate(thread.get("when", {}), state, ctx):
+			if EventMachine.played(state, site_id) or not cond.evaluate(thread.get("when", {}), state, ctx):
 				continue
 			if String(site_id).begins_with("ev-voyage-") and not String(site_id).ends_with("-1"):
 				ids.push_front(site_id)
@@ -245,7 +245,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		var ev := trade if sid == trade.get("id", "") else db.get_record(String(sid))
 		if ev.is_empty():
 			continue
-		var done: bool = ev.get("once", false) and state.once_fired.get(ev["id"], false)
+		var done: bool = ev.get("once", false) and EventMachine.played(state, ev["id"])
 		if not cond.evaluate(ev.get("when", {}), state, ctx):
 			continue
 		var place: Control

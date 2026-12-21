@@ -145,13 +145,16 @@ jobs:
           python3 tools/lore/handoff_inquiry.py
           for test in test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
             smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
-            test_handoff_inquiry test_passage_plan smoke_p1_exploration; do
+            test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
+            test_passage_plan smoke_p1_exploration; do
             node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
             # Save errors may be reported even when the Godot process exits cleanly.
             if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
           done
           sed -n 's/^CSV //p' "$logs/test_exploration_matrix" > "$logs/matrix.csv"
           diff -u docs/qa/exploration_matrix.csv "$logs/matrix.csv"
+          sed -n 's/^HANDOFF_CSV //p' "$logs/test_handoff_inquiry" > "$logs/handoffs.csv"
+          diff -u docs/qa/voyage_handoffs.csv "$logs/handoffs.csv"
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-

@@ -74,6 +74,53 @@ func play(first: String, second: String, finished: bool) -> void:
 	check(state.once_fired == original and state.pursuit.id == "zanzibar", "preserve events and pursuit")
 
 
+func variants() -> bool:
+	var machine := EventMachine.new(db, ConditionEvaluator.new(db), executor)
+	for suffix in ["5aa", "5ab", "5ba", "5bb"]:
+		var s := WorldState.new()
+		s.seed = "sofala-" + suffix
+		s.jdn = GameDate.from_gregorian(1325, 6, 14).jdn
+		s.city = "sofala"
+		s.coins = 10000
+		s.revealed[Case.ROUTE] = 1
+		s.flags["fl-voyage-coast8-" + suffix] = true
+		s.pursuit = {"kind":"free", "id":""}
+		var finale := db.get_record("ev-voyage-coast8-" + suffix)
+		check(machine.choose(finale, 0, s, rng).resolved, "original finale " + suffix)
+		check(not machine.choose(finale, 0, s, rng).resolved, "no repeat " + suffix)
+		check(s.coins == 10800 and s.reputation("city","sofala") == 2, "original settlement " + suffix)
+		check(Case.act(s, executor, "memo") and not Case.seen(s,"copy"), "note only")
+		s = restore(s)
+		check(not Case.act(s, executor, "memo") and Case.seen(s,"memo"), "retained note")
+		sail(s,"kilwa")
+		check(not Case.act(s, executor, "lines"), "memo never substitutes for readings")
+		check(Case.act(s, executor, "copy"), "obtain island duplicate")
+		check(Case.act(s, executor, "lines") and Case.act(s, executor, "checked"), "compare island copy")
+		check(not Case.seen(s, "reply") and s.pursuit.kind == "free", "no invented message or goal")
+		check(not Case.act(restore(s), executor, "checked"), "retained result")
+	var old := WorldState.new()
+	old.city = "sofala"
+	old.coins = 10000
+	old.jdn = GameDate.from_gregorian(1292, 1, 1).jdn
+	old.once_fired["ev-voyage-south3-5ac"] = true
+	check(not Case.passage(old, travel).known, "no disclosure of an uncharted exit")
+	old.revealed[Case.ROUTE] = 1
+	check(Case.act(old, executor, "message"), "send without finale")
+	sail(old,"kilwa")
+	check(Case.act(old, executor, "copy") and Case.seen(old,"reply"), "reply recovers duplicate")
+	check(Case.act(old, executor, "tides") and Case.act(old, executor, "checked"), "legacy finale permits local check")
+	check(not old.leads.has(Case.LEAD), "no invitation to finished legacy voyage")
+	var witness := WorldState.new()
+	witness.seed = "kilwa-source"
+	witness.city = "kilwa"
+	witness.jdn = old.jdn
+	witness.flags = {"soundings.copy":true, "soundings.lines":true}
+	executor.execute(witness,[{"op":"lead", "id":Case.LEAD, "value":"person", "reason":"test"}])
+	check(Case.act(witness, executor, "checked"), "independent recruit")
+	check(Case.Logbook.lead_sources(restore(witness), Case.LEAD, "kilwa") == ["person","soundings"], "both witnesses preserved")
+	return true
+
+
 func press(main, action: String) -> void:
 	for btn in main._bag.list.get_children():
 		if btn is Button and btn.get_meta("sounding","") == action:
@@ -105,6 +152,21 @@ func test_notes() -> void:
 	main._open_bag()
 	await process_frame
 	await press(main,"water")
+	await press(main,"memo")
+	check(not Case.seen(main.state, "copy"), "note did not grant a copy")
+	var size: int = main.state.notebook.size()
+	var read_memo := false
+	main._open_notebook()
+	await process_frame
+	for btn in main._bag.list.get_children():
+		if btn is Button and btn.get_meta("entry", "") == "journey.soundings_memo":
+			btn.pressed.emit()
+			await process_frame
+			read_memo = main._bag.list.get_child(btn.get_index() + 1).visible
+			break
+	check(read_memo and main.state.notebook.size() == size and not Case.seen(main.state, "copy"), "reading never grants evidence")
+	main._open_bag(true)
+	await process_frame
 	await press(main,"copy")
 	check(main._load("auto") and Case.seen(main.state,"copy"), "autofiled copy")
 	sail(main.state,"kilwa")
@@ -149,6 +211,7 @@ func _run() -> void:
 		check(Case.available(island, "copy"), "pilot keeps a spare " + ending)
 	check(Case.act(island, executor, "copy") and Case.act(island, executor, "tides"), "missed copy recovered without another crossing")
 	check(island.notebook[0].city == "kilwa", "duplicate credited at the island")
+	check(variants(), "variants completed")
 	play("lines", "tides", false)
 	play("tides", "lines", true)
 	await test_notes()

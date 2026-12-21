@@ -2308,10 +2308,16 @@ func _on_site_chosen(event_id: String) -> void:
 
 
 func _field_site(event_id: String) -> void:
-	_bag.layer.hide()
 	var ev := events.site(event_id, state)
-	if not ev.is_empty():
-		_show_event(ev)
+	if ev.is_empty():
+		return
+	if event_id.begins_with("ev-voyage-"):
+		if not _reading_checkpoint.is_empty() or not CityLifeCore.blocked_reason(state).is_empty():
+			return
+		if EventMachine.played(state, event_id) or not conditions.evaluate(ev.get("when", {}), state, _ctx()):
+			return
+	_bag.layer.hide()
+	_show_event(ev)
 
 
 func _on_dialog_choice(index: int) -> void:
@@ -2946,6 +2952,7 @@ func _add_pursuits(list: VBoxContainer, enquire: bool) -> void:
 	if not goal.is_empty() and not JourneyGuideCore.achieved(state, goal):
 		_action(list, I18n.t("ui.track.wish"), _track.bind("wish", goal.target))
 	_add_voyage_log(list, false)
+	FieldDesk.VIEWS.handoff.add_pending(self, list)
 	if VoyageLog.entries(state, db, true).size() == VoyageLog.HANDOFFS.size():
 		if JourneyGuideCore.valid(state, db, "city", state.start_city):
 			_action(list, I18n.t("ui.track.review") % _city_name(state.start_city), _track.bind("city", state.start_city))
@@ -3008,8 +3015,14 @@ func _add_pursuits(list: VBoxContainer, enquire: bool) -> void:
 		var key := "ui.track.clue." + opening.get_slice("-", 2)
 		var dest: String = event.when.cities[0]
 		for source in state.leads[opening]:
-			var kind := "read" if state.leads[opening][source] == "record" else "heard"
-			_note(section, I18n.t("ui.track." + kind) % [_city_name(source), _city_name(dest)])
+			for witness in VoyageLog.lead_sources(state, opening, source):
+				var kind := "read" if witness == "record" else "heard"
+				var text := I18n.t("ui.track." + kind) % [_city_name(source), _city_name(dest)]
+				if witness not in ["person", "record"]:
+					var name := I18n.t("ui.soundings.title") if witness == "soundings" else NotebookView.brief(self, "event", witness)
+					if not name.is_empty():
+						text += " · " + I18n.t("ui.notebook.source") % name
+				_note(section, text)
 		if I18n.has(key):
 			_note(section, I18n.t(key))
 		var follow := _action(section, I18n.t("ui.track.track") % I18n.t(event.title), _track.bind("lead", opening))
@@ -3096,7 +3109,7 @@ func _add_voyage_starts(list: VBoxContainer) -> void:
 	var leads: Array[String] = []
 	for event in db.get_table("events"):
 		var id := String(event.id)
-		if not id.begins_with("ev-voyage-") or not id.ends_with("-1") or state.once_fired.get(id, false):
+		if not id.begins_with("ev-voyage-") or not id.ends_with("-1") or VoyageLog.started(state, id):
 			continue
 		var city_id := String(event.when.cities[0])
 		var label := _city_name(city_id) + "   ·   " + I18n.t(event.title)
@@ -4164,7 +4177,7 @@ func _show_next_pending_event() -> bool:
 
 
 func _consequence_completed(ev: Dictionary) -> bool:
-	return bool(ev.get("once", false)) and bool(state.once_fired.get(ev.get("id", ""), false))
+	return bool(ev.get("once", false)) and EventMachine.played(state, ev.get("id", ""))
 
 
 ## Old saves and two branches can queue the same once-only consequence.
@@ -4452,12 +4465,12 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		here_sites.append(here["mentorEvent"])
 	for sid in here_sites:
 		var sev := commission if sid == commission.get("id", "") else db.get_record(String(sid))
-		if sev.is_empty() or (sev.get("once", false) and state.once_fired.get(sev["id"], false)):
+		if sev.is_empty() or (sev.get("once", false) and EventMachine.played(state, sev["id"])):
 			continue
 		if not conditions.evaluate(sev.get("when", {}), state, _ctx()):
 			continue
 		var sbtn := Panels.styled_button(
-			"◆ %s" % I18n.t(sev.get("title", "")), _show_event.bind(sev))
+			"◆ %s" % I18n.t(sev.get("title", "")), _on_site_chosen.bind(str(sid)))
 		sbtn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		_panel.add_child(sbtn)
 

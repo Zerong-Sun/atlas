@@ -54,9 +54,29 @@ def build(lang, rows):
     return target
 
 
+def check_case_table(rows, write):
+    """Keep the player decisions and consequences in the handoff sheet in sync."""
+    path = ROOT / "docs/VOYAGE_HANDOFFS.md"
+    original = path.read_text(encoding="utf-8")
+    head, start, rest = original.partition("<!-- handoff-cases -->")
+    _, end, tail = rest.partition("<!-- /handoff-cases -->")
+    if not start or not end:
+        raise SystemExit(f"Missing handoff table markers in {path}")
+    table = ["| 交接与选择 | 在外地核实 | 回到原城 |", "|---|---|---|"]
+    for line, words in rows.items():
+        title, _, _, _, _, a, proof_a, reply_a, b, proof_b, reply_b = words
+        table.append(f"| {line} · {title} · 甲<br>{a} | {proof_a} | {reply_a} |")
+        table.append(f"| {line} · {title} · 乙<br>{b} | {proof_b} | {reply_b} |")
+    updated = head + start + "\n\n" + "\n".join(table) + "\n\n" + end + tail
+    if updated != original:
+        if not write:
+            raise SystemExit("VOYAGE_HANDOFFS.md is stale. Run tools/lore/handoff_inquiry.py --write")
+        path.write_text(updated, encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="replace only the handoff keys in content/i18n")
+    parser.add_argument("--write", action="store_true", help="refresh handoff keys and the case table in VOYAGE_HANDOFFS.md")
     args = parser.parse_args()
     rows = read()
     ids = set()
@@ -72,6 +92,7 @@ def main():
             assert f"ui.handoff.{line}.{suffix}" in result
         translations[lang] = result
 
+    check_case_table(rows["zh"], args.write)
     mismatches = []
     for lang, result in translations.items():
         path = ROOT / f"content/i18n/{lang}.json"

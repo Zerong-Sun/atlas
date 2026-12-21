@@ -1,6 +1,7 @@
 class_name EventMachine
 extends RefCounted
 
+const Logbook = preload("res://core/world/voyage_log.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 
 ## Picks and resolves events. See docs/CODE_PLAN.md §6.
@@ -16,6 +17,16 @@ func _init(p_db: ContentDb, p_cond: ConditionEvaluator, p_exec: EffectExecutor) 
 	executor = p_exec
 
 
+static func played(state: WorldState, id: String) -> bool:
+	if state.once_fired.get(id, false):
+		return true
+	if not id.begins_with("ev-voyage-"):
+		return false
+	# A legacy finale also closes the opening and all stale branch flags.
+	var opening := "ev-voyage-" + id.get_slice("-", 2) + "-1"
+	return Logbook.started(state, opening) if id == opening else Logbook.completed(state, opening)
+
+
 ## Static city sites and the current traveller's offer share one lookup.
 func site(id: String, state: WorldState) -> Dictionary:
 	if not id.begins_with(Trades.PREFIX):
@@ -29,7 +40,7 @@ func candidates(kind: String, state: WorldState, ctx: Dictionary = {}) -> Array:
 	for e in db.get_table("events"):
 		if e.get("kind", "") != kind:
 			continue
-		if e.get("once", false) and state.once_fired.get(e["id"], false):
+		if e.get("once", false) and played(state, e["id"]):
 			continue
 		if not conditions.evaluate(e.get("when", {}), state, ctx):
 			continue
@@ -108,7 +119,7 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 	# once_fired, but a city screen offering its sites directly bypasses pick —
 	# so re-entering an explored place re-applied its effects. Idempotent ops
 	# (codex, sticker) hid this; `coins` and `days` would have stacked.
-	if ev.get("once", false) and state.once_fired.get(ev.get("id", ""), false):
+	if ev.get("once", false) and played(state, ev.get("id", "")):
 		return EffectExecutor.EffectResult.new()
 
 	if not conditions.evaluate(ch.get("needs", null), state, ctx):

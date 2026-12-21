@@ -51,7 +51,7 @@ static func valid(state: WorldState, db: ContentDb, kind: String, id: String) ->
 			var goal := goal_for(state, db)
 			return goal.get("target") == id and not achieved(state, goal)
 		"lead":
-			return state.leads.has(id) and not state.once_fired.get(id, false) \
+			return state.leads.has(id) and not VoyageLog.started(state, id) \
 				and id.begins_with("ev-voyage-") and id.ends_with("-1") and db.get_record(id).has("when")
 	return false
 
@@ -93,7 +93,7 @@ static func follow_up(state: WorldState, db: ContentDb, conditions: ConditionEva
 			var opening := "ev-voyage-%s-1" % other
 			var scene := VoyageLog.pending(state, db, opening)
 			if scene.is_empty():
-				if state.once_fired.get(opening, false):
+				if VoyageLog.started(state, opening):
 					continue
 				scene = db.get_record(opening)
 			if scene.is_empty():
@@ -161,6 +161,8 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 		if event.is_empty():
 			continue
 		var local_id := String(event.get("id", ""))
+		if local_id.begins_with("ev-voyage-") and EventMachine.played(state, local_id):
+			continue
 		if bool(state.once_fired.get(local_id, false)):
 			if not local_id.begins_with("ev-voyage-"):
 				explored_here = true

@@ -59,6 +59,7 @@ func go(s: WorldState, city: String) -> bool:
 
 
 func play(line: String, suffix: String, way: String) -> void:
+	var before := legs
 	var s := fresh(line, suffix)
 	var event := "ev-voyage-%s-%s" % [line, suffix]
 	var label := event + "/" + way
@@ -77,10 +78,9 @@ func play(line: String, suffix: String, way: String) -> void:
 	check(not Case.act(s, executor, line, reply), label + " no early return")
 	check(s.coins == 0 and s.revealed.get(stop) == 1 and s.revealed.size() == 1, label + " no road spoilers")
 	s = restore(s)
-	if suffix == Case.endings(line)[0]:
-		check(go(s, stop), label + " travel out to " + stop)
-	else:
-		s.city = stop
+	check(Case.destination(s, line) == stop, label + " pending destination")
+	check(go(s, stop), label + " travel out to " + stop)
+	s = restore(s)
 	check(View.available(s) and Case.act(s, executor, line, verify), label + " verify")
 	var count := s.notebook.size()
 	s = restore(s)
@@ -88,17 +88,20 @@ func play(line: String, suffix: String, way: String) -> void:
 	for next in Case.Log.HANDOFFS[line]:
 		var opening := "ev-voyage-%s-1" % next
 		check(JourneyGuide.valid(s, db, "lead", opening), label + " legacy lead " + next)
-		check(not Case.context_key(s, opening, false).is_empty(), label + " meeting")
-	if suffix == Case.endings(line)[0]:
-		check(go(s, start), label + " travel back to " + start)
-	else:
-		s.city = start
+		var matches: bool = next == Case.Log.HANDOFFS[line][1 if way == "b" and Case.STOPS[line].size() == 3 else 0]
+		check(s.leads[opening].has(stop) == matches, label + " witness for " + next)
+		check(Case.context_key(s, opening, false).is_empty() != matches, label + " meeting " + next)
+	check(Case.destination(s, line) == start, label + " pending return")
+	check(go(s, start), label + " travel back to " + start)
+	s = restore(s)
 	var balance := s.coins
 	check(Case.act(s, executor, line, reply), label + " revisit")
 	s = restore(s)
 	check(not Case.act(s, executor, line, reply) and Case.actions(s, line).is_empty(), label + " settled")
 	check(s.notebook.size() == count + 1 and s.coins == balance and Case.seen(s, line, reply), label + " single receipt")
 	check(s.pursuit == {"kind":"free", "id":""} and s.once_fired.size() == 1, label + " no forced tracking or scenes")
+	check(Case.destination(s, line).is_empty() and legs - before >= 2, label + " round trip")
+	print("HANDOFF_CSV ", ",".join([line, suffix, way, start, stop, s.city, str(legs - before), verify, reply]))
 	journeys += 1
 
 
@@ -129,6 +132,7 @@ func _run() -> void:
 	legacy_and_pending()
 	ui_checks()
 	check(Case.STOPS.size() == 36, "complete catalogue")
+	print("HANDOFF_CSV voyage,ending,choice,origin,witness,return,legs,checked,reported")
 	for line in Case.Log.HANDOFFS:
 		for suffix in Case.endings(line):
 			for way in ["a", "b"]:
@@ -266,7 +270,19 @@ func ui_checks() -> void:
 func legacy_and_pending() -> void:
 	var s := fresh("east5", "5ac")
 	s.once_fired["ev-voyage-east6-5bd"] = true
+	var partial := fresh("east5", "5ac")
+	partial.flags["fl-voyage-east6-2b"] = true
+	check(Case.Log.started(partial, "ev-voyage-east6-1") and JourneyGuide.valid(partial, db, "voyage", "ev-voyage-east6-1"), "partial progress resumes")
+	check(Case.act(partial, executor, "east5", "look") and partial.leads.is_empty(), "no invitation to accepted voyage")
+	check(Case.act(partial, executor, "east5", "a"), "accept on partial save")
+	partial.flags["field.handoff.east5.b"] = true
+	partial.city = "tanpiju"
+	check(Case.destination(partial, "east5").is_empty() and Case.actions(partial, "east5").is_empty(), "contradictory choices cannot double settle")
 	var before := s.once_fired.duplicate()
+	var machine := EventMachine.new(db, ConditionEvaluator.new(db), executor)
+	var opening := db.get_record("ev-voyage-east6-1")
+	check(not machine.choose(opening, 0, s, Rng.new(s.seed)).resolved, "terminal-only save cannot replay")
+	check(opening not in machine.candidates(opening.kind, s), "terminal-only save no opening offered")
 	s.active_event = "ev-voyage-east5-5ac"
 	check(not View.available(s) and not Case.act(s, executor, "east5", "ask"), "wait for dismissal")
 	s.active_event = ""

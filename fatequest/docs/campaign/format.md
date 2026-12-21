@@ -46,7 +46,7 @@ node tools/test/run_isolated_godot.mjs tests/smoke_voyage_log.gd
 
 本稿中的对话、收条、作坊习惯和局部纠纷均为故事虚构。索法拉署名一案参考[量绳取材卡](../research/exploration/README.md)，与原有量绳调查可分别完成。题材联系见[交接表](../VOYAGE_HANDOFFS.md)。不能据此推断所有港口的收费制度或真实人物经历。
 
-在项目目录执行下列命令。第一条只校验，第二条从双语稿替换 `ui.handoff.` 和 `ui.field.handoff.` 开头的翻译并清理这两个范围内的旧键。改稿后再跑一次校验和隔离测试。
+在项目目录执行下列命令。第一条只校验，第二条从双语稿替换 `ui.handoff.` 和 `ui.field.handoff.` 开头的翻译并清理这两个范围内的旧键，同时更新[交接表](../VOYAGE_HANDOFFS.md)末尾标记之间的 72 条选择、核实与回访。改稿后再跑一次校验和隔离测试。
 
 ```sh
 python3 tools/lore/handoff_inquiry.py

@@ -328,13 +328,15 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			if e.get("remember", false):
 				state.memory_days["field." + id] = state.days_elapsed
 		"lead":
-			if not Notebook.is_opening(id) or state.once_fired.get(id, false):
+			const Logbook = preload("res://core/world/voyage_log.gd")
+			if not Notebook.is_opening(id) or Logbook.started(state, id) or not val is String or val.is_empty():
+				return false
+			if val in Logbook.lead_sources(state, id, place):
 				return false
 			if not state.leads.has(id):
 				state.leads[id] = {}
-			if state.leads[id].get(place) == val:
-				return false
-			state.leads[id][place] = str(val)
+			if not state.leads[id].has(place):
+				state.leads[id][place] = val
 		"fire_event":
 			state.once_fired[String(val)] = true
 		"journey":

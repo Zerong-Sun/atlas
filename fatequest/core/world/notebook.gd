@@ -86,7 +86,7 @@ static func entries(state: WorldState, db: ContentDb) -> Array:
 	out.reverse()
 	var seen := {}
 	for row in out:
-		seen[_key(row.kind, row.id, row.city)] = true
+		seen[_key(row.kind, row.id, row.city, row.source)] = true
 	var ids := state.once_fired.keys()
 	ids.sort()
 	for id in ids:
@@ -105,8 +105,9 @@ static func entries(state: WorldState, db: ContentDb) -> Array:
 		if not is_opening(opening) or not db.get_record(opening).has("choices"):
 			continue
 		for city in state.leads[opening]:
-			if not seen.has(_key("lead", opening, city)):
-				out.append(entry("lead", opening, city, 0, -1, str(state.leads[opening][city])))
+			var source := str(state.leads[opening][city])
+			if not seen.has(_key("lead", opening, city, source)):
+				out.append(entry("lead", opening, city, 0, -1, source))
 	for fact in SOUNDINGS:
 		if state.flags.get("soundings." + fact, false) and not seen.has(_key("soundings", fact, "")):
 			var city: String = SOUNDINGS[fact]
@@ -125,5 +126,5 @@ static func is_opening(id: String) -> bool:
 	return id.begins_with("ev-voyage-") and id.ends_with("-1") and id.get_slice_count("-") == 4 and not id.get_slice("-", 2).is_empty()
 
 
-static func _key(kind: String, id: String, city: String) -> String:
-	return kind + "/" + id + ("/" + city if kind == "lead" else "")
+static func _key(kind: String, id: String, city: String, source := "") -> String:
+	return kind + "/" + id + ("/" + city + "/" + source if kind == "lead" else "")

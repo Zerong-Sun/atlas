@@ -40,11 +40,11 @@ static func ending(state: WorldState) -> String:
 
 
 static func local_scene(state: WorldState) -> String:
-	if not available(state):
+	if not available(state) or not ending(state).is_empty():
 		return ""
 	var act_number := CITIES.find(state.city) + 1
 	if act_number == 1:
-		return PREFIX + "1" if not state.once_fired.get(PREFIX + "1", false) and branch(state).is_empty() else ""
+		return PREFIX + "1" if not EventMachine.played(state, PREFIX + "1") and branch(state).is_empty() else ""
 	for step in (ENDINGS if act_number == 5 else [str(act_number) + "a", str(act_number) + "b"]):
 		if state.flags.get(FLAG + step, false) and not state.once_fired.get(PREFIX + step, false):
 			return PREFIX + step
@@ -122,9 +122,9 @@ static func testimony(state: WorldState) -> Array:
 		"chamba":
 			if not end.is_empty():
 				var news := ["after_" + end]
-				if seen(state, "puppet") or not state.once_fired.get("ev-voyage-south1-1", false):
+				if seen(state, "puppet") or not EventMachine.played(state, "ev-voyage-south1-1"):
 					news.append("puppet")
-				if seen(state, "boatwoman") or not state.once_fired.get("ev-voyage-south2-1", false):
+				if seen(state, "boatwoman") or not EventMachine.played(state, "ev-voyage-south2-1"):
 					news.append("boatwoman")
 				return news
 			if not local_scene(state).is_empty():
@@ -209,11 +209,11 @@ static func act(state: WorldState, executor: EffectExecutor, action: String) -> 
 			_note(effects, action)
 			if action in ["puppet", "boatwoman"]:
 				var opening := "ev-voyage-south1-1" if action == "puppet" else "ev-voyage-south2-1"
-				if not state.once_fired.get(opening, false):
+				if not EventMachine.played(state, opening):
 					if not state.leads.get(opening, {}).has(state.city):
 						effects.append({"op":"lead", "id":opening, "value":PREFIX + ending(state), "reason":"east-news"})
 					effects.append({"op":"reveal_city", "value":"mien" if action == "puppet" else "samara", "reason":"east-news"})
-			elif action in ["raftsman", "gesture", "frame", "arrivals"] and not state.once_fired.get(PREFIX + "1", false):
+			elif action in ["raftsman", "gesture", "frame", "arrivals"] and not EventMachine.played(state, PREFIX + "1"):
 				if not state.leads.get(PREFIX + "1", {}).has(state.city):
 					effects.append({"op":"lead", "id":PREFIX + "1", "value":"person", "reason":"east-news"})
 				effects.append({"op":"reveal_city", "value":"kinsay", "reason":"east-news"})
