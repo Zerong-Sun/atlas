@@ -77,7 +77,7 @@ source_rev: 33088fc302d9
 status: translated
 translator: 人工校译
 notes: >
-  行纪腔，非现代白话。「你须知道」是 Yule 的招牌句式，中译须保留；
+  刺桐旧译以「你须知道」对应 Yule 的原句。新写对白遵循当前文本要求。
   Christendom 作「基督教国」不作「西方」。
 stamps:
   ev.zayton.entry.title: 4904400daea2

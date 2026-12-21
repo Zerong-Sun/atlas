@@ -1,11 +1,46 @@
 # 远行之书 · The Book of Far Roads · 二维剧情开发版
 
+## 游戏定位
+
+**正式历史定位**　13至15世纪的亚非欧世界（1253—1453）
+
+**英文**　Afro-Eurasia, 1253–1453
+
+**游戏时代名称**　大旅行时代 · The Age of Great Journeys
+
+### 游戏简介
+
+《远行之书》是一款以13至15世纪亚非欧世界为背景的开放世界旅行叙事 RPG。
+
+从江南的运河到撒马尔罕的集市，从波斯湾的商港到东非的珊瑚海岸，沿着商队、使节、朝圣者与水手走过的道路，探索不同的文明，结识陌生的人，书写属于自己的旅行史。
+
+### 历史与叙事
+
+**整个游戏在历史观上可以采用全球史的视角，在叙事上采用旅行者的视角，在时间上尊重各个文明自身的历史分期。**
+
+1253—1453 这两百年是游戏的历史取材范围。“大旅行时代”是本作的文学称呼。各地有自己的历史时间线、纪年方式、政治变化和文化记忆。一地发生的大事，传到远方需要时间，对不同地方的人也有不同的意义。
+
+### 游戏开场白
+
+> **公元1253年至1453年。**
+>
+> 草原上的驿马日夜兼程，印度洋上的船只等待季风。
+>
+> 泉州的商人听说过遥远的非洲，开罗的学者读过来自东方的书，撒马尔罕的集市上回荡着十几种语言。
+>
+> 有人为黄金远行，有人为信仰远行，有人奉命出使，有人只想看看故乡之外的世界。
+>
+> 这是一个风帆与驼铃的时代。
+>
+> 而你的故事，即将开始。
+
+[设计总纲](docs/GDD.md) · [四阶段执行计划](docs/EXPLORATION_PLAN.md) · [远行交接与补写](docs/VOYAGE_HANDOFFS.md) · [史料与玩法参考](docs/research/EXPLORATION_SOURCES.md)
+
 **[V4.0 开发版 · 探索 P1](docs/V4_P1_ACCEPTANCE.md)**　进城选「调查」。在杭州和阿萝学船歌，在刺桐叠图或分辨三船的应声。也可独自查一篓瓷碗、替陈满捎信，或在 36 条远行收尾后查证、回访。出城时展开「其他安排」可按日做工、随队理货或等候。
 
 **[V4.0 开发版 · 探索 P0](docs/V4_P0_ACCEPTANCE.md)**　城内打开笔记本，按日期、地点或标题查阅故事、线索和选择。新故事自动记录，想改道时再切换追踪。线路不明可问路，偏航后会重新计算返程。
 
-**一款中世纪欧亚旅行开放世界（1253–1453）。** 占卜不是查看结果的按钮，而是你的
-移动方式、资源系统与叙事之笔。计划上架 Steam 与 App Store。
+以下为当前 Godot 开发版说明。开场白为文案定稿，运行时接入另行验证。计划上架 Steam 与 App Store。
 
 > **本目录是 Godot 版——现行且唯一在维护的实现。** 初代网页版（静态 HTML/JS/PWA）
 > 已归档在 [`archive/web-version/`](archive/web-version/)，所有旧分支版本与恢复方式见
@@ -104,7 +139,7 @@ fatequest/
 | [`docs/PLAN.md`](docs/PLAN.md) | 下一步具体怎么做、做到什么算完、怎么验 |
 | [`docs/FATEQUEST_ENGINE_REQUIREMENTS.md`](docs/FATEQUEST_ENGINE_REQUIREMENTS.md) | **引擎、数据、七系统、文本、美术、排期、风险与发布验收总需求** |
 | [`docs/FATEQUEST_ENGINE_AUDIT_2026-07-31.md`](docs/FATEQUEST_ENGINE_AUDIT_2026-07-31.md) | 本轮剧情接线、文本、资源与测试结果 |
-| [`docs/ROADMAP.md`](docs/ROADMAP.md) | 阶段顺序（P0–P7 已闭环） |
+| [`docs/ROADMAP.md`](docs/ROADMAP.md) | 探索阶段顺序与历史交付记录 |
 | [`docs/GDD.md`](docs/GDD.md) | 游戏设计文档 |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · [`CODE_PLAN.md`](docs/CODE_PLAN.md) · [`DATA_MODEL.md`](docs/DATA_MODEL.md) | 架构 · 内核规格 · 数据模型 |
 | [`docs/archive/AUDIT_2026-07.md`](docs/archive/AUDIT_2026-07.md) | 六方面验证报告与修复清单 |
@@ -112,7 +147,7 @@ fatequest/
 | [`docs/LORE_PIPELINE.md`](docs/LORE_PIPELINE.md) · [`L10N_PLAN.md`](docs/L10N_PLAN.md) | 语料接入 · 多语言 |
 | [`docs/ASSETS_REQUIREMENTS.md`](docs/ASSETS_REQUIREMENTS.md) | **素材总索引**（美术+音频+文本） |
 | [`docs/ART_REQUIREMENTS.md`](docs/ART_REQUIREMENTS.md) · [`assets/art/ART_TODO.md`](assets/art/ART_TODO.md) | 美术需求与缺口 |
-| [`docs/TEXT_REQUIREMENTS.md`](docs/TEXT_REQUIREMENTS.md) · [`STORY_REQUIREMENTS.md`](docs/STORY_REQUIREMENTS.md) | 文本库存与 T1–T6 规格（已闭环） |
+| [`docs/TEXT_REQUIREMENTS.md`](docs/TEXT_REQUIREMENTS.md) · [`VOYAGE_HANDOFFS.md`](docs/VOYAGE_HANDOFFS.md) | 文本库存、剧情交接与下一轮补写 |
 | [`docs/AUDIO_PLAN.md`](docs/AUDIO_PLAN.md) · [`assets/audio/MANIFEST.md`](assets/audio/MANIFEST.md) | 配乐规划与清单 |
 | [`archive/README.md`](archive/README.md) | 旧分支版本、最终提交与恢复方式 |
 

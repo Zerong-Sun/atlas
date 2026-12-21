@@ -11,7 +11,42 @@
 
 下载与发布说明：[FateQuest v3.3.0 里程碑体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v3.3.0) · [诸象 Atlas 桌面 v0.2.2](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-v0.2.2) · [诸象 Atlas Android v0.1.1](https://github.com/Zerong-Sun/atlas/releases/tag/atlas-mobile-v0.1.1)。请下载发布页的运行包；Source code 是源码归档。
 
-## FateQuest（主 · Godot）
+## 远行之书 · The Book of Far Roads（FateQuest · Godot）
+
+**正式历史定位**　13至15世纪的亚非欧世界（1253—1453）
+
+**英文**　Afro-Eurasia, 1253–1453
+
+**游戏时代名称**　大旅行时代 · The Age of Great Journeys
+
+《远行之书》是一款以13至15世纪亚非欧世界为背景的开放世界旅行叙事 RPG。
+
+从江南的运河到撒马尔罕的集市，从波斯湾的商港到东非的珊瑚海岸，沿着商队、使节、朝圣者与水手走过的道路，探索不同的文明，结识陌生的人，书写属于自己的旅行史。
+
+### 历史与叙事
+
+**整个游戏在历史观上可以采用全球史的视角，在叙事上采用旅行者的视角，在时间上尊重各个文明自身的历史分期。**
+
+1253—1453 这两百年是游戏的历史取材范围。“大旅行时代”是本作的文学称呼。各地有自己的历史时间线、纪年方式、政治变化和文化记忆。一地发生的大事，传到远方需要时间，对不同地方的人也有不同的意义。
+
+<details>
+<summary>游戏开场白</summary>
+
+> **公元1253年至1453年。**
+>
+> 草原上的驿马日夜兼程，印度洋上的船只等待季风。
+>
+> 泉州的商人听说过遥远的非洲，开罗的学者读过来自东方的书，撒马尔罕的集市上回荡着十几种语言。
+>
+> 有人为黄金远行，有人为信仰远行，有人奉命出使，有人只想看看故乡之外的世界。
+>
+> 这是一个风帆与驼铃的时代。
+>
+> 而你的故事，即将开始。
+
+</details>
+
+[游戏定位与设计](fatequest/docs/GDD.md) · [下一阶段探索计划](fatequest/docs/EXPLORATION_PLAN.md) · [36 条远行交接表](fatequest/docs/VOYAGE_HANDOFFS.md)
 
 **当前开发方向是二维剧情。** 从杭州开局，点「远行 · 水上的九句话」开始第一条五城线。当前有 155 个地点、301 条路线和 36 条五城故事。3D 原型在独立分支 `codex/fatequest-3d`。
 

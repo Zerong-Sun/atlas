@@ -1,8 +1,8 @@
 # 需求与交付索引
 
-**2026-12-20 · Godot 4.7.1 · 二维剧情开发版**
+**2026-12-21 · Godot 4.7.1 · 二维剧情开发版**
 
-从[制作清单](STORY_PRODUCTION.md)开始，按[逐线复核](STORY_ROUTES.md)与[地点素材](STORY_CITY_ASSETS.md)分配工作。提交和分支见[整理记录](REPOSITORY_2026-12-20.md)。
+下一阶段从[游戏定位](GDD.md#0-游戏定位)和[探索计划](EXPLORATION_PLAN.md)开始。故事接续查[交接与补写表](VOYAGE_HANDOFFS.md)，新材料查[取材卡](research/EXPLORATION_SOURCES.md)。已有内容见[制作清单](STORY_PRODUCTION.md)、[逐线复核](STORY_ROUTES.md)与[地点素材](STORY_CITY_ASSETS.md)。提交和分支见[整理记录](REPOSITORY_2026-12-20.md)。
 
 本文是工作区整理后的入口页，用来区分“当前可执行文档”和“历史记录”，避免把旧计划误当成待办。
 

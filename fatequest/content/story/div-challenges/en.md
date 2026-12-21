@@ -657,7 +657,7 @@ Choose a dilemma, then a response. Tap a selected card to remove it. Submit for 
 
 ## lesson.stage.tip_reading
 
-Separate what happened from what the guest can still do.
+Pick one card for the guest's trouble and one for what they ask of you.
 
 ## games.accept
 
@@ -865,7 +865,7 @@ A Zayton boatman cups the dice. “The junk can wait for wind. The sampan cannot
 
 ## reading.action
 
-How does that card change the story?
+Read the pair together. The first card shows what happened and the second shows what the guest intends to do.
 
 ## reading.case0
 
@@ -873,7 +873,7 @@ How does that card change the story?
 
 ## reading.case1
 
-“Last night the dye house roof fell in the storm. The apprentices ask if they should return at dawn. I want to give them hope.”
+“A beam broke at the dye house in last night's storm. The apprentices want to know if they should come back in the morning. I'd like to give them some hope.”
 
 ## reading.case2
 
@@ -885,27 +885,27 @@ Dilemma
 
 ## reading.hint
 
-Make one sentence of your pair and read it back to the guest.
+Read the guest’s words again and start with the difficulty they face.
 
 ## reading.inspect
 
-Study the lantern, the hands and the path. What is each figure doing?
+I look at the hands first. Look at what each person is holding or doing.
 
 ## reading.intro
 
-Listen for what each guest asks of you.
+In my shop people often tell me a long story before they get round to what they need.
 
 ## reading.next0
 
-He wants to look alone. Who carries a lantern?
+He wants to walk the dyke alone. Look for something to light his way.
 
 ## reading.next1
 
-He wants hope. Who pours water at night?
+The apprentices need a reason to come back tomorrow. He wants to show them there's still work to do.
 
 ## reading.next2
 
-He wants peace. Who is calming a beast?
+He's afraid his men will break down the door. Look for someone who can calm a wild beast.
 
 ## reading.second
 
@@ -917,31 +917,31 @@ Listen to the request once more.
 
 ## reading.tease
 
-Would the guest recognise their concern?
+Hear the guest out. If you're unsure, ask for a little more.
 
 ## reading.why0
 
-The Moon’s dim path echoes the conflicting letters. The Hermit raises a lantern to investigate alone.
+The conflicting dates leave the way as uncertain as the path on the Moon. The Hermit sets off alone with a lamp, just as the guest intends.
 
 ## reading.why1
 
-Lightning splits the Tower like the sudden collapse. Under the Star, someone still waters the ground for tomorrow.
+Lightning strikes the Tower, much as last night's storm broke the beam at the dye house. The figure on the Star waters the ground. The dyer wants his apprentices to help him save the flowers in the yard.
 
 ## reading.why2
 
-The Wheel turns like prices. On Strength, gentle hands steady a lion, just as the merchant hopes to calm the crew.
+The price of silk has fallen in a turn of the Wheel of Fortune. On Strength, a woman rests her hands gently on a lion. The merchant hopes to calm his men with just as light a touch.
 
 ## reading.wrong0
 
-The letters disagree. Where is the path hard to see?
+The shipper says the third, the letter says the fifteenth. He can't tell when the ship sails.
 
 ## reading.wrong1
 
-Which image shows the sudden destruction of his workshop?
+Last night's storm broke a beam at the dye house. Find the card that shows a disaster like that.
 
 ## reading.wrong2
 
-Look at the change in fortune. What keeps turning?
+Silk that bought two sacks of pepper last month won't buy half a sack today. Start with a card that shows fortunes turning.
 
 ## games.capacity
 
@@ -1189,11 +1189,11 @@ Ask the guest
 
 ## reading.clue2
 
-“Force won’t work. Father tamed horses without a whip.”
+“The harder I push, the angrier they get. My father tamed horses without a whip.”
 
 ## reading.farewell
 
-By midnight the guests have left a lamp, a sprig of flowers and a quiet roll of silk.
+Late that night the guest returns from the dyke. He sets the lamp back on the counter and fills it with oil.
 
 ## challenge.ui.moving_rule
 

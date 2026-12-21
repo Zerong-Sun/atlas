@@ -12,47 +12,47 @@ Master Zhou
 
 ## lesson.mentor.zhou.trait
 
-Patient wit
+Teacher of the Changes
 
 ## lesson.mentor.zhou.intro
 
-No need to race to an answer. Settle in and study the clues; they will not complain if you take your time.
+Here’s a sheet of paper. Put a mark where you start.
 
 ## lesson.mentor.zhou.tease
 
-An impressively confident move. Confidence earns no points, though. Look once more.
+It's easy to miss a detail. Go over them in the same order.
 
 ## lesson.mentor.zhou.support
 
-Leave the ending aside. Read this one detail clearly; the next step will be easier.
+Let’s check it together from the start.
 
 ## lesson.mentor.zhou.win
 
-That was more than luck. You have learned to pause and observe. Good.
+I'll keep this page to show the new pupil tomorrow.
 
 ## lesson.mentor.zhou.retry
 
-Lay it out again. An old puzzle can still reveal something new.
+Use the blank side. You can check against your marks on the front.
 
 ## lesson.mentor.zhou.chat
 
-Once I copied the lines upside down. My teacher said nothing; he handed me the book upside down.
+I copied my first hexagram upside down. My teacher turned the book round and said, “There. Now they match.”
 
 ## lesson.mentor.zhou.hint
 
-A good question. Admitting you missed a detail beats pretending you understood.
+Circle the bit you weren't sure of so you can check it later.
 
 ## lesson.mentor.zhou.action
 
-Yes. Your eyes are catching up with your hands. Continue.
+That's as far as I've got in my notes. Go on.
 
 ## lesson.mentor.zhou.round
 
-This layer is sound. Do not race ahead on the next.
+Keep those marks. Start a fresh line for the next round.
 
 ## lesson.mentor.zhou.inspect
 
-The tools remind you to pause. You still do the thinking.
+I put those dots in the margin. I add one whenever a pupil skips from one line to the other.
 
 ## lesson.mentor.lin.name
 
@@ -60,47 +60,47 @@ Master Lin
 
 ## lesson.mentor.lin.trait
 
-Exacting, but fair
+Tutor at the study
 
 ## lesson.mentor.lin.intro
 
-Look at the connections before moving. My desk has room for mistakes, but not for vague reasoning.
+Pick one spot to watch. I'll want you to show me what changed.
 
 ## lesson.mentor.lin.tease
 
-Are you trying to change the desk along with the answer? Check what that move affected.
+Leave the rest alone. Check the spot you touched last.
 
 ## lesson.mentor.lin.support
 
-Pause. Follow one connection at a time. You are trying to watch too many things at once.
+Cover the rest with your hand for a moment. Just look here.
 
 ## lesson.mentor.lin.win
 
-Acceptable. Remember the reasoning; it is worth more than my praise.
+That's right. Write the steps in the margin for next time.
 
 ## lesson.mentor.lin.retry
 
-We have enough paper. Start again and keep what you discovered.
+Keep this sheet. Put the two attempts side by side to see where they differ.
 
 ## lesson.mentor.lin.chat
 
-They call me difficult. Keep the figures clear and I will even forgive cold tea.
+A pupil stayed behind yesterday insisting I'd missed a stroke. I counted three times. This morning I fixed every copy in the class.
 
 ## lesson.mentor.lin.hint
 
-Separate the target from the current state. Then check exactly what this move changes.
+Show me where you'd make a change, then compare it with the hint.
 
 ## lesson.mentor.lin.action
 
-Note what changed, not merely where you touched.
+Check the spot beside it. Did that change too?
 
 ## lesson.mentor.lin.round
 
-The reasoning holds. Take that patience into the next round.
+That one checks out. Start fresh on the next one.
 
 ## lesson.mentor.lin.inspect
 
-Each diagram and instrument has its own reading convention. Ornament cannot check your work.
+I copy diagrams onto thin paper. Hold two sheets up to the light and even a missing stroke shows.
 
 ## lesson.mentor.jin.name
 
@@ -108,47 +108,47 @@ Granny Jin
 
 ## lesson.mentor.jin.trait
 
-Sharp tongue, soft heart
+Forty years reading temple lots
 
 ## lesson.mentor.jin.intro
 
-Loosen your grip. Are you here to read the sticks or shake my tube to pieces?
+Three rounds today. Take a good look each time. You won't get the answer out of me.
 
 ## lesson.mentor.jin.tease
 
-Oh dear. Even the temple cat closed its eyes for that one. Try again.
+Quick hands, I’ll give you that. Wait till you’re sure this time.
 
 ## lesson.mentor.jin.support
 
-No hurry. I can wait. Take a breath and watch just the part that matters.
+Oh, come here. Pull your stool over and I'll show you.
 
 ## lesson.mentor.jin.win
 
-Now that looks right. If someone rushes you, tell them Granny taught you to take your time.
+That's all three. Someone's waiting. Take that cake on the table before you go. It'll go hard when it cools.
 
 ## lesson.mentor.jin.retry
 
-Good to see you back. The tube survived, and I am not raising the fee.
+Another go? I can close up a little later. Your stool’s behind you.
 
 ## lesson.mentor.jin.chat
 
-I remember every captain who dismissed the sticks. They rarely remembered an umbrella either.
+That captain always grumbles about how long I take. Last time it rained, he moved my stall under the eaves and waited out in the wet.
 
 ## lesson.mentor.jin.hint
 
-Do not wrestle with it. Notice the shapes in front of you before choosing an answer.
+I'll show you this step. Try the rest yourself.
 
 ## lesson.mentor.jin.action
 
-There. You do listen after all.
+Rest your elbow on the table. Your arm won’t tire so fast.
 
 ## lesson.mentor.jin.round
 
-Steady at last. Do not let a little praise send the next one flying.
+That one counts. Rest your hand a moment before the next.
 
 ## lesson.mentor.jin.inspect
 
-This tube has been with me for decades. It decides nothing for you; it invites an overlooked thought.
+I sewed that cloth round the base of my lot tube. The tea seller next door said I woke his grandson every morning I opened up.
 
 ## lesson.mentor.sahl.name
 
@@ -156,47 +156,47 @@ Sahl
 
 ## lesson.mentor.sahl.trait
 
-Dry humor, precise marks
+Teacher of geomancy and arithmetic
 
 ## lesson.mentor.sahl.intro
 
-There are many grains of sand and few rules. Let us keep it that way.
+I make a mark each time I finish a count. That way I can pick up where I left off if someone calls.
 
 ## lesson.mentor.sahl.tease
 
-The sand has not secretly moved. I can vouch for it. Count again.
+I'll move my hand. Count back from the other end and compare.
 
 ## lesson.mentor.sahl.support
 
-Forget the whole tray for a moment. Work through one row. The rest can wait.
+You keep counting. I'll write it down.
 
 ## lesson.mentor.sahl.win
 
-Clear and economical. The tray appreciates that answer. So do I.
+The counts agree. We can smooth the sand now.
 
 ## lesson.mentor.sahl.retry
 
-Smooth it out and begin again. Keep the method; leave the mistake.
+I'll count from the right this time. You start on the left.
 
 ## lesson.mentor.sahl.chat
 
-A student asked for my costliest tool. I said: the patience to count again.
+I taught a boy to count with date stones. He always got one more than I did. He was counting the one in his mouth.
 
 ## lesson.mentor.sahl.hint
 
-Compare one part at a time. A finished row need not distract you from the next.
+Keep the ones you've counted apart from the rest.
 
 ## lesson.mentor.sahl.action
 
-I saw that mark. Keep checking.
+Jot that number down. You'll want it for the next step.
 
 ## lesson.mentor.sahl.round
 
-This arrangement works. Test your method on the next.
+Leave this count at the edge. Clear the middle for the next one.
 
 ## lesson.mentor.sahl.inspect
 
-A sand tray can be smoothed and redrawn. Practice should allow revision too.
+I cut that groove round the tray. My sleeve pushes the sand into it and saves me sweeping the table.
 
 ## lesson.mentor.mira.name
 
@@ -204,47 +204,47 @@ Mira
 
 ## lesson.mentor.mira.trait
 
-Patient with people, exact with scales
+Chart teacher at the observatory
 
 ## lesson.mentor.mira.intro
 
-I brought exercises from several chart traditions. Use the scale on this page; keep their conventions distinct.
+Look over the marks you need. Last time someone mixed up the symbols on two charts.
 
 ## lesson.mentor.mira.tease
 
-A stylish move, but the target is still elsewhere. Check it once more?
+Before you change anything, compare the marks you have with the ones you need.
 
 ## lesson.mentor.mira.support
 
-Follow one change at a time. After each move, check what happened elsewhere.
+Let me bring the lamp closer.
 
 ## lesson.mentor.mira.win
 
-Aligned! That patience is more dependable than my brass ruler.
+Every mark matches. I'll use yours for my copy today.
 
 ## lesson.mentor.mira.retry
 
-The chart is still here. Refill your patience and try again.
+Start with a different mark this time. Save the hardest one for last.
 
 ## lesson.mentor.mira.chat
 
-I once argued over half a division all evening. It turned out my lamp was casting a crooked shadow.
+My teacher and I argued over half a division till the lamp ran low. I moved the lamp and the shadow shifted half a division.
 
 ## lesson.mentor.mira.hint
 
-Compare the target and current values, then check what a single move changes.
+After this step, look for another mark that changed with it.
 
 ## lesson.mentor.mira.action
 
-That detail is noted. Do not overlook the other one.
+Work back from the last change to spot the difference.
 
 ## lesson.mentor.mira.round
 
-Beautifully aligned. On to the next chart.
+This one matches. Check which marks you need on the new one.
 
 ## lesson.mentor.mira.inspect
 
-Keep scales, symbols and positions distinct. These combination puzzles were designed for practice.
+My brass rule has a chipped corner. I carved a flower by the second mark so I remember to measure from there.
 
 ## lesson.mentor.bjorn.name
 
@@ -252,47 +252,47 @@ Bjorn
 
 ## lesson.mentor.bjorn.trait
 
-Few words, earned praise
+Woodcarver
 
 ## lesson.mentor.bjorn.intro
 
-Look past the wood grain to the cuts. Remember the pairs. No need to rush.
+Find two matching carvings and remember their places before you turn the tiles over.
 
 ## lesson.mentor.bjorn.tease
 
-Those pieces may be cousins. They are not twins.
+Remember both spots. When a match turns up, you'll know where to look.
 
 ## lesson.mentor.bjorn.support
 
-Pause. Remember one pair. That is enough. Then the next.
+Remember the tile you just turned over.
 
 ## lesson.mentor.bjorn.win
 
-Good. Steady hands, steady eyes. You could teach the next learner.
+All four pairs. I'll carve two more tomorrow.
 
 ## lesson.mentor.bjorn.retry
 
-The wood can take it. Try again.
+Same layout. Start with a pair you know.
 
 ## lesson.mentor.bjorn.chat
 
-I kept the first stave I ruined. It levels my table nicely.
+My first spoiled carving is still at home. Just the right thickness to steady the table.
 
 ## lesson.mentor.bjorn.hint
 
-Remember the shape and its place. A name alone will not find the stave.
+The tiles are face up. Remember the row.
 
 ## lesson.mentor.bjorn.action
 
-Look clearly before you reach.
+Remember the last two spots together.
 
 ## lesson.mentor.bjorn.round
 
-A pair. Keep it in mind.
+That's a pair. Find the next one.
 
 ## lesson.mentor.bjorn.inspect
 
-These practice pieces borrow the shapes of carvings. The matching game is not an ancient ritual.
+I sanded the backs smooth. One had a knot the children could pick out by touch.
 
 ## lesson.mentor.nadir.name
 
@@ -300,47 +300,47 @@ Nadir
 
 ## lesson.mentor.nadir.trait
 
-A storyteller by lamplight
+Lamp keeper
 
 ## lesson.mentor.nadir.intro
 
-Tonight, do not rush to explain. Hold what you see as gently as a lamp.
+On night watch I know a boat by its lamp and the reflection. See if you can spot two things that go together.
 
 ## lesson.mentor.nadir.tease
 
-Your memory took a side street. The lamp is still over here. Come back and look.
+Think back to when you saw it. What else was there?
 
 ## lesson.mentor.nadir.support
 
-Remember one outline first. A long story can be told one sentence at a time.
+I'll mind the lamp. You'll want both hands free.
 
 ## lesson.mentor.nadir.win
 
-You brought the scattered pieces home. Tonight the lamp stays lit a little longer for you.
+Nearly dawn. I’ll sketch what we saw tonight while I still remember it.
 
 ## lesson.mentor.nadir.retry
 
-Turn the page again. A second reading often reveals a different detail.
+I'll trim the wick. That should get the shadow out of your way.
 
 ## lesson.mentor.nadir.chat
 
-Someone asked for the correct answer to a dream. I gave them blank paper to record what they had seen.
+Last night I dreamt I was in a leaky boat. I woke to a drip from the roof landing right on my forehead.
 
 ## lesson.mentor.nadir.hint
 
-Give neighboring shapes a short story. Include their positions in it.
+When you look at the hint, take in the squares around it too.
 
 ## lesson.mentor.nadir.action
 
-Keep that small light. Now the next.
+If you lose the spot, think which edge it was closest to.
 
 ## lesson.mentor.nadir.round
 
-The fragments connect. Let us read another page.
+The water's still. When the next drop falls, watch the squares around it.
 
 ## lesson.mentor.nadir.inspect
 
-Lamplight and reflections invite wandering thoughts. We are practicing observation, not writing verdicts on the future.
+There's a white speck in the bottom of this bowl. On my first watch I took it for a star. It was still there at noon.
 
 ## lesson.mentor.beatrice.name
 
@@ -348,47 +348,47 @@ Beatrice
 
 ## lesson.mentor.beatrice.trait
 
-A merchant widow with a quick wit
+A merchant’s widow
 
 ## lesson.mentor.beatrice.intro
 
-Choosing cards is like bargaining: you cannot take everything. Decide what your three places are worth.
+I've left room for three cards. Check what you need at the end before you lay the first one down.
 
 ## lesson.mentor.beatrice.tease
 
-A lively hand! Unfortunately, liveliness will not settle the bill. Check the totals.
+I take returns. Tap the card you want to give back.
 
 ## lesson.mentor.beatrice.support
 
-No need to replace the whole hand. Find what you have too much of and what is missing.
+Let's lay the cards out together.
 
 ## lesson.mentor.beatrice.win
 
-Lovely. If this were a negotiation, I would sit on your side.
+Next time someone comes to me for advice, I'd like you to sit in.
 
 ## lesson.mentor.beatrice.retry
 
-A fresh hand. I have survived worse bargains and recovered.
+I've laid the cards out again. Start with one you're sure you'll need.
 
 ## lesson.mentor.beatrice.chat
 
-I teach choices, returns and costs. Deciding for you would cost extra, and I do not take that commission.
+My husband used to send me in to bargain for cloth. One cough from the doorway meant the shop next door was a tenth cheaper.
 
 ## lesson.mentor.beatrice.hint
 
-Each card brings two contributions. Watch both, not just the one you like.
+Each card has two pictures. Trade one away and you lose both.
 
 ## lesson.mentor.beatrice.action
 
-Taking this one means leaving another. Good. Keep weighing the choice.
+When you swap cards, account for both symbols you took away.
 
 ## lesson.mentor.beatrice.round
 
-That hand balances. I will be watching the next one closely.
+I've cleared the table for you. Pick a fresh hand this time.
 
 ## lesson.mentor.beatrice.inspect
 
-The back keeps a secret; the face offers clues. Our symbol counts turn choosing into a puzzle.
+I put two pictures on each card. I used to sell remnants that way. If you wanted one piece, you had to buy its neighbor too.
 
 ## lesson.mentor.selma.name
 
@@ -396,47 +396,47 @@ Selma
 
 ## lesson.mentor.selma.trait
 
-Warm chatter, sharp eyes
+Coffeehouse keeper
 
 ## lesson.mentor.selma.intro
 
-Do not drink yet. That little landscape in the cup could keep us talking all afternoon.
+Take a good look at those six flecks of coffee. Find them again after I give the cup a quarter turn to the right.
 
 ## lesson.mentor.selma.tease
 
-You remembered the little path outside the cup. It has not grown legs, you know.
+The cup turned, but the two flecks that touched are still together. See if you've split them up.
 
 ## lesson.mentor.selma.support
 
-Take your time. Start with the marks near the rim. No need to swallow the whole picture at once.
+Here, turn my empty cup alongside it.
 
 ## lesson.mentor.selma.win
 
-Such careful eyes! Now I can safely step away to refill the coffee.
+All six. I'll save this cup for my sister. She always mixes up left and right.
 
 ## lesson.mentor.selma.retry
 
-Another look. We have plenty of time to talk.
+Let's start at the rim. Remember the topmost fleck first this time.
 
 ## lesson.mentor.selma.chat
 
-Guests always see a bird in the grounds. I sometimes see the bill they forgot to pay.
+A regular promised to pay when the bird at the bottom of his cup flew away. I've washed his cup myself ever since.
 
 ## lesson.mentor.selma.hint
 
-Turn the cup and the relationships remain. Hold on to one small cluster of neighboring marks.
+There's the pattern again. What was at the top left goes to the top right.
 
 ## lesson.mentor.selma.action
 
-Got that one? Good. I will try not to interrupt.
+Count again. There should be six marks in all.
 
 ## lesson.mentor.selma.round
 
-You read this cup clearly. A different angle for the next.
+That's right. Give the next cup a quarter turn to the right too.
 
 ## lesson.mentor.selma.inspect
 
-Coffee leaves the grounds; our eyes connect the shapes. Looking again is more fun than rushing to a conclusion.
+I give beginners a cup with a handle. Watch the handle and you can tell how far the cup has turned.
 
 ## lesson.stage.talk
 
@@ -472,15 +472,15 @@ Ready
 
 ## lesson.stage.mood_tease
 
-Raised eyebrow
+Check again
 
 ## lesson.stage.mood_support
 
-Encouraging
+Practice together
 
 ## lesson.stage.mood_win
 
-Impressed
+Lesson complete
 
 ## lesson.stage.mood_chat
 
@@ -488,11 +488,11 @@ Talking
 
 ## lesson.stage.mood_action
 
-Watching
+Practicing
 
 ## lesson.stage.mood_hint
 
-A clue
+Next step
 
 ## lesson.stage.mood_retry
 
@@ -500,11 +500,11 @@ Fresh start
 
 ## lesson.stage.mood_round
 
-A nod
+Next round
 
 ## lesson.stage.mood_inspect
 
-Tools and stories
+Tools
 
 ## lesson.stage.tip_cast
 
@@ -512,7 +512,7 @@ Read each face before combining the result.
 
 ## lesson.stage.tip_parity
 
-One row first: odd leaves one dot; even leaves two.
+Count each row separately. Leave one dot for odd and two for even.
 
 ## lesson.stage.tip_rings
 
@@ -524,7 +524,7 @@ Find an adjacent open cell, then check the route to both markers.
 
 ## lesson.stage.tip_memory
 
-Remember the positions of one pair before the next.
+Remember where one pair lies before looking for the next.
 
 ## lesson.stage.tip_trace
 
@@ -536,7 +536,7 @@ Compare all four totals to find the excess and the shortage.
 
 ## lesson.stage.tip_cycle
 
-One move affects two places. Follow the link first.
+A move changes two places. Follow the line to the other one.
 
 ## lesson.stage.tip_numbers
 
@@ -544,4 +544,4 @@ Add the selected values, then find the gap to the target.
 
 ## lesson.stage.tip_timing
 
-Slow down. The hint button can remove the timing requirement.
+Press Steady when the pointer reaches the gold band. A hint removes the timing limit.

@@ -7,113 +7,113 @@ voice: lesson
 
 stamps:
   lesson.mentor.zhou.name: 9482c4125efb
-  lesson.mentor.zhou.trait: 83f5c07cafe6
-  lesson.mentor.zhou.intro: af6bd8790cc5
-  lesson.mentor.zhou.tease: a551daca5375
-  lesson.mentor.zhou.support: 32aae4c000b3
-  lesson.mentor.zhou.win: f73fca0558cc
-  lesson.mentor.zhou.retry: 4fce1296abe3
-  lesson.mentor.zhou.chat: 540e62b853e0
-  lesson.mentor.zhou.hint: 15fd2c2488ac
-  lesson.mentor.zhou.action: 12163c211997
-  lesson.mentor.zhou.round: 1eb2683a2feb
-  lesson.mentor.zhou.inspect: 3d08f1a4bf79
+  lesson.mentor.zhou.trait: 3880f89674dd
+  lesson.mentor.zhou.intro: b85f55a626ea
+  lesson.mentor.zhou.tease: 2ad6c1c05ace
+  lesson.mentor.zhou.support: 78a066b33d79
+  lesson.mentor.zhou.win: e356e57980f7
+  lesson.mentor.zhou.retry: de613be6f4dc
+  lesson.mentor.zhou.chat: f14789a5b58a
+  lesson.mentor.zhou.hint: f82d32d1f53f
+  lesson.mentor.zhou.action: 2aaa54ea628c
+  lesson.mentor.zhou.round: 95067d8bbb97
+  lesson.mentor.zhou.inspect: 143ae83307fd
   lesson.mentor.lin.name: bd6c51a70899
-  lesson.mentor.lin.trait: 9176f628b1bb
-  lesson.mentor.lin.intro: 575f6c4b8569
-  lesson.mentor.lin.tease: 42414094cf94
-  lesson.mentor.lin.support: 22096d8ce1df
-  lesson.mentor.lin.win: 8417579b14f2
-  lesson.mentor.lin.retry: 934be661da80
-  lesson.mentor.lin.chat: 82148891d8fa
-  lesson.mentor.lin.hint: 233e98c1c51a
-  lesson.mentor.lin.action: b553f0438a2c
-  lesson.mentor.lin.round: 71107be2ca1c
-  lesson.mentor.lin.inspect: 613c981d0a03
+  lesson.mentor.lin.trait: 106c0128c5c2
+  lesson.mentor.lin.intro: 37c3b28c87de
+  lesson.mentor.lin.tease: fafea4717c17
+  lesson.mentor.lin.support: 5811a84c5d77
+  lesson.mentor.lin.win: d92a0c982b87
+  lesson.mentor.lin.retry: 26a11bffcde0
+  lesson.mentor.lin.chat: da1e114fbdfc
+  lesson.mentor.lin.hint: 32d968f5b793
+  lesson.mentor.lin.action: 9b6210dbc5b7
+  lesson.mentor.lin.round: 48e15852d0f4
+  lesson.mentor.lin.inspect: dd7a3edd5329
   lesson.mentor.jin.name: 1a6613305f4a
-  lesson.mentor.jin.trait: 2dd36da8e3f1
-  lesson.mentor.jin.intro: 9b2537d4b150
-  lesson.mentor.jin.tease: 32be41c49cd1
-  lesson.mentor.jin.support: 99c4cb624930
-  lesson.mentor.jin.win: ecc29ed2402a
-  lesson.mentor.jin.retry: aa2d2266c11f
-  lesson.mentor.jin.chat: 43d9bebe4abb
-  lesson.mentor.jin.hint: 1ee646ae37f1
-  lesson.mentor.jin.action: ecd28948928c
-  lesson.mentor.jin.round: 1ec10d3e8db7
-  lesson.mentor.jin.inspect: c995dd51d1e0
+  lesson.mentor.jin.trait: 7b5d5d3a1d4b
+  lesson.mentor.jin.intro: 8d4e97f975d6
+  lesson.mentor.jin.tease: 8c6de9a52a40
+  lesson.mentor.jin.support: 9ee4e0c4ee25
+  lesson.mentor.jin.win: c607166ff7c8
+  lesson.mentor.jin.retry: bf977132e37c
+  lesson.mentor.jin.chat: 0e5eba1d842a
+  lesson.mentor.jin.hint: 0f011e090bc9
+  lesson.mentor.jin.action: 749fd7ae6a58
+  lesson.mentor.jin.round: 8042116e5017
+  lesson.mentor.jin.inspect: 343a630b1bf3
   lesson.mentor.sahl.name: 7843342d24a8
-  lesson.mentor.sahl.trait: 7283c2197977
-  lesson.mentor.sahl.intro: a24d85e07799
-  lesson.mentor.sahl.tease: 928943200f42
-  lesson.mentor.sahl.support: 171dd3e7dc95
-  lesson.mentor.sahl.win: ed604c36b1cf
-  lesson.mentor.sahl.retry: 65915e2c50ed
-  lesson.mentor.sahl.chat: 745a006ab713
-  lesson.mentor.sahl.hint: 32e7d013d366
-  lesson.mentor.sahl.action: 97a05b45e391
-  lesson.mentor.sahl.round: fa9ad872e187
-  lesson.mentor.sahl.inspect: 2e141275da11
+  lesson.mentor.sahl.trait: 1c0b56c437f5
+  lesson.mentor.sahl.intro: 53f068b4cb57
+  lesson.mentor.sahl.tease: 1e5dd0e331b9
+  lesson.mentor.sahl.support: c20dcc65b693
+  lesson.mentor.sahl.win: 39a11179f1e7
+  lesson.mentor.sahl.retry: 74319f2c6a42
+  lesson.mentor.sahl.chat: a6a6bbbcd1d0
+  lesson.mentor.sahl.hint: c25e3c80d9de
+  lesson.mentor.sahl.action: 5213ae9980cf
+  lesson.mentor.sahl.round: a5581d8c6af6
+  lesson.mentor.sahl.inspect: 92d4721d9267
   lesson.mentor.mira.name: ef9ee12da914
-  lesson.mentor.mira.trait: 822b40a62b90
-  lesson.mentor.mira.intro: b043026db8c1
-  lesson.mentor.mira.tease: 12afc316c112
-  lesson.mentor.mira.support: 63a6b21497f5
-  lesson.mentor.mira.win: 588f1425d62b
-  lesson.mentor.mira.retry: 998a4b3dabf3
-  lesson.mentor.mira.chat: 3498abe5121c
-  lesson.mentor.mira.hint: ddcb1edb4214
-  lesson.mentor.mira.action: 538961c95a4c
-  lesson.mentor.mira.round: 8bae9145c3b8
-  lesson.mentor.mira.inspect: 7abf3a12eb17
+  lesson.mentor.mira.trait: 996d9697e02f
+  lesson.mentor.mira.intro: a7badf6ebf19
+  lesson.mentor.mira.tease: a51e0307c939
+  lesson.mentor.mira.support: df4116891dc0
+  lesson.mentor.mira.win: 2a5b9fb5ed75
+  lesson.mentor.mira.retry: d398145e4f64
+  lesson.mentor.mira.chat: 360667c7c1d7
+  lesson.mentor.mira.hint: b508a190e3e2
+  lesson.mentor.mira.action: 711c1790f159
+  lesson.mentor.mira.round: 08ec8dd90911
+  lesson.mentor.mira.inspect: 334f71303cba
   lesson.mentor.bjorn.name: a09834ca0dbe
-  lesson.mentor.bjorn.trait: b512acfae267
-  lesson.mentor.bjorn.intro: f45095c3c1f9
-  lesson.mentor.bjorn.tease: 461f56afb6f2
-  lesson.mentor.bjorn.support: 1776ba25b3f7
-  lesson.mentor.bjorn.win: fdb41fb15de1
-  lesson.mentor.bjorn.retry: 0680a3133b97
-  lesson.mentor.bjorn.chat: c44bf536c932
-  lesson.mentor.bjorn.hint: 556a6656e72e
-  lesson.mentor.bjorn.action: c50e150b73fb
-  lesson.mentor.bjorn.round: c9ff96884fc3
-  lesson.mentor.bjorn.inspect: 67d6fb5207c6
+  lesson.mentor.bjorn.trait: f32daae27de0
+  lesson.mentor.bjorn.intro: 2a939f32fdd0
+  lesson.mentor.bjorn.tease: 99aaaeda8b67
+  lesson.mentor.bjorn.support: 94f2177ca501
+  lesson.mentor.bjorn.win: c6185c6b1999
+  lesson.mentor.bjorn.retry: 35c424a59b48
+  lesson.mentor.bjorn.chat: cd3590fd6014
+  lesson.mentor.bjorn.hint: 8987703a6b2c
+  lesson.mentor.bjorn.action: 550b560a08e2
+  lesson.mentor.bjorn.round: ac383434bd73
+  lesson.mentor.bjorn.inspect: c9fa7cfbfa41
   lesson.mentor.nadir.name: 9a415f365215
-  lesson.mentor.nadir.trait: f8fca659142e
-  lesson.mentor.nadir.intro: 87965663ccf9
-  lesson.mentor.nadir.tease: 9330bfb4145f
-  lesson.mentor.nadir.support: 17864135447c
-  lesson.mentor.nadir.win: 47ea0f79e953
-  lesson.mentor.nadir.retry: 62fd0ad218e3
-  lesson.mentor.nadir.chat: 29cbe75cafab
-  lesson.mentor.nadir.hint: d2ba567a5af1
-  lesson.mentor.nadir.action: 6949562b5bcf
-  lesson.mentor.nadir.round: becada5ddb1b
-  lesson.mentor.nadir.inspect: 0ec41ef79d17
+  lesson.mentor.nadir.trait: 856d552c7add
+  lesson.mentor.nadir.intro: 2ade5dbfd655
+  lesson.mentor.nadir.tease: 4b256866e893
+  lesson.mentor.nadir.support: ecfb2f4de57c
+  lesson.mentor.nadir.win: 19f95c9e8bc3
+  lesson.mentor.nadir.retry: 89697a6d55e0
+  lesson.mentor.nadir.chat: e24e9a819120
+  lesson.mentor.nadir.hint: 47cb776868fe
+  lesson.mentor.nadir.action: b06342e04de4
+  lesson.mentor.nadir.round: 66349fe94a1d
+  lesson.mentor.nadir.inspect: fc32646fb0f8
   lesson.mentor.beatrice.name: 1075bbd8b99f
-  lesson.mentor.beatrice.trait: a73f88854d2f
-  lesson.mentor.beatrice.intro: f0130a05ee81
-  lesson.mentor.beatrice.tease: 461982bca7fe
-  lesson.mentor.beatrice.support: 6013b1c50228
-  lesson.mentor.beatrice.win: 2b1f043cdf7b
-  lesson.mentor.beatrice.retry: c1fedfcb04a4
-  lesson.mentor.beatrice.chat: f9520da6539c
-  lesson.mentor.beatrice.hint: e551033442d1
-  lesson.mentor.beatrice.action: 7e30d691a9b6
-  lesson.mentor.beatrice.round: e48ce04c2eea
-  lesson.mentor.beatrice.inspect: 90804f8db360
+  lesson.mentor.beatrice.trait: 114721e3091c
+  lesson.mentor.beatrice.intro: 1647afa1fbb2
+  lesson.mentor.beatrice.tease: e1a34553fd0c
+  lesson.mentor.beatrice.support: 1c96ff5a1ece
+  lesson.mentor.beatrice.win: fa79f52807a5
+  lesson.mentor.beatrice.retry: e9b29c0551a3
+  lesson.mentor.beatrice.chat: e05b6d0e4751
+  lesson.mentor.beatrice.hint: 73fa82aaefdb
+  lesson.mentor.beatrice.action: d68c097f6ecf
+  lesson.mentor.beatrice.round: 3444f459d9b9
+  lesson.mentor.beatrice.inspect: 9526f456f2fc
   lesson.mentor.selma.name: 49f1c3334ec4
-  lesson.mentor.selma.trait: e44b4db2fd0d
-  lesson.mentor.selma.intro: 6797343026b1
-  lesson.mentor.selma.tease: c8106718f5ff
-  lesson.mentor.selma.support: d5920bb016d3
-  lesson.mentor.selma.win: de8f6824b1ae
-  lesson.mentor.selma.retry: 8dc1dd416c42
-  lesson.mentor.selma.chat: 1ea52991162f
-  lesson.mentor.selma.hint: af0500f1c009
-  lesson.mentor.selma.action: e5341da46dcc
-  lesson.mentor.selma.round: bb1852a20e83
-  lesson.mentor.selma.inspect: 7559bf8ac510
+  lesson.mentor.selma.trait: c57cef6b13a1
+  lesson.mentor.selma.intro: 588bd8e71a49
+  lesson.mentor.selma.tease: ea14dc007448
+  lesson.mentor.selma.support: a00515b94f11
+  lesson.mentor.selma.win: 7339fac27102
+  lesson.mentor.selma.retry: 8f9de158b1d3
+  lesson.mentor.selma.chat: b57c27b23c1b
+  lesson.mentor.selma.hint: caeb85a1f862
+  lesson.mentor.selma.action: 55f74c088460
+  lesson.mentor.selma.round: 8195a4f84f90
+  lesson.mentor.selma.inspect: 09fe7e1774ff
   lesson.stage.talk: 449f5a775762
   lesson.stage.inspect: 1d72dc650e42
   lesson.stage.skip: 6f4c50c4d4b1
@@ -122,25 +122,25 @@ stamps:
   lesson.stage.draft_touch: e943aec39ba3
   lesson.stage.inspect_state: 31ea77299a51
   lesson.stage.mood_intro: 5fa7aac5375c
-  lesson.stage.mood_tease: 081fb24ac613
-  lesson.stage.mood_support: 69f7c3488b1f
-  lesson.stage.mood_win: 1c331772e395
+  lesson.stage.mood_tease: fb7099ad8e81
+  lesson.stage.mood_support: 9c194eb811ed
+  lesson.stage.mood_win: fd8ea0a29a65
   lesson.stage.mood_chat: 5316afd24ff4
-  lesson.stage.mood_action: fbc594054d51
-  lesson.stage.mood_hint: 802e9c6c683c
+  lesson.stage.mood_action: 1767e417503c
+  lesson.stage.mood_hint: 298a9207a732
   lesson.stage.mood_retry: 47016c34c794
-  lesson.stage.mood_round: a37a4c1bb3be
-  lesson.stage.mood_inspect: 344a25dce1f8
+  lesson.stage.mood_round: 2645b964727b
+  lesson.stage.mood_inspect: ea93d6a262ec
   lesson.stage.tip_cast: efc693e059bf
-  lesson.stage.tip_parity: affa1ca010db
+  lesson.stage.tip_parity: 326f597a5a4a
   lesson.stage.tip_rings: dc81ced407f0
   lesson.stage.tip_route: b95a82e4d159
-  lesson.stage.tip_memory: 7218356b1697
+  lesson.stage.tip_memory: e2d2fe8cee47
   lesson.stage.tip_trace: 25b67286a2cb
   lesson.stage.tip_draft: 350dc1f575e2
-  lesson.stage.tip_cycle: d558addafa11
+  lesson.stage.tip_cycle: 61b247b7aa05
   lesson.stage.tip_numbers: a37da68d92b7
-  lesson.stage.tip_timing: e2ddcd7ccd21
+  lesson.stage.tip_timing: 3aa0ab43889c
 ---
 
 ## lesson.mentor.zhou.name
@@ -149,47 +149,47 @@ stamps:
 
 ## lesson.mentor.zhou.trait
 
-慢半拍的机锋
+教人读卦的先生
 
 ## lesson.mentor.zhou.intro
 
-别急着抢答。坐稳，先把眼前的线索看清；它们可不会嫌你看得慢。
+我把纸铺好了。你从哪儿看起，就在那儿做个记号。
 
 ## lesson.mentor.zhou.tease
 
-你这一步走得很有气势，可惜气势不计分。再看一眼。
+漏看一处也不要紧。顺着刚才的次序再看一遍。
 
 ## lesson.mentor.zhou.support
 
-先别猜结局。把眼前这一处看清，下一步自然容易些。
+我陪你从头对一遍。
 
 ## lesson.mentor.zhou.win
 
-这回不是碰巧了。你已经肯停下来观察，很好。
+这页我留着。明天有个新来的，正好拿给他看。
 
 ## lesson.mentor.zhou.retry
 
-再摆一回。旧题也能看出新东西。
+纸翻过来，背面还空着。拿上回的记号作个对照。
 
 ## lesson.mentor.zhou.chat
 
-我年轻时把上下爻抄反，先生没骂我，只把书倒着递来。
+我头一回抄卦，把上下抄反了。先生把书倒过来递给我，说这下对得上了。
 
 ## lesson.mentor.zhou.hint
 
-问得好。肯承认没看清，比急着说看懂了强。
+把刚才拿不准的那一处圈起来，等会儿再核对。
 
 ## lesson.mentor.zhou.action
 
-嗯，眼睛跟上手了。继续。
+我记到这儿了。你接着往下看。
 
 ## lesson.mentor.zhou.round
 
-这一层稳了。下一层别抢跑。
+这一回的记号留着，下一回另起一行。
 
 ## lesson.mentor.zhou.inspect
 
-器具只是提醒你停一停，真正动脑的还是你。
+书上这点墨是我添的。每回有人把那两行看串了，我就点一下。
 
 ## lesson.mentor.lin.name
 
@@ -197,47 +197,47 @@ stamps:
 
 ## lesson.mentor.lin.trait
 
-挑剔，但讲道理
+在书斋教人看图
 
 ## lesson.mentor.lin.intro
 
-先看关联，再动手。我的案头容得下错题，容不下含糊。
+先挑一处看清楚。待会儿我要你指给我看，哪儿变了。
 
 ## lesson.mentor.lin.tease
 
-你是想连同桌子一起改答案吗？先检查刚才牵动的那一处。
+别全擦了。刚才动过哪儿，就从哪儿查。
 
 ## lesson.mentor.lin.support
 
-停。一次只追踪一条关联。你不是不会，只是同时看得太多。
+先用手遮住旁的地方，只看这一处。
 
 ## lesson.mentor.lin.win
 
-可。记住这种有据可查的做法，比记住我的夸奖有用。
+对了。把刚才那几步写在图边，下回就有个样子了。
 
 ## lesson.mentor.lin.retry
 
-纸还够。重做，保留上回的发现。
+这张纸先别扔。把两次的结果摆在一起，就知道哪一步走岔了。
 
 ## lesson.mentor.lin.chat
 
-他们说我难相处。其实只要账目清楚，我连茶凉了都不计较。
+昨天有个学生拿着图不肯走，非说我漏了一笔。我数了三遍。今早我挨个儿把他们的图都补上了。
 
 ## lesson.mentor.lin.hint
 
-先把目标和现状分开看，再看这一步究竟改变了什么。
+拿你想改的地方跟提示对一对。
 
 ## lesson.mentor.lin.action
 
-记下变化。不要只记你碰了哪里。
+再看看旁边。那儿有没有跟着变？
 
 ## lesson.mentor.lin.round
 
-推得通。下一轮沿用这份耐心。
+这张核完了。下一张从头查，别照抄。
 
 ## lesson.mentor.lin.inspect
 
-案头的图谱和器具各有读法，漂亮的花纹不能替你核对。
+我用两张薄纸抄图。叠起来对着亮处看，少一笔都看得见。
 
 ## lesson.mentor.jin.name
 
@@ -245,47 +245,47 @@ stamps:
 
 ## lesson.mentor.jin.trait
 
-嘴硬心软 · 四十年解签
+在庙口解了四十年签
 
 ## lesson.mentor.jin.intro
 
-手放松。你是来学看签的，还是来把我的签筒摇散架的？
+今天练三回。每回都得自己看准了再动手，我可不替你答。
 
 ## lesson.mentor.jin.tease
 
-哎哟，这一下，庙门口的猫都替你闭眼了。再来。
+手倒挺快。再来，等看准了再动。
 
 ## lesson.mentor.jin.support
 
-别急，婆婆等得起。先呼一口气，只盯住该看的地方。
+算了算了，凳子挪过来。我指给你看。
 
 ## lesson.mentor.jin.win
 
-有模有样了。下次有人催你，就说婆婆教过：稳着来。
+三回都做完了。那边还有人等着呢。走前把桌上那块饼拿上，凉了就硬了。
 
 ## lesson.mentor.jin.retry
 
-回来就好。筒没坏，学费也不加。
+还练啊？那我晚点儿收摊。凳子在你身后。
 
 ## lesson.mentor.jin.chat
 
-我记得每个轻看签文的船主。他们倒未必记得带伞。
+那个船老大每回都嫌我解签慢。上回下雨，他把我的摊子搬进了廊下，自己蹲在雨里等。
 
 ## lesson.mentor.jin.hint
 
-别和它较劲。先分清眼前的形状，再管自己的答案。
+就指这一步啊。后头的你自己试。
 
 ## lesson.mentor.jin.action
 
-嗯，像个肯听劝的孩子了。
+胳膊别悬着，肘子搁桌上就省力了。
 
 ## lesson.mentor.jin.round
 
-稳住了。别一夸就把下一回摇飞。
+这回算你过了。手歇一歇，下一回还得看准。
 
 ## lesson.mentor.jin.inspect
 
-这筒陪我几十年。它不替人决定，只让人想起还没想过的事。
+签筒底下那圈布是我缝的。隔壁卖茶的说，我一开摊，他家小孙子就醒。
 
 ## lesson.mentor.sahl.name
 
@@ -293,47 +293,47 @@ stamps:
 
 ## lesson.mentor.sahl.trait
 
-冷幽默的沙盘先生
+教沙占和算术的先生
 
 ## lesson.mentor.sahl.intro
 
-沙粒很多，规则很少。我们今天先别把两件事弄反。
+每数完一遍，我就在旁边划一道。数到一半有人找我，也接得上。
 
 ## lesson.mentor.sahl.tease
 
-沙子没有偷偷换位置。我替它作证。重新数一遍？
+我把手挪开。你从另一头数回来，看看两回差在哪儿。
 
 ## lesson.mentor.sahl.support
 
-把整盘忘掉，先处理一行。剩下的可以等。
+你接着算，我帮你记。
 
 ## lesson.mentor.sahl.win
 
-清楚、简洁。沙盘喜欢这样的答案，我也是。
+两边的数对上了。这下可以把沙盘抹平了。
 
 ## lesson.mentor.sahl.retry
 
-抹平重来。保留方法，不必保留失误。
+这回我从右边数，你从左边数。
 
 ## lesson.mentor.sahl.chat
 
-学生问我最贵的器具是什么。我说是肯重新数一遍的耐心。
+我从前拿枣核教孩子算数。每次都多出一颗。后来才知道，他把嘴里那颗也算上了。
 
 ## lesson.mentor.sahl.hint
 
-逐项比较。不要让已经做对的一行扰乱还没做的。
+把已经数过的和还没数的分开，免得重算。
 
 ## lesson.mentor.sahl.action
 
-这一笔我看见了。接着检查。
+记下这个数，下一步还用得着。
 
 ## lesson.mentor.sahl.round
 
-这一盘成立。换一盘检验你的方法。
+这回的数记在边上。中间腾出来，接着算。
 
 ## lesson.mentor.sahl.inspect
 
-沙盘能抹平重画。练习也应当允许人修正。
+沙盘边上那道沟是我划的。袖口一拖，细沙全堆在那儿，倒省得扫桌子了。
 
 ## lesson.mentor.mira.name
 
@@ -341,47 +341,47 @@ stamps:
 
 ## lesson.mentor.mira.trait
 
-认真到会和刻度争论
+观星台的星盘老师
 
 ## lesson.mentor.mira.intro
 
-我把不同星盘的练习带到了这里。今天按本页的刻度来，别混用。
+把要找的记号先认一遍。上回有人把两张盘的记号混着用了。
 
 ## lesson.mentor.mira.tease
 
-动作很潇洒，可惜目标还在另一边。再核对一次？
+先别忙着换。把眼前的记号和要找的逐个对一遍。
 
 ## lesson.mentor.mira.support
 
-先跟踪一项变化。每动一次，再看看其他地方受了什么影响。
+我把灯移过来一点。
 
 ## lesson.mentor.mira.win
 
-对齐了！这份耐心比我的黄铜尺还可靠。
+都对上了。今天这张我就照你的抄。
 
 ## lesson.mentor.mira.retry
 
-星盘还在，耐心补上。再来一轮。
+这回换个记号先看，最后再来查最难认的那个。
 
 ## lesson.mentor.mira.chat
 
-我曾为半格刻度和老师争了整晚。后来发现是我把灯放歪了。
+我跟老师争过半格刻度，争到灯油快烧完了。灯一挪，影子也挪了半格。
 
 ## lesson.mentor.mira.hint
 
-先把目标和当前数值对照，再看一次操作会改变什么。
+做完这一步，看看还有哪个记号跟着变了。
 
 ## lesson.mentor.mira.action
 
-这处你看过了，另一处也别漏。
+从刚变过的地方往回核对，容易看出差在哪儿。
 
 ## lesson.mentor.mira.round
 
-这一轮很漂亮。下一张盘继续。
+这张对了。换一张，先看清这次要找的记号。
 
 ## lesson.mentor.mira.inspect
 
-刻度、符号和位置都要分清。这里的组合挑战是为练习设计的。
+我那把黄铜尺缺了个角。量东西得从第二道刻痕起算，我还在上头刻了朵花。
 
 ## lesson.mentor.bjorn.name
 
@@ -389,27 +389,27 @@ stamps:
 
 ## lesson.mentor.bjorn.trait
 
-话少，夸奖很实在
+刻木牌的工匠
 
 ## lesson.mentor.bjorn.intro
 
-先看木纹，再看刻痕。记住成对的，别急着翻。
+先认刻痕，记住两块一样的木牌放在哪儿，再把牌扣上。
 
 ## lesson.mentor.bjorn.tease
 
-这两块木头长得像亲戚，可不是双胞胎。
+这两块先记着。下回翻到一样的，就知道去哪儿找了。
 
 ## lesson.mentor.bjorn.support
 
-停一停。记一对，就够。再记下一对。
+先记住刚才那块。
 
 ## lesson.mentor.bjorn.win
 
-好。手稳，眼也稳。能教下一位了。
+四对都找齐了。明天我再刻两块。
 
 ## lesson.mentor.bjorn.retry
 
-木头经得住。再翻。
+还是刚才的摆法。先找你认得的那一对。
 
 ## lesson.mentor.bjorn.chat
 
@@ -417,19 +417,19 @@ stamps:
 
 ## lesson.mentor.bjorn.hint
 
-把图形和位置一起记住。只记名字，找不回木条。
+牌翻开了。记住它在第几排。
 
 ## lesson.mentor.bjorn.action
 
-看清了再落手。
+把刚翻过的两处一起记住。
 
 ## lesson.mentor.bjorn.round
 
-一对。记住它们。
+这一对收好了，接着找。
 
 ## lesson.mentor.bjorn.inspect
 
-练习木牌只借用了刻痕的形状；别把配对规则当成古人的仪式。
+我把牌背都磨平了。原来有块带疤，孩子们一摸就认得。
 
 ## lesson.mentor.nadir.name
 
@@ -437,47 +437,47 @@ stamps:
 
 ## lesson.mentor.nadir.trait
 
-爱讲故事的夜灯守望者
+夜里守灯的人
 
 ## lesson.mentor.nadir.intro
 
-今晚不急着解释。先把看见的留下，像把一盏灯护在手里。
+我值夜时，认船靠的是灯和水里的倒影。你看图时也找找，哪两处有牵连。
 
 ## lesson.mentor.nadir.tease
 
-你的记忆绕了条小巷。灯还在这边，回来看看。
+回想一下，你刚才看见它的时候，旁边还有什么？
 
 ## lesson.mentor.nadir.support
 
-先记一个轮廓。故事很长，但我们可以一句一句来。
+我替你看着灯，你腾出手来试。
 
 ## lesson.mentor.nadir.win
 
-你把散落的片段带回来了。今晚的灯为你多亮一会儿。
+天快亮了。我得趁还记得，把今晚见的这几样画下来。
 
 ## lesson.mentor.nadir.retry
 
-翻开新的一页。同一个故事，第二遍常能看见别处。
+我把灯芯剪短些，刚才那片影子就不会挡着你了。
 
 ## lesson.mentor.nadir.chat
 
-有人问梦有没有标准答案。我递给他空纸，让他先写下自己看见的。
+昨晚我梦见一条船，船底破了个洞。醒来一看，屋顶正往我额头上滴水。
 
 ## lesson.mentor.nadir.hint
 
-给相邻的图案编一句短话。位置也放进故事里。
+看提示时，把那一格和周围的一起看。
 
 ## lesson.mentor.nadir.action
 
-留住这一点光。下一处。
+记不住位置，就想想它离哪条边最近。
 
 ## lesson.mentor.nadir.round
 
-片段连起来了。我们再读一页。
+水面平了。下一滴落下来时，留意旁边那几格。
 
 ## lesson.mentor.nadir.inspect
 
-灯和水面都容易让人走神。我们练的是观察，不是替未来写判词。
+这碗底下有个白点，我头一晚守灯时还以为是星星。天亮了它也没走。
 
 ## lesson.mentor.beatrice.name
 
@@ -485,47 +485,47 @@ stamps:
 
 ## lesson.mentor.beatrice.trait
 
-伶牙俐齿的商人遗孀
+商人的遗孀
 
 ## lesson.mentor.beatrice.intro
 
-挑牌像谈生意：不能每张都要。先想清楚你的三个位置值什么。
+我给你留了三个位置。落第一张牌之前，先看清末尾要放什么。
 
 ## lesson.mentor.beatrice.tease
 
-这手牌很热闹，可惜热闹不能拿去结账。检查一下总数。
+牌都能退。再点一下想换的那张，我就收回来。
 
 ## lesson.mentor.beatrice.support
 
-别急着换整手牌。先找出多了什么、少了什么。
+咱们把这几张摊开来看。
 
 ## lesson.mentor.beatrice.win
 
-漂亮。若这是生意，我愿意坐在你这一边。
+下回有人来找我拿主意，我也请你来听听。
 
 ## lesson.mentor.beatrice.retry
 
-重新开局。我做过更亏的买卖，照样能翻本。
+我把牌重新摆好了。这回先挑一张肯定用得上的。
 
 ## lesson.mentor.beatrice.chat
 
-我教岔路、收益和代价。至于替你做决定——那得另收一笔，而且我不接。
+我丈夫在世时，买布总让我去还价。他在门外咳一声，我就知道隔壁又便宜了一成。
 
 ## lesson.mentor.beatrice.hint
 
-每张牌带来两项。别只盯着它最讨你喜欢的那一项。
+每张牌有两个图案。换掉一张，两个都得换。
 
 ## lesson.mentor.beatrice.action
 
-你选了它，也就放弃了别的。很好，继续权衡。
+换牌时，记得把拿走的那两个图案也算进去。
 
 ## lesson.mentor.beatrice.round
 
-这手账清楚。下一手我可要仔细看了。
+我把桌子腾出来了。下一手得重新挑。
 
 ## lesson.mentor.beatrice.inspect
 
-牌背保留秘密，牌面给你线索。这里用符号配比练习取舍。
+我把两张图印在同一张牌上，跟当年卖布头一样。挑中一块，得连旁边那块一起买。
 
 ## lesson.mentor.selma.name
 
@@ -533,47 +533,47 @@ stamps:
 
 ## lesson.mentor.selma.trait
 
-爱聊天，也很会观察
+咖啡铺的店主
 
 ## lesson.mentor.selma.intro
 
-咖啡先别喝。杯底这点小风景，够我们聊一下午。
+先把这六处咖啡渣认清楚。等我把杯子往右转四分之一圈，你再指给我看。
 
 ## lesson.mentor.selma.tease
 
-你把杯子里的小路记到杯外去了。它可没长腿呀。
+杯子转了，挨在一起的两点还挨着。看看你把它们分开了没有。
 
 ## lesson.mentor.selma.support
 
-慢慢看，先记靠杯沿的那几处。别一口吞下整幅图。
+拿我这只空杯比着转。
 
 ## lesson.mentor.selma.win
 
-看得真仔细！这回我可以放心去续咖啡了。
+六处都找齐了。这杯先留着，我得给我妹妹瞧瞧，她老把左右弄反。
 
 ## lesson.mentor.selma.retry
 
-再看一杯。我们有的是聊天的工夫。
+咱们从杯沿看起。这回先记住最靠上的那一点。
 
 ## lesson.mentor.selma.chat
 
-客人总说杯底像一只鸟。我说也许像他们忘付的账单。
+有个熟客说杯底那只鸟一飞走，他就付账。打那天起，他的杯子都是我洗。
 
 ## lesson.mentor.selma.hint
 
-转过杯子，关系还在。先抓住一小组相邻的点。
+再看一眼原图。左上角转过去，正好在右上角。
 
 ## lesson.mentor.selma.action
 
-这点记住了？好，我先忍住不插话。
+再数数，杯里一共得有六处。
 
 ## lesson.mentor.selma.round
 
-这一杯认得清楚。下一杯换个角度。
+这杯对了。下一杯也往右转四分之一圈。
 
 ## lesson.mentor.selma.inspect
 
-留下的是咖啡渣，连成图案的是我们的眼睛。多看几遍，比急着下结论有趣。
+我给初学的人都拿带把的杯子。盯着杯把看，就知道转了多少。
 
 ## lesson.stage.talk
 
@@ -609,15 +609,15 @@ stamps:
 
 ## lesson.stage.mood_tease
 
-挑眉
+再看一遍
 
 ## lesson.stage.mood_support
 
-耐心指点
+一起练习
 
 ## lesson.stage.mood_win
 
-赞许
+练习完成
 
 ## lesson.stage.mood_chat
 
@@ -625,11 +625,11 @@ stamps:
 
 ## lesson.stage.mood_action
 
-观察中
+练习中
 
 ## lesson.stage.mood_hint
 
-给你一点线索
+下一步
 
 ## lesson.stage.mood_retry
 
@@ -637,11 +637,11 @@ stamps:
 
 ## lesson.stage.mood_round
 
-点头
+下一轮
 
 ## lesson.stage.mood_inspect
 
-器具故事
+器具
 
 ## lesson.stage.tip_cast
 
@@ -649,7 +649,7 @@ stamps:
 
 ## lesson.stage.tip_parity
 
-先算一行：奇数留一点，偶数留两点。
+每行单独数。单数留一点，双数留两点。
 
 ## lesson.stage.tip_rings
 
@@ -661,7 +661,7 @@ stamps:
 
 ## lesson.stage.tip_memory
 
-记住一对的位置，再处理下一对。
+每次记一对的位置，找齐了再记下一对。
 
 ## lesson.stage.tip_trace
 
@@ -673,7 +673,7 @@ stamps:
 
 ## lesson.stage.tip_cycle
 
-一次操作影响两处；先看连线指向谁。
+动一处会牵动另一处，顺着连线看过去。
 
 ## lesson.stage.tip_numbers
 
@@ -681,4 +681,4 @@ stamps:
 
 ## lesson.stage.tip_timing
 
-放慢一点；需要时可用导师提示取消计时。
+指针进了金带就按「稳住」。选「导师提示」可以取消计时。

@@ -111,8 +111,8 @@ stamps:
   challenge.ui.moving1: 2d811ada6cc2
   challenge.ui.moving0: d5808db3cf24
   challenge.ui.moving_rule: dc2139912358
-  reading.farewell: 3805774521e6
-  reading.clue2: 92fc7134eb52
+  reading.farewell: 08c5eb98912c
+  reading.clue2: d0a28a8267c9
   reading.clue1: 42e88862dee2
   reading.clue0: 6dfe5fd23e76
   reading.ask: abe1de62e564
@@ -176,7 +176,7 @@ stamps:
   games.capacity: 531353db28b7
   challenge.kind.reading: 3bc5029d4074
   challenge.ui.reading_rule: d90d9815c2f2
-  lesson.stage.tip_reading: 22b0e37c12d7
+  lesson.stage.tip_reading: bb4aa2004763
   games.accept: f84babcc53b8
   games.again: 3b3dd4b63e01
   games.bet: 6af3b393d582
@@ -228,26 +228,26 @@ stamps:
   games.win: 2bbf25fff021
   games.you: 08b041935798
   games.zayton: 154f9be5c61a
-  reading.action: 4dd7da83e090
+  reading.action: 4f93cb689685
   reading.case0: 9c2887d98521
-  reading.case1: 85cd70bc53e5
+  reading.case1: 5594d90169fb
   reading.case2: a266f1eb5a60
   reading.first: 303fdb026a12
-  reading.hint: 86af711e0d63
-  reading.inspect: 5e56d9e11d5b
-  reading.intro: 62809eb756eb
-  reading.next0: 402e76e683d9
-  reading.next1: a71097ca9723
-  reading.next2: 98f4a0981bf9
+  reading.hint: 604dc49be5fe
+  reading.inspect: c0c91a4c4ce1
+  reading.intro: bbe703ec7cec
+  reading.next0: 890648cb94dc
+  reading.next1: 650be4ca3646
+  reading.next2: 5311a2dde72d
   reading.second: 9061383b8e22
   reading.support: b88ef4d7d02a
-  reading.tease: 9aefe881f86c
-  reading.why0: 50d0ff9ee089
-  reading.why1: 969ed62f3e0b
-  reading.why2: abc97e932c7e
-  reading.wrong0: aafb139b349d
-  reading.wrong1: 42b34343a962
-  reading.wrong2: a8cb33bfd645
+  reading.tease: cc3fff865019
+  reading.why0: a783d84ee932
+  reading.why1: 16d13d980732
+  reading.why2: 1e057bc0fd17
+  reading.wrong0: 4fbed366e69b
+  reading.wrong1: fda7216a68b6
+  reading.wrong2: 463aef8b2b08
   challenge.iching.title: a7be6ab9173d
   challenge.iching.culture: 1fcf36b3845f
   challenge.iching.note: a74be4bc4adc
@@ -1060,7 +1060,7 @@ stamps:
 
 ## lesson.stage.tip_reading
 
-先找出当事人无法左右的事，再看他还能做什么。
+先挑一张画出客人的难处，再挑一张回应他的请求。
 
 ## games.accept
 
@@ -1268,7 +1268,7 @@ stamps:
 
 ## reading.action
 
-换了这张，故事会变在哪里？
+把两张牌连起来看。前一张说他碰上了什么事，后一张说他打算怎么办。
 
 ## reading.case0
 
@@ -1276,7 +1276,7 @@ stamps:
 
 ## reading.case1
 
-“昨夜雷雨，染坊的梁塌了。徒弟们问我明早还来不来。我想给他们留一点盼头。”
+“昨夜打雷，染坊的梁断了。徒弟们问我明早还来不来。我想给他们留点盼头。”
 
 ## reading.case2
 
@@ -1288,27 +1288,27 @@ stamps:
 
 ## reading.hint
 
-把选好的两张牌连成一句话，读给客人听。
+念一遍客人的原话，先找出他遇到的难处。
 
 ## reading.inspect
 
-看看灯、双手、脚下的路。画里的人正在做什么？
+我看牌先看手。看看画里的人手上拿着什么，在忙什么。
 
 ## reading.intro
 
-客人说话时，留心听他最后求的是什么。
+我开门做生意，听惯了客人先讲一大段，到末了才说要什么。
 
 ## reading.next0
 
-他想独自查证。谁带着灯？
+他想自己上堤查个明白。留意谁手里有照路的东西。
 
 ## reading.next1
 
-他只求一点希望。谁在夜里浇水？
+徒弟们还在等他回话。他想让大家明早来了，手里能有件事做。
 
 ## reading.next2
 
-他想平息怒气。谁在安抚猛兽？
+他怕伙计们砸坏了门。看看哪张牌上有人能让猛兽安静下来。
 
 ## reading.second
 
@@ -1320,31 +1320,31 @@ stamps:
 
 ## reading.tease
 
-他听到自己的心事了吗？
+先听客人把话说完。拿不准就再问一句。
 
 ## reading.why0
 
-月下的路看不分明，正像两封相互矛盾的信。隐者举起灯，独自查证，正合来意。
+船行和家书各说了一个日子，跟月亮牌上那条看不清的路一样。隐者独自提灯上路，正合客人的打算。
 
 ## reading.why1
 
-高塔被雷劈开，像染坊骤毁。星星下的人仍在浇水，给明天留一点希望。
+高塔牌上的雷劈开了塔顶。染坊的梁也是昨夜那场雷雨打断的。星星牌上的人正往地上浇水，染坊师傅也想带徒弟们先把院里的花救活。
 
 ## reading.why2
 
-轮转如行情起落。力量牌上，女子用双手安抚狮子，呼应的是克制。
+上个月绸子还值钱，转眼就跌了价，正像牌上转动的命运之轮。力量牌上的女子用手轻轻按住狮子。商人也想这样平息伙计们的怒气。
 
 ## reading.wrong0
 
-两封信互相矛盾。哪一张让路变得难辨？
+船行说初三，家书说十五。他连哪天出发都拿不准。
 
 ## reading.wrong1
 
-他刚失去染坊。哪一张画着突然的破坏？
+昨夜雷雨把染坊的梁打断了。先找画着这场变故的牌。
 
 ## reading.wrong2
 
-先看生意忽好忽坏。哪件东西一直在转？
+上个月能换两袋胡椒的绸子，如今连半袋也换不到。先找能看出行情起落的牌。
 
 ## games.capacity
 
@@ -1592,11 +1592,11 @@ stamps:
 
 ## reading.clue2
 
-“硬拦哪成？我爹驯马，手里从不拿鞭子。”
+“我越拦，他们越来气。我爹驯马，手里从来不拿鞭子。”
 
 ## reading.farewell
 
-夜深了，旅舍门口留下一盏灯、一小束花和一卷安安静静的绸。
+夜里，借灯的客人从堤上回来了。他把灯放回柜上，往灯盏里添满了油。
 
 ## challenge.ui.moving_rule
 
