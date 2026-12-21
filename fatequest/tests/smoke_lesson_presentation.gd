@@ -46,14 +46,17 @@ func _run() -> void:
 			_ok(view._dialogue.visible_characters == -1, "reduced motion reveals dialogue immediately")
 			view._mentor.respond("wrong", "submit", 2, 0, "active")
 			_ok(view._mentor._last_mood == "support", "repeat mistakes switch to support")
-			_ok(view._dialogue.text.contains(I18n.t("lesson.stage.tip_%s" % engine.kind)), "support includes mechanism advice")
+			var tip := I18n.t("lesson.stage.tip_%s" % engine.kind)
+			if engine.variant in ["story","water","gates","moving","palaces","remainders"]:
+				tip = I18n.t("challenge.ui.%s_rule" % engine.variant)
+			_ok(view._dialogue.text.contains(tip), "support includes mechanism advice")
 			var point := Vector2(175, 65)
 			match engine.kind:
 				"parity": point = Vector2(253, 68)
 				"rings": point = Vector2(board.size.x * 0.5, 96)
 				"route": point = board._grid_point(int(engine.state.solution[1]))
 				"trace":
-					point = board._grid_point(int(engine.state.target[0]))
+					point = board._grid_point(int(engine.state.source[0]))
 					_ok(board.action_at(point).is_empty(), "preview cannot change a trace")
 					view._find_button(view, "hide", 0).pressed.emit()
 				"memory":

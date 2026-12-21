@@ -464,13 +464,28 @@ for (const route of byTable.routes ?? [])
   const zhPath = join(ROOT, "content/i18n/zh.json");
   const en = existsSync(enPath) ? JSON.parse(readFileSync(enPath, "utf8")) : {};
   const zh = existsSync(zhPath) ? JSON.parse(readFileSync(zhPath, "utf8")) : {};
-  const challengeKinds = new Set(["cast", "parity", "rings", "route", "memory", "trace", "draft", "cycle", "numbers", "timing"]);
+  // A misspelled variant otherwise silently falls back to another puzzle.
+  const challengeVariants = new Map([
+    ["cast", ["coins", "moving", "blocks"]], ["parity", ["sand"]],
+    ["rings", ["zodiac", "jyotisha", "palaces"]], ["route", ["land", "gates"]],
+    ["memory", ["runes", "dream"]], ["trace", ["palm", "face", "cup", "water"]],
+    ["reading", ["inn"]], ["draft", ["story", "oracle", "astro"]],
+    ["cycle", ["generate", "control"]], ["numbers", ["sum", "remainders"]],
+    ["timing", ["bamboo"]],
+  ]);
+  const variantOwner = new Map();
   for (const l of lessons) {
     const f = recordFile.get(l.id);
     const game = l.challenge;
-    if (!game || !challengeKinds.has(game.kind)) {
+    if (!game || !challengeVariants.has(game.kind)) {
       err("G3", f, `${l.id}: cultural challenge configuration is required`);
     } else {
+      if (!challengeVariants.get(game.kind).includes(game.variant))
+        err("G3", f, `${l.id}: invalid ${game.kind} variant ${game.variant}`);
+      const rule = `${game.kind}/${game.variant}`;
+      if (variantOwner.has(rule))
+        err("G3", f, `${l.id}: repeats ${variantOwner.get(rule)} rules. Put difficulty levels in one lesson.`);
+      variantOwner.set(rule, l.id);
       if (!Number.isInteger(game.rounds) || game.rounds < 1 || game.rounds > 8)
         err("G3", f, `${l.id}: challenge rounds must be in 1..8`);
       if (!Number.isInteger(game.lives) || game.lives < 1 || game.lives > 9)

@@ -1,0 +1,119 @@
+extends RefCounted
+
+## City catalogue and one-shot settlement. No debit until the final throw or
+## explicit surrender; a paid table has the same dice on reload.
+const Trial = preload("res://core/minigames/city_trial.gd")
+const Dice = preload("res://core/minigames/harbor_dice.gd")
+const Quay = preload("res://core/minigames/quay.gd")
+const STAKES := {"practice": 0, "small": 300, "large": 1200, "pearls": 10000, "tabriz-pearls": 14000}
+const PEARLS := ["pearls", "tabriz-pearls"]
+const WAGES := [200, 400, 600]
+# A loaded save creates a new WorldState even if seed, city and day match.
+var _owner: WorldState
+var trial: Trial
+var dice: Dice
+var quay: Quay
+var city: String
+var day: int
+var stake := ""
+var promised := -1
+var delivered := false
+var first_clear := false
+var settled := false
+var result := 0
+var reward := 0
+
+static func entry(id: String) -> String:
+	if id in Dice.LIMITS: return "games.dice"
+	if id == "kinsay": return "games.quay"
+	if id in Trial.JOBS: return "jobs."+Trial.JOBS[id]
+	return ""
+
+static func paid_key(world: WorldState) -> String:
+	return "harbor-%s-%d" % [world.city, world.jdn]
+
+static func available(world: WorldState, wager: String) -> bool:
+	if world.city not in Dice.LIMITS or wager not in STAKES: return false
+	if not CityLife.blocked_reason(world).is_empty(): return false
+	if wager == "practice": return true
+	if world.flags.has(paid_key(world)): return false
+	if wager in PEARLS:
+		return world.city == "ormus" and int(world.goods.get(wager, 0)) > 0 \
+			and not world.flags.has("pearl-won") and not world.flags.has("pearl-lost")
+	return world.coins >= int(STAKES[wager])
+
+func _bind(world: WorldState) -> bool:
+	if _owner != null or not CityLife.blocked_reason(world).is_empty(): return false
+	_owner = world
+	city = world.city
+	day = world.jdn
+	return true
+
+func start(world: WorldState, wager: String, practice_index: int = 0) -> bool:
+	if not available(world, wager) or not _bind(world): return false
+	stake = wager
+	var seed := world.seed + ":" + paid_key(world)
+	if wager == "practice": seed += ":practice:%d" % practice_index
+	dice = Dice.new(city, Rng.new(seed))
+	return true
+
+func start_quay(world: WorldState, level: int) -> bool:
+	if world.city != "kinsay" or level not in range(Quay.LEVELS.size()) or not _bind(world): return false
+	quay = Quay.new(level)
+	return true
+
+func start_job(world: WorldState, level: int) -> bool:
+	if world.city not in Trial.JOBS or level not in range(WAGES.size()) or not _bind(world): return false
+	trial = Trial.new(Trial.JOBS[city],level,Rng.new("%s:%s:%d:%d"%[world.seed,city,day,level]))
+	return true
+
+static func _effect(op: String, value: Variant, reason: String) -> Dictionary:
+	return {"op": op, "value": value, "reason": reason}
+
+func settle(world: WorldState, executor: EffectExecutor, surrender := false) -> bool:
+	if settled or _owner == null or world != _owner or world.city != city or world.jdn != day:
+		return false
+	if not CityLife.blocked_reason(world).is_empty() or (surrender and (dice == null or dice.turn == Dice.ROUNDS)):
+		return false
+	var effects: Array = []
+	var reason := "jobs."+trial.kind if trial != null else entry(city)
+	if dice != null:
+		if not available(world, stake) or (dice.turn < Dice.ROUNDS and not surrender): return false
+		result = -1 if surrender else signi(dice.margin())
+		if not surrender and promised in range(3):
+			delivered = dice.load_value(dice.fleet[promised]) == int(dice.limits[promised])
+		if stake != "practice":
+			if delivered:
+				effects.append(_effect("flag","delivery-%s-%d" % [city,promised],"games.dice"))
+			effects.append(_effect("flag", paid_key(world), "games.dice"))
+			if stake in PEARLS and result != 0:
+				effects.append(_effect("flag", "pearl-won" if result > 0 else "pearl-lost", "games.dice"))
+			if stake in PEARLS and result < 0:
+				var loss := _effect("goods", -1, "games.dice")
+				loss.id = stake
+				effects.append(loss)
+			else:
+				reward = result * int(STAKES[stake])
+	else:
+		var mark: String
+		var level: int
+		if trial != null and trial.status == "won":
+			level = trial.level
+			mark = "job-%s-%d" % [trial.kind, level]
+		elif quay != null and quay.solved():
+			level = quay.level
+			mark = "quay-%d" % level
+		else:
+			return false
+		first_clear = not world.flags.has(mark)
+		if first_clear:
+			reward = WAGES[level]
+			effects.append(_effect("flag", mark, reason))
+	if reward != 0:
+		effects.append(_effect("coins", reward, reason))
+	if not executor.preview(world, effects).rejected.is_empty(): return false
+	var previous := world.coins
+	executor.execute(world, effects)
+	reward = world.coins - previous
+	settled = true
+	return true

@@ -2,6 +2,7 @@ extends VBoxContainer
 
 signal spoken(text: String, mood: String)
 const Art = preload("res://game/ui/lesson_art.gd")
+var reading := false
 var mentor_id := "zhou"
 var portrait: TextureRect
 var mood: Label
@@ -11,6 +12,7 @@ var _last_mood := ""
 var _phase := 0.0
 
 func setup(config: Dictionary) -> void:
+	reading = config.kind == "reading"
 	mentor_id = Art.teacher(config)
 	custom_minimum_size.x = 200
 	add_theme_constant_override("separation", 4)
@@ -68,6 +70,8 @@ func _fit_width() -> void:
 	get_node("PortraitStage").custom_minimum_size.x = width
 
 func line(key: String) -> String:
+	if reading and key in ["intro","inspect","hint","support","action","tease"]:
+		return I18n.t("reading."+key)
 	return I18n.t("lesson.mentor.%s.%s" % [mentor_id, key])
 
 func talk() -> void:

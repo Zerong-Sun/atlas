@@ -91,6 +91,7 @@ const Atmosphere = preload("res://game/fx/atmosphere.gd")
 var _story_air: Atmosphere
 var _travel_air: Atmosphere
 var _south_market: Control
+var _city_table: Control
 var _current_event: Dictionary = {}
 var _last_modal: Control
 var _modal_focus_history: Dictionary = {}
@@ -1142,6 +1143,14 @@ func _build_map() -> void:
 	_city_view.setup(db)
 	add_child(_city_view)
 	_city_view.site_chosen.connect(_on_site_chosen)
+	_city_table = preload("res://game/minigames/city_table.gd").new()
+	add_child(_city_table)
+	_city_view.rest_behind(_city_table)
+	_city_view.game_requested.connect(func(): _city_table.open(state,executor))
+	_city_table.changed.connect(func():
+		_refresh_hud()
+		_sync_city_status()
+		_autosave())
 	_south_market = preload("res://game/zayton/market.gd").new()
 	add_child(_south_market)
 	_south_market.paid.connect(func():
@@ -1366,6 +1375,9 @@ func _modal_entries() -> Dictionary:
 	if _hire_ui != null and is_instance_valid(_hire_ui) and _hire_ui._layer != null:
 		layers.append(_hire_ui._layer)
 		closers.append(_hire_ui._on_cancel)
+	if is_instance_valid(_city_table):
+		layers.append(_city_table)
+		closers.append(_city_table.close)
 	if is_instance_valid(_south_market):
 		layers.append(_south_market)
 		closers.append(_south_market.close)
@@ -1589,6 +1601,7 @@ func _build_divination_lesson() -> void:
 	_lesson_layer.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_lesson_layer.visible = false
 	add_child(_lesson_layer)
+	_city_view.rest_behind(_lesson_layer)
 	var scrim := ColorRect.new()
 	scrim.set_anchors_preset(Control.PRESET_FULL_RECT)
 	scrim.color = Palette.scrim_color()
@@ -3163,6 +3176,8 @@ func _restore_document(doc: Dictionary) -> bool:
 	var back := SaveGame.deserialize(doc)
 	if back.is_empty():
 		return false
+	if is_instance_valid(_city_table):
+		_city_table.reset_session()
 	state = back["state"]
 	_hide_transit()
 	_travel_confirm_layer.hide()

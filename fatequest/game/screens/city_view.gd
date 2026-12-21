@@ -12,6 +12,9 @@ signal bag_requested()
 signal party_requested()
 signal settings_requested()
 signal livelihood_requested()
+signal game_requested()
+const CityGames = preload("res://core/minigames/city_games.gd")
+var _game_btn: Button
 
 const Port = preload("res://game/zayton/port.gd")
 var _chart: TextureRect
@@ -152,6 +155,8 @@ func _build() -> void:
 	_chart_btn.hide()
 	_foot_row.add_child(_chart_btn)
 	_foot_row.add_child(_nav_button("ui.stay.entry", func(): livelihood_requested.emit()))
+	_game_btn = _nav_button("games.dice", func(): game_requested.emit())
+	_foot_row.add_child(_game_btn)
 	_market_btn = _nav_button("ui.market", func(): market_requested.emit())
 	_foot_row.add_child(_market_btn)
 	_foot_row.add_child(_nav_button("ui.bag", func(): bag_requested.emit()))
@@ -180,6 +185,11 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		_chart_open = false
 	_chart = null
 	_chart_btn.visible = port
+	var game_key := "jobs.south" if state.city == "zayton" else CityGames.entry(state.city)
+	_game_btn.visible = game_key != "" and CityLife.blocked_reason(state).is_empty()
+	if _game_btn.visible:
+		_game_btn.set_meta("i18n_key",game_key)
+		_game_btn.text = I18n.t(game_key)
 	_city = city
 	_state = state
 	_cond = cond

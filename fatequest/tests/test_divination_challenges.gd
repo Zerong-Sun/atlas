@@ -23,6 +23,10 @@ func run() -> bool:
 			var rng := Rng.new("challenge-test:%s:%d" % [lesson.method, seed_index])
 			_check(game.configure(lesson.challenge, rng), "configuration: " + lesson.method)
 			var initial: Dictionary = game.state.duplicate(true)
+			if game.kind == "draft":
+				for pair in initial.cards:
+					_check(initial.cards.count(pair) == 1, "each double symbol card is distinct")
+					if game.variant != "story": _check(pair[0] <= pair[1],"no equivalent reversed faces")
 			var twin = Challenge.new()
 			twin.configure(lesson.challenge, rng)
 			_check(game.state == twin.state, "deterministic generation: " + lesson.method)
@@ -51,6 +55,7 @@ func run() -> bool:
 			_check(game.mistakes == 0 and game.moves == 0 and not game.assisted, "retry resets attempt counters")
 	for kind in Challenge.KINDS: _check(coverage.has(kind), "all mechanics represented: " + kind)
 	_test_rules()
+	_test_guidance()
 	print("test_divination_challenges: %s (%d checks)" % ["PASS" if _ok else "FAIL", _checks])
 	return _ok
 
@@ -116,3 +121,39 @@ func _test_rules() -> void:
 	_check(memory.mistakes == 1 and memory.state.open.size() == 2, "mismatched symbols remain visible for learning")
 	memory.act("undo")
 	_check(memory.mistakes == 1, "undo cannot erase a mismatch penalty")
+
+func _test_guidance() -> void:
+	var aligned := 0
+	for i in 128:
+		var wheel := Challenge.new()
+		wheel.configure({"kind":"rings","variant":"jyotisha","rounds":1}, Rng.new("opposite:%d" % i))
+		if wheel.state.rings == wheel.state.target: aligned += 1
+	_check(aligned == 0, "counter-rotating boards already solved at entry: %d/128" % aligned)
+	var palm = _game("trace","palm")
+	palm.act("hide")
+	var reverse: Array = palm.state.target.duplicate()
+	reverse.reverse()
+	for i in reverse:
+		palm.act("cell",i)
+	_check(palm.suggestion().action == "submit", "accept a complete palm line drawn backwards")
+	palm.act("undo")
+	var next: Dictionary = palm.suggestion()
+	_check(next.action == "cell" and next.get("index") == reverse.back(), "continue backwards instead of undoing")
+	var story = _game("draft","story")
+	# Two correct paths with the same endpoints. A hint should respect a valid prefix.
+	story.state = {"cards":[[0,1],[1,2],[2,3],[0,2],[2,1],[1,3]], "start":0,"end":3,"limit":3,"selected":[]}
+	story.act("cell",3)
+	_check(story.suggestion() == {"action":"cell","index":4}, "preserve a viable alternate story")
+	var cup = _game("trace","cup")
+	cup.act("hide")
+	for cell in cup.state.target: cup.act("cell",cell)
+	cup.act("hint")
+	_check(cup.suggestion().action == "submit" and cup.submit().status == "passed","help must not hide a solved trace")
+	var gates = _game("route","gates")
+	var alternate := [21,16,17,11,10,5,0]
+	for i in alternate:
+		var stop: int = i if gates.state.path[0] == 20 else gates._mirror(i)
+		if i == 17:
+			_check(gates.suggestion() == {"action":"cell","index":stop},"a second approach to gate one remains legal")
+		gates.act("cell",stop)
+	_check(gates.suggestion().action == "submit" and gates.submit().status == "passed","accept the alternate gate route")

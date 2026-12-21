@@ -5,6 +5,7 @@ extends Control
 signal interacted(action: String, index: int)
 signal inspected(index: int)
 const Art = preload("res://game/ui/lesson_art.gd")
+const SilkBack := preload("res://assets/minigames/1977.14.jpg")
 var _effect := 0.0
 var _effect_action := ""
 var _effect_index := 0
@@ -18,8 +19,36 @@ const INK := Color("e6dcc6")
 const BLUE := Color("a1add6")
 const MUTED := Color("9f9b91")
 var _font: Font
+var _requests: Array[String] = []
+var _faces: Dictionary = {}
+
+# A full-resolution card can take several frames to decode. Start on the back,
+# then expose only validated, ready faces. Keep references for the whole lesson.
+func _prepare_cards() -> void:
+	for rank: int in engine.state.cards:
+		var path := MapArt.tarot_path("major-%d" % rank)
+		if path.is_empty() or _faces.has(path) or path in _requests: continue
+		if ResourceLoader.load_threaded_request(path,"Texture2D") == OK:
+			_requests.append(path)
+	set_process(not _requests.is_empty())
+
+func _process(_dt: float) -> void:
+	for i in range(_requests.size()-1,-1,-1):
+		var path := _requests[i]
+		if ResourceLoader.load_threaded_get_status(path) == ResourceLoader.THREAD_LOAD_IN_PROGRESS: continue
+		_faces[path] = ResourceLoader.load_threaded_get(path)
+		_requests.remove_at(i)
+		queue_redraw()
+	set_process(not _requests.is_empty())
+
+func _exit_tree() -> void:
+	# Balance requests if the player closes the page during the deal.
+	for path in _requests: ResourceLoader.load_threaded_get(path)
+	_requests.clear()
+
 
 func _ready() -> void:
+	set_process(false)
 	custom_minimum_size = Vector2(350, 284)
 	size_flags_horizontal = Control.SIZE_FILL
 	mouse_filter = Control.MOUSE_FILTER_STOP
@@ -62,7 +91,7 @@ func _draw() -> void:
 					var y := 238.0 - i * 19.0
 					_text(Vector2(20, y + 4), str(i + 1), MUTED, 12)
 					if i < engine.records.size():
-						var value := int(engine.records[i].answer)
+						var value := int(engine.records[i].get("original",engine.records[i].answer))
 						_line(Vector2(48, y), value % 2 == 1, GOLD)
 						var changed := value in [6, 9]
 						_line(Vector2(185, y), (value % 2 == 0) if changed else (value % 2 == 1), BLUE)
@@ -130,15 +159,42 @@ func _draw() -> void:
 			for cell in 25:
 				var p := _grid_point(cell)
 				draw_circle(p, 2, Color("b5b6a2"))
-				if cell in s.selected:
+				if not s.preview and cell in s.selected:
 					draw_circle(p, 8, BLUE)
 					draw_arc(p, 12, 0, TAU, 24, INK, 2, true)
-				if s.preview and cell in s.target:
+				if s.preview and cell in s.source:
 					draw_circle(p, 7, GOLD)
 					draw_arc(p, 11, 0, TAU, 24, GOLD.darkened(0.3), 1, true)
+			if engine.variant == "palm":
+				var line: Array = s.source if s.preview else s.selected
+				for i in range(1,line.size()): draw_line(_grid_point(line[i-1]),_grid_point(line[i]),GOLD,3,true)
 			_text(Vector2(16, 253), _t("preview" if s.preview else "covered"), MUTED, 12)
+		"reading":
+			for i in 4:
+				var img: Texture2D = _faces.get(MapArt.tarot_path("major-%d" % s.cards[i]))
+				var rect := Rect2(13+i*82,47,76,140)
+				var slot: int = s.selected.find(i)
+				var dealing := _effect_code == "round" or _effect_action in ["deal","retry"]
+				var t := clampf(((1.0-_effect)-i*.112)/.66,0,1) if dealing else 1.0
+				if img == null: t = 0.0
+				var lift := 1.0 if slot >= 0 else 0.0
+				if _effect_action == "cell" and i == _effect_index:
+					lift = lerpf(1.0 if i in _previous.get("selected",[]) else 0.0,lift,1.0-pow(_effect,5))
+				rect.position.y -= lift*12
+				if slot >= 0: draw_rect(rect.grow(3),GOLD,false,3)
+				_turn_card(img,rect,t)
+				if t < .5: continue
+				var x := rect.position.x
+				var label := I18n.t("div.tarot.card.major-%d" % s.cards[i])
+				draw_string(_font,Vector2(x,210),label,HORIZONTAL_ALIGNMENT_CENTER,76,13,INK)
+				if slot >= 0:
+					var caption := I18n.t("reading.first" if slot == 0 else "reading.second")
+					draw_string(_font,Vector2(x,238),caption,HORIZONTAL_ALIGNMENT_CENTER,76,14,GOLD)
 		"draft":
 			var labels := symbol_labels()
+			if engine.variant == "story":
+				_chain(s,labels)
+				return
 			var totals: Array = engine.totals()
 			for i in 4:
 				var p := Vector2(22 + (i % 2) * 153, 20 + (i / 2) * 119)
@@ -163,7 +219,9 @@ func _draw() -> void:
 				_text(points[i] + Vector2(-22, -31), _t(["wood","fire","earth","metal","water"][i]), INK, 13)
 				_text(points[i] + Vector2(-18, 40), "%d/%d" % [int(s.cells[i]), int(s.target[i])], BLUE, 16)
 		"numbers":
-			_text(Vector2(24, 35), _t("goal") + "  " + str(s.target), GOLD, 24)
+			if engine.variant == "remainders":
+				_text(Vector2(20,35),_t("mod_goal")%[s.upper,s.moving],GOLD,18)
+			else: _text(Vector2(24,35),_t("goal")+"  "+str(s.target),GOLD,24)
 			for i in s.values.size():
 				var p := Vector2(65 + (i % 3) * 105, 95 + (i / 3) * 85)
 				_prop("number_tile", Rect2(p - Vector2(34, 34), Vector2(68, 68)), 0.85)
@@ -186,13 +244,34 @@ func _draw() -> void:
 	var target := action_at(_hover)
 	if not target.is_empty() and engine.status == "active":
 		draw_arc(_hover, 17, 0, TAU, 24, Color(GOLD, 0.8), 1.5, true)
-	if _effect > 0 and not Motion.reduce_motion:
+	if engine.kind != "reading" and _effect > 0 and not Motion.reduce_motion:
 		var color := BLUE if _effect_code not in ["wrong", "mismatch", "illegal"] else Color("dc906b")
 		var p := Vector2(size.x * 0.5, 130)
 		if _effect_action == "cell" and engine.kind in ["route", "trace"]: p = _grid_point(_effect_index)
 		for i in 8:
 			var dust := p + Vector2.UP.rotated(i * TAU / 8.0) * (16 + (1.0 - _effect) * 45)
 			draw_circle(dust, 2.2 * _effect, Color(color, _effect * 0.8))
+
+# Perspective divide on both vertical edges keeps the leading edge larger.
+func _turn_card(img: Texture2D, rect: Rect2, t: float) -> void:
+	var a := smoothstep(0,1,t)*PI
+	var w := absf(cos(a))
+	var z := sin(a)*.14
+	var c := rect.get_center()-Vector2(0,10*sin(a))
+	var left := rect.size*.5/(1+z)
+	var right := rect.size*.5/(1-z)
+	var vertices := PackedVector2Array([c+Vector2(-w,-1)*left, c+Vector2(w,-1)*right,
+		c+Vector2(w,1)*right,c+Vector2(-w,1)*left])
+	draw_rect(Rect2(c-rect.size*Vector2(w,1)*.5+Vector2(2,4),rect.size*Vector2(w,1)),Color(0,0,0,.32))
+	if w < .026:
+		draw_line(c-Vector2(0,left.y),c+Vector2(0,right.y),GOLD,2)
+		return
+	var uv := Rect2(0,0,1,1) if t >= .5 else Rect2(.36,.07,.28,.86)
+	var coords := PackedVector2Array([uv.position,Vector2(uv.end.x,uv.position.y),uv.end,Vector2(uv.position.x,uv.end.y)])
+	draw_colored_polygon(vertices,Color.WHITE.darkened(.39*sin(a)),coords,img if t >= .5 else SilkBack)
+	if t < .5:
+		vertices.append(vertices[0])
+		draw_polyline(vertices,GOLD,2,true)
 
 func _prop(name: String, rect: Rect2, opacity: float = 1.0, flip: bool = false) -> void:
 	var texture := Art.prop(name)
@@ -209,6 +288,7 @@ func _prop(name: String, rect: Rect2, opacity: float = 1.0, flip: bool = false) 
 
 func animate(action: String, index: int, code: String, previous: Dictionary) -> void:
 	if _effect_tween != null and _effect_tween.is_valid(): _effect_tween.kill()
+	if engine.kind == "reading" and (action in ["deal","retry"] or code == "round"): _prepare_cards()
 	_effect_action = action
 	_effect_index = index
 	_effect_code = code
@@ -216,7 +296,9 @@ func animate(action: String, index: int, code: String, previous: Dictionary) -> 
 	_effect = 0.0 if Motion.reduce_motion else 1.0
 	if not Motion.reduce_motion:
 		_effect_tween = create_tween()
-		_effect_tween.tween_method(func(value: float): _effect = value; queue_redraw(), 1.0, 0.0, 0.45)
+		var dealing: bool = engine.kind == "reading" and (action in ["deal","retry"] or code == "round")
+		if action == "deal": _effect_tween.tween_interval(Motion.dur(.19))
+		_effect_tween.tween_method(func(value: float): _effect = value; queue_redraw(), 1.0, 0.0, Motion.dur(.62 if dealing else .45))
 	queue_redraw()
 
 func action_at(point: Vector2, reverse: bool = false) -> Dictionary:
@@ -242,7 +324,13 @@ func action_at(point: Vector2, reverse: bool = false) -> Dictionary:
 			if s.preview: return {}
 			for i in 8:
 				if Rect2(20 + (i % 4) * 77, 22 + (i / 4) * 118, 61, 100).has_point(point): return {"action": "cell", "index": i}
+		"reading":
+			for i in 4:
+				if Rect2(10+i*82,30,82,214).has_point(point): return {"action": "cell", "index": i}
 		"draft":
+			if engine.variant == "story":
+				if Rect2(22,14,306,246).has_point(point): return {"action":"inspect","index":0}
+				return {}
 			for i in 4:
 				if Rect2(22 + (i % 2) * 153, 20 + (i / 2) * 119, 134, 102).has_point(point): return {"action": "inspect", "index": i}
 		"cycle":
@@ -287,6 +375,23 @@ func _dots(point: Vector2, count: int, _color: Color) -> void:
 	else:
 		_prop("bead", Rect2(point + Vector2(-17, -7), Vector2(14, 14)))
 		_prop("bead", Rect2(point + Vector2(3, -7), Vector2(14, 14)))
+
+func _chain(s: Dictionary, labels: Array) -> void:
+	var at: int = s.start
+	for i in 3:
+		var p := Vector2(22,14+i*82)
+		draw_style_box(_panel(Color("3d3c52")),Rect2(p,Vector2(306,72)))
+		_text(p+Vector2(12,43),str(i+1),INK,18)
+		if i >= s.selected.size():
+			_text(p+Vector2(125,43),"· · ·",MUTED,22)
+			continue
+		var pair: Array = s.cards[s.selected[i]]
+		for j in 2:
+			_emblem(p+Vector2(63+145*j,36),pair[j])
+			_text(p+Vector2(96+145*j,42),labels[pair[j]],INK,13)
+		var fits: bool = at == pair[0] and (i != 2 or pair[1] == s.end)
+		_text(p+Vector2(154,43),"→" if fits else "×",GOLD if fits else Color("ff8271"),22)
+		at = pair[1]
 
 func symbol_labels() -> Array[String]:
 	var keys: Array = {

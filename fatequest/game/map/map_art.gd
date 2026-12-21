@@ -598,31 +598,31 @@ static func _deck_texture(path: String) -> Texture2D:
 
 ## Only the manifest's complete RWS profile is playable. Legacy Cloud-ridge
 ## artwork is archived separately and must never fill gaps in this deck.
-static func tarot_card(card_id: String) -> Texture2D:
+static func tarot_path(card_id: String) -> String:
 	if not _tarot_manifest_loaded:
 		_tarot_manifest_loaded = true
 		var file := FileAccess.open(DECK_TAROT_DIR + "DECK_MANIFEST.json", FileAccess.READ)
 		if file == null:
-			return null
+			return ""
 		var manifest: Variant = JSON.parse_string(file.get_as_text())
 		if not manifest is Dictionary or manifest.get("deck_id") != TAROT_PROFILE:
-			return null
+			return ""
 		var cards: Variant = manifest.get("cards", [])
 		if not cards is Array or cards.size() != 78:
-			return null
+			return ""
 		for entry in cards:
 			if not entry is Dictionary or not entry.get("id") is String or not entry.get("path") is String:
 				_tarot_paths.clear()
-				return null
+				return ""
 			var id: String = entry["id"]
 			var parts := id.split("-")
 			if parts.size() != 2 or not parts[1].is_valid_int():
 				_tarot_paths.clear()
-				return null
+				return ""
 			var rank := int(parts[1])
 			if id != "%s-%d" % [parts[0], rank]:
 				_tarot_paths.clear()
-				return null
+				return ""
 			var stem := ""
 			if parts[0] == "major" and rank >= 0 and rank < TAROT_MAJOR_STEMS.size():
 				stem = "tarot-%s-full.webp" % TAROT_MAJOR_STEMS[rank]
@@ -630,9 +630,13 @@ static func tarot_card(card_id: String) -> Texture2D:
 				stem = "tarot-%s-%s-full.webp" % [parts[0], TAROT_MINOR_RANK_STEMS[rank]]
 			if stem.is_empty() or entry["path"] != "assets/decks/tarot/" + stem or _tarot_paths.has(id):
 				_tarot_paths.clear()
-				return null
+				return ""
 			_tarot_paths[id] = DECK_TAROT_DIR + stem
-	return _deck_texture(str(_tarot_paths.get(card_id, "")))
+	return str(_tarot_paths.get(card_id, ""))
+
+
+static func tarot_card(card_id: String) -> Texture2D:
+	return _deck_texture(tarot_path(card_id))
 
 
 ## Resolves a zero-based Lenormand draw index to the numbered JPG face.

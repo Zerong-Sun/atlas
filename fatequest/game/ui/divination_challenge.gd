@@ -27,12 +27,18 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	if not engine.configure(config, rng):
 		push_error("Invalid divination challenge")
 		return
+	if engine.kind == "reading":
+		var score := preload("res://game/minigames/score.gd").new()
+		add_child(score)
+		score.begin("reading")
 	add_theme_constant_override("separation", 8)
 	_progress = _label("")
 	add_child(_progress)
 	_rules = _label(_t(engine.kind + "_rule"))
 	if engine.kind == "cast":
 		_rules.text = _t("blocks_rule" if config.variant == "blocks" else "cast_rule")
+	if engine.variant in ["control","moving","jyotisha","palaces","gates","dream","palm","cup","face","water","story","astro","remainders"]:
+		_rules.text = _t(engine.variant+"_rule")
 	add_child(_rules)
 	var scroll := ScrollContainer.new()
 	scroll.name = "ChallengeReadingArea"
@@ -91,9 +97,14 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	_note.add_theme_color_override("font_color", Palette.ink_soft())
 	content.add_child(_note)
 	_render()
+	if engine.kind == "reading": _board.animate("deal",0,"ready",{})
 
 func _t(key: String) -> String:
 	return I18n.t("challenge.ui.%s" % key)
+
+func _cast_option(index: int) -> String:
+	if engine.variant == "moving": return _t("moving%d"%index)
+	return _t(("block" if engine.variant == "blocks" else "line")+str(index))
 
 func _label(text: String) -> Label:
 	var label := Panels.label(text, 15, Palette.ink())
@@ -150,6 +161,10 @@ func _render() -> void:
 	_progress.text = _t("progress") % [mini(engine.round_index + 1, int(engine.config.rounds)), int(engine.config.rounds), maxi(0, int(engine.config.lives) - engine.mistakes), engine.moves]
 	if engine.status == "passed":
 		_feedback.text = _t("complete") % ["★".repeat(engine.stars()) + "☆".repeat(3 - engine.stars()), _t("assisted" if engine.assisted else "unassisted")]
+		if engine.kind == "reading":
+			_controls.add_child(_label(I18n.t("reading.farewell")))
+			for record: Dictionary in engine.records:
+				_controls.add_child(_label(I18n.t("reading.why%d" % record.scene)))
 		_button(_controls, _t("continue"), "continue")
 		_button(_toolbar, _t("retry"), "retry")
 		_button(_toolbar, _t("leave"), "leave")
@@ -160,9 +175,9 @@ func _render() -> void:
 	match engine.kind:
 		"cast":
 			_button(_controls, _t("cast"), "cast").disabled = s.cast or engine.status != "active"
-			var options: Array = [0, 1, 2] if engine.config.variant == "blocks" else [6, 7, 8, 9]
+			var options: Array = engine.options()
 			for option in options:
-				var text := _t(("block" if engine.config.variant == "blocks" else "line") + str(option))
+				var text := _cast_option(option)
 				if int(s.choice) == int(option): text = "✓ " + text
 				_button(_controls, text, "choose", option).disabled = not s.cast or engine.status != "active"
 		"parity":
@@ -184,12 +199,12 @@ func _render() -> void:
 					elif i == int(s.path.back()): mark = "●"
 					elif i in s.path: mark = "·"
 					elif i == int(s.goal): mark = "◎"
-					elif i in s.checkpoints: mark = "◆"
+					elif i in s.checkpoints: mark = "◆"+str(s.checkpoints.find(i)+1) if engine.variant == "gates" else "◆"
 				elif i in s.selected: mark = "●"
 				var b := _button(grid, mark, "cell", i)
 				b.tooltip_text = _t("cell") % (i + 1) + " · " + mark
 				if engine.kind == "trace": b.disabled = s.preview or engine.status != "active"
-				elif i in s.blocked or i in s.path: b.disabled = true
+				elif not engine.legal_step(i): b.disabled = true
 			if engine.kind == "trace" and s.preview:
 				_button(_controls, _t("hide"), "hide")
 			if engine.kind == "route":
@@ -204,14 +219,32 @@ func _render() -> void:
 				var b := _button(grid, text, "cell", i)
 				b.disabled = s.preview or i in s.matched or i in s.open or engine.status != "active"
 			if s.preview: _button(_controls, _t("hide"), "hide")
+		"reading":
+			_controls.add_child(_label(I18n.t("reading.case%d" % s.scene)))
+			var grid := _grid(2)
+			for i in 4:
+				var slot: int = s.selected.find(i)
+				var title := I18n.t("div.tarot.card.major-%d" % s.cards[i])
+				if slot >= 0: title = "%d · %s" % [slot+1,title]
+				var button := _button(grid,title,"cell",i)
+				button.disabled = engine.status != "active" or (slot < 0 and s.selected.size() == 2)
+			_button(_controls,I18n.t("reading.ask"),"ask")
+			if not engine.records.is_empty():
+				_controls.add_child(_label(I18n.t("reading.why%d" % engine.records.back().scene)))
 		"draft":
 			var labels: Array = _board.symbol_labels()
-			var grid := _grid(4)
+			if engine.variant == "story":
+				_controls.add_child(_label(_t("link") % [labels[s.start],labels[s.end]]))
+			var grid := _grid(2 if engine.variant == "astro" else 4)
 			for i in s.cards.size():
 				var card: Array = s.cards[i]
 				var text := "%s%d\n%s\n%s" % ["✓ " if i in s.selected else "", i + 1, labels[card[0]], labels[card[1]]]
+				if engine.variant == "astro":
+					text = "%s%d  ·  %s + %s" % ["✓ " if i in s.selected else "", i/2+1, labels[card[0]], labels[card[1]]]
+				if engine.variant == "story":
+					text = "%s%d\n%s ↓\n%s" % ["✓ " if i in s.selected else "",i+1,labels[card[0]],labels[card[1]]]
 				var card_button := _button(grid, text, "cell", i)
-				card_button.custom_minimum_size.y = 102
+				card_button.custom_minimum_size.y = 66 if engine.variant == "astro" else 102
 				card_button.add_theme_font_size_override("font_size", 13)
 		"cycle":
 			for i in 5:
@@ -222,9 +255,10 @@ func _render() -> void:
 				_button(grid, ("✓ " if i in s.selected else "") + str(s.values[i]), "cell", i)
 			var total := 0
 			for index in s.selected: total += int(s.values[index])
-			_controls.add_child(_label(_t("sum") % [total, s.target, s.selected.size()]))
-			if engine.config.variant == "remainders":
-				_controls.add_child(_label(_t("remainders") % [s.target, s.upper, s.moving]))
+			if engine.variant == "remainders":
+				_controls.add_child(_label(_t("mod_now") % [total,s.selected.size(),(total-1)%8+1,(total-1)%6+1]))
+			else:
+				_controls.add_child(_label(_t("sum") % [total, s.target, s.selected.size()]))
 		"timing":
 			_controls.add_child(_label(_t("practice") if s.practice else _t("timing_rule")))
 	_submit_button = _button(_toolbar, _t("steady" if engine.kind == "timing" else "submit"), "submit")
@@ -257,6 +291,9 @@ func _find_button(parent: Node, action: String, index: int) -> Button:
 
 func _act(action: String, index: int = 0) -> void:
 	if _confirmed: return
+	if action == "ask" and engine.kind == "reading":
+		_speak(I18n.t("reading.clue%d" % engine.state.scene),"inspect")
+		return
 	if action == "continue":
 		if engine.status == "passed":
 			_confirmed = true
@@ -277,13 +314,17 @@ func _act(action: String, index: int = 0) -> void:
 	else: result = engine.act(action, index)
 	var code := String(result.get("code", "changed"))
 	_feedback.text = _t("undo_done" if code == "undo" else code)
+	if engine.kind == "reading" and code == "wrong":
+		var key := "next" if previous.selected[0] == previous.answer[0] else "wrong"
+		_feedback.text = I18n.t("reading.%s%d" % [key,previous.scene])
 	if action == "hint" and engine.status == "active":
 		_hint = engine.suggestion()
 		var hint_action := String(_hint.action)
 		var hint_index := int(_hint.get("index", 0))
 		var text := _t("cell") % (hint_index + 1)
-		if hint_action in ["left", "right"]: text = _t(hint_action) % (hint_index + 1)
-		elif hint_action == "choose": text = _t(("block" if engine.config.variant == "blocks" else "line") + str(hint_index))
+		if engine.kind == "reading" and hint_action == "cell": text = I18n.t("div.tarot.card.major-%d" % engine.state.cards[hint_index])
+		elif hint_action in ["left", "right"]: text = _t(hint_action) % (hint_index + 1)
+		elif hint_action == "choose": text = _cast_option(hint_index)
 		elif hint_action != "cell": text = _t(hint_action)
 		_feedback.text = _t("hint_step") % text
 	_render()
@@ -291,7 +332,7 @@ func _act(action: String, index: int = 0) -> void:
 	_mentor.respond(code, action, engine.mistakes, engine.moves, engine.status)
 	if code in ["complete", "round"]: _sound("chime")
 	elif code not in ["illegal", "locked", "incomplete"]:
-		_sound("coin" if action == "cast" else ("flip" if engine.kind in ["draft", "memory"] else "wood"))
+		_sound("coin" if action == "cast" else ("flip" if engine.kind in ["draft", "reading", "memory"] else "wood"))
 	# A short colour return provides feedback without shaking a reading surface.
 	if _feedback_tween != null and _feedback_tween.is_valid(): _feedback_tween.kill()
 	_feedback.modulate = Color("c28c63") if code in ["wrong", "mismatch"] else Color("a4b0dc")
@@ -313,13 +354,19 @@ func _board_action(action: String, index: int) -> void:
 
 func _inspect_balance(index: int) -> void:
 	if _confirmed: return
+	if engine.variant == "story":
+		var s: Dictionary = engine.state
+		var needed: int = s.start if s.selected.is_empty() else s.cards[s.selected.back()][1]
+		_speak(_rules.text if s.selected.size() == 3 else _t("expect") % _board.symbol_labels()[needed],"inspect")
+		return
 	var totals: Array = engine.totals()
 	_speak(I18n.t("lesson.stage.inspect_state") % [int(totals[index]), int(engine.state.target[index])], "inspect")
 
 func _speak(text: String, mood: String) -> void:
 	if _dialogue_tween != null and _dialogue_tween.is_valid(): _dialogue_tween.kill()
-	if mood == "support": text += " " + I18n.t("lesson.stage.tip_%s" % engine.kind)
-	_dialogue.text = _mentor.line("name") + " · " + text
+	if mood == "support":
+		text += " " + (_rules.text if engine.variant in ["story","water","gates","moving","palaces","remainders"] else I18n.t("lesson.stage.tip_%s" % engine.kind))
+	_dialogue.text = text if mood == "inspect" and engine.kind == "reading" else _mentor.line("name") + " · " + text
 	_dialogue.visible_characters = -1
 	if not Motion.reduce_motion:
 		_dialogue.visible_characters = 0

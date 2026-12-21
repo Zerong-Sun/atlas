@@ -86,7 +86,7 @@ static func instrument(config: Dictionary) -> String:
 		"route": return "terrain_map"
 		"memory": return "rune_back" if config.variant == "runes" else "card_back"
 		"trace": return {"cup": "coffee_cup", "water": "water_bowl", "palm": "palm_chart", "face": "face_chart"}.get(config.variant, "water_bowl")
-		"draft": return "card_back"
+		"reading", "draft": return "card_back"
 		"cycle": return "wood"
 		"numbers": return "number_tile"
 		"timing": return "lot_tube"

@@ -14,7 +14,7 @@ func _process(d: float) -> bool:
 func _init():
     var ok := true
     for p in ["res://tests/test_rng.gd", "res://tests/test_kernel.gd",
-              "res://tests/test_character_generator.gd",
+              "res://tests/test_character_generator.gd", "res://tests/test_minigames.gd",
               "res://tests/test_mortality.gd",
               "res://tests/test_divination.gd", "res://tests/test_divination_reach.gd",
               "res://tests/test_lesson_engine.gd", "res://tests/test_divination_challenges.gd", "res://tests/test_divination_catalog.gd",
