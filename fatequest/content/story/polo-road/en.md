@@ -221,7 +221,7 @@ Pay 0.5 silver to ride and wait for fresh mules (+1 day)
 
 ## ev.road.08.choice.choice_1
 
-Deliver the cups (+2 days, earn 0.5 silver)
+Deliver the cups (+2 days)
 
 ## ev.ev_road_08.choice_1_result
 
@@ -563,7 +563,7 @@ The cork comes out. You can smell sesame across the table.
 
 ## ev.road.22.choice.choice_1
 
-Deliver the sesame oil (+1 day, earn 0.5 silver)
+Deliver the sesame oil (+1 day)
 
 ## ev.ev_road_22.choice_1_result
 

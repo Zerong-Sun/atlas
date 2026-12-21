@@ -2,7 +2,7 @@
 unit: goa
 lang: zh
 source: en
-source_rev: e74f8b47d5af
+source_rev: 243985049ca1
 status: draft
 stamps:
   city.goa.market.desc: 1f3375ce57e4
@@ -21,7 +21,7 @@ stamps:
   port.goa.later: 74ffa52692a4
   port.goa.order: 8c384ea3203c
   port.goa.return: 7b5e84ea5cc3
-  port.goa.scene: eb70d49ddc05
+  port.goa.scene: d82a79219b33
   port.goa.sell: ad3319a9541f
   port.goa.sell.result: c61f1c463b60
   port.goa.story: 46024263062c
@@ -94,7 +94,9 @@ stamps:
 
 ## port.goa.scene
 
-“数第三棵树。”掌舵人照着字条念。对岸三个渡口，各有一排树。他把字条递给你，指着末尾一个模糊的脚印。
+三船粮食等着过河，仓主却只捎来一句话，“在第三棵树下靠岸。”对岸有三个渡口，各有一排树。掌舵人若把船停错，脚夫就得扛着粮袋走几里路。
+
+字条末尾画了只脚。掌舵人猜是叫他从村口走着数。他肯付钱请你跑一趟。你也可以借块红布，请仓主派人来岸边给船指路。
 
 ## port.goa.sell
 

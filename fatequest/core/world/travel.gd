@@ -1,6 +1,7 @@
 class_name Travel
 extends RefCounted
 
+const Company = preload("res://core/retainer/companions.gd")
 const Silver = preload("res://core/econ/silver.gd")
 
 ## Resolves moving along a route: cost, time, hazards, arrival.
@@ -100,7 +101,7 @@ func availability(route: Dictionary, state: WorldState, month: int, mode: String
 		"destination": dest,
 		"cost": cost,
 		"days": total_days(route, mode),
-		"risk": total_risk(route, mode),
+		"risk": Company.risk(state, route, total_risk(route, mode)),
 		"cargo_used": used,
 		"cargo_capacity": capacity,
 	}
@@ -165,7 +166,7 @@ func cargo_capacity(state: WorldState, transport: Dictionary, route: Dictionary)
 
 func encounter_ids(route: Dictionary, state: WorldState, mode: String,
 		rng: Rng, departure_jdn: int) -> Array[String]:
-	var risk := total_risk(route, mode)
+	var risk := Company.risk(state, route, total_risk(route, mode))
 	var count := 0
 	var count_rng := rng.fork("travel:%s:%d:count" % [route.get("id", "?"), departure_jdn])
 	if risk > 0 and count_rng.next() < float(risk) / 5.0:
@@ -228,6 +229,7 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 	var days := total_days(route, mode)
 	var cost := total_cost(route, mode)
 	var departure_jdn := state.jdn
+	var supplies := Company.ready(state, route, "supplies")
 	var encounters := encounter_ids(route, state, mode, rng, departure_jdn)
 	var journey := {
 		"route": String(route.get("id", "")),
@@ -238,7 +240,8 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		"opening_coins": state.coins,
 		"days": days,
 		"cost": cost,
-		"risk": total_risk(route, mode),
+		"risk": available.risk,
+		"supplies": supplies,
 		"encounters": Array(encounters),
 		"phase": "encounters" if not encounters.is_empty() else "arrival",
 	}
@@ -253,6 +256,7 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		{"op": "leg", "id": route.get("id", ""), "value": int(route.get("distanceKm", 0)),
 			"days": days, "reason": "walked-the-road"},
 	]
+	effects.append_array(Company.consume(state, route))
 	# The town you arrive in is the town you can leave. Revealing only the road
 	# you walked made every new place a dead end — you could go back the way you
 	# came and nowhere else. Knowing a place means knowing which roads lead out
@@ -277,7 +281,8 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		"destination": dest,
 		"days": days,
 		"cost": cost,
-		"risk": total_risk(route, mode),
+		"risk": available.risk,
+		"supplies": supplies,
 		"hazards": route.get("hazards", []),
 		"encounters": encounters,
 	}

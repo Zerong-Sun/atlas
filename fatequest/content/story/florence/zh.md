@@ -2,16 +2,16 @@
 unit: florence
 lang: zh
 source: en
-source_rev: afe20001a481
+source_rev: 1980a237bd09
 status: draft
 stamps:
   city.florence.market.desc: 7e91fb0a2237
   city.florence.market.name: b3ae2cee19a3
   city.florence.name: 544c789e852c
   port.florence.act0: 31d8966617ea
-  port.florence.act0.result: 75f4899c48d1
+  port.florence.act0.result: fc3c3f0d00a1
   port.florence.act1: 9a357de4b24b
-  port.florence.act1.result: c17a86eeda7b
+  port.florence.act1.result: 42619a3061fe
   port.florence.ask: 745b004e4660
   port.florence.ask.result: 9f0fc0d20831
   port.florence.finish: 17956aede08f
@@ -21,7 +21,7 @@ stamps:
   port.florence.later: 5d380ad71df3
   port.florence.order: ccc80a44359e
   port.florence.return: 44e487b5a8cb
-  port.florence.scene: 17db7371f8a2
+  port.florence.scene: a9519ef16829
   port.florence.sell: 44c0f8157bde
   port.florence.sell.result: c61f1c463b60
   port.florence.story: dd2ff633e4ef
@@ -46,7 +46,7 @@ stamps:
 
 ## port.florence.act0.result
 
-羊尾巴一年比一年短。最早那封附着一句抱怨，刻印的人嫌地方不够。
+旧信上的羊尾一年比一年短。最新那封还说，刻印人为了添一行字，又把尾巴刻短了。掌柜看了日期，把工钱交给老妇。
 
 ## port.florence.act1
 
@@ -54,7 +54,7 @@ stamps:
 
 ## port.florence.act1.result
 
-工头从池里提起半匹布。湿淋淋的羊尾巴甩了柜员一身蓝。
+工头从染池里提起半匹布，羊尾巴一甩，柜员溅了一身蓝。布上的短尾和信上分毫不差，老妇领到了工钱。
 
 ## port.florence.ask
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.florence.scene
 
-信上画着一头卷毛羊。柜员让你看看账本里的羊。“我看它们像。掌柜说，得看尾巴。”
+老妇带着一封染坊的信来领工钱。信上印着一头卷毛羊。柜员翻开账本，两头羊一模一样，只有信上那头少了半截尾巴。
+
+掌柜怕有人仿刻印章，暂时扣下钱。柜员请你翻翻旧信，看尾巴是从哪一年变短的。老妇说染坊就在街尾，工头认得她和这枚印。
 
 ## port.florence.sell
 

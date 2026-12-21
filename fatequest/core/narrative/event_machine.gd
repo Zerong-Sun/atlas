@@ -2,6 +2,8 @@ class_name EventMachine
 extends RefCounted
 
 const Logbook = preload("res://core/world/voyage_log.gd")
+const FirstFour = preload("res://core/character/first_four.gd")
+const Letters = preload("res://core/narrative/letters.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 
 ## Picks and resolves events. See docs/CODE_PLAN.md §6.
@@ -29,8 +31,11 @@ static func played(state: WorldState, id: String) -> bool:
 
 ## Static city sites and the current traveller's offer share one lookup.
 func site(id: String, state: WorldState) -> Dictionary:
+	if id.begins_with(Letters.PREFIX):
+		var letter := Letters.offer(state)
+		return letter if letter.get("id") == id else {}
 	if not id.begins_with(Trades.PREFIX):
-		return db.get_record(id)
+		return FirstFour.page(db.get_record(id), FirstFour.line_of(state.character), state.flags)
 	var trade := Trades.offer(state)
 	return trade if trade.get("id", "") == id else {}
 
@@ -97,7 +102,11 @@ func choice_states(ev: Dictionary, state: WorldState, ctx: Dictionary = {}) -> A
 
 
 func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictionary = {}) -> EffectExecutor.EffectResult:
+	if String(ev.get("id", "")).begins_with(Letters.PREFIX) and ev != Letters.offer(state):
+		return EffectExecutor.EffectResult.new()
 	if String(ev.get("id", "")).begins_with(Trades.PREFIX) and ev != Trades.offer(state):
+		return EffectExecutor.EffectResult.new()
+	if ev.has("personal") and ev != FirstFour.page(db.get_record(ev.id), FirstFour.line_of(state.character), state.flags):
 		return EffectExecutor.EffectResult.new()
 	var choices: Array = ev.get("choices", [])
 	if index < 0 or index >= choices.size():
@@ -182,9 +191,8 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 				ee["value"] = dctx.subject
 			effects.append(ee)
 	else:
-		effects = ch.get("effects", [])
+		effects = ch.get("effects", []).duplicate()
 	if ev.get("once", false):
-		effects = effects.duplicate()
 		if ev.get("id") == "ev-thread-" + state.city:
 			effects.append({"op": "flag", "value": "thread.choice.%s.%d" % [state.city, index],
 				"reason": "local-contact"})
@@ -196,6 +204,7 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 
 	if str(ev.get("id", "")).begins_with("ev-voyage-"):
 		effects.append_array(preload("res://core/world/voyage_log.gd").on_choice(ev, state, db))
+	effects.append_array(Letters.on_choice(str(ev.get("id", "")), index, state))
 	var effect_ctx := ctx.duplicate(true)
 	effect_ctx["rng"] = rng
 	effect_ctx["event_id"] = ev.get("id", "anon")

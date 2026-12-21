@@ -4,9 +4,9 @@ extends RefCounted
 ## Builds the opening slate without touching WorldState.
 ##
 ## A candidate is a complete snapshot: era, identity, birth date, starting
-## knowledge and fate values all come from the same named RNG branch.  The UI
-## must render this snapshot verbatim and pass it to world creation; it must
-## never roll any of those fields a second time.
+## knowledge and fate values all come from the same named RNG branch.  The desk
+## shows only the public introduction. World creation uses the complete
+## snapshot without rolling any of its hidden fields a second time.
 
 const DEFAULT_AGE_MIN := 18
 const DEFAULT_AGE_MAX := 60

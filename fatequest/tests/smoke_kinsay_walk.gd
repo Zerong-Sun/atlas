@@ -26,10 +26,12 @@ func _initialize() -> void:
 		return
 	await process_frame
 	main = load("res://game/screens/main.tscn").instantiate()
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	root.add_child(main)
 	await process_frame
 	await process_frame
 	main._desk.get_node("OpeningLeaf/BeginKinsayButton").pressed.emit()
+	preload("res://tests/story_ui_driver.gd").depart(main)
 	await process_frame
 	_check(main._city_view._figures.is_visible_in_tree(), "City stories come first")
 	main._city_view._walk_btn.pressed.emit()
@@ -74,7 +76,7 @@ func _step(id: String, choice := 1) -> void:
 	await _approach(id)
 	_tap(KEY_1+choice-1)
 	await process_frame
-	var doc := SaveGame.read("auto")
+	var doc := SaveGame.read(main._active_slot)
 	_check(not doc.is_empty() and doc.state.flags == main.state.flags and not walk.notice.visible,
 		"Autosave includes this exact choice at "+id)
 	_check(walk.dialogue.visible and walk.buttons.size()==1,"One result page at "+id)
@@ -86,11 +88,11 @@ func _stories() -> bool:
 	await _step("ming")
 	_check(Stories.stage(main.state,"bridge")==1,"Bridge clue recorded")
 	await _step("rope")
-	_check(main._save("manual"),"Manual save")
+	_check(main._save(main._active_slot),"Manual save")
 	await _step("ming")
 	_check(main.state.revealed.has("rt-kinsay-suju"),
 		"Carved tide mark unlocks road")
-	_check(main._load("manual"),"Restore previous clue")
+	_check(SaveGame.restore_backup(main._active_slot) and main._load(main._active_slot),"Restore previous clue")
 	await process_frame
 	main._city_view._walk_btn.pressed.emit()
 	_check(Stories.stage(main.state,"bridge")==2,"Uncommitted branch restored")
@@ -106,14 +108,14 @@ func _stories() -> bool:
 	await _step("bell")
 	await _step("lan")
 	_check(main.state.flags.has("kinsay.lit") and Stories.stage(main.state,"song")==3,"Dusk and music unlocked")
-	_check(main._load("auto"),"Load automatic save")
+	_check(main._load(main._active_slot),"Load automatic save")
 	await process_frame
 	_check(main.state.flags.has("kinsay.lit") and main.state.flags.has("kinsay.family"),"Lake lights persist")
 	main._city_view._walk_btn.pressed.emit()
 	await process_frame
 	walk.notes.get_child(-2).pressed.emit()
 	_check(not main.state.flags.has("kinsay.lit"),"Return to daylight")
-	_check(not SaveGame.read("auto").state.flags.has("kinsay.lit"),"Lighting preference saved")
+	_check(not SaveGame.read(main._active_slot).state.flags.has("kinsay.lit"),"Lighting preference saved")
 	await _approach("potter")
 	_tap(KEY_1)
 	await process_frame

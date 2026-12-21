@@ -2,7 +2,7 @@
 unit: mangalore
 lang: zh
 source: en
-source_rev: 56d3de6fcf92
+source_rev: a7f582ccbf11
 status: draft
 stamps:
   city.mangalore.market.desc: da8956c26676
@@ -10,7 +10,7 @@ stamps:
   city.mangalore.name: 28abb55eb429
   port.mangalore.act0: 88806a45fc4b
   port.mangalore.act0.result: bb0d5fc73c89
-  port.mangalore.act1: 72720bdcee44
+  port.mangalore.act1: 646c4c7218ba
   port.mangalore.act1.result: 800a5313d544
   port.mangalore.ask: e84eeaa55e90
   port.mangalore.ask.result: ce8cd6e79a33
@@ -21,7 +21,7 @@ stamps:
   port.mangalore.later: ab5432eb121a
   port.mangalore.order: 8c384ea3203c
   port.mangalore.return: 8a18b7d85ec7
-  port.mangalore.scene: a16e64908a45
+  port.mangalore.scene: fb75e56a5da0
   port.mangalore.sell: ad3319a9541f
   port.mangalore.sell.result: c61f1c463b60
   port.mangalore.story: 441e7b4acd81
@@ -50,7 +50,7 @@ stamps:
 
 ## port.mangalore.act1
 
-请双方各挑一筐，洗净估算皮重
+各挑一筐，洗净后算出该扣的泥重
 
 ## port.mangalore.act1.result
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.mangalore.scene
 
-买主捏碎一块干泥。“你要我连你家的地也买下？”种姜人扶着秤杆，谁也不肯先松手。
+种姜人刚把一筐姜搬上秤，买主就从姜缝里抠出一块干泥。“价钱按斤算，泥也照姜价卖给我？”后头十几担货堵住了路。
+
+两人愿意合出工钱，请你把姜刷净再称。若怕耽误后头的人，也可以各挑一筐，算算每筐该扣多少泥重。
 
 ## port.mangalore.sell
 

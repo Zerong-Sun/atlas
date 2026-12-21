@@ -23,7 +23,7 @@ Restring a different pattern for each crew
 
 ## port.zanzibar.act0.result
 
-The three crews pay by the string before sunset. She chooses two white beads side by side.
+The three owners pay by the string. The boatwoman chooses two white beads together and sends a porter to meet her sister at the crossroads with the new sign. Her sister finds the ferry before sundown.
 
 ## port.zanzibar.act1
 
@@ -71,7 +71,9 @@ Two beads together
 
 ## port.zanzibar.scene
 
-A girl lifts three blue strings, each with a white bead. “That was my sister’s signal. Now all three boats have one. Which will she board?”
+A ferry waits in each of three coves. A boatwoman told her sister to look for blue beads with one white bead at the bow. The other ferrymen liked the pattern and copied it.
+
+It’s her sister’s first trip here alone. The boatwoman must stay aboard. The owners will pay for new patterns, or you could look for her sister at the coves.
 
 ## port.zanzibar.sell
 

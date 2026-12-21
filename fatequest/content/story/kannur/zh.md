@@ -2,7 +2,7 @@
 unit: kannur
 lang: zh
 source: en
-source_rev: b990a98c6b5c
+source_rev: 6ec6f6ff0d4c
 status: draft
 stamps:
   city.kannur.market.desc: 73fabe241afa
@@ -21,7 +21,7 @@ stamps:
   port.kannur.later: c349b556466d
   port.kannur.order: a09fc96c4d1d
   port.kannur.return: a612a198edc7
-  port.kannur.scene: 60ad20d5215e
+  port.kannur.scene: 97acba3bd207
   port.kannur.sell: 34e0ba42c2d6
   port.kannur.sell.result: c61f1c463b60
   port.kannur.story: 73c3f2921314
@@ -94,7 +94,9 @@ stamps:
 
 ## port.kannur.scene
 
-小贩嚼胡椒时打了个喷嚏。围观的人都笑了，唯独他姐姐板着脸。“我叫他招徕客人。他倒好，把一盘货吹进沙里。”
+卖胡椒的姐弟俩请过路人尝新货。弟弟怕客人嫌不够辣，抓了一把亲口嚼给人看。一个喷嚏，整盘胡椒都吹进了沙里。
+
+姐姐忙着收钱，弟弟得把沙筛出去。还有客人伸手等着尝。你可以替他守摊，也可以教他一次只拈一粒给客人看。
 
 ## port.kannur.sell
 

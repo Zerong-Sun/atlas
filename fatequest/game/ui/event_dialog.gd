@@ -151,7 +151,6 @@ func restyle() -> void:
 	_keyboard_hint.add_theme_color_override("font_color", Palette.ink_faint())
 	_body.add_theme_font_size_override("normal_font_size", UiScale.body() + 2)
 	_body.add_theme_color_override("default_color", Palette.ink())
-	_body.add_theme_constant_override("line_separation", int(round(UiScale.body() * 0.4)))
 	_body.add_theme_constant_override("paragraph_separation", 0)
 	_keyboard_hint.text = I18n.t("ui.story.keys")
 	_leave.tooltip_text = I18n.t("ui.event.pause_hint")
@@ -221,18 +220,19 @@ func _render_page() -> void:
 	_context.visible = not _chain_context.is_empty() and not is_result
 	var body_key := _result_key if is_result else String(_event.get("body", ""))
 	var text := I18n.t(body_key)
+	if not is_result and not str(_event.get("personal", "")).is_empty():
+		text = I18n.t(_event.personal) + "\n\n" + text
 	if is_result and _chosen >= 0 and _chosen < _event.get("choices", []).size():
 		var next_key := String(_event.choices[_chosen].get("next", ""))
 		if not next_key.is_empty():
 			text += "\n\n" + I18n.t(next_key)
-	elif not is_result and _event.has("trade_role") and body_key.ends_with(".work.body"):
-		text += "\n\n" + I18n.t("trade." + String(_event.trade_role) + ".preview")
 	if not is_result and not _previous_response.is_empty():
 		var previous := I18n.t(_previous_response).get_slice("\n\n", 0)
 		if not previous.is_empty() and previous != _previous_response:
 			text = "‹  " + previous + "\n\n" + text
 	if not is_result and not lead_origin.is_empty():
 		text = I18n.t("ui.track.recognized") % I18n.t(lead_origin) + "\n\n" + text
+	_body.add_theme_constant_override("line_separation", roundi(UiScale.body() * (0.2 if _event.has("personal") else 0.4)))
 	_body.text = _auto_paragraphs(text if text != body_key else "")
 	# Let the original final scene land before any invitation to revisit.
 	_page.move_child(_field_context, 1 if is_result else 0)
@@ -356,14 +356,14 @@ func _disable_actions() -> void:
 
 
 func _make_choice(s: Dictionary, index: int) -> Button:
-	var btn := Panels.styled_button(I18n.t(s["choice"].get("label", "")), Callable())
-	if s.choice.has("fee"):
-		if s.choice.has("benefit"):
-			btn.text += "  ·  " + I18n.t(s.choice.benefit)
-		if s.choice.fee > 0:
-			btn.text += I18n.t("trade.fee") % Panels.money(s.choice.fee)
-		if s.choice.standing > 0:
-			btn.text += I18n.t("trade.rep") % s.choice.standing
+	var label := I18n.t(s["choice"].get("label", ""))
+	# Local stories use a shared suffix to state their mechanical reward.
+	# The action and any agreed price stay visible, the outcome waits.
+	for suffix in [" · 声望 +1", " · Standing +1"]:
+		label = label.trim_suffix(suffix)
+	var btn := Panels.styled_button(label, Callable())
+	if s.choice.has("fee") and s.choice.fee > 0:
+		btn.text += I18n.t("trade.fee") % Panels.money(s.choice.fee)
 	btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 	btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -489,7 +489,16 @@ func _fit_scroll() -> void:
 		return
 	var vp := get_viewport_rect().size
 	var compact := vp.y < 700 or vp.x < 920
-	var width := minf(vp.x - 36, clampf(vp.x * 0.49, 560, 780) + (UiScale.body() - 17) * 12)
+	# Keep both alternatives in sight while reading a longer scene. Small
+	# windows and large type can still scroll the entire page as one unit.
+	var personal := _event.has("personal")
+	var pin := personal and not is_result_page() and vp.y >= 600 and vp.x >= 900 and UiScale.body() <= 21
+	if pin and _choices.get_parent() == _page:
+		_choices.reparent(_root, false)
+		_root.move_child(_choices, _footer.get_index())
+	elif not pin and _choices.get_parent() == _root:
+		_choices.reparent(_page, false)
+	var width := minf(vp.x - 36, clampf(vp.x * (0.53 if personal else 0.49), 560, 780) + (UiScale.body() - 17) * 12)
 	var centre := get_parent() as CenterContainer
 	if centre != null:
 		centre.anchor_left = maxf(0.0, 1.0 - (width + 2 * clampf(vp.x * 0.055, 20, 104)) / vp.x)
@@ -505,6 +514,7 @@ func _fit_scroll() -> void:
 	var padding := get_theme_stylebox("panel").get_minimum_size().y
 	var fixed := _root.get_combined_minimum_size().y - _scroll.get_combined_minimum_size().y
 	var available := maxf(64, height - padding - fixed)
+	_keyboard_hint.text = I18n.t("first.scroll" if personal and _page.get_combined_minimum_size().y > available else "ui.story.keys")
 	_scroll.custom_minimum_size.y = minf(available, _page.get_combined_minimum_size().y + 4)
 	custom_minimum_size.y = minf(height, maxf(300, _root.get_combined_minimum_size().y + padding))
 	size = custom_minimum_size

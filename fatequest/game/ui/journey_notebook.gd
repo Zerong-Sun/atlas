@@ -7,10 +7,14 @@ const Notebook = preload("res://core/world/notebook.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 const Guide = preload("res://core/world/journey_guide.gd")
 const Logbook = preload("res://core/world/voyage_log.gd")
+const FirstFour = preload("res://core/character/first_four.gd")
+const Reports = preload("res://game/ui/market_reports.gd")
 const PAGE_SIZE := 15
 
 
 static func _event(main, id: String) -> Dictionary:
+	if id.begins_with("ev-mail:"):
+		return preload("res://core/narrative/letters.gd").page(id)
 	return Trades.page(id, main.state) if id.begins_with(Trades.PREFIX) else main.db.get_record(id)
 
 
@@ -35,7 +39,7 @@ static func brief(main, kind: String, id: String, choice := -1) -> String:
 	if I18n.has(key):
 		return I18n.t(key)
 	var title := _title(main, kind, id)
-	if I18n.lang() != "zh":
+	if I18n.lang() != "zh" or id.begins_with("ev-mail:"):
 		return title
 	# A local decision often already is a short account of what happened.
 	# Keep whole phrases, never a ten-character cut in the middle of a name.
@@ -103,7 +107,14 @@ static func announce(main, text: String) -> void:
 
 static func _summary(main, row: Dictionary) -> String:
 	var title := ""
-	if row.kind in ["wish", "achievement"]:
+	if row.kind == "quote":
+		var item: Dictionary = main.db.get_record(row.id)
+		if not item.has("base") or not main.db.get_record(row.source).has("market"):
+			return ""
+		title = main._city_name(row.source) + " · " + I18n.t(item.name)
+		if row.medium != "request" and not row.has("archive"):
+			title += " · " + I18n.t("ui.intel.valid" if Market.fresh(row, main.state.jdn) else "ui.intel.expired")
+	elif row.kind in ["wish", "achievement"]:
 		if not main.db.get_record(row.source).has("coord") or not main.db.get_record(row.city).has("coord"):
 			return ""
 		if row.kind == "achievement":
@@ -143,7 +154,11 @@ static func _summary(main, row: Dictionary) -> String:
 			var origin: String = route.get("from", "") if route.get("to") == row.city else route.get("to", "")
 			if not origin.is_empty():
 				place = main._city_name(origin) + " → " + place
-	return "%s   ·   %s\n%s  ·  %s" % [date, place, I18n.t("ui.notebook." + category), title]
+	var kind := I18n.t("ui.notebook." + category)
+	var proof := Reports.category(row)
+	if not proof.is_empty():
+		kind += " · " + I18n.t("ui.intel." + proof)
+	return "%s   ·   %s\n%s  ·  %s" % [date, place, kind, title]
 
 
 static func open(main) -> void:
@@ -175,7 +190,14 @@ static func open(main) -> void:
 		if volume is Dictionary:
 			var inherited := Notebook.restore(volume.get("notebook"))
 			inherited.reverse()
+			var archive_flags := {}
+			if volume.get("personal_actions") is Array:
+				for flag in volume.personal_actions:
+					if flag is String and flag.begins_with("first."):
+						archive_flags[flag] = true
 			for note in inherited:
+				note["archive_flags"] = archive_flags
+				note["first_line"] = FirstFour.line_of(volume.get("predecessor", {}))
 				note["archive"] = I18n.t("ui.track.inherited") % main._city_name(volume.get("last_city", ""))
 				rows.append(note)
 	for row in rows:
@@ -184,6 +206,8 @@ static func open(main) -> void:
 			if row.has("archive"):
 				summary = row.archive + "\n" + summary
 			var search_text := summary
+			if row.kind == "quote":
+				search_text += " " + Reports.report(row)
 			if row.kind == "field":
 				search_text += " " + I18n.t("ui.field." + row.id + ".body")
 			if row.kind in ["event", "lead"]:
@@ -251,6 +275,9 @@ static func _add_entry(main, list: VBoxContainer, item: Dictionary, pinned := fa
 
 static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 	var id: String = row.id
+	if row.kind == "quote":
+		Reports.read(main, details, row)
+		return
 	if row.kind == "achievement":
 		main._note(details, I18n.t("ui.guide.goal_connected" if id == "network" else "ui.guide.goal_arrived") % main._city_name(row.city))
 		return
@@ -259,6 +286,23 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		main._note(details, I18n.t("ui.wish.intro") % [main._city_name(row.city), main._city_name(target)])
 		if row.has("archive"):
 			return
+		var line := FirstFour.line_of(main.state.character)
+		if not line.is_empty():
+			main._note(details, I18n.t("first." + line + ".intro"))
+			if FirstFour.finished(main.state):
+				main._note(details, I18n.t("first.unlocked"))
+			else:
+				main._note(details, I18n.t("first.goal") % [main._city_name(target), I18n.t("first." + line + ".task")])
+				var opening := FirstFour.opening(line)
+				var scene := Logbook.pending(main.state, main.db, opening)
+				if not Logbook.started(main.state, opening):
+					scene = main.db.get_record(opening)
+				if not scene.is_empty():
+					var task := I18n.t(FirstFour.task_key(scene.id))
+					main._note(details, main._city_name(scene.when.cities[0]) + " · " + task)
+				if main._reading_checkpoint.is_empty() and CityLife.blocked_reason(main.state).is_empty():
+					main._action(details, I18n.t("first.follow"), main._track.bind("wish", target))
+				return
 		var earned := award(main)
 		if not earned.is_empty():
 			main._note(details, earned)
@@ -311,6 +355,10 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 			main._note(details, I18n.t("ui.notebook.toward") % dest)
 		main._note(details, I18n.t("ui.track.clue." + id.get_slice("-", 2)))
 	else:
+		var line: String = row.get("first_line", FirstFour.line_of(main.state.character))
+		event = FirstFour.page(event, line, row.get("archive_flags", main.state.flags))
+		if not str(event.get("personal", "")).is_empty():
+			main._note(details, I18n.t(event.personal))
 		if event.has("body"):
 			main._note(details, I18n.t(event.body))
 		if row.choice >= 0 and row.choice < event.choices.size():

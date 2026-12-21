@@ -26,6 +26,7 @@ func page(id: String, panel: Control) -> void:
 
 
 func _run() -> void:
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	if not OS.get_user_data_dir().ends_with("FateQuest-UI-Audit"):
 		quit(1)
 		return
@@ -69,10 +70,14 @@ func _run() -> void:
 		var view = main._city_view
 		await page(city, view)
 		var actions := 0
+		var notebooks := 0
 		for b in view._foot_row.get_children():
 			if b.is_visible_in_tree():
-				actions += 1
-		check(actions <= 5, "ordinary city has at most five actions")
+				if b.get_meta("i18n_key", "") == "ui.notebook.title":
+					notebooks += 1
+				else:
+					actions += 1
+		check(notebooks == 1 and actions <= 5, "notebook plus ordinary city actions")
 		check(view._index.size.x < view.size.x * 0.46, "clear city view")
 		for row in view._figures.get_children():
 			for label in row.find_children("*", "Label", true, false):

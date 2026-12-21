@@ -2,7 +2,7 @@
 unit: voyages
 lang: zh
 source: en
-source_rev: 8d64c510021f
+source_rev: 2da05a093a83
 status: translated
 stamps:
   ev.voyage.east1_1.act0: c6ff56d1274b
@@ -205,56 +205,56 @@ stamps:
   ev.voyage.east4_5bd.after0: 684a8f0dcb2d
   ev.voyage.east4_5bd.title: b248a434aa04
   ev.voyage.east4_5bd.body: 83e5dfa28076
-  ev.voyage.east5_1.act0: 100c519206f7
-  ev.voyage.east5_1.after0: 31269deedaa6
-  ev.voyage.east5_1.act1: 88d622df93d3
-  ev.voyage.east5_1.after1: 0132256344c4
+  ev.voyage.east5_1.act0: 3023d92183a4
+  ev.voyage.east5_1.after0: 779b39403e51
+  ev.voyage.east5_1.act1: ba2701c2f379
+  ev.voyage.east5_1.after1: 2c6d9080ecf3
   ev.voyage.east5_1.title: 65f8d4c171be
-  ev.voyage.east5_1.body: 1e3f09b25259
-  ev.voyage.east5_2a.act0: 7866c1fc1d79
-  ev.voyage.east5_2a.after0: 298500df92a6
+  ev.voyage.east5_1.body: ab041a192399
+  ev.voyage.east5_2a.act0: 5603b71a75f6
+  ev.voyage.east5_2a.after0: e9890ff888f0
   ev.voyage.east5_2a.title: bce87fe93dea
-  ev.voyage.east5_2a.body: 7b1db1fbd4cd
-  ev.voyage.east5_3a.act0: cd8c12bce63d
-  ev.voyage.east5_3a.after0: e676e68062c6
+  ev.voyage.east5_2a.body: 2092f8d9ec06
+  ev.voyage.east5_3a.act0: 5c8147bf77ee
+  ev.voyage.east5_3a.after0: eb8a3cf4e90f
   ev.voyage.east5_3a.title: 711447cf7a50
-  ev.voyage.east5_3a.body: c68f12c6ddad
-  ev.voyage.east5_4a.act0: dcd24c5ea35b
-  ev.voyage.east5_4a.after0: f65bebc9fa71
-  ev.voyage.east5_4a.act1: f2ac6d51e65c
-  ev.voyage.east5_4a.after1: bed39039c646
+  ev.voyage.east5_3a.body: d67c03040a0f
+  ev.voyage.east5_4a.act0: 8c56c53b6076
+  ev.voyage.east5_4a.after0: a5efe344ad93
+  ev.voyage.east5_4a.act1: 69c0ad558566
+  ev.voyage.east5_4a.after1: a01c8aa89788
   ev.voyage.east5_4a.title: 7dd89ca7adbc
-  ev.voyage.east5_4a.body: 0a9c82d087e4
-  ev.voyage.east5_5ac.act0: 1a8881159f64
-  ev.voyage.east5_5ac.after0: 623efcff3757
+  ev.voyage.east5_4a.body: eb45bccae066
+  ev.voyage.east5_5ac.act0: 9ce245dd5ea4
+  ev.voyage.east5_5ac.after0: a731c6e3291c
   ev.voyage.east5_5ac.title: e7638c9bf76b
-  ev.voyage.east5_5ac.body: ddef035c540e
-  ev.voyage.east5_5ad.act0: e9de26aeb12d
-  ev.voyage.east5_5ad.after0: f55661f75e30
+  ev.voyage.east5_5ac.body: e2ec829df0ee
+  ev.voyage.east5_5ad.act0: df04d27a7e6c
+  ev.voyage.east5_5ad.after0: ca436611d3b9
   ev.voyage.east5_5ad.title: f168eb780fb7
-  ev.voyage.east5_5ad.body: 7a954610d3e0
-  ev.voyage.east5_2b.act0: 7c98b521848d
-  ev.voyage.east5_2b.after0: f8b88f4dd2ac
+  ev.voyage.east5_5ad.body: b5addfa0998c
+  ev.voyage.east5_2b.act0: 5e31def7188e
+  ev.voyage.east5_2b.after0: fad7ab0dab19
   ev.voyage.east5_2b.title: a264c58f1cad
-  ev.voyage.east5_2b.body: f10baa4cb34f
-  ev.voyage.east5_3b.act0: 0167100c0ad0
-  ev.voyage.east5_3b.after0: 5fed2ec7bac0
+  ev.voyage.east5_2b.body: e9850f53b45d
+  ev.voyage.east5_3b.act0: c6f9d55189b6
+  ev.voyage.east5_3b.after0: de2ae16272c9
   ev.voyage.east5_3b.title: 66a626b8ce13
-  ev.voyage.east5_3b.body: 62c9f25938a1
-  ev.voyage.east5_4b.act0: f7e285e41cfe
-  ev.voyage.east5_4b.after0: 21e6d3cfd6cc
-  ev.voyage.east5_4b.act1: b61f80cd4202
-  ev.voyage.east5_4b.after1: cccad9d5448f
+  ev.voyage.east5_3b.body: fcc61cc6b144
+  ev.voyage.east5_4b.act0: 6e431eb6de45
+  ev.voyage.east5_4b.after0: c3e31f730884
+  ev.voyage.east5_4b.act1: c0920a4cbf33
+  ev.voyage.east5_4b.after1: f8feaf8106eb
   ev.voyage.east5_4b.title: d65771ccb3ab
-  ev.voyage.east5_4b.body: 3e54fb874a4c
-  ev.voyage.east5_5bc.act0: 42f66d3d3249
-  ev.voyage.east5_5bc.after0: 9d6d8d1b7061
+  ev.voyage.east5_4b.body: 21b0db3de2cc
+  ev.voyage.east5_5bc.act0: 03baf99966ae
+  ev.voyage.east5_5bc.after0: d874fabc486b
   ev.voyage.east5_5bc.title: 0cbd2285b1f4
-  ev.voyage.east5_5bc.body: 805322aae160
-  ev.voyage.east5_5bd.act0: 5e2133876018
-  ev.voyage.east5_5bd.after0: eba5b9f86d17
+  ev.voyage.east5_5bc.body: 3b5aa0ef0f59
+  ev.voyage.east5_5bd.act0: 8cfd04a57fd8
+  ev.voyage.east5_5bd.after0: 0a01e89f3e74
   ev.voyage.east5_5bd.title: 9c2a1a91d621
-  ev.voyage.east5_5bd.body: 1c1e8e30176e
+  ev.voyage.east5_5bd.body: e5a31f7f0458
   ev.voyage.east6_1.act0: 774c3aff8960
   ev.voyage.east6_1.after0: 0e540e80c170
   ev.voyage.east6_1.act1: 50abd9e01288
@@ -2089,23 +2089,23 @@ stamps:
 
 ## ev.voyage.east5_1.act0
 
-当着过江客喊出错处
+拿底稿给过江客看，请他们沿途报信
 
 ## ev.voyage.east5_1.after0
 
-一船人翻起了历书。童九硬着头皮报出自家铺号。
+乘客们掏出历书，一本本翻到初八。童九站上跳板报出铺号，请买过书的人到镇江码头找他换页。
 
-→ 镇江府 · 赶集赶空了
+镇江府 · 在渡口替童九给买了错历的人换页。　→ 赶集赶空了
 
 ## ev.voyage.east5_1.act1
 
-帮他揭下样页，悄悄追书
+先揭下摊上的错页，陪童九追书船
 
 ## ev.voyage.east5_1.after1
 
-样页破了个洞。童九把那天写在你手背上。
+样页糊得牢，揭下来时偏偏撕掉了初八那一角。童九把正确的日子写在你手背上，两个人赶去镇江打听书船。
 
-→ 镇江府 · 哪条船最快
+镇江府 · 找船家打听，哪班船能追上运历书的船。　→ 哪条船最快
 
 ## ev.voyage.east5_1.title
 
@@ -2113,17 +2113,21 @@ stamps:
 
 ## ev.voyage.east5_1.body
 
-瓜州渡口，刻工童九在新历上找不到自己的生日。两百本历书已经顺水去了杭州。“我师父要是知道……”他袖口沾着一粒糯米。今早师父还说要给他煮汤丸。
+瓜州渡口，刻工童九提着一包糯米，在卖历书的摊子前翻了半天。他指着铺子新印的那页：“我生在初九，师父年年给我煮汤丸。你看，初八后头怎么直接排到初十了？”
+
+你向渡工借来旧底稿。童九刻版时漏掉一格，把初十往后的日子全往前挪了。照这页数日子，赶集、交货都会差一天。头一批两百本已经上了开往杭州的书船，沿途还要分给各埠的铺子。
+
+“师父正去常州收账。等他回来，书早卖完了。”童九盯着挤满人的渡船。你可以现在就提醒过江客，也可以先去追送书的船。
 
 ## ev.voyage.east5_2a.act0
 
-挨家喊人来买菜
+陪童九沿街叫卖，把菜卖给做饭的人家
 
 ## ev.voyage.east5_2a.after0
 
-街坊拎着篮子涌来。菜农递给童九半张历。“下回错了，还来喊。”
+几户人提篮过来，最后一把菜换了两碗热汤。菜农把半张历交给童九作凭据，又告诉他，苏州织坊也买了同一批书。
 
-→ 苏州 · 满城的生日
+苏州 · 带上菜农的旧历，去织坊核对交货日。　→ 满城的生日
 
 ## ev.voyage.east5_2a.title
 
@@ -2131,17 +2135,19 @@ stamps:
 
 ## ev.voyage.east5_2a.body
 
-镇江已有菜农拿着错历来赶集。空场上只有你、童九和一车快蔫的菜。
+镇江码头有人等了你们半天。一个菜农听乘客说能来换历，把一张撕下的旧页往童九手里一塞。“我照你们的历来赶初十的集，到了才知道今天初九。你能换页，我这一车菜怎么换回去？”
+
+明天才开集。菜叶已经耷拉下来，河对岸几条巷子却正冒炊烟。
 
 ## ev.voyage.east5_3a.act0
 
-写张误期缘由，请他按手印
+写明两本历书为何相差一天，请童九按印作证
 
 ## ev.voyage.east5_3a.after0
 
-一排朱印按下去，织娘说：“你过一个生日，害我们多绣了一百朵花。”
+童九按下拇指。几名织娘也在各自交工的日期旁按了印，证明那天她们都在场。你带着这张具名的凭据去常州见师父。
 
-→ 常州 · 谁的手印
+常州 · 带童九回印铺，请师父为织娘出具凭据。　→ 谁的手印
 
 ## ev.voyage.east5_3a.title
 
@@ -2149,27 +2155,29 @@ stamps:
 
 ## ev.voyage.east5_3a.body
 
-苏州织坊照历交工，晚了一日要扣工钱。得知少的正是童九生日，织娘把他围住。
+苏州织坊里，管事拿着两本历书算工期。织娘们照错历记下交工那天的日期，收货人按另一本登记，两边差了一日。账房认定她们误工，扣了工钱。
+
+管事说，印铺肯出具凭据，他就能改账。童九把沾了印泥的拇指悬在纸上：“我认这个错。可我按了手印，师父会不会不让我再碰刻刀？”
 
 ## ev.voyage.east5_4a.act0
 
-请童九另誊清样，亲笔署名
+请童九写明漏刻的经过，亲自署名
 
 ## ev.voyage.east5_4a.after0
 
-童九写了三次才把九字写正。师父把他的刻刀收回了。
+童九写了三遍才把“九”字写正。师父收起他的刻刀，递给他一捆更正页。“先去杭州，亲手把这些送完。”
 
-→ 行在（杭州） · 数到九
+行在（杭州） · 陪童九拿着他署名的认错书去换历。　→ 数到九
 
 ## ev.voyage.east5_4a.act1
 
-请师父把铺号印在最上面
+请师父用铺号担保，承诺替买主换页
 
 ## ev.voyage.east5_4a.after1
 
-师父摘下铺招，让刻工照着描。“往后这铺子有得赔了。”
+师父摘下铺招让刻工照着描，在末行添了“凭此换历”。你带着新旧两版往杭州去，让买主能当面对照。
 
-→ 行在（杭州） · 空下来的格
+行在（杭州） · 把印铺的担保挂在书摊，教买主核对日期。　→ 空下来的格
 
 ## ev.voyage.east5_4a.title
 
@@ -2177,15 +2185,17 @@ stamps:
 
 ## ev.voyage.east5_4a.body
 
-常州印铺肯替你们刻块补版。刻工指着那排手印。“这些也照着刻？”。童九的师父也在场。
+常州印铺里，师父一眼认出了童九的手印。你把织坊的事从头说完。师父同意印一张更正的历页，再附一张认错书，让拿错历的人凭它来讨损失。
+
+刻工看见织娘的手印，问要不要也刻上去。师父把原纸收好。“那是她们交货的凭据。认错书该留咱们自己的名。童九，你来签，还是用铺号？”
 
 ## ev.voyage.east5_5ac.act0
 
-借笔替他添一只圆碗
+替他画只碗，请他把九颗汤丸添齐
 
 ## ev.voyage.east5_5ac.after0
 
-童九画了九颗汤丸，笑出声来。师父从身后递过刻刀。“笑够了，把碗也刻上。”
+童九数着画了九颗汤丸。最后一张更正页送出去，师父才从人群里走出来，把刻刀交还给他。“这张图，刻一张带回家吧。”
 
 ## ev.voyage.east5_5ac.title
 
@@ -2193,15 +2203,15 @@ stamps:
 
 ## ev.voyage.east5_5ac.body
 
-杭州桥下，童九没了刻刀，抱着一摞勘误。有人拿笔把他的九字添成了丸。
+杭州桥下，童九挨个给买主换页。一个孩子看他低着头，借笔给署名的“九”添了一点，变成了“丸”。童九摸摸空空的刀袋，说起生日那碗没吃成的汤丸。
 
 ## ev.voyage.east5_5ad.act0
 
-把新旧两历并排挂起来
+并排挂好新旧两历，从初八往下数
 
 ## ev.voyage.east5_5ad.after0
 
-众人终于找到丢掉的那天。师父指着空位问童九：“今年生日想吃什么？”童九把袖子伸过去。“您早就买好米了。”
+买主们找到了缺的那一格，纷纷拿旧页来换。师父问童九还想不想补过生日。童九指着师父袖口粘的米粒：“您都下锅了吧？”
 
 ## ev.voyage.east5_5ad.title
 
@@ -2209,17 +2219,17 @@ stamps:
 
 ## ev.voyage.east5_5ad.body
 
-杭州历铺都贴着师父的铺招。买历的人一个个来问到底该信哪一天。
+杭州的书摊挂满了认错书。有人抱着旧历问：“新页添了一天，往后赶集到底照哪本算？”师父把铺招放在桌上，请你借两根挂绳。
 
 ## ev.voyage.east5_2b.act0
 
-借口去年的老客约早一天开船
+谎称老客催船，请他提前一天开
 
 ## ev.voyage.east5_2b.after0
 
-船家把船提早了一天。童九偷着把船头的历书摘了。
+船家连夜叫齐了人，却没等到你说的老客。你付了船钱，答应到杭州把原委告诉他。童九把那本错历从船头取了下来。
 
-→ 苏州 · 门缝里的历书
+苏州 · 照送货簿挨家找买主，补上初九。　→ 门缝里的历书
 
 ## ev.voyage.east5_2b.title
 
@@ -2227,17 +2237,19 @@ stamps:
 
 ## ev.voyage.east5_2b.body
 
-镇江船家拿着同样的历书算开船日子。童九不敢出声，拼命给你看手背。
+镇江船家说书船今天刚走，自己这班要等到后天。他用来排船期的那本历书也缺了初九。童九攥住你的袖子，求你先别说出铺号，他怕船家当场索赔。
+
+若能提前一天开船，你们还有机会在苏州追回书。船家认得你常替人捎话，问是不是有老客赶着走。
 
 ## ev.voyage.east5_3b.act0
 
-请他领你去见父母
+请孩子领路，拿底稿和他父母核对家谱
 
 ## ev.voyage.east5_3b.after0
 
-孩子的爹已经把错日子写进家谱。童九在门口站到灯灭才走。
+父亲照历书把初九写成了初十。童九帮他另添一行，把原来的笔迹留着。等走出门，灯已经点起来了。还剩几十本要改，得去常州借印铺。
 
-→ 常州 · 夜借印铺
+常州 · 去印铺借刻刀和纸，想办法通知买主。　→ 夜借印铺
 
 ## ev.voyage.east5_3b.title
 
@@ -2245,27 +2257,29 @@ stamps:
 
 ## ev.voyage.east5_3b.body
 
-童九在苏州挨户手改错页。门里有个孩子攥着纸不放。“我弟就是那天生的！”
+苏州的书船已卸了货。童九拿着送货簿挨户改错，走到一扇半开的门前，一个孩子死死攥住历页。“初九是我弟弟出生的日子。你把这张撕了，我们拿什么记？”
+
+页边有一道墨痕，正落在初八和初十之间。童九放下糨糊，想问清孩子家里究竟记的是哪天。
 
 ## ev.voyage.east5_4b.act0
 
-印足夹进历书的补页
+印小补页，夹入还没卖掉的历书
 
 ## ev.voyage.east5_4b.after0
 
-补页堆成小山，童九望着它。“咱们得再敲两百回门。”
+你们印到天亮，分出小捆给杭州各家书铺。童九把最后一张塞给你，留给镇江的船家。
 
-→ 行在（杭州） · 错开一寸
+行在（杭州） · 分发补页，向提前开船的船家说清原委。　→ 错开一寸
 
 ## ev.voyage.east5_4b.act1
 
-印一张大告白贴去闹市
+印大告白，写清错在何处、去哪儿换页
 
 ## ev.voyage.east5_4b.after1
 
-他把来龙去脉都刻上去，连你哄船家的话也没落下。
+童九在告白下写上铺号。你答应在杭州当众念给过客听，连提前开船那件事也一并讲清。
 
-→ 行在（杭州） · 站得一样高
+行在（杭州） · 去闹市张贴告白，向船家说明催船的缘由。　→ 站得一样高
 
 ## ev.voyage.east5_4b.title
 
@@ -2273,15 +2287,17 @@ stamps:
 
 ## ev.voyage.east5_4b.body
 
-常州印铺只肯让你们用半夜的刻刀和刷子。童九摸出最后一叠白纸，补历和认错信只够印一种。
+常州印铺肯把刻刀和刷子借到天亮。师父算了算余纸，印成小补页，够给卖书的铺子每本配一张。若印成大告白，贴在杭州闹市，已经买走书的人也能看见。
+
+童九把纸摊在案上。“只能选一样。镇江那个船家，也该听见真话了。”
 
 ## ev.voyage.east5_5bc.act0
 
-向船家说明早开的缘由
+承认是自己催船，把追错历的事告诉他
 
 ## ev.voyage.east5_5bc.after0
 
-他把补页贴在墙角，跟旧历错开一寸。“好记住我还多跑了一趟。”
+你说完，船家把补页往旁边挪了一寸才贴上。“这道空白留着。下回有人催船，我先问清楚姓名。”他把旧页还给童九作凭。
 
 ## ev.voyage.east5_5bc.title
 
@@ -2289,15 +2305,15 @@ stamps:
 
 ## ev.voyage.east5_5bc.body
 
-杭州最后一家历书已裱上墙。主人是镇江那个船家，正好认得你。
+杭州最后一家买书人早把历页裱在墙上。来开门的正是镇江船家。他拿着小补页，却不肯接糨糊。“书可以补。那天叫我提前开船的老客，到底是谁？”
 
 ## ev.voyage.east5_5bd.act0
 
-站到告白下当众认下谎话
+当众认下催船的谎话，和他核对脚钱
 
 ## ev.voyage.east5_5bd.after0
 
-“早说嘛。”他举起告白让后排也看见。童九搬来凳子，跟你站到了一样高。
+你认下了那趟差事。师父把脚钱记在铺子的赔账里，船家举高告白让后排也看见。童九搬来凳子站到和你一样高，把最后几行念完了。
 
 ## ev.voyage.east5_5bd.title
 
@@ -2305,7 +2321,7 @@ stamps:
 
 ## ev.voyage.east5_5bd.body
 
-杭州闹市，镇江船家念完告白，径直走到你面前。“哪位老客？”
+杭州闹市里，告白刚念到一半，镇江船家就认出了你的声音。“那天我多雇了两个脚夫赶早班。老客叫什么名字？我好找他结账。”围观的人给你让出一块空地。
 
 ## ev.voyage.east6_1.act0
 

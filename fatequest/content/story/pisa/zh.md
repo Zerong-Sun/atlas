@@ -2,7 +2,7 @@
 unit: pisa
 lang: zh
 source: en
-source_rev: acb72b395d2d
+source_rev: e95adeb010d9
 status: draft
 stamps:
   city.pisa.market.desc: bc4cb7f4f8c3
@@ -21,7 +21,7 @@ stamps:
   port.pisa.later: 82a5646b2516
   port.pisa.order: 71123594b252
   port.pisa.return: 6a6d6fc1416f
-  port.pisa.scene: 528257e85c10
+  port.pisa.scene: 06fd34e8489c
   port.pisa.sell: a0b2a2e65189
   port.pisa.sell.result: c61f1c463b60
   port.pisa.story: e9fc14a45d21
@@ -94,7 +94,9 @@ stamps:
 
 ## port.pisa.scene
 
-盐袋已经堆到船舷。一个老船工把手掌贴在船外。“你看，还能放几袋？”岸上的掌柜伸出五根手指。
+盐袋已经堆到船舷。老船工把手贴在船外，水面离舷边只剩一掌，再低些，浪就会打进船里。岸上的掌柜却还想多装五袋，指着河心说今天水深。
+
+学徒分不清水深和船还能吃多少重。船工愿意雇你把余盐分两趟送，也想让学徒先学会看水尺，知道浅滩几时能过。
 
 ## port.pisa.sell
 

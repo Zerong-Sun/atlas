@@ -71,7 +71,9 @@ The fourth tree
 
 ## port.goa.scene
 
-“Count to the third tree,” reads the helmsman. Three landings face you, each with its own row of trees. He points to a smudged footprint below the words.
+Three boats of grain are waiting to cross. The warehouse keeper’s note says “Land at the third tree.” Each of the three landings has its own row of trees. Get it wrong and porters will carry sacks for miles.
+
+A foot drawn below the words may mean count on foot from the village gate. The helmsman will pay you to check, or you could ask for someone ashore to signal with red cloth.
 
 ## port.goa.sell
 

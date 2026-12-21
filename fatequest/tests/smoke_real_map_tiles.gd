@@ -65,5 +65,5 @@ func _enter_map() -> void:
 		quit(1)
 		return
 	_main._draw_character()
-	_main._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(_main)
 	_started = true

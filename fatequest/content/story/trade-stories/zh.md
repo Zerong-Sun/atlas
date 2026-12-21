@@ -10,7 +10,7 @@ stamps:
   trade.battuta.cash.a.result: f72edf7d7864
   trade.battuta.cash.body: d0d505e900c0
   trade.battuta.cash.title: b42f46e77173
-  trade.battuta.exchange: 1ab071fa8205
+  trade.battuta.exchange: 7bfc75722410
   trade.battuta.exchange.result: 290138b7f65e
   trade.battuta.favor: 75725af47774
   trade.battuta.favor.result: 600d05937ad4
@@ -35,7 +35,7 @@ stamps:
   trade.cartographer.cash.a.result: 39a82c111254
   trade.cartographer.cash.body: 0281f594f9bd
   trade.cartographer.cash.title: 6f1c9105cebc
-  trade.cartographer.exchange: 822c1da6b5e9
+  trade.cartographer.exchange: af65c0c3e74e
   trade.cartographer.exchange.result: f2d001e2961a
   trade.cartographer.favor: f667b8b1eac2
   trade.cartographer.favor.result: ea809e715786
@@ -60,7 +60,7 @@ stamps:
   trade.healer.cash.a.result: d35ff48d4c67
   trade.healer.cash.body: 231e4e849169
   trade.healer.cash.title: 3831d9184771
-  trade.healer.exchange: f83c0a56b9fd
+  trade.healer.exchange: b8bde79635c0
   trade.healer.exchange.result: 4a31bbd8dc56
   trade.healer.favor: 5b2552c68121
   trade.healer.favor.result: 48dab4c1ef75
@@ -85,7 +85,7 @@ stamps:
   trade.merchant.cash.a.result: b0a624ff0d06
   trade.merchant.cash.body: 96822341e8ec
   trade.merchant.cash.title: d36b4177065e
-  trade.merchant.exchange: dcca03444e79
+  trade.merchant.exchange: f89b529c9aa0
   trade.merchant.exchange.result: 08dd9a3366ad
   trade.merchant.favor: cf51137db9c6
   trade.merchant.favor.result: b781e6f422d1
@@ -110,7 +110,7 @@ stamps:
   trade.pilgrim-scholar.cash.a.result: 9e4bded65c7e
   trade.pilgrim-scholar.cash.body: fd3d881a933a
   trade.pilgrim-scholar.cash.title: 0ac56e65bd4b
-  trade.pilgrim-scholar.exchange: 23c80153ea93
+  trade.pilgrim-scholar.exchange: d3c9030a0148
   trade.pilgrim-scholar.exchange.result: 0daa0f1d00a9
   trade.pilgrim-scholar.favor: 4a0e1a18a7f5
   trade.pilgrim-scholar.favor.result: 030436b002dc
@@ -135,7 +135,7 @@ stamps:
   trade.polo.cash.a.result: 508ebb1e49f6
   trade.polo.cash.body: 0cba24aaf49f
   trade.polo.cash.title: 99c4165c8dd7
-  trade.polo.exchange: c5c325316f0f
+  trade.polo.exchange: 6fe69d92c007
   trade.polo.exchange.result: 5f11d6b72c53
   trade.polo.favor: 8a239e34a790
   trade.polo.favor.result: 1804d4feab93
@@ -160,7 +160,7 @@ stamps:
   trade.scribe.cash.a.result: 002722d66ae6
   trade.scribe.cash.body: a5ce7e3a1679
   trade.scribe.cash.title: 234f302b5601
-  trade.scribe.exchange: 8186ea64e1bd
+  trade.scribe.exchange: 007471c7b2e2
   trade.scribe.exchange.result: d70f42998d62
   trade.scribe.favor: d6de2b401517
   trade.scribe.favor.result: cc5c5745c036
@@ -185,7 +185,7 @@ stamps:
   trade.steppe.cash.a.result: 902929079c91
   trade.steppe.cash.body: 4cada086fcc7
   trade.steppe.cash.title: 3096ce7aeaf2
-  trade.steppe.exchange: 55bb45e8f953
+  trade.steppe.exchange: 691f9dc6487e
   trade.steppe.exchange.result: 9f610f4a37ec
   trade.steppe.favor: 729e80dab4bf
   trade.steppe.favor.result: 67747761476d
@@ -210,7 +210,7 @@ stamps:
   trade.translator.cash.a.result: fba37cd9650c
   trade.translator.cash.body: 1b0c5d2fc44e
   trade.translator.cash.title: 030c90905c10
-  trade.translator.exchange: cbbcdf4a4280
+  trade.translator.exchange: 2f9ead895a76
   trade.translator.exchange.result: bf7361c256fe
   trade.translator.favor: 4c4971e65244
   trade.translator.favor.result: 4ffd2eb93e6a
@@ -251,7 +251,7 @@ stamps:
 
 ## trade.battuta.exchange
 
-换一块领客牌，客舍月薪 +20 银
+换一块客舍的领客牌
 
 ## trade.battuta.exchange.result
 
@@ -351,7 +351,7 @@ stamps:
 
 ## trade.cartographer.exchange
 
-换驿站图册，以后到城就能标出邻城
+换一本驿站图册
 
 ## trade.cartographer.exchange.result
 
@@ -451,7 +451,7 @@ stamps:
 
 ## trade.healer.exchange
 
-请车队教我轮休，每次基础体力损耗少 2 点
+请车队教我排班轮休
 
 ## trade.healer.exchange.result
 
@@ -551,7 +551,7 @@ stamps:
 
 ## trade.merchant.exchange
 
-换一套封桶手艺，途中受潮腐坏的风险减半
+跟货栈师傅学封桶
 
 ## trade.merchant.exchange.result
 
@@ -651,7 +651,7 @@ stamps:
 
 ## trade.pilgrim-scholar.exchange
 
-换一封授课聘书，教书月薪 +6 银
+换一封授课聘书
 
 ## trade.pilgrim-scholar.exchange.result
 
@@ -751,7 +751,7 @@ stamps:
 
 ## trade.polo.exchange
 
-用分成换样箱，随身货格 +1
+用分成换样箱
 
 ## trade.polo.exchange.result
 
@@ -851,7 +851,7 @@ stamps:
 
 ## trade.scribe.exchange
 
-换分号的抄契长约，誊写月薪 +6 银
+换分号的抄契长约
 
 ## trade.scribe.exchange.result
 
@@ -951,7 +951,7 @@ stamps:
 
 ## trade.steppe.exchange
 
-换两副驮架，陆路载量 +2
+换两副驮架
 
 ## trade.steppe.exchange.result
 
@@ -1051,7 +1051,7 @@ stamps:
 
 ## trade.translator.exchange
 
-跟车夫学阿拉伯语，亲缘 +2（上限 31）
+跟车夫学阿拉伯语
 
 ## trade.translator.exchange.result
 

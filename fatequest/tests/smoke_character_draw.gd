@@ -53,14 +53,13 @@ func _init() -> void:
 			"AcceptCharacterButton", true, false) as Button
 		_check(main.get_viewport().gui_get_focus_owner() == first_accept,
 			language + ": keyboard focus enters the character choices")
-		var era_context := main._draw_card.find_child("EraContext", true, false) as Label
+		var first_slate: Array = main._draw_candidates.duplicate(true)
 		var shared_era: Dictionary = main.db.get_record(String(main._draw_candidates[0].era_id))
-		_check(era_context != null and era_context.text.contains(I18n.t(shared_era.name)),
-			language + ": the shared historical setting appears above all choices")
+		_check(main._draw_card.find_child("EraContext", true, false) == null, "no opening exposition")
 		for index in main._draw_candidates.size():
 			var candidate: Dictionary = main._draw_candidates[index]
 			_check(candidate.era_id == shared_era.id,
-				language + ": candidate belongs to the displayed era")
+				language + ": candidate belongs to the shared era")
 			var card: Control = opening_cards.get_child(index)
 			var identity := card.find_child("CharacterName", true, false) as Label
 			_check(identity != null and identity.text == I18n.t(candidate.person_name),
@@ -69,38 +68,22 @@ func _init() -> void:
 			_check(role != null and role.text == I18n.t(candidate.name),
 				language + ": occupational identity appears on the card")
 			var description := card.find_child("CharacterDescription", true, false) as Label
-			_check(description != null and description.text == I18n.t(candidate.description)
-				and not description.text.begins_with("arch."),
-				language + ": identity background appears on the actual candidate card")
-			var past: Dictionary = candidate.opening_past
-			var preview := card.find_child("CharacterPast", true, false) as Label
-			var key := "ui.boot.past.%s" % past.id
-			_check(preview != null and I18n.t(key) != key and preview.text == I18n.t(key) % [
-				maxi(absi(int(past.cargo)), int(past.travel)), absi(int(past.coins)) / Market.FEN],
-				language + ": the card previews the exact cost and benefit")
-			var kit := card.find_child("CharacterKit", true, false) as Label
-			_check(kit != null and kit.text.contains(I18n.t("ui.boot.past.capacity") % (
-				WorldState.new().cargo_slots + int(past.cargo))),
-				language + ": the card shows the resulting cargo capacity")
-			_check(kit != null and kit.text.contains(str(int(candidate.startKit.coins) / Market.FEN))
-				and kit.text.contains(I18n.t("lang.%s" % candidate.startKit.languages[0])),
-				language + ": funds and language appear before the choice")
+			_check(description != null and description.text == I18n.t("first." + candidate.first_line + ".origin"),
+				language + ": concise background without the opening scene")
+			for hidden in ["TradePreview", "CharacterPast", "CharacterKit", "CharacterItems"]:
+				_check(card.find_child(hidden, true, false) == null, "hidden " + hidden)
+			_check(card.find_children("*", "Label", true, false).size() == 4, "only name, occupation, background and destination")
 			var goal := card.find_child("CharacterGoal", true, false) as Label
 			_check(goal != null and goal.text.contains(
 				main._city_name(String(candidate.goal.target))),
 				language + ": the role's goal appears before the choice")
-			if not candidate.startKit.items.is_empty():
-				var items := card.find_child("CharacterItems", true, false) as Label
-				_check(items != null and items.text.contains(I18n.t(
-					"item.%s" % candidate.startKit.items[0])),
-					language + ": starting items appear before the choice")
 		for size_value in [Vector2i(960, 640), Vector2i(1280, 720), Vector2i(960, 640)]:
 			root.content_scale_size = size_value
 			root.size = size_value
 			await _settle()
 			viewport = main.get_viewport_rect().size
 			var cards := main._draw_card.get_node("CharacterCandidates") as GridContainer
-			_check(cards.get_child_count() == 3, language + ": three candidates")
+			_check(cards.get_child_count() == 4, language + ": four candidates")
 			_check(_inside(scroll.get_global_rect(), viewport), language + ": scroll bounded after resize")
 			_check(cards.get_global_rect().position.x >= 0 and cards.get_global_rect().end.x <= viewport.x,
 				language + ": no horizontal card overflow")
@@ -118,7 +101,7 @@ func _init() -> void:
 		var actions := main._draw_card.get_node("CharacterDrawActions") as Control
 		scroll.ensure_control_visible(actions)
 		await _settle()
-		_check(_inside(actions.get_global_rect(), viewport), language + ": reroll and return reachable")
+		_check(_inside(actions.get_global_rect(), viewport), language + ": slot selector and return reachable")
 		if DisplayServer.get_name() != "headless":
 			root.content_scale_size = Vector2i(1280, 720)
 			root.size = Vector2i(1280, 720)
@@ -136,8 +119,8 @@ func _init() -> void:
 			language + ": return restores focus to the new journey action")
 		main._draw_character()
 		main._draw_character()
-		_check(main._draw_card.get_child_count() == 3,
-			language + ": immediate reroll detaches old cards before new layout")
+		_check(main._draw_candidates == first_slate and main._draw_card.get_child_count() == 3,
+			language + ": returning to the desk preserves the slate")
 		await _settle()
 		var cards := main._draw_card.get_node("CharacterCandidates") as GridContainer
 		var chosen: Dictionary = main._draw_candidates[2]
@@ -149,6 +132,8 @@ func _init() -> void:
 		main._choose_character(forged, main._draw_count)
 		_check(main.state == null, language + ": a modified offer cannot start a run")
 		accept.pressed.emit()
+		_check(main.state == null, "selecting alone does not create a journey")
+		_check(preload("res://tests/story_ui_driver.gd").depart(main, 2), "confirm both choices")
 		await _settle()
 		_check(main.state != null and main.state.city == chosen.get("start", ""),
 			language + ": third candidate enters their own starting city")
@@ -157,7 +142,7 @@ func _init() -> void:
 			language + ": chosen name and era enter the persistent character state")
 		_check(main.state.coins == int(chosen.startKit.coins)
 			and main.state.faith == chosen.faith and main.state.fate == chosen.fate,
-			language + ": displayed funds, faith and fate become gameplay values")
+			language + ": generated funds, faith and fate become gameplay values")
 		for spoken in chosen.startKit.languages:
 			_check(String(spoken) in main.state.languages,
 				language + ": displayed language becomes a gameplay language")
@@ -165,7 +150,7 @@ func _init() -> void:
 			int(chosen.start_date.month), int(chosen.start_date.day)).jdn
 			and main.state.birthdate_jdn == GameDate.from_gregorian(int(chosen.birth.year),
 				int(chosen.birth.month), int(chosen.birth.day)).jdn,
-			language + ": displayed era and birth date set the actual clocks")
+			language + ": shared era and birth date set the actual clocks")
 		var saved := SaveGame.serialize(main.state, main.clock)
 		var restored := SaveGame.deserialize(saved)
 		_check(main.state.cargo_slots == WorldState.new().cargo_slots + int(chosen.opening_past.cargo)
@@ -178,10 +163,10 @@ func _init() -> void:
 			language + ": save and load preserve the chosen name and era")
 		main.queue_free()
 		await _settle()
-	# Start all three offers from the same deterministic slate, verifying each
+	# Start all four offers from the same deterministic slate, verifying each
 	# adjustment in real gameplay rather than just checking the card labels.
 	var checked_pasts := {}
-	for chosen_index in [0, 1, 2]:
+	for chosen_index in [0, 1, 2, 3]:
 		var main = load("res://game/screens/main.tscn").instantiate()
 		root.add_child(main)
 		await _settle()
@@ -190,15 +175,12 @@ func _init() -> void:
 		begin.pressed.emit()
 		await _settle()
 		var chosen: Dictionary = main._draw_candidates[chosen_index]
-		var cards := main._draw_card.get_node("CharacterCandidates") as GridContainer
-		var accept := cards.get_child(chosen_index).find_child(
-			"AcceptCharacterButton", true, false) as Button
-		accept.pressed.emit()
+		_check(preload("res://tests/story_ui_driver.gd").depart(main, chosen_index), "begin chosen traveller")
 		await _settle()
 		checked_pasts[chosen.opening_past.id] = true
 		_check(main.state.coins == chosen.startKit.coins and main.state.fate == chosen.fate
 			and main.state.cargo_slots == WorldState.new().cargo_slots + int(chosen.opening_past.cargo),
-			"choice %d applies its displayed funds, fate and capacity" % chosen_index)
+			"choice %d applies its generated funds, fate and capacity" % chosen_index)
 		_check(main.state != null and main.state.city == chosen.start
 			and main.state.character.get("archetype_id", "") == chosen.id
 			and main.state.character.get("person_name", "") == chosen.person_name,

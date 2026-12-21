@@ -26,6 +26,7 @@ func _run() -> void:
 	var main := MainScreen.new()
 	main.db.load_all()
 	main.conditions = ConditionEvaluator.new(main.db)
+	main.events = EventMachine.new(main.db, main.conditions, EffectExecutor.new())
 	main.travel = Travel.new(main.db, EffectExecutor.new(), main.conditions)
 	main._city_view = Control.new()
 	main._panel = VBoxContainer.new()
@@ -48,7 +49,7 @@ func _run() -> void:
 		s.revealed[route.id] = 1
 		s.character.archetype_id = "merchant"
 		s.jdn = GameDate.from_gregorian(1291, 12, 31).jdn
-		s.coins = 101
+		s.coins = 50
 		s.life.stage = "dying"
 		s.life.vitality = 9
 		s.life.stage_since_jdn = s.jdn
@@ -59,7 +60,7 @@ func _run() -> void:
 		for frame in 5:
 			await process_frame
 		var summary := main._road_budget([route])
-		check(summary.contains("10.99") and summary.contains("38"), "exact care gap and ledger wage")
+		check(summary.contains("11.5") and summary.contains("38"), "exact care gap and ledger wage")
 		check(summary.contains(I18n.t("ui.road_advice.passable") % 0), "closed road")
 		var care_index := -1
 		var first_road := -1
@@ -72,19 +73,19 @@ func _run() -> void:
 				if first_road == -1:
 					first_road = b.get_index()
 				check(b.disabled and b.text.contains(I18n.t("ui.road_advice.opens") % [4, 92]), "next season across leap year")
-				found_gap = found_gap or b.text.contains("0.19")
+				found_gap = found_gap or b.text.contains(I18n.t("ui.road_advice.short") % "0.5")
 		check(main._panel.size.x <= 441, "route labels fit the narrow panel")
 		check(found_gap and care_index >= 0 and first_road > care_index, "shortfall and early care")
 		s.jdn = GameDate.from_gregorian(1292, 4, 1).jdn
 		main.clock = WorldClock.new(s.jdn)
-		s.coins = 1300
+		s.coins = 1250
 		check(main._road_budget([route]).contains(I18n.t("ui.road_advice.passable") % 1), "multiple modes count as one")
 		var quote := main.travel.availability(route, s, 4, "foot")
 		check(quote.ok, "route open")
 		card.open(route, "foot", s.city, s, MainScreen.TREATMENT_COST)
 		for frame in 5:
 			await process_frame
-		check(card._facts.text.contains("11.8") and card._facts.text.contains("0.2"), "fare balance and care gap")
+		check(card._facts.text.contains("11.5") and card._facts.text.contains("0.5"), "fare balance and care gap")
 		check(card._facts.text.contains(I18n.t("ui.road_advice.fatal")), "overdue warning")
 		check(root.get_visible_rect().grow(1).encloses(card.get_global_rect()), "card fits viewport")
 		check(card.get_global_rect().encloses(card._confirm.get_global_rect()), "button in card")
@@ -94,7 +95,7 @@ func _run() -> void:
 		check(Advice.confirmation(s, quote, 1200).contains(I18n.t("ui.road_advice.critical")), "risk without certainty")
 		var mild := main.travel.availability(route, s, 4, "caravan")
 		check(not Advice.confirmation(s, mild, 1200).contains(I18n.t("ui.road_advice.critical")), "low-risk short journey")
-		check(s.coins == 1300 and s.city == route.from and s.life.vitality == 9, "quotes have no side effects")
+		check(s.coins == 1250 and s.city == route.from and s.life.vitality == 9, "quotes have no side effects")
 		s.life.stage = "stable"
 		s.life.vitality = 100
 		s.coins = quote.cost

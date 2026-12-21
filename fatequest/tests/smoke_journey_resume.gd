@@ -18,7 +18,7 @@ func _init() -> void:
 	await process_frame
 	main._draw_character()
 	await process_frame
-	main._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(main)
 	await process_frame
 
 	main.state.city = "tauris"
@@ -41,7 +41,7 @@ func _init() -> void:
 
 	# The checkpoint was written before the event became active. Reloading it
 	# must reopen the FIFO consequence and retain the pending arrival.
-	var load_ok: bool = main._load("auto")
+	var load_ok: bool = main._load(main._active_slot)
 	await process_frame
 	# A resumed journey never passed through the departure screen, so the
 	# bottom-right panel must still be populated behind the queued road event —
@@ -94,7 +94,7 @@ func _init() -> void:
 		if not (ch as Button).disabled:
 			exit_enabled = true
 	var walkable_ok: bool = entry_shown and routes_listed and exit_enabled
-	var saved := SaveGame.deserialize(SaveGame.read("auto"))
+	var saved := SaveGame.deserialize(SaveGame.read(main._active_slot))
 	var persisted_ok: bool = not saved.is_empty() \
 		and (saved["state"] as WorldState).city == "baldacum" \
 		and (saved["state"] as WorldState).active_journey.is_empty()

@@ -38,7 +38,7 @@ func _init() -> void:
 	await process_frame
 
 	n._draw_character()
-	n._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(n)
 	if n.state == null or n._map == null:
 		printerr("BENCH_FPS: map never built")
 		quit(1)

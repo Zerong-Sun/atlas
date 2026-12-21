@@ -1,7 +1,7 @@
 class_name TravelConfirm
 extends PanelContainer
 
-## City introduction -> explicit confirmation -> transit animation. Selecting
+## Current passage information -> explicit confirmation -> transit animation. Selecting
 ## a mode is planning; pressing confirm is the state-changing departure.
 
 signal confirmed(route: Dictionary, mode: String)
@@ -86,19 +86,14 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 		transport,
 		quote.days,
 		Panels.money(quote.cost),
-		quote.risk,
 	]
 	_facts.text += "\n" + preload("res://game/ui/road_advice.gd").confirmation(state, quote, care_cost)
 	_scroll.scroll_vertical = 0
-	var entry := db.get_record(String(city.get("entryEvent", "")))
-	var key := String(entry.get("body", ""))
-	var intro := I18n.t(key) if not key.is_empty() else ""
-	if intro == key:
-		intro = ""
-	_intro.text = intro if not intro.is_empty() else I18n.t("ui.travel.intro_unknown")
+	# A ticket is not a window into the next scene.
+	_intro.text = I18n.t("ui.travel.returning" if dest in state.visited else "ui.travel.first") % I18n.t(city.name)
 	var by_sea := Travel.movement_kind(route, db.get_record(mode)) == "sea"
 	var details := I18n.t("ui.road_advice.estimate") % [
-		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), quote.risk]
+		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), preload("res://game/ui/road_advice.gd").danger(quote.risk)]
 	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
 	var wages := Roster.new(db).wages_due(state, quote.days)
 	if wages > 0:

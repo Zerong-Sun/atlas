@@ -18,6 +18,7 @@ func _init():
     n._begin(arch)
     await process_frame
 
+    # Legacy balances are rounded up to half a silver on first load.
     n.state.coins = 55555
     n.state.codex.append("cx-monsoon")
     var mark_city = n.state.city
@@ -36,7 +37,7 @@ func _init():
         % [ok_load, n.state.city, n.state.days_elapsed, n.state.coins, n.state.codex.size()])
 
     var ok = ok_save and ok_load and n.state.city == mark_city \
-        and n.state.days_elapsed == mark_day and n.state.coins == 55555 \
+        and n.state.days_elapsed == mark_day and n.state.coins == 55600 \
         and n.state.codex.size() == 1
     # Arrival must remain playable when an existing auto slot is damaged, and
     # the failure must be visible instead of silently promising protection.

@@ -30,7 +30,7 @@ func _init() -> void:
 	await process_frame
 	main._draw_character()
 	await process_frame
-	main._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(main)
 	await process_frame
 
 	main.state.city = "egrigaia"
@@ -63,7 +63,7 @@ func _init() -> void:
 		and main._dialog_layer.visible
 
 	# 2. Reloading the checkpoint reopens the encounter page itself.
-	var load_ok: bool = main._load("auto")
+	var load_ok: bool = main._load(main._active_slot)
 	await process_frame
 	var enc_ok: bool = load_ok and main._dialog_layer.visible \
 		and String(main._current_event.get("id", "")) == "ev-road-fadlan-25"

@@ -23,7 +23,7 @@ A thirteenth pair
 
 ## trade.battuta.exchange
 
-Take a booking token for +20 silver per month at inns
+Take an innkeeper’s booking token
 
 ## trade.battuta.exchange.result
 
@@ -123,7 +123,7 @@ Two circles
 
 ## trade.cartographer.exchange
 
-Take an atlas to reveal neighbouring towns on arrival
+Take an atlas of the post roads
 
 ## trade.cartographer.exchange.result
 
@@ -223,7 +223,7 @@ A toy horse
 
 ## trade.healer.exchange
 
-Learn a watch rota for 2 less base vitality loss per exposure
+Learn to arrange watches with the caravan
 
 ## trade.healer.exchange.result
 
@@ -323,7 +323,7 @@ A handful of pepper
 
 ## trade.merchant.exchange
 
-Learn to seal barrels, halving spoilage risk
+Learn to seal barrels at the warehouse
 
 ## trade.merchant.exchange.result
 
@@ -423,7 +423,7 @@ The blank line
 
 ## trade.pilgrim-scholar.exchange
 
-Take a teaching appointment for +6 silver per month teaching
+Take a teaching appointment
 
 ## trade.pilgrim-scholar.exchange.result
 
@@ -523,7 +523,7 @@ A red cuff
 
 ## trade.polo.exchange
 
-Take a sample case for +1 cargo slot
+Trade my share for a sample case
 
 ## trade.polo.exchange.result
 
@@ -623,7 +623,7 @@ A stroke against the light
 
 ## trade.scribe.exchange
 
-Take a standing commission for +6 silver per month copying
+Take a standing commission to copy contracts
 
 ## trade.scribe.exchange.result
 
@@ -723,7 +723,7 @@ One short
 
 ## trade.steppe.exchange
 
-Take pack frames for +2 land travel capacity
+Take two pack frames
 
 ## trade.steppe.exchange.result
 
@@ -823,7 +823,7 @@ Two empty sacks
 
 ## trade.translator.exchange
 
-Learn Arabic from the driver and gain 2 rapport (cap 31)
+Learn Arabic from the driver
 
 ## trade.translator.exchange.result
 

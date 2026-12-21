@@ -22,7 +22,7 @@ func _ok(c: bool, w: String) -> void:
 ## Closing the book through the real UI (GDD §14).
 ##
 ## Two things matter on screen and neither is visible from the kernel: that the
-## confirmation names the ending BEFORE the player commits, and that pressing
+## confirmation keeps the ending hidden until the player commits, and that pressing
 ## 停笔 is not itself the commitment — a player who opens the panel to read it
 ## must be able to walk away and still be travelling.
 func _init():
@@ -51,8 +51,8 @@ func _init():
     _ok(n._ending_ui["layer"].visible, "停笔 opens a panel")
     _ok(n._ending_ui["confirm"].visible, "which offers to go through with it")
     var named = String(n._ending.best(n.state).get("name", ""))
-    _ok(preview.contains(I18n.t(named)),
-        "and names the ending the player would get before they commit")
+    _ok(not preview.contains(I18n.t(named)),
+        "the name stays hidden until the traveller chooses to finish")
     _ok(preview.contains(str(n.state.visited.size())),
         "and counts the cities actually walked")
     _ok(not preview.contains("{"), "no unfilled variable reaches the screen")
@@ -67,6 +67,7 @@ func _init():
     n._open_ending()
     await process_frame
     n._confirm_ending()
+    _ok(n._ending_ui.title.text == I18n.t(named), "the earned title is now visible")
     await process_frame
     var final_text = String(body.text)
     _ok(not n._ending_ui["confirm"].visible, "the confirm button is gone once the book is closed")

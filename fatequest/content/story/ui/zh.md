@@ -270,7 +270,7 @@ stamps:
   ui.route.need_fare: 5a8387955b2b
   ui.route_button_fmt: e68ff017028e
   ui.route.tooltip: 968713093ef5
-  ui.travel.facts: 4b7e0da19fe2
+  ui.travel.facts: 621845dfc86e
   ui.guide.goal_reach: fc0c3a62061f
   ui.guide.goal_network: dc1dd8719ca5
   ui.guide.goal_arrived: 081ad3603b2e
@@ -1339,7 +1339,7 @@ The Book of Far Roads
 
 ## ui.travel.facts
 
-%s · %d 日 · %s 银 · 凶险 %d/5
+%s · %d 日 · %s 银
 
 ## ui.guide.goal_reach
 

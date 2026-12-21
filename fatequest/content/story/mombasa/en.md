@@ -23,7 +23,7 @@ Take wages to sift the baskets
 
 ## port.mombasa.act0.result
 
-In the last basket you find red thread. The dealer counts out your pay and goes to find the sack stitcher.
+Red thread clings to the last basket. A trail of kernels leads down the gangplank to a split sack under the deck boards. The dealer apologises, pays you and goes to have the sack sewn up.
 
 ## port.mombasa.act1
 
@@ -71,7 +71,9 @@ A sack of lemons
 
 ## port.mombasa.scene
 
-A sack tied with red thread has failed to come ashore. A lemon seller shifts her basket. A few grains fall out of the bottom. She freezes.
+The grain dealer is missing a sack tied with red thread. The lemon seller was last off the boat. Her baskets rode on top of the grain. When someone asks to see inside, a few kernels fall out.
+
+She wants to find the sack aboard. The dealer will pay you to sift the baskets and see how much grain spilled.
 
 ## port.mombasa.sell
 

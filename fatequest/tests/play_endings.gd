@@ -46,27 +46,19 @@ func _init() -> void:
 	quit(0)
 
 func _targets() -> Array:
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	return PLANS.keys()
 
 func _play(target: String) -> bool:
-	# Equivalent to --seed= at the desk. No changes to the journey RNG.
+	# These scenarios require the scribe from the unlocked roster.
 	main._draw_rng = Rng.new("book-" + target)
-	for draw in 40:
-		var draw_button: Button = main._desk.get_node("OpeningLeaf/BeginNewJourneyButton") \
-			if draw == 0 else main._draw_card.get_node("CharacterDrawActions").get_child(0)
-		draw_button.pressed.emit()
-		await process_frame
-		for i in main._draw_candidates.size():
-			var person: Dictionary = main._draw_candidates[i]
-			if person.id != "scribe":
-				continue
-			var cards = main._draw_card.get_node("CharacterCandidates")
-			var accept: Button = cards.get_child(i).find_child("AcceptCharacterButton", true, false)
-			print("DRAW ", draw + 1, " card ", i + 1, " ", person.candidate_id)
-			accept.pressed.emit()
-			break
-		if main.state != null:
-			break
+	var popup: PopupMenu = main._desk.get_node("OpeningLeaf/OtherTravellers").get_popup()
+	var names := preload("res://core/character/first_four.gd").other_names(main.db)
+	var index := names.find_custom(func(person): return person.id == "person-li-ming")
+	popup.index_pressed.emit(index)
+	await process_frame
+	if not preload("res://tests/story_ui_driver.gd").depart(main):
+		return false
 	if main.state == null or not await _resolve():
 		return false
 	for city in PLANS[target].split(" "):
@@ -86,11 +78,13 @@ func _finish(target: String) -> bool:
 	main._open_ending()
 	var ui: Dictionary = main._ending_ui
 	var title := I18n.t(e.name)
-	if not ui.body.text.contains("[b]" + title + "[/b]") or not ui.confirm.is_visible_in_tree():
+	if ui.body.text.contains("[b]" + title + "[/b]") or not ui.confirm.is_visible_in_tree():
 		return false
 	var before: Dictionary = SaveGame.serialize(s, main.clock).state
 	ui.confirm.pressed.emit()
-	var back := SaveGame.deserialize(SaveGame.read("auto"))
+	if ui.title.text != title:
+		return false
+	var back := SaveGame.deserialize(SaveGame.read(main._active_slot))
 	if back.is_empty() or back.state.stickers.count(e.sticker) != 1:
 		printerr("Missing or duplicate sticker on disk ", e.sticker)
 		return false

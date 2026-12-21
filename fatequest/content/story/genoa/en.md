@@ -31,7 +31,7 @@ Borrow a table and bring all three to the quay
 
 ## port.genoa.act1.result
 
-The runner sleeps under the table. When they rise, all three owners tiptoe round him.
+The lists show the last two boxes will arrive tonight. They agree to sail in the morning. The boy is asleep under the table. All three tiptoe around him.
 
 ## port.genoa.ask
 
@@ -71,7 +71,9 @@ The gatekeeper's share
 
 ## port.genoa.scene
 
-“Uphill wants to sail. Downhill says wait.” A boy gasps against your trunk. “The one in between? His dog won't let me in.”
+Three hillside shops share a ship. The tide is ebbing and the captain needs all three owners to agree on departure. A messenger leans panting against your box.
+
+“The top shop wants to sail. The bottom one is waiting for cargo. The middle one has a dog that won’t let me in.” He’ll share his fee, or you could get the owners together here.
 
 ## port.genoa.sell
 

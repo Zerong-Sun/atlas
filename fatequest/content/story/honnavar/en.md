@@ -23,7 +23,7 @@ Take the owner's fee to search the ships
 
 ## port.honnavar.act0.result
 
-Late in the day you find him asleep below, hugging a coil of rope and rowing in his dreams.
+At dusk you find the barefoot ferryman asleep on the next boat, cradling his rope. He slips his feet into the unclaimed shoes without opening his eyes. The captain gives the order to sail.
 
 ## port.honnavar.act1
 
@@ -71,7 +71,9 @@ The barefoot crossing
 
 ## port.honnavar.scene
 
-An empty boat lies tied to a post. Seven pairs of shoes sit inside. Six travellers insist the seventh has boarded the ship.
+Before sailing the captain finds seven pairs of shoes in the tender. Passengers leave them there to keep mud out of the hold. Only six people come to claim them. All say the seventh boarded, but no one can give a name.
+
+Fearing someone went overboard, the captain offers to pay for a search. The ferryman is barefoot too, carrying rope to a neighbouring boat.
 
 ## port.honnavar.sell
 

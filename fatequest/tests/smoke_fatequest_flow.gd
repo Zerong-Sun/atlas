@@ -20,9 +20,9 @@ func _init() -> void:
 	# Opening draw owns the identity and start city.
 	n._draw_character()
 	await process_frame
-	var drawn: Dictionary = n._drawn_archetype
+	var drawn: Dictionary = n._draw_candidates[0]
 	var draw_ok := not drawn.is_empty()
-	n._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(n)
 	await process_frame
 	var character_ok: bool = n.state.city == String(drawn.get("start", "")) \
 		and String(n.state.character.get("archetype_id", "")) == String(drawn.get("id", "")) \

@@ -31,7 +31,7 @@ Sketch the different shades for the boatmen
 
 ## port.venice.act1.result
 
-The next customer barely gets out the word lamp before the book opens. “Pointed top or wings?”
+The seventh shade has little wings like the ones in the box. The boatman makes his delivery and keeps your drawings. Now he asks every buyer, “Pointed or winged?”
 
 ## port.venice.ask
 
@@ -59,7 +59,7 @@ Your pay sits on the scales at closing.
 
 ## port.venice.later
 
-The boatman pulls a glass shade from under his seat. “I delivered twelve by my own count. Should I take this extra one back?”
+The woman who bought the lamps grew up next door to the boatman. She slipped a parcel under his seat. He opens it today and finds another shade. “I delivered all twelve. Does she want this repaired, or is it a gift?”
 
 ## port.venice.order
 
@@ -71,7 +71,9 @@ The thirteenth lamp
 
 ## port.venice.scene
 
-One crate of glass lamps remains aboard. Look for a lamp at the water gate, the buyer said. The whole canal is ablaze.
+There are twelve glass lamps left aboard. The woman who ordered them said one of hers broke and told the boatman to look for a matching lamp by her water gate. He forgot to ask which lane. At dusk every gate along the canal lights up.
+
+His ledger gives only the quantity. Ask who ordered a dozen or sketch the shades to find a match.
 
 ## port.venice.sell
 

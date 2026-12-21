@@ -2,7 +2,7 @@
 unit: cranganore
 lang: zh
 source: en
-source_rev: 4efa1e58d4dd
+source_rev: 2e59b002e491
 status: draft
 stamps:
   city.cranganore.market.desc: d64db8ddfd9f
@@ -21,7 +21,7 @@ stamps:
   port.cranganore.later: 9292adc67149
   port.cranganore.order: 8c384ea3203c
   port.cranganore.return: c68b7ded7f5e
-  port.cranganore.scene: 2a5fbbef8166
+  port.cranganore.scene: ee4681200cee
   port.cranganore.sell: ad3319a9541f
   port.cranganore.sell.result: c61f1c463b60
   port.cranganore.story: cc8987a523e7
@@ -94,7 +94,9 @@ stamps:
 
 ## port.cranganore.scene
 
-两边货棚的东家是亲兄弟。老人的信只写了姓，信封里却有一把沉甸甸的钥匙。船娘说两边都愿意出钱。
+两岸各有一间货棚，东家是一对兄弟。父亲出远门，托人捎来一把钥匙，信上只写了姓，说替他把柜里的信取出来。兄弟俩在老宅各留着一只旧柜，都说钥匙该给自己。
+
+船娘不敢随便交差。她肯付船钱请你两头核对，也能把兄弟一块接到老宅，请他们当面认柜。
 
 ## port.cranganore.sell
 

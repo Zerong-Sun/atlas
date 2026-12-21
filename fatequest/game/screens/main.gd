@@ -4,6 +4,10 @@ const FolioMotion = preload("res://game/fx/folio_motion.gd")
 const FieldDesk = preload("res://game/ui/field_desk.gd")
 const Soundings = preload("res://core/world/soundings.gd")
 const NotebookView = preload("res://game/ui/journey_notebook.gd")
+const FirstFour = preload("res://core/character/first_four.gd")
+const TravellerStoryView = preload("res://game/ui/traveller_story.gd")
+const Companions = preload("res://game/ui/companions.gd")
+const Letters = preload("res://core/narrative/letters.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 
 const CityLifeCore = preload("res://core/city/city_life.gd")
@@ -155,6 +159,10 @@ var _transit_generation := 0
 var _draw_rng: Rng
 var _drawn_archetype: Dictionary = {}
 var _draw_candidates: Array = []
+var _opening_slate: Array = []
+var _more_available := false
+var _selected_slot := ""
+var _active_slot := ""
 var _draw_count := 0
 var _character_confirmed := false
 var _draw_card: VBoxContainer
@@ -251,8 +259,9 @@ func _build_desk() -> void:
 	# `-- --seed=polo-2026-08-07` and every player is offered the same set.
 	# Without --seed the draw stays non-deterministic as before.
 	var draw_seed := _fixed_draw_seed()
-	_draw_rng = Rng.new(draw_seed if draw_seed != "" \
-		else "opening-draw:%d" % Time.get_ticks_usec())
+	if _draw_rng == null:
+		_draw_rng = Rng.new(draw_seed if draw_seed != "" \
+			else "opening-draw:%d" % Time.get_ticks_usec())
 	# Parchment plate so a blank dark window cannot be mistaken for a hang.
 	var bg := TextureRect.new()
 	bg.name = "BootBg"
@@ -359,30 +368,37 @@ func _build_desk() -> void:
 	compass.resized.connect(compass.queue_redraw)
 	opening_leaf.add_child(compass)
 
-	var existing_slots := SaveGame.list_slots().filter(
+	var all_slots := SaveGame.list_slots()
+	var existing_slots := all_slots.filter(
 		func(head): return String(head.get("status", "ok")) == "ok")
 	if not existing_slots.is_empty():
 		var slot := String(existing_slots[0].get("slot", "auto"))
 		var head: Dictionary = existing_slots[0]
-		var cont := Panels.primary_button(I18n.t("ui.continue_journey_fmt") % [
-			_city_name(String(head.get("city", ""))), int(head.get("days", 0))], Callable())
+		var person := str(head.get("person_name", ""))
+		var label := I18n.t(person) if not person.is_empty() and I18n.has(person) else SaveManager.slot_name(slot)
+		var cont := Panels.primary_button(I18n.t("ui.save.resume") % [
+			label, _city_name(String(head.get("city", "")))], Callable())
+		cont.name = "ContinueJourney"
+		cont.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		cont.pressed.connect(func():
-			if _begin_loaded(slot):
-				_desk.queue_free()
-			else:
+			if not _begin_loaded(slot):
 				_show_desk_load_error(slot))
 		opening_leaf.add_child(cont)
 	elif OS.get_user_data_dir().get_file() == "FateQuest P2":
 		var prior := OS.get_user_data_dir().get_base_dir().path_join("FateQuest P1/saves/auto.fqsave")
-		if FileAccess.file_exists(prior) and SaveGame.list_slots().is_empty() \
+		if FileAccess.file_exists(prior) and all_slots.is_empty() \
 				and not FileAccess.file_exists(SaveGame.backup_path("auto")):
 			var resume_old := Panels.styled_button(I18n.t("ui.boot.import_p1"), func():
-				if SaveGame.import_previous_auto(prior) and _begin_loaded("auto"):
-					_desk.queue_free()
-				else:
+				if not SaveGame.import_previous_auto(prior) or not _begin_loaded("auto"):
 					_show_desk_load_error("P1"))
 			opening_leaf.add_child(resume_old)
 
+	if not all_slots.is_empty():
+		var resume := Panels.styled_button(I18n.t("ui.save.choose"), _open_save_manager)
+		resume.name = "ChooseSave"
+		opening_leaf.add_child(resume)
+
+	_more_available = FirstFour.unlocked()
 	var begin_new := Panels.styled_button(I18n.t("ui.boot.begin_new"), _draw_character)
 	begin_new.name = "BeginNewJourneyButton"
 	begin_new.set_meta("primary_action", existing_slots.is_empty())
@@ -391,6 +407,18 @@ func _build_desk() -> void:
 	var choose := Panels.styled_button(I18n.t("ui.folio.start"), _toggle_departures)
 	choose.name = "ChooseOrigin"
 	opening_leaf.add_child(choose)
+	choose.visible = _more_available
+	if _more_available:
+		var others := MenuButton.new()
+		others.name = "OtherTravellers"
+		others.text = I18n.t("first.more")
+		others.flat = false
+		Panels.style_button(others)
+		var people := FirstFour.other_names(db)
+		for person in people:
+			others.get_popup().add_item(I18n.t(person.name))
+		others.get_popup().index_pressed.connect(func(i: int): _other_traveller(people[i]))
+		opening_leaf.add_child(others)
 	for action in [begin_new, choose]:
 		action.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 		action.custom_minimum_size.x = minf(Metrics.scaled(270), maxf(180, get_viewport_rect().size.x - 142))
@@ -403,7 +431,7 @@ func _build_desk() -> void:
 	departures.add_theme_font_size_override("font_size", UiScale.body())
 	var menu := departures.get_popup()
 	for role: Dictionary in db.get_table("archetypes"):
-		if not role.has("regionalStart"):
+		if not _more_available or not role.has("regionalStart"):
 			continue
 		var start := String(role.regionalStart.start)
 		menu.add_item(_city_name(start) + "  ·  " + I18n.t(role.name))
@@ -412,12 +440,12 @@ func _build_desk() -> void:
 		_begin_region(String(menu.get_item_metadata(index))))
 	opening_leaf.add_child(departures)
 
-	var walk_start := Panels.styled_button(I18n.t("walk.start"), _begin_kinsay)
+	var walk_start := Panels.styled_button(I18n.t("walk.start"), _begin_kinsay.bind(true))
 	walk_start.name = "BeginKinsayButton"
 	opening_leaf.add_child(walk_start)
 
 	var port_start := Panels.styled_button("刺桐港 · 一船胡椒，谁拿大头？" if I18n.lang() == "zh"
-		else "Zayton · A cargo of pepper", _begin_zayton)
+		else "Zayton · A cargo of pepper", _begin_zayton.bind(true))
 	port_start.name = "BeginZaytonButton"
 	opening_leaf.add_child(port_start)
 
@@ -456,6 +484,8 @@ func _draw_compass(strip: Control) -> void:
 
 
 func _toggle_departures() -> void:
+	if not _more_available or state != null:
+		return
 	var leaf := _desk.get_node("OpeningLeaf")
 	var choosing: bool = not leaf.get_node("BeginKinsayButton").visible
 	for action in leaf.get_children():
@@ -500,7 +530,7 @@ func _sync_boot_layout() -> void:
 	var frame := get_node("BootCenter/DeskFrame") as Panels.ReadingOrnament
 	frame.visible = not drawing
 	var w := minf(1120.0 if drawing else 524.0 * Metrics.factor(), maxf(280.0, viewport.x - 48.0))
-	var h := minf(720.0 if drawing else 564.0 * Metrics.factor(), maxf(200.0, viewport.y - 48.0))
+	var h := minf(500.0 * Metrics.factor() if drawing else 564.0 * Metrics.factor(), maxf(200.0, viewport.y - 48.0))
 	frame.gutter = 0 if drawing or UiScale.high_contrast or viewport.x < w + 450 else floorf(minf(h * 0.90, viewport.x - w - 72))
 	frame.queue_redraw()
 	var paper := scroll.get_theme_stylebox("panel")
@@ -509,7 +539,8 @@ func _sync_boot_layout() -> void:
 	scroll.custom_minimum_size = Vector2(w + frame.gutter, h)
 	var cards := _draw_card.get_node_or_null("CharacterCandidates") as GridContainer
 	if cards != null:
-		cards.columns = clampi(int((scroll.custom_minimum_size.x - 20.0) / 350.0), 1, 3)
+		var columns := clampi(int((w - 56.0) / 254.0), 1, cards.get_child_count())
+		cards.columns = 2 if columns == 3 and cards.get_child_count() == 4 else columns
 
 
 func _opening_epigraph() -> Control:
@@ -539,17 +570,30 @@ func _opening_epigraph() -> Control:
 func _draw_character() -> void:
 	if state != null or _desk == null:
 		return
-	var pool := db.get_table("archetypes")
-	var eras := db.get_table("campaign_eras")
-	var names := db.get_table("character_names")
-	if pool.is_empty() or eras.is_empty() or names.is_empty():
+	# One slate per visit to the desk, including back and settings.
+	if _opening_slate.is_empty():
+		_opening_slate = FirstFour.slate(db, _draw_rng.fork("slate:0"))
+	if _opening_slate.size() == 4:
+		_show_candidates(_opening_slate)
+
+
+func _other_traveller(person: Dictionary) -> void:
+	if not _more_available or state != null or person not in FirstFour.other_names(db):
 		return
-	_draw_candidates = CharacterGeneratorCore.generate_slate(pool, eras, names,
-		_draw_rng.fork("slate:%d" % _draw_count), 3)
-	if _draw_candidates.size() != 3:
+	var offers := CharacterGeneratorCore.generate_slate(db.get_table("archetypes"),
+		db.get_table("campaign_eras"), [person], _draw_rng.fork(person.id), 1)
+	_show_candidates(offers)
+
+
+func _show_candidates(candidates: Array) -> void:
+	if not _more_available and candidates != _opening_slate:
 		return
+	if state != null or _desk == null or candidates.is_empty():
+		return
+	_draw_candidates = candidates.duplicate(true)
 	_draw_count += 1
-	_drawn_archetype = _draw_candidates[0]
+	_drawn_archetype = _draw_candidates[0] if candidates.size() == 1 else {}
+	_selected_slot = ""
 	for intro in _desk_intro_nodes:
 		if is_instance_valid(intro):
 			intro.visible = false
@@ -562,27 +606,25 @@ func _draw_character() -> void:
 	var heading_box := VBoxContainer.new()
 	heading_box.add_theme_constant_override("separation", Metrics.xs())
 	title_panel.add_child(heading_box)
-	var title := Panels.heading(I18n.t("ui.boot.choose_traveller"))
+	var title := Panels.heading(I18n.t("ui.boot.choose_traveller" if candidates.size() > 1 else "ui.save.choose"))
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	heading_box.add_child(title)
-	var era := db.get_record(String(_draw_candidates[0].get("era_id", "")))
-	var era_context := Panels.label("%s · %s" % [
-		I18n.t(String(era.get("name", ""))),
-		I18n.t(String(era.get("description", "")))],
-		UiScale.ui(), Palette.ink_soft())
-	era_context.name = "EraContext"
-	era_context.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	era_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	heading_box.add_child(era_context)
+	var rule := Panels.label(I18n.t("ui.boot.bound"), UiScale.ui(), Palette.ink_soft())
+	if candidates.size() > 1 and not _more_available:
+		rule.text += "\n" + I18n.t("first.lock")
+	rule.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	rule.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	heading_box.add_child(rule)
 	_draw_card.add_child(title_panel)
 	var cards := GridContainer.new()
 	cards.name = "CharacterCandidates"
 	cards.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	cards.add_theme_constant_override("h_separation", Metrics.sm())
 	cards.add_theme_constant_override("v_separation", Metrics.sm())
+	var group := ButtonGroup.new()
 	for candidate in _draw_candidates:
-		cards.add_child(_character_candidate_card(candidate))
+		cards.add_child(_character_candidate_card(candidate, group))
 	_draw_card.add_child(cards)
 	if Motion.allows(Motion.Kind.MOVE):
 		for index in cards.get_child_count():
@@ -600,9 +642,26 @@ func _draw_character() -> void:
 	actions.name = "CharacterDrawActions"
 	actions.alignment = FlowContainer.ALIGNMENT_CENTER
 	actions.add_theme_constant_override("separation", Metrics.sm())
-	actions.add_child(Panels.translated_button("ui.boot.draw_again", _draw_character))
-	actions.add_child(Panels.translated_button("ui.boot.back_to_desk",
-		_return_to_opening))
+	actions.add_child(Panels.translated_button("ui.boot.back_to_desk", _return_to_opening))
+	var slots := OptionButton.new()
+	slots.name = "JourneySlot"
+	slots.accessibility_name = I18n.t("ui.save.choose")
+	Panels.style_button(slots)
+	slots.add_theme_font_size_override("font_size", UiScale.body())
+	slots.add_item(I18n.t("ui.save.choose"))
+	slots.set_item_disabled(0, true)
+	for slot in SaveGame.journey_slots():
+		var occupied: bool = SaveGame.inspect_slot(slot).status != "empty"
+		slots.add_item(SaveManager.slot_name(slot) + (" · " + I18n.t("ui.save.used") if occupied else ""))
+		slots.set_item_metadata(slots.item_count - 1, slot)
+		slots.set_item_disabled(slots.item_count - 1, occupied)
+	slots.select(0)
+	slots.item_selected.connect(_select_journey_slot.bind(slots))
+	actions.add_child(slots)
+	var depart := Panels.primary_button(I18n.t("ui.boot.depart"), _confirm_character_draw)
+	depart.name = "Depart"
+	depart.disabled = true
+	actions.add_child(depart)
 	_draw_card.add_child(actions)
 	_sync_boot_layout()
 	var scroll := get_node_or_null("BootCenter/BootScroll") as ScrollContainer
@@ -618,15 +677,18 @@ func _focus_first_character_choice() -> void:
 	if cards == null or cards.get_child_count() == 0:
 		return
 	var accept := cards.get_child(0).find_child("AcceptCharacterButton", true, false) as Button
-	if accept != null:
+	if accept != null and accept.visible:
 		accept.grab_focus()
+	else:
+		_draw_card.get_node("CharacterDrawActions/JourneySlot").grab_focus()
 
 
 func _return_to_opening() -> void:
 	if _desk == null or state != null:
 		return
 	_draw_candidates.clear()
-	_drawn_archetype.clear()
+	_drawn_archetype = {}
+	_selected_slot = ""
 	for child in _draw_card.get_children():
 		_draw_card.remove_child(child)
 		child.queue_free()
@@ -634,12 +696,14 @@ func _return_to_opening() -> void:
 	if opening_leaf != null:
 		opening_leaf.visible = true
 		var begin := opening_leaf.get_node_or_null("BeginNewJourneyButton") as Button
-		if begin != null:
+		if begin != null and begin.is_visible_in_tree():
 			begin.grab_focus()
+		else:
+			opening_leaf.get_node("ChooseOrigin").grab_focus()
 	_sync_boot_layout()
 
 
-func _character_candidate_card(candidate: Dictionary) -> Control:
+func _character_candidate_card(candidate: Dictionary, group: ButtonGroup) -> Control:
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	panel.set_meta("folio_region", str(candidate.get("culture", "")))
@@ -662,89 +726,28 @@ func _character_candidate_card(candidate: Dictionary) -> Control:
 	role.name = "CharacterRole"
 	box.add_child(role)
 	box.add_child(Panels.rule())
-	var trade_role := String(candidate.get("id", ""))
-	if Trades.JOBS.has(trade_role):
-		var trade := Panels.label(I18n.t("trade." + trade_role + ".preview"), UiScale.ui(), Palette.ink())
-		trade.name = "TradePreview"
-		trade.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		box.add_child(trade)
-	var past: Dictionary = candidate.get("opening_past", {})
-	if not past.is_empty():
-		var advantage := absi(int(past.cargo)) if int(past.cargo) != 0 else int(past.travel)
-		var preview := Panels.label(I18n.t("ui.boot.past.%s" % past.id) % [
-			advantage, absi(int(past.coins)) / Market.FEN], UiScale.ui(), Palette.ink())
-		preview.name = "CharacterPast"
-		box.add_child(preview)
-	var description_key := String(candidate.get("description", ""))
-	if not description_key.is_empty():
-		var description := Panels.label(I18n.t(description_key), UiScale.ui(), Palette.ink())
-		description.name = "CharacterDescription"
-		description.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		box.add_child(description)
-	var culture := String(candidate.get("culture", "latin"))
-	var faith := String(candidate.get("faith", "latin"))
-	box.add_child(Panels.label(I18n.t("ui.boot.identity") % [
-		I18n.t("ui.culture.%s" % culture), I18n.t("faith.%s" % faith)],
-		UiScale.ui(), Palette.ink_soft()))
-	var birth: Dictionary = candidate.get("birth", {})
-	box.add_child(Panels.label(I18n.t("ui.boot.age") % [
-		int(birth.get("age", 0)), int(birth.get("year", 0)),
-		int(birth.get("month", 0)), int(birth.get("day", 0))],
-		UiScale.ui(), Palette.ink_soft()))
-	box.add_child(Panels.label(I18n.t("ui.boot.start_city") % _city_name(
-		String(candidate.get("start", ""))), UiScale.body(), Palette.ink()))
-	var goal: Dictionary = candidate.get("goal", {})
-	var goal_key := "ui.guide.goal_network" if goal.get("type", "") == "network" \
-		else "ui.guide.goal_reach"
-	var goal_label := Panels.label(I18n.t(goal_key) % _city_name(
-		String(goal.get("target", ""))), UiScale.ui(), Palette.ink_soft())
+	# Keep the first scene, abilities and resources for the journey itself.
+	var line := FirstFour.line_of(candidate)
+	var background := "first." + line + ".origin" if not line.is_empty() else "ui.origin." + str(candidate.id)
+	var description := Panels.label(I18n.t(background), UiScale.ui(), Palette.ink_soft())
+	description.name = "CharacterDescription"
+	box.add_child(description)
+	var goal_label := Panels.label(I18n.t("ui.boot.destination") % _city_name(
+		String(candidate.goal.target)), UiScale.body(), Palette.ink())
 	goal_label.name = "CharacterGoal"
 	box.add_child(goal_label)
-	var languages: Array[String] = []
-	for language in candidate.get("startKit", {}).get("languages", []):
-		languages.append(I18n.t("lang.%s" % String(language)))
-	var kit := Panels.label(I18n.t("ui.boot.kit") % [
-		int(candidate.get("startKit", {}).get("coins", 0)) / Market.FEN,
-		I18n.list(PackedStringArray(languages))], UiScale.ui(), Palette.ink_soft())
-	if not past.is_empty():
-		kit.text += I18n.gap() + I18n.t("ui.boot.past.capacity") % (
-			WorldState.new().cargo_slots + int(past.cargo))
-	kit.name = "CharacterKit"
-	kit.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	box.add_child(kit)
-	var items: Array[String] = []
-	for item in candidate.get("startKit", {}).get("items", []):
-		items.append(I18n.t("item.%s" % String(item)))
-	if not items.is_empty():
-		var item_label := Panels.label(I18n.t("ui.boot.items") % I18n.list(
-			PackedStringArray(items)), UiScale.ui(), Palette.ink_soft())
-		item_label.name = "CharacterItems"
-		box.add_child(item_label)
-	var fate: Dictionary = candidate.get("fate", {})
-	box.add_child(Panels.label(I18n.t("ui.boot.fate") % [
-		int(fate.get("travel", 15)), int(fate.get("rapport", 15)),
-		int(fate.get("wealth", 15))], UiScale.ui(), Palette.ink_soft()))
-	var obsession := I18n.t(String(candidate.get("obsession", "")))
-	var obsession_label := Panels.label(I18n.t("ui.boot.obsession") % obsession,
-		UiScale.ui(), Palette.ink_soft())
-	obsession_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	box.add_child(obsession_label)
-	var known_names: Array[String] = []
-	for cid in candidate.get("knownCities", []):
-		known_names.append(_city_name(String(cid)))
-	var known := Panels.label(I18n.t("ui.boot.heard_of") % I18n.list(
-		PackedStringArray(known_names)), UiScale.ui(), Palette.ink_soft())
-	known.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	box.add_child(known)
 	for child in box.get_children():
 		if child is Label:
 			child.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	var spacer := Control.new()
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(spacer)
-	var accept := Panels.styled_button(I18n.t("ui.accept_destiny") % _city_name(
-		String(candidate.get("start", ""))), _choose_character.bind(candidate, _draw_count))
+	var accept := Panels.styled_button(I18n.t("ui.boot.select") % character_name.text,
+		_choose_character.bind(candidate, _draw_count))
 	accept.name = "AcceptCharacterButton"
+	accept.button_group = group
+	accept.toggle_mode = true
+	accept.visible = _draw_candidates.size() > 1
 	accept.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(accept)
 	return panel
@@ -755,63 +758,102 @@ func _choose_character(candidate: Dictionary, draw_number: int) -> void:
 		or not _draw_candidates.has(candidate):
 		return
 	_drawn_archetype = candidate
-	_confirm_character_draw()
+	_update_departure()
+
+
+func _select_journey_slot(index: int, slots: OptionButton) -> void:
+	if state != null or not slots.is_inside_tree() or index <= 0 or index >= slots.item_count \
+			or slots.is_item_disabled(index):
+		return
+	_selected_slot = str(slots.get_item_metadata(index))
+	_update_departure()
+
+
+func _update_departure() -> void:
+	var depart := _draw_card.get_node("CharacterDrawActions/Depart") as Button
+	depart.disabled = _drawn_archetype.is_empty() or _selected_slot.is_empty()
+	if not depart.disabled:
+		depart.text = I18n.t("ui.boot.depart_as") % I18n.t(_drawn_archetype.person_name)
 
 
 func _confirm_character_draw() -> void:
-	if _character_confirmed or _drawn_archetype.is_empty():
+	if _character_confirmed or state != null or _drawn_archetype.is_empty() \
+			or _drawn_archetype not in _draw_candidates or not SaveGame.numbered(_selected_slot):
+		return
+	if not _more_available and _drawn_archetype not in _opening_slate:
+		return
+	if SaveGame.inspect_slot(_selected_slot, true).status != "empty":
+		_start_failed()
 		return
 	_character_confirmed = true
+	_active_slot = _selected_slot
 	_begin(_drawn_archetype)
+
+
+func _start_failed() -> void:
+	_character_confirmed = false
+	_active_slot = ""
+	_show_candidates(_draw_candidates)
+	var warning := Panels.label(I18n.t("ui.save.start_failed"), UiScale.ui(), Palette.loss())
+	warning.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_draw_card.add_child(warning)
 
 
 func _begin_region(role_id: String) -> void:
 	var role := db.get_record(role_id)
-	if not role.has("regionalStart") or state != null:
+	if not _more_available or not role.has("regionalStart") or state != null:
 		return
 	var candidates := CharacterGeneratorCore.generate_slate(
 		[CharacterGeneratorCore.regional_role(role)], [db.get_record("era-1325")],
 		db.get_table("character_names"), _draw_rng.fork("regional:" + role_id), 1)
 	if not candidates.is_empty():
-		_begin(candidates[0])
+		_show_candidates(candidates)
 
 
-func _begin_zayton() -> void:
+func _begin_zayton(from_desk := false) -> void:
+	if from_desk and not _more_available:
+		return
 	# Start this vignette on arrival. Keep the standard merchant origin intact.
 	var candidates := CharacterGeneratorCore.generate_slate([db.get_record("merchant")],
 		[db.get_record("era-1292")], db.get_table("character_names"), _draw_rng.fork("zayton"), 1)
 	if not candidates.is_empty():
 		var merchant: Dictionary = candidates[0].duplicate(true)
 		merchant["start"] = "zayton"
-		_begin(merchant)
+		if from_desk:
+			_show_candidates([merchant])
+		else:
+			_begin(merchant)
 
 
-func _begin_kinsay() -> void:
+func _begin_kinsay(from_desk := false) -> void:
+	if from_desk and not _more_available:
+		return
 	var candidates := CharacterGeneratorCore.generate_slate([db.get_record("cartographer")],
 		[db.get_record("era-1292")], db.get_table("character_names"), _draw_rng.fork("kinsay"), 1)
 	if not candidates.is_empty():
-		_begin(candidates[0])
+		if from_desk:
+			_show_candidates(candidates)
+		else:
+			_begin(candidates[0])
+
+
+func _close_desk() -> void:
+	if _audio_ready() and _audio.has_method("stop_intro"):
+		_audio.stop_intro(0.8)
+	for node_name in ["BootCenter", "BootBg"]:
+		var node := get_node_or_null(node_name)
+		if node:
+			node.hide()
+			node.queue_free()
+	_desk = null
+	_draw_candidates = []
+	_opening_slate = []
+	_drawn_archetype = {}
 
 
 func _begin(archetype: Dictionary) -> void:
 	if state != null:
 		return
-	if _audio_ready() and _audio.has_method("stop_intro"):
-		_audio.stop_intro(0.8)
-	# Tear down the desk immediately. Animation must NOT await before WorldState
-	# exists — smoke tests call _begin and read state on the next frame.
-	var center := get_node_or_null("BootCenter")
-	var bg := get_node_or_null("BootBg")
-	if center:
-		# N3 — brief parchment fade while freeing; do not block state init.
-		Motion.fade(center, 0.0, 0.25)
-		center.queue_free()
-	elif _desk != null:
-		_desk.queue_free()
-	if bg:
-		bg.queue_free()
-	_desk = null
-
 	var start_date: Dictionary = archetype.get("start_date", {
 		"year": START_JDN_Y, "month": 4, "day": 11})
 	clock = WorldClock.new(GameDate.from_gregorian(int(start_date.get("year", START_JDN_Y)),
@@ -843,6 +885,7 @@ func _begin(archetype: Dictionary) -> void:
 		birth_year, birth_month, birth_day).jdn
 	state.character = {
 		"archetype_id": _archetype_id,
+		"first_line": FirstFour.line_of(archetype),
 		"person_name": String(archetype.get("person_name", "")),
 		"background": String(archetype.get("culture", "latin")),
 		"faith": String(archetype.get("faith", "latin")),
@@ -876,7 +919,7 @@ func _begin(archetype: Dictionary) -> void:
 	}]
 	var past: Dictionary = archetype.get("opening_past", {})
 	if not past.is_empty():
-		# Funds and fate already came from the displayed candidate snapshot.
+		# Funds and fate already came from the original candidate snapshot.
 		state.character["opening_past"] = past.duplicate(true)
 		if int(past.cargo) != 0:
 			opening_effects.append({"op": "cargo_slots", "value": int(past.cargo),
@@ -924,9 +967,18 @@ func _begin(archetype: Dictionary) -> void:
 			String(_game_context.get("pending_heirloom")))
 		if not inheritance.is_empty():
 			executor.execute(state, inheritance, {"rng": rng, "event_id": "lineage-inheritance"})
+	# Commit the first playable page before retiring the desk. A failed
+	# write must leave both the slate and any inheritance available.
+	var opening := _stage_arrival()
+	if not _active_slot.is_empty() and not _write_snapshot(_active_slot, true):
+		state = null
+		_reading_checkpoint = {}
+		_start_failed()
+		return
+	if not pending_legacy.is_empty():
 		_game_context.set("pending_legacy", {})
 		_game_context.set("pending_heirloom", "")
-
+	_close_desk()
 	_build_map()
 	_build_audio_controls()
 	if _audio_ready(): _audio.set_jdn(state.jdn)
@@ -934,7 +986,7 @@ func _begin(archetype: Dictionary) -> void:
 	# when the player actually unfolds it from town.
 	if _map != null:
 		Motion.parchment_expand(_map, FolioMotion.QUICK_OPEN)
-	_arrive()
+	_present_arrival(opening, _active_slot.is_empty())
 
 
 func _opening_road_toward(target: String) -> String:
@@ -982,10 +1034,10 @@ func _begin_loaded(slot: String) -> bool:
 	# Preflight before replacing the desk. A valid-looking sidecar can outlive a
 	# same-size damaged snapshot; failure must leave New Game reachable.
 	var preflight := SaveGame.read(slot)
-	if preflight.is_empty():
+	if state != null or preflight.is_empty() or SaveGame.deserialize(preflight).is_empty():
 		return false
-	if _audio_ready() and _audio.has_method("stop_intro"):
-		_audio.stop_intro(0.8)
+	_active_slot = slot
+	_close_desk()
 	clock = WorldClock.new(GameDate.from_gregorian(START_JDN_Y, 4, 11).jdn)
 	executor = EffectExecutor.new()
 	conditions = ConditionEvaluator.new(db)
@@ -1008,7 +1060,7 @@ func _begin_loaded(slot: String) -> bool:
 
 func _show_desk_load_error(slot: String) -> void:
 	var old := _desk.get_node_or_null("LoadError")
-	var text := I18n.t("ui.save.read_failed") % slot
+	var text := I18n.t("ui.save.read_failed") % SaveManager.slot_name(slot)
 	if old is Label:
 		(old as Label).text = text
 		return
@@ -1236,6 +1288,10 @@ func _build_map() -> void:
 	mcentre.add_child(_market_view)
 	_market_view.closed.connect(func(): FolioMotion.dismiss(_market_layer, _leave_market))
 	_market_view.traded.connect(_on_traded)
+	_market_view.intel_changed.connect(func():
+		_refresh_hud()
+		_sync_city_status()
+		_autosave())
 
 	# --- codex ---------------------------------------------------------------
 	_codex_layer = Control.new()
@@ -1472,6 +1528,10 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		return
 	var entries := _modal_entries()
 	var index := Panels.topmost_index(entries.layers)
+	if index == -1 and state == null and is_instance_valid(_draw_card) and _draw_card.get_child_count() > 0:
+		_return_to_opening()
+		get_viewport().set_input_as_handled()
+		return
 	if index == -1 and state == null and is_instance_valid(_desk) and _desk.get_node("OpeningLeaf/BeginKinsayButton").is_visible_in_tree():
 		_toggle_departures()
 		get_viewport().set_input_as_handled()
@@ -1616,6 +1676,9 @@ func _build_travel_confirm() -> void:
 
 
 func _build_save_manager() -> void:
+	if is_instance_valid(_save_layer):
+		_save_layer.move_to_front()
+		return
 	_save_layer = Control.new()
 	_save_layer.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_save_layer.visible = false
@@ -2115,11 +2178,17 @@ func _refresh_controls() -> void:
 	_resize_controls()
 
 
-func _refresh_hud() -> void:
+func _record_goal() -> void:
+	if _market != null:
+		_market.deliver_letters(state)
 	if executor.record_wish(state, db):
 		_pending_award = NotebookView.award(self)
-		_say(_pending_award)
 	JourneyGuideCore.reconcile(state, db, executor)
+
+
+func _refresh_hud() -> void:
+	_record_goal()
+	TravellerStoryView.discover(self)
 	# Choices can advance time outside the travel and market screens too.
 	if clock.date.jdn != state.jdn:
 		clock = WorldClock.new(state.jdn)
@@ -2142,33 +2211,52 @@ func _refresh_hud() -> void:
 
 
 func _open_save_manager() -> void:
+	_build_save_manager()
+	_save_manager.active_slot = _active_slot
 	_save_manager.refresh()
 	FolioMotion.present(_save_layer)
 
 
 func _on_manual_save(slot: String) -> void:
+	if state == null or slot != _active_slot:
+		return
 	if _save(slot):
-		_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.save.saved") % slot)
+		_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.save.saved") % SaveManager.slot_name(slot))
 		_save_manager.trust_slot_header(slot)
 	else:
-		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.save_failed") % slot)
+		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.save_failed") % SaveManager.slot_name(slot))
 		_save_manager.mark_slot_for_deep_check(slot)
 
 
 func _on_manual_load(slot: String) -> void:
+	if state == null:
+		if _begin_loaded(slot):
+			_save_layer.hide()
+		else:
+			_save_manager.mark_slot_for_deep_check(slot)
+			_save_layer.hide()
+			_show_desk_load_error(slot)
+		return
 	if _load(slot):
 		_save_layer.visible = false
 	else:
-		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.load_failed") % slot)
+		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.load_failed") % SaveManager.slot_name(slot))
 		_save_manager.mark_slot_for_deep_check(slot)
 
 
 func _on_backup_load(slot: String) -> void:
+	if state == null:
+		if SaveGame.restore_backup(slot):
+			_on_manual_load(slot)
+		else:
+			_save_layer.hide()
+			_show_desk_load_error(slot)
+		return
 	if SaveGame.restore_backup(slot) and _load(slot):
-		_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.save.restored") % slot)
+		_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.save.restored") % SaveManager.slot_name(slot))
 		_save_layer.visible = false
 	else:
-		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.restore_failed") % slot)
+		_say("[color=#8a4a3a]%s[/color]" % I18n.t("ui.save.restore_failed") % SaveManager.slot_name(slot))
 	_save_manager.refresh()
 
 
@@ -2206,24 +2294,36 @@ func _is_audit_slug(line: String) -> bool:
 
 ## Arrival: fire the entry event if there is one, else enter the city.
 func _arrive() -> void:
+	_present_arrival(_stage_arrival())
+
+
+func _stage_arrival() -> Dictionary:
 	# Stranding guard: however the player got here, a city with not one known
 	# road out of it is a dead end — every exit button stays greyed and the
 	# run stalls. Arrival usually reveals the outbound roads (travel.depart);
 	# this is the safety net for the openings that don't.
 	travel.ensure_way_out(state, clock.month())
-	_refresh_hud()
+	_record_goal()
 	_reading_checkpoint = {}
 	_pending_pages_in_sequence = 0
+	var ev := {} if state.city == "kinsay" else events.pick("entry", state, rng, _ctx())
+	if not ev.is_empty():
+		_reading_checkpoint = {"entry": ev.id}
+	return ev
+
+
+func _present_arrival(ev: Dictionary, save_now := true) -> void:
+	_refresh_hud()
 	if _audio_ready(): _audio.set_jdn(state.jdn)
+	if save_now:
+		_autosave()
 	var city := db.get_record(state.city)
-	var ctx := _ctx()
 	# End of passage: the transit plate (possibly held through a road event)
 	# gives way to the entry art or the city itself. Clear it unconditionally
 	# so a held plate can never sit over the arrival screen.
 	_hide_transit()
 	# The Hangzhou entry event is available through Xiu in the field notes.
 	if state.city == "kinsay":
-		_autosave()
 		_open_city()
 		return
 	# Prefer a dedicated entry plate when one exists.
@@ -2241,10 +2341,6 @@ func _arrive() -> void:
 		get_tree().create_timer(0.7).timeout.connect(func():
 			if entry_generation == _transit_generation and is_instance_valid(_transit_layer):
 				_hide_transit())
-	var ev := events.pick("entry", state, rng, ctx)
-	if not ev.is_empty():
-		_reading_checkpoint = {"entry": ev.id}
-	_autosave()
 	if ev.is_empty():
 		_open_city()
 	else:
@@ -2315,7 +2411,7 @@ func _field_site(event_id: String) -> void:
 	var ev := events.site(event_id, state)
 	if ev.is_empty():
 		return
-	if event_id.begins_with("ev-voyage-"):
+	if event_id.begins_with("ev-voyage-") or event_id.begins_with(Letters.PREFIX):
 		if not _reading_checkpoint.is_empty() or not CityLifeCore.blocked_reason(state).is_empty():
 			return
 		if EventMachine.played(state, event_id) or not conditions.evaluate(ev.get("when", {}), state, _ctx()):
@@ -2489,7 +2585,6 @@ func _style_last_page() -> void:
 
 func _open_ending() -> void:
 	_style_last_page()
-	var e := _ending.best(state)
 	var body: RichTextLabel = _ending_ui["body"]
 	_ending_ui["title"].text = I18n.t("ui.ending.title")
 	_ending_ui["confirm"].visible = true
@@ -2509,24 +2604,13 @@ func _open_ending() -> void:
 		lines += ind + achievement + "\n"
 	lines += ind + I18n.t("ui.ending.ledger") % [
 		Panels.money(state.coins), state.retainers.size(), state.codex.size()] + "\n"
-	lines += "\n[color=#6a5a48]%s[/color]\n\n" % I18n.t("ui.ending.named")
-	lines += ind + "[b]%s[/b]\n" % I18n.t(String(e.get("name", "")))
-
-	# Endings the run does not yet reach, so the player can see what stopping
-	# now would cost them. Naming the unreached ones is the whole reason a
-	# player would choose to keep going.
-	var have := {}
-	for q in _ending.qualifying(state):
-		have[String(q.get("id", ""))] = true
-	var missed: PackedStringArray = []
-	for cand in db.get_table("endings"):
-		if not have.has(String(cand.get("id", ""))):
-			missed.append(I18n.t(String(cand.get("name", ""))))
-	if not missed.is_empty():
-		lines += "\n[color=#8a7a68]%s[/color]\n" % I18n.t("ui.ending.missed") % I18n.list(missed)
-
 	body.text = lines
-	# Preview the sticker art the ending would award.
+	if is_instance_valid(_ending_ui.get("sticker_preview")):
+		_ending_ui.sticker_preview.hide()
+	_ending_ui["layer"].visible = true
+
+
+func _show_earned_sticker(e: Dictionary) -> void:
 	var preview := MapArt.sticker_icon(String(e.get("sticker", "")))
 	if _ending_ui.has("sticker_preview"):
 		var old: Node = _ending_ui["sticker_preview"]
@@ -2545,10 +2629,13 @@ func _open_ending() -> void:
 
 
 func _confirm_ending() -> void:
+	if not _ending_ui.confirm.visible:
+		return
 	var e := _ending.best(state)
+	_show_earned_sticker(e)
 	_ending_ui["title"].text = I18n.t(String(e.get("name", "")))
 	_ending_ui["confirm"].visible = false
-	var text := _ending.epilogue(state, e, clock) + FieldDesk.epilogue(self)
+	var text := _ending.epilogue(state, e, clock) + FieldDesk.epilogue(self) + TravellerStoryView.epilogue(self)
 	_ending_ui["body"].text = text
 	(_ending_ui.body.get_parent() as ScrollContainer).scroll_vertical = 0
 
@@ -2659,6 +2746,8 @@ func _open_party() -> void:
 		list.add_child(Panels.translated_label("ui.party.alone", UiScale.body(), Palette.ink_soft()))
 	for m in state.retainers:
 		list.add_child(_party_row(m))
+		Companions.member(self, list, m)
+	Companions.history(self, list)
 
 	# Hiring pool, if this place has one.
 	var pool := _roster.candidates(state, state.city, "open")
@@ -2747,6 +2836,7 @@ func _party_row(m: Dictionary) -> Control:
 			{"rng": rng, "event_id": "dismiss"})
 		_log_effects(res)
 		_refresh_hud()
+		_autosave()
 		_open_party())
 	if int(of["over"]) > 0:
 		btn.tooltip_text = I18n.t("ui.party.dismiss_tip") % int(of["over"])
@@ -2956,7 +3046,7 @@ func _add_pursuits(list: VBoxContainer, enquire: bool) -> void:
 	else:
 		_action(list, I18n.t("ui.track.roam"), _track.bind("free"))
 	var goal := JourneyGuideCore.goal_for(state, db)
-	if not goal.is_empty() and not JourneyGuideCore.achieved(state, goal):
+	if not goal.is_empty() and JourneyGuideCore.valid(state, db, "wish", goal.target):
 		_action(list, I18n.t("ui.track.wish"), _track.bind("wish", goal.target))
 	_add_voyage_log(list, false)
 	FieldDesk.VIEWS.handoff.add_pending(self, list)
@@ -3061,6 +3151,9 @@ func _add_voyage_log(list: VBoxContainer, finished: bool) -> void:
 			if not previous.is_empty():
 				line += "\n" + ("沿途的决定　" if zh else "Along the way  ") + I18n.t(previous.label)
 			line += "\n" + I18n.t(scene.choices[0].resultText)
+			var page := FirstFour.page(scene, FirstFour.line_of(state.character), state.flags)
+			if page.has("personal"):
+				line += "\n" + I18n.t(page.choices[0].next)
 		else:
 			if not I18n.t(scene.title).contains("/5"):
 				line += "  " + String(scene.id).get_slice("-", 3).left(1) + "/5"
@@ -3165,10 +3258,12 @@ func _open_bag(enquire := false, receipt := "") -> void:
 	var person_name := String(state.character.get("person_name", ""))
 	if not person_name.is_empty():
 		var role := db.get_record(String(state.character.get("archetype_id", "")))
+		var role_key := FirstFour.role_name(FirstFour.line_of(state.character), role.get("name", ""))
 		list.add_child(Panels.label(I18n.t("ui.bag.traveller") % [
-			I18n.t(person_name), I18n.t(String(role.get("name", "")))],
+			I18n.t(person_name), I18n.t(role_key)],
 			UiScale.body(), Palette.ink()))
 
+	TravellerStoryView.add_to_bag(self, list)
 	var goal := _goal_text()
 	if not goal.is_empty():
 		var line := Panels.label(goal, UiScale.ui(), Palette.ink_soft())
@@ -3414,6 +3509,7 @@ func _open_city() -> void:
 	_city_view.show_city(c, state, conditions, _ctx())
 	_sync_city_status(step)
 	if not _pending_award.is_empty():
+		_say(_pending_award)
 		NotebookView.announce(self, _pending_award)
 		_pending_award = ""
 	if not _city_view.preferred.is_empty():
@@ -3465,6 +3561,9 @@ func _goal_text() -> String:
 	var target := String(goal.get("target", ""))
 	if target.is_empty():
 		return ""
+	var line := FirstFour.line_of(state.character)
+	if not line.is_empty() and not FirstFour.finished(state):
+		return I18n.t("first.goal") % [_city_name(target), I18n.t("first." + line + ".task")]
 	var network: bool = goal.get("type") == "network"
 	var key := "ui.guide.goal_network" if network else "ui.guide.goal_reach"
 	if JourneyGuideCore.achieved(state, goal):
@@ -3497,7 +3596,12 @@ func _journey_guide_text(city: Dictionary, include_goal := true, step: Dictionar
 		_:
 			return I18n.t("ui.track.unreachable")
 	var goal := _goal_text() if include_goal else ""
-	if step.has("opening"):
+	if step.has("task"):
+		var task := I18n.t(step.task)
+		if step.kind == "explore":
+			return task
+		goal = _city_name(step.target) + " · " + task
+	elif step.has("opening"):
 		var title := I18n.t(db.get_record(step.opening).title)
 		if step.has("source"):
 			title = I18n.t("ui.track.source") % title
@@ -3532,18 +3636,48 @@ func _autosave() -> void:
 
 
 func _save(slot: String) -> bool:
+	if not _active_slot.is_empty():
+		if slot != "auto" and slot != _active_slot:
+			return false
+		slot = _active_slot
+	return _write_snapshot(slot)
+
+
+func _write_snapshot(slot: String, create_only := false) -> bool:
 	# Wall-clock time comes from the presentation layer; the kernel never reads it.
 	var extra := {"archetype": _archetype_id, "run_rng_seed": _run_rng_seed,
 		"chain_page": _pending_pages_in_sequence, "reading": _reading_checkpoint}
-	return SaveGame.write(slot, state, clock, extra,
-		Time.get_datetime_string_from_system(true))
+	if not _active_slot.is_empty():
+		extra["journey_slot"] = _active_slot
+	var saved := SaveGame.write(slot, state, clock, extra,
+		Time.get_datetime_string_from_system(true), create_only)
+	if saved:
+		_register_first_clear()
+	return saved
+
+
+func _register_first_clear() -> void:
+	if _more_available or not FirstFour.finished(state):
+		return
+	_more_available = FirstFour.register_clear(state)
+	if _more_available:
+		_pending_award = I18n.t("first.unlocked")
+	else:
+		_say(I18n.t("first.retry"))
 
 
 func _load(slot: String) -> bool:
 	var doc := SaveGame.read(slot)
 	if doc.is_empty():
 		return false
-	return _restore_document(doc)
+	var previous := _active_slot
+	if not previous.is_empty() or SaveGame.numbered(slot):
+		_active_slot = slot
+	if _restore_document(doc):
+		_save_manager.active_slot = _active_slot
+		return true
+	_active_slot = previous
+	return false
 
 
 func _restore_document(doc: Dictionary) -> bool:
@@ -3555,6 +3689,7 @@ func _restore_document(doc: Dictionary) -> bool:
 	state = back["state"]
 	EffectExecutor.restore_purse(state)
 	_pending_award = ""
+	_register_first_clear()
 	var previous_award := _city_view.get_node_or_null("WishAward")
 	if previous_award:
 		_city_view.remove_child(previous_award)
@@ -3664,9 +3799,13 @@ func _resume_reading(page: Variant) -> bool:
 		return true
 	var event_id := str(page.get("event", ""))
 	# A malformed or stale checkpoint must never disclose an unplayed ending.
-	if event_id.begins_with("ev-voyage-") and not state.once_fired.get(event_id, false):
+	if (event_id.begins_with("ev-voyage-") or event_id.begins_with(Letters.PREFIX)) \
+			and not state.once_fired.get(event_id, false):
 		return false
 	var ev := Trades.page(event_id, state) if event_id.begins_with(Trades.PREFIX) else db.get_record(event_id)
+	if event_id.begins_with(Letters.PREFIX):
+		ev = Letters.page(event_id)
+	ev = FirstFour.page(ev, FirstFour.line_of(state.character), state.flags)
 	var index := int(page.get("choice", -1))
 	var choices: Array = ev.get("choices", [])
 	if index < 0 or index >= choices.size():
@@ -3789,6 +3928,7 @@ func _restyle_all() -> void:
 
 
 func _show_event(ev: Dictionary) -> void:
+	ev = FirstFour.page(ev, FirstFour.line_of(state.character), state.flags)
 	_current_event = ev
 	_result_then_chain = false  # a new page invalidates any stale result-then-chain
 	var states := events.choice_states(ev, state, _ctx())
@@ -3804,7 +3944,10 @@ func _show_event(ev: Dictionary) -> void:
 	if not sources.is_empty():
 		_dialog.lead_origin = db.get_record(sources.keys()[0]).get("name", "")
 	FieldDesk.prepare_reading(self, ev)
-	_dialog.show_event(ev, states, art, _pending_context(), events.prior_response(ev, state))
+	var context := _pending_context()
+	if ev.has("sender"):
+		context = I18n.t("letter.from") % [_city_name(ev.sender), RoadAdvice.date(ev.written)]
+	_dialog.show_event(ev, states, art, context, events.prior_response(ev, state))
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
 	if _audio_ready():
@@ -4356,7 +4499,11 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	var guide_label := Panels.label(_journey_guide_text(here, false, guide_step), UiScale.ui(), Palette.ink_soft())
 	guide_label.set_meta("journey_guide", true)
 	guide_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_panel.add_child(guide_label)
+	# Optional activities belong below the tickets. Keep any obstacle to
+	# this departure, such as cargo, health or a shortage of funds, above.
+	var local_tip: bool = guide_step.kind in ["ask", "choose", "free", "explore"] and guide_step.get("entry") != "market"
+	if not local_tip:
+		_panel.add_child(guide_label)
 	if guide_step.get("source", "").begins_with("ev-voyage-coast8-") and Soundings.available(state, "copy"):
 		var copy := _action(_panel, I18n.t("ui.soundings.copy"), func():
 			if Soundings.act(state, executor, "copy"):
@@ -4365,8 +4512,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 		copy.set_meta("sounding", "copy")
 	elif state.city == "sofala" and Soundings.seen(state, "copy") and not Soundings.seen(state, "checked"):
 		_note(_panel, NotebookView.notice(self, "soundings", "copy"))
-	if guide_step.kind in ["ask","choose","free","blocked","explore"]:
-		_action(_panel, I18n.t("ui.track.action") if guide_step.kind in ["ask","explore"] else I18n.t("ui.bag"), _follow_guide)
+	if guide_step.kind == "blocked":
+		_action(_panel, I18n.t("ui.bag"), _follow_guide)
 	if guide_step.get("entry") == "market":
 		if here.has("market"):
 			_action(_panel, I18n.t("ui.track.unload"), _open_market)
@@ -4408,10 +4555,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	)
 	for r in known_routes:
 		var dest := travel.other_end(r, state.city)
-		_panel.add_child(Panels.rule())
-		var heading := Panels.heading(_city_name(dest))
-		heading.add_theme_font_size_override("font_size", UiScale.body() + 2)
-		_panel.add_child(heading)
+		if any:
+			_panel.add_child(Panels.rule())
 		var modes: Array = r.get("modes", []).duplicate()
 		if r.id == guide_step.get("route") and guide_step.get("mode") in modes:
 			modes.erase(guide_step.mode)
@@ -4423,7 +4568,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
 				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
 			if av.ok:
-				btn.text += "\n" + I18n.t("ui.road_advice.estimate") % [RoadAdvice.date(state.jdn + days), av.risk]
+				btn.text += "\n" + I18n.t("ui.road_advice.estimate") % [RoadAdvice.date(state.jdn + days), RoadAdvice.danger(av.risk)]
 			if _map != null:
 				btn.focus_entered.connect(_map.preview.bind(dest, String(mode)))
 				btn.mouse_entered.connect(_map.preview.bind(dest, String(mode)))
@@ -4450,6 +4595,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 				Panels.tag_button(btn, I18n.t("ui.route.new_badge"))
 			_panel.add_child(btn)
 			any = true
+		Companions.preparation(self, _panel, r, origin)
 		var days_needed := travel.preparation_days(r, state)
 		if days_needed > 0 and _care_work_days() == 0:
 			var closed := Travel.next_open_month(r, clock.month()) > 0
@@ -4464,6 +4610,9 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	# They are intentionally not duplicated above the route list.
 	_panel.add_child(Panels.rule())
 	_panel.add_child(Panels.heading(I18n.t("ui.city.explore_more")))
+	if local_tip:
+		_panel.add_child(guide_label)
+		_action(_panel, I18n.t("ui.track.action") if guide_step.kind in ["ask","explore"] else I18n.t("ui.bag"), _follow_guide)
 	_panel.add_child(Panels.index_row(Panels.translated_button("ui.stay.entry", _open_city_life)))
 	if life_stage in [MortalityCore.GRAVE, MortalityCore.DYING] \
 				and not bool(state.life.get("legacy_prepared", false)):
@@ -4472,6 +4621,9 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 
 	var here_sites: Array = []
 	var commission := Trades.offer(state)
+	var letter := Letters.offer(state)
+	if not letter.is_empty():
+		here_sites.append(letter.id)
 	if guide_step.has("site"):
 		here_sites.append(guide_step.site)
 	if not commission.is_empty():
@@ -4482,7 +4634,13 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 	if here.has("mentorEvent") and here["mentorEvent"] not in here_sites:
 		here_sites.append(here["mentorEvent"])
 	for sid in here_sites:
-		var sev := commission if sid == commission.get("id", "") else db.get_record(String(sid))
+		var sev: Dictionary
+		if sid == letter.get("id"):
+			sev = letter
+		elif sid == commission.get("id"):
+			sev = commission
+		else:
+			sev = db.get_record(str(sid))
 		if sev.is_empty() or (sev.get("once", false) and EventMachine.played(state, sev["id"])):
 			continue
 		if not conditions.evaluate(sev.get("when", {}), state, _ctx()):
@@ -4648,6 +4806,7 @@ func _complete_journey() -> void:
 			"reason": "journey-events-complete",
 		}], {"rng": rng, "event_id": "journey-complete"})
 	clock = WorldClock.new(state.jdn)
+	Companions.arrive(self)
 	_arrive()
 
 

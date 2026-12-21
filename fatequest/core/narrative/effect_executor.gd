@@ -153,6 +153,11 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 	return res
 
 
+## The caller records only information acquired explicitly in the market.
+func remember_quote(state: WorldState, row: Dictionary) -> void:
+	_remember(state, row)
+
+
 func _remember(state: WorldState, row: Dictionary) -> void:
 	if row not in state.notebook:
 		state.notebook.append(row)

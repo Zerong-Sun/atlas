@@ -28,9 +28,11 @@ func _initialize() -> void:
 		return
 	await process_frame
 	var main = load("res://game/screens/main.tscn").instantiate()
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	root.add_child(main)
 	await process_frame
 	main._desk.get_node("OpeningLeaf/BeginZaytonButton").pressed.emit()
+	preload("res://tests/story_ui_driver.gd").depart(main)
 	await process_frame
 	main._on_event_dismissed()
 	await frame("city")

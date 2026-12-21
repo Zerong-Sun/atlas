@@ -97,3 +97,12 @@ static func arrival(state: WorldState, city: String) -> String:
 	if state.jdn > expected:
 		line += " " + I18n.t("ui.road_advice.road") % (state.jdn - expected)
 	return line
+
+
+## Keep exact hazard rolls out of ticket previews and route comparisons.
+static func danger(risk: int) -> String:
+	if risk <= 1:
+		return I18n.t("ui.road_advice.calm")
+	if risk <= 3:
+		return I18n.t("ui.road_advice.guarded")
+	return I18n.t("ui.road_advice.danger")

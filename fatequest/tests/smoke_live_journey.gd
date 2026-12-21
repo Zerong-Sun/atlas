@@ -21,7 +21,7 @@ func _init() -> void:
     root.add_child(main)
     await process_frame
     main._draw_character()
-    main._confirm_character_draw()
+    preload("res://tests/story_ui_driver.gd").depart(main)
     await process_frame
 
     main.state.city = "egrigaia"
@@ -65,7 +65,7 @@ func _init() -> void:
         and _has_button(main._panel, I18n.t("ui.continue_pending"), "Continue"))
 
     # Reload the exact checkpoint and verify the active follow-up is restored.
-    var load_ok: bool = main._load("auto")
+    var load_ok: bool = main._load(main._active_slot)
     await process_frame
     var restored_ok: bool = (load_ok
         and main._dialog_layer.visible

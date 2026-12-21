@@ -22,7 +22,7 @@ func _init() -> void:
     root.add_child(main)
     await process_frame
     main._draw_character()
-    main._confirm_character_draw()
+    preload("res://tests/story_ui_driver.gd").depart(main)
     await process_frame
 
     # Keep the fixture generous so route availability cannot be the thing

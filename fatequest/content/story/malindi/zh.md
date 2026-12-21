@@ -2,14 +2,14 @@
 unit: malindi
 lang: zh
 source: en
-source_rev: 1bff3ef12f57
+source_rev: 9eaeffbff545
 status: draft
 stamps:
   city.malindi.market.desc: 0c23c36a7263
   city.malindi.market.name: 2c686af546d1
   city.malindi.name: d33ba979bd23
   port.malindi.act0: 494a552c63a1
-  port.malindi.act0.result: 2e64d3bede5d
+  port.malindi.act0.result: 9d49b7de6689
   port.malindi.act1: d1604b0b4be5
   port.malindi.act1.result: d92c8e4313df
   port.malindi.ask: ad64010d494d
@@ -21,7 +21,7 @@ stamps:
   port.malindi.later: a9871fd44ce5
   port.malindi.order: cdbb954b3456
   port.malindi.return: 58637fb0d790
-  port.malindi.scene: 6ead8355ab5f
+  port.malindi.scene: b13d4bf472cd
   port.malindi.sell: fcbb7d16bb8f
   port.malindi.sell.result: c61f1c463b60
   port.malindi.story: 013b7d098c08
@@ -46,7 +46,7 @@ stamps:
 
 ## port.malindi.act0.result
 
-白印洗掉了大半。船主把工钱放进你晾在岸边的鞋里。
+白印洗掉了大半，底下只有一层磨花的漆。船主收起补缝的麻絮，照数付了掌舵人的工钱。你的那份，他搁在岸边晾着的鞋里。
 
 ## port.malindi.act1
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.malindi.scene
 
-船底多了道白印。船主说昨夜撞了礁，掌舵的说是今早拖船蹭的。两人正等潮退，好把船翻过来。
+小船靠岸后，船底多了一道白印。船主说掌舵人夜里撞了礁，要从他的工钱里扣修船费。掌舵人指着沙滩上拖船的沟，说是今早上岸才蹭的。
+
+潮快退了。船主雇人翻船洗底，好看清白印底下有没有裂缝。掌舵人请你趁潮水还没抹平那条沟，沿路找找有没有沾着船漆的石头。
 
 ## port.malindi.sell
 

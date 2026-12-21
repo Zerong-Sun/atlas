@@ -2,7 +2,7 @@
 unit: milan
 lang: zh
 source: en
-source_rev: 727d82bdcb2d
+source_rev: 942923faa99b
 status: draft
 stamps:
   city.milan.market.desc: a358ede9c800
@@ -21,7 +21,7 @@ stamps:
   port.milan.later: 48e274fff16e
   port.milan.order: cdbb954b3456
   port.milan.return: 4d308afd9e30
-  port.milan.scene: ce60aea5b697
+  port.milan.scene: 24a2e4cff312
   port.milan.sell: fcbb7d16bb8f
   port.milan.sell.result: c61f1c463b60
   port.milan.story: d55f447e7352
@@ -94,7 +94,9 @@ stamps:
 
 ## port.milan.scene
 
-车夫刚答应捎你，几个铜匠便抱来一摞盆。“挤得下。”他拍拍最上头那只，“你坐这儿。”
+车夫刚答应捎你进城，铜匠便把一摞铜盆搁上长凳。“挤得下。”车夫拍拍最上头那只，“你坐这儿。”他一松手，盆就滑了半尺。
+
+后头还有一辆车要装。铜匠愿意付钱请你拿草垫稳两车的盆。车边几个提包的客人却想先腾出长凳，好让大伙都能坐下。
 
 ## port.milan.sell
 

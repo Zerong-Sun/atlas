@@ -2,16 +2,16 @@
 unit: kilwa
 lang: zh
 source: en
-source_rev: d18c515e3620
+source_rev: dcfdd3f19d4e
 status: draft
 stamps:
   city.kilwa.market.desc: e64349c24bce
   city.kilwa.market.name: 3da1b313b595
   city.kilwa.name: 7775db2c1047
   port.kilwa.act0: 80ae60f08751
-  port.kilwa.act0.result: 7e9d3ce0bcbb
+  port.kilwa.act0.result: 729389dd6264
   port.kilwa.act1: 00f078a78c5e
-  port.kilwa.act1.result: 488d750b071d
+  port.kilwa.act1.result: f57826792081
   port.kilwa.ask: c559607f29b7
   port.kilwa.ask.result: ddec81ab686c
   port.kilwa.finish: 1039ef3ade14
@@ -21,7 +21,7 @@ stamps:
   port.kilwa.later: 7181bbcacdc4
   port.kilwa.order: a09fc96c4d1d
   port.kilwa.return: 44d305d11c0d
-  port.kilwa.scene: 5240f2b8871d
+  port.kilwa.scene: f2eb6f3c8b18
   port.kilwa.sell: 34e0ba42c2d6
   port.kilwa.sell.result: c61f1c463b60
   port.kilwa.story: 88cf600c55e8
@@ -46,7 +46,7 @@ stamps:
 
 ## port.kilwa.act0.result
 
-拼到第八只，碗底上还粘着下一只碗的足圈。货主照数付了钱。
+第八只碗底还粘着另一只碗的足圈。你把嵌在一起的碎片一一分开，拼足十二只。船家照单赔了钱，货主也照数付了你的工钱。
 
 ## port.kilwa.act1
 
@@ -54,7 +54,7 @@ stamps:
 
 ## port.kilwa.act1.result
 
-掀开草垫，底下还滚出一只完好的小盏。两家拿它给你敬了一杯水。
+两人把草垫倒过来，抖出五个碗底和一只包得严严实实的小盏。十二只碗都碎了，船家认了赔账。两家拿幸存的小盏给你敬了一杯水。
 
 ## port.kilwa.ask
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.kilwa.scene
 
-开箱时只听一阵脆响。货主指着碎瓷要赔十二只碗，船家蹲下去数了一遍。“我只找到七个碗底。”
+草垫一揭，满箱碎瓷。货主拿出装船时开的单子，一共十二只碗，要船家照数赔钱。船家蹲下去挑了半天，只挑出七个碗底。
+
+有的碗叠在一起碎了，还有一半草垫没翻。货主愿意按件付钱，请你把碎瓷拼起来。船家怕漏数，想请两边各出一个人当面点清。
 
 ## port.kilwa.sell
 

@@ -53,7 +53,7 @@ static func _passage(main, list: VBoxContainer) -> void:
 			lines.append(I18n.t("ui.soundings.open"))
 		if q.ok:
 			lines.append(I18n.t("ui.soundings.sailing") % [
-				Advice.date(state.jdn), Advice.date(state.jdn + q.days), q.risk])
+				Advice.date(state.jdn), Advice.date(state.jdn + q.days), Advice.danger(q.risk)])
 		for reason in q.reasons:
 			lines.append(Advice.explain(reason, state, q.opens))
 		if not q.work.is_empty():

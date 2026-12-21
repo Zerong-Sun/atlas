@@ -2,14 +2,14 @@
 unit: zanzibar
 lang: zh
 source: en
-source_rev: c3931bf3e9a4
+source_rev: 963399855425
 status: draft
 stamps:
   city.zanzibar.market.desc: eaef96524e69
   city.zanzibar.market.name: 0774db1ffbf2
   city.zanzibar.name: be17faa0f7c5
   port.zanzibar.act0: 98a358e1eb32
-  port.zanzibar.act0.result: 5edcbfac86f6
+  port.zanzibar.act0.result: ddef38ffc607
   port.zanzibar.act1: 9860ca6d7614
   port.zanzibar.act1.result: 4d7fba80dfd5
   port.zanzibar.ask: ad64010d494d
@@ -21,7 +21,7 @@ stamps:
   port.zanzibar.later: 6ae1b3439302
   port.zanzibar.order: b8552e2c541b
   port.zanzibar.return: d1765111df7e
-  port.zanzibar.scene: e46a79d2d4d4
+  port.zanzibar.scene: 5235d772a074
   port.zanzibar.sell: f230cc3f3137
   port.zanzibar.sell.result: c61f1c463b60
   port.zanzibar.story: cfc0b1da9d79
@@ -46,7 +46,7 @@ stamps:
 
 ## port.zanzibar.act0.result
 
-日落前，三位船主按串付钱。姑娘挑了两颗白珠挨在一起的那串。
+三位船主按串付钱。姑娘挑了两颗白珠挨在一起的那串，托脚夫在路口等妹妹，告诉她新记号。日落前，妹妹循着那对白珠找到了船。
 
 ## port.zanzibar.act1
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.zanzibar.scene
 
-姑娘拿起三串蓝珠，每串都隔着一颗白的。“白珠是我给妹妹留的记号。现在三条船上都有，叫她上哪一条？”
+三个湾口各停了一条等客的船。摆渡的姑娘约好让妹妹认船头的蓝珠串，里头夹着一颗白珠。没想到另外两家船主觉得好看，也照样穿了一串。
+
+妹妹今天头一次独自来码头。姑娘得守着船，托你帮忙想办法。船主们愿意付钱换个花样。若妹妹已经上路，得有人去湾口接她。
 
 ## port.zanzibar.sell
 

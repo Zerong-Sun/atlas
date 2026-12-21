@@ -23,7 +23,7 @@ Turn the boat and clean the hull for hire
 
 ## port.malindi.act0.result
 
-Most of the white washes off. The owner slips your wages into the shoes you left to dry.
+Most of the white washes off. Only scuffed paint lies underneath. The owner puts away the caulking, pays the helmsman in full and leaves your fee in your shoes on the beach.
 
 ## port.malindi.act1
 
@@ -71,7 +71,9 @@ Beside the footprints
 
 ## port.malindi.scene
 
-A white mark runs along a hull. A reef last night, says the owner. Hauling her out this morning, says the steersman. They need the ebb to turn her over.
+A white streak runs along the hull. The owner accuses the helmsman of striking a reef at night and wants repairs out of his wages. The helmsman points at the furrow left from hauling the boat ashore this morning.
+
+The owner is hiring hands to wash the hull and check for cracks. The helmsman wants you to look for paint on the rocks before the tide erases the trail.
 
 ## port.malindi.sell
 

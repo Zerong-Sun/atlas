@@ -137,7 +137,7 @@ func pay_effects(state: WorldState, days: int) -> Array:
 func candidates(state: WorldState, city_id: String, mode: String) -> Array:
 	var out: Array = []
 	for r in db.get_table("retainers"):
-		if has(state, String(r.get("id", ""))):
+		if has(state, String(r.get("id", ""))) or state.flags.has("party.out." + r.id):
 			continue
 		if r.has("teaches"):
 			continue                      # mentors teach, they do not travel

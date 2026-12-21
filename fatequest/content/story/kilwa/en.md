@@ -23,7 +23,7 @@ Charge by the piece to match the shards
 
 ## port.kilwa.act0.result
 
-The eighth base still has another foot ring stuck to it. The owner pays for each match.
+Another foot ring sticks to the eighth base. Separating the nested pieces accounts for all twelve. The sailor pays the claim and the owner pays you for each bowl.
 
 ## port.kilwa.act1
 
@@ -31,7 +31,7 @@ Get a witness from each side and count together
 
 ## port.kilwa.act1.result
 
-A little cup rolls out intact from under the mat. Both parties offer you water in it.
+Five more bases and a well-wrapped cup fall out of the matting. All twelve bowls broke. The sailor accepts the claim. Both sides offer you water in the surviving cup.
 
 ## port.kilwa.ask
 
@@ -71,7 +71,9 @@ A blue ring
 
 ## port.kilwa.scene
 
-The chest opens with a brittle rattle. The owner claims twelve bowls. The carrier squats to count. “I make it seven bases.”
+A crate holds a mass of broken porcelain. The owner’s shipping list says twelve bowls and he wants compensation for all twelve. The sailor can find only seven bases.
+
+Some bowls broke nested together. Half the packing remains untouched. The owner will pay by the piece for reconstruction. The sailor wants a witness from each side for a recount.
 
 ## port.kilwa.sell
 

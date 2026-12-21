@@ -23,7 +23,7 @@ Knot a fresh line for the master
 
 ## port.sofala.act0.result
 
-The master pays you with one hand, still gripping your first knot with the other.
+You wet the line and retie it against a rule. The owner grips the first knot and has the lead lowered. The boats now agree on the depth and he pays you.
 
 ## port.sofala.act1
 
@@ -71,7 +71,9 @@ Where to fasten the line
 
 ## port.sofala.scene
 
-A sounding line dries a hand shorter. A pilot gives you two sets of depths. “Follow the top one and we’ll be sleeping on mud tonight.”
+At the harbour shoal yesterday’s sounding would let a laden ship through. Today’s is a hand shallower. The pilot lays out two lines. Sailors count knots to measure the depth. On the dry line even the third knot is out of place.
+
+A laden ship is due tonight. Its owner will pay you to retie a line against a rule. The pilot also needs someone to take fresh soundings from a skiff.
 
 ## port.sofala.sell
 

@@ -2,7 +2,7 @@
 unit: genoa
 lang: zh
 source: en
-source_rev: f673f6d52e0e
+source_rev: 27978249e720
 status: draft
 stamps:
   city.genoa.market.desc: f881610b397c
@@ -11,7 +11,7 @@ stamps:
   port.genoa.act0: 7b5a735554a2
   port.genoa.act0.result: 6b1e7c0936a7
   port.genoa.act1: cf1dd8405c1a
-  port.genoa.act1.result: f3286d08671d
+  port.genoa.act1.result: cc0701f10ac2
   port.genoa.ask: ba989a9fc33e
   port.genoa.ask.result: 9601d9802b67
   port.genoa.finish: b20d43f60a38
@@ -21,7 +21,7 @@ stamps:
   port.genoa.later: 48da15d84768
   port.genoa.order: 0b98c1bd943b
   port.genoa.return: 1d079d585231
-  port.genoa.scene: 1d049071c700
+  port.genoa.scene: f986f93d7718
   port.genoa.sell: 9f304373e24a
   port.genoa.sell.result: c61f1c463b60
   port.genoa.story: 7d360732af52
@@ -54,7 +54,7 @@ stamps:
 
 ## port.genoa.act1.result
 
-少年在桌下睡着了。散席时，三个东家放轻脚步绕开了他。
+三人把货单摊在桌上，缺的两箱今晚就到，船定在明早开。少年早在桌下睡着了。散席时，三个东家放轻脚步绕开了他。
 
 ## port.genoa.ask
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.genoa.scene
 
-“上头的要船走，底下的要再等。”少年靠着你的箱子喘气。“中间那家呢？他们家狗不让我进。”
+山坡上三家铺子合租了一条船。潮水快退了，船长要三家都点头才肯解缆。跑腿的少年靠在你的箱子上直喘气。
+
+“坡顶的催船走，坡脚的还有货没到。中间那家养了条狗，我连门都进不去。”他肯分你一份跑腿钱，也想过请三家下山，当面定个时辰。
 
 ## port.genoa.sell
 

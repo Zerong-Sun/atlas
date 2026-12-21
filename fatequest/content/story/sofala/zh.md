@@ -2,14 +2,14 @@
 unit: sofala
 lang: zh
 source: en
-source_rev: e22a9b9df869
+source_rev: fa0b02d62bc5
 status: draft
 stamps:
   city.sofala.market.desc: 21f2cac80e95
   city.sofala.market.name: 4eb8dfef0571
   city.sofala.name: ed36f6f1de24
   port.sofala.act0: 5137ba7f6327
-  port.sofala.act0.result: 9da070f22d18
+  port.sofala.act0.result: 8ee23093238c
   port.sofala.act1: 1556e34776ba
   port.sofala.act1.result: ab23da5c8b47
   port.sofala.ask: 96ed9121a3f9
@@ -21,7 +21,7 @@ stamps:
   port.sofala.later: 07eb6b80a82a
   port.sofala.order: cdbb954b3456
   port.sofala.return: 14818a660c8c
-  port.sofala.scene: 1ef00bf08b75
+  port.sofala.scene: 39588de4db45
   port.sofala.sell: fcbb7d16bb8f
   port.sofala.sell.result: c61f1c463b60
   port.sofala.story: ab8e6299193d
@@ -46,7 +46,7 @@ stamps:
 
 ## port.sofala.act0.result
 
-钱袋递过来时，船主还用另一只手攥着你打的头一个结。
+你把量绳浸湿，对着木尺重打绳结。船主攥着头一个结，叫人把铅坠放到底。这回两船报的水深一样，他把工钱交给了你。
 
 ## port.sofala.act1
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.sofala.scene
 
-探水的绳子晒干后短了一掌。领航人把两条深浅记录递给你。“照上边这条走，咱们今夜就得睡在泥上。”
+港外有处浅滩，昨天探水的人说大船能过，今天的记录却浅了整整一掌。领航人把两根量绳并排放下。绳上隔一段就有个结，船工靠数结记水深。晒干的那根，第三个结已经偏了。
+
+今晚还有满载的船要进港。船主愿意出钱请你对着木尺重打绳结。领航人也缺人陪他坐小艇再探一趟，给后船指路。
 
 ## port.sofala.sell
 

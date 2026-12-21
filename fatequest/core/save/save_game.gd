@@ -88,7 +88,8 @@ static func serialize(state: WorldState, _clock: WorldClock, extra: Dictionary =
 			"date": "%d-%02d-%02d" % [g["year"], g["month"], g["day"]],
 			"days": state.days_elapsed,
 			"coins": state.coins,
-			"archetype": extra.get("archetype", ""),
+			"archetype": extra.get("archetype", state.character.get("archetype_id", "")),
+			"person_name": state.character.get("person_name", ""),
 			"saved_at": saved_at,
 			"version": VERSION,
 			"thumbnail_id": extra.get("thumbnail_id", state.city),
@@ -522,23 +523,70 @@ static func _read_header(slot: String) -> Dictionary:
 	return sidecar
 
 
+## Preserve the existing manual-N filenames. An occupied slot is never
+## recycled, including when an interrupted replacement left only a backup.
+static func numbered(slot: String) -> bool:
+	var suffix := slot.trim_prefix("manual-")
+	return slot.begins_with("manual-") and suffix.is_valid_int() and int(suffix) > 0 \
+		and str(int(suffix)) == suffix
+
+
+static func journey_slots() -> Array[String]:
+	var slots: Array[String] = []
+	var free := false
+	var index := 1
+	while index <= 5 or not free:
+		var slot := "manual-%d" % index
+		slots.append(slot)
+		if not exists(slot) and not FileAccess.file_exists(backup_path(slot)):
+			free = true
+		index += 1
+	return slots
+
+
+## The seed includes the candidate fingerprint. Check the stable identity
+## fields too, since earlier builds sometimes used just the occupation.
+static func _same_traveller(a: Dictionary, b: Dictionary) -> bool:
+	var first: Dictionary = a.get("character", {})
+	var second: Dictionary = b.get("character", {})
+	if a.get("seed", "") != b.get("seed", "") or int(a.get("birthdate_jdn", -1)) != int(b.get("birthdate_jdn", -1)):
+		return false
+	for key in ["person_name", "archetype_id", "start_city", "era_id"]:
+		if first.get(key, "") != second.get(key, ""):
+			return false
+	return true
+
+
 static func write(slot: String, state: WorldState, clock: WorldClock,
-		extra: Dictionary = {}, saved_at: String = "") -> bool:
+		extra: Dictionary = {}, saved_at: String = "", create_only := false) -> bool:
 	_ensure_dir()
 	if not valid_slot(slot):
 		push_error("SaveGame: invalid slot '%s'" % slot)
 		return false
 	var p := slot_path(slot)
 	var bak := backup_path(slot)
+	if extra.get("journey_slot", slot) != slot:
+		return false
+	if create_only and (FileAccess.file_exists(p) or FileAccess.file_exists(bak)):
+		return false
 	# Never turn a bad live file into the new backup, and never hide a
 	# backup-only interrupted replacement behind a fresh save. Recovery or an
 	# explicit erase must happen first.
 	if FileAccess.file_exists(p):
-		var existing_status := _document_status(_read_path(p))
+		var existing := _read_path(p)
+		var existing_status := _document_status(existing)
 		if existing_status.get("status", "") != "ok":
 			push_warning("SaveGame: refusing to overwrite invalid slot %s (%s)" % [
 				slot, existing_status.get("code", "SAVE_INVALID")])
 			return false
+		if numbered(slot) or extra.has("journey_slot") or existing.get("extra", {}).has("journey_slot"):
+			var identity := {"seed": state.seed, "character": state.character, "birthdate_jdn": state.birthdate_jdn}
+			var original: Dictionary = existing.state.duplicate()
+			if not original.get("character", {}).has("archetype_id"):
+				original.character = original.get("character", {}).duplicate()
+				original.character["archetype_id"] = existing.get("extra", {}).get("archetype", "")
+			if not _same_traveller(original, identity):
+				return false
 	elif FileAccess.file_exists(bak):
 		push_warning("SaveGame: refusing to overwrite backup-only slot %s" % slot)
 		return false
@@ -621,6 +669,13 @@ static func restore_backup(slot: String) -> bool:
 	var doc := _read_path(bak)
 	if _document_status(doc).get("status", "") != "ok":
 		return false
+	# A legacy backup may predate the occupant of the current slot.
+	var live := _read_path(p) if FileAccess.file_exists(p) else {}
+	var status := _document_status(live)
+	if status.status == "incompatible":
+		return false
+	if status.status == "ok" and not _same_traveller(live.state, doc.state):
+		return false
 	var tmp := p + ".restore"
 	if FileAccess.file_exists(tmp):
 		DirAccess.remove_absolute(tmp)
@@ -698,8 +753,11 @@ static func list_slots() -> Array:
 	d.list_dir_begin()
 	var name := d.get_next()
 	while name != "":
-		if name.ends_with(EXT) and not name.ends_with(EXT + BACKUP_EXT):
-			var slot := name.substr(0, name.length() - EXT.length())
+		# A lone backup still reserves the slot and needs a recovery row.
+		var orphan := name.ends_with(EXT + BACKUP_EXT) and not FileAccess.file_exists(
+			DIR.path_join(name.trim_suffix(BACKUP_EXT)))
+		if name.ends_with(EXT) or orphan:
+			var slot := name.trim_suffix(BACKUP_EXT).trim_suffix(EXT)
 			var info := inspect_slot(slot)
 			var h: Dictionary = info.get("header", {}).duplicate(true)
 			h["slot"] = slot

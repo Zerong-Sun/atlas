@@ -34,7 +34,7 @@ func _init() -> void:
 
 	# Same real flow as smoke_map_display: boot desk → character → map.
 	n._draw_character()
-	n._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(n)
 	if n.state == null or n._map == null:
 		printerr("BENCHMARK: map never built")
 		quit(1)

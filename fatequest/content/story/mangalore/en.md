@@ -27,7 +27,7 @@ Half a basket of soil comes off. At the new weight each man pays half your fee.
 
 ## port.mangalore.act1
 
-Wash a basket from each side to estimate the deduction
+Wash two sample baskets and weigh the difference
 
 ## port.mangalore.act1.result
 
@@ -71,7 +71,9 @@ A green shoot on the scales
 
 ## port.mangalore.scene
 
-A buyer crushes a clod. “Must I buy your field as well?” The grower grips the scale beam. Neither lets go.
+As the grower lifts a basket onto the scale, the buyer picks dried earth from a root. “Am I paying ginger prices for dirt?” A dozen loads block the lane.
+
+They will split the cost of having you brush the roots clean. To save time, each could pick a basket to estimate how much weight to deduct for dirt.
 
 ## port.mangalore.sell
 

@@ -2,14 +2,14 @@
 unit: honnavar
 lang: zh
 source: en
-source_rev: 9c1e8e810e48
+source_rev: c48fd07fb5cb
 status: draft
 stamps:
   city.honnavar.market.desc: 05218bb7b932
   city.honnavar.market.name: 606a9a508e48
   city.honnavar.name: 4d55a5f4eee8
   port.honnavar.act0: 85865d19a344
-  port.honnavar.act0.result: 44c5c64508d9
+  port.honnavar.act0.result: ed3b364c94f0
   port.honnavar.act1: b4d07afa49a0
   port.honnavar.act1.result: 197b8fcee4de
   port.honnavar.ask: 7cc15825e49f
@@ -21,7 +21,7 @@ stamps:
   port.honnavar.later: 97321b971112
   port.honnavar.order: a09fc96c4d1d
   port.honnavar.return: a094ce2ba20c
-  port.honnavar.scene: 3ad4edd3d1e8
+  port.honnavar.scene: 77ee8f2124e9
   port.honnavar.sell: 34e0ba42c2d6
   port.honnavar.sell.result: c61f1c463b60
   port.honnavar.story: 8d53bd3826e2
@@ -46,7 +46,7 @@ stamps:
 
 ## port.honnavar.act0.result
 
-日头偏西才找着他。他抱着一捆新绳睡在舱底，梦里还在划桨。
+日头偏西，你在邻船舱底找着了赤脚的船夫。他抱着新绳睡着了。你把鞋往他脚边一放，他连眼都没睁就穿了进去。船主这才放心起锚。
 
 ## port.honnavar.act1
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.honnavar.scene
 
-一只空船拴在木桩上，船里放了七双鞋。岸边六名旅人都说第七个人已经上了大船。
+大船开航前，船主在接客的小艇上捡到七双鞋。上船前，客人都得脱鞋，免得把泥踩进舱里。现在只有六个人回来领鞋，谁都说第七个人早就上了船，却没人叫得出名字。
+
+船主怕有人落水，肯付钱请你挨船找人。小艇的船夫也光着脚，正忙着给隔壁船搬绳。
 
 ## port.honnavar.sell
 

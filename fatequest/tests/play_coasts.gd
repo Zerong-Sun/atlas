@@ -13,6 +13,7 @@ const COASTS := {
 }
 
 func _targets() -> Array:
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	return COASTS.keys()
 
 func _play(target: String) -> bool:
@@ -30,9 +31,11 @@ func _play(target: String) -> bool:
 		printerr("Missing or duplicate departure ", plan[0], " in ", roles)
 		return false
 	popup.index_pressed.emit(roles.find(plan[0]))
+	if not preload("res://tests/story_ui_driver.gd").depart(main):
+		return false
 	if main.state == null or not await _resolve():
 		return false
-	var saved := SaveGame.deserialize(SaveGame.read("auto"))
+	var saved := SaveGame.deserialize(SaveGame.read(main._active_slot))
 	if main.state.character.archetype_id != plan[0]:
 		return false
 	if saved.is_empty() or saved.state.character.goal != main.state.character.goal:

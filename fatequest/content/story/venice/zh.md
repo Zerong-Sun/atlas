@@ -2,7 +2,7 @@
 unit: venice
 lang: zh
 source: en
-source_rev: 16c852ce9827
+source_rev: 4db413ceef75
 status: draft
 stamps:
   city.venice.market.desc: 5a3d9108bbd4
@@ -11,17 +11,17 @@ stamps:
   port.venice.act0: 0d31441c8409
   port.venice.act0.result: 4ff7f6bd4c0f
   port.venice.act1: 3f11038f1a89
-  port.venice.act1.result: 8294b791639c
+  port.venice.act1.result: d098bba7a20c
   port.venice.ask: ba989a9fc33e
   port.venice.ask.result: 9601d9802b67
   port.venice.finish: 452d79fa263c
   port.venice.finish.result: 395f8ae08cc1
   port.venice.labor: f260ca61b998
   port.venice.labor.result: 20b9bd59f382
-  port.venice.later: 9a008b9df788
+  port.venice.later: d6fc03348784
   port.venice.order: 0b98c1bd943b
   port.venice.return: 2e9c645e5d14
-  port.venice.scene: 28cf19338cfc
+  port.venice.scene: 0289f9098c2b
   port.venice.sell: 9f304373e24a
   port.venice.sell.result: c61f1c463b60
   port.venice.story: 9b2190c28762
@@ -54,7 +54,7 @@ stamps:
 
 ## port.venice.act1.result
 
-再来提货的人刚说了个“灯”字，船夫便翻开本子。“尖顶的，还是有翅膀的？”
+第七家门口的灯罩有两片小翅膀，跟箱里的一模一样。船夫交了货，把画夹进账簿。再有人来订灯，他先问“尖顶的，还是有翅膀的？”
 
 ## port.venice.ask
 
@@ -82,7 +82,7 @@ stamps:
 
 ## port.venice.later
 
-船夫从座板底下摸出个玻璃灯罩。“我亲手数了十二盏交货。多出来的这盏，你说还不还？”
+上回订灯的女主人是船夫儿时的邻居。她送客时往座板底下放了个布包。船夫今天才打开，里面又是一只灯罩。“十二盏我都交齐了。她是要我捎回去修，还是送我的？”
 
 ## port.venice.order
 
@@ -94,7 +94,9 @@ stamps:
 
 ## port.venice.scene
 
-船上只剩一箱玻璃灯。提货人说，水门边也挂着一盏。你举头一看，整条河亮得像白昼。
+船上只剩一箱玻璃灯，共十二盏。订灯的女主人说要换掉一盏破灯，叫船夫认准水门外挂的那一盏。可他忘了问是哪条巷子。天一黑，沿河家家门口都亮了灯。
+
+船夫翻开账本，上面只有数目。你可以沿河问谁订了十二盏，也可以先把各家灯罩的样子画下来，照着箱里的实物找。
 
 ## port.venice.sell
 

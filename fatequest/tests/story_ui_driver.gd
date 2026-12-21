@@ -115,3 +115,34 @@ static func finish_challenge(main: Node, view: Node) -> bool:
 	confirm.pressed.emit()
 	await main.get_tree().process_frame
 	return main._lesson_ui._finished and not main._lesson_layer.visible
+
+
+## Pick a traveller and an empty save using the real desk controls.
+static func depart(main: Node, candidate := 0, slot := "") -> bool:
+	var cards := main._draw_card.get_node("CharacterCandidates") as GridContainer
+	if cards.get_child_count() > 1:
+		var choose := cards.get_child(candidate).find_child("AcceptCharacterButton", true, false) as Button
+		choose.button_pressed = true
+		choose.pressed.emit()
+	var slots := main._draw_card.get_node("CharacterDrawActions/JourneySlot") as OptionButton
+	for index in range(1, slots.item_count):
+		if slots.is_item_disabled(index) or (not slot.is_empty() and slots.get_item_metadata(index) != slot):
+			continue
+		slots.select(index)
+		slots.item_selected.emit(index)
+		var depart_button := main._draw_card.get_node("CharacterDrawActions/Depart") as Button
+		if depart_button.disabled:
+			return false
+		depart_button.pressed.emit()
+		return main.state != null
+	return false
+
+
+## Regional fixtures run after the opening stories. The actual gate and
+## cross-session progression are exercised separately in smoke_first_four.
+static func unlocked_desk() -> void:
+	if not OS.get_user_data_dir().ends_with("FateQuest-UI-Audit"):
+		return
+	var book := ConfigFile.new()
+	book.set_value("journey", "completed", "east5")
+	book.save(preload("res://core/character/first_four.gd").BOOK)

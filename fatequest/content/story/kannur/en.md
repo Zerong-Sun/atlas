@@ -71,7 +71,9 @@ A rule at the pepper stall
 
 ## port.kannur.scene
 
-The pepper boy sneezes mid-chew. Everyone laughs except his sister. “I asked him to draw a crowd. He blew a whole tray into the sand.”
+Two siblings are selling pepper. To show how hot it is, the brother chews a handful. One sneeze sends the whole tray into the sand.
+
+His sister has her hands full taking money. Customers are still waiting. Mind the stall while he sifts out the sand, or show him how to offer one grain at a time.
 
 ## port.kannur.sell
 

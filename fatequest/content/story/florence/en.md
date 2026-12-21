@@ -23,7 +23,7 @@ Search old correspondence for the mark
 
 ## port.florence.act0.result
 
-The tail gets shorter every year. The first letter complains the seal cutter ran out of space.
+The tail gets shorter year by year. The newest letter says the engraver trimmed it to fit more lettering. The owner checks the date and pays the woman.
 
 ## port.florence.act1
 
@@ -31,7 +31,7 @@ Take the claimant to a dyer who knows the sheep
 
 ## port.florence.act1.result
 
-The foreman lifts a length of cloth. A dripping sheep's tail splashes the clerk blue.
+The foreman lifts the cloth, splashing the clerk blue. Its short tail matches the seal exactly. The woman collects her wages.
 
 ## port.florence.ask
 
@@ -71,7 +71,9 @@ A lamb
 
 ## port.florence.scene
 
-A curly sheep adorns the letter. The clerk shows you another in his book. “They look alike to me. Master says to check the tail.”
+An old woman presents a dyer’s letter to collect wages. It bears a curly sheep. In the clerk’s ledger the same sheep has a longer tail.
+
+The owner suspects a forged seal and withholds payment. The clerk asks you to check earlier letters for changes. The woman says the foreman down the street knows both her and the seal.
 
 ## port.florence.sell
 

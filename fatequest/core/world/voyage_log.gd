@@ -1,5 +1,7 @@
 extends RefCounted
 
+const FirstFour = preload("res://core/character/first_four.gd")
+
 ## Some older saves contain just the final encounter. Its receipt still
 ## closes the line, even if the opening and transition flags are absent.
 static func completed(state: WorldState, opening: String) -> bool:
@@ -83,7 +85,10 @@ static func previous_choice(scene: Dictionary, state: WorldState, db: ContentDb)
 	var flag := "fl-" + id.trim_prefix("ev-")
 	if not state.flags.get(flag, false):
 		return {}
-	for choice in db.get_record(source).get("choices", []):
+	var page := FirstFour.page(db.get_record(source), FirstFour.line_of(state.character), state.flags)
+	if prev[0] in ["2", "3"] and page.has("personal") and state.flags.get("first." + id.get_slice("-", 2) + "." + prev, false):
+		return page.choices[1]
+	for choice in page.get("choices", []):
 		for effect in choice.get("effects", []):
 			if effect.op == "flag" and effect.value == flag:
 				return choice

@@ -71,7 +71,9 @@ A hand's breadth
 
 ## port.pisa.scene
 
-Salt sacks reach the gunwale. A boatman lays his hand against the hull. “How many more?” The merchant on shore holds up five fingers.
+Salt is piled high. The boatman holds a hand against the hull. Only a hand’s breadth separates the rail from the water. Another wave could come aboard. The factor wants five more sacks because the river runs deep today.
+
+The apprentice confuses depth with carrying capacity. The boatman will pay for two lighter runs. He also wants the apprentice to learn to gauge the shallows.
 
 ## port.pisa.sell
 

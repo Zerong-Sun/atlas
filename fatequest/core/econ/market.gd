@@ -4,6 +4,12 @@ extends RefCounted
 ## Quotes stay fixed for a fortnight. Persistent local orders give two nearby
 ## towns a reason to trade without making waiting in one town profitable.
 const QUOTE_DAYS := 14
+const POSTAGE := 50
+const LETTER_DELAY := 2
+const Notebook = preload("res://core/world/notebook.gd")
+const PRICED := ["seen", "verified", "letter"]
+const GUESSES := ["guess_high", "guess_low"]
+const REPORTS := ["reported_high", "reported_low"]
 
 ## Money is integer fen throughout — 1/100 of a coin. No floats touch a purse.
 const Silver = preload("res://core/econ/silver.gd")
@@ -150,6 +156,101 @@ func departures(city: Dictionary, state: WorldState, jdn: int) -> Array:
 	return out
 
 
+## Only a current written or firsthand quote supplies a price. Rumours and
+## personal guesses can be checked at the destination but never supply numbers.
+static func fresh(row: Dictionary, today: int) -> bool:
+	return int(row.jdn) <= today and int(row.jdn) / QUOTE_DAYS == today / QUOTE_DAYS
+
+
+static func latest(state: WorldState, target: String, good: String, media: Array = []) -> Dictionary:
+	for i in range(state.notebook.size() - 1, -1, -1):
+		var row: Dictionary = state.notebook[i]
+		if row.kind == "quote" and row.source == target and row.id == good \
+				and (media.is_empty() or row.medium in media):
+			return row
+	return {}
+
+
+func correspondents(state: WorldState) -> Array[String]:
+	var out: Array[String] = []
+	var travel := Travel.new(db, EffectExecutor.new())
+	for road in travel.routes_from(state.city):
+		if travel.is_route_known(road, state):
+			var target := travel.other_end(road, state.city)
+			if target not in out and db.get_record(target).has("market"):
+				out.append(target)
+	return out
+
+
+func _record(state: WorldState, medium: String, target: String, good: String, amount: int) -> void:
+	var row := Notebook.entry("quote", good, state.city, state.jdn, amount, target)
+	row["medium"] = medium
+	EffectExecutor.new().remember_quote(state, row)
+
+
+func inquire(state: WorldState, target: String, id: String, action: String) -> bool:
+	var city := db.get_record(state.city)
+	var good := db.get_record(id)
+	if not CityLife.blocked_reason(state).is_empty() or not city.has("market") or not good.has("base"):
+		return false
+	var old := latest(state, target, id, PRICED)
+	var known := not old.is_empty() and fresh(old, state.jdn)
+	if action == "inspect":
+		if state.city != target or (known and old.medium != "letter"):
+			return false
+		var earlier := latest(state, target, id, REPORTS + GUESSES + ["letter"])
+		var medium := "verified" if not earlier.is_empty() else "seen"
+		_record(state, medium, target, id, sell_price(good, city, state.jdn, state.seed))
+		return true
+	if known or target not in correspondents(state) or good not in stock(city):
+		return false
+	if action == "request":
+		var post := latest(state, target, id, ["request", "letter"])
+		if state.coins < POSTAGE or post.get("medium") == "request":
+			return false
+		var paid := EffectExecutor.new().execute(state, [{"op":"coins", "value":-POSTAGE, "reason":"market-letter"}])
+		if not paid.rejected.is_empty():
+			return false
+		_record(state, action, target, id, 0)
+		return true
+	# Test an outside offer against the price I can buy at today. A merchant
+	# quotes a direction, not a guaranteed profit after passage or exchange.
+	var basis := buy_price(good, city, state.jdn, state.seed)
+	var prior := latest(state, target, id, REPORTS if action == "ask" else GUESSES)
+	if not prior.is_empty() and fresh(prior, state.jdn):
+		return false
+	if action == "ask":
+		var high := sell_price(good, db.get_record(target), state.jdn, state.seed) > basis
+		action = "reported_high" if high else "reported_low"
+	elif action not in GUESSES:
+		return false
+	_record(state, action, target, id, basis)
+	return true
+
+
+func deliver_letters(state: WorldState) -> int:
+	if not state.active_journey.is_empty() or state.life.get("deceased", false) or CityLife.retired(state):
+		return 0
+	var pending := {}
+	for row in state.notebook:
+		if row.kind != "quote":
+			continue
+		var key: String = row.source + "/" + row.id
+		if row.medium == "request":
+			pending[key] = row
+		elif row.medium == "letter":
+			pending.erase(key)
+	var count := 0
+	for row in pending.values():
+		var target := db.get_record(row.source)
+		var good := db.get_record(row.id)
+		if not target.has("market") or not good.has("base") or state.jdn < row.jdn + LETTER_DELAY:
+			continue
+		_record(state, "letter", row.source, row.id, sell_price(good, target, state.jdn, state.seed))
+		count += 1
+	return count
+
+
 func best_buyer(good: Dictionary, city: Dictionary, state: WorldState, jdn: int,
 		offers: Array) -> Dictionary:
 	var price := buy_price(good, city, jdn, state.seed)
@@ -157,7 +258,11 @@ func best_buyer(good: Dictionary, city: Dictionary, state: WorldState, jdn: int,
 	for leg in offers:
 		if leg.room < int(good.bulk) or price + int(leg.fare) > state.coins:
 			continue
-		var net := int(proceeds(good, leg.city, jdn, state.seed, city.band).net)
+		var row := latest(state, leg.city.id, good.id, PRICED)
+		if row.is_empty() or not fresh(row, jdn):
+			continue
+		var gross := int(row.choice)
+		var net := gross - exchange_penalty(city.band, leg.city.band, gross)
 		var margin := net - price - int(leg.fare)
 		if margin > int(best.get("margin", 0)):
 			best = {"city": leg.city.name, "fare": leg.fare, "net": net, "margin": margin}
@@ -292,6 +397,11 @@ func travel_losses(state: WorldState, route: Dictionary, days: int, rng: Rng) ->
 			elif theft > 0.0 and f.next() < theft:
 				effects.append({"op": "goods", "id": String(gid), "value": -1,
 					"reason": "stolen-on-the-road", "chance": 1.0})
+	# A paid bundle belongs to this leg only. Preserve every loss roll so
+	# packing one lot does not change which other lots would have been lost.
+	var journey := state.active_journey
+	if journey.get("supplies", false) and journey.get("route") == route.get("id") and not effects.is_empty():
+		effects.pop_front()
 	return effects
 
 

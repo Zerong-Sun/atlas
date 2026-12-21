@@ -71,7 +71,9 @@ A letter to Father
 
 ## port.cranganore.scene
 
-Brothers own sheds on opposite banks. Their father's letter bears only the family name. A heavy key weighs down the packet. Both sides offer to pay.
+Two brothers own warehouses on opposite banks. Their father has sent a key addressed only to the family name. He wants a letter from an old chest. Each son claims the key fits his chest at the family house.
+
+The ferrywoman will pay you to compare their accounts, or she can take both sons home to identify the chest together.
 
 ## port.cranganore.sell
 

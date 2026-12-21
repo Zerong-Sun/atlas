@@ -2,16 +2,16 @@
 unit: coast-road
 lang: zh
 source: en
-source_rev: 8ed4ba7f2a0a
+source_rev: a7c349b34e0c
 status: draft
 
 stamps:
   port.goal.battuta: 0d9bcc82ef64
   port.goal.cartographer: 0a85e8707473
-  port.goal.healer: 10c62f2e040e
+  port.goal.healer: 41fdea4d8b49
   port.goal.merchant: 3996f88bf808
   port.goal.pilgrim-scholar: 2aae959d006f
-  port.goal.polo: a756790101d2
+  port.goal.polo: 22f70471f466
   port.goal.steppe: f404d2937d18
   port.goal.translator: 7da1a6129e48
   port.road.0.0: 5e0c109c16b0
@@ -77,8 +77,8 @@ stamps:
   port.select: 1753a584811c
   port.start.battuta: 8c4d8f791f8a
   port.start.cartographer: 8de33fd2167d
-  port.start.healer: 6aef9c851659
-  port.start.merchant: fcdf3b07f287
+  port.start.healer: c0a67a8f26ce
+  port.start.merchant: 08186f2ae8d1
   port.start.pilgrim-scholar: 7f52208ad870
   port.start.polo: 6ff841ae34a2
   port.start.steppe: e5b44b692a5a
@@ -103,7 +103,7 @@ stamps:
 
 ## port.goal.healer
 
-循着红手印，找一位能修好这条船的姑娘。
+到霍纳瓦尔找莉拉，照父亲留下的手印查漏，一路护送修好的船到柯东伽卢尔。
 
 ## port.goal.merchant
 
@@ -115,7 +115,7 @@ stamps:
 
 ## port.goal.polo
 
-让佛罗伦萨的裁缝肯收下那颗歪珠子。
+带着扁珠做成的扣样去佛罗伦萨，替露琪娅问问裁缝愿不愿意订货。
 
 ## port.goal.steppe
 
@@ -379,11 +379,11 @@ stamps:
 
 ## port.start.healer
 
-船底一只红手印。你弯腰一闻，认出那股红泥的气味。
+果阿船匠阿南发现船尾渗水，托你把船板上的红泥掌印指给女儿莉拉看。
 
 ## port.start.merchant
 
-潮线旁挂着一串小脚印。下一条南下的船，只剩一个铺位。
+领航人阿莎想请你同船，看学徒穆萨遇到浅滩怎样掌舵。
 
 ## port.start.pilgrim-scholar
 

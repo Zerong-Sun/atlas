@@ -70,7 +70,7 @@ func _init() -> void:
 
 	# Real flow: draw a character on the desk and confirm the departure.
 	n._draw_character()
-	n._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(n)
 	if n.state == null:
 		printerr("  FAIL: _begin did not run (state null after 出发)")
 		quit(1)

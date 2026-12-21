@@ -144,8 +144,15 @@ func _scene() -> bool:
 	main._open_city()
 	await process_frame
 	var offer := Trades.offer(main.state)
-	var card: Button = main._city_view._figures.get_child(0)
-	check(card.get_meta("event_id") == offer.id, "visible contract")
+	var card: Button
+	for item in main._city_view._figures.get_children():
+		if item.get_meta("event_id", "") == offer.id:
+			card = item
+			break
+	check(card != null and card.is_visible_in_tree(), "visible contract")
+	if card == null:
+		main.queue_free()
+		return false
 	card.pressed.emit()
 	await process_frame
 	check(main._dialog_layer.visible and main._dialog._event == offer, "site opens")

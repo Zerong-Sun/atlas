@@ -9,12 +9,16 @@ extends PanelContainer
 
 signal closed()
 signal traded()
+signal intel_changed()
 
 var db: ContentDb
 var market: Market
 var state: WorldState
 var jdn: int = 0
 
+const Reports = preload("res://game/ui/market_reports.gd")
+var _price_good := ""
+var _reports := VBoxContainer.new()
 var _departures: Array = []
 var _city: Dictionary = {}
 const FolioMotion := preload("res://game/fx/folio_motion.gd")
@@ -91,8 +95,19 @@ func _build() -> void:
 	_layout.add_child(_tabs)
 	_tabs.add_child(_column(true))
 	_tabs.add_child(_column(false))
+	var prices := ScrollContainer.new()
+	prices.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	prices.follow_focus = true
+	_reports.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_reports.add_theme_constant_override("separation", Metrics.sm())
+	prices.add_child(_reports)
+	_tabs.add_child(prices)
 	_tabs.tab_alignment = TabBar.ALIGNMENT_LEFT
 	_tabs.tab_changed.connect(func(index: int):
+		_switch.visible = index != 2
+		if index == 2 and state != null:
+			Reports.show(self)
+			return
 		if not _resetting_tab and is_visible_in_tree():
 			FolioMotion.turn(_tabs.get_tab_control(index), "cloth" if index == 1 else "leaf")
 			_restore_anchor(_stock_box if index == 0 else _hold_box))
@@ -277,13 +292,15 @@ func _relabel() -> void:
 	_switch.accessibility_name = _switch.tooltip_text
 	_tabs.set_tab_title(0, I18n.t("ui.local_goods"))
 	_tabs.set_tab_title(1, I18n.t("ui.your_bag"))
+	_tabs.set_tab_title(2, I18n.t("ui.intel.tab"))
 	_tabs.set_tab_tooltip(0, I18n.t("ui.tab.buy"))
 	_tabs.set_tab_tooltip(1, I18n.t("ui.tab.sell"))
-	var hint := "ui.market.gallery_hint" if _gallery else "ui.market.trade_hint"
+	var hint := "ui.market.gallery_hint" if _gallery else "ui.intel.help"
 	_feedback.text = I18n.t(hint) if _feedback_key.is_empty() else I18n.t(_feedback_key) % I18n.t(_feedback_name_key)
 
 
 func open(city: Dictionary, p_state: WorldState, p_jdn: int) -> void:
+	_price_good = ""
 	_city = city
 	state = p_state
 	jdn = p_jdn
@@ -337,9 +354,22 @@ func refresh() -> void:
 	if _hold_box.get_child_count() == 0:
 		_hold_box.add_child(Panels.label(I18n.t("ui.market.empty"), UiScale.ui(), Palette.ink_soft()))
 	_fit_columns()
+	if _tabs.current_tab == 2:
+		Reports.show(self)
+		return
 	_restore_anchor(_stock_box if _tabs.current_tab == 0 else _hold_box)
 	if not focus_good.is_empty():
 		_restore_trade_focus.call_deferred(focus_good, focus_action, _refresh_revision)
+
+
+func record_report(action: String, city: String, good: String) -> void:
+	if not is_visible_in_tree() or state.city != _city.id or jdn != state.jdn or _tabs.current_tab != 2 or good != _price_good:
+		return
+	if market.inquire(state, city, good, action):
+		_feedback_key = ""
+		_feedback.text = I18n.t("ui.intel.saved")
+		intel_changed.emit()
+		refresh()
 
 
 ## Demand shown as words, not numbers: the player needs to recognise a market,

@@ -258,8 +258,6 @@ func _local_notes(city: Dictionary, level: int) -> String:
 	var key := "ui.map." + cid
 	if not I18n.has(key):
 		key = "city.%s.market.desc" % cid
-	if not I18n.has(key):
-		key = String(db.get_record(city.get("entryEvent","")).get("body",""))
 	var note := I18n.t(key) if I18n.has(key) else I18n.t("ui.city.intro_unknown")
 	var lines := PackedStringArray(["[b]%s[/b]" % I18n.t("ui.map.custom"), note])
 	if level >= 3:

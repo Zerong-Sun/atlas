@@ -69,6 +69,9 @@ func _run() -> void:
 	Motion.reduce_motion = true
 	main.state.active_event = ""
 	main.state.pending_events.clear()
+	# Each ending starts at the same checkpoint. A later branch must not
+	# inherit a matching bag entry or a growing journal from an earlier run.
+	var checkpoint: WorldState = main.state.duplicate_state()
 	var dialog = main._dialog
 	var count := 0
 	var capture := DisplayServer.get_name() != "headless"
@@ -84,6 +87,7 @@ func _run() -> void:
 			for branch in endings:
 				var id := "ev-voyage-%s-%s" % [route, branch]
 				var ev: Dictionary = main.db.get_record(id)
+				main.state = checkpoint.duplicate_state()
 				main.state.city = ev.when.cities[0]
 				main.state.flags = {ev.when.flags[0]: true}
 				main.state.once_fired.clear()
@@ -123,6 +127,7 @@ func _run() -> void:
 				main._bag.layer.visible = false
 				count += 1
 			check(bodies.size() == 4 and actions.size() == 4 and results.size() == 4, lang + " route " + str(route))
+		print("VOYAGE FINALES language=", lang, " total=", count, " failures=", failures)
 	check(count == 288, "bilingual finale coverage")
 	print("VOYAGE FINALES pages=", count, " failures=", failures)
 	quit(1 if failures else 0)

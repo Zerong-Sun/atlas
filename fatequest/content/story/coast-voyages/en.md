@@ -7,27 +7,31 @@ status: draft
 
 ## port.coast1.1.0
 
-Hide it in the family letter
+Wrap the bead in her letter for her brother to see first
 
 ## port.coast1.1.0.result
 
-A little bump rises in the letter. Lucia tries in vain to smooth it with her thumb.
+A small bump rises under the paper. Lucia draws a sleeve on the flap. The sample is to be kept off the invoice for the round beads.
 
-Next stop · Milan. Look for “One crooked bead” in town.  →  2/5 · On his knee
+Next stop · Milan. Give Lucia’s brother the letter with the flat bead inside.  One crooked bead  →  2/5 · On his knee
 
 ## port.coast1.1.1
 
-Thread it on the seal cord
+Thread it on the packing cord for customers to try
 
 ## port.coast1.1.1.result
 
-Lucia turns the case so the bead faces out.
+Lucia winds the cord twice and leaves the knot outside the hole. “If it pinches, ask whether it’s the bead or that knot.”
 
-Next stop · Milan. Look for “One crooked bead” in town.  →  2/5 · A buyer for the cord
+Next stop · Milan. Take the boxes to the embroidery shop and have a seamstress try the bead on the cord.  One crooked bead  →  2/5 · A buyer for the cord
 
 ## port.coast1.1.body
 
-Lucia from Murano entrusts you with two cases of glass beads for her brother in Milan. Then she produces a flat bead. “I fired this one myself. If he dares show it to anyone…” She trails off. She lays her cuff over the bead and slowly turns her wrist.
+At the Venice quay Lucia, a Murano glassworker, asks you to take two boxes of round beads to her brother in Milan. He buys for embroiderers. One bead is left on the table, blue and flat on one side.
+
+“He buys only beads that roll. Last time he told a customer I’d spoilt this one.” She puts its flat side against her cuff and turns her wrist on the table. “I made it that way on purpose. Ask if he could sell it as a button.”
+
+Tuck it into her letter so he reads her reasons first, or tie it outside for the embroiderers to feel.
 
 ## port.coast1.1.title
 
@@ -35,17 +39,19 @@ Voyage · One crooked bead
 
 ## port.coast1.2a.0
 
-Wrap the charcoal sketch
+Protect the drawing between sheets for the aunt in Genoa
 
 ## port.coast1.2a.0.result
 
-When you fold the paper the charcoal leaves a perfect second bead.
+He locks the glass away. You have only a profile to carry. He makes you repeat which face goes against the wrist.
 
-Next stop · Genoa. Look for “One crooked bead” in town.  →  3/5 · By touch alone
+Next stop · Genoa. Ask Lucia’s aunt to carve a wooden button from the sketch.  One crooked bead  →  3/5 · By touch alone
 
 ## port.coast1.2a.body
 
-In a Milan workshop the bead falls into her brother's lap. “Sneaking turns at the furnace again.” He traces its profile in charcoal for you to take to his aunt, a button maker in Genoa.
+In the Milan workshop the bead falls into her brother’s lap. He slips it under his cuff as Lucia drew it and writes a receipt without complaining.
+
+“I need the glass here for inspection. Our aunt in Genoa makes wooden buttons. She could carve a sample to sew on.” He lays the bead on its edge and traces the profile in charcoal.
 
 ## port.coast1.2a.title
 
@@ -53,17 +59,19 @@ In a Milan workshop the bead falls into her brother's lap. “Sneaking turns at 
 
 ## port.coast1.2b.0
 
-Wind the cord round your wrist
+Wear the cord to Genoa for the aunt to test
 
 ## port.coast1.2b.0.result
 
-The embroiderer holds her wrist against yours to compare.
+The embroiderer moves the knot and marks the spot by your wrist bone. “Sew it here. Let me know if I can order a dozen.”
 
-Next stop · Genoa. Look for “One crooked bead” in town.  →  3/5 · Off with the brass
+Next stop · Genoa. Take the blue bead to Lucia’s aunt and see if it holds a stitch.  One crooked bead  →  3/5 · Off with the brass
 
 ## port.coast1.2b.body
 
-Before the cases open, a Milan embroiderer seizes the cord. “That one. Round ones dig into my wrist.” The brother cuts it loose for you to take to his aunt in Genoa.
+Before the boxes are open in Milan, an embroiderer tries the cord against her wrist. “Our round buttons hurt after an hour. Is this one for sale?”
+
+Her interest makes Lucia’s brother ask about the bead. He cuts the cord free. “No price yet. Our aunt in Genoa has made buttons all her life. Ask whether the hole will hold a stitch.”
 
 ## port.coast1.2b.title
 
@@ -71,17 +79,19 @@ Before the cases open, a Milan embroiderer seizes the cord. “That one. Round o
 
 ## port.coast1.3a.0
 
-Borrow cloth for a trial
+Take the wooden button to Pisa for a silk test
 
 ## port.coast1.3a.0.result
 
-His aunt slips you a spool. “Use this thread. Don’t let her choose a thicker one.”
+She hangs the wood on white thread. “Before you show the tailors, turn this thread over. Broken fibres hide inside the hole.”
 
-Next stop · Pisa. Look for “One crooked bead” in town.  →  4/5 · The broken thread
+Next stop · Pisa. Ask the cousin for thin silk to test the wooden button for snags.  One crooked bead  →  4/5 · The broken thread
 
 ## port.coast1.3a.body
 
-The aunt carves a wooden model from the drawing. “Close?” she asks you to feel it blind. You remember only a bump in a letter. She sighs and sends you to a cousin in Pisa for good cloth to try it on.
+In Genoa the aunt carves a wooden button from the drawing. “Feel like Lucia’s?” All you remember is the bump in the envelope.
+
+“Then test whether it works. Coarse wool hides defects. My cousin in Pisa cuts fine silk. Ask for a scrap. If there’s a burr anywhere it’ll catch.”
 
 ## port.coast1.3a.title
 
@@ -89,17 +99,19 @@ The aunt carves a wooden model from the drawing. “Close?” she asks you to fe
 
 ## port.coast1.3b.0
 
-Ask how the silk will hold up
+Take the glass to Pisa for a trial on a light sleeve
 
 ## port.coast1.3b.0.result
 
-She bends her arm to show you the pale ring worn by the brass button.
+She unpicks the glass and gives you the used thread. “Have her look at the back too. Ask how much backing it needs.”
 
-Next stop · Pisa. Look for “One crooked bead” in town.  →  4/5 · A note in silk
+Next stop · Pisa. Have the cousin test the glass button on thin silk.  One crooked bead  →  4/5 · A note in silk
 
 ## port.coast1.3b.body
 
-The aunt replaces a brass cuff button with the bead. Every customer watches her wrist. “Go ask my cousin in Pisa whether this can go on thin silk.”
+In Genoa the aunt replaces a brass button on her own cuff with the blue bead. As she reaches for cloth, a customer asks the price.
+
+She turns the cuff inside out. “This old coat is thick. People in Florence wear fine silk. Ask my cousin in Pisa whether that glass will tear a lighter sleeve.”
 
 ## port.coast1.3b.title
 
@@ -107,27 +119,29 @@ The aunt replaces a brass cuff button with the bead. Every customer watches her 
 
 ## port.coast1.4a.0
 
-Put Lucia’s name by the model
+Credit Lucia for the shape on the sample label
 
 ## port.coast1.4a.0.result
 
-When the ink dries, the cousin fastens the wooden button just above the name.
+The cousin dries the label by the window and fastens the wood above Lucia’s name. “If Florence orders wood, tell them where to find the carver.”
 
-Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · An order for wood
+Next stop · Florence. Show the tailor the wooden button and explain who made what.  One crooked bead  →  5/5 · An order for wood
 
 ## port.coast1.4a.1
 
-Let her send her own sample
+Leave a return address and invite both makers to send samples
 
 ## port.coast1.4a.1.result
 
-The cousin copies the address and tucks it under the scraps of silk.
+The cousin writes separately to Genoa and Murano, giving both makers the address sewn into the sleeve you carry.
 
-Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Two samples
+Next stop · Florence. Have the tailor try the cuff and agree on a fair test of both buttons.  One crooked bead  →  5/5 · Two samples
 
 ## port.coast1.4a.body
 
-The cousin unpicks an old gown. The thread snaps the moment she attaches the model. She rounds the hole before trusting you with the sleeve for the Florence tailors.
+In Pisa the white thread breaks at the wooden hole. The cousin smooths its rim and fastens the silk cuff ten times without breaking a stitch.
+
+The sleeve leaves for Florence in the morning. Whose name goes on it? Lucia devised the shape, her aunt carved it, and the cousin worked out how to finish the rim.
 
 ## port.coast1.4a.title
 
@@ -135,27 +149,29 @@ The cousin unpicks an old gown. The thread snaps the moment she attaches the mod
 
 ## port.coast1.4b.0
 
-Credit Lucia for the glass
+Stitch Lucia’s name into the sleeve for the buyers
 
 ## port.coast1.4b.0.result
 
-Through the fine silk you can read Lucia’s name from either side.
+Lucia’s name shows through both sides of the silk. The cousin includes a little bag of backing pieces for the tailors.
 
-Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Cuff pieces
+Next stop · Florence. Show the tailor the name sewn into the cuff so Lucia gets the order.  One crooked bead  →  5/5 · Cuff pieces
 
 ## port.coast1.4b.1
 
-Send it back for her mark
+Leave only the address and ask Lucia to mark the glass
 
 ## port.coast1.4b.1.result
 
-The cousin stitches the address inside the cuff, leaving the space under the bead blank.
+You send Lucia a sketch of the back, asking her to choose a mark. Meanwhile you take the unmarked bead to Florence for a fitting.
 
-Next stop · Florence. Look for “One crooked bead” in town.  →  5/5 · Roll up a sleeve
+Next stop · Florence. Check the new sample at the tailor’s and see how to identify a loose button.  One crooked bead  →  5/5 · Roll up a sleeve
 
 ## port.coast1.4b.body
 
-The bead clings to silk like a drop of water. The cousin stitches a note into the sleeve. “Take it to Florence. If the tailors ask who made it, what will you say?”
+In Pisa a patch no bigger than a nail supports the glass. Even when the cuff is pulled tight the silk stays smooth.
+
+The cousin sews in a label. “Who gets the next order if Florence likes it? A name on a sleeve is easy. What happens when they cut off the button?”
 
 ## port.coast1.4b.title
 
@@ -163,15 +179,15 @@ The bead clings to silk like a drop of water. The cousin stitches a note into th
 
 ## port.coast1.5aa.body
 
-In Florence the tailor tugs at the thread. This time it holds. He dips his pen and taps the wooden button. “Who takes orders for these?”
+The Florence tailor tugs the thread against the smooth rim. It holds. He copies the name. “How many wooden buttons can Lucia carve in a month?”
 
 ## port.coast1.5aa.close
 
-Show him Lucia’s name on the cuff
+Explain who designed the shape and who carved the wood
 
 ## port.coast1.5aa.close.result
 
-The Florentine tailors send an order for wooden buttons. Lucia replies, “I fire glass. My aunt works wood.” A crooked bead follows her signature.
+The tailor revises the order. The aunt writes back with a delivery date. Lucia draws a crooked bead beside it. “Wood from her. Blue ones from me.”
 
 ## port.coast1.5aa.title
 
@@ -179,15 +195,15 @@ The Florentine tailors send an order for wooden buttons. Lucia replies, “I fir
 
 ## port.coast1.5ab.body
 
-The tailor runs a nail round the smooth hole and turns the cuff inside out. There’s only a return address. “Whose work is this?”
+The Florence tailor finds only the return address. “I like the wood, but I want to see that original bead too. How can I give both a fair trial?”
 
 ## port.coast1.5ab.close
 
-Have him send two scraps of matching silk to that address
+Send identical silk pieces to the aunt and Lucia
 
 ## port.coast1.5ab.close.result
 
-Two signed samples reach the tailor. Wooden buttons from the aunt and glass ones from Lucia. Both have beautifully rounded holes.
+Both samples come back signed. The wood is light, the glass sits flat. The tailor hangs the cuffs together so customers can slip a hand into each.
 
 ## port.coast1.5ab.title
 
@@ -195,15 +211,15 @@ Two signed samples reach the tailor. Wooden buttons from the aunt and glass ones
 
 ## port.coast1.5ba.body
 
-The Florentine tailor buttons the cuff and writes half a page of accounts. Not once does he have to shift the flat bead under his wrist.
+The tailor writes half a page without lifting his wrist from the blue button. He wants a boxful and tells the clerk to copy Lucia’s brother’s name from an old bill. The label is still inside the cuff.
 
 ## port.coast1.5ba.close
 
-Ask him to copy the name on the cuff onto his order
+Show the label so the maker goes on the order
 
 ## port.coast1.5ba.close.result
 
-Lucia gets her first order by name. Every bead in the case arrives round. A separate little parcel reads “For cuffs.”
+Lucia gets her first order by name. Round beads still arrive in her brother’s box. The flat ones come separately, marked “For cuffs” and signed by Lucia herself.
 
 ## port.coast1.5ba.title
 
@@ -211,15 +227,15 @@ Lucia gets her first order by name. Every bead in the case arrives round. A sepa
 
 ## port.coast1.5bb.body
 
-The tailor turns the glass button over. Its back is quite bare. “How will I tell yours from the others in a drawerful?”
+The tailor drops the sample into a dish of loose beads. Its shape gives it away, but what if another maker copies it? A parcel arrives from Murano.
 
 ## port.coast1.5bb.close
 
-Send the question back to Lucia
+Open the parcel and turn both beads over for comparison
 
 ## port.coast1.5bb.close.result
 
-Lucia puts her name on the back of each new bead. A curious Florentine greeting follows. Friends turn back a cuff and show each other the undersides of their buttons. You saw that little turn of the wrist back in Murano.
+Lucia’s name is cut into the back of the new bead, invisible from the front. The tailor turns his wrist twice and laughs. At last you understand the movement you saw her make in Murano.
 
 ## port.coast1.5bb.title
 
@@ -2207,27 +2223,31 @@ The captain adds a stitch for every sailor who pays. When the seam comes full ci
 
 ## port.coast8.1.0
 
-Hear Musa call out the colours
+Sit with Musa and record how he reads the water
 
 ## port.coast8.1.0.result
 
-Musa gives you the dry half of the seat. “If you see green, give me a chance before you call a halt.”
+Musa puts two leaves on the paper, one dark, one pale. “Off Mombasa, weed and rock can look the same. Write down my call before we find out.”
 
-Next stop · Mombasa. Look for “Footprints in the tide” in town.  →  2/5 · A brush beneath the hull
+Next stop · Mombasa. Watch Musa cross the shoals and record his exact orders.  Footprints in the tide  →  2/5 · A brush beneath the hull
 
 ## port.coast8.1.1
 
-Log each turn with Asha
+Compare Asha’s old chart with each turn at the helm
 
 ## port.coast8.1.1.result
 
-Asha draws a straight line. “That’s how I went. Take a different pen for his course.”
+Asha draws the old course on the left. The right is yours for Musa’s orders. The first turn lies off Mombasa.
 
-Next stop · Mombasa. Look for “Footprints in the tide” in town.  →  2/5 · The extra turn
+Next stop · Mombasa. Compare each turn Musa makes with Asha’s chart.  Footprints in the tide  →  2/5 · The extra turn
 
 ## port.coast8.1.body
 
-In Malindi, Asha the pilot tells her apprentice Musa to retrace his steps. A wave erases them. “My master did that before I took my first boat into Sofala.” She hands you a scroll. “You’re my witness this time. When he’s done, tell me what made him change his mind.”
+On Malindi beach the pilot Asha asks her apprentice Musa to follow his footprints back. A wave erases them after three steps. She taps his old chart. “Last year’s channel can vanish too. Know when to stop and look again.”
+
+A shipowner needs a pilot for the southern run. Musa wants the job. Asha asks you to witness his trial and note what he sees and orders. The owner will read your account at Sofala before hiring anyone.
+
+At the bow you can study the water. At the stern you can watch the helm. Where will you sit?
 
 ## port.coast8.1.title
 
@@ -2235,17 +2255,19 @@ Voyage · Footprints in the tide
 
 ## port.coast8.2a.0
 
-Lay a blade of grass beside the log
+Keep a strand of weed and leave the unheard order blank
 
 ## port.coast8.2a.0.result
 
-He dips it back in. “See the tips bend together? Put that scrape in too. Don’t spare me.”
+You write “Brushing sound, weed astern” and leave the order blank. Musa studies it. “Next time I’ll call a stop. No guessing about my hand.”
 
-Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.  →  3/5 · Green that holds still
+Next stop · Zanzibar Island. Keep the weed for comparison when Musa next sees green water.  Footprints in the tide  →  3/5 · Green that holds still
 
 ## port.coast8.2a.body
 
-Off Mombasa, Musa calls dark green water safe. Something rasps beneath the hull. His hand is halfway up when a long tuft of grass surfaces astern.
+Off Mombasa Musa calls a dark patch weed and orders the crew on. Something brushes the hull. His hand rises halfway. Long grass floats up astern.
+
+“Was he about to stop the boat or ask for a sample?” Asha asks. Musa says he never got the words out. The record must distinguish a gesture from an order.
 
 ## port.coast8.2a.title
 
@@ -2253,17 +2275,19 @@ Off Mombasa, Musa calls dark green water safe. Something rasps beneath the hull.
 
 ## port.coast8.2b.0
 
-Cover both lines and ask Musa to draw from memory
+Cover both charts and have Musa redraw the turn from memory
 
 ## port.coast8.2b.0.result
 
-Even the bend falls in the same place. “Half a mast showed above water. A swell would hide it from you at the stern.”
+Musa draws the barrels, the timber and two trees ashore. Asha leaves his bend intact. “Show this to the crews at our next port. They sail here often.”
 
-Next stop · Zanzibar Island. Look for “Footprints in the tide” in town.  →  3/5 · Half a mast
+Next stop · Zanzibar Island. Ask local sailors to identify the barrels and landmarks in Musa’s drawing.  Footprints in the tide  →  3/5 · Half a mast
 
 ## port.coast8.2b.body
 
-In Mombasa, Asha counts three times. One turn more than hers. She reaches to correct it, then hands the pen back. “Hear him out first.”
+Asha’s old chart shows two turns outside Mombasa. You count three. Musa steered wide of two floating barrels.
+
+Asha puts her pen to the extra bend. “The barrels moved with the waves,” says Musa. “The timber between them stayed still.” No one could see what lay beneath it.
 
 ## port.coast8.2b.title
 
@@ -2271,17 +2295,19 @@ In Mombasa, Asha counts three times. One turn more than hers. She reaches to cor
 
 ## port.coast8.3a.0
 
-Sketch both patches on one sheet
+Draw the swaying grass beside the motionless patch
 
 ## port.coast8.3a.0.result
 
-He hatches the grass, leaves the middle blank and sends a small boat around to sound it. Until the boat returns he never once calls for the oars.
+The boat brings back coral covered in algae. Beside the old blank space you enter a new line recording the time Musa called a stop.
 
-Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.  →  4/5 · Green brought ashore
+Next stop · Kilwa Kisiwani. Review both encounters with Asha and decide who should pilot the last leg.  Footprints in the tide  →  4/5 · Green brought ashore
 
 ## port.coast8.3a.body
 
-Green water off Zanzibar. This time Musa calls a halt. The oars lift and the water goes quiet. “The grass at the edges is moving. What about that patch in the middle?”
+Another green patch lies off Zanzibar. “Oars in!” Musa calls. Along the edges the grass bends with the swell. One patch in the middle stays still.
+
+The crew worry about missing their unloading time. Musa asks you to show them the weed from Mombasa while a small boat investigates.
 
 ## port.coast8.3a.title
 
@@ -2289,17 +2315,19 @@ Green water off Zanzibar. This time Musa calls a halt. The oars lift and the wat
 
 ## port.coast8.3b.0
 
-Ask him to mark the wreck on the old course
+Have the boatman mark the wreck and date his account
 
 ## port.coast8.3b.0.result
 
-Asha moves her hand. “Ten years I sailed that line.” She sharpens her pen and asks for the date the mast broke.
+The boatman signs. Asha adds, “Chart drawn before the wreck.” She passes the pen to Musa and asks him to put his bend on the master chart.
 
-Next stop · Kilwa Kisiwani. Look for “Footprints in the tide” in town.  →  4/5 · End of the old course
+Next stop · Kilwa Kisiwani. Show the amended chart to the owner and agree on Musa’s final test.  Footprints in the tide  →  4/5 · End of the old course
 
 ## port.coast8.3b.body
 
-A boatman in Zanzibar knows that bend. “A ship went down there last month. The mast broke off yesterday.” Asha’s finger covers her straight line.
+At Zanzibar a boatman asks whether a white house stands between the two trees. Musa adds the roof and the man recognises the place.
+
+A vessel sank off Mombasa last month. Half a mast used to show. Yesterday it broke off. Asha’s old course runs straight over the wreck.
 
 ## port.coast8.3b.title
 
@@ -2307,27 +2335,29 @@ A boatman in Zanzibar knows that bend. “A ship went down there last month. The
 
 ## port.coast8.4a.0
 
-Ask Asha to give Musa the whole last leg
+Give Musa the run from departure with Asha standing by
 
 ## port.coast8.4a.0.result
 
-Musa takes the tiller and asks you to stay forward. “If I raise my hand again, look to the bank for me.”
+Asha gives Musa the helm. “When the bottom is hidden, ask someone who works these banks every day.” Musa writes that in the margin.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Ask the bank
+Next stop · Sofala. Watch Musa enter the estuary and note how he spots shoals.  Footprints in the tide  →  5/5 · Ask the bank
 
 ## port.coast8.4a.1
 
-Have Asha hand over at the shoal
+Agree that Asha will hand over at the shallows
 
 ## port.coast8.4a.1.result
 
-She lets him choose the handover point. He picks the shoal that looks most like the water off Mombasa.
+You agree on the precise handover. Asha points to the first grassy shoal at the river mouth. Musa circles it in charcoal.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Two trails
+Next stop · Sofala. Witness the handover to Musa at the shoal.  Footprints in the tide  →  5/5 · Two trails
 
 ## port.coast8.4a.body
 
-At Kilwa, Musa sets a piece of coral from the sounding boat on the blank patch. “May I take us into Sofala?” Asha turns to you. “Who steers where you can’t see the bottom?”
+At Kilwa the owner asks who will pilot the final approach. Asha lays the two records together. At Mombasa Musa hesitated. At Zanzibar he stopped and sent a boat to find the coral.
+
+Musa wants the full run. Asha can stand by, or take the helm until the shallows. As witness you have a say.
 
 ## port.coast8.4a.title
 
@@ -2335,27 +2365,29 @@ At Kilwa, Musa sets a piece of coral from the sounding boat on the blank patch. 
 
 ## port.coast8.4b.0
 
-Let Musa steer while Asha watches
+Ask Musa to choose the channel without prompting
 
 ## port.coast8.4b.0.result
 
-Asha gives him the helm and asks you for the pen that drew the straight line.
+Asha rolls up her old chart and gives it to you. “Open it at the river mouth. Let’s see what he chooses today.”
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Who changed course
+Next stop · Sofala. Compare Musa’s chosen channel with the old chart.  Footprints in the tide  →  5/5 · Who changed course
 
 ## port.coast8.4b.1
 
-Give them half each, changing at the shoal
+Split the run and compare independent sketches of the shoal
 
 ## port.coast8.4b.1.result
 
-They leave a thumbprint each, with the shoal right between. “Whose stretch is that?” Neither answers.
+You cut two equal sheets, one for each side of the handover. Whoever finishes first will lay the sketch face down.
 
-Next stop · Sofala. Look for “Footprints in the tide” in town.  →  5/5 · Between two thumbprints
+Next stop · Sofala. Bring both pilots’ sketches of the shoal to the owner for comparison.  Footprints in the tide  →  5/5 · Between two thumbprints
 
 ## port.coast8.4b.body
 
-In Kilwa, Asha unrolls the last section of the chart. “The mouth at Sofala shifts every year. If I’m wrong again, whose hand do you want on the tiller?” Musa lays both pens side by side.
+At Kilwa Asha shows the owner the amended chart. “Musa’s turn saved the cargo.” The owner wonders what Musa would see without a mast or barrels to warn him.
+
+Silt shifts every year at Sofala. Asha proposes a solo trial or a split run with both pilots’ observations recorded.
 
 ## port.coast8.4b.title
 
@@ -2363,15 +2395,15 @@ In Kilwa, Asha unrolls the last section of the chart. “The mouth at Sofala shi
 
 ## port.coast8.5aa.body
 
-At Sofala the water runs brown. Musa rests the coral on the rail and raises his hand. Now you see the signal to ship oars. A man mends a net on the bank.
+Muddy water hides the bottom at Sofala. Musa calls a halt. A stranded skiff has fresh mud on its hull. A fisherman mending a net nearby has the same yellow mud on his feet.
 
 ## port.coast8.5aa.close
 
-Point out the net mender to Musa
+Point out the mud on the fisherman’s feet and ask about the channel
 
 ## port.coast8.5aa.close.result
 
-“Where did boats run aground yesterday?” The man points his shuttle dead ahead. Musa eases the boat around. On your report, beneath the scrape, Asha adds four words. “Knows when to ask.”
+“Where did you run aground?” Musa calls. The fisherman points straight ahead, then traces a bend. You dock safely. Beside the first report of a scrape Asha adds, “Now he knows to ask.” The owner pays Musa in advance for the next run.
 
 ## port.coast8.5aa.title
 
@@ -2379,15 +2411,15 @@ Point out the net mender to Musa
 
 ## port.coast8.5ab.body
 
-Green fills the shoal at Sofala. Musa waits until the tips bend together before reaching out. Asha still has the tiller.
+The grass bends together at the shoal circled on the chart. Musa reaches for the helm. Asha is still gripping it. A fisherman is pushing a stranded skiff off the bank.
 
 ## port.coast8.5ab.close
 
-Remind Asha where she promised to hand over
+Show Asha the circled shoal and remind her of the handover
 
 ## port.coast8.5ab.close.result
 
-Asha lets go. Musa makes port and turns back for fishermen stranded on the bar. At dusk they walk back along the beach. Whenever the surf erases one set of prints, the other stops to wait.
+Asha lets go. Musa brings the ship in and borrows a boat to fetch the fisherman. The owner hires him for the next voyage. At dusk the two pilots walk the beach. When the waves erase one set of prints, the other stops to wait.
 
 ## port.coast8.5ab.title
 
@@ -2395,15 +2427,15 @@ Asha lets go. Musa makes port and turns back for fishermen stranded on the bar. 
 
 ## port.coast8.5ba.body
 
-At Sofala, Musa calls a new bearing. The old line runs straight ahead. Pen poised, Asha asks you, “Did he see another mast?”
+At Sofala Musa turns out. Asha’s old chart shows a straight channel. No mast or barrels this time, only a thin white line of water breaking repeatedly in the same place.
 
 ## port.coast8.5ba.close
 
-Trace his curve around the breaking water
+Mark the breakers and ask Musa why he turned
 
 ## port.coast8.5ba.close.result
 
-Musa points to the breakers. “Something underneath. Too late if we wait to see it.” Asha crosses out her line and copies your curve. “Remember my question in Malindi? I’m the one who changed my mind.”
+“Waves keep breaking there. I suspect a bar.” The boat reports too little depth. Asha strikes out her line and offers Musa the next run. “I asked when he would change his mind. Today you’d better put down my name.”
 
 ## port.coast8.5ba.title
 
@@ -2411,15 +2443,15 @@ Musa points to the breakers. “Something underneath. Too late if we wait to see
 
 ## port.coast8.5bb.body
 
-At the handover in Sofala a white rim appears where the chart is blank. Musa and Asha spring up together. The two pens roll against each other.
+A white edge shows where the old chart was blank. Asha drew the entrance before handing over. Musa drew it after. The owner wants to know which chart to give the next crew.
 
 ## port.coast8.5bb.close
 
-Smooth the chart between the prints and wait
+Hold both sheets to the light and compare the new sandbank
 
 ## port.coast8.5bb.close.result
 
-“Half a turn out.” Even their voices coincide. You mark the new bar under both names. The next crew offers to buy the chart. Asha lets them buy a copy. “Copy the date too. Next year, look at the water first.”
+The curves coincide. Both pilots call “Half a turn out!” and laugh. You enter both names and the date beside the sandbank. The owner hires Musa to pilot alone next time. “Next year,” Asha reminds him, “look at the water first.”
 
 ## port.coast8.5bb.title
 
@@ -2427,27 +2459,31 @@ Smooth the chart between the prints and wait
 
 ## port.coast9.1.0
 
-Make a paper rubbing
+Take a paper copy while the clay is wet
 
 ## port.coast9.1.0.result
 
-Anand holds the corner down until the fifth finger comes through.
+Anand holds the corners. The print comes off reversed, so he draws an arrow towards the bow on the back. “Show Lila this side facing into the hold.”
 
-Next stop · Honnavar. Look for “The red palm on the hull” in town.  →  2/5 · Three palms away
+Next stop · Honnavar. Find Lila at the yard and show her the paper copy of her father’s mark.  The red palm on the hull  →  2/5 · Three palms away
 
 ## port.coast9.1.1
 
-Cut a notch beside the print
+Mark the little finger’s position with a shallow notch
 
 ## port.coast9.1.1.result
 
-Anand reaches out to stop you. The blade has already left the plank.
+The blade lifts a line of brown dust. Anand takes the knife away. “Even sound timber suffers under a blade. Show Lila that rust too. There may be a nail beneath it.”
 
-Next stop · Honnavar. Look for “The red palm on the hull” in town.  →  2/5 · A cut in sound wood
+Next stop · Honnavar. Take Lila to the white fish boat to inspect the rust in the notch.  The red palm on the hull  →  2/5 · A cut in sound wood
 
 ## port.coast9.1.body
 
-Anand the shipwright slaps a palmful of red clay on the hull. “My daughter wants work at the next port. Show her this boat. She'll know where to start.” As Anand wipes his hands, five tiny old finger marks show on his cuff.
+At the Goa boatyard a white fish is painted on the stern of a freighter. An old shipwright called Anand points to a ring of wet shavings in the hold. “She leaked here last night. I packed the seam with fibre. Once the ginger is unloaded, someone must check for rot underneath.”
+
+He dips his left hand in red clay and presses it, fingers up, on dry timber inside the stern. “Clay won’t stick to the wet spot. My daughter Lila knows our sign. Start at the little finger and go three hand spans left. She’s looking for work at Honnavar yard. Show her the white fish and tell her the captain will pay.”
+
+Spray could wash the clay away. Anand offers you paper. A deckhand suggests cutting a small notch beside the print instead.
 
 ## port.coast9.1.title
 
@@ -2455,17 +2491,19 @@ Voyage · The red palm on the hull
 
 ## port.coast9.2a.0
 
-Mark the three hand spans
+Tie a cord measuring Lila’s three spans to the print
 
 ## port.coast9.2a.0.result
 
-Lila has you add a note. “Use my hand.”
+Lila knots the end and slips the paper into her tool bag. “Even if the rest washes away, the cord will find that soft plank.” She takes the job.
 
-Next stop · Mangalore. Look for “The red palm on the hull” in town.  →  3/5 · Which finger leaks
+Next stop · Mangalore. After the ginger is unloaded, help Lila find the leaking seam.  The red palm on the hull  →  3/5 · Which finger leaks
 
 ## port.coast9.2a.body
 
-At Honnavar Lila lays her hand on the rubbing. Half a finger short. “Three palms left, Father says.” The third finds soft wood.
+In Honnavar, Lila hears about the white fish and follows you below with a mallet. Half the clay has washed away. With the arrow pointing forward, the two remaining fingers line up.
+
+You start measuring. “My hand,” she says. “As a child I did the measuring while Father lifted the planks.” Three spans of her outstretched hand bring the mallet down on a dull patch. The captain can only clear the ginger stacked on it at Mangalore.
 
 ## port.coast9.2a.title
 
@@ -2473,17 +2511,19 @@ At Honnavar Lila lays her hand on the rubbing. Half a finger short. “Three pal
 
 ## port.coast9.2b.0
 
-Wrap up the rusty nail
+Wrap the broken nail and take Lila to the captain
 
 ## port.coast9.2b.0.result
 
-A speck of rust seeps through the paper just where the cut was.
+The captain weighs the broken nail against a new one and asks Lila to sail to Mangalore. “Check the row while we unload. Keep every bad nail for me.”
 
-Next stop · Mangalore. Look for “The red palm on the hull” in town.  →  3/5 · Half a bowl of rust
+Next stop · Mangalore. After the nails are checked, help Lila settle her pay with the captain.  The red palm on the hull  →  3/5 · Half a bowl of rust
 
 ## port.coast9.2b.body
 
-Lila finds your cut at Honnavar. “Father worked on this boat? He hates a nick in sound planking.” She prises out a rusty nail beside it.
+In Honnavar, you take Lila aboard the boat with the white fish. Only half a palm remains. You show her the notch and admit to cutting it. Three spans left of the notch she finds the packed seam. The board is sound but several nail heads are lifting. She scrapes the notch.
+
+“That brown dust is rust.” She pulls out half a nail. “Sound head, broken shank. I’ll have to check the whole row. Will the captain pay?”
 
 ## port.coast9.2b.title
 
@@ -2491,17 +2531,19 @@ Lila finds your cut at Honnavar. “Father worked on this boat? He hates a nick 
 
 ## port.coast9.3a.0
 
-Check for leaks against the rubbing
+Watch which of the two fingers gets wet first
 
 ## port.coast9.3a.0.result
 
-A drop beads on the little finger. Lila already has her lever between the planks.
+A drop appears at the little finger. Lila prises up that edge, cuts out the blackened timber and repacks the seam. She asks you to witness who did the work when the captain inspects it at Kannur.
 
-Next stop · Kannur. Look for “The red palm on the hull” in town.  →  4/5 · A name on the purse
+Next stop · Kannur. Bring the watermarked paper and check the name on Lila’s work order.  The red palm on the hull  →  4/5 · A name on the purse
 
 ## port.coast9.3a.body
 
-Unloading ginger at Mangalore, Lila spots a trickle. She pastes your rubbing inside the hull. Whichever finger gets wet will mark the plank to lift.
+At Mangalore the ginger comes ashore. With the cord and print Lila finds the dull plank again. Two seams are damp. Lifting the wrong one would cost another plank.
+
+She dries the wood and moves the print over the seams, one under each of the last two fingers. “Watch the paper while I pour water outside. Tell me which finger gets wet first.”
 
 ## port.coast9.3a.title
 
@@ -2509,17 +2551,19 @@ Unloading ginger at Mangalore, Lila spots a trickle. She pastes your rubbing ins
 
 ## port.coast9.3b.0
 
-Negotiate a berth for her
+Ask how long the berth will be hers
 
 ## port.coast9.3b.0.result
 
-The captain points to an empty bunk. Lila puts the bowl of nails on it to stake her claim.
+The captain offers a berth for this voyage. Keeping her for another is up to the owner at Kannur. Lila puts the bowl beside her pillow.
 
-Next stop · Kannur. Look for “The red palm on the hull” in town.  →  4/5 · A sign above the bunk
+Next stop · Kannur. Show the owner the broken nails and secure a berth for the shipwright.  The red palm on the hull  →  4/5 · A sign above the bunk
 
 ## port.coast9.3b.body
 
-By Mangalore Lila has half a bowl of rusty nails. The captain can pay for iron or labour. She slides the bowl across. “Give me a berth for the work.”
+At Mangalore Lila tips half a bowl of old nails onto the table. The captain studies the bill. “The smith needs cash. Can your wages wait a month?”
+
+Lila brings down her bedding. She has slept on deck, sitting up through every rainstorm. “I want to work aboard. Give me a covered berth from tonight in payment for these nails. We’ll settle future work separately.”
 
 ## port.coast9.3b.title
 
@@ -2527,27 +2571,29 @@ By Mangalore Lila has half a bowl of rusty nails. The captain can pay for iron o
 
 ## port.coast9.4a.0
 
-Put Lila on the payroll
+Ask for a separate payment in Lila’s name
 
 ## port.coast9.4a.0.result
 
-Lila writes her name on the back of the impression for you to copy.
+Lila signs the work order. The captain seals the old pay bag. The owner will compare the two at the river mouth.
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Wages sent home
+Next stop · Kodungallur. Tell the clerk who located the leak and who replaced the board.  The red palm on the hull  →  5/5 · Wages sent home
 
 ## port.coast9.4a.1
 
-Leave room for two prints
+Leave room on the sign for both handprints
 
 ## port.coast9.4a.1.result
 
-Lila measures the two palms. “Father’s is bigger. Leave him an extra finger’s width.”
+Lila takes her wages and sets aside enough for a sign at the river mouth. “Father keeps the Goa yard. I’ll work at this end. Let both docks know these hands.”
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Two red hands
+Next stop · Kodungallur. Help Lila add her own print to the family sign at the carpenter’s.  The red palm on the hull  →  5/5 · Two red hands
 
 ## port.coast9.4a.body
 
-At Kannur the captain bags the fee under Anand's name. Lila seals the last seam. “His hand didn't come all this way.”
+The hold is dry at Kannur. The pay bag says Anand, copied from the first entry in the captain’s book.
+
+Lila spreads out the stained print. “Father found the leak. I replaced the timber. Whoever needs a shipwright next will ask for the name on that bag.” The clerk offers to amend the work order. Does she want the next commission herself or a joint sign with her father?
 
 ## port.coast9.4a.title
 
@@ -2555,27 +2601,29 @@ At Kannur the captain bags the fee under Anand's name. Lila seals the last seam.
 
 ## port.coast9.4b.0
 
-Claim a bunk in her own name
+Nominate Lila for the permanent berth
 
 ## port.coast9.4b.0.result
 
-The owner agrees to carve her a name board. Lila asks who will pay for the nails.
+The owner asks her to show him how she spots hidden rust. After the demonstration he writes Lila’s name for the carver at the river mouth.
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · Four new nails
+Next stop · Kodungallur. Help Lila collect her nameboard and hang it above her berth.  The red palm on the hull  →  5/5 · Four new nails
 
 ## port.coast9.4b.1
 
-Ask for a bunk for each
+Propose a berth for each of the two shipwrights
 
 ## port.coast9.4b.1.result
 
-Lila draws a line between the spaces. “Let’s settle which side belongs to whom.”
+The owner sketches two hands and agrees to measure the cabin at the river mouth. Lila sends a message to Goa asking what her father wants.
 
-Next stop · Kodungallur. Look for “The red palm on the hull” in town.  →  5/5 · For the apprentice
+Next stop · Kodungallur. Hear Anand’s reply before settling the berths with the owner.  The red palm on the hull  →  5/5 · For the apprentice
 
 ## port.coast9.4b.body
 
-A Kannur owner offers Lila a permanent berth under her father's sign. “Do I sleep under the sign too?”
+At Kannur the owner wants a name board above the shipwright’s berth. He knows only Anand’s name. Lila tips out the broken nails.
+
+“I replaced that row. If you want Father too, ask whether he can leave Goa.” The owner asks whose berth he should reserve.
 
 ## port.coast9.4b.title
 
@@ -2583,15 +2631,15 @@ A Kannur owner offers Lila a permanent berth under her father's sign. “Do I sl
 
 ## port.coast9.5aa.body
 
-The clerk in Kodungallur unfolds the contract. Lila’s name is right, but her pay still lies under the pouch bearing her father’s name.
+At Cranganore the clerk pushes back the order and the bag. “Lila on one, Anand on the other. Whom do I pay?” Lila unfolds the print and points at the water stain. You were beside her when it appeared.
 
 ## port.coast9.5aa.close
 
-Lay the rubbing before Lila for the count
+Show the stain and testify that Lila repaired the leak
 
 ## port.coast9.5aa.close.result
 
-At Kodungallur Lila earns her first independent fee. She wraps a few coins for her father in the rubbing, adding her own red palm. Anand holds up his cuff. Every finger has grown.
+The clerk changes the name and counts the coins into Lila’s palm. With her first independent wages she buys a mallet. She wraps a few coins for Goa in the paper. Beside her father’s print is a new red hand of her own.
 
 ## port.coast9.5aa.title
 
@@ -2599,15 +2647,15 @@ At Kodungallur Lila earns her first independent fee. She wraps a few coins for h
 
 ## port.coast9.5ab.body
 
-The yard needs a new sign. The carpenter traces Anand’s broad palm from the rubbing. “Any lettering on this half?”
+At Cranganore the carver has traced Anand’s hand on one side of the sign. A deckhand recognises it and asks when Anand is coming. Lila rolls up her sleeve and borrows a saucer of red clay.
 
 ## port.coast9.5ab.close
 
-Ask Lila to put her hand beside her father’s print
+Hold the sign steady for Lila’s own print
 
 ## port.coast9.5ab.close.result
 
-Two red palms hang at the river dock. Lila chalks a line under the smaller one for each job. The marks nearly reach the floor when you leave.
+Lila turns from the sign to the deckhand. “Where’s your leak?” By evening a charcoal tally marks her first job under the smaller hand. By the time you leave there are three.
 
 ## port.coast9.5ab.title
 
@@ -2615,15 +2663,15 @@ Two red palms hang at the river dock. Lila chalks a line under the smaller one f
 
 ## port.coast9.5ba.body
 
-The owner gives Lila a board bearing her name and nods at the bowl of old nails. She picks one up. Rust showers down.
+At Cranganore Lila receives the board bearing her name. The owner picks four old nails with intact heads to hang it. She rubs one between her fingers. Rust fills her palm.
 
 ## port.coast9.5ba.close
 
-Carry the board while she asks for fresh nails
+Take the broken nails to stores and request four new ones
 
 ## port.coast9.5ba.close.result
 
-At Kodungallur Lila shows you her berth. Her own name hangs above it, held by four brand-new nails.
+Four bright heads fasten the board above her berth. That night a sailor looking for the shipwright reads out “Lila!” She answers from under the blanket, one hand already on her hammer.
 
 ## port.coast9.5ba.title
 
@@ -2631,15 +2679,15 @@ At Kodungallur Lila shows you her berth. Her own name hangs above it, held by fo
 
 ## port.coast9.5bb.body
 
-There’s room for two palm prints on the agreement. The owner counts the bunks. “And where will each of you sleep?”
+At Cranganore the cabin measures out at one berth. Anand’s reply has arrived. “I’ll teach in Goa. Send me those nails so my pupils learn to look beyond the heads.” The owner still needs someone to meet the ship ashore.
 
 ## port.coast9.5bb.close
 
-Sketch a ship and a yard beneath the two prints
+Draw the two posts, Lila aboard and Anand at the yard
 
 ## port.coast9.5bb.close.result
 
-One berth it is. Lila sails and her father keeps the yard. She sends the rusty nails home to Goa. “Keep these for the apprentices.”
+The owner signs beneath both hands. Lila gets the berth and her father the refits in Goa. She sends the old nails home in two packets, heads and broken shanks, for his pupils to match.
 
 ## port.coast9.5bb.title
 

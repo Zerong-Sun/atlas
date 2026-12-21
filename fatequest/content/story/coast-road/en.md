@@ -15,7 +15,7 @@ Bring a little Atlantic water to a child who has never seen it.
 
 ## port.goal.healer
 
-Follow a red handprint to the woman who can mend the boat.
+Find Lila in Honnavar, trace the leak from her father’s mark and see the boat to Cranganore.
 
 ## port.goal.merchant
 
@@ -27,7 +27,7 @@ Recover the missing half of Yusuf’s tune.
 
 ## port.goal.polo
 
-Find a tailor willing to take a crooked bead.
+Show the Florentine tailor a button based on Lucia’s flat bead and ask for an order.
 
 ## port.goal.steppe
 
@@ -291,11 +291,11 @@ A potter brings an empty jar. Whatever road the jar takes, the water must take t
 
 ## port.start.healer
 
-A red handprint on a hull. Bending closer, you catch the smell of red clay.
+Anand, a shipwright in Goa, has found a leak near the stern. Show the red clay print to his daughter Lila.
 
 ## port.start.merchant
 
-Little footprints follow the tide line. The next ship south has a single berth.
+Asha needs a witness to see how her apprentice Musa handles the shoals.
 
 ## port.start.pilgrim-scholar
 

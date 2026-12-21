@@ -124,7 +124,9 @@ jobs:
           tests/smoke_city_card_entry.gd
       - name: Character draw (isolated preferences and saves)
         working-directory: fatequest
-        run: node tools/test/run_isolated_godot.mjs tests/smoke_character_draw.gd
+        run: |
+          node tools/test/run_isolated_godot.mjs tests/smoke_character_draw.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_bound_slots.gd
       - name: Voyage branches, save recovery and bilingual finales
         working-directory: fatequest
         run: |
@@ -146,7 +148,8 @@ jobs:
           for test in test_silver test_ports smoke_journey_wish test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
             smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
             test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
-            test_passage_plan smoke_p1_exploration; do
+            test_passage_plan smoke_p1_exploration test_letters smoke_discovery smoke_road_advice \
+            test_companions smoke_companions smoke_market_reports test_traveller_story smoke_traveller_story test_first_four smoke_first_four; do
             node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
             # Save errors may be reported even when the Godot process exits cleanly.
             if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi

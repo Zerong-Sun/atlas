@@ -71,7 +71,9 @@ A basin with a voice
 
 ## port.milan.scene
 
-A driver promises you a ride just as smiths bring a tower of basins. “Room enough.” He pats the top one. “Sit here.”
+The driver offers you a ride into town. A coppersmith promptly stacks basins on the bench. “Sit here.” The driver pats the top basin. It slides half a foot.
+
+Another cart needs loading. The smith will pay you to pack both loads with straw. Passengers with bags would rather have the bench back.
 
 ## port.milan.sell
 

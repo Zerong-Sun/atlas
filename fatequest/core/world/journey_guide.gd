@@ -1,6 +1,7 @@
 class_name JourneyGuide
 extends RefCounted
 
+const FirstFour = preload("res://core/character/first_four.gd")
 const VoyageLog = preload("res://core/world/voyage_log.gd")
 
 ## Older sheets can retain the starting city without a copy of the wish.
@@ -49,7 +50,8 @@ static func valid(state: WorldState, db: ContentDb, kind: String, id: String) ->
 				and db.get_record(id).has("coord")
 		"wish":
 			var goal := goal_for(state, db)
-			return goal.get("target") == id and not achieved(state, goal)
+			return goal.get("target") == id and (not achieved(state, goal) or (
+				not FirstFour.line_of(state.character).is_empty() and not FirstFour.finished(state)))
 		"lead":
 			return state.leads.has(id) and not VoyageLog.started(state, id) \
 				and id.begins_with("ev-voyage-") and id.ends_with("-1") and db.get_record(id).has("when")
@@ -77,6 +79,9 @@ static func _scene(scene: Dictionary, state: WorldState, db: ContentDb,
 	else:
 		step = {"kind":"blocked","entry":"bag","target":dest,"reasons":conditions.explain(scene.when, state, ctx)}
 	step["opening"] = VoyageLog.first_id(scene)
+	var task := FirstFour.task_key(scene.id)
+	if not task.is_empty():
+		step["task"] = task
 	step["evidence"] = VoyageLog.previous_choice(scene, state, db).get("label", "")
 	return step
 
@@ -118,6 +123,12 @@ static func next_step(state: WorldState, city: Dictionary, db: ContentDb,
 	var id := str(state.pursuit.get("id", ""))
 	if kind == "free":
 		return {"kind":"free","entry":"bag"}
+	var line := FirstFour.line_of(state.character)
+	if not line.is_empty() and (kind in ["", "none", "wish"]) and not FirstFour.finished(state):
+		var opening := FirstFour.opening(line)
+		var chapter := VoyageLog.pending(state, db, opening) if VoyageLog.started(state, opening) else db.get_record(opening)
+		if not chapter.is_empty():
+			return _scene(chapter, state, db, conditions, travel, ctx)
 	if kind == "voyage":
 		var scene := VoyageLog.pending(state, db, id)
 		if not scene.is_empty():

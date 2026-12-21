@@ -23,6 +23,7 @@ func _initialize() -> void:
 		return
 	await process_frame
 	main = load("res://game/screens/main.tscn").instantiate()
+	preload("res://tests/story_ui_driver.gd").unlocked_desk()
 	root.add_child(main)
 	await process_frame
 	for key in Port.PLACES:
@@ -30,6 +31,7 @@ func _initialize() -> void:
 	check(Port.shot("ev-tauris-a") == null, "no port art outside Zayton")
 	await capture("desk")
 	main._desk.get_node("OpeningLeaf/BeginZaytonButton").pressed.emit()
+	preload("res://tests/story_ui_driver.gd").depart(main)
 	check(main.state.city == "zayton" and main.clock.year() == 1292, "direct opening")
 	await capture("soup")
 	check(main._port_shot.texture.resource_path.ends_with("/soup.png"), "arrival at soup stall")

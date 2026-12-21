@@ -887,23 +887,23 @@ He sits before the bowl meant for his wife, chopsticks still.
 
 ## ev.voyage.east5_1.act0
 
-Announce the error at the ferry
+Show the draft to passengers and ask them to spread the word
 
 ## ev.voyage.east5_1.after0
 
-Every passenger checks. Tong Jiu chokes out his shop name.
+Passengers turn to the eighth. Jiu calls out the shop’s name and promises replacement sheets at Zhenjiang wharf.
 
-→ Chinghianfu · Empty market
+Chinghianfu · Help Tong Jiu exchange faulty calendars at the ferry.  → Empty market
 
 ## ev.voyage.east5_1.act1
 
-Take the proof and follow quietly
+Remove the faulty sample and go after the barge
 
 ## ev.voyage.east5_1.after1
 
-The proof tears. Tong writes the date on your hand.
+The paste tears the corner off the eighth. Jiu writes the correct date on your hand and hurries with you to Zhenjiang to ask after the barge.
 
-→ Chinghianfu · Fastest boat
+Chinghianfu · Ask the ferryman how to catch the book barge.  → Fastest boat
 
 ## ev.voyage.east5_1.title
 
@@ -911,17 +911,21 @@ Voyage · A missing day
 
 ## ev.voyage.east5_1.body
 
-At Guazhou a carver can’t find his birthday in the new almanac. Two hundred copies have sailed for Hangzhou. “If Master hears…” A grain of sticky rice clings to his cuff. Only this morning his master promised him rice dumplings.
+At Guazhou ferry a young block carver named Tong Jiu stops at the calendar stall, a bag of rice in his hand. “My birthday is the ninth. Master makes rice balls every year. Why does our new page go straight from the eighth to the tenth?”
+
+The ferryman has the original draft. Jiu missed a square on the block and shifted the remaining dates forward. Market days and deliveries will be a day out. Two hundred copies are on a barge for Hangzhou, calling at bookshops along the way.
+
+“Master is collecting bills in Changzhou. By the time he returns they’ll be sold.” Warn the passengers here or try to catch the barge first?
 
 ## ev.voyage.east5_2a.act0
 
-Call buyers door to door
+Help Jiu sell the greens door to door
 
 ## ev.voyage.east5_2a.after0
 
-Baskets arrive. The grower gives Tong half a calendar. “Call again next time you’re wrong.”
+Neighbours come out with baskets. The last greens buy two bowls of soup. The grower leaves the torn page as evidence and warns that the Suzhou weaving house bought the same batch.
 
-→ Suju · Everyone’s birthday
+Suju · Take the grower’s page to the weavers and check their delivery date.  → Everyone’s birthday
 
 ## ev.voyage.east5_2a.title
 
@@ -929,17 +933,19 @@ Empty market
 
 ## ev.voyage.east5_2a.body
 
-A Zhenjiang grower trusted the calendar. Just you, Tong and wilting greens in the square.
+A grower waits at Zhenjiang wharf with a torn page. “I came for the market on the tenth. Your book says that’s today. Everyone here says it’s the ninth. You can replace a page. What about my cart of greens?”
+
+Market opens tomorrow. The leaves are wilting already, but cooking fires are rising across the river.
 
 ## ev.voyage.east5_3a.act0
 
-Write an explanation for him to thumbprint
+Write down the discrepancy and ask Jiu to sign it
 
 ## ev.voyage.east5_3a.after0
 
-A row of red prints. “Your birthday cost us a hundred extra flowers.”
+Jiu presses his thumb down. Each weaver adds a print beside her own delivery date as a witness. You take the signed statement to his master in Changzhou.
 
-→ Chinginju · Whose mark?
+Chinginju · Ask Tong Jiu’s master for written proof for the weavers.  → Whose mark?
 
 ## ev.voyage.east5_3a.title
 
@@ -947,27 +953,29 @@ Everyone’s birthday
 
 ## ev.voyage.east5_3a.body
 
-Suzhou weavers face docked pay for late work. They surround the boy whose birthday vanished.
+The Suzhou weavers recorded their delivery by the faulty calendar. The buyer used another. The one-day discrepancy has cost the women part of their wages.
+
+The clerk needs a statement from the printers to correct the account. Jiu holds an inked thumb over the sheet. “I made the mistake. If I sign, will Master ever let me carve again?”
 
 ## ev.voyage.east5_4a.act0
 
-Have Tong sign a clean copy
+Have Jiu sign his account of the missing square
 
 ## ev.voyage.east5_4a.after0
 
-Tong tries three times. Master takes back his carving tools.
+It takes him three tries to write Jiu, the character for nine. His master takes the carving knife and hands him a bundle. “Deliver these in Hangzhou first.”
 
-→ Kinsay · Count to nine
+Kinsay · Take Tong Jiu’s signed apology to the buyers and replace their pages.  → Count to nine
 
 ## ev.voyage.east5_4a.act1
 
-Ask for the shop name on top
+Ask the master to guarantee replacements in the shop’s name
 
 ## ev.voyage.east5_4a.after1
 
-Master takes the sign down for tracing. “We’ll be answering for this a while.”
+The master takes down the sign for the carver to copy and adds “Exchange your calendar here.” You carry both versions to Hangzhou for comparison.
 
-→ Kinsay · The empty square
+Kinsay · Display the printer’s guarantee and show buyers how to check the dates.  → The empty square
 
 ## ev.voyage.east5_4a.title
 
@@ -975,15 +983,17 @@ Whose mark?
 
 ## ev.voyage.east5_4a.body
 
-A Changzhou block cutter asks, “Do I copy the thumbprints too?” Master watches.
+In Changzhou the master recognises Jiu’s thumbprint. Hearing about the lost wages, he agrees to print a corrected page and a notice people can use to claim losses.
+
+The carver asks whether to reproduce the weavers’ prints. “Those prove delivery,” the master says, putting the paper away. “The apology needs our name. Jiu, yours or the shop’s?”
 
 ## ev.voyage.east5_5ac.act0
 
-Draw a bowl beside his name
+Draw a bowl and ask Jiu to fill it with nine dumplings
 
 ## ev.voyage.east5_5ac.after0
 
-Tong draws nine dumplings and laughs. Master returns his tools. “Carve the bowl too.”
+Jiu draws nine dumplings. When the last sheet is delivered, his master steps out of the crowd and hands back the knife. “Make a print of that picture for home.”
 
 ## ev.voyage.east5_5ac.title
 
@@ -991,15 +1001,15 @@ Count to nine
 
 ## ev.voyage.east5_5ac.body
 
-Toolless in Hangzhou, Tong hands out corrections. Someone turns Nine in his name into Dumpling with a stroke.
+Under a bridge in Hangzhou, Jiu hands out corrected pages. A child adds a dot to the character for nine in his name, turning it into the word for a dumpling. Jiu feels his empty knife pouch and recalls the birthday treat he missed.
 
 ## ev.voyage.east5_5ad.act0
 
-Hang both calendars together
+Hang the calendars side by side and count from the eighth
 
 ## ev.voyage.east5_5ad.after0
 
-The crowd finds the lost day. Master points. “What do you want for your birthday?” Tong holds out his cuff. “You’ve bought the rice already.”
+The buyers see the gap and queue for replacements. Would Jiu like a late birthday feast? He points at a grain of rice on his master’s sleeve. “Already cooking, isn’t it?”
 
 ## ev.voyage.east5_5ad.title
 
@@ -1007,17 +1017,17 @@ The empty square
 
 ## ev.voyage.east5_5ad.body
 
-The shop name hangs everywhere. Buyers want to know which day to trust.
+At the Hangzhou stalls a buyer holds up the old calendar. “With a day added, which book tells me when to come to market?” The master asks you for two lengths of cord.
 
 ## ev.voyage.east5_2b.act0
 
-Claim regulars booked a day earlier
+Claim an old customer asked him to sail a day early
 
 ## ev.voyage.east5_2b.after0
 
-The boat leaves early. Tong slips the calendar off the prow.
+The skipper calls in his men overnight. Your customer never appears. You pay your passage and promise an explanation in Hangzhou. Jiu takes the faulty book down from the bow.
 
-→ Suju · Paper tug
+Suju · Visit the buyers on the delivery list to put the ninth back.  → Paper tug
 
 ## ev.voyage.east5_2b.title
 
@@ -1025,17 +1035,19 @@ Fastest boat
 
 ## ev.voyage.east5_2b.body
 
-A Zhenjiang pilot plans by the faulty calendar. Tong points urgently at your hand.
+The book barge has just left Zhenjiang. The next skipper sails in two days. His calendar also lacks the ninth. Jiu begs you to keep the shop’s name quiet for fear of a claim.
+
+An earlier departure could catch the books at Suzhou. The skipper knows you carry messages. “An old customer in a hurry?”
 
 ## ev.voyage.east5_3b.act0
 
-Ask to meet the parents
+Ask the parents to compare the draft with the family register
 
 ## ev.voyage.east5_3b.after0
 
-The wrong date is in the family register. Tong stands outside until lights go out.
+The father had entered the tenth. Jiu helps him add a line without erasing the old hand. Lamps are lit when you leave. Dozens of copies remain. You need a press in Changzhou.
 
-→ Chinginju · Midnight at the print shop
+Chinginju · Borrow paper and tools from the printer and find a way to warn buyers.  → Midnight at the print shop
 
 ## ev.voyage.east5_3b.title
 
@@ -1043,27 +1055,29 @@ Paper tug
 
 ## ev.voyage.east5_3b.body
 
-Tong corrects dates by hand in Suzhou. A child holds fast. “My brother was born that day!”
+The barge has unloaded at Suzhou. Jiu goes door to door with the delivery book. A child grips a calendar page. “My brother was born on the ninth. If you tear it out, what do we keep?”
+
+A mark sits between the eighth and tenth. Jiu sets down the paste. He needs to know what date the family recorded.
 
 ## ev.voyage.east5_4b.act0
 
-Print all the missing pages
+Print inserts for the unsold books
 
 ## ev.voyage.east5_4b.after0
 
-A mountain of paper. “Two hundred more doors.”
+You print until dawn and bundle the sheets for Hangzhou’s booksellers. Jiu keeps the last one for the skipper.
 
-→ Kinsay · An inch to one side
+Kinsay · Hand out the inserts and tell the ferryman why you asked him to sail early.  → An inch to one side
 
 ## ev.voyage.east5_4b.act1
 
-Print a public confession
+Print a public notice explaining the error and exchange
 
 ## ev.voyage.east5_4b.after1
 
-He carves everything, even your lie to the pilot.
+Jiu adds the shop’s name. You promise to read the notice aloud in Hangzhou and explain why the boat sailed early.
 
-→ Kinsay · On equal footing
+Kinsay · Post the correction at the market and explain the rush to the ferryman.  → On equal footing
 
 ## ev.voyage.east5_4b.title
 
@@ -1071,15 +1085,17 @@ Midnight at the print shop
 
 ## ev.voyage.east5_4b.body
 
-Half a night with knives and brushes in a Changzhou print shop. Paper for inserts or a confession.
+A Changzhou printer lends you the tools until dawn. The remaining paper will make inserts for the books still in shops, or public notices large enough for buyers to read in Hangzhou market.
+
+“Only one,” says Jiu. “And that skipper deserves the truth.”
 
 ## ev.voyage.east5_5bc.act0
 
-Explain the early departure
+Admit you hurried him and explain the chase
 
 ## ev.voyage.east5_5bc.after0
 
-He pastes the page an inch off centre. “To remind me I made an extra trip.”
+He pastes the insert an inch to one side. “That space is for the customer’s name. Next time I’ll ask.” He gives Jiu the old sheet for his records.
 
 ## ev.voyage.east5_5bc.title
 
@@ -1087,15 +1103,15 @@ An inch to one side
 
 ## ev.voyage.east5_5bc.body
 
-The final calendar in Hangzhou is pasted to a wall. The Zhenjiang pilot recognises you.
+The last buyer in Hangzhou has mounted the calendar on his wall. It is the skipper from Zhenjiang. He takes the insert but refuses the paste. “I can mend my calendar. Who was that customer?”
 
 ## ev.voyage.east5_5bd.act0
 
-Own up before the crowd
+Own the lie in public and check the porters’ bill
 
 ## ev.voyage.east5_5bd.after0
 
-“Could’ve told me.” He raises the sheet for the back row. Tong climbs a stool to stand level with you.
+You take responsibility. The master enters the wages against the shop. The skipper lifts the notice for the back row. Jiu climbs onto a stool beside you and finishes reading.
 
 ## ev.voyage.east5_5bd.title
 
@@ -1103,7 +1119,7 @@ On equal footing
 
 ## ev.voyage.east5_5bd.body
 
-The pilot reads the confession in Hangzhou market. “Which regulars?”
+Halfway through the Hangzhou notice, the skipper recognises your voice. “I hired two extra hands for that early sailing. What’s the customer’s name? I have a bill.” The crowd makes room for you.
 
 ## ev.voyage.east6_1.act0
 

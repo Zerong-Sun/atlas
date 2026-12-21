@@ -1056,7 +1056,7 @@ Insufficient funds: need %s silver
 
 ## ui.travel.facts
 
-%s · %d days · %s silver · risk %d/5
+%s · %d days · %s silver
 
 ## ui.guide.goal_reach
 

@@ -48,13 +48,13 @@ func _init():
         quit(1)
         return
     begin.pressed.emit()
-    if opening.visible or n._draw_candidates.size() != 3:
+    if opening.visible or n._draw_candidates.size() != 4:
         print("BOOT: FAIL (direct character draw failed)")
         quit(1)
         return
     var actions = n._draw_card.get_node_or_null("CharacterDrawActions")
-    if actions == null or actions.get_child_count() != 2:
-        print("BOOT: FAIL (reroll and return decisions are missing)")
+    if actions == null or actions.get_child_count() != 3:
+        print("BOOT: FAIL (slot selector, departure or return missing)")
         quit(1)
         return
 

@@ -28,7 +28,7 @@ func _init() -> void:
 
 	# The docks are built with the map, so start a real run first.
 	n._draw_character()
-	n._confirm_character_draw()
+	preload("res://tests/story_ui_driver.gd").depart(n)
 	if n.state == null or n._log_wrap == null:
 		printerr("  FAIL: game did not start (docks missing)")
 		quit(1)

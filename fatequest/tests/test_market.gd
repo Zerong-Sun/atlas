@@ -219,6 +219,12 @@ func _access_and_quotes(db: ContentDb, mk: Market) -> void:
 			_ok(price == mk.buy_price(g, city, first_day, state.seed), "stable within fortnight")
 			for day in [1, 14, 28, 90]:
 				_ok(mk.sell_price(g, city, state.jdn + day, state.seed) <= price, "waiting cannot mint money")
+			state.notebook.clear()
+			_ok(mk.best_buyer(g, city, state, state.jdn, legs).is_empty(), "no unearned quotes")
+			for leg in legs:
+				state.city = leg.city.id
+				mk.inquire(state, state.city, g.id, "inspect")
+			state.city = city.id
 			var buyer := mk.best_buyer(g, city, state, state.jdn, legs)
 			if buyer.is_empty():
 				continue

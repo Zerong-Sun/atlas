@@ -4,6 +4,8 @@ extends RefCounted
 ## notebook as a trigger, payment ledger or source of unlocks.
 const Trades = preload("res://core/character/trade_stories.gd")
 const LAST_CIVIL_DAY := 5373484  # 9999-12-31
+const QUOTE_MEDIA := ["seen", "reported_high", "reported_low", "guess_high",
+	"guess_low", "request", "letter", "verified"]
 const SOUNDINGS := {
 	"trace":"kilwa", "lines":"kilwa", "tides":"kilwa", "checked":"kilwa",
 	"ends":"sofala", "hours":"sofala", "keeper":"sofala", "copy":"sofala",
@@ -30,7 +32,7 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 	var seen := {}
 	if rows is Array:
 		for row in rows:
-			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route", "field", "wish", "achievement"]:
+			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route", "field", "wish", "achievement", "quote"]:
 				continue
 			if not row.get("id") is String or row.id.is_empty() or not row.get("city") is String:
 				continue
@@ -55,6 +57,13 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 			if not source is String or date < 0 or date > latest_jdn or int(date) != date or int(choice) != choice:
 				continue
 			var note := entry(row.kind, row.id, row.city, int(date), maxi(-1, int(choice)), source)
+			if row.kind == "quote":
+				var medium: Variant = row.get("medium")
+				if medium not in QUOTE_MEDIA or row.city.is_empty() or source.is_empty() or date <= 0:
+					continue
+				if (medium == "request" and choice != 0) or (medium != "request" and (choice <= 0 or int(choice) % 50 != 0)):
+					continue
+				note["medium"] = medium
 			if not seen.has(note):
 				seen[note] = true
 				out.append(note)

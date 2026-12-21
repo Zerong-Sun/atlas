@@ -15,7 +15,9 @@ Tangle
 
 ## ev.ev_unique_chinghianfu.body
 
-A cat gets under the frame.
+A cat crawls out from under the embroidery frame with gold thread wound round its leg. The stitcher cuts it free. A dozen tangles remain on the floor.
+
+“The sash is due tomorrow.” The master picks up two identical coils. One costs three times as much. He needs help winding them, or for a fee he’ll show you how he prices the work.
 
 ## ev.ev_unique_chinghianfu.choice_a
 
@@ -31,4 +33,4 @@ Pay for a lesson
 
 ## ev.ev_unique_chinghianfu.choice_b_result
 
-First count the threads.
+The master counts the threads, then bends each strand. The costly one is tightly wrapped in gold leaf. The cheaper one shows yellow silk between the turns.

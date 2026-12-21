@@ -236,6 +236,9 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	var trade := Trades.offer(state)
 	if not trade.is_empty():
 		ids.push_front(trade.id)
+	var letter := preload("res://core/narrative/letters.gd").offer(state)
+	if not letter.is_empty():
+		ids.push_front(letter.id)
 	if preferred in ids:
 		ids.erase(preferred)
 		ids.push_front(preferred)
@@ -243,6 +246,8 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	for slot in ids.size():
 		var sid = ids[slot]
 		var ev := trade if sid == trade.get("id", "") else db.get_record(String(sid))
+		if sid == letter.get("id"):
+			ev = letter
 		if ev.is_empty():
 			continue
 		var done: bool = ev.get("once", false) and EventMachine.played(state, ev["id"])

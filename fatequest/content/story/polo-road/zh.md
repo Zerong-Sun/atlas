@@ -61,7 +61,7 @@ stamps:
   ev.road.08.title: 7afcb50aea88
   ev.road.08.body: fd0f0a9130bc
   ev.road.08.choice.choice_0: 92b994e2d8f3
-  ev.road.08.choice.choice_1: 296cca24ff12
+  ev.road.08.choice.choice_1: f5e767ff6299
   ev.ev_road_08.choice_1_result: 5ce7e2c2770b
   ev.ev_road_08.choice_2_result: 03a33f0f87f9
   ev.road.09.title: 0d277f4e8251
@@ -145,7 +145,7 @@ stamps:
   ev.road.22.title: 7db90093adf9
   ev.road.22.body: cb4655f2fc61
   ev.road.22.choice.choice_0: 2441c31b404e
-  ev.road.22.choice.choice_1: 3f1e27c2df71
+  ev.road.22.choice.choice_1: 11c6234eca61
   ev.ev_road_22.choice_1_result: 113e4b74f613
   ev.ev_road_22.choice_2_result: 0607d12703e9
   ev.road.23.title: 5c6821739a74
@@ -465,7 +465,7 @@ stamps:
 
 ## ev.road.08.choice.choice_1
 
-替老头送杯子（多两天，得 0.5 银）
+替老头送杯子（多两天）
 
 ## ev.ev_road_08.choice_1_result
 
@@ -807,7 +807,7 @@ stamps:
 
 ## ev.road.22.choice.choice_1
 
-替商人送芝麻油（多走一天，得 0.5 银）
+替商人送芝麻油（多走一天）
 
 ## ev.ev_road_22.choice_1_result
 
