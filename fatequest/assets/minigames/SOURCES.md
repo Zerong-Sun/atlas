@@ -18,4 +18,12 @@
 
 研习沿用 [unified](../art/lessons/unified) 的六处场景、九位导师和三组器具图集，按图集坐标取出符号。人物纸底与城景边缘由[着色器](../../game/shaders/miniature.gdshader)在绘制时淡出，未覆盖原画。物件的遮挡、投影与旋转使用二维分层。骨骰掷出时按立方体各面投影，塔罗翻出时按牌面两边的远近计算透视。
 
-[配乐生成脚本](../../tools/score_minigames.py)按音高、时值、包络和泛音合成 34 首循环曲及 6 个动作声。曲调是为角色和玩法编写的现代创作，未使用外部采样。
+## 小游戏配乐
+
+32 项小游戏用 17 份公开授权的录音剪成 34 段。三船骨骰在三个港口各有一段。每段取自一份连续录音，按乐句做淡入、淡出和留白。人声和桑图尔扬琴另加了少量空间回响。录音保留原速和原有的强弱变化。6 种动作音继续使用[原脚本](../../tools/score_minigames.py)生成的音效。
+
+《酒狂》用 Charlie Huang 按 1425 年《神奇秘谱》演奏的版本，《平沙落雁》采用 1868 年《蕉庵琴谱》版本。还有后世欧洲乐谱、现代演奏与 Frank Schröter 的现代作品。曲目按情境选用，年代跨度大，不代表旅程开局时的当地实况。
+
+- [逐曲署名、原始页面与各版 CC BY 许可](../audio/THIRD_PARTY_CREDITS.md#minigame-performances)随发行包的 Attribution.txt 一起提供。
+- [选段清单](../../tools/audio/recitals.json)记录各曲起止秒数、来源和输入文件的 SHA-256。已有素材的音频提取说明在 tools/audio/samples 各乐器目录的 PERFORMANCES.json。
+- 将选用的原始音频按清单命名并放到 build/recitals，在 fatequest 目录执行 `python3 tools/audio/render_recitals.py`。需要 NumPy 和带 libvorbis 的 FFmpeg 7，可用 FFMPEG 环境变量指定程序。脚本校验输入文件并测量每个成品的响度、真峰值及响度范围。
