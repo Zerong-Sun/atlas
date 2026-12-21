@@ -1,6 +1,7 @@
 extends VBoxContainer
 
 signal spoken(text: String, mood: String)
+const Leaf = preload("res://game/minigames/atelier.gd")
 const Art = preload("res://game/ui/lesson_art.gd")
 var reading := false
 var mentor_id := "zhou"
@@ -26,6 +27,9 @@ func setup(config: Dictionary) -> void:
 	backdrop.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	backdrop.modulate = Color(1, 1, 1, 0.4)
 	backdrop.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	Leaf.mask(backdrop)
+	backdrop.set_meta("decorative_panel_art",true)
+	backdrop.visible = not UiScale.high_contrast
 	stage.add_child(backdrop)
 	backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	portrait = TextureRect.new()
@@ -33,6 +37,7 @@ func setup(config: Dictionary) -> void:
 	portrait.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	portrait.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	Leaf.mask(portrait,Leaf.Layer.PORTRAIT)
 	stage.add_child(portrait)
 	portrait.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var hit := Button.new()
@@ -58,7 +63,7 @@ func setup(config: Dictionary) -> void:
 		var button := Panels.styled_button(I18n.t("lesson.stage.%s" % kind), talk if kind == "talk" else inspect)
 		button.custom_minimum_size = Vector2(96, 44)
 		button.add_theme_font_size_override("font_size", 13)
-		buttons.add_child(button)
+		buttons.add_child(Leaf.dress(button))
 	react("intro")
 	get_viewport().size_changed.connect(_fit_width)
 	_fit_width()

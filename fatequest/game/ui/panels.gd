@@ -49,6 +49,8 @@ static func style_button(b: Button, focusable: bool = true) -> Button:
 	if b.has_node("NewCityBadge"):
 		_fit_button_badge(b)
 	Motion.button_feedback(b)
+	if b.has_meta("manuscript"):
+		preload("res://game/minigames/atelier.gd").dress(b)
 	return b
 
 

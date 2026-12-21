@@ -26,9 +26,9 @@ func check(condition: bool, msg: String) -> void:
 func shot(id: String) -> void:
 	if not capture: return
 	await create_timer(.8).timeout
-	await RenderingServer.frame_post_draw
+	RenderingServer.force_draw(false)
 	DirAccess.make_dir_recursive_absolute("res://build/playtest/minigames")
-	root.get_texture().get_image().save_png("res://build/playtest/minigames/"+id+".png")
+	check(root.get_texture().get_image().save_png("res://build/playtest/minigames/"+id+".png") == OK,"capture "+id)
 
 func settle_motion() -> void:
 	if not capture: return
@@ -74,6 +74,8 @@ func enter(city: String) -> void:
 	if capture: await create_timer(.5).timeout
 	await process_frame
 	check(main._top_modal() == table, "game owns modal")
+	check(table.score.track_id == ("quay" if city == "kinsay" else city),"local music "+city)
+	if capture: check(table.score.playing and table.score.stream.loop_end > 0,"looping "+city)
 	check(table.title.text.begins_with(I18n.t(Games.entry(city))),"localized table")
 
 func _run() -> void:
@@ -102,11 +104,18 @@ func _run() -> void:
 		await settle_motion()
 		press("Tip")
 		check(table.advice.visible and table.model.dice.turn == 0,"advice is optional")
-		check(table.model.promised == 0,"optional delivery accepted")
+		check(table.model.promised == 0 and table.board.promised == 0,"delivery marked on the chosen ship")
+		if locale == "zh": await shot("promised")
 		await click_button(table.actions.get_node("Flip"))
 		await settle_motion()
 		await click_button(table.actions.find_child("Ship0",true,false))
 		check(table.model.dice.flipped,"flip spent")
+		# Simulate a rapid second click during the first pair's flight, even headless.
+		table.board.progress = .1
+		table._pick(1)
+		table._load_ship(2)
+		check(table.board.selected == 0 and table.model.dice.turn == 1,"no new selection or load during delivery")
+		table.board.stop_motion()
 		for i in [1,2,0,2,1]:
 			await settle_motion()
 			press("Ship%d"%i)
@@ -120,6 +129,11 @@ func _run() -> void:
 		for i in 3:
 			await settle_motion()
 			press("Ship%d"%i)
+			if i == 0:
+				table.board.progress = .1
+				table._flip()
+				check(not table.board.flip,"no flip during delivery")
+				table.board.stop_motion()
 		await settle_motion()
 		table.guide.pressed.emit()
 		table.close()
@@ -148,6 +162,17 @@ func _run() -> void:
 		var before: int = main.state.coins
 		for level in 3:
 			press("Shift%d"%level)
+			if level == 0:
+				var q = table.model.quay
+				var start: Vector2i = q.porter
+				var click := InputEventMouseButton.new()
+				click.position = table.board._position(start+Vector2i.UP)*table.board.size/Vector2(520,436)
+				click.pressed = true
+				click.button_index = MOUSE_BUTTON_LEFT
+				table.board._gui_input(click)
+				check(q.porter == start+Vector2i.UP,"tap neighbouring plank")
+				press("Undo")
+				check(q.porter == start,"undo direct step")
 			press("Hint")
 			check(table.move_hint.visible,"hint is visible")
 			if level == 2: await shot("quay-"+locale)

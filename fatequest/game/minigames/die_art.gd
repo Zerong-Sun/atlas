@@ -46,7 +46,7 @@ static func roll(canvas: Control, center: Vector2, side: float, face: int,
 		if sign_z < 0: number = 7-number
 		canvas.draw_set_transform_matrix(base * Transform2D(x,y,point))
 		var box := Rect2(-side*.5,-side*.5,side,side)
-		canvas.draw_rect(box,tint.darkened(.36*(1-absf(normal.z))))
+		canvas.draw_texture_rect(preload("res://assets/minigames/atelier/bone.svg"),box,false,tint.darkened(.36*(1-absf(normal.z))))
 		canvas.draw_rect(box,INK,false,1.2)
 		canvas.draw_rect(box.grow(-3),Color(1,1,1,.48),false,1)
 		for dot: int in PIPS[number]:

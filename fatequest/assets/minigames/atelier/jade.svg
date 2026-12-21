@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="120" viewBox="0 0 104 60">
+<defs><radialGradient id="jade" cx="34%" cy="23%" r="79%"><stop offset="0.00" stop-color="#fffff5"/><stop offset="0.20" stop-color="#dfecce"/><stop offset="0.40" stop-color="#a9c59f"/><stop offset="0.60" stop-color="#88aa88"/><stop offset="0.80" stop-color="#436f61"/><stop offset="1.00" stop-color="#89a580"/></radialGradient></defs>
+<path d="M4 33Q3 20 19 13T45 5Q63 5 70 7T93 17Q108 31 93 45 85 54 63 56T19 53Q4 51 4 33Z" fill="url(#jade)" stroke="#4d5039" stroke-width="1.6"/>
+<path d="M13 29Q15 23 24 20T42 12Q21 10 13 29M71 49q15 0 20-12Q81 47 71 49" fill="#fffdeb" opacity=".8"/>
+<path d="M26 51L31 46 22 40Q20 29 12 26M86 14L74 21V26L68 35L71 42" fill="none" stroke="#4c8165" opacity=".45"/>
+</svg>

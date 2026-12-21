@@ -33,7 +33,7 @@ var _ritual_tween: Tween
 func _ready() -> void:
 	set_process(false)
 	custom_minimum_size = Vector2(620, 430)
-	var paper := Palette.panel_style()
+	var paper := Panels.card_style("book")
 	paper.content_margin_left = 30
 	paper.content_margin_right = 30
 	paper.content_margin_top = 26

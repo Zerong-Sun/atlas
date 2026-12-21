@@ -114,7 +114,7 @@
 - [《触乐》对《咩咩启示录》的介绍](https://www.chuapp.com/article/288831.html)描述了距骨骰的同列消除和同点加分。[大都会艺术博物馆](https://www.metmuseum.org/art/collection/search/249805)记录了古代羊、山羊距骨的投掷与接取玩法。没有查到三列消除计分直接源于古代规则的证据。本作的分骰、载重和争船是原创设计，港口故事是虚构的。
 - GitHub 对照项目包括 [Godot 骰局习作](https://github.com/kimalysha93/knucklebones)、[塔罗练习项目](https://github.com/jlauky/tarot-trainer) 和 [Godot 推箱子](https://github.com/zurkon/sokoban)。用于选题和机制对照，未引入这些仓库的代码、地图或素材。
 - 规则见 [分骰](../core/minigames/harbor_dice.gd)、[搬仓](../core/minigames/quay.gd)、[六地委托](../core/minigames/city_trial.gd)、[研习](../core/divination/challenge_engine.gd)。城市共用 [入口与结算](../core/minigames/city_games.gd)、[操作面板](../game/minigames/city_table.gd) 、[棋盘绘制](../game/minigames/table.gd) 和 [委托器具](../game/minigames/job_art.gd)。
-- 美术使用[五件 CC0 馆藏图像及来源](../assets/minigames/SOURCES.md)，沿用各地城景、导师、牌库、驼、船、绸包和旅人图标，新增代码绘制的骰面、船舱、珍珠、木板和箱子。声音由 [原创配乐脚本](../tools/score_minigames.py) 生成 11 条循环和 6 种动作音，接入 Music / SFX。中英文文本见 [中文](../content/story/div-challenges/zh.md) 和 [英文](../content/story/div-challenges/en.md)。
+- 美术使用[五件 CC0 馆藏图像及来源](../assets/minigames/SOURCES.md)，沿用各地城景、导师、牌库、驼、船、绸包和旅人图标，新增代码绘制的骰面、船舱、珍珠、木板和箱子。声音由 [原创配乐脚本](../tools/score_minigames.py) 生成 34 条循环和 6 种动作音，接入 Music / SFX。中英文文本见 [中文](../content/story/div-challenges/zh.md) 和 [英文](../content/story/div-challenges/en.md)。
 - [规则测试](../tests/test_minigames.gd) 用每港同一组 200 个种子比较固定取第一骰、依次装船与看载重择骰两种打法。前者胜 111、和 94、负 395，后者胜 399、和 106、负 95。脚本只说明策略影响结果，真人胜率、音乐听感与长期经济仍待试玩。
 - 在 fatequest 下使用 `node tools/test/run_isolated_godot.mjs tests/run_tests.gd` 检查规则，使用 `node tools/test/run_isolated_godot.mjs --gui tests/smoke_city_games.gd` 在隔离存档下复现图片。输出在 build/playtest/minigames。
 - 用 `node tools/test/run_isolated_godot.mjs --gui tests/smoke_city_jobs.gd` 检查 18 关的中英文按钮、首通和重玩，换用 `tests/audit_city_jobs.gd` 看六地实机连演，含限时应歌。用 `node tools/test/run_isolated_godot.mjs tests/smoke_divination_challenges.gd` 通过界面逐项核对 24 项研习。
@@ -130,3 +130,33 @@
 | 搬仓 | 45.8 / 125.1 | 20.0 / 67.3 |
 
 换客和搬仓的长停顿缩短。骰局 P95 降低，最慢一帧反而多了约 8 毫秒。仍会偶发掉帧，不能据此保证稳定 60 帧。脚本走已知解，无法代替新玩家的无提示试玩。
+
+## 手稿版画面与配乐
+
+[打开实机画册与试听页](../build/playtest/minigames.html) · [研习目录](../build/playtest/unified/annex.png) · [素材与年代说明](../assets/minigames/SOURCES.md)
+
+桌面取各地城景和导师场景，画在《远行之书》的浅色纸纹上。边角用地方题花，纸签与正文沿用主界面的卷首和行记字体。高对比模式撤去底画，减弱动态时保留选择、计数和命中提示。
+
+| 城市玩法 | 器物和动作 | 配乐文件名 |
+|---|---|---|
+| 三船骨骰 | 三港船图、骨面翻转、装船投影、珠串、金边和托付花记 | venice、zayton、ormus |
+| 运河搬仓 | 赵雍山水上的木栈桥和茶箱，可点相邻位置走一步或推箱 | quay |
+| 巷中追驼 | 山石、铜钱路标、驼队与旅人，白圈标出冲刺落脚处 | chase |
+| 封口叫价 | 绸包与验货书信。点绸包聚焦验货，按验货按钮才扣筹码 | bid |
+| 釉砖补缺 | 砖面绕花心升起转动，通路变青，序号保持正向 | tile |
+| 河滩辨玉 | 河石分盘，秤杆转动，秤盘保留上一次称量的石号 | jade |
+| 礁道引航 | 潮位签、海纹、礁石与珠标，悬停可看航向 | reef |
+| 隔船应歌 | 双排鼓面和拍线。开始应歌时让出配乐，保留领唱与击拍声 | echo |
+
+24 项研习均在研习目录配有独立图记。乐曲名与方法 ID 一致，塔罗用 reading。器具和键盘按钮走同一次判定。离开游戏时停止专曲并恢复环境音乐。所有声音走现有 Music 和 SFX 总线。
+
+在已导入资源的 fatequest 目录执行下列命令，重新生成本机画册。生成器检查 32 张截图与 34 份不同的波形文件，页面离线引用原图和音频。
+
+```sh
+mkdir -p build/playtest
+python3 tools/validate/playtest_local.py --windowed --timeout 220 tests/smoke_city_games.gd tests/smoke_city_jobs.gd tests/smoke_divination_annex.gd
+FATEQUEST_CAPTURE_CHALLENGES=1 python3 tools/validate/playtest_local.py --windowed --timeout 220 tests/smoke_divination_challenges.gd
+node tools/validate/minigame_gallery.mjs
+```
+
+手稿版窗口采样与测试条件见[六维验收与修复清单](MINIGAMES_QA.md#手稿版窗口采样)。

@@ -2,6 +2,7 @@ extends Control
 
 signal changed
 const Games = preload("res://core/minigames/city_games.gd")
+const Leaf = preload("res://game/minigames/atelier.gd")
 const Table = preload("res://game/minigames/table.gd")
 const Score = preload("res://game/minigames/score.gd")
 var model: Games
@@ -33,7 +34,7 @@ func _ready() -> void:
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	add_child(score)
 	var shade := ColorRect.new()
-	shade.color = Color("121923bb")
+	shade.color = Palette.scrim_color()
 	shade.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	add_child(shade)
 	var center := CenterContainer.new()
@@ -47,15 +48,16 @@ func _ready() -> void:
 	paper.add_child(column)
 	var header := HBoxContainer.new()
 	column.add_child(header)
-	title = Panels.label("",22,Palette.accent())
+	header.add_child(Leaf.Art.emblem(58))
+	title = Panels.label("",25,Palette.accent())
 	title.add_theme_font_override("font",Panels.title_font())
 	title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	title.size_flags_horizontal = SIZE_EXPAND_FILL
 	header.add_child(title)
 	guide = Panels.translated_button("games.guide",_rules)
-	header.add_child(guide)
+	header.add_child(Leaf.dress(guide))
 	close_button = Panels.translated_button("games.close",close)
-	header.add_child(close_button)
+	header.add_child(Leaf.dress(close_button))
 	column.add_child(Panels.rule())
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation",18)
@@ -63,7 +65,8 @@ func _ready() -> void:
 	row.add_child(board)
 	board.picked.connect(_pick)
 	board.loaded.connect(_load_ship)
-	board.job_pressed.connect(_job_act)
+	board.job_pressed.connect(_touch_job)
+	board.stepped.connect(_move)
 	set_process(false)
 	scroll.follow_focus = true
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
@@ -79,11 +82,13 @@ func _ready() -> void:
 	landscape.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	landscape.size_flags_vertical = SIZE_EXPAND_FILL
 	landscape.mouse_filter = MOUSE_FILTER_IGNORE
+	Leaf.mask(landscape)
+	landscape.set_meta("decorative_panel_art",true)
 	sidebar.add_child(landscape)
 	resized.connect(_fit)
 
 func _fit() -> void:
-	var width := clampf(size.x-90,540,956)
+	var width := clampf(size.x-90,540,1016)
 	var side := minf(520,width*.52)
 	board.custom_minimum_size = Vector2(side,side*436/520)
 	board.size_flags_vertical = SIZE_SHRINK_CENTER
@@ -99,6 +104,8 @@ func open(state: WorldState, executor: EffectExecutor) -> void:
 		landscape.texture = load("res://assets/art/scene-%s.webp" % PLATES[state.city])
 	else:
 		landscape.texture = load("res://assets/art/city-%s-entry.webp"%state.city)
+	landscape.visible = not UiScale.high_contrast
+	board.set_scene(landscape.texture,state.city)
 	effects = executor
 	title.text = I18n.t(Games.entry(world.city)) + "   ·   " + I18n.t("city."+world.city+".name")
 	show()
@@ -120,7 +127,10 @@ func _line(copy: String, highlight := false) -> Label:
 
 func _button(id: String, copy: String, cb: Callable, primary := false, parent: Container = null) -> Button:
 	var b := Panels.primary_button(copy,cb) if primary else Panels.styled_button(copy,cb)
+	Leaf.dress(b)
 	b.name = id
+	if copy in ["↑","←","↓","→","↗","↘","↑↑","←←","↓↓","→→"]:
+		Leaf.direction(b,copy)
 	b.add_theme_font_size_override("font_size",16)
 	b.size_flags_horizontal = SIZE_EXPAND_FILL
 	(parent if parent else actions).add_child(b)
@@ -133,6 +143,7 @@ func _row() -> HBoxContainer:
 
 func _clear() -> void:
 	phase = ""
+	board.live = false
 	guide.visible = false
 	board.illustrate = false
 	board.show_pair = false
@@ -260,6 +271,7 @@ func _on_turn() -> bool:
 func _turn() -> void:
 	_clear()
 	phase = "turn"
+	board.live = true
 	board.show_pair = true
 	var d := model.dice
 	var caption := _t("practice")
@@ -316,21 +328,23 @@ func _advise() -> void:
 	scroll.ensure_control_visible.call_deferred(advice)
 
 func _pick(i: int) -> void:
-	if not _on_turn() or i == board.selected: return
+	if not _on_turn() or board.delivering() or i == board.selected: return
 	board.stop_motion()
 	board.selected = i
+	board.animate("select",.16)
 	board.flip = false
 	_preview()
 
 func _flip() -> void:
-	if not _on_turn() or model.dice.flipped: return
+	if not _on_turn() or board.delivering() or model.dice.flipped: return
 	board.flip = not board.flip
+	score.hit("tick")
 	board.animate("flip",.24)
 	_preview()
 
 func _load_ship(i: int) -> void:
 	if not _on_turn(): return
-	if board.action == "load" and board.progress < .45: return
+	if board.delivering(): return
 	var spare := model.dice.pair[1-board.selected]
 	var reply := model.dice.play(board.selected,i,board.flip)
 	if reply < 0: return
@@ -354,6 +368,7 @@ func _quay() -> void:
 	_clear()
 	var q := model.quay
 	phase = "quay"
+	board.live = true
 	move_label = _line("",true)
 	_line(_t("quay%d"%q.level))
 	_line(_t("quay_rules"))
@@ -552,6 +567,7 @@ func _job_render(focus := -1) -> void:
 	var game := model.trial
 	var s := game.s
 	phase = "job"
+	board.live = true
 	_line(_j(game.kind+str(game.level)),true)
 	_line(_j(game.kind+"_rule"))
 	match game.kind:
@@ -571,7 +587,13 @@ func _job_render(focus := -1) -> void:
 			var row: HBoxContainer
 			for i in (9 if game.kind == "tile" else s.pans.size()):
 				if i%3 == 0: row = _row()
-				var tag := " ↻" if game.kind == "tile" else _j(["off","left","right"][s.pans[i]])
+				if game.kind == "tile":
+					var tile := _job_button(row,i,str(i+1))
+					tile.icon = Leaf.ROSE
+					tile.expand_icon = true
+					tile.add_theme_constant_override("icon_max_width",22)
+					continue
+				var tag := _j(["off","left","right"][s.pans[i]])
 				if s.get("guess",false): tag = _j("pick")
 				_job_button(row,i,str(i+1)+" "+tag)
 			if game.kind == "jade":
@@ -618,6 +640,17 @@ func _job_undo() -> void:
 	board.job_art.previous = {}
 	_job_render()
 
+func _touch_job(index: int) -> void:
+	if phase != "job" or not visible: return
+	# Looking at a lot must never silently spend the inspection fee.
+	if model.trial.kind == "bid":
+		var inspect := actions.find_child("Play4",true,false) as Button
+		if inspect and not inspect.disabled:
+			inspect.grab_focus()
+			board.animate("inspect",.35)
+		return
+	_job_act(index)
+
 func _job_act(index: int) -> void:
 	if phase != "job" or not visible: return
 	var game := model.trial
@@ -632,7 +665,7 @@ func _job_act(index: int) -> void:
 		score.hit("glaze" if game.kind in ["tile","jade"] else "slide")
 		board.job_art.previous = old
 		board.job_art.selected = index
-		board.animate("job",.20)
+		board.animate("job",.36 if game.kind == "jade" else .24)
 	if game.status != "play": _job_finish()
 	elif game.kind == "echo" and not game.s.manual and old.clock >= 0: board.queue_redraw()
 	else: _job_render(index)
@@ -650,7 +683,7 @@ func _process(dt: float) -> void:
 	if game.status != "play":
 		_job_finish()
 		return
-	if old != at and at == 8: _job_render(10)
+	if old < 8 and at >= 8: _job_render(10)
 	var sound := floori(game.s.clock/period-.5)
 	if last_sound != sound and (sound < 8 or not game.s.manual):
 		score.hit("call" if sound < 8 and Games.Trial.RHYTHMS[game.level][sound]=="1" else "tick")

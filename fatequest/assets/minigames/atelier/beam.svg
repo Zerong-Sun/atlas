@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="64" viewBox="0 0 328 32">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ecbd79"/><stop offset="0.33" stop-color="#c18d53"/><stop offset="0.67" stop-color="#dca264"/><stop offset="1.00" stop-color="#a16a40"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffe696"/><stop offset="0.25" stop-color="#c58c37"/><stop offset="0.50" stop-color="#86541e"/><stop offset="0.75" stop-color="#f8d98c"/><stop offset="1.00" stop-color="#8b5829"/></linearGradient></defs>
+<path d="M3 10Q13 3 22 12L145 7L164 2L182 7L303 12Q315 2 325 10Q329 30 312 25L304 18L190 22Q164 35 138 22L26 18Q15 32 5 24Z" stroke="#613c1c" stroke-width="2" fill="url(#gold)"/>
+<path d="M44 12v8" stroke="#542f16" stroke-width="1.5"/>
+<path d="M56 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M68 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M80 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M92 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M104 12v8" stroke="#542f16" stroke-width="1.5"/>
+<path d="M116 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M128 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M140 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M152 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M164 12v8" stroke="#542f16" stroke-width="1.5"/>
+<path d="M176 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M188 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M200 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M212 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M224 12v8" stroke="#542f16" stroke-width="1.5"/>
+<path d="M236 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M248 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M260 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M272 12v4" stroke="#542f16" stroke-width="1.5"/>
+<path d="M284 12v8" stroke="#542f16" stroke-width="1.5"/>
+</svg>

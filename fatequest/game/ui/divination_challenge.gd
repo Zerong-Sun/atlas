@@ -3,6 +3,7 @@ extends VBoxContainer
 signal completed
 signal abandoned(had_mistakes: bool)
 const Challenge = preload("res://core/divination/challenge_engine.gd")
+const Leaf = preload("res://game/minigames/atelier.gd")
 const Art = preload("res://game/ui/lesson_art.gd")
 const Mentor = preload("res://game/ui/lesson_mentor.gd")
 const Board = preload("res://game/ui/challenge_board.gd")
@@ -27,10 +28,10 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	if not engine.configure(config, rng):
 		push_error("Invalid divination challenge")
 		return
-	if engine.kind == "reading":
-		var score := preload("res://game/minigames/score.gd").new()
-		add_child(score)
-		score.begin("reading")
+	var score := preload("res://game/minigames/score.gd").new()
+	score.name = "LessonMusic"
+	add_child(score)
+	score.begin("reading" if engine.kind == "reading" else Art.method(config))
 	add_theme_constant_override("separation", 8)
 	_progress = _label("")
 	add_child(_progress)
@@ -68,7 +69,11 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	row.add_child(_controls)
 	_dialogue_panel = PanelContainer.new()
 	var bubble := Palette.panel_style()
-	if not UiScale.high_contrast: bubble.bg_color = Palette.PANEL
+	if not UiScale.high_contrast:
+		bubble.bg_color = Color("e6c89046")
+		bubble.set_corner_radius_all(0)
+		bubble.set_border_width_all(0)
+		bubble.border_width_left = 3
 	bubble.border_color = Palette.edge()
 	bubble.content_margin_top = 7
 	bubble.content_margin_bottom = 7
@@ -139,7 +144,7 @@ func _button(parent: Node, text: String, action: String, index: int = 0) -> Butt
 		button.icon = Art.prop(sprite)
 		button.expand_icon = true
 		button.add_theme_constant_override("icon_max_width", 27)
-	parent.add_child(button)
+	parent.add_child(Leaf.dress(button))
 	return button
 
 func _grid(columns: int) -> GridContainer:
@@ -202,6 +207,17 @@ func _render() -> void:
 					elif i in s.checkpoints: mark = "◆"+str(s.checkpoints.find(i)+1) if engine.variant == "gates" else "◆"
 				elif i in s.selected: mark = "●"
 				var b := _button(grid, mark, "cell", i)
+				if engine.kind == "route":
+					var sprite := ""
+					if i in s.blocked: sprite = "mountain"
+					elif i == s.path.back(): sprite = "traveler"
+					elif i == s.goal: sprite = "destination"
+					elif i in s.checkpoints: sprite = "waypoint"
+					if not sprite.is_empty():
+						b.icon = Art.prop(sprite)
+						b.expand_icon = true
+						b.add_theme_constant_override("icon_max_width",22)
+						b.text = mark.trim_prefix("◆") if sprite == "waypoint" else ""
 				b.tooltip_text = _t("cell") % (i + 1) + " · " + mark
 				if engine.kind == "trace": b.disabled = s.preview or engine.status != "active"
 				elif not engine.legal_step(i): b.disabled = true

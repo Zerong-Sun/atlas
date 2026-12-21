@@ -30,6 +30,14 @@ func _init() -> void:
 	main._open_divination_annex()
 	await process_frame
 	var cards_ok: bool = main._annex_view._grid.get_child_count() == 24
+	for card in main._annex_view._grid.get_children():
+		var stamp = card.find_child("Instrument",true,false)
+		cards_ok = cards_ok and stamp != null and stamp.texture != null
+	if DisplayServer.get_name() != "headless":
+		await create_timer(.55).timeout
+		RenderingServer.force_draw(false)
+		DirAccess.make_dir_recursive_absolute("res://build/playtest/unified")
+		cards_ok = cards_ok and root.get_texture().get_image().save_png("res://build/playtest/unified/annex.png") == OK
 	var era_block_ok: bool = not main.divination_catalog.available_in_journey("tarot", "era-1292")
 	main._practice_annex_method("tarot")
 	await process_frame

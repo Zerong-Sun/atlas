@@ -4,6 +4,7 @@ extends Control
 ## buttons as keyboard input, so decoration cannot bypass challenge rules.
 signal interacted(action: String, index: int)
 signal inspected(index: int)
+const Leaf = preload("res://game/minigames/atelier.gd")
 const Art = preload("res://game/ui/lesson_art.gd")
 const SilkBack := preload("res://assets/minigames/1977.14.jpg")
 var _effect := 0.0
@@ -14,10 +15,11 @@ var _previous: Dictionary = {}
 var _hover := Vector2(-100, -100)
 var _effect_tween: Tween
 var engine: RefCounted
-const GOLD := Palette.GOLD
-const INK := Color("e6dcc6")
-const BLUE := Color("a1add6")
-const MUTED := Color("9f9b91")
+const GOLD := Color("803c21")
+const INK := Palette.INK
+const BLUE := Color("243f62")
+const MUTED := Color("513d2d")
+var _culture := ""
 var _font: Font
 var _requests: Array[String] = []
 var _faces: Dictionary = {}
@@ -55,6 +57,9 @@ func _ready() -> void:
 	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	mouse_exited.connect(func(): _hover = Vector2(-100, -100); queue_redraw())
 	tooltip_text = I18n.t("lesson.stage.direct")
+	if engine != null:
+		Leaf.surface(self,Art.scene(engine.config))
+		_culture = Art.culture(engine.config)
 
 func _text(at: Vector2, value: String, color: Color = INK, font_size: int = 16) -> void:
 	draw_string(_font, at, value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, color)
@@ -65,12 +70,7 @@ func _t(key: String) -> String:
 func _draw() -> void:
 	if engine == null or engine.state.is_empty(): return
 	_font = get_theme_default_font()
-	var background := Color("28283b")
-	if engine.kind in ["parity", "numbers", "cycle"]: background = Color("352e26")
-	if engine.kind in ["memory", "draft", "cast"]: background = Color("28283b")
-	draw_style_box(_panel(background), Rect2(Vector2.ZERO, size))
-	var cloth := Art.texture("table")
-	if cloth != null: draw_texture_rect_region(cloth, Rect2(Vector2.ZERO, size), Rect2(Vector2(160, 160), cloth.get_size() - Vector2(320, 320)))
+	Leaf.binding(self,size,_culture)
 	var s: Dictionary = engine.state
 	var center := Vector2(size.x * 0.5, 132)
 	match engine.kind:
@@ -79,14 +79,14 @@ func _draw() -> void:
 				_prop(Art.instrument(engine.config), Rect2(center - Vector2(64, 105), Vector2(128, 112)))
 			else:
 				for i in s.coins.size():
-					var point := Vector2(64 + i * 95, 51)
+					var point := Vector2(175 + (i - (s.coins.size()-1)*.5)*95, 54)
 					var sprite := "block_flat" if int(s.coins[i]) == 0 else "block_curved"
 					if engine.config.variant != "blocks": sprite = "coin_heads" if int(s.coins[i]) == 0 else "coin_tails"
 					_prop(sprite, Rect2(point - Vector2(36, 36), Vector2(72, 72)), 1.0, _effect_action == "cast")
 					var face := _t("flat" if int(s.coins[i]) == 0 else "curved") if engine.config.variant == "blocks" else str(int(s.coins[i]) + 2)
-					_text(point + Vector2(-14, 50), face, INK, 17)
+					draw_string(_font,point+Vector2(-44,48),face,HORIZONTAL_ALIGNMENT_CENTER,88,16,INK)
 			if engine.config.variant != "blocks":
-				_text(Vector2(18, 115), _t("line_chart"), MUTED, 13)
+				_text(Vector2(18, 124), _t("line_chart"), MUTED, 13)
 				for i in 6:
 					var y := 238.0 - i * 19.0
 					_text(Vector2(20, y + 4), str(i + 1), MUTED, 12)
@@ -96,7 +96,9 @@ func _draw() -> void:
 						var changed := value in [6, 9]
 						_line(Vector2(185, y), (value % 2 == 0) if changed else (value % 2 == 1), BLUE)
 						if changed: _text(Vector2(147, y + 4), "*", GOLD, 18)
-					else: draw_line(Vector2(48, y), Vector2(115, y), Color("52605a"), 1)
+					else:
+						for start in [48,185]:
+							draw_line(Vector2(start,y),Vector2(start+67,y),Palette.EDGE,1)
 			else:
 				for i in engine.records.size():
 					_text(Vector2(24, 135 + i * 30), "%d  %s" % [i + 1, _t("block%d" % int(engine.records[i].answer))], GOLD, 16)
@@ -113,21 +115,24 @@ func _draw() -> void:
 				_text(Vector2(190, y + 4), "=", MUTED)
 				_dots(Vector2(253, y), int(s.cells[i]), BLUE)
 		"rings":
-			_prop("astrolabe", Rect2(center - Vector2(125, 125), Vector2(250, 250)), 0.65)
+			_prop("astrolabe", Rect2(center - Vector2(125, 125), Vector2(250, 250)), 0.58)
 			for i in 12:
 				var point := center + Vector2.UP.rotated(i * TAU / 12.0) * 106
-				_text(point + Vector2(-7, 5), str(i + 1), MUTED, 13)
+				draw_texture_rect(Leaf.PEARL,Rect2(point-Vector2.ONE*10,Vector2.ONE*20),false)
+				draw_string(_font,point+Vector2(-10,4),str(i+1),HORIZONTAL_ALIGNMENT_CENTER,20,12,INK)
 			for i in 3:
 				var radius := 36.0 + i * 26
-				draw_arc(center, radius, 0, TAU, 96, GOLD.darkened(0.55), 1.5, true)
+				draw_arc(center, radius, 0, TAU, 96, Color("77421d"), 1.5, true)
 				var target := center + Vector2.UP.rotated(int(s.target[i]) * TAU / 12.0) * radius
 				var angle := int(s.rings[i]) * TAU / 12.0
 				if _effect > 0 and _effect_action in ["left", "right"] and _previous.has("rings"):
 					angle = lerp_angle(int(_previous.rings[i]) * TAU / 12.0, angle, 1.0 - _effect)
 				var current := center + Vector2.UP.rotated(angle) * radius
-				draw_arc(target, 7, 0, TAU, 24, GOLD, 2, true)
+				draw_arc(target,8,0,TAU,28,Color("fff6d7"),4,true)
+				draw_arc(target,8,0,TAU,28,GOLD,2,true)
 				draw_line(center, current, BLUE, 2, true)
-				draw_circle(current, 5, BLUE)
+				draw_texture_rect(Leaf.PEARL,Rect2(current-Vector2.ONE*6,Vector2.ONE*12),false,Color("719ad1"))
+			Leaf.Art.flower(self,center,_culture,.9)
 			_text(Vector2(15, 253), "○ " + _t("goal") + "    • " + _t("current"), MUTED, 13)
 		"route":
 			_prop("terrain_map", Rect2(13, 6, size.x - 26, 246), 0.55)
@@ -140,11 +145,15 @@ func _draw() -> void:
 					_prop("waypoint", Rect2(p - Vector2(16, 20), Vector2(32, 40)))
 				if cell == int(s.goal): _prop("destination", Rect2(p - Vector2(21, 22), Vector2(42, 44)))
 			for i in range(1, s.path.size()): draw_line(_grid_point(int(s.path[i - 1])), _grid_point(int(s.path[i])), GOLD, 3, true)
-			draw_circle(_grid_point(int(s.path.back())), 7, GOLD)
-			_prop("traveler", Rect2(_grid_point(int(s.path.back())) - Vector2(16, 21), Vector2(32, 42)))
+			var traveler := _grid_point(int(s.path.back()))
+			if _effect > 0 and _effect_action == "cell" and _previous.has("path") and _effect_code != "round":
+				var origin := _grid_point(_previous.path.back())
+				traveler = traveler.lerp(origin,smoothstep(0,1,_effect))
+				traveler.y -= 5*sin(_effect*PI)
+			_prop("traveler",Rect2(traveler-Vector2(16,21),Vector2(32,42)))
 		"memory":
 			for i in 8:
-				var p := Vector2(20 + (i % 4) * 77, 22 + (i / 4) * 118)
+				var p := Vector2(26 + (i % 4) * 78, 22 + (i / 4) * 118)
 				var revealed: bool = s.preview or i in s.open or i in s.matched
 				var runic: bool = engine.config.variant == "runes"
 				var sprite := "rune_back" if runic else "card_back"
@@ -152,19 +161,20 @@ func _draw() -> void:
 				_prop(sprite, Rect2(p, Vector2(61, 100)), 1.0, _effect_action == "cell" and _effect_index == i)
 				if revealed and not runic:
 					_prop(Art.DREAMS[int(s.cards[i])], Rect2(p + Vector2(9, 26), Vector2(43, 52)), 1.0, _effect_action == "cell" and _effect_index == i)
-				_text(p + Vector2(5, 13), str(i + 1), INK if runic or not revealed else Color("483822"), 12)
+				_text(p + Vector2(-5, 13), str(i + 1), INK, 12)
 				if i in s.matched: draw_arc(p + Vector2(49, 88), 5, 0, TAU, 20, BLUE, 2, true)
 		"trace":
 			_prop(Art.instrument(engine.config), Rect2(center - Vector2(122, 122), Vector2(244, 244)), 0.75)
 			for cell in 25:
 				var p := _grid_point(cell)
-				draw_circle(p, 2, Color("b5b6a2"))
+				draw_circle(p,3.5,Color("fff0cc"))
+				draw_circle(p,2,INK)
 				if not s.preview and cell in s.selected:
 					draw_circle(p, 8, BLUE)
-					draw_arc(p, 12, 0, TAU, 24, INK, 2, true)
+					draw_arc(p, 11, 0, TAU, 24, Color("fff3cb"), 2, true)
 				if s.preview and cell in s.source:
 					draw_circle(p, 7, GOLD)
-					draw_arc(p, 11, 0, TAU, 24, GOLD.darkened(0.3), 1, true)
+					draw_arc(p, 10, 0, TAU, 24, Color("fff3cb"), 2, true)
 			if engine.variant == "palm":
 				var line: Array = s.source if s.preview else s.selected
 				for i in range(1,line.size()): draw_line(_grid_point(line[i-1]),_grid_point(line[i]),GOLD,3,true)
@@ -180,8 +190,11 @@ func _draw() -> void:
 				var lift := 1.0 if slot >= 0 else 0.0
 				if _effect_action == "cell" and i == _effect_index:
 					lift = lerpf(1.0 if i in _previous.get("selected",[]) else 0.0,lift,1.0-pow(_effect,5))
-				rect.position.y -= lift*12
-				if slot >= 0: draw_rect(rect.grow(3),GOLD,false,3)
+				var hover: bool = rect.grow(2).has_point(_hover) and not Motion.reduce_motion and engine.status == "active"
+				rect.position.y -= lift*12 + (5 if hover else 0)
+				if slot >= 0:
+					draw_rect(rect.grow(2),GOLD,false,2)
+					Leaf.Art.flower(self,Vector2(rect.get_center().x,22),_culture,.85)
 				_turn_card(img,rect,t)
 				if t < .5: continue
 				var x := rect.position.x
@@ -198,7 +211,7 @@ func _draw() -> void:
 			var totals: Array = engine.totals()
 			for i in 4:
 				var p := Vector2(22 + (i % 2) * 153, 20 + (i / 2) * 119)
-				draw_style_box(_panel(Color("3d3c52")), Rect2(p, Vector2(134, 102)))
+				Leaf.relief(self,Leaf.LABEL,Rect2(p,Vector2(134,102)))
 				_emblem(p + Vector2(104, 49), i)
 				_text(p + Vector2(12, 28), labels[i], GOLD, 18)
 				_text(p + Vector2(18, 70), "%d / %d" % [int(totals[i]), int(s.target[i])], BLUE if totals[i] == s.target[i] else INK, 25)
@@ -209,14 +222,14 @@ func _draw() -> void:
 				var destination := (i + int(s.offset)) % 5
 				var a := points[i]
 				var b := points[destination]
-				draw_line(a, b, GOLD.darkened(0.4), 2, true)
+				draw_line(a,b,Palette.EDGE,2,true)
 				var tip := a.lerp(b, 0.65)
 				var direction := (b-a).normalized()
 				draw_line(tip, tip - direction.rotated(0.5) * 10, GOLD, 2, true)
 				draw_line(tip, tip - direction.rotated(-0.5) * 10, GOLD, 2, true)
 			for i in 5:
-				_prop(Art.ELEMENTS[i], Rect2(points[i] - Vector2(30, 30), Vector2(60, 60)), 0.85)
-				_text(points[i] + Vector2(-22, -31), _t(["wood","fire","earth","metal","water"][i]), INK, 13)
+				_prop(Art.ELEMENTS[i], Rect2(points[i] - Vector2(27, 27), Vector2(54, 54)))
+				_text(points[i] + Vector2(-18, -27), _t(["wood","fire","earth","metal","water"][i]), INK, 13)
 				_text(points[i] + Vector2(-18, 40), "%d/%d" % [int(s.cells[i]), int(s.target[i])], BLUE, 16)
 		"numbers":
 			if engine.variant == "remainders":
@@ -226,43 +239,47 @@ func _draw() -> void:
 				var p := Vector2(65 + (i % 3) * 105, 95 + (i / 3) * 85)
 				_prop("number_tile", Rect2(p - Vector2(34, 34), Vector2(68, 68)), 0.85)
 				_text(p + Vector2(-10, 7), str(s.values[i]), Color("392c21"), 21)
-				if i in s.selected: draw_arc(p, 34, 0, TAU, 32, BLUE, 3, true)
+				if i in s.selected: Leaf.Art.flower(self,p+Vector2(19,-23),_culture,1.08)
 		"timing":
 			var angle: float = (engine.needle() - 0.5) * 0.4
 			draw_set_transform(center, angle if not Motion.reduce_motion else 0.0)
 			_prop("lot_tube", Rect2(-95, -128, 190, 212))
 			draw_set_transform(Vector2.ZERO)
 			var area := Rect2(22, 225, size.x - 44, 15)
-			draw_rect(area, Color("191a2e"))
-			draw_rect(Rect2(area.position.x + float(s.low) * area.size.x, 225, (float(s.high) - float(s.low)) * area.size.x, 15), GOLD)
+			draw_texture_rect(Leaf.LABEL,area.grow(5),false)
+			draw_rect(Rect2(area.position.x + float(s.low) * area.size.x, 225, (float(s.high) - float(s.low)) * area.size.x, 15), Color("d89d31"))
 			var x: float = 22 + engine.needle() * area.size.x
-			draw_line(Vector2(x, 216), Vector2(x, 246), BLUE, 4, true)
+			draw_line(Vector2(x,216),Vector2(x,246),BLUE,3,true)
+			Leaf.Art.flower(self,Vector2(x,216),_culture,.8)
 
 	# Ornament and gesture feedback live outside the readable instrument markings.
 	var hint_key := "rings_touch" if engine.kind == "rings" else ("draft_touch" if engine.kind == "draft" else "direct")
-	_text(Vector2(12, size.y - 10), I18n.t("lesson.stage.%s" % hint_key), MUTED, 11)
+	_text(Vector2(19, size.y - 16), I18n.t("lesson.stage.%s" % hint_key), MUTED, 11)
 	var target := action_at(_hover)
 	if not target.is_empty() and engine.status == "active":
-		draw_arc(_hover, 17, 0, TAU, 24, Color(GOLD, 0.8), 1.5, true)
+		Leaf.Art.flower(self,_hover+Vector2(10,9),_culture,.66)
 	if engine.kind != "reading" and _effect > 0 and not Motion.reduce_motion:
-		var color := BLUE if _effect_code not in ["wrong", "mismatch", "illegal"] else Color("dc906b")
+		var color := BLUE if _effect_code not in ["wrong", "mismatch", "illegal"] else Palette.RED
 		var p := Vector2(size.x * 0.5, 130)
 		if _effect_action == "cell" and engine.kind in ["route", "trace"]: p = _grid_point(_effect_index)
 		for i in 8:
 			var dust := p + Vector2.UP.rotated(i * TAU / 8.0) * (16 + (1.0 - _effect) * 45)
-			draw_circle(dust, 2.2 * _effect, Color(color, _effect * 0.8))
+			draw_line(dust, dust+Vector2.UP.rotated(i*TAU/8)*_effect*6, Color(color,_effect*.72),1.6,true)
 
 # Perspective divide on both vertical edges keeps the leading edge larger.
 func _turn_card(img: Texture2D, rect: Rect2, t: float) -> void:
 	var a := smoothstep(0,1,t)*PI
 	var w := absf(cos(a))
 	var z := sin(a)*.14
+	if t >= 1 and rect.has_point(_hover) and not Motion.reduce_motion and engine.status == "active":
+		z += clampf((_hover.x-rect.get_center().x)/rect.size.x,-.5,.5)*.085
 	var c := rect.get_center()-Vector2(0,10*sin(a))
 	var left := rect.size*.5/(1+z)
 	var right := rect.size*.5/(1-z)
 	var vertices := PackedVector2Array([c+Vector2(-w,-1)*left, c+Vector2(w,-1)*right,
 		c+Vector2(w,1)*right,c+Vector2(-w,1)*left])
-	draw_rect(Rect2(c-rect.size*Vector2(w,1)*.5+Vector2(2,4),rect.size*Vector2(w,1)),Color(0,0,0,.32))
+	Leaf.shade(self,c+Vector2(2,rect.size.y*.46+9*sin(a)),Vector2(rect.size.x*(.5+w),30),.52)
+	draw_rect(Rect2(c-rect.size*Vector2(w,1)*.5+Vector2(2,3),rect.size*Vector2(w,1)),Color("49250348"))
 	if w < .026:
 		draw_line(c-Vector2(0,left.y),c+Vector2(0,right.y),GOLD,2)
 		return
@@ -284,7 +301,14 @@ func _prop(name: String, rect: Rect2, opacity: float = 1.0, flip: bool = false) 
 		var original_width := area.size.x
 		area.size.x *= maxf(0.12, absf(cos(_effect * PI * 2)))
 		area.position.x += (original_width - area.size.x) * 0.5
-	draw_texture_rect(texture, area, false, Color(1, 1, 1, opacity))
+	var raise := 0.0
+	if not Motion.reduce_motion and engine.status == "active":
+		if area.has_point(_hover) and area.size.y < 150 and not action_at(_hover).is_empty(): raise = 3.0
+		if flip: raise += 9.0*sin(_effect*PI)
+	if area.size.y > 175 or opacity < .8:
+		draw_texture_rect(texture,area,false,Color(1,1,1,opacity))
+	else:
+		Leaf.relief(self,texture,area,raise,Color(1,1,1,opacity))
 
 func animate(action: String, index: int, code: String, previous: Dictionary) -> void:
 	if _effect_tween != null and _effect_tween.is_valid(): _effect_tween.kill()
@@ -323,7 +347,7 @@ func action_at(point: Vector2, reverse: bool = false) -> Dictionary:
 		"memory":
 			if s.preview: return {}
 			for i in 8:
-				if Rect2(20 + (i % 4) * 77, 22 + (i / 4) * 118, 61, 100).has_point(point): return {"action": "cell", "index": i}
+				if Rect2(26 + (i % 4) * 78, 22 + (i / 4) * 118, 61, 100).has_point(point): return {"action": "cell", "index": i}
 		"reading":
 			for i in 4:
 				if Rect2(10+i*82,30,82,214).has_point(point): return {"action": "cell", "index": i}
@@ -356,14 +380,6 @@ func _gui_input(event: InputEvent) -> void:
 func _grid_point(cell: int) -> Vector2:
 	return Vector2(size.x * 0.5 - 88 + (cell % 5) * 44, 42 + (cell / 5) * 44)
 
-func _panel(color: Color) -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.bg_color = color
-	style.set_corner_radius_all(9)
-	style.set_border_width_all(1)
-	style.border_color = GOLD.darkened(0.6)
-	return style
-
 func _line(point: Vector2, yang: bool, color: Color) -> void:
 	_prop("yang" if yang else "yin", Rect2(point + Vector2(0, -8), Vector2(68, 16)))
 	# A small state dot identifies the changed column without recoloring the art.
@@ -380,7 +396,7 @@ func _chain(s: Dictionary, labels: Array) -> void:
 	var at: int = s.start
 	for i in 3:
 		var p := Vector2(22,14+i*82)
-		draw_style_box(_panel(Color("3d3c52")),Rect2(p,Vector2(306,72)))
+		Leaf.relief(self,Leaf.LABEL,Rect2(p,Vector2(306,72)))
 		_text(p+Vector2(12,43),str(i+1),INK,18)
 		if i >= s.selected.size():
 			_text(p+Vector2(125,43),"· · ·",MUTED,22)
@@ -390,7 +406,7 @@ func _chain(s: Dictionary, labels: Array) -> void:
 			_emblem(p+Vector2(63+145*j,36),pair[j])
 			_text(p+Vector2(96+145*j,42),labels[pair[j]],INK,13)
 		var fits: bool = at == pair[0] and (i != 2 or pair[1] == s.end)
-		_text(p+Vector2(154,43),"→" if fits else "×",GOLD if fits else Color("ff8271"),22)
+		_text(p+Vector2(154,43),"→" if fits else "×",GOLD if fits else Palette.RED,22)
 		at = pair[1]
 
 func symbol_labels() -> Array[String]:

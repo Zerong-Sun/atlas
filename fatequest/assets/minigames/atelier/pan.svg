@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="168" viewBox="0 0 138 84">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ecbd79"/><stop offset="0.33" stop-color="#c18d53"/><stop offset="0.67" stop-color="#dca264"/><stop offset="1.00" stop-color="#a16a40"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffe696"/><stop offset="0.25" stop-color="#c58c37"/><stop offset="0.50" stop-color="#86541e"/><stop offset="0.75" stop-color="#f8d98c"/><stop offset="1.00" stop-color="#8b5829"/></linearGradient></defs>
+<path d="M69 4L4 60M69 4L134 60M69 4V62" stroke="#784719" stroke-width="2"/>
+<path d="M3 58Q65 45 135 58Q130 80 69 82Q10 80 3 58" fill="url(#gold)" stroke="#643612" stroke-width="1.75"/>
+<ellipse cx="69" cy="58" rx="64" ry="7" fill="#b67832" stroke="#f8d881" stroke-width="2"/><circle cx="69" cy="6" r="5" fill="url(#gold)" stroke="#61401e"/>
+</svg>

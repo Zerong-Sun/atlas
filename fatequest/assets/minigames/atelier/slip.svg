@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="76" viewBox="0 0 144 38">
+<defs><linearGradient id="paper" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#e9d7b2"/><stop offset="0.33" stop-color="#fff6e4"/><stop offset="0.67" stop-color="#f9edd6"/><stop offset="1.00" stop-color="#edd8b6"/></linearGradient></defs>
+<path d="M.6 4L5 2 138 1 143 5 142 34 139 36 6 36 1 33Z" fill="url(#paper)" />
+<path d="M1 12V5L5 2H139L143 5V12M1 28V33L5 36H139L143 33V28" stroke="#ac8751" stroke-width=".8" fill="none"/>
+<path d="M3 18l2-3 2 3-2 3zM137 18l2-3 2 3-2 3z" fill="#995431"/>
+</svg>

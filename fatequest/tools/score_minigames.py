@@ -69,3 +69,67 @@ for name, note, decay in [('call',74,.12),('clap',57,.06),('tick',86,.022),('gla
     buf = [0.]*round(.45*RATE)
     strike(buf,0,note,.68,decay, 4 if name=='clap' else 1.2)
     save(name,buf)
+
+# Lesson themes. Each melody spans two phrases, then answers over a moving
+# bass. Periods are in half beats, negative degrees are deliberate rests.
+LESSONS = [
+    # method, pulse, tonic, mode, timbre, phrase
+    ('iching', .55, 50, 'pent', 'silk', '0243 102- 3102 41-0'),
+    ('liuyao', .40, 48, 'pent', 'reed', '3041 324- 5320 31-0'),
+    ('meihua', .46, 53, 'pent', 'bell', '5432 352- 0132 45-3'),
+    ('qimen', .33, 45, 'pent', 'wire', '0310 4312 3054 310-'),
+    ('bazi', .48, 48, 'pent', 'silk', '0421 320- 3245 42-0'),
+    ('bazi-relationship', .43, 50, 'pent', 'reed', '2513 420- 1342 3502'),
+    ('ziwei', .51, 55, 'pent', 'bell', '1523 5-42 3124 2-10'),
+    ('fengshui', .53, 45, 'pent', 'reed', '0232 10-1 3235 24-3'),
+    ('palmistry', .58, 50, 'pent', 'silk', '2412 01-3 5243 120-'),
+    ('xiangmian', .47, 53, 'pent', 'wire', '1345 31-2 0542 3-21'),
+    ('jiaobei', .36, 48, 'pent', 'wire', '302- 3021 541- 3100'),
+    ('lot', .30, 50, 'pent', 'bell', '0213 0245 4352 301-'),
+    ('geomancy', .48, 45, 'hijaz', 'wire', '0143 214- 0543 21-0'),
+    ('numerology', .39, 50, 'dorian', 'bell', '0314 205- 5263 4210'),
+    ('western', .55, 48, 'dorian', 'wire', '0465 32-0 1435 620-'),
+    ('vedic', .49, 45, 'bhairav', 'reed', '0145 6432 1342 10-4'),
+    ('astrodice', .35, 50, 'hijaz', 'bell', '5321 40-3 2465 4310'),
+    ('runes', .57, 43, 'dorian', 'wire', '040- 2354 020- 4654'),
+    ('dream', .61, 46, 'hijaz', 'reed', '534- 21-0 323- 145-'),
+    ('scrying', .59, 48, 'dorian', 'bell', '412- 356- 324- 201-'),
+    ('lenormand', .41, 53, 'dorian', 'silk', '0234 531- 0246 54-3'),
+    ('oracle', .56, 50, 'dorian', 'reed', '530- 2432 304- 62-5'),
+    ('coffee', .43, 48, 'hijaz', 'silk', '0231 0432 1654 310-'),
+]
+MODES = {'pent': [0, 2, 4, 7, 9, 12], 'dorian': [0, 2, 3, 5, 7, 9, 10],
+         'hijaz': [0, 1, 4, 5, 7, 8, 10], 'bhairav': [0, 1, 4, 5, 7, 8, 11]}
+
+def voice(buf, at, note, gain, instrument):
+    pitch = tau * 440 * 2**((note-69)/12)
+    sustain = instrument == 'reed'
+    attack = .092 if sustain else .007
+    decay = {'silk': .39, 'wire': .24, 'bell': .63, 'reed': .46}[instrument]
+    partial, fifth = {'silk': (2.0, .13), 'wire': (2.011, .37),
+                      'reed': (2.0, .045), 'bell': (2.71, .09)}[instrument]
+    for i in range(round(RATE*decay*6)):
+        t = i/RATE
+        phase = pitch*t + (.13*sin(31*t) if sustain else 0)
+        wave = sin(phase)+.22*sin(partial*phase)+fifth*sin(3.02*phase)
+        buf[(round(at*RATE)+i)%len(buf)] += wave*gain*min(1, t/attack)*exp(-t/decay)
+
+for name, pulse, tonic, mode, timbre, phrase in LESSONS:
+    buf = [0.] * round(48*pulse*RATE)
+    scale = MODES[mode]
+    steps = {'reed': (0, 2, 3, 5), 'silk': (0, 1, 3, 4.5),
+             'wire': (0, 1.5, 3, 4), 'bell': (0, 2.5, 3, 5)}[timbre]
+    for bar in range(8):
+        base = tonic + [0, 7, 5, 0, 0, 5, 7, 0][bar]
+        strike(buf, bar*6*pulse, base, .29, .68)
+        strike(buf, (bar*6+3)*pulse, base+7, .15, .40)
+        for i, degree in enumerate(phrase.split()[bar%4]):
+            if degree == '-':
+                continue
+            note = scale[int(degree)]
+            if 4 <= bar < 7:
+                note = scale[(int(degree)+bar-3)%len(scale)]
+            voice(buf, (bar*6+steps[i])*pulse, tonic+12+note, .42 if i==0 else .29, timbre)
+        if bar in [1, 5, 6]:
+            strike(buf, (6*bar+5.5)*pulse, base+12, .15, .22)
+    save(name, buf)

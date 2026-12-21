@@ -41,6 +41,10 @@ def main():
     failures = []
     data_root = _user_data_base()
     data_root.mkdir(parents=True, exist_ok=True)
+    # Include build/ in the isolated project's symlinks even on the first run.
+    # Otherwise the first windowed script writes its screenshots into a temp dir.
+    log_dir = ROOT / "build" / "playtest"
+    log_dir.mkdir(parents=True, exist_ok=True)
     for script in args.scripts:
         with tempfile.TemporaryDirectory(prefix="fatequest-playtest-") as folder, \
                 tempfile.TemporaryDirectory(prefix="fatequest-playtest-user-", dir=data_root) as user_folder:
@@ -71,8 +75,6 @@ def main():
                 output = (_text(exc.stdout) + _text(exc.stderr) +
                           f"\nTIMEOUT after {args.timeout}s while running {script}\n")
                 failed = True
-            log_dir = ROOT / "build" / "playtest"
-            log_dir.mkdir(parents=True, exist_ok=True)
             log = log_dir / (Path(script).stem + ".log")
             log.write_text(output, encoding="utf-8")
             print(f"{'FAIL' if failed else 'PASS'} {script} — {log}", flush=True)

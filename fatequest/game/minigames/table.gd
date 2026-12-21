@@ -1,12 +1,31 @@
 extends Control
 
-## Inked gaming cloth, drawn in 520 × 436 design coordinates.
+## Painted travel leaf, drawn in 520 × 436 design coordinates.
 const Games = preload("res://core/minigames/city_games.gd")
-const BONE := Color("f8e9cb")
-const GOLD := Color("e3b970")
-const INK := Color("142933")
-const SEA := Color("80d1c8")
-const RED := Color("ff9880")
+const Leaf = preload("res://game/minigames/atelier.gd")
+const HULL := preload("res://assets/minigames/atelier/hull.svg")
+const PIER := preload("res://assets/minigames/atelier/pier.svg")
+const SWELL := preload("res://assets/minigames/atelier/swell.svg")
+const CHEST := preload("res://assets/minigames/atelier/chest.svg")
+const SHIPS := {
+	"venice": preload("res://assets/art/ic-travel-ship.webp"),
+	"ormus": preload("res://assets/art/ic-travel-sail.webp"),
+	"zayton": preload("res://assets/art/marker-ship.webp"),
+}
+const BONE := Color("fffdf5")
+const GOLD := Color("774515")
+const INK := Palette.INK
+const SEA := Color("215456")
+const RED := Palette.RED
+signal stepped(index: int)
+var live := false:
+	set(value):
+		live = value
+		if not live: _highlight(-1)
+var hover := -1
+var ground: TextureRect
+var culture := ""
+
 var job_art := preload("res://game/minigames/job_art.gd").new()
 signal job_pressed(index: int)
 var game: Games
@@ -14,19 +33,36 @@ var selected := 0
 var flip := false
 const Die = preload("res://game/minigames/die_art.gd")
 const Plates = preload("res://game/minigames/plates.gd")
+const DELIVERY_END := .452
 var progress := 1.0
 var action := ""
 var flights: Array = []
 var porter_from: Vector2i
 var boxes_from: Array
 var promised := -1
-var _styles := {}
 var show_pair := false
 var show_pearls := false
 var illustrate := false
 var _motion: Tween
 signal picked(index: int)
 signal loaded(index: int)
+
+func set_scene(texture: Texture2D, city: String) -> void:
+	if not ground: ground = Leaf.surface(self,texture)
+	ground.texture = texture
+	ground.visible = not UiScale.high_contrast
+	culture = {"venice":"latin","kinsay":"east_asia","zayton":"east_asia",
+		"maldive":"indian_ocean","cascar":"steppe"}.get(city,"islamic")
+	_highlight(-1)
+
+func _ready() -> void:
+	mouse_exited.connect(_highlight.bind(-1))
+
+func _highlight(id: int) -> void:
+	if hover == id: return
+	hover = id
+	mouse_default_cursor_shape = CURSOR_POINTING_HAND if id >= 0 else CURSOR_ARROW
+	queue_redraw()
 
 func stop_motion() -> void:
 	if _motion: _motion.kill()
@@ -59,28 +95,15 @@ func deliver(ship: int, reply: int, index: int) -> void:
 			"to":Vector2(78+156*lane+52*(hold.size()-1),103+122*row)})
 	animate("load",.28 if game.dice.pair.is_empty() else .62)
 
-func _rect(rect: Rect2, fill: Color, radius := 7) -> void:
-	var key := Vector2i(fill.to_rgba32(),radius)
-	if not _styles.has(key):
-		var style := StyleBoxFlat.new()
-		style.bg_color = fill
-		style.set_corner_radius_all(radius)
-		_styles[key] = style
-	draw_style_box(_styles[key], rect)
-
-func _text(x: float, y: float, copy: String, color := BONE, pt := 17) -> void:
+func _text(x: float, y: float, copy: String, color := INK, pt := 17) -> void:
 	draw_string(get_theme_default_font(), Vector2(x - 80, y), copy, HORIZONTAL_ALIGNMENT_CENTER, 160, pt, color)
 
 func _die(center: Vector2, n: int, side: float, face: Color) -> void:
 	var r := Rect2(center - Vector2.ONE * side/2, Vector2.ONE*side)
-	_rect(r.grow(1), Color("101a24"))
 	if n == 0:
-		_rect(r.grow(-2), Color("2a4551"))
-		draw_arc(center, side * .14, 0, TAU, 20, Color("527080"), 1.5, true)
+		draw_texture_rect(Leaf.ROSE,r.grow(-5),false,Color(1,1,1,.28))
 		return
-	_rect(r, face.darkened(.37))
-	_rect(Rect2(r.position - Vector2(0,3),r.size), face)
-	draw_rect(r.grow(-4),Color(INK,.26),false,1)
+	Leaf.relief(self,Leaf.BONE,r,0,face)
 	var dots := []
 	if n % 2: dots.append(Vector2.ZERO)
 	if n >= 2: dots.append_array([Vector2(-1,-1),Vector2(1,1)])
@@ -88,70 +111,73 @@ func _die(center: Vector2, n: int, side: float, face: Color) -> void:
 	if n == 6: dots.append_array([Vector2.LEFT, Vector2.RIGHT])
 	for d: Vector2 in dots:
 		draw_circle(center + d*side*.244 - Vector2(0,3),side*.082,Palette.RED if n in [1,4] else INK,true,-1,true)
-		draw_circle(center + d*side*.244 - Vector2(0,3),side*.030,face,true,-1,true)
+		draw_circle(center + d*side*.244 - Vector2(0,3),side*.030,Color("ddb77c"),true,-1,true)
+
+func delivering() -> bool:
+	if action != "load" or game == null or game.dice == null: return false
+	return progress < (1.0 if game.dice.turn == Games.Dice.ROUNDS else DELIVERY_END)
 
 func _draw() -> void:
 	if game == null: return
 	draw_set_transform(Vector2.ZERO, 0, size / Vector2(520,436))
-	_rect(Rect2(0,0,520,436), INK, 14)
+	Leaf.binding(self,Vector2(520,436),culture)
 	if game.trial:
-		draw_rect(Rect2(9,9,502,418), Color("937b52"), false, 1)
 		job_art.paint(self,game.trial)
 		return
-	if not UiScale.high_contrast and not illustrate:
-		var plate: Array = Plates.PANELS[game.city]
-		draw_texture_rect_region(plate[0],Rect2(6,6,508,424),plate[1],Color(1,1,1,.38))
-	draw_rect(Rect2(9,9,502,418), Color("937b52"), false, 1)
 	if illustrate:
 		var art: Array = Plates.PANELS[game.city]
 		var crop: Rect2 = art[1]
 		var extent := crop.size * minf(472/crop.size.x,330/crop.size.y)
 		draw_texture_rect_region(art[0],Rect2(Vector2(260,205)-extent*.5,extent),crop)
-		draw_string(get_theme_default_font(),Vector2(15,402),I18n.t("games.plate_"+game.city),HORIZONTAL_ALIGNMENT_CENTER,490,15,BONE)
+		draw_string(get_theme_default_font(),Vector2(15,402),I18n.t("games.plate_"+game.city),HORIZONTAL_ALIGNMENT_CENTER,490,15,INK)
 		return
 	if game.quay != null:
 		_dock()
 		return
 	var dice := game.dice
 	if dice == null: return
-	var delivering := action == "load" and progress < (1.0 if dice.turn == 6 else .452)
+	var in_flight := delivering()
 	for i in 3:
 		var x := 104 + 156*i
 		var limit := int(dice.limits[i])
-		_rect(Rect2(x-70,32,140,265), Color("1e3945"))
+		var lift := 3.0 if hover == i and not Motion.reduce_motion else 0.0
+		var column := Rect2(x-70,28,140,272)
+		Leaf.relief(self,HULL,column,lift,Color.WHITE if hover != i else Color("fff9ce"))
 		if promised == i:
-			draw_rect(Rect2(x-70,32,140,265),GOLD,false,2)
+			var rim := column.grow(2)
+			rim.position.y -= lift
+			draw_rect(rim,Color("86501b"),false,4)
+			draw_rect(rim,Color("f6ca56"),false,2)
+			draw_texture_rect(Leaf.ROSE,Rect2(x-17,9,34,34),false)
 		_text(x,62,I18n.t("games.capacity") % [char(65+i),limit],GOLD,18)
 		for row in 2:
 			var hold: Array = dice.rival[i] if row == 0 else dice.fleet[i]
 			var y := 103 + row*122
-			if delivering and flights[row].lane == i: hold = hold.slice(0,-1)
+			if in_flight and flights[row].lane == i: hold = hold.slice(0,-1)
 			var n := dice.load_value(hold)
 			var tint := RED if n > limit else (GOLD if row == 0 else SEA)
 			for j in 2:
-				_die(Vector2(x-26+j*52,y), hold[j] if j < hold.size() else 0, 43, tint)
+				_die(Vector2(x-26+j*52,y), hold[j] if j < hold.size() else 0, 43, Color("ffe0a1") if row == 0 else BONE)
 			var who := I18n.t("games.rival" if row == 0 else "games.you")
 			_text(x,y+48,"%s  %d%s" % [who,n," → 0" if n > limit else (" ✓" if n == limit and hold.size() == 2 else "")],tint)
-		for j in 4:
-			draw_arc(Vector2(x-42+j*28,161),17,.63,PI-.63,12,Color("679398"),1.4,true)
-		if dice.turn == 6 and not delivering:
+		Leaf.Art.place(self,SHIPS[game.city],Rect2(x-53,153,106,46))
+		if dice.turn == 6 and not in_flight:
 			var diff := dice.value(dice.fleet[i],i)-dice.value(dice.rival[i],i)
-			_text(x,366,I18n.t("games."+["ship_loss","ship_tie","ship_win"][signi(diff)+1]), [RED,BONE,SEA][signi(diff)+1],22)
-	if delivering:
-		var time := progress if dice.turn == 6 else progress/.452
+			_text(x,366,I18n.t("games."+["ship_loss","ship_tie","ship_win"][signi(diff)+1]), [RED,INK,SEA][signi(diff)+1],22)
+	if in_flight:
+		var time := progress if dice.turn == 6 else progress/DELIVERY_END
 		for row in 2:
 			var f: Dictionary = flights[row]
 			var t := clampf((time-.17*(1-row))/.83,0,1)
 			var pos: Vector2 = f.from.lerp(f.to,smoothstep(0.0,1.0,t))
 			pos.y -= 36*4*t*(1-t)
-			_die(pos,f.face,lerpf(68,43,t),GOLD if row == 0 else SEA)
+			_die(pos,f.face,lerpf(68,43,t),Color("ffe0a1") if row == 0 else BONE)
 		return
 	if show_pearls:
+		draw_arc(Vector2(260,79),293,1.12,2.02,48,Palette.EDGE,2,true)
 		for i in 7:
-			var p := Vector2(134 + i*42,344+sin(i*PI/6)*28)
-			draw_circle(p,18,GOLD,true,-1,true)
-			draw_circle(p,16,BONE,true,-1,true)
-			draw_circle(p-Vector2(5,5),5,Color.WHITE,true,-1,true)
+			var p := Vector2(260,79) + Vector2.DOWN.rotated((3-i)*.15)*293
+			Leaf.relief(self,Leaf.PEARL,Rect2(p-Vector2.ONE*20,Vector2.ONE*40))
 	if show_pair and not dice.pair.is_empty():
 		for i in 2:
 			var p := Vector2(206+i*108,367)
@@ -159,59 +185,80 @@ func _draw() -> void:
 			var face := 7-dice.pair[i] if chosen and flip else dice.pair[i]
 			var rolling := action == "roll" or action == "load" or (action == "flip" and chosen)
 			if rolling and progress < 1.0:
-				var t := inverse_lerp(.452,1.0,progress) if action == "load" else progress
-				Die.roll(self,p,62,face,BONE if chosen else GOLD,t,2*i-1,action == "flip")
+				var t := inverse_lerp(DELIVERY_END,1.0,progress) if action == "load" else progress
+				Die.roll(self,p,62,face,BONE if chosen else Color("ffe0a1"),t,2*i-1,action == "flip")
 			else:
-				if chosen: _rect(Rect2(p-Vector2(42,44),Vector2(84,86)),SEA,12)
-				_die(p,face,68,BONE if chosen else GOLD)
+				var height := 6.0 if chosen else 0.0
+				if action == "select" and chosen: height *= smoothstep(0,1,progress)
+				if not Motion.reduce_motion and hover == i+3: height += 3
+				Leaf.shade(self,p+Vector2(2,34),Vector2(96,21+height))
+				if chosen:
+					Leaf.Art.flower(self,p+Vector2(0,39),culture,1.15)
+				_die(p-Vector2(0,height),face,68,BONE if chosen else Color("ffe0a1"))
 
 func _position(cell: Vector2i) -> Vector2:
 	return Vector2(cell)*66+Vector2(62,53)
 
 func _dock() -> void:
 	var q := game.quay
+	var water := Rect2(29,20,462,396)
+	draw_texture_rect(SWELL,water,false)
+	draw_texture_rect_region(Plates.QUAY,water,Rect2(0,85,436,645),Color(1,1,1,.65))
+	draw_texture_rect_region(Plates.QUAY,Rect2(29,20,462,65),Rect2(0,87,436,142),Color(1,1,1,.66))
 	for y in 6:
 		for x in 7:
 			var cell := Vector2i(x,y)
 			var p := Vector2(x*66+62,y*66+53)
 			var tile := Rect2(p-Vector2.ONE*32,Vector2.ONE*64)
-			_rect(tile,Color("315362") if cell in q.walls else Color("987451"),4)
 			if cell in q.walls:
-				for j in 2: draw_arc(p+Vector2(0,-15+j*10),16,.5,PI-.5,14,Color("669ea4"),2,true)
+				draw_texture_rect_region(job_art.SEA,tile.grow(1),Rect2(0,x*53+y*71,94,95),Color(.8,.94,.99,.19))
 				continue
-			for j in [-16,0,16]: draw_line(p+Vector2(-32,j),p+Vector2(32,j),Color("765638"),1.5)
+			Leaf.relief(self,PIER,tile.grow(1),0,Color.WHITE.darkened(.055*((x+y*3)%3)))
 			if cell in q.berths:
-				draw_circle(p,22,BONE,false,3,true)
-				draw_circle(p,6,BONE)
+				draw_arc(p,22,0,TAU,44,Color("875830"),6,true)
+				draw_arc(p,22,0,TAU,44,Color.WHITE,4,true)
+				Leaf.Art.flower(self,p,culture,1.1)
+			if hover in range(4) and cell == q.porter+q.STEPS[hover]:
+				draw_rect(tile,Color("ffecab63"))
 	var sliding := action == "walk" and progress < 1.0
 	var t := 1.0-pow(1-progress,2)
 	for i in q.boxes.size():
 		var p := _position(q.boxes[i])
 		if sliding: p = _position(boxes_from[i]).lerp(p,t)
 		var tile := Rect2(p-Vector2.ONE*32,Vector2.ONE*64)
-		_rect(tile.grow(-6),SEA if q.boxes[i] in q.berths else GOLD,3)
-		draw_rect(tile.grow(-11),INK,false,2)
-		for j in [-1,1]:
-			draw_line(p-Vector2(20,j*20),p+Vector2(20,j*20),INK,3,true)
+		Leaf.relief(self,CHEST,tile.grow(-1),3)
+		if q.boxes[i] in q.berths:
+			draw_arc(p-Vector2(0,3),23,0,TAU,48,Color.WHITE,3,true)
 	var pos := _position(q.porter)
 	if sliding: pos = _position(porter_from).lerp(pos,t) - Vector2(0,sin(t*PI)*4)
 	var sprite := preload("res://game/ui/lesson_art.gd").prop("traveler")
-	draw_texture_rect(sprite,Rect2(pos-Vector2.ONE*29,Vector2.ONE*58),false)
+	Leaf.shade(self,pos+Vector2(1,22),Vector2(55,18))
+	Leaf.Art.place(self,sprite,Rect2(pos-Vector2(32,42),Vector2(64,68)))
+
+func _hit(p: Vector2) -> int:
+	if not live or game == null or game.settled: return -1
+	if game.trial:
+		return job_art.hit(game.trial,p)
+	elif game.quay:
+		var q := game.quay
+		for i in 4:
+			var dest: Vector2i = q.porter+q.STEPS[i]
+			if dest not in q.walls and _position(dest).distance_to(p) <= 32: return i
+	elif game.dice and show_pair and not delivering():
+		for i in 2:
+			if p.distance_to(Vector2(206+i*108,367)) < 44: return i+3
+		for i in 3:
+			if game.dice.fleet[i].size() < 2 and Rect2(34+i*156,32,140,265).has_point(p): return i
+	return -1
 
 func _gui_input(event: InputEvent) -> void:
-	if not (event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT): return
-	if game != null and game.trial:
-		if not event.double_click:
-			var point: Vector2 = event.position * Vector2(520,436) / size
-			for id in job_art.hits:
-				if job_art.hits[id].has_point(point):
-					job_pressed.emit(id)
-					break
-		return
-	if game == null or game.settled or game.dice == null or not show_pair: return
-	if event.double_click: return
-	var p: Vector2 = event.position * Vector2(520,436) / size
-	for i in 2:
-		if p.distance_to(Vector2(206+i*108,367)) < 44: picked.emit(i)
-	for i in 3:
-		if Rect2(34+i*156,32,140,265).has_point(p): loaded.emit(i)
+	if not (event is InputEventMouseMotion or event is InputEventMouseButton): return
+	var id := _hit(event.position * Vector2(520,436) / size)
+	_highlight(id)
+	if id < 0 or event is InputEventMouseMotion: return
+	if event.pressed and event.button_index == MOUSE_BUTTON_LEFT and not event.double_click:
+		accept_event()
+		if game.trial: job_pressed.emit(id)
+		elif game.quay: stepped.emit(id)
+		elif id >= 3: picked.emit(id-3)
+		else: loaded.emit(id)

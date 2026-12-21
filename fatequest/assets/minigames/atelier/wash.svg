@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="84" viewBox="0 0 160 42">
+<defs><linearGradient id="vellum" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#efdab4"/><stop offset="0.33" stop-color="#fff2d6"/><stop offset="0.67" stop-color="#f9e7c7"/><stop offset="1.00" stop-color="#e5c999"/></linearGradient></defs>
+<path d="M2 6l6-2 3-3 138 1 6 4 4 1-1 28-5 1-4 5L9 40l-3-4-5-1Z" fill="url(#vellum)" stroke="#957046" stroke-width=".9"/>
+<path d="M5 9l6-5h138l6 5M5 33l6 5h138l6-5" fill="none" stroke="#b5935f" stroke-width=".8"/>
+<path d="M5 21l3-4 2 4-2 4zm145 0 3-4 2 4-2 4z" fill="#a05b3a"/>
+</svg>

@@ -99,6 +99,6 @@ func _run() -> void:
 func _capture(name: String) -> void:
 	captures += 1
 	await create_timer(1.4).timeout
-	await RenderingServer.frame_post_draw
+	RenderingServer.force_draw(false)
 	DirAccess.make_dir_recursive_absolute("res://build/playtest/unified")
-	root.get_texture().get_image().save_png("res://build/playtest/unified/%s.png" % name)
+	_ok(root.get_texture().get_image().save_png("res://build/playtest/unified/%s.png" % name) == OK, "capture " + name)

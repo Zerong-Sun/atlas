@@ -94,3 +94,19 @@ static func instrument(config: Dictionary) -> String:
 
 static func suit(config: Dictionary, index: int) -> String:
 	return String(SUITS.get(config.variant, SUITS.suits)[index])
+
+static func culture(config: Dictionary) -> String:
+	if method(config) == "vedic": return "indian_ocean"
+	match CAST[teacher(config)][1]:
+		"china": return "east_asia"
+		"europe", "north": return "latin"
+		_: return "islamic"
+
+## Give each method a recognisable index mark, including related exercises.
+static func index_symbol(config: Dictionary) -> String:
+	return {
+		"liuyao":"yang", "meihua":"bird", "qimen":"destination",
+		"bazi-relationship":"fire", "ziwei":"venus", "vedic":"sun",
+		"astrodice":"mercury", "runes":"fehu", "dream":"moon",
+		"lenormand":"key", "oracle":"lamp"
+	}.get(method(config),instrument(config))

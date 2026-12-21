@@ -19,6 +19,8 @@ func _run() -> void:
 	main._begin(main.db.get_record("merchant"))
 	await process_frame
 	var cast: Dictionary = {}
+	var themes := {}
+	var symbols := {}
 	for locale in ["zh", "en"]:
 		I18n.load_lang(locale)
 		for method in main.divination_catalog.methods():
@@ -29,6 +31,18 @@ func _run() -> void:
 			var engine = view.engine
 			var board = view._board
 			cast[view._mentor.mentor_id] = true
+			var score = view.get_node("LessonMusic")
+			_ok(score.track_id == ("reading" if method == "tarot" else method),"lesson music "+method)
+			var stream := load(score.BASE+score.track_id+".wav") as AudioStreamWAV
+			_ok(stream != null and stream.get_length()>10, "decoded loop "+method)
+			themes[score.track_id] = true
+			symbols[Art.index_symbol(engine.config)] = true
+			if DisplayServer.get_name() != "headless":
+				_ok(score.playing and score.stream.loop_end > 0 and score.bus == "Music","loop playing "+method)
+				_ok(score.stream != stream and stream.loop_mode == AudioStreamWAV.LOOP_DISABLED, "cached audio stays unchanged "+method)
+			var ground = board.get_node("PaintedGround")
+			_ok(ground.texture == Art.scene(engine.config) and ground.mouse_filter == Control.MOUSE_FILTER_IGNORE, "regional surface "+method)
+			_ok(view._mentor.portrait.material is ShaderMaterial, "portrait mask "+method)
 			_ok(view._mentor.portrait.texture != null, "portrait " + method)
 			_ok(Art.prop(Art.instrument(engine.config)) != null, "instrument " + method)
 			_ok(main._lesson_ui._frame.scene != null, "scene " + method)
@@ -86,13 +100,16 @@ func _run() -> void:
 			engine.status = "failed"
 			_ok(board.action_at(point).is_empty(), "failed challenge rejects instrument input")
 			main._on_lesson_skipped(method)
+			_ok(not score.playing,"music stops on exit "+method)
 			Motion.reduce_motion = false
+	_ok(themes.size()==24 and symbols.size()==24,"one theme and index symbol per method")
 	_ok(cast.size() == 9, "nine distinct mentors cover all methods")
 	# Contrast mode uses the project's contrast paper, not a hardcoded pale bubble.
 	UiScale.high_contrast = true
 	main._practice_annex_method("tarot")
 	await process_frame
 	var style = main._lesson_ui._challenge_view._dialogue_panel.get_theme_stylebox("panel")
+	_ok(not main._lesson_ui._challenge_view._board.get_node("PaintedGround").visible, "suppress decorative scene in contrast mode")
 	_ok(style.bg_color == Palette.panel_style().bg_color, "dialogue respects high contrast")
 	UiScale.high_contrast = false
 	print("LESSON_PRESENTATION: %s · 24 methods × zh/en, nine mentors, direct input, support, reduced motion, contrast" % ("PASS" if failures == 0 else "FAIL"))

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="552" viewBox="0 0 140 276">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#976739"/><stop offset="0.33" stop-color="#5c3b24"/><stop offset="0.67" stop-color="#b48144"/><stop offset="1.00" stop-color="#5c3820"/></linearGradient><linearGradient id="skin" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffeec9"/><stop offset="0.25" stop-color="#f6ddaa"/><stop offset="0.50" stop-color="#e6c897"/><stop offset="0.75" stop-color="#fbe1b5"/><stop offset="1.00" stop-color="#e5c59b"/></linearGradient></defs>
+<path d="M2 20Q19 17 22 3H118Q121 17 138 20V256Q121 260 118 273H22Q18 259 2 256Z" fill="url(#wood)" stroke="#623814" stroke-width="1.7"/>
+<path d="M6 24Q23 18 25 7H115Q118 18 134 24V252Q116 259 115 269H25Q24 259 6 252Z" fill="url(#skin)" stroke="#edc37e" stroke-width="2"/>
+<path d="M10 28Q26 20 28 11H112Q115 20 130 28V249Q116 255 112 264H28Q24 255 10 249Z" fill="none" stroke="#966530"/>
+<g transform="translate(0 0) scale(1 1)">
+<path d="M4 53q17-18 44-6M7 205q15-15 45-8M4 55q10 8 13-2M7 207q10 8 13-2" fill="none" stroke="#ba8448"/>
+<path d="M14 132q27 7 45-3M14 141q28 7 45-3" stroke="#966f40" fill="none"/>
+<circle cx="6" cy="38" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="77" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="116" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="155" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="194" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="233" r="2.2" fill="#e5bf72" stroke="#694824"/></g>
+<g transform="translate(140 0) scale(-1 1)">
+<path d="M4 53q17-18 44-6M7 205q15-15 45-8M4 55q10 8 13-2M7 207q10 8 13-2" fill="none" stroke="#ba8448"/>
+<path d="M14 132q27 7 45-3M14 141q28 7 45-3" stroke="#966f40" fill="none"/>
+<circle cx="6" cy="38" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="77" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="116" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="155" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="194" r="2.2" fill="#e5bf72" stroke="#694824"/>
+<circle cx="6" cy="233" r="2.2" fill="#e5bf72" stroke="#694824"/></g>
+</svg>

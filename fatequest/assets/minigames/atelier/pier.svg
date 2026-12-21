@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 0 66 66">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ecbd79"/><stop offset="0.33" stop-color="#c18d53"/><stop offset="0.67" stop-color="#dca264"/><stop offset="1.00" stop-color="#a16a40"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffe696"/><stop offset="0.25" stop-color="#c58c37"/><stop offset="0.50" stop-color="#86541e"/><stop offset="0.75" stop-color="#f8d98c"/><stop offset="1.00" stop-color="#8b5829"/></linearGradient></defs>
+<g transform="translate(0 0)"><path d="M0 1H66V17H0Z" fill="url(#wood)" stroke="#74452b"/><path d="M0 4q20 3 33 0T66 5M0 12q17-4 39 0T66 10M7 10Q30 5 46 8" fill="none" stroke="#83492b" stroke-width=".65" opacity=".6"/>
+<path d="M0 2h66" fill="none" stroke="#ffe7a5"/><circle cx="6" cy="9" r="1.4" fill="#644027"/><circle cx="60" cy="9" r="1.4" fill="#644027"/></g>
+<g transform="translate(0 16)"><path d="M0 1H66V17H0Z" fill="url(#wood)" stroke="#74452b"/><path d="M0 4q20 3 33 0T66 5M0 12q17-4 39 0T66 10M7 10Q30 5 46 8" fill="none" stroke="#83492b" stroke-width=".65" opacity=".6"/>
+<path d="M0 2h66" fill="none" stroke="#ffe7a5"/><circle cx="6" cy="9" r="1.4" fill="#644027"/><circle cx="60" cy="9" r="1.4" fill="#644027"/></g>
+<g transform="translate(0 32)"><path d="M0 1H66V17H0Z" fill="url(#wood)" stroke="#74452b"/><path d="M0 4q20 3 33 0T66 5M0 12q17-4 39 0T66 10M7 10Q30 5 46 8" fill="none" stroke="#83492b" stroke-width=".65" opacity=".6"/>
+<path d="M0 2h66" fill="none" stroke="#ffe7a5"/><circle cx="6" cy="9" r="1.4" fill="#644027"/><circle cx="60" cy="9" r="1.4" fill="#644027"/></g>
+<g transform="translate(0 48)"><path d="M0 1H66V17H0Z" fill="url(#wood)" stroke="#74452b"/><path d="M0 4q20 3 33 0T66 5M0 12q17-4 39 0T66 10M7 10Q30 5 46 8" fill="none" stroke="#83492b" stroke-width=".65" opacity=".6"/>
+<path d="M0 2h66" fill="none" stroke="#ffe7a5"/><circle cx="6" cy="9" r="1.4" fill="#644027"/><circle cx="60" cy="9" r="1.4" fill="#644027"/></g>
+</svg>

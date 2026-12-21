@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 56 56">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ecbd79"/><stop offset="0.33" stop-color="#c18d53"/><stop offset="0.67" stop-color="#dca264"/><stop offset="1.00" stop-color="#a16a40"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffe696"/><stop offset="0.25" stop-color="#c58c37"/><stop offset="0.50" stop-color="#86541e"/><stop offset="0.75" stop-color="#f8d98c"/><stop offset="1.00" stop-color="#8b5829"/></linearGradient><radialGradient id="skin" cx="34%" cy="23%" r="79%"><stop offset="0.00" stop-color="#fff3d5"/><stop offset="0.50" stop-color="#ecd1a4"/><stop offset="1.00" stop-color="#d09c6a"/></radialGradient></defs>
+<circle cx="28" cy="30" r="24" fill="#753820" stroke="#4c2719"/><circle cx="28" cy="25" r="23" fill="url(#gold)" stroke="#66351b" stroke-width="1.5"/><circle cx="28" cy="25" r="18" fill="url(#skin)" stroke="#71412a"/><circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(0 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(30 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(60 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(90 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(120 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(150 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(180 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(210 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(240 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(270 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(300 28 25)"/>
+<circle cx="28" cy="5" r="1.25" fill="#6b361c" transform="rotate(330 28 25)"/>
+</svg>

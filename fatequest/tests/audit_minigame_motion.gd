@@ -3,6 +3,7 @@ extends SceneTree
 ## Exercise the real screens with and without movie capture. Never time video writes.
 var samples: Array[int] = []
 var last := 0
+var failed := false
 var recording := OS.has_feature("movie")
 var elapsed := 0.0
 
@@ -25,10 +26,16 @@ func measure() -> void:
 	samples.clear()
 	RenderingServer.frame_post_draw.connect(_frame)
 
-func report(label: String) -> void:
+func report(label: String, completed: bool) -> void:
+	if not completed:
+		push_error(label + " did not reach its expected end state")
+		failed = true
 	if recording: return
 	RenderingServer.frame_post_draw.disconnect(_frame)
-	if samples.is_empty(): return
+	if samples.size() < 20:
+		push_error("%s has too few frame intervals for P95 (%d)" % [label, samples.size()])
+		failed = true
+		return
 	samples.sort()
 	print("FRAME ",label," n=",samples.size()," median_ms=",samples[samples.size()/2]/1000.0,
 		" p95_ms=",samples[floori(samples.size()*.95)]/1000.0," max_ms=",samples.back()/1000.0)
@@ -65,7 +72,7 @@ func _run() -> void:
 		await create_timer(.4).timeout
 		table._load_ship(move.ship)
 		await create_timer(.9).timeout
-	report("dice")
+	report("dice", table.model.settled and table.model.dice.turn == 6)
 	await create_timer(1.0).timeout
 	table.close()
 	main._practice_annex_method("tarot")
@@ -79,7 +86,7 @@ func _run() -> void:
 		await create_timer(.65).timeout
 	lesson._act("submit")
 	await create_timer(1.7).timeout
-	report("tarot")
+	report("tarot", lesson.engine.round_index == 1)
 	lesson._act("leave")
 	main._annex_layer.hide()
 	main.state.city = "kinsay"
@@ -91,7 +98,7 @@ func _run() -> void:
 	for digit in "001322110023":
 		table._move(int(digit))
 		await create_timer(.25).timeout
-	report("quay")
+	report("quay", table.model.settled and table.model.quay.solved())
 	await create_timer(1.3).timeout
 	table.close()
 	main.queue_free()
@@ -100,5 +107,5 @@ func _run() -> void:
 	if recording:
 		root.get_node("AudioDirector").queue_free()
 		await create_timer(.55).timeout
-	print("MINIGAMES · completed")
-	quit(0)
+	print("MINIGAMES · failed" if failed else "MINIGAMES · completed")
+	quit(1 if failed else 0)

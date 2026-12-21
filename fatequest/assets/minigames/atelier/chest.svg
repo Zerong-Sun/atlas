@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+<defs><linearGradient id="wood" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ecbd79"/><stop offset="0.33" stop-color="#c18d53"/><stop offset="0.67" stop-color="#dca264"/><stop offset="1.00" stop-color="#a16a40"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2=".27" y2="1"><stop offset="0.00" stop-color="#ffe696"/><stop offset="0.25" stop-color="#c58c37"/><stop offset="0.50" stop-color="#86541e"/><stop offset="0.75" stop-color="#f8d98c"/><stop offset="1.00" stop-color="#8b5829"/></linearGradient></defs>
+<path d="M2 14L12 3H52L62 14V53L54 61H10L2 53Z" fill="#8c4e24" stroke="#492710" stroke-width="2"/>
+<path d="M3 14L10 4H55L61 14V49H3Z" fill="url(#wood)" stroke="#713d1e" stroke-width="1.6"/>
+<path d="M3 15H61M3 25H61M3 37H61M5 48H60" stroke="#864926" stroke-width="2"/>
+<path d="M4 16H60M4 26H61M4 38H61" stroke="#ffd081"/>
+<path d="M11 59V15L17 3H22L18 15V60ZM46 60V15L42 3H47L53 15V59Z" fill="url(#gold)" stroke="#573419" stroke-width="1.3"/>
+<path d="M20 32L32 19L44 32L32 45Z" fill="#962d1f" stroke="#56210f"/>
+<path d="M32 41V23M32 34Q21 34 25 27Q32 27 32 34Q32 26 39 27Q40 34 32 34" stroke="#f9da8a" fill="none" stroke-width="1.6"/>
+</svg>
