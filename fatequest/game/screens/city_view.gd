@@ -156,7 +156,9 @@ func _build() -> void:
 	_foot_row.add_child(_chart_btn)
 	_foot_row.add_child(_nav_button("ui.stay.entry", func(): livelihood_requested.emit()))
 	_game_btn = _nav_button("games.dice", func(): game_requested.emit())
-	_foot_row.add_child(_game_btn)
+	# Local activities belong with the places a traveller can visit.
+	local.add_child(_game_btn)
+	local.move_child(_game_btn, 1)
 	_market_btn = _nav_button("ui.market", func(): market_requested.emit())
 	_foot_row.add_child(_market_btn)
 	_foot_row.add_child(_nav_button("ui.bag", func(): bag_requested.emit()))
@@ -496,7 +498,7 @@ func restyle() -> void:
 		label.add_theme_color_override("font_color", Palette.ink_soft())
 	for p in [_head, _foot]:
 		Panels.apply_card(p, "atlas" if p == _head else "notice")
-	for b in _foot_row.get_children() + [_settings_btn]:
+	for b in _foot_row.get_children() + [_settings_btn, _game_btn]:
 		if b is Button and b != _chart_btn:
 			b.text = I18n.t(b.get_meta("i18n_key", ""))
 			Panels.style_button(b)

@@ -1,14 +1,8 @@
 extends Node2D
 
-## The map, drawn as a mappa mundi (GDD §5.3) rather than as dots.
-##
-## Fog is NOT decoration and NOT a render cache: `revealed` lives in WorldState
-## and is written only through reveal_map effects, because GDD P2 makes "the map
-## comes from asking" a rule of the world. An unrevealed city is a blot of ink,
-## never a name.
-##
-## Every texture is optional. If art is missing the map falls back to the
-## primitives it drew before — a missing file must never break the world view.
+## A north-up, layered chart. The land and its legends are public, while
+## city and route intelligence come from the traveller's own discoveries.
+## All interaction uses the same projection and camera as the visible ink.
 
 const MASK_W := 192
 const MASK_H := 96
@@ -40,12 +34,22 @@ var _focused_city := ""
 var _label_hits: Array = []
 ## Projected geometry and texture choices are immutable between setup calls.
 ## Keeping them out of _draw matters while a route tween redraws every frame.
-var _mountain_visuals: Array = []
+const OVERVIEW_CITIES := ["venice", "paris", "samarcanda", "zayton", "melibar", "kilwa",
+	"caracoron", "delli", "baldacum", "constantinopolis", "babylonia-cairus"]
+const Atlas := preload("res://game/map/illuminated_atlas.gd")
+var _atlas := Atlas.new()
+var _town_hits: Dictionary = {}
+var _ranked: Array = []
+var _kernels: Dictionary = {}
+var _mask_values := PackedFloat32Array()
+var _preview_key := ""
+var _preview_mode := ""
 var _route_visuals: Array = []
 var _passages: Dictionary = {}
 var _city_visuals: Array = []
 var _map_font: Font
 var _map_font_lang := ""
+var _visible_bounds := Rect2()
 var _tiles: SlippyMapTiles
 var _tile_attribution: Label
 
@@ -85,6 +89,8 @@ signal route_draw_finished
 
 
 func _init() -> void:
+	_atlas.bind(self)
+	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	_flag.hide()
 	add_child(_flag)
 
@@ -169,7 +175,7 @@ func _cache_land() -> void:
 func center_at(geo: Vector2) -> void:
 	_stop_camera()
 	var mid := projection.origin + Vector2(projection.width, projection.height) * 0.5
-	pan = mid - projection.origin - (projection.to_view(geo.x, geo.y) - projection.origin) * zoom
+	pan = mid - projection.origin - (projection.to_view(geo.x, geo.y) - projection.origin) * _scale_xy()
 	_clamp_pan()
 	_sync_fog()
 	_refresh_tiles()
@@ -238,27 +244,7 @@ func _project_lines(raw_lines: Array) -> Array:
 
 
 func _cache_visuals() -> void:
-	_mountain_visuals.clear()
-	for mountain in mountains:
-		var points: Array = mountain.get("points", [])
-		if points.is_empty():
-			continue
-		var peak := float(mountain.get("peak_m", 1000.0))
-		var icon := MapArt.mountain_icon(String(mountain.get("name", "")), peak)
-		if icon == null:
-			continue
-		var height := clampf(14.0 + peak / 340.0, 15.0, 34.0)
-		var size := Vector2(height * 1.6, height)
-		var step := maxi(1, int(points.size() / 6))
-		var index := 0
-		while index < points.size():
-			var coord: Array = points[index]
-			var position := projection.to_view(float(coord[0]), float(coord[1]))
-			_mountain_visuals.append({
-				"texture": icon,
-				"rect": Rect2(position - Vector2(size.x * 0.5, size.y * 0.82), size),
-			})
-			index += step
+	_atlas.project(projection)
 
 	_route_visuals.clear()
 	_passages.clear()
@@ -269,7 +255,7 @@ func _cache_visuals() -> void:
 			continue
 		var kind := String(route.get("kind", "land"))
 		var points := PackedVector2Array([a])
-		for waypoint in route.get("via", []):
+		for waypoint in route.get("via", Atlas.paths.get(route.get("id",""), [])):
 			points.append(projection.to_view(float(waypoint[0]), float(waypoint[1])))
 		points.append(b)
 		_passages[route.from + ">" + route.to] = points
@@ -287,23 +273,19 @@ func _cache_visuals() -> void:
 			"brush": MapArt.route_brush(kind),
 		})
 
+	_ranked.clear()
 	_city_visuals.clear()
 	for city in cities:
 		var tier := String(city.get("tier", "station"))
-		var icon: Texture2D = null
-		if MapArt.has_city_icon(tier):
-			icon = MapArt.city_icon(String(city.get("culture", "east_asia")), tier)
-		var icon_size := Vector2.ZERO
-		if icon != null:
-			var icon_scale := 0.17 if tier == "metropolis" else (
-				0.13 if tier == "city" else 0.16)
-			icon_size = icon.get_size() * icon_scale
+		var icon := Atlas.town(String(city.get("id", "")))
+		if icon == null and MapArt.has_city_icon(tier):
+			icon = MapArt.city_icon(String(city.get("culture","east_asia")), tier)
+
 		_city_visuals.append({
 			"record": city,
 			"position": _city_pos.get(city.get("id", ""), Vector2.ZERO),
 			"tier": tier,
 			"icon": icon,
-			"icon_size": icon_size,
 		})
 
 
@@ -315,13 +297,13 @@ func set_current(city_id: String, p_revealed: Dictionary) -> void:
 	if moved or _focused_city.is_empty() or intel(_focused_city) <= 0:
 		_focused_city = city_id
 	if moved:
+		clear_preview()
 		zoom = LOCAL_ZOOM
 		_zoom_target = zoom
 		center_on(city_id)
 	if changed:
+		_ranked.clear()
 		_animate_fog_reveal()
-	else:
-		_update_mask()
 	queue_redraw()
 
 
@@ -436,7 +418,8 @@ func _ensure_fog() -> void:
 			return
 		mat.shader = sh
 		mat.set_shader_parameter("ink", ink)
-		mat.set_shader_parameter("max_opacity", 0.20)
+		mat.set_shader_parameter("max_opacity", 0.12)
+		mat.set_shader_parameter("ink_tint", Color("eee2ce"))
 		mat.set_shader_parameter("ink_scale", 5.0)
 		mat.set_shader_parameter("reveal_blend", 1.0)
 		_fog.material = mat
@@ -456,9 +439,9 @@ func _ensure_fog() -> void:
 func _update_mask() -> void:
 	if _fog == null or projection == null:
 		return
-	if _mask_img == null:
-		_mask_img = Image.create(MASK_W, MASK_H, false, Image.FORMAT_RF)
-	_mask_img.fill(Color(0, 0, 0, 1))
+	_mask_values.resize(MASK_W*MASK_H)
+	_mask_values.fill(0)
+	var factor := Vector2(MASK_W/maxf(projection.width,1), MASK_H/maxf(projection.height,1))
 
 	for c in cities:
 		var cid := String(c.get("id", ""))
@@ -471,17 +454,24 @@ func _update_mask() -> void:
 		# Better-known places clear a wider circle.
 		_stamp(u * MASK_W, v * MASK_H, CLEAR_RADIUS * (0.7 + 0.22 * float(k)))
 
+	# Stamp each occupied texel once. Sampling by length avoids paying for
+	# thirteen overlapping circles for every bend in a detailed coastline.
+	var road_cells := {}
 	for visual in _route_visuals:
 		if intel(visual.record.id) <= 0:
 			continue
 		var points: PackedVector2Array = visual.points
+		var previous := (points[0]-projection.origin)*factor
 		for i in range(1, points.size()):
-			for t in 13:
-				var p := points[i-1].lerp(points[i], float(t) / 12.0)
-				var pu := (p.x - projection.origin.x) / maxf(projection.width, 1.0)
-				var pv := (p.y - projection.origin.y) / maxf(projection.height, 1.0)
-				_stamp(pu * MASK_W, pv * MASK_H, CLEAR_RADIUS * 0.55)
-
+			var next := (points[i]-projection.origin)*factor
+			var count := maxi(1,ceili(previous.distance_to(next)))
+			for j in count:
+				road_cells[Vector2i(previous.lerp(next,float(j)/count).round())] = true
+			previous = next
+		road_cells[Vector2i(previous.round())] = true
+	for cell in road_cells:
+		_stamp(cell.x,cell.y,CLEAR_RADIUS*.55)
+	_mask_img = Image.create_from_data(MASK_W,MASK_H,false,Image.FORMAT_RF,_mask_values.to_byte_array())
 	if _mask_tex == null:
 		_mask_tex = ImageTexture.create_from_image(_mask_img)
 	else:
@@ -489,27 +479,52 @@ func _update_mask() -> void:
 	_fog.material.set_shader_parameter("mask", _mask_tex)
 
 
+## Cache the four circular falloffs in scanline order. The texture is only
+## 192×96, so snap the centre to its nearest texel and clip at chart edges.
 func _stamp(cx: float, cy: float, radius: float) -> void:
-	var r := int(ceil(radius))
-	for y in range(maxi(0, int(cy) - r), mini(MASK_H, int(cy) + r + 1)):
-		for x in range(maxi(0, int(cx) - r), mini(MASK_W, int(cx) + r + 1)):
-			var d := Vector2(float(x) - cx, float(y) - cy).length()
-			if d > radius:
-				continue
-			var v := 1.0 - (d / radius)
-			var cur := _mask_img.get_pixel(x, y).r
-			_mask_img.set_pixel(x, y, Color(maxf(cur, v), 0, 0, 1))
+	var r := ceili(radius)
+	if not _kernels.has(radius):
+		var falloff := PackedFloat32Array()
+		for y in range(-r,r+1):
+			for x in range(-r,r+1):
+				falloff.append(maxf(0,1.0-Vector2(x,y).length()/radius))
+		_kernels[radius] = falloff
+	var kernel: PackedFloat32Array = _kernels[radius]
+	var left := roundi(cx)-r
+	var top := roundi(cy)-r
+	var size := 2*r+1
+	var begin := maxi(0,left)
+	var end := mini(MASK_W,left+size)
+	for y in range(maxi(0,top),mini(MASK_H,top+size)):
+		var offset := (y-top)*size-left
+		var dst := y*MASK_W
+		for x in range(begin,end):
+			if _mask_values[dst+x] < kernel[offset+x]:
+				_mask_values[dst+x] = kernel[offset+x]
 
 
 # --------------------------------------------------------------------- draw
 
+## The world overview fits above the docks. As the reader moves in, release
+## the vertical compression so bays and mountain passes have room to unfold.
+func _stretch() -> float:
+	if projection == null or (_tiles != null and _tiles.enabled):
+		return 1.0
+	var aspect := projection.width/maxf(projection.height,1.0)
+	return lerpf(1.0, clampf(aspect/1.73,1,1.65), smoothstep(1,3.4,zoom))
+
+
+func _scale_xy() -> Vector2:
+	return Vector2(zoom,zoom*_stretch())
+
+
 ## Screen point -> map point, so hit-testing matches what is drawn.
 func to_map(screen: Vector2) -> Vector2:
-	return (screen - projection.origin - pan) / zoom + projection.origin
+	return (screen - projection.origin - pan) / _scale_xy() + projection.origin
 
 
 func to_screen(map_p: Vector2) -> Vector2:
-	return (map_p - projection.origin) * zoom + projection.origin + pan
+	return (map_p - projection.origin) * _scale_xy() + projection.origin + pan
 
 
 func set_zoom(z: float, focus: Vector2, smooth := true) -> void:
@@ -530,7 +545,7 @@ func _stop_camera() -> void:
 
 func _camera_step(value: float, map_focus: Vector2, screen_focus: Vector2) -> void:
 	zoom = value
-	pan = screen_focus - projection.origin - (map_focus - projection.origin) * zoom
+	pan = screen_focus - projection.origin - (map_focus - projection.origin) * _scale_xy()
 	_clamp_pan()
 	_sync_fog()
 	_refresh_tiles()
@@ -539,6 +554,7 @@ func _camera_step(value: float, map_focus: Vector2, screen_focus: Vector2) -> vo
 
 
 func reset_local_view() -> void:
+	clear_preview()
 	_stop_camera()
 	zoom = LOCAL_ZOOM
 	_zoom_target = zoom
@@ -565,8 +581,8 @@ func _clamp_pan() -> void:
 	var w: float = projection.width
 	var h: float = projection.height
 	var slack_x: float = maxf(0.0, w * zoom - w)
-	var slack_y: float = maxf(0.0, h * zoom - h)
-	var margin := 0.45 if zoom > 1.05 else 0.0
+	var slack_y: float = maxf(0.0, h * _scale_xy().y - h)
+	var margin := .45 * smoothstep(1.0,3.4,zoom)
 	pan.x = clampf(pan.x, -slack_x - w * margin, w * margin)
 	pan.y = clampf(pan.y, -slack_y - h * margin, h * margin)
 
@@ -577,7 +593,7 @@ func center_on(city_id: String) -> void:
 		return
 	var p: Vector2 = _city_pos[city_id]
 	var mid := projection.origin + Vector2(projection.width, projection.height) * 0.5
-	pan = mid - projection.origin - (p - projection.origin) * zoom
+	pan = mid - projection.origin - (p - projection.origin) * _scale_xy()
 	_clamp_pan()
 	_sync_fog()
 	_refresh_tiles()
@@ -590,7 +606,7 @@ func _sync_fog() -> void:
 	if _fog == null:
 		return
 	_fog.position = projection.origin + pan
-	_fog.size = Vector2(projection.width, projection.height) * zoom
+	_fog.size = Vector2(projection.width, projection.height) * _scale_xy()
 
 
 func _draw() -> void:
@@ -598,22 +614,32 @@ func _draw() -> void:
 		return
 	var o: Vector2 = projection.origin
 	var viewport := Rect2(Vector2.ZERO, get_viewport_rect().size)
-	draw_rect(viewport, Color("c2ccdb"))
+	draw_rect(viewport, Color("a0b8b3"))
 	# Paper is a screen surface; never magnify its pixels with the camera.
 	var vellum := MapArt.tex("map-vellum-tile")
 	if vellum != null and not UiScale.high_contrast:
 		draw_texture_rect(vellum, viewport, true, Color(1, 1, 1, 0.045))
-	draw_set_transform(o + pan - o * zoom, 0.0, Vector2(zoom, zoom))
+	draw_set_transform(o + pan - o * _scale_xy(), 0.0, _scale_xy())
 	var rect := Rect2(o, Vector2(projection.width, projection.height))
 
-	if _land_mesh != null and _land_mesh.get_surface_count() > 0:
-		draw_mesh(_land_mesh, null, Transform2D.IDENTITY, Color("ebe4d9"))
+	var visible_rect := Rect2(to_map(Vector2.ZERO), viewport.size / _scale_xy())
+	_atlas.ground(self, visible_rect)
 	_draw_real_map_tiles()
 	_draw_graticule(rect)
-	_draw_worldmap_vectors()
-	_draw_mountains()
+	draw_set_transform(Vector2.ZERO,0.0,Vector2.ONE)
+	# Let the southern ocean fade into the vellum beneath the reading docks.
+	var end := to_screen(_atlas.sheets[-1].end)
+	if end.y < viewport.end.y+32:
+		var clear := Color("a0b8b3",0)
+		var wash := Color("a0b8b3")
+		draw_polygon(PackedVector2Array([Vector2(0,end.y-48),Vector2(viewport.size.x,end.y-48),
+			Vector2(viewport.size.x,end.y+1),Vector2(0,end.y+1)]),PackedColorArray([clear,clear,wash,wash]))
+	_atlas.relief(self, visible_rect.grow(195.0/zoom), zoom)
+	draw_set_transform(o + pan - o * _scale_xy(),0.0,_scale_xy())
+
 	_draw_routes()
 	_draw_journey()
+	_draw_preview()
 	_draw_cities()
 	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 	_draw_scale_and_coordinates()
@@ -654,7 +680,7 @@ func _clip_tile_to_map(tile_rect: Rect2, texture_size: Vector2) -> Dictionary:
 func _draw_graticule(rect: Rect2) -> void:
 	# A faint geographic scaffold makes zooming readable without turning the
 	# parchment into a modern road atlas. Lines are true lon/lat, not decoration.
-	var col := Color(0.34, 0.27, 0.18, 0.13 if zoom < 2.0 else 0.20)
+	var col := Color(0.34, 0.27, 0.18, 0.07 if zoom < 2.0 else 0.085)
 	for lon in range(int(ceil(projection.west / 10.0)) * 10,
 			int(floor(projection.east / 10.0)) * 10 + 1, 10):
 		var a := projection.to_view(float(lon), projection.south)
@@ -669,22 +695,34 @@ func _draw_graticule(rect: Rect2) -> void:
 
 func _draw_scale_and_coordinates() -> void:
 	var font := _label_font()
-	draw_string(font, Vector2(projection.origin.x + 12, chrome_top + 22), I18n.t("ui.map.legend"),
+	var legend := I18n.t("ui.map.legend")
+	var origin := Vector2(projection.origin.x + 12, chrome_top + 22)
+	draw_string_outline(font, origin, legend, HORIZONTAL_ALIGNMENT_LEFT, -1, maxi(12, UiScale.ui()-2), 4, Color("f9ebce",.9))
+	draw_string(font, origin, legend,
 		HORIZONTAL_ALIGNMENT_LEFT, -1, maxi(12, UiScale.ui() - 2), Palette.ink_soft())
-	var base := projection.origin + Vector2(22, projection.height - 20)
+	var base := projection.origin + Vector2(64, projection.height - 20)
+	var rose := MapArt.map_ornament("rose")
+	if rose:
+		draw_texture_rect(rose, Rect2(base-Vector2(66,43),Vector2(56,56)),false)
 	var focus: Vector2 = _city_pos.get(_focused_city,
 		_city_pos.get(current_city, Vector2.ZERO))
 	var geo := projection.to_geo(focus) if focus != Vector2.ZERO else Vector2(
 		(projection.west + projection.east) * 0.5,
 		(projection.south + projection.north) * 0.5)
 	var px_per_degree := projection.width / (projection.east - projection.west) * zoom
-	var px_per_km := px_per_degree / MapProjection.longitude_km_per_degree(geo.y)
-	var distance := 100
-	for candidate in [100, 250, 500, 1000, 2000]:
+	var center := projection.origin + Vector2(projection.width,projection.height)*.5
+	var latitude := projection.to_geo(to_map(center)).y
+	var px_per_km := px_per_degree / MapProjection.longitude_km_per_degree(latitude)
+	var distance := 10
+	for candidate in [25, 50, 100, 250, 500, 1000, 2000]:
 		if float(candidate) * px_per_km <= 150.0:
 			distance = candidate
 	var length := float(distance) * px_per_km
-	draw_line(base, base + Vector2(length, 0), Palette.ink(), 2.0)
+	draw_line(base, base + Vector2(length, 0), Palette.ink(), 5.0)
+	for i in [0,2]:
+		draw_line(base+Vector2(length*i*.25,0),base+Vector2(length*(i+1)*.25,0),Palette.panel(),2.5)
+	draw_string_outline(font,base+Vector2(0,-8),"%d km" % distance,
+		HORIZONTAL_ALIGNMENT_LEFT,-1,maxi(UiScale.ui()-2,10),4,Color("fff0d2"))
 	draw_line(base + Vector2(0, -5), base + Vector2(0, 5), Palette.ink(), 2.0)
 	draw_line(base + Vector2(length, -5), base + Vector2(length, 5), Palette.ink(), 2.0)
 	draw_string(font, base + Vector2(0, -8), "%d km" % distance,
@@ -692,83 +730,72 @@ func _draw_scale_and_coordinates() -> void:
 	if focus != Vector2.ZERO:
 		var label := "%.1f°%s  %.1f°%s" % [absf(geo.y), "N" if geo.y >= 0 else "S",
 			absf(geo.x), "E" if geo.x >= 0 else "W"]
+		draw_string_outline(font, projection.origin+Vector2(projection.width-160,projection.height-38),
+			label,HORIZONTAL_ALIGNMENT_LEFT,-1,maxi(UiScale.ui()-2,10),4,Color("fff0d2"))
 		draw_string(font, projection.origin + Vector2(projection.width - 160,
 			projection.height - 38), label, HORIZONTAL_ALIGNMENT_LEFT, -1,
 			maxi(UiScale.ui() - 2, 10), Palette.ink_soft())
 
 
-func _draw_worldmap_vectors() -> void:
-	# Geometry is generated by fatequest-worldmap and synced into content/world
-	# for export. The textures dress the map; these vectors make it a map.
-	for line in coastlines:
-		draw_polyline(line, Color(0.24, 0.34, 0.36, 0.62), 1.5 / zoom, true)
-	for river in rivers:
-		for line in river.get("lines", []):
-			draw_polyline(line, Color(0.20, 0.38, 0.48, 0.42), 1.0 / zoom, true)
+func clear_preview() -> void:
+	_preview_key = ""
+	_preview_mode = ""
+	queue_redraw()
 
 
-## Decorative beasts, forests and seas — sparse enough not to crowd cities.
-func _draw_ornaments(rect: Rect2) -> void:
-	var placements := [
-		{"stem": "beast-whale", "u": 0.18, "v": 0.72, "s": 38.0},
-		{"stem": "beast-serpent", "u": 0.62, "v": 0.78, "s": 34.0},
-		{"stem": "beast-roc", "u": 0.78, "v": 0.28, "s": 32.0},
-		{"stem": "beast-griffin", "u": 0.42, "v": 0.22, "s": 30.0},
-		{"stem": "forest", "u": 0.55, "v": 0.38, "s": 28.0},
-		{"stem": "reef", "u": 0.30, "v": 0.68, "s": 26.0},
-		{"stem": "sea", "u": 0.12, "v": 0.55, "s": 40.0},
-		{"stem": "river", "u": 0.70, "v": 0.48, "s": 28.0},
-		{"stem": "rose", "u": 0.92, "v": 0.88, "s": 44.0},
-		{"stem": "shrine", "u": 0.48, "v": 0.55, "s": 22.0},
-	]
-	for p in placements:
-		var t := MapArt.map_ornament(String(p["stem"]))
-		if t == null:
-			continue
-		var s: float = p["s"]
-		var pos := Vector2(
-			rect.position.x + rect.size.x * float(p["u"]),
-			rect.position.y + rect.size.y * float(p["v"]))
-		draw_texture_rect(t, Rect2(pos - Vector2(s, s) * 0.5, Vector2(s, s)),
-			false, Color(1, 1, 1, 0.28))
-
-	# Culture cartouches in the four corners of the known world.
-	var orns := [
-		{"stem": "orn-chr", "pos": rect.position + Vector2(48, 48)},
-		{"stem": "orn-isl", "pos": Vector2(rect.end.x - 48, rect.position.y + 48)},
-		{"stem": "orn-con", "pos": Vector2(rect.end.x - 48, rect.end.y - 48)},
-		{"stem": "orn-mazu", "pos": Vector2(rect.position.x + 48, rect.end.y - 48)},
-	]
-	for o in orns:
-		var t2 := MapArt.map_ornament(String(o["stem"]))
-		if t2 == null:
-			continue
-		var sz := Vector2(36, 36)
-		draw_texture_rect(t2, Rect2(o["pos"] - sz * 0.5, sz), false, Color(1, 1, 1, 0.35))
-
-
-func _draw_border(rect: Rect2) -> void:
-	var border := MapArt.map_ornament("border")
-	if border == null:
+func preview(to_id: String, mode: String) -> void:
+	var key := current_city + ">" + to_id
+	if not _passages.has(key):
 		return
-	# Nine-slice-ish: stretch the border frame around the map plate.
-	draw_texture_rect(border, Rect2(rect.position - Vector2(8, 8),
-		rect.size + Vector2(16, 16)), false, Color(1, 1, 1, 0.22))
+	_preview_mode = mode
+	if _preview_key == key:
+		queue_redraw()
+		return
+	_preview_key = key
+	var points: PackedVector2Array = _passages[key]
+	var box := Rect2(points[0], Vector2.ZERO)
+	for pt in points:
+		box = box.expand(pt)
+	var target := minf(LOCAL_ZOOM * 1.6, minf(
+		projection.width * .68 / maxf(box.size.x, 1),
+		projection.height * .34 / maxf(box.size.y, 1)))
+	_stop_camera()
+	_zoom_target = maxf(1, target)
+	var anchor := box.get_center()
+	var dest := projection.origin + Vector2(projection.width*.5, projection.height*.56)
+	var start := to_screen(anchor)
+	var z := zoom
+	var end_zoom := _zoom_target
+	if Motion.reduce_motion or not is_inside_tree():
+		_camera_step(end_zoom, anchor, dest)
+		return
+	_camera_tween = create_tween().set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	_camera_tween.tween_method(func(t: float):
+		_camera_step(lerpf(z, end_zoom, t), anchor, start.lerp(dest,t)), 0.0, 1.0, .32)
 
 
-func _draw_mountains() -> void:
-	for visual in _mountain_visuals:
-		var rect: Rect2 = visual.get("rect")
-		var reduced := rect.size / sqrt(zoom)
-		draw_texture_rect(visual.get("texture"), Rect2(rect.get_center() - reduced * 0.5, reduced),
-			false, Color(1, 1, 1, 0.45))
+func _draw_preview() -> void:
+	if not _passages.has(_preview_key):
+		return
+	var path: PackedVector2Array = _passages[_preview_key]
+	draw_polyline(path, Color("fff1c8"), 7.0/zoom, true)
+	draw_polyline(path, Color("873d26"), 3.0/zoom, true)
+	var part := Curve2D.new()
+	for pt in path:
+		part.add_point(pt)
+	var center := part.sample_baked(part.get_baked_length()*.5)
+	var tex := Atlas.vehicle(_preview_mode, projection.to_geo(center).x)
+	if tex:
+		var sz := tex.get_size() * (58.0 / maxf(tex.get_width(),tex.get_height())) / _scale_xy()
+		var at := center - Vector2(0,sz.y*.55+4.0/zoom)
+		draw_texture_rect(tex, Rect2(at-sz*.5,sz),false)
+		draw_circle(center,4.0/zoom,Color("fff1c8"))
+		draw_circle(center,2.5/zoom,Palette.RED)
 
 
 func _draw_routes() -> void:
 	for visual in _route_visuals:
 		var r: Dictionary = visual.get("record", {})
-		# A road you have not heard of is not drawn at all. This is the whole of
-		# P2: the world does not unfold in advance.
 		# Knowing both cities does not reveal the road between them. Route intel
 		# is independent and only comes from conversation, reading or travel.
 		var seen := intel(String(r.get("id", "")))
@@ -776,10 +803,23 @@ func _draw_routes() -> void:
 			continue
 
 		var kind := String(visual.get("kind", "land"))
-		var color := Color("37697b", 0.55) if kind in ["sea", "coastal"] else Color("94734a", 0.55)
+		var color := Color("204459", 0.82) if kind in ["sea", "coastal"] else Color("703822", 0.78)
 		var points: PackedVector2Array = visual.points
+		# Preserve the rhythm of the dashes even on short, winding segments.
+		var phase := 0.0
+		var dash := 5.5/zoom
 		for i in range(1, points.size()):
-			draw_dashed_line(points[i-1], points[i], color, 1.4 / zoom, 6.0 / zoom, true)
+			var start := points[i-1]
+			var end := points[i]
+			var length := start.distance_to(end)
+			var along := 0.0
+			while along < length:
+				var on := phase < dash
+				var step := minf(length-along,(dash if on else dash*2)-phase)
+				if on:
+					draw_line(start.move_toward(end,along),start.move_toward(end,along+step),color,1.8/zoom,true)
+				along += step
+				phase = fposmod(phase+step,dash*2)
 
 	# N2 M2 — the stroke currently being drawn on departure.
 	if not _route_draw.is_empty():
@@ -813,7 +853,7 @@ func _draw_brush_line(brush: Texture2D, a: Vector2, b: Vector2, width: float,
 	if len < 1.0:
 		return
 	var o: Vector2 = projection.origin
-	var cam := Transform2D(0.0, Vector2(zoom, zoom), 0.0, o + pan - o * zoom)
+	var cam := Transform2D(0.0, _scale_xy(), 0.0, o + pan - o * _scale_xy())
 	draw_set_transform_matrix(cam * Transform2D(d.angle(), a))
 	var tint := Color(0.42, 0.30, 0.18, alpha)      # brown ink for land
 	if kind == "sea":
@@ -823,7 +863,7 @@ func _draw_brush_line(brush: Texture2D, a: Vector2, b: Vector2, width: float,
 	draw_texture_rect(brush, Rect2(Vector2(0, -width * 0.5), Vector2(len, width)),
 		false, tint)
 	var o2: Vector2 = projection.origin
-	draw_set_transform_matrix(Transform2D(0.0, Vector2(zoom, zoom), 0.0, o2 + pan - o2 * zoom))
+	draw_set_transform_matrix(Transform2D(0.0, _scale_xy(), 0.0, o2 + pan - o2 * _scale_xy()))
 
 
 func _draw_journey() -> void:
@@ -857,56 +897,94 @@ func _draw_journey() -> void:
 			back - direction.orthogonal() * 5.0 / zoom]), Palette.RED)
 
 
+func _town_size(visual: Dictionary) -> Vector2:
+	var w := 65.0 if visual.tier == "metropolis" else (55.0 if visual.tier == "city" else 45.0)
+	if visual.record.id == current_city:
+		w = 96.0
+	elif visual.record.id == _focused_city:
+		w = 75.0
+	w *= clampf(pow(zoom/6.0, .43),.45,1.48)
+	return Vector2(w,w*.875)
+
+
+func _arrange_towns() -> void:
+	_town_hits.clear()
+	var area := get_viewport_rect().grow(150)
+	_visible_bounds = Rect2(to_map(area.position),area.size/_scale_xy())
+	for visual in _ordered_cities():
+		var id: String = visual.record.id
+		if not _visible_bounds.has_point(visual.position) or visual.icon == null:
+			continue
+		if zoom < 1.65 and id != current_city and visual.tier != "metropolis" and id not in OVERVIEW_CITIES:
+			continue
+		var pos := to_screen(visual.position)
+		if not area.has_point(pos):
+			continue
+		var sz := _town_size(visual)
+		var box := Rect2(pos - sz * Vector2(.5,.85),sz)
+		if _town_hits.values().any(func(other): return other.intersects(box.grow(-sz.x*.12))):
+			continue
+		_town_hits[id] = box
+
+
 func _draw_cities() -> void:
-	# Geography scales; markers and typography stay in screen pixels.
 	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 	var font := _label_font()
-	var label_size := UiScale.map_label()
-	var occupied: Array[Vector2] = []
-	var ordered := _ordered_cities()
+	var label_size := UiScale.map_label()+3
 	var marker_visible := false
 	var bounds := Rect2(projection.origin, Vector2(projection.width, projection.height))
-	for visual in ordered:
-		var c: Dictionary = visual.get("record", {})
-		var cid := String(c.get("id", ""))
-		if intel(cid) <= 0:
-			continue
-		var pos := to_screen(visual.get("position", Vector2.ZERO))
-		var icon: Texture2D = visual.get("icon")
-		var room := true
-		for other in occupied:
-			if pos.distance_to(other) < 38:
-				room = false
-				break
-		if room and icon != null:
-			var sz := Vector2(36, 36) if cid != current_city else Vector2(42, 42)
-			draw_texture_rect(icon, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.85), sz), false)
-			occupied.append(pos)
-		else:
-			draw_circle(pos, 3.5, Palette.ink_soft())
-		if cid == current_city:
-			_flag.position = pos - Vector2(0, 16)
-			marker_visible = bounds.has_point(pos) and pos.y >= chrome_top + 56
-			draw_circle(pos, 5, Palette.RED)
-			draw_arc(pos, 20, 0, TAU, 36, Palette.RED, 2, true)
-		if cid == _focused_city and cid != current_city:
-			draw_arc(pos, 18, 0, TAU, 28, Palette.FOCUS, 2, true)
 	_label_hits = _compute_label_hits()
 	var exclusions: Array[Rect2] = label_exclusions.duplicate()
+	for visual in _city_visuals:
+		var cid: String = visual.record.id
+		if intel(cid) <= 0 or not _visible_bounds.has_point(visual.position):
+			continue
+		var pos := to_screen(visual.position)
+		if not _town_hits.has(cid):
+			draw_circle(pos, 4.5, Color("f8e8bc"), true, -1, true)
+			draw_circle(pos, 3, Palette.ink_soft(), true, -1, true)
+			continue
+		var box: Rect2 = _town_hits[cid]
+		if cid == current_city:
+			_flag.position = pos + Vector2(box.size.x*.15, -box.size.y*.55)
+			marker_visible = bounds.has_point(pos) and pos.y >= chrome_top + 56
+		if cid == current_city or cid == _focused_city:
+			var ring := PackedVector2Array()
+			for i in 49:
+				var a := i*TAU/48
+				ring.append(pos+Vector2(cos(a)*.49,sin(a)*.115)*box.size.x)
+			draw_polyline(ring,Color("fee7a8"),4.5,true)
+			draw_polyline(ring,Palette.RED,2.0,true)
+		draw_texture_rect(visual.icon,box,false)
 	for hit in _label_hits:
 		var map_rect: Rect2 = hit.rect
-		var rect := Rect2(to_screen(map_rect.position), map_rect.size * zoom)
+		var rect := Rect2(to_screen(map_rect.position),map_rect.size*_scale_xy())
 		exclusions.append(rect)
 		var label := I18n.t(String(hit.label))
 		var marker := to_screen(_city_pos[hit.id])
-		if marker.distance_to(rect.get_center()) > 35:
-			draw_line(marker, rect.get_center(), Palette.ink_soft(), 1, true)
-		draw_rect(rect, Palette.panel())
-		if hit.id == current_city:
-			draw_rect(rect, Palette.RED, false, 1)
-		draw_string(font, rect.position + Vector2(5, font.get_ascent(label_size) + 3), label,
-			HORIZONTAL_ALIGNMENT_LEFT, -1, label_size, Palette.ink())
-	_flag.visible = marker_visible and _flag.fits(bounds, exclusions)
+		var selected: bool = hit.id == current_city
+		var fs := label_size+2 if selected else label_size
+		var pos := (rect.position + Vector2(5,font.get_ascent(fs)+3)).round()
+		if marker.distance_to(rect.get_center()) > 48 and absf(marker.x-rect.get_center().x)>8:
+			draw_line(marker,rect.get_center(),Palette.ink_soft(),1,true)
+		if selected or UiScale.high_contrast:
+			var r := rect.grow_individual(5,0,5,0)
+			var paper := PackedVector2Array([r.position,Vector2(r.end.x,r.position.y),
+				Vector2(r.end.x-5,r.get_center().y),r.end,Vector2(r.position.x,r.end.y),
+				Vector2(r.position.x+5,r.get_center().y),r.position])
+			draw_colored_polygon(paper,Palette.panel())
+			draw_polyline(paper,Palette.RED if selected else Palette.ink(),1.4,true)
+		else:
+			draw_string_outline(font,pos,label,HORIZONTAL_ALIGNMENT_LEFT,-1,fs,5,Color("fff1d1"))
+		draw_string(font,pos,label,HORIZONTAL_ALIGNMENT_LEFT,-1,fs,Palette.ink())
+	_flag.visible = marker_visible and _flag.fits(bounds,exclusions)
+	if _labels_visible:
+		for box in _town_hits.values():
+			exclusions.append(box)
+		exclusions.append(Rect2(projection.origin.x,chrome_top,380,34))
+		exclusions.append(Rect2(projection.origin.x,bounds.end.y-68,230,68))
+		exclusions.append(Rect2(bounds.end.x-176,bounds.end.y-64,176,64))
+		_atlas.names(self,bounds,exclusions)
 
 
 func _label_font() -> Font:
@@ -917,42 +995,54 @@ func _label_font() -> Font:
 
 
 func _ordered_cities() -> Array:
-	var ordered := _city_visuals.duplicate()
-	ordered.sort_custom(func(a, b):
-		var ar := _city_rank(a.record)
-		var br := _city_rank(b.record)
-		return ar > br if ar != br else String(a.record.id) < String(b.record.id))
-	return ordered
+	if _ranked.is_empty():
+		for visual in _city_visuals:
+			if intel(visual.record.id)>0:
+				visual["rank"] = _city_rank(visual.record)
+				_ranked.append(visual)
+		_ranked.sort_custom(func(a,b):
+			return a.rank > b.rank if a.rank != b.rank else String(a.record.id) < String(b.record.id))
+	return _ranked
 
 
 func _compute_label_hits() -> Array:
 	var font := _label_font()
-	var label_size := UiScale.map_label()
+	_arrange_towns()
+	var label_size := UiScale.map_label()+3
 	var hits: Array = []
 	var placed: Array[Rect2] = label_exclusions.duplicate()
+	placed.append(Rect2(projection.origin.x,chrome_top,330,34))
+	placed.append(Rect2(projection.origin+Vector2(0,projection.height-65),Vector2(230,65)))
+	placed.append(Rect2(projection.origin+Vector2(projection.width-170,projection.height-62),Vector2(170,58)))
 	var bounds := Rect2(projection.origin + Vector2(4, 4),
 		Vector2(projection.width, projection.height) - Vector2(8, 8))
 	# Reserve the actual marker locations as well as previously placed names.
 	for visual in _city_visuals:
-		if intel(String(visual.record.id)) > 0:
-			placed.append(Rect2(to_screen(visual.position) - Vector2(8, 18), Vector2(16, 26)))
+		if _visible_bounds.has_point(visual.position) and intel(String(visual.record.id)) > 0:
+			placed.append(_town_hits.get(visual.record.id,
+				Rect2(to_screen(visual.position)-Vector2(6,6),Vector2(12,12))))
 	for visual in _ordered_cities():
 		var c: Dictionary = visual.record
 		var cid := String(c.id)
-		if intel(cid) <= 0 or not _labels_visible:
+		if not _visible_bounds.has_point(visual.position) or not _labels_visible:
 			continue
-		if not (c.get("tier", "station") in ["metropolis", "city"] or zoom >= 2.2 or cid == current_city):
+		if not (c.get("tier") == "metropolis" or cid in OVERVIEW_CITIES \
+				or (zoom >= 1.65 and c.get("tier") == "city") or zoom >= 2.2 or cid == current_city):
 			continue
 		var pos := to_screen(visual.position)
 		if not bounds.has_point(pos):
 			continue
 		var label := I18n.t(c.get("name", ""))
-		var rect := _place_label(font, label_size, pos, label, "current" if cid == current_city else "", placed)
+		var foot := pos
+		if _town_hits.has(cid):
+			foot.y = _town_hits[cid].end.y-5
+		var rect := _place_label(font, label_size+2 if cid==current_city else label_size, foot,
+			label, "current" if cid == current_city else "", placed)
 		if rect.size == Vector2.ZERO or not bounds.encloses(rect):
 			continue
 		placed.append(rect.grow(3))
 		hits.append({"id": cid, "label": c.get("name", ""),
-			"rect": Rect2(to_map(rect.position), rect.size / zoom)})
+			"rect": Rect2(to_map(rect.position), rect.size / _scale_xy())})
 	return hits
 
 
@@ -970,7 +1060,7 @@ func _place_label(font: Font, font_size: int, pos: Vector2, label: String,
 			for direction in [Vector2.LEFT, Vector2.UP, Vector2.DOWN, Vector2.RIGHT,
 				Vector2(-1, -1), Vector2(-1, 1), Vector2(1, -1), Vector2(1, 1)]:
 				anchors.append(direction.normalized() * distance - text_size * 0.5)
-	var bounds := Rect2(projection.origin, Vector2(projection.width, projection.height))
+	var bounds := Rect2(projection.origin+Vector2(4,4), Vector2(projection.width-8, projection.height-8))
 	for offset in anchors:
 		var rect := Rect2(pos + offset, text_size)
 		if not bounds.encloses(rect):
@@ -983,22 +1073,6 @@ func _place_label(font: Font, font_size: int, pos: Vector2, label: String,
 		if not blocked:
 			return rect
 	return Rect2()
-
-
-func _draw_wind_heads(rect: Rect2) -> void:
-	var placements := {
-		"n": Vector2(rect.position.x + rect.size.x * 0.5, rect.position.y + 34),
-		"s": Vector2(rect.position.x + rect.size.x * 0.5, rect.end.y - 34),
-		"w": Vector2(rect.position.x + 34, rect.position.y + rect.size.y * 0.5),
-		"e": Vector2(rect.end.x - 34, rect.position.y + rect.size.y * 0.5),
-	}
-	for dir in placements:
-		var t := MapArt.wind_head(dir)
-		if t == null:
-			continue
-		var s := Vector2(52, 52)
-		draw_texture_rect(t, Rect2(placements[dir] - s * 0.5, s), false,
-			Color(1, 1, 1, 0.30))
 
 
 # -------------------------------------------------------------------- input
@@ -1126,6 +1200,18 @@ func _pick(map_p: Vector2) -> void:
 			var c := _city_record(String(hit.get("id", "")))
 			if not c.is_empty() and _city_rank(c) > _city_rank(best):
 				best = c
+	# Hit the roof as well as the city foot. A nearby dot still wins at its centre.
+	if best.is_empty():
+		var screen := to_screen(map_p)
+		for id in _town_hits:
+			if _town_hits[id].has_point(screen):
+				best = _city_record(id)
+				break
+		if not best.is_empty():
+			for id in _city_pos:
+				if intel(id)>0 and to_screen(_city_pos[id]).distance_to(screen)<5:
+					best = {}
+					break
 	# No label hit — nearest revealed dot wins.
 	if best.is_empty():
 		# Hit radius shrinks as you zoom in, so dense clusters become selectable.
@@ -1134,7 +1220,9 @@ func _pick(map_p: Vector2) -> void:
 			var cid := String(c.get("id", ""))
 			if intel(cid) <= 0:
 				continue
-			var d: float = _city_pos.get(c.get("id", ""), Vector2(-9999, -9999)).distance_to(map_p)
+			var delta: Vector2 = _city_pos.get(cid,Vector2(-9999,-9999)) - map_p
+			delta.y *= _stretch()
+			var d := delta.length()
 			var same_distance := is_equal_approx(d, best_d)
 			var higher_rank := _city_rank(c) > _city_rank(best)
 			var stable_tie := _city_rank(c) == _city_rank(best) \

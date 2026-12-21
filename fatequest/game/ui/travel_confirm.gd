@@ -11,6 +11,7 @@ var db: ContentDb
 var travel: Travel
 var _title: Label
 var _intro: RichTextLabel
+var inset := preload("res://game/map/passage_inset.gd").new()
 var _facts: Label
 var _confirm: Button
 var _route: Dictionary = {}
@@ -45,7 +46,12 @@ func _ready() -> void:
 	_intro.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_intro.add_theme_font_size_override("normal_font_size", UiScale.body())
 	_intro.add_theme_color_override("default_color", Palette.ink())
-	_scroll.add_child(_intro)
+	var content := VBoxContainer.new()
+	content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	content.add_theme_constant_override("separation", Metrics.sm())
+	_scroll.add_child(content)
+	content.add_child(inset)
+	content.add_child(_intro)
 	root.add_child(Panels.reading_hint(_scroll))
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", Metrics.sm())

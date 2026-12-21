@@ -140,6 +140,7 @@ var _transit_tex: TextureRect
 var _transit_label: Label
 var _transit_day: Label
 var _transit_progress: ProgressBar
+var _transit_chart: Control
 var _transit_hint: Label
 var _transit_tween: Tween
 var _transit_days := 0
@@ -1405,18 +1406,19 @@ func _modal_focusables(node: Node, out: Array[Control]) -> void:
 func _process(_delta: float) -> void:
 	var modal := _top_modal()
 	var in_city := _city_view != null and _city_view.visible
+	var navigating := modal == null and not in_city and not (_transit_layer != null and _transit_layer.visible)
 	if _map != null:
 		_map.visible = not in_city
 	if _controls != null:
-		_controls.visible = modal == null and not in_city
+		_controls.visible = navigating
 	if _right_spine != null:
-		_right_spine.visible = modal == null and not in_city
+		_right_spine.visible = navigating
 		for action in _right_spine.get_children():
 			if action.get_meta("i18n_key", "") == "ui.city.enter":
 				action.visible = _panel.get_meta("roads_origin", -1) != RoadPanelOrigin.CITY
 	var mute := get_node_or_null("MuteBtn")
 	if mute != null:
-		mute.visible = modal == null and not in_city
+		mute.visible = navigating
 	var focus := get_viewport().gui_get_focus_owner()
 	if modal != _last_modal:
 		if modal != null and not _modal_focus_history.has(modal.get_instance_id()):
@@ -1474,11 +1476,9 @@ func _build_transit() -> void:
 	_transit_layer.mouse_filter = Control.MOUSE_FILTER_STOP
 	_transit_layer.gui_input.connect(_on_transit_input)
 	add_child(_transit_layer)
-	# The plate is a travel backdrop, not a modal: when a road event holds it
-	# on screen, the event dialog and every overlay must stay above and
-	# clickable. It is built after them, so pin it just above the map rather
-	# than letting it cover the whole UI stack.
-	move_child(_transit_layer, _map.get_index() + 1)
+	# Put the moving chart above the departure list and below every city
+	# and story overlay. The docks must never cover the countdown at 960px.
+	move_child(_transit_layer, _city_view.get_index())
 
 	_transit_tex = TextureRect.new()
 	Panels.soften(_transit_tex)
@@ -1502,7 +1502,7 @@ func _build_transit() -> void:
 	_transit_layer.add_child(centre)
 
 	var plate := PanelContainer.new()
-	plate.add_theme_stylebox_override("panel", Palette.panel_style())
+	Panels.apply_card(plate, "atlas")
 	centre.add_child(plate)
 
 	var col := VBoxContainer.new()
@@ -1510,10 +1510,15 @@ func _build_transit() -> void:
 	plate.add_child(col)
 
 	_transit_label = Label.new()
+	_transit_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_transit_label.add_theme_font_override("font",Panels.title_font())
 	_transit_label.add_theme_font_size_override("font_size", UiScale.title())
 	_transit_label.add_theme_color_override("font_color", Palette.ink())
 	_transit_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	col.add_child(_transit_label)
+	_transit_chart = preload("res://game/map/passage_inset.gd").new()
+	_transit_chart.custom_minimum_size = Vector2(408,148)
+	col.add_child(_transit_chart)
 
 	_transit_day = Label.new()
 	_transit_day.add_theme_font_size_override("font_size", int(UiScale.title() * 1.8))
@@ -1524,6 +1529,12 @@ func _build_transit() -> void:
 	_transit_progress = ProgressBar.new()
 	_transit_progress.custom_minimum_size = Vector2(320, Metrics.tap_target() * 0.6)
 	_transit_progress.show_percentage = false
+	var fill := StyleBoxFlat.new()
+	fill.bg_color = Palette.RED
+	var background := StyleBoxFlat.new()
+	background.bg_color = Palette.PANEL_SUNK
+	_transit_progress.add_theme_stylebox_override("fill",fill)
+	_transit_progress.add_theme_stylebox_override("background",background)
 	col.add_child(_transit_progress)
 
 	_transit_hint = Panels.label("", UiScale.ui(), Palette.ink_faint())
@@ -1550,6 +1561,17 @@ func _build_city_detail() -> void:
 	_city_detail_card.setup(db, travel)
 	_city_detail_card.closed.connect(func(): FolioMotion.dismiss(_city_detail_layer))
 	_city_detail_card.enter_requested.connect(_enter_city_from_card)
+	_city_detail_card.review_requested.connect(_review_first_leg)
+
+
+func _review_first_leg(route: Dictionary, mode: String) -> void:
+	if not _city_detail_layer.visible or not state.active_event.is_empty() or not state.pending_events.is_empty():
+		return
+	if not travel.availability(route,state,clock.month(),mode).ok:
+		return
+	_city_detail_layer.hide()
+	_map.preview(travel.other_end(route,state.city),mode)
+	_on_depart(route,mode)
 
 
 func _build_travel_confirm() -> void:
@@ -1661,6 +1683,7 @@ func _show_transit(route: Dictionary, mode: String, dest: String, days: int,
 	_travel_air.bind(art, SceneDensity.weather(route), str(here.get("band", "")))
 	_transit_label.text = I18n.t("ui.transit_label_fmt") % [
 		_city_name(dest), days, I18n.t("transport.%s.name" % mode)]
+	_transit_chart.plot(_map, String(state.active_journey.get("origin", "")), dest, mode, 0)
 	_transit_day.visible = true
 	_transit_progress.visible = true
 	_transit_hint.visible = true
@@ -1687,6 +1710,7 @@ func _start_transit_countdown() -> void:
 	var total := clampf(float(_transit_days) * 0.09, 1.8, 3.6)
 	var seconds := Motion.dur(total, Motion.Kind.MOVE)
 	if not Motion.allows(Motion.Kind.MOVE) or seconds <= 0.02:
+		_transit_chart.advance(1.0)
 		_transit_day.text = _day_string(0)
 		_transit_progress.value = _transit_progress.max_value
 		_finish_transit_countdown(_transit_generation)
@@ -1701,6 +1725,7 @@ func _start_transit_countdown() -> void:
 
 ## Day counter down to zero; the audio ticks each time the number drops.
 func _set_transit_day(t: float) -> void:
+	_transit_chart.advance(t)
 	var remaining := ceili(float(_transit_days) * (1.0 - t))
 	remaining = maxi(remaining, 0)
 	_transit_day.text = _day_string(remaining)
@@ -2079,7 +2104,11 @@ func _refresh_hud() -> void:
 	var currency := String(here.get("market", {}).get("currency", "")) if here.has("market") else ""
 	_hud.refresh(state, clock, _city_name(state.city), used,
 		String(here.get("culture", "latin")), currency)
-	_map.set_current(state.city, state.revealed)
+	var chart_intel := state.revealed.duplicate()
+	for road in state.unlocked_routes:
+		if not chart_intel.has(road):
+			chart_intel[road] = 1
+	_map.set_current(state.city, chart_intel)
 	_map.set_journey(state.journey_legs)
 
 
@@ -2171,6 +2200,7 @@ func _arrive() -> void:
 	# Prefer a dedicated entry plate when one exists.
 	var entry_art := MapArt.city_entry(String(city.get("id", "")))
 	if entry_art != null and _transit_layer != null:
+		_transit_chart.hide()
 		_transit_day.visible = false
 		_transit_progress.visible = false
 		_transit_hint.visible = false
@@ -2201,6 +2231,8 @@ func _ctx() -> Dictionary:
 
 
 func _clear_panel() -> void:
+	if is_instance_valid(_map):
+		_map.clear_preview()
 	_panel.remove_meta("roads_origin")
 	_reset_panel_scroll()
 	for ch in _panel.get_children():
@@ -3929,7 +3961,10 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
 				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
 			if _map != null:
-				btn.focus_entered.connect(_map.center_on.bind(dest))
+				btn.focus_entered.connect(_map.preview.bind(dest, String(mode)))
+				btn.mouse_entered.connect(_map.preview.bind(dest, String(mode)))
+				btn.icon = preload("res://game/map/illuminated_atlas.gd").vehicle(String(mode), here.coord[0])
+				btn.add_theme_constant_override("icon_max_width", 30)
 			btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 			btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 			btn.disabled = not av["ok"]
@@ -3999,6 +4034,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 
 
 func _on_depart(route: Dictionary, mode: String) -> void:
+	_travel_confirm.inset.plot(_map, state.city, travel.other_end(route, state.city), mode)
 	_travel_confirm.open(route, mode, state.city, state, TREATMENT_COST)
 	_travel_confirm_layer.visible = true
 

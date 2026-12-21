@@ -33,5 +33,7 @@ void fragment() {
 	// A mappa mundi that is 95% ink is not a map. The wash SUGGESTS unsurveyed
 	// country — the land stays legible underneath, only its detail is withheld.
 	vec3 col = ink_tint.rgb * (0.72 + 0.40 * grain);
-	COLOR = vec4(col, (1.0 - edge) * ink_tint.a * max_opacity);
+	vec2 inset = min(UV, vec2(1.0) - UV);
+	float margin = smoothstep(0.0, 0.05, min(inset.x, inset.y));
+	COLOR = vec4(col, (1.0 - edge) * ink_tint.a * max_opacity * margin);
 }
