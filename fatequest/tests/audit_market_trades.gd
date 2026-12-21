@@ -24,12 +24,10 @@ var n = null
 
 
 func _press(box, label: String) -> bool:
-	for row in box.get_children():
-		for ch in row.get_children():
-			for b in ch.get_children():
-				if b is Button and not b.disabled and b.text == label:
-					b.pressed.emit()
-					return true
+	for b in box.find_children("*", "Button", true, false):
+		if b.is_visible_in_tree() and not b.disabled and b.text == label:
+			b.pressed.emit()
+			return true
 	return false
 
 
@@ -60,6 +58,8 @@ func _init():
 		flag("[严重]", "T1: pending not consumed after the press: %s" % str(n._market_view._pending))
 
 	# ---- T2: the first sell press applies immediately (liquidation) ----
+	n._market_view._tabs.current_tab = 1
+	await process_frame
 	var gid := ""
 	for g in n.state.goods:
 		gid = String(g)

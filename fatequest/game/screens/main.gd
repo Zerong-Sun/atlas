@@ -482,7 +482,7 @@ func _open_desk_settings() -> void:
 				_build_desk()
 				_settings.layer.move_to_front()
 				_desk.get_node("OpeningLeaf/DeskLinks").get_child(1).grab_focus())
-	_settings.layer.show()
+	FolioMotion.present(_settings.layer)
 
 
 ## The desk has a finite reading viewport; oversized type can scroll, and
@@ -926,10 +926,10 @@ func _begin(archetype: Dictionary) -> void:
 	_build_map()
 	_build_audio_controls()
 	if _audio_ready(): _audio.set_jdn(state.jdn)
-	if _audio_ready(): _audio.sfx("page")
-	# N3 — map plate expands in after the desk clears (non-blocking).
+	# The first arrival opens the city or a story. The atlas gets its sound
+	# when the player actually unfolds it from town.
 	if _map != null:
-		Motion.parchment_expand(_map, 0.40)
+		Motion.parchment_expand(_map, FolioMotion.QUICK_OPEN)
 	_arrive()
 
 
@@ -1165,7 +1165,7 @@ func _build_map() -> void:
 	_city_view.market_requested.connect(_open_market)
 	_city_view.bag_requested.connect(_open_bag)
 	_city_view.party_requested.connect(_open_party)
-	_city_view.settings_requested.connect(func(): _settings["layer"].show())
+	_city_view.settings_requested.connect(func(): FolioMotion.present(_settings.layer))
 	_city_view.livelihood_requested.connect(_open_city_life)
 
 	# --- event dialogue -----------------------------------------------------
@@ -1308,6 +1308,15 @@ func _on_map_gui_input(event: InputEvent) -> void:
 ## the one irreversible decision on the screen and should not be dismissed by
 ## a stray click, though Escape still backs out of it.
 func _wire_dismissal() -> void:
+	FolioMotion.bind(_bag.layer, "bag")
+	FolioMotion.bind(_party.layer, "party")
+	FolioMotion.bind(_market_layer, "market")
+	FolioMotion.bind(_codex_layer, "codex")
+	FolioMotion.bind(_annex_layer, "annex")
+	FolioMotion.bind(_save_layer, "seal")
+	FolioMotion.bind(_city_detail_layer, "pin")
+	FolioMotion.bind(_travel_confirm_layer, "route")
+	FolioMotion.bind(_city_life_layer, "journal")
 	for host in _modal_entries().layers:
 		FolioMotion.bind(host)
 	for ui in [_bag, _party, _settings]:
@@ -1813,7 +1822,7 @@ func _build_controls() -> void:
 	bar.add_child(_ctl_key("ui.map.nearby", func(): _map.reset_local_view()))
 	bar.add_child(_ctl_key("ui.zoom_out", func(): _map.set_zoom(_map._zoom_target / 1.35, _map_centre())))
 	bar.add_child(_ctl_key("ui.zoom_in", func(): _map.set_zoom(_map._zoom_target * 1.35, _map_centre())))
-	bar.add_child(_ctl_key("ui.folio.menu", func(): _settings["layer"].show()))
+	bar.add_child(_ctl_key("ui.folio.menu", func(): FolioMotion.present(_settings.layer)))
 	_controls = bar
 	bar.resized.connect(_update_map_exclusions)
 
@@ -1873,6 +1882,8 @@ func _update_map_exclusions() -> void:
 ## Bottom docks use the reading height for the current body type.
 func _toggle_journal() -> void:
 	_journal_open = not _journal_open
+	if _journal_open:
+		FolioMotion.turn(_log_wrap, "journal")
 	_resize_docks()
 	_apply_projection()
 
@@ -2114,7 +2125,7 @@ func _refresh_hud() -> void:
 
 func _open_save_manager() -> void:
 	_save_manager.refresh()
-	_save_layer.visible = true
+	FolioMotion.present(_save_layer)
 
 
 func _on_manual_save(slot: String) -> void:
@@ -2591,7 +2602,7 @@ func _open_party() -> void:
 		list.add_child(Panels.translated_label("ui.party.divined_pick", UiScale.ui(), Palette.ink()))
 		for entry in short:
 			list.add_child(_divined_hire_row(entry))
-	_party["layer"].show()
+	FolioMotion.present(_party.layer)
 
 
 func _on_hire_confirmed(rec: Dictionary) -> void:
@@ -2758,7 +2769,7 @@ func _divined_hire_row(entry: Dictionary) -> Control:
 
 
 func _open_codex() -> void:
-	_codex_layer.show()
+	FolioMotion.present(_codex_layer)
 	_codex_view.open(state)
 
 
@@ -2766,7 +2777,7 @@ func _open_book(book_id: String = "") -> void:
 	_ensure_book_reader()
 	if _book_layer == null or _book_view == null:
 		return
-	_book_layer.show()
+	FolioMotion.present(_book_layer)
 	_book_view.open(book_id)
 
 
@@ -2793,6 +2804,7 @@ func _ensure_book_reader() -> void:
 	_book_view.setup(db)
 	bcentre.add_child(_book_view)
 	_book_view.closed.connect(func(): FolioMotion.dismiss(_book_layer))
+	FolioMotion.bind(_book_layer, "book")
 	Panels.make_dismissable(_book_layer, _book_view,
 		func() -> void:
 			if _book_layer != null:
@@ -2924,7 +2936,7 @@ func _open_bag() -> void:
 		state.codex.size(), state.stickers.size()], UiScale.ui(), Palette.ink_soft()))
 	_add_voyage_starts(list)
 	_add_voyage_log(list, true)
-	_bag["layer"].show()
+	FolioMotion.present(_bag.layer)
 
 
 func _icon_line(icon: Texture2D, text: String, id := "") -> Control:
@@ -2966,6 +2978,7 @@ func _build_settings() -> void:
 	shell.add_child(close)
 	_settings.layer.resized.connect(func(): Panels.fit_panel(_settings.panel, Vector2(600, 600)))
 	_fill_settings(_settings["box"])
+	FolioMotion.bind(_settings.layer, "settings")
 
 
 ## Populates the settings box. Extracted so a language switch can rebuild the
@@ -3071,9 +3084,11 @@ func _on_traded() -> void:
 	var effects: Array = _market_view.take_pending()
 	if effects.is_empty():
 		return
+	var before := state.coins
 	var res := executor.execute(state, effects, {"rng": rng, "event_id": "market:" + state.city})
 	_log_effects(res)
-	if _audio_ready(): _audio.sfx("coin")
+	if _audio_ready():
+		_audio.sfx("coin" if state.coins != before else "nav_cloth")
 	_refresh_hud()
 	_sync_city_status()
 	_market_view.refresh()
@@ -3088,7 +3103,7 @@ func _open_market() -> void:
 	var c := db.get_record(state.city)
 	if c.is_empty() or not c.has("market"):
 		return
-	_market_layer.show()
+	FolioMotion.present(_market_layer)
 	_market_view.open(c, state, state.jdn)
 
 
@@ -3345,8 +3360,10 @@ func _sync_city_status() -> void:
 
 
 func _close_city() -> void:
-	_city_view.visible = false
+	var unfolding := _city_view.visible
 	_show_roads(RoadPanelOrigin.CITY)
+	if unfolding and not _city_view.visible:
+		FolioMotion.turn(_map, "map")
 
 
 func _restyle_all() -> void:
@@ -3633,7 +3650,7 @@ func _clear_lesson_pending() -> void:
 func _open_divination_annex() -> void:
 	if _annex_view != null:
 		_annex_view.refresh()
-	_annex_layer.show()
+	FolioMotion.present(_annex_layer)
 
 
 func _practice_annex_method(method: String) -> void:
@@ -4036,7 +4053,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 func _on_depart(route: Dictionary, mode: String) -> void:
 	_travel_confirm.inset.plot(_map, state.city, travel.other_end(route, state.city), mode)
 	_travel_confirm.open(route, mode, state.city, state, TREATMENT_COST)
-	_travel_confirm_layer.visible = true
+	FolioMotion.present(_travel_confirm_layer)
 
 
 func _perform_depart(route: Dictionary, mode: String) -> void:
@@ -4226,7 +4243,7 @@ func _on_city_clicked(c: Dictionary) -> void:
 	if c.get("id") == state.city or known > 0:
 		Panels.Art.set_place(_city_detail_layer, c)
 		_city_detail_card.show_city(c, state)
-		_city_detail_layer.visible = true
+		FolioMotion.present(_city_detail_layer)
 	else:
 		_say("[color=#6a6a6a]%s[/color]" % I18n.t("ui.route.unknown"))
 
@@ -4290,7 +4307,7 @@ func _open_city_life() -> void:
 	var c := db.get_record(state.city)
 	if c.is_empty(): return
 	_city_life_view.open(c, state)
-	_city_life_layer.show()
+	FolioMotion.present(_city_life_layer)
 
 
 func _close_city_life() -> void:

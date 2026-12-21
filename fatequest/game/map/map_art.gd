@@ -11,6 +11,8 @@ extends RefCounted
 
 const ART := "res://assets/art/%s.webp"
 const GOODS_MAP_PATH := "res://assets/art/GOODS_ART_MAP.json"
+const WARES_INDEX := "res://assets/market/wares.json"
+const WARES_SHEET := "res://assets/market/wares.png"
 
 ## The four illustrated sets are Christian / Confucian / Islamic / Mazu — the
 ## civilisational silhouettes GDD §5.3 asks for. Data carries five `culture`
@@ -138,6 +140,7 @@ const BOOKS := ["polo", "battuta", "conti", "odoric", "rubruck", "tafur", "zheng
 static var _cache: Dictionary = {}
 static var _goods_map: Dictionary = {}
 static var _goods_index: Dictionary = {}
+static var _wares: Dictionary = {}
 static var _goods_loaded := false
 static var _portrait_map: Dictionary = {}
 static var _retainers: Dictionary = {}
@@ -449,6 +452,9 @@ static func _ensure_goods_map() -> void:
 	if _goods_loaded:
 		return
 	_goods_loaded = true
+	var index := FileAccess.open(WARES_INDEX, FileAccess.READ)
+	if index != null:
+		_wares = _art_dict(JSON.parse_string(index.get_as_text()))
 	if not ResourceLoader.exists(GOODS_MAP_PATH) and not FileAccess.file_exists(GOODS_MAP_PATH):
 		return
 	var f := FileAccess.open(GOODS_MAP_PATH, FileAccess.READ)
@@ -469,6 +475,10 @@ static func _ensure_goods_map() -> void:
 
 static func goods_icon(goods_id: String) -> Texture2D:
 	_ensure_goods_map()
+	if _wares.has(goods_id):
+		var painting := _grid(WARES_SHEET, int(_wares[goods_id]), 8, 8)
+		if painting != null:
+			return painting
 	var stem := String(_goods_index.get(goods_id, ""))
 	if stem.is_empty():
 		var defaults: Dictionary = _goods_map.get("defaults", {})

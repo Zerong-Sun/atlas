@@ -157,7 +157,7 @@ stamps:
   ui.jiaobei.laugh: aa2cd6cc2171
   ui.jiaobei.yin: 05dc27bb34ca
   ui.load.banner: 22c7aaf14a34
-  ui.market.buy_sub: dbbd09e2f4d9
+  ui.market.buy_sub: 3a19f9be05dc
   ui.market.cargo: d6bed175dbfc
   ui.market.empty: d29a0939bcb5
   ui.market.purse: a096183b3524

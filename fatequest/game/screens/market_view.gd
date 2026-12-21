@@ -17,8 +17,15 @@ var jdn: int = 0
 
 var _departures: Array = []
 var _city: Dictionary = {}
-var _stock_box: VBoxContainer
-var _hold_box: VBoxContainer
+const FolioMotion := preload("res://game/fx/folio_motion.gd")
+const Item := preload("res://game/screens/market_item.gd")
+var _stock_box: GridContainer
+var _hold_box: GridContainer
+var _switch: Button
+var _gallery := false
+var _resetting_tab := false
+var _expanded := {}
+var _anchors := {}
 var _purse: Label
 var _title: Label
 var _description: Label
@@ -53,6 +60,13 @@ func _build() -> void:
 	_title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	head.add_child(Panels.Art.emblem(72))
 	head.add_child(_title)
+	var prefs := ConfigFile.new()
+	prefs.load(UiScale.CFG)
+	_gallery = bool(prefs.get_value("ui","market_gallery",false))
+	_switch = Panels.styled_button("",_toggle_layout)
+	_switch.name = "SwitchMarketLayout"
+	_switch.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	head.add_child(_switch)
 	_close = Panels.styled_button(I18n.t("ui.leave_market"), func(): closed.emit())
 	_close.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	head.add_child(_close)
@@ -78,6 +92,10 @@ func _build() -> void:
 	_tabs.add_child(_column(true))
 	_tabs.add_child(_column(false))
 	_tabs.tab_alignment = TabBar.ALIGNMENT_LEFT
+	_tabs.tab_changed.connect(func(index: int):
+		if not _resetting_tab and is_visible_in_tree():
+			FolioMotion.turn(_tabs.get_tab_control(index), "cloth" if index == 1 else "leaf")
+			_restore_anchor(_stock_box if index == 0 else _hold_box))
 	_layout.add_child(Panels.reading_hint(_stock_box.get_parent()))
 	_layout.add_child(Panels.reading_hint(_hold_box.get_parent()))
 	_feedback = Panels.label("", UiScale.ui(), Palette.ink_soft())
@@ -152,15 +170,88 @@ func _column(is_stock: bool) -> Control:
 	scroll.custom_minimum_size.y = 90
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	scroll.follow_focus = true
-	var box := VBoxContainer.new()
+	var box := GridContainer.new()
+	scroll.resized.connect(_fit_columns)
 	box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	box.add_theme_constant_override("separation", 8)
+	box.add_theme_constant_override("h_separation", 10)
+	box.add_theme_constant_override("v_separation", 8)
 	scroll.add_child(box)
 	if is_stock:
 		_stock_box = box
 	else:
 		_hold_box = box
 	return scroll
+
+
+func _fit_columns() -> void:
+	if _stock_box == null or _hold_box == null:
+		return
+	# Reserve the scrollbar even when a tab is hidden. Otherwise a last row
+	# appearing and disappearing can alternate the number of columns.
+	var available := _tabs.size.x - 2 * Metrics.sm() - 22
+	var columns := clampi(floori((available+10)/(214*Metrics.factor()+10)),1,4)
+	var compact := is_inside_tree() and get_viewport_rect().size.y <= 520
+	for box in [_stock_box,_hold_box]:
+		var count := columns if _gallery and box.get_child_count() > 0 and box.get_child(0) is Item else 1
+		if box.columns != count:
+			box.columns = count
+		if _gallery:
+			for item in box.get_children():
+				if item is Item:
+					item.fit_illustration(compact)
+
+
+func _remember_anchor(box: GridContainer) -> void:
+	if _anchors.has(box):
+		return
+	var scroll := box.get_parent() as ScrollContainer
+	for item in box.get_children():
+		if item is Item and item.position.y + item.size.y > scroll.scroll_vertical + 1:
+			_anchors[box] = item.get_meta("good_id")
+			return
+
+
+func _restore_anchor(box: GridContainer) -> void:
+	if not _anchors.has(box):
+		return
+	var revision := _refresh_revision
+	await get_tree().process_frame
+	await get_tree().process_frame
+	# A hidden tab gets its new geometry only when selected.
+	if revision != _refresh_revision or not box.is_visible_in_tree() or not _anchors.has(box):
+		return
+	var anchor: String = _anchors[box]
+	_anchors.erase(box)
+	for item in box.get_children():
+		if item.get_meta("good_id", "") == anchor:
+			var scroll := box.get_parent() as ScrollContainer
+			scroll.scroll_vertical = roundi(item.position.y)
+			break
+
+
+func _toggle_layout() -> void:
+	_remember_anchor(_stock_box)
+	_remember_anchor(_hold_box)
+	_gallery = not _gallery
+	FolioMotion.turn(_tabs.get_current_tab_control())
+	var prefs := ConfigFile.new()
+	prefs.load(UiScale.CFG)
+	prefs.set_value("ui", "market_gallery", _gallery)
+	prefs.save(UiScale.CFG)
+	_relabel()
+	refresh()
+
+
+func _listing(good: Dictionary, title: String, stock: bool) -> Item:
+	var key := ("stock/" if stock else "hold/") + String(good.id)
+	var item := Item.new(good.id,title,_gallery,_expanded.has(key))
+	if _gallery:
+		item.inspection_changed.connect(func(open: bool):
+			if open:
+				_expanded[key] = true
+			else:
+				_expanded.erase(key))
+	return item
 
 
 func _relabel() -> void:
@@ -181,11 +272,15 @@ func _relabel() -> void:
 	_description_scroll.visible = not _description.text.is_empty()
 	_fit_description.call_deferred()
 	_close.text = I18n.t("ui.leave_market")
+	_switch.text = I18n.t("ui.market.list" if _gallery else "ui.market.gallery")
+	_switch.tooltip_text = I18n.t("ui.market.layout") % _switch.text
+	_switch.accessibility_name = _switch.tooltip_text
 	_tabs.set_tab_title(0, I18n.t("ui.local_goods"))
 	_tabs.set_tab_title(1, I18n.t("ui.your_bag"))
 	_tabs.set_tab_tooltip(0, I18n.t("ui.tab.buy"))
 	_tabs.set_tab_tooltip(1, I18n.t("ui.tab.sell"))
-	_feedback.text = I18n.t("ui.market.trade_hint") if _feedback_key.is_empty() else I18n.t(_feedback_key) % I18n.t(_feedback_name_key)
+	var hint := "ui.market.gallery_hint" if _gallery else "ui.market.trade_hint"
+	_feedback.text = I18n.t(hint) if _feedback_key.is_empty() else I18n.t(_feedback_key) % I18n.t(_feedback_name_key)
 
 
 func open(city: Dictionary, p_state: WorldState, p_jdn: int) -> void:
@@ -200,7 +295,11 @@ func open(city: Dictionary, p_state: WorldState, p_jdn: int) -> void:
 	_feedback_key = ""
 	_feedback_name_key = ""
 	_last_trade_frame = -1
+	_expanded.clear()
+	_anchors.clear()
+	_resetting_tab = true
 	_tabs.current_tab = 0
+	_resetting_tab = false
 	_relabel()
 	refresh()
 
@@ -237,6 +336,8 @@ func refresh() -> void:
 			_hold_box.add_child(_hold_row(g, int(state.goods[gid])))
 	if _hold_box.get_child_count() == 0:
 		_hold_box.add_child(Panels.label(I18n.t("ui.market.empty"), UiScale.ui(), Palette.ink_soft()))
+	_fit_columns()
+	_restore_anchor(_stock_box if _tabs.current_tab == 0 else _hold_box)
 	if not focus_good.is_empty():
 		_restore_trade_focus.call_deferred(focus_good, focus_action, _refresh_revision)
 
@@ -256,74 +357,36 @@ func _demand_note(good: Dictionary) -> String:
 	return I18n.t("ui.common_goods")
 
 
-func _row_panel() -> PanelContainer:
-	var p := PanelContainer.new()
-	var style := Palette.panel_style()
-	style.draw_center = UiScale.high_contrast
-	style.set_border_width_all(0)
-	style.border_width_bottom = 1
-	p.add_theme_stylebox_override("panel", style)
-	return p
-
-
 func _stock_row(good: Dictionary) -> Control:
-	var panel := _row_panel()
-	var row := HBoxContainer.new()
-	row.add_theme_constant_override("separation", 10)
-	panel.add_child(row)
-
-	row.add_child(Panels.goods_mark(good.id, MapArt.goods_icon(good.id),
-		I18n.t(good.name), Metrics.icon_lg() * 2.2))
-
-	var text := VBoxContainer.new()
-	text.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.add_child(text)
-
-	var name_lbl := Label.new()
-	name_lbl.text = I18n.t(good.get("name", ""))
-	name_lbl.add_theme_font_size_override("font_size", UiScale.body() + 1)
-	name_lbl.add_theme_font_override("font", Panels.title_font())
-	name_lbl.add_theme_color_override("font_color", Palette.ink())
-	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	text.add_child(name_lbl)
-	# The quayside flavour written for this very stall: market.<city>.item.<id>.
-	# Falls back silently when the city has no authored blurb for this good.
-	var flavor_key := "market.%s.item.%s" % [String(_city.get("id", "")), String(good.get("id", ""))]
-	var flavor := I18n.t(flavor_key) if I18n.has(flavor_key) else flavor_key
-	if flavor != flavor_key:
-		name_lbl.tooltip_text = flavor
-		var detail := Panels.label(flavor, maxi(UiScale.ui() - 2, 10), Palette.ink_soft())
-		detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		detail.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		text.add_child(detail)
+	var panel := _listing(good,I18n.t(good.name),true)
+	var flavor_key := "market.%s.item.%s" % [_city.get("id", ""),good.id]
+	if I18n.has(flavor_key):
+		panel.note(I18n.t(flavor_key),true)
+	elif _gallery and I18n.has("good.%s.desc" % good.id):
+		panel.note(I18n.t("good.%s.desc" % good.id),true)
 
 	var check := market.can_buy(good, _city, state, jdn)
-	var sub := Label.new()
-	sub.text = _demand_note(good)
-	var price := Panels.label(I18n.t("ui.folio.buy") % [Panels.money(check.price), int(good.get("bulk", 1))], UiScale.ui(), Palette.accent())
-	price.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	price.custom_minimum_size.x = 105 * Metrics.factor()
-	row.add_child(price)
+	var demand := _demand_note(good)
+	var sub := "" if _gallery else demand
+	var money := Panels.money(check.price)
+	var bulk := int(good.get("bulk",1))
+	if not _gallery:
+		var price := Panels.label(I18n.t("ui.folio.buy") % [money,bulk], UiScale.ui(), Palette.accent())
+		price.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		price.custom_minimum_size.x = 105 * Metrics.factor()
+		panel.actions.add_child(price)
 	if check.ok:
-		sub.text += "  " + I18n.t("ui.market.left") % Panels.money(state.coins - int(check.price))
+		sub += "  " + I18n.t("ui.market.left") % Panels.money(state.coins - int(check.price))
 		var buyer := market.best_buyer(good, _city, state, jdn, _departures)
 		if not buyer.is_empty():
-			sub.text += "\n" + I18n.t("ui.market.buyer") % [I18n.t(buyer.city),
+			sub += "\n" + I18n.t("ui.market.buyer") % [I18n.t(buyer.city),
 				Panels.money(buyer.net), Panels.money(buyer.fare), Panels.money(buyer.margin)]
 		elif not _departures.is_empty() and _departures.all(func(leg): return leg.fare + check.price > state.coins):
-			sub.text += "\n" + I18n.t("ui.market.reserve")
-	sub.add_theme_font_size_override("font_size", UiScale.ui() - 1)
-	sub.add_theme_color_override("font_color", Palette.ink_soft())
-	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	sub.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	text.add_child(sub)
-
+			sub += "\n" + I18n.t("ui.market.reserve")
+	panel.note(sub.strip_edges().trim_prefix("·").strip_edges())
+	panel.summary(I18n.t("ui.market.buy_sub") % [money,demand,bulk])
 	var buy := Panels.styled_button(I18n.t("ui.buy"), Callable())
-	buy.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	buy.custom_minimum_size.x = 76 * Metrics.factor()
-	buy.set_meta("trade_action", "buy")
-	buy.set_meta("good_id", String(good.get("id", "")))
 	if not check["ok"]:
 		buy.disabled = true
 		var why: Array[String] = []
@@ -333,77 +396,38 @@ func _stock_row(good: Dictionary) -> Control:
 			else:
 				why.append(I18n.fmt(String(r)))
 		buy.tooltip_text = I18n.list(PackedStringArray(why))
-		var reason := Panels.label(buy.tooltip_text, UiScale.ui() - 2, Palette.loss())
-		reason.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		text.add_child(reason)
-	else:
-		buy.pressed.connect(func():
-			if buy.disabled or Engine.get_process_frames() == _last_trade_frame:
-				return
-			buy.disabled = true
-			_buy(good))
-	row.add_child(buy)
+		panel.warning(buy.tooltip_text)
+	panel.add_action(buy, "buy", _buy.bind(good))
 	return panel
 
 
 func _hold_row(good: Dictionary, count: int) -> Control:
-	var panel := _row_panel()
-	var row := HBoxContainer.new()
-	row.add_theme_constant_override("separation", 10)
-	panel.add_child(row)
-
-	row.add_child(Panels.goods_mark(good.id, MapArt.goods_icon(good.id),
-		I18n.t(good.name), Metrics.icon_lg() * 2.2))
-
-	var text := VBoxContainer.new()
-	text.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.add_child(text)
-
-	var name_lbl := Label.new()
-	name_lbl.text = "%s ×%d" % [I18n.t(good.get("name", "")), count]
-	name_lbl.add_theme_font_size_override("font_size", UiScale.body() + 1)
-	name_lbl.add_theme_font_override("font", Panels.title_font())
-	name_lbl.add_theme_color_override("font_color", Palette.ink())
-	name_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	text.add_child(name_lbl)
-
+	var title := "%s ×%d" % [I18n.t(good.name),count]
 	var basis: Dictionary = state.purchases.get(String(good.get("id", "")), {})
 	var granted_here := int(basis.get("granted", {}).get(String(_city.get("id", "")), 0))
 	var quote := market.proceeds(good, _city, jdn, state.seed, String(basis.get("band", "")))
-	var sub := Label.new()
 	if granted_here > 0:
-		# The travel brake (GDD §9.2). The quote stays visible, but the row
-		# tells the truth: this counter will not pay it.
-		sub.text = I18n.t("ui.market.sell_local_quote") % Panels.money(quote.gross)
-		name_lbl.text += " — " + I18n.t("ui.market.local_grant_count") % granted_here
-	else:
-		sub.text = I18n.t("ui.market.sell_sub") % [Panels.money(quote.net), _demand_note(good)]
+		title += " — " + I18n.t("ui.market.local_grant_count") % granted_here
+	var panel := _listing(good,title,false)
+	var summary := I18n.t("ui.market.sell_sub") % [Panels.money(quote.net), _demand_note(good)]
+	if granted_here > 0:
+		summary = I18n.t("ui.market.sell_local_quote") % Panels.money(quote.gross)
+	if not _gallery:
+		panel.note(summary)
+	elif I18n.has("good.%s.desc" % good.id):
+		panel.note(I18n.t("good.%s.desc" % good.id),true)
+	if granted_here <= 0:
 		if int(quote.cut) > 0:
-			sub.text += "\n" + I18n.t("ui.market.exchange_cut") % Panels.money(quote.cut)
+			panel.note(I18n.t("ui.market.exchange_cut") % Panels.money(quote.cut))
 		if basis.has("unit") and basis.get("granted", {}).is_empty():
-			sub.text += "\n" + I18n.t("ui.market.margin") % [
-				Panels.money(basis.unit), Panels.money(int(quote.net) - int(basis.unit))]
-	sub.add_theme_font_size_override("font_size", UiScale.ui() - 1)
-	sub.add_theme_color_override("font_color", Palette.ink_soft())
-	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	sub.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	text.add_child(sub)
-
+			panel.note(I18n.t("ui.market.margin") % [
+				Panels.money(basis.unit), Panels.money(int(quote.net) - int(basis.unit))])
+	panel.summary(summary)
+	var sell := Panels.primary_button(I18n.t("ui.sell"), Callable())
 	if granted_here > 0:
-		var sell := Panels.primary_button(I18n.t("ui.sell"), func(): return)
 		sell.disabled = true
 		sell.tooltip_text = I18n.t("ui.market.local_grant")
-		sell.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		sell.set_meta("trade_action", "sell")
-		sell.set_meta("good_id", String(good.get("id", "")))
-		row.add_child(sell)
-	else:
-		var sell := Panels.primary_button(I18n.t("ui.sell"), func(): _sell(good))
-		sell.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		sell.set_meta("trade_action", "sell")
-		sell.set_meta("good_id", String(good.get("id", "")))
-		row.add_child(sell)
+	panel.add_action(sell, "sell", _sell.bind(good))
 
 	# The release valve: a hold must never strand cargo with no way out.
 	# Two presses: the first arms the button, the second commits — cargo is
@@ -412,16 +436,15 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 	var armed := _armed_good == gid
 	var jettison := Panels.styled_button(
 		I18n.t("ui.market.confirm_abandon") if armed else I18n.t("ui.market.abandon"),
-		func(): _abandon(good))
-	jettison.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	jettison.set_meta("trade_action", "abandon")
-	jettison.set_meta("good_id", gid)
+		Callable())
 	jettison.tooltip_text = I18n.t("ui.market.abandon_tip")
-	row.add_child(jettison)
+	panel.add_action(jettison, "abandon", _abandon.bind(good))
 	return panel
 
 
 func _buy(good: Dictionary) -> void:
+	if good.get("id", "") not in _city.get("market", {}).get("goods", []):
+		return
 	if not market.can_buy(good, _city, state, jdn).get("ok", false) or not _begin_trade(good, "ui.market.bought"):
 		return
 	# Order matters: the host consumes _pending on the traded signal, so the
@@ -487,7 +510,7 @@ func _restore_trade_focus(gid: String, action: String, revision: int) -> void:
 		for panel in box.get_children():
 			if not panel is PanelContainer:
 				continue
-			for item in panel.get_child(0).get_children():
+			for item in panel.find_children("*","Button",true,false):
 				if item is Button and item.is_visible_in_tree() and not item.disabled and item.get_meta("good_id", "") == gid and item.get_meta("trade_action", "") == action:
 					item.grab_focus()
 					return
@@ -542,6 +565,7 @@ func restyle() -> void:
 	paper.set_content_margin_all(Metrics.sm())
 	_tabs.add_theme_stylebox_override("panel", paper)
 	Panels.style_button(_close)
+	Panels.style_button(_switch)
 	_relabel()
 	_fit_window()
 	if state != null:

@@ -33,3 +33,23 @@ Sold %s ×1. Your purse and cargo are updated.
 ## ui.market.abandoned
 
 Left behind %s ×1. Cargo space is available again.
+
+## ui.market.gallery
+
+Gallery
+
+## ui.market.gallery_hint
+
+Select an illustration for details and market notes.
+
+## ui.market.inspect
+
+Inspect %s
+
+## ui.market.layout
+
+Switch to %s view
+
+## ui.market.list
+
+List

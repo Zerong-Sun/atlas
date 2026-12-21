@@ -7,6 +7,28 @@ extends Node
 const BUS := "SFX"
 const SR := 22050
 
+# These short sounds are already rendered. Opening an inventory should never
+# compete with building a new audio buffer on the main thread.
+const NAVIGATION := {
+	"nav_annex": preload("res://assets/audio/navigation/annex.wav"),
+	"nav_bag": preload("res://assets/audio/navigation/bag.wav"),
+	"nav_book": preload("res://assets/audio/navigation/book.wav"),
+	"nav_cloth": preload("res://assets/audio/navigation/cloth.wav"),
+	"nav_codex": preload("res://assets/audio/navigation/codex.wav"),
+	"nav_journal": preload("res://assets/audio/navigation/journal.wav"),
+	"nav_leaf": preload("res://assets/audio/navigation/leaf.wav"),
+	"nav_map": preload("res://assets/audio/navigation/map.wav"),
+	"nav_market": preload("res://assets/audio/navigation/market.wav"),
+	"nav_party": preload("res://assets/audio/navigation/party.wav"),
+	"nav_pin": preload("res://assets/audio/navigation/pin.wav"),
+	"nav_route": preload("res://assets/audio/navigation/route.wav"),
+	"nav_seal": preload("res://assets/audio/navigation/seal.wav"),
+	"nav_settings": preload("res://assets/audio/navigation/settings.wav"),
+}
+var _nav_voices: Array[AudioStreamPlayer] = []
+var _last_nav := ""
+var _last_nav_ms := -100
+
 var _players: Array[AudioStreamPlayer] = []
 var _next_voice := 0
 var _rng := RandomNumberGenerator.new()
@@ -14,21 +36,42 @@ var _rng := RandomNumberGenerator.new()
 
 func _ready() -> void:
 	_rng.randomize()
-	for i in 6:
+	for i in 8:
 		var voice := AudioStreamPlayer.new()
 		voice.bus = BUS
 		voice.volume_db = -10.0
 		add_child(voice)
-		_players.append(voice)
+		if i < 6:
+			_players.append(voice)
+		else:
+			_nav_voices.append(voice)
 
 
 func _exit_tree() -> void:
-	for voice in _players:
+	for voice in _players + _nav_voices:
 		voice.stop()
 		voice.stream = null
 
 
+func _navigate(kind: String) -> void:
+	var now := Time.get_ticks_msec()
+	if kind == _last_nav and now - _last_nav_ms < 70:
+		return
+	# At most two tails. Never steal a voice from a trade or a ritual.
+	for voice in _nav_voices:
+		if not voice.playing:
+			_last_nav = kind
+			_last_nav_ms = now
+			voice.stream = NAVIGATION[kind]
+			voice.pitch_scale = _rng.randf_range(0.975, 1.025)
+			voice.play()
+			return
+
+
 func play(kind: String) -> void:
+	if NAVIGATION.has(kind):
+		_navigate(kind)
+		return
 	var samples: PackedFloat32Array
 	match kind:
 		"bell", "chime":

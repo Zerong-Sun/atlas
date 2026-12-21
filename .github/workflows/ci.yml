@@ -83,6 +83,12 @@ jobs:
       - name: Market smoke (buy through the UI)
         working-directory: fatequest
         run: godot --headless --script tests/smoke_market.gd
+      - name: Market artwork, layout preferences and navigation feedback
+        working-directory: fatequest
+        run: |
+          node tools/test/run_isolated_godot.mjs tests/audit_wares.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_market_layout.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_navigation.gd
       - name: City navigation (no dead ends)
         working-directory: fatequest
         run: godot --headless --script tests/smoke_citynav.gd

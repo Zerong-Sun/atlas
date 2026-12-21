@@ -309,7 +309,7 @@ class GoodsMark extends Control:
 
 static func goods_mark(id: String, icon: Texture2D, title: String, extent: float) -> Control:
 	var result: Control
-	if id in ["glass-lamps", "rosewater", "myrrh", "it-letter-of-introduction"]:
+	if not icon is AtlasTexture and id in ["glass-lamps", "rosewater", "myrrh", "it-letter-of-introduction"]:
 		var mark := GoodsMark.new()
 		mark.kind = id
 		result = mark
@@ -321,6 +321,8 @@ static func goods_mark(id: String, icon: Texture2D, title: String, extent: float
 	else:
 		var art := TextureRect.new()
 		art.texture = icon
+		if icon is AtlasTexture:
+			art.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 		art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		art.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		result = art

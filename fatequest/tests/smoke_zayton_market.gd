@@ -15,6 +15,13 @@ func frame(label: String) -> void:
 		await RenderingServer.frame_post_draw
 		root.get_texture().get_image().save_png("res://build/zayton/visit-" + label + ".png")
 
+func wait_audio(ms: int) -> void:
+	# Scene timers can expire on the first long render frame. Audio runs
+	# on a different clock, so measure elapsed wall time from the press.
+	var until := Time.get_ticks_msec() + ms
+	while Time.get_ticks_msec() < until:
+		await process_frame
+
 func _initialize() -> void:
 	if not OS.get_user_data_dir().ends_with("FateQuest-UI-Audit"):
 		quit(2)
@@ -41,11 +48,18 @@ func _initialize() -> void:
 	if market._director != null:
 		check(market._director._song_timer.paused, "defer background music during the performance")
 	market._actions.get_child(0).pressed.emit()
+	check(market._paused and market._music.stream_paused, "pause requested immediately")
+	# The audio thread can finish the current mix after the pause request.
+	# Sample a settled position over several mix periods, independent of FPS.
+	var at_press: float = market._music.get_playback_position()
+	await wait_audio(100)
 	var t: float = market._music.get_playback_position()
-	await process_frame
+	check(absf(t - at_press) < .05, "pause only drains the last audio buffer")
+	await wait_audio(120)
 	check(is_equal_approx(market._music.get_playback_position(), t) and market._music.stream_paused, "pause")
 	market._actions.get_child(1).pressed.emit()
-	check(not market._paused, "restart")
+	await wait_audio(120)
+	check(not market._paused and not market._music.stream_paused and market._music.get_playback_position() > 0, "restart")
 	market._nav.get_node("song").pressed.emit()
 	await frame("song")
 	check(market._stage.texture.resource_path.ends_with("pose_song.png"), "song pose")

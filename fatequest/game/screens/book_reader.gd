@@ -6,6 +6,7 @@ extends PanelContainer
 
 signal closed()
 
+const FolioMotion := preload("res://game/fx/folio_motion.gd")
 var db: ContentDb
 var _list: VBoxContainer
 var _detail: VBoxContainer
@@ -107,9 +108,15 @@ func _refresh_list() -> void:
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		b.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		b.set_meta("book_id", id)
-		b.pressed.connect(_show.bind(id))
+		b.pressed.connect(_choose_book.bind(id))
 		_list.add_child(b)
 		Panels.select_button(b, id == _current)
+
+
+func _choose_book(book_id: String) -> void:
+	if book_id != _current:
+		FolioMotion.turn(_right)
+	_show(book_id)
 
 
 func _resolve_book(book_id: String) -> Dictionary:

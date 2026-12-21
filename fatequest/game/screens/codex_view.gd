@@ -12,6 +12,7 @@ extends PanelContainer
 
 signal closed()
 
+const FolioMotion := preload("res://game/fx/folio_motion.gd")
 const SHOW_UNFOUND := true
 
 var db: ContentDb
@@ -132,6 +133,8 @@ func open(p_state: WorldState) -> void:
 
 
 func _switch(tab: String) -> void:
+	if tab != _tab:
+		FolioMotion.turn(_left)
 	_tab = tab
 	_refresh()
 
@@ -210,6 +213,7 @@ func _show(id: String, prefix: String) -> void:
 		if art2 != null:
 			var tr2 := TextureRect.new()
 			tr2.texture = art2
+			tr2.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 			tr2.custom_minimum_size = Vector2(48, 48)
 			tr2.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 			tr2.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED

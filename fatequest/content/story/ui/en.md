@@ -604,7 +604,7 @@ Dark cups: denied
 
 ## ui.market.buy_sub
 
-%s silver · %s · %d slots
+%s silver · %s · Bulk %d
 
 ## ui.market.cargo
 
