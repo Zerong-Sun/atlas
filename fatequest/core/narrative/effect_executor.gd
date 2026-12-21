@@ -34,6 +34,57 @@ class EffectResult extends RefCounted:
 	var resolved := false
 
 
+## Migrate the playable copy after checksum validation. Do not debit old
+## purses or round them again when saving and reloading.
+static func restore_purse(state: WorldState) -> void:
+	state.coins = Market.Silver.up(state.coins)
+	for basis in state.purchases.values():
+		if basis is Dictionary and basis.has("unit"):
+			basis.unit = Market.Silver.price(int(basis.unit))
+
+
+## Record the departure and the first completed wish in this lifetime.
+## Loading a pre-achievement save must not invent a date for an old meeting.
+func record_wish(state: WorldState, db: ContentDb, restoring := false) -> bool:
+	var goal := JourneyGuide.goal_for(state, db)
+	var target := str(goal.get("target", ""))
+	var kind := str(goal.get("type", ""))
+	if kind not in ["reach", "network"] or not db.get_record(target).has("coord"):
+		return false
+	var origin := str(state.character.get("start_city", state.start_city))
+	if origin.is_empty():
+		origin = state.start_city
+	if origin.is_empty():
+		origin = db.get_record(str(state.character.get("archetype_id", ""))).get("start", "")
+	if not db.get_record(origin).has("coord"):
+		return false
+	var start := maxi(0, state.jdn - state.days_elapsed)
+	var key := "wish." + kind + "." + target
+	if not state.flags.get(key, false):
+		state.flags[key] = true
+		state.notebook.push_front(Notebook.entry("wish", kind, origin, start, -1, target))
+	if not state.active_journey.is_empty() or state.flags.get("earned." + key, false):
+		return false
+	if not JourneyGuide.achieved(state, goal):
+		return false
+	# An entry scene may itself cost days. Date the achievement by the
+	# completed passage or meeting, even when the notice appears later.
+	var day := 0 if restoring else state.jdn
+	if kind == "reach":
+		for leg in state.journey_legs:
+			if leg.get("to") == target:
+				day = int(leg.get("arrival_jdn", leg.get("jdn", day)))
+				break
+	else:
+		for row in state.notebook:
+			if row.kind == "event" and row.city == target and row.id == "ev-thread-" + target:
+				day = row.jdn
+				break
+	state.flags["earned." + key] = true
+	_remember(state, Notebook.entry("achievement", kind, target, day, -1, origin))
+	return not restoring
+
+
 func execute(state: WorldState, effects: Array, ctx: Dictionary = {}) -> EffectResult:
 	return _run(state, effects, ctx)
 
@@ -126,7 +177,10 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			else:
 				quote = CityLifeCore.work_quote(state, String(val.get("job", "")), int(val.get("months", 0)))
 				if not quote.get("ok", false): return false
+			if op == "day_work":
+				state.city_life["work_credit"] = quote.credit
 			var record := quote.duplicate(true)
+			record.erase("credit")
 			record.erase("ok")
 			record["city"] = state.city
 			record["start_jdn"] = state.jdn
@@ -266,7 +320,17 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 					if g.is_empty():
 						prev.erase("granted")
 					if prev.has("bought") and left > 0:
-						prev["bought"] = maxi(int(prev["bought"]) - left, 0)
+						var held := int(prev.bought)
+						var total := int(prev.get("total", int(prev.get("unit", 0)) * held))
+						# Allocate whole half-silver units; preserve total cost as
+						# mixed lots are sold, delivered or lost on the road.
+						for i in mini(left, held):
+							total -= int(prev.unit)
+							held -= 1
+							if held > 0:
+								prev.unit = Market.Silver.share(total, held)
+						prev.bought = held
+						prev.total = total
 					state.purchases[id] = prev
 		"item":
 			if String(val) not in state.items:
@@ -404,9 +468,9 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			var prev: Dictionary = state.purchases.get(bid, {})
 			var bought_cnt := int(prev.get("bought", 0)) + 1
 			var old_unit := int(prev.get("unit", 0))
-			var avg := unit if bought_cnt <= 1 \
-				else int((old_unit * (bought_cnt - 1) + unit) / float(bought_cnt))
-			var out := {"band": String(e.get("band", "")), "unit": avg, "bought": bought_cnt}
+			var total := int(prev.get("total", old_unit * (bought_cnt - 1))) + unit
+			var out := {"band": String(e.get("band", "")), "unit": Market.Silver.share(total, bought_cnt),
+				"total": total, "bought": bought_cnt}
 			if prev.has("granted"):
 				var g: Dictionary = prev["granted"]
 				var c := String(state.city)

@@ -217,11 +217,11 @@ The old cup seller opens the bundle in his arms. Broken crockery pours out.
 
 ## ev.road.08.choice.choice_0
 
-Pay 0.7 silver to ride and wait for fresh mules (+1 day)
+Pay 0.5 silver to ride and wait for fresh mules (+1 day)
 
 ## ev.road.08.choice.choice_1
 
-Deliver the cups (+2 days, earn 0.3 silver)
+Deliver the cups (+2 days, earn 0.5 silver)
 
 ## ev.ev_road_08.choice_1_result
 
@@ -229,7 +229,7 @@ A day goes by waiting for mules. As the cart clears the ditch, the driver lifts 
 
 ## ev.ev_road_08.choice_2_result
 
-The tea seller fills the cups with water. The floor dries without a single fresh drip. She gives you 0.3 silver and a receipt. “Come back some time. Next time I’ll pour tea.”
+The tea seller fills the cups with water. The floor dries without a single fresh drip. She gives you 0.5 silver and a receipt. “Come back some time. Next time I’ll pour tea.”
 
 ## ev.road.09.title
 
@@ -555,7 +555,7 @@ Two merchants at the inn are betting on a little flask. “Suppose the Great Kha
 
 The cork comes out. You can smell sesame across the table.
 
-“I owe it to the next post by tomorrow. A day out of your way. Two tenths of a silver if you take it.” A muleteer laughs. “Only a fool would go so far for oil.”
+“I owe it to the next post by tomorrow. A day out of your way. Half a silver if you take it.” A muleteer laughs. “Only a fool would go so far for oil.”
 
 ## ev.road.22.choice.choice_0
 
@@ -563,7 +563,7 @@ The cork comes out. You can smell sesame across the table.
 
 ## ev.road.22.choice.choice_1
 
-Deliver the sesame oil (+1 day, earn 0.2 silver)
+Deliver the sesame oil (+1 day, earn 0.5 silver)
 
 ## ev.ev_road_22.choice_1_result
 
@@ -573,7 +573,7 @@ Even the next table leans in. On the road later, half a dozen drivers make room 
 
 ## ev.ev_road_22.choice_2_result
 
-The cook at the post snatches the flask and tips it into a pan. After a day on the road you finally see why the brothers were laughing. The cook pays the promised 0.2 silver.
+The cook at the post snatches the flask and tips it into a pan. After a day on the road you finally see why the brothers were laughing. The cook pays the promised 0.5 silver.
 
 ## ev.road.23.title
 

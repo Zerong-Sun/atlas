@@ -93,7 +93,7 @@ func run() -> bool:
 	salt_worker.city = "tiju"
 	salt_worker.life["vitality"] = 50
 	var salt_result := machine.choose(db.get_record("ev-unique-tiju"), 0, salt_worker, rng)
-	_check(salt_result.resolved and salt_worker.coins == 190
+	_check(salt_result.resolved and salt_worker.coins == 200
 		and int(salt_worker.life.vitality) == 45 and salt_worker.days_elapsed == 1,
 		"salt hauling pays modestly and costs a day and vitality")
 

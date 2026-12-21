@@ -6,7 +6,8 @@ extends RefCounted
 const QUOTE_DAYS := 14
 
 ## Money is integer fen throughout — 1/100 of a coin. No floats touch a purse.
-const FEN := 100
+const Silver = preload("res://core/econ/silver.gd")
+const FEN := Silver.UNIT
 
 ## Currency zones. Crossing one costs you (GDD §9.3): a merchant who trades
 ## across the Silk Road bleeds a few percent at every money-changer.
@@ -26,10 +27,38 @@ const EXCHANGE_LOSS := 0.06
 
 var db: ContentDb
 var _orders := {}
+var _contracts := {}
 
 
 func _init(p_db: ContentDb) -> void:
 	db = p_db
+	# Use the actual delivery effects, never the translated price or the
+	# alternative day's wage. The floor holds across quote periods.
+	for event in db.get_table("events"):
+		if not event.id.begins_with("ev-order-"):
+			continue
+		for choice in event.choices:
+			var good := str(choice.get("needs", {}).get("has_good", ""))
+			if good.is_empty():
+				continue
+			var payment := 0
+			var quantity := 0
+			for effect in choice.effects:
+				if effect.op == "coins":
+					payment += int(effect.value)
+				elif effect.op == "goods" and effect.id == good:
+					quantity -= int(effect.value)
+			if quantity <= 0 or payment <= 0:
+				continue
+			var minimum := Silver.up((payment + quantity - 1) / quantity)
+			for city in event.when.cities:
+				if not _contracts.has(city):
+					_contracts[city] = {}
+				_contracts[city][good] = maxi(minimum, order_price(city, good))
+
+
+func order_price(city: String, good: String) -> int:
+	return _contracts.get(city, {}).get(good, 0)
 
 
 # ------------------------------------------------------------------ pricing
@@ -84,13 +113,14 @@ func mid_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> in
 ## against you in both directions.
 func buy_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> int:
 	var spread := float(city.get("market", {}).get("spread", 0.2))
-	return int(round(float(mid_price(good, city, jdn, seed)) * (1.0 + spread * 0.5)))
+	var ask := Silver.price(roundi(mid_price(good, city, jdn, seed) * (1.0 + spread * 0.5)))
+	return maxi(ask, order_price(city.id, good.id))
 
 
 func sell_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> int:
 	var spread := float(city.get("market", {}).get("spread", 0.2))
 	var gross := float(mid_price(good, city, jdn, seed)) * (1.0 - spread * 0.5)
-	return int(round(gross))
+	return Silver.price(roundi(gross))
 
 
 ## One source of truth for the market screen, route hints and sale effects.
@@ -129,7 +159,7 @@ func best_buyer(good: Dictionary, city: Dictionary, state: WorldState, jdn: int,
 			continue
 		var net := int(proceeds(good, leg.city, jdn, state.seed, city.band).net)
 		var margin := net - price - int(leg.fare)
-		if net > price and margin > int(best.get("margin", -2147483648)):
+		if margin > int(best.get("margin", 0)):
 			best = {"city": leg.city.name, "fare": leg.fare, "net": net, "margin": margin}
 	return best
 
@@ -141,7 +171,7 @@ func exchange_penalty(from_band: String, to_band: String, amount: int) -> int:
 	var b: String = CURRENCY_BY_BAND.get(to_band, "dinar")
 	if a == b:
 		return 0
-	return int(round(float(amount) * EXCHANGE_LOSS))
+	return Silver.nearest(roundi(amount * EXCHANGE_LOSS))
 
 
 # -------------------------------------------------------------------- cargo
@@ -233,7 +263,7 @@ func sell_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 	]
 	if loss > 0:
 		out.append({"op": "flag", "value": "fl-paid-exchange", "reason": "money-changer-took-a-cut"})
-	if basis.has("unit"):
+	if basis.has("unit") and basis.get("granted", {}).is_empty():
 		out.append({"op": "trade", "id": gid, "value": gross - loss - int(basis["unit"]),
 			"reason": why})
 	return out

@@ -85,7 +85,7 @@ func limits() -> void:
 	check(not shift(s, quote), "pending event blocks work")
 	s.pending_events.clear()
 	check(shift(s, quote) and not shift(s, quote), "one settlement per quote")
-	check(s.coins == 11653 and s.days_elapsed == 92 and s.reputation("city", s.city) == 0, "prorated pay")
+	check(s.coins == 11650 and s.days_elapsed == 92 and s.reputation("city", s.city) == 0, "prorated pay")
 	check(main.travel.preparation_days(road, s) == 0, "no work needed")
 	for invalid in [-1,0,367]:
 		check(Stay.day_quote(s, invalid).is_empty(), "invalid duration")
@@ -147,13 +147,13 @@ func play(lang: String) -> void:
 	await frames()
 	await press_shift("care")
 	await frames()
-	check(s.days_elapsed == 10 and s.coins == 1266, "exact medical shortfall")
+	check(s.days_elapsed == 10 and s.coins == 1250, "exact medical shortfall")
 	for child in main._panel.get_children():
 		if child is Button and child.text == I18n.t("ui.life.seek_care") % [12, 5]:
 			child.pressed.emit()
 			break
 	await frames()
-	check(s.life.stage == "stable" and s.coins == 66, "treatment applied")
+	check(s.life.stage == "stable" and s.coins == 50, "treatment applied")
 	await press_shift(road)
 	await frames()
 	check(main.clock.month() == 4 and s.days_elapsed == 92, "first open day")
@@ -188,7 +188,7 @@ func upgrade() -> void:
 	check(main._restore_document(old), "load real P1 document")
 	await frames()
 	var s: WorldState = main.state
-	check(s.coins == 16235 and s.city == "malindi" and main._dialog.is_result_page(), "P1 checkpoint")
+	check(s.coins == 16250 and s.city == "malindi" and main._dialog.is_result_page(), "P1 checkpoint")
 	check(Guide.achieved(s, Guide.goal_for(s, main.db)), "prior relationship kept")
 	check(main._dialog._result_key == old.extra.reading.result, "P1 result")
 	main._on_event_dismissed()

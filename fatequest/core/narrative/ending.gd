@@ -134,7 +134,7 @@ func _net_worth(state: WorldState) -> int:
 	var w := state.coins
 	for gid in state.goods.keys():
 		var basis: Dictionary = state.purchases.get(gid, {})
-		w += int(basis.get("unit", 0)) * int(state.goods[gid])
+		w += int(basis.get("total", int(basis.get("unit", 0)) * int(basis.get("bought", state.goods[gid]))))
 	return w - preload("res://core/city/city_life.gd").debt_due(state)
 
 

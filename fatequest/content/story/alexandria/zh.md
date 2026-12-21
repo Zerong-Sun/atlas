@@ -45,7 +45,7 @@ stamps:
 
 ## ev.alexandria.entry.title
 
-谁的胡椒？
+胡椒漏了一地
 
 ## ev.ev_alexandria_entry.choice_1_result
 

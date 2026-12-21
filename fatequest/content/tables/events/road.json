@@ -162,7 +162,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -25,
+              "value": -50,
               "reason": "paid-well-guide"
             },
             {
@@ -173,7 +173,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 25
+              "min": 50
             }
           }
         }
@@ -214,7 +214,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -10,
+              "value": -50,
               "reason": "paid-small-boat"
             },
             {
@@ -225,7 +225,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 10
+              "min": 50
             }
           }
         },
@@ -235,7 +235,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -35,
+              "value": -50,
               "reason": "paid-guarded-ferry"
             },
             {
@@ -253,7 +253,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 35
+              "min": 50
             }
           }
         }
@@ -312,7 +312,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -30,
+              "value": -50,
               "reason": "hired-mountain-escort"
             },
             {
@@ -323,7 +323,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 30
+              "min": 50
             }
           }
         }
@@ -379,7 +379,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -35,
+              "value": -50,
               "reason": "paid-island-pilot"
             },
             {
@@ -390,7 +390,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 35
+              "min": 50
             }
           }
         }
@@ -449,7 +449,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "paid-pasture-guide"
             },
             {
@@ -460,7 +460,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         }
@@ -518,7 +518,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -30,
+              "value": -50,
               "reason": "paid-hill-porters"
             },
             {
@@ -529,7 +529,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 30
+              "min": 50
             }
           }
         }
@@ -566,7 +566,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "paid-post-horse"
             },
             {
@@ -577,7 +577,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           }
         },
@@ -587,7 +587,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 30,
+              "value": 50,
               "reason": "sold-potters-bowls"
             },
             {
@@ -641,7 +641,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -60,
+              "value": -50,
               "reason": "paid-riding-party"
             },
             {
@@ -652,7 +652,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 60
+              "min": 50
             }
           }
         },
@@ -662,7 +662,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 35,
+              "value": 50,
               "reason": "sold-spare-tack"
             },
             {
@@ -705,7 +705,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -70,
+              "value": -50,
               "reason": "paid-fast-cart"
             },
             {
@@ -716,7 +716,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 70
+              "min": 50
             }
           }
         },
@@ -726,7 +726,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 30,
+              "value": 50,
               "reason": "delivered-teacups"
             },
             {
@@ -776,7 +776,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "paid-cloth-caravan"
             },
             {
@@ -787,7 +787,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           }
         },
@@ -797,7 +797,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 40,
+              "value": 50,
               "reason": "sold-wedding-cloth"
             },
             {
@@ -851,7 +851,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -90,
+              "value": -100,
               "reason": "paid-guarded-caravan"
             },
             {
@@ -862,7 +862,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 90
+              "min": 100
             }
           }
         },
@@ -872,7 +872,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 25,
+              "value": 50,
               "reason": "sold-shell-beads"
             },
             {
@@ -915,7 +915,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -75,
+              "value": -100,
               "reason": "paid-steppe-post-horse"
             },
             {
@@ -926,7 +926,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 75
+              "min": 100
             }
           }
         },
@@ -936,7 +936,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 30,
+              "value": 50,
               "reason": "sold-spare-leather-tack"
             },
             {
@@ -985,7 +985,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -65,
+              "value": -50,
               "reason": "paid-document-courier"
             },
             {
@@ -996,7 +996,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 65
+              "min": 50
             }
           }
         },
@@ -1006,7 +1006,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "delivered-school-paper"
             },
             {
@@ -1058,7 +1058,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -35,
+              "value": -50,
               "reason": "paid-coastal-boat-fare"
             },
             {
@@ -1075,7 +1075,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 35
+              "min": 50
             }
           }
         },
@@ -1151,7 +1151,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "paid-confirmed-caravan-fare"
             },
             {
@@ -1162,7 +1162,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         }
@@ -1348,7 +1348,7 @@
             },
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "saddler-paid-delivery-wage"
             }
           ]
@@ -1474,7 +1474,7 @@
             },
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "merchant-paid-letter-wage"
             }
           ]
@@ -1595,7 +1595,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -15,
+              "value": -50,
               "reason": "paid-camp-driver-fare"
             },
             {
@@ -1606,7 +1606,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 15
+              "min": 50
             }
           }
         }
@@ -1665,7 +1665,7 @@
             },
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "merchant-paid-carrying-wage"
             }
           ]
@@ -1725,7 +1725,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 15,
+              "value": 50,
               "reason": "sold-verified-well-map"
             }
           ]
@@ -1846,7 +1846,7 @@
             },
             {
               "op": "coins",
-              "value": 15,
+              "value": 50,
               "reason": "messenger-paid-reply-wage"
             }
           ]
@@ -1972,7 +1972,7 @@
             },
             {
               "op": "coins",
-              "value": 15,
+              "value": 50,
               "reason": "caravan-paid-map-copy"
             }
           ]
@@ -2036,7 +2036,7 @@
             },
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "merchant-paid-salvage-delivery"
             }
           ]
@@ -2078,7 +2078,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "contributed-to-evening-meal"
             },
             {
@@ -2090,7 +2090,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         },
@@ -2225,7 +2225,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "paid-local-driver"
             },
             {
@@ -2236,7 +2236,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         }
@@ -2353,7 +2353,7 @@
             },
             {
               "op": "coins",
-              "value": 15,
+              "value": 50,
               "reason": "earned-roster-delivery-fee"
             }
           ]
@@ -2473,7 +2473,7 @@
             },
             {
               "op": "coins",
-              "value": 15,
+              "value": 50,
               "reason": "earned-parcel-delivery-fee"
             }
           ]
@@ -2527,7 +2527,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "paid-detour-cart"
             },
             {
@@ -2544,7 +2544,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         }
@@ -2589,7 +2589,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "bought-water-for-sick-child"
             },
             {
@@ -2601,7 +2601,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         },
@@ -2676,7 +2676,7 @@
             },
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "earned-delivery-fee"
             }
           ]
@@ -3039,7 +3039,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -40,
+              "value": -50,
               "reason": "bought-a-caspian-chart"
             },
             {
@@ -3050,7 +3050,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 40
+              "min": 50
             }
           }
         },
@@ -3712,7 +3712,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -30,
+              "value": -50,
               "reason": "hired-a-dog-sled-relay"
             },
             {
@@ -3728,7 +3728,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 30
+              "min": 50
             }
           }
         },
@@ -4024,7 +4024,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -45,
+              "value": -50,
               "reason": "paid-the-hide-boatmen"
             },
             {
@@ -4040,7 +4040,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 45
+              "min": 50
             }
           }
         },
@@ -4179,7 +4179,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -35,
+              "value": -50,
               "reason": "brought-a-guest-gift"
             },
             {
@@ -4198,7 +4198,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 35
+              "min": 50
             }
           }
         }
@@ -4642,7 +4642,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -60,
+              "value": -50,
               "reason": "paid-local-ferry-toll"
             },
             {
@@ -4665,7 +4665,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 60
+              "min": 50
             }
           }
         },

@@ -175,6 +175,7 @@ var _annex_layer: Control
 var _annex_view: PanelContainer
 var _run_rng_seed := ""
 var _reading_checkpoint: Dictionary = {}
+var _pending_award := ""
 var _pending_pages_in_sequence := 0
 var _result_then_chain := false  ## a result page is up; dismissing it fires the queued chain
 
@@ -2115,6 +2116,9 @@ func _refresh_controls() -> void:
 
 
 func _refresh_hud() -> void:
+	if executor.record_wish(state, db):
+		_pending_award = NotebookView.award(self)
+		_say(_pending_award)
 	JourneyGuideCore.reconcile(state, db, executor)
 	# Choices can advance time outside the travel and market screens too.
 	if clock.date.jdn != state.jdn:
@@ -2500,6 +2504,9 @@ func _open_ending() -> void:
 	lines += ind + I18n.t("ui.ending.path") % [
 		_city_name(state.start_city) if not state.start_city.is_empty() else I18n.t("ui.not_started"),
 		_city_name(state.city)] + "\n"
+	var achievement := NotebookView.award(self)
+	if not achievement.is_empty():
+		lines += ind + achievement + "\n"
 	lines += ind + I18n.t("ui.ending.ledger") % [
 		Panels.money(state.coins), state.retainers.size(), state.codex.size()] + "\n"
 	lines += "\n[color=#6a5a48]%s[/color]\n\n" % I18n.t("ui.ending.named")
@@ -3372,6 +3379,7 @@ func _on_traded() -> void:
 	_refresh_hud()
 	_sync_city_status()
 	_market_view.refresh()
+	_autosave()
 
 
 func _leave_market() -> void:
@@ -3405,6 +3413,9 @@ func _open_city() -> void:
 	_city_view.preferred = step.get("site", "")
 	_city_view.show_city(c, state, conditions, _ctx())
 	_sync_city_status(step)
+	if not _pending_award.is_empty():
+		NotebookView.announce(self, _pending_award)
+		_pending_award = ""
 	if not _city_view.preferred.is_empty():
 		_city_view.focus_event.call_deferred(_city_view.preferred)
 	elif not _dialog_layer.visible:
@@ -3542,6 +3553,12 @@ func _restore_document(doc: Dictionary) -> bool:
 	if is_instance_valid(_city_table):
 		_city_table.reset_session()
 	state = back["state"]
+	EffectExecutor.restore_purse(state)
+	_pending_award = ""
+	var previous_award := _city_view.get_node_or_null("WishAward")
+	if previous_award:
+		_city_view.remove_child(previous_award)
+		previous_award.queue_free()
 	_hide_transit()
 	_travel_confirm_layer.hide()
 	_city_view.hide()
@@ -3577,6 +3594,7 @@ func _restore_document(doc: Dictionary) -> bool:
 		executor.execute(state, site_flag_effects, {"rng": rng,
 			"event_id": "legacy-city-site-flags"})
 	_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.load.banner") % [_city_name(state.city), state.days_elapsed])
+	executor.record_wish(state, db, true)
 	# Restored numbers are not news. Without this the HUD would light up the
 	# whole bar blue on load, as though the player had just earned three
 	# hundred days and a purse in one step.
@@ -4285,7 +4303,7 @@ func _stay_options(route: Dictionary, days: int) -> void:
 		var until := GameDate.from_gregorian(year, month, 1).jdn - state.jdn
 		if until > 1:
 			_add_work_button(route, until, "ui.road_advice.wait", options)
-	var team_days := (fare * 30 + CityLifeCore.TEAM_PAY - 1) / CityLifeCore.TEAM_PAY
+	var team_days := CityLifeCore.days_to_earn(state, fare - state.coins, true)
 	if team_days > 0:
 		_add_work_button(route, team_days, "ui.road_advice.team", options)
 	_add_work_button(route, 1, "ui.road_advice.manual", options)
@@ -4561,7 +4579,7 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 	clock = WorldClock.new(state.jdn)
 	if _audio_ready(): _audio.set_jdn(state.jdn)
 	_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.route.departed") % [
-		_city_name(trip["destination"]), trip["days"], int(trip["cost"] / 100)])
+		_city_name(trip["destination"]), trip["days"], Panels.money(int(trip["cost"]))])
 
 	# Route-specific encounters were deterministically queued by Travel before
 	# the location changed. Checkpoint here so quitting inside a road event
@@ -4648,7 +4666,10 @@ func _shed_overflow(units: int) -> void:
 		while left > 0 and int(state.goods.get(gid, 0)) > 0:
 			var price := 0
 			if here.has("market"):
-				price = int(_market.sell_price(g, here, state.jdn, state.seed) * 0.5)
+				var basis: Dictionary = state.purchases.get(gid, {})
+				if not basis.get("granted", {}).has(state.city):
+					var sale := _market.proceeds(g, here, state.jdn, state.seed, basis.get("band", ""))
+					price = int(sale.net) / Market.FEN * Market.Silver.STEP
 			executor.execute(state, [
 				{"op": "goods", "id": String(gid), "value": -1, "reason": "shed-no-room"},
 				{"op": "coins", "value": price, "reason": "shed-no-room"},

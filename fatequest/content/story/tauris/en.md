@@ -72,7 +72,7 @@ Last down comes a rolled felt blanket. She offers two weeks’ lodging to anyone
 
 ## ev.tauris.c.choice.fruit
 
-Buy a small pouch of dried fruit (1.2 silver)
+Buy a small pouch of dried fruit (1 silver)
 
 ## ev.tauris.c.choice.rest
 
@@ -198,7 +198,7 @@ For two weeks you take turns on the blanket. By the last night you can tell whos
 
 ## ev.ev_tauris_c.choice_2_result
 
-For 1.2 silver you get dried fruit and one green apricot. “Next time you steal, climb higher.”
+For 1 silver you get dried fruit and one green apricot. “Next time you steal, climb higher.”
 
 ## ev.ev_tauris_c.choice_3_result
 

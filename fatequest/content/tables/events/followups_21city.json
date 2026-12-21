@@ -222,7 +222,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "offered-to-the-nestorian-church"
             },
             {
@@ -235,7 +235,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           }
         },

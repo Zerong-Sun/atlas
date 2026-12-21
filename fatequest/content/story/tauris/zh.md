@@ -2,7 +2,7 @@
 unit: tauris
 lang: zh
 source: en
-source_rev: 83ce9c174ca0
+source_rev: ed54ebff23d7
 status: draft
 notes: >
   据游记中的商贸与果园描写取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/tauris.md。
@@ -15,7 +15,7 @@ stamps:
   ev.tauris.b.choice.browse: 8096280636e0
   ev.tauris.b.choice.dragoman: 5c63aade044c
   ev.tauris.b.choice.latin: 66b389bd6604
-  ev.tauris.c.choice.fruit: b171d3b04545
+  ev.tauris.c.choice.fruit: a17f64a1fb3d
   ev.tauris.c.choice.rest: f663789a53cb
   ev.tauris.c.choice.wander: 0fc6a503ec6c
   ev.tauris.entry.choice.customs: c455da573f31
@@ -48,7 +48,7 @@ stamps:
   ev.ev_tauris_b.choice_2_result: 79ab09015b9c
   ev.ev_tauris_b.choice_3_result: 24b92473f10d
   ev.ev_tauris_c.choice_1_result: 7c0556bd0b5a
-  ev.ev_tauris_c.choice_2_result: 8c6c7c5e8612
+  ev.ev_tauris_c.choice_2_result: ed1d486aa87c
   ev.ev_tauris_c.choice_3_result: 45d7158b9171
   ev.ev_tauris_consequence_a.title: 7c3f7880072b
   ev.ev_tauris_consequence_a.body: 14cc6a07d7a3
@@ -152,7 +152,7 @@ stamps:
 
 ## ev.tauris.c.choice.fruit
 
-买小包果干带走（1.2 银）
+买小包果干带走（1 银）
 
 ## ev.tauris.c.choice.rest
 
@@ -246,7 +246,7 @@ stamps:
 
 ## ev.tauris.entry.title
 
-谁把驮绳割了？
+半截驮绳
 
 ## ev.ev_tauris_entry.choice_1_result
 
@@ -312,7 +312,7 @@ stamps:
 
 ## ev.ev_tauris_c.choice_2_result
 
-你付了 1.2 银。希琳往果干里塞了颗青杏。“下回想偷，记得往高处爬。”
+你付了 1 银。希琳往果干里塞了颗青杏。“下回想偷，记得往高处爬。”
 
 ## ev.ev_tauris_c.choice_3_result
 

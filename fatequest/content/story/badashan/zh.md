@@ -162,7 +162,7 @@ stamps:
 
 ## ev.ev_badashan_a_followup.title
 
-墨未干
+牙人遮价
 
 ## ev.ev_badashan_a_followup.body
 

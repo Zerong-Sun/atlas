@@ -17,8 +17,8 @@ stamps:
   ev.lop.bazaar.title: e1b103301242
   ev.lop.caravanserai.body: 0633aa880324
   ev.lop.caravanserai.choice.hire_guide: 9f7e02222028
-  ev.lop.caravanserai.choice.provision: 2a6e4e97a06f
-  ev.lop.caravanserai.choice.wait_caravan: dcd2388f6664
+  ev.lop.caravanserai.choice.provision: 6d9843682ec5
+  ev.lop.caravanserai.choice.wait_caravan: 918cfb7e1e22
   ev.lop.caravanserai.title: 100e9bfa104d
   ev.lop.entry.body: a06a7364e8a6
   ev.lop.shrine.body: d02c3b08c589
@@ -86,7 +86,7 @@ stamps:
   ev.ev_lop_shrine_followup.body: 81bbb4158f9c
   ev.ev_lop_shrine_followup.choice_1: 2bbc2032382c
   ev.ev_lop_shrine_followup.choice_1_result: 521c9456ad48
-  ev.ev_lop_shrine_followup.choice_2: 5c5c203b5b14
+  ev.ev_lop_shrine_followup.choice_2: 5757c2e6e415
   ev.ev_lop_shrine_followup.choice_2_result: 6a6288154f25
   ev.ev_lop_shrine_followup.choice_3: 0914485ff8db
   ev.ev_lop_shrine_followup.choice_3_result: b46fa7ef4679
@@ -103,8 +103,8 @@ stamps:
   codex.cx-desert-voices.body: 9f1bc81c36bb
   ev.lop.stopper.title: 35724689fea9
   ev.lop.stopper.body: d045ffb600e6
-  ev.lop.stopper.choice.deliver: d3ccadf38e13
-  ev.lop.stopper.result.deliver: 9b294a03a1f1
+  ev.lop.stopper.choice.deliver: 82366cbdb343
+  ev.lop.stopper.result.deliver: 76796de82179
   ev.lop.stopper.choice.learn: f16b004df3d4
   ev.lop.stopper.result.learn: 4c84acd7b182
 ---
@@ -123,7 +123,7 @@ stamps:
 
 ## ev.lop.entry.title
 
-还差六天
+商队催行
 
 ## ev.lop.bazaar.body
 
@@ -161,11 +161,11 @@ stamps:
 
 ## ev.lop.caravanserai.choice.provision
 
-只买一份干粮（0.8 银）
+只买一份干粮（1 银）
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-付 1.2 银跟下一支商队，等八天
+付 1 银跟下一支商队，等八天
 
 ## ev.lop.caravanserai.title
 
@@ -475,7 +475,7 @@ stamps:
 
 ## ev.ev_lop_shrine_followup.choice_2
 
-再添 0.3 银的油，照亮两双脚印
+再添 0.5 银的油，照亮两双脚印
 
 ## ev.ev_lop_shrine_followup.choice_2_result
 
@@ -547,11 +547,11 @@ stamps:
 
 ## ev.lop.stopper.choice.deliver
 
-按住缝口试试，补好送去果园（得 0.8 银）
+按住缝口试试，补好送去果园（得 1 银）
 
 ## ev.lop.stopper.result.deliver
 
-哨声停了。萨兰笑着穿针。果园主人接过水囊，照说好的付了你 0.8 银。
+哨声停了。萨兰笑着穿针。果园主人接过水囊，照说好的付了你 1 银。
 
 ## ev.lop.stopper.choice.learn
 

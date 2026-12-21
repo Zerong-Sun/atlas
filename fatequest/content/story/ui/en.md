@@ -624,7 +624,7 @@ Net %s silver · %s
 
 ## ui.market.local_grant
 
-Bought at a friend's price — its worth is met only at another port
+Take locally granted goods to another market.
 
 ## ui.market.local_grant_count
 
@@ -644,11 +644,11 @@ Abandon
 
 ## ui.market.abandon_tip
 
-Abandon one unit on the road — no silver for it
+Discard one item without payment.
 
 ## ui.market.confirm_abandon
 
-Confirm — no silver
+Discard one item
 
 ## ui.local_shortage
 
@@ -700,7 +700,7 @@ Can hire here:
 
 ## ui.route.departed
 
-Departing → %s (%d days, %d coins)
+Bound for %s · %d days · %s silver
 
 ## ui.route.unknown
 
@@ -1060,15 +1060,15 @@ Insufficient funds: need %s silver
 
 ## ui.guide.goal_reach
 
-Far road: reach %s.
+Your destination is %s.
 
 ## ui.guide.goal_network
 
-Far road: find companions in %s.
+Meet a fellow traveller in %s.
 
 ## ui.guide.goal_arrived
 
-You reached %s. The road remains yours to choose.
+You reached %s.
 
 ## ui.guide.explore
 
@@ -1116,23 +1116,23 @@ Short by %s silver
 
 ## ui.market.left
 
- · Leaves %s
+· Leaves %s
 
 ## ui.market.order
 
-Local premium
+In local demand
 
 ## ui.market.reserve
 
-You would be short of fare to all available markets
+You would have too little left for a fare to a nearby market.
 
 ## ui.market.buyer
 
-%s today · Net %s · Fare %s · One-way gain/loss %s
+At today’s prices, sell in %s for %s silver. Fare %s, estimated profit %s.
 
 ## ui.guide.goal_connected
 
-A wish fulfilled. You made a friend in %s.
+You made a contact in %s.
 
 ## ui.boot.import_p1
 

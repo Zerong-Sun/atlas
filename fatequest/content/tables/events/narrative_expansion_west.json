@@ -203,13 +203,13 @@
           "resultText": "ev.tyrus.fishrack.result.buy",
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "bought-faridas-salted-fish"
             },
             {
@@ -281,7 +281,7 @@
             },
             {
               "op": "coins",
-              "value": 120,
+              "value": 100,
               "reason": "safa-paid-for-pottery-work"
             }
           ]
@@ -314,7 +314,7 @@
             },
             {
               "op": "coins",
-              "value": 120,
+              "value": 100,
               "reason": "hiba-paid-for-basket-work"
             }
           ]
@@ -352,13 +352,13 @@
           "resultText": "ev.berrhoea.lentilpot.result.buy",
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "bought-nadwas-soup-and-bread"
             },
             {
@@ -515,13 +515,13 @@
           "resultText": "ev.smyrna.grapes.result.buy",
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "bought-esmas-dried-grapes"
             },
             {
@@ -626,13 +626,13 @@
           "resultText": "ev.tana.porridge.result.meal",
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "bought-zoyas-porridge"
             },
             {
@@ -748,7 +748,7 @@
             },
             {
               "op": "coins",
-              "value": 60,
+              "value": 50,
               "reason": "boatman-paid-for-count"
             }
           ]
@@ -758,13 +758,13 @@
           "resultText": "ev.basora.dateboat.result.eat",
           "needs": {
             "coins": {
-              "min": 60
+              "min": 50
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -60,
+              "value": -50,
               "reason": "bought-dates-and-water"
             },
             {
@@ -1043,13 +1043,13 @@
           "resultText": "ev.constantinopolis.waterjar.result.drink",
           "needs": {
             "coins": {
-              "min": 40
+              "min": 50
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -40,
+              "value": -50,
               "reason": "bought-water-by-cistern"
             },
             {
@@ -1095,7 +1095,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 40,
+              "value": 50,
               "reason": "delivered-birchletter"
             }
           ]
@@ -1322,7 +1322,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -40,
+              "value": -50,
               "reason": "bought-warm-bread"
             },
             {
@@ -1333,7 +1333,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 40
+              "min": 50
             }
           }
         }
@@ -1378,7 +1378,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "paid-for-sorting-cargo"
             }
           ]
@@ -1591,7 +1591,7 @@
             },
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "paid-for-bell-test"
             }
           ]
@@ -1635,7 +1635,7 @@
             },
             {
               "op": "coins",
-              "value": 60,
+              "value": 50,
               "reason": "paid-for-jar-work"
             }
           ]
@@ -1679,7 +1679,7 @@
             },
             {
               "op": "coins",
-              "value": 70,
+              "value": 50,
               "reason": "paid-for-bridge-work"
             }
           ]
@@ -1723,7 +1723,7 @@
             },
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "hana-paid-for-rope-work"
             }
           ]
@@ -1813,7 +1813,7 @@
             },
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "dilara-paid-for-label-work"
             }
           ]
@@ -1909,7 +1909,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "delivered-aminas-water-jar"
             }
           ]
@@ -2001,7 +2001,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "delivered-sarans-repaired-water-skin"
             }
           ]
@@ -2046,7 +2046,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "delivered-laylas-grain-sack"
             }
           ]
@@ -2248,7 +2248,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "delivered-nilas-new-mooring-line"
             }
           ]
@@ -2350,7 +2350,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "delivered-grandmothers-camel-wool-shawl"
             }
           ]

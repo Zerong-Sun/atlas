@@ -1818,7 +1818,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -14580,
+              "value": -14600,
               "reason": "paid-for-the-bargain"
             },
             {
@@ -1845,7 +1845,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 14580
+              "min": 14600
             }
           }
         },
@@ -4505,7 +4505,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -14580,
+              "value": -14600,
               "reason": "paid-for-the-bargain"
             },
             {
@@ -4527,7 +4527,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 14580
+              "min": 14600
             }
           }
         },
@@ -7355,7 +7355,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -14580,
+              "value": -14600,
               "reason": "paid-for-the-full-lot-of-goods"
             },
             {
@@ -7377,7 +7377,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 14580
+              "min": 14600
             }
           }
         },

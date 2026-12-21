@@ -126,7 +126,7 @@ One push of the pole takes you past three back doors. A rice shop passes out emp
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain arrives at the landing, yours for 145.8 silver. You peek under the lid. Not a bird in sight.
+Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain arrives at the landing, yours for 146 silver. You peek under the lid. Not a bird in sight.
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 

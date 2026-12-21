@@ -199,5 +199,5 @@ func _reason(key: String, val: Variant, state: WorldState) -> String:
 		"coins":
 			# The HUD, market and status panel all display coins (fen / 100);
 			# a needs label in raw fen reads 100x wrong next to them.
-			return "explain.need_coins:%d" % int(ceil(float(val.get("min", 0)) / Market.FEN))
+			return "explain.need_coins:" + Market.Silver.text(Market.Silver.up(int(val.get("min", 0))))
 	return "explain.generic:%s" % key

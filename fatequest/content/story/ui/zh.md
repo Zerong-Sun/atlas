@@ -162,13 +162,13 @@ stamps:
   ui.market.empty: d29a0939bcb5
   ui.market.purse: a096183b3524
   ui.market.sell_sub: 0ef7e2a0f81c
-  ui.market.local_grant: 17b4739f8a95
+  ui.market.local_grant: 2adca47764ec
   ui.market.local_grant_count: f0c16ce49bf8
   ui.market.sell_local_quote: 9d38f25ae74b
   ui.market.exchange_cut: ce72623c5ba8
   ui.market.abandon: d09252c46a7b
-  ui.market.abandon_tip: 26949dfedb36
-  ui.market.confirm_abandon: a563666c977e
+  ui.market.abandon_tip: c56d72158ef8
+  ui.market.confirm_abandon: 6d48b2a76476
   ui.local_shortage: 87f8757b0e16
   ui.method_bracket: b1945e967ea9
   ui.party.alone: 28ac37521e87
@@ -181,7 +181,7 @@ stamps:
   ui.party.wage: c53f17ceb681
   ui.party.wage_line: 67457723f97e
   ui.route.cannot: 1eb3329351f0
-  ui.route.departed: bd8a235de209
+  ui.route.departed: cb239658c99e
   ui.route.unknown: 33b2eac5c87f
   ui.save.load_failed: a59431df6e19
   ui.save.read_failed: 379f3c9df5e5
@@ -271,9 +271,9 @@ stamps:
   ui.route_button_fmt: e68ff017028e
   ui.route.tooltip: 968713093ef5
   ui.travel.facts: 4b7e0da19fe2
-  ui.guide.goal_reach: 2f8cb6769f72
-  ui.guide.goal_network: 77bc8362e10c
-  ui.guide.goal_arrived: 05a4fa21c43c
+  ui.guide.goal_reach: fc0c3a62061f
+  ui.guide.goal_network: dc1dd8719ca5
+  ui.guide.goal_arrived: 081ad3603b2e
   ui.guide.explore: ba6ffc552ba8
   ui.guide.depart: 1996e8448043
   ui.guide.prepare: ad5a367d3402
@@ -286,10 +286,10 @@ stamps:
   ui.market.margin: b6beee92b173
   ui.market.short: ebfdf86f3b7d
   ui.market.left: 2377b750fdfb
-  ui.market.order: 642f7f00fedc
-  ui.market.reserve: b6f3d864acc9
-  ui.market.buyer: f442f6be316f
-  ui.guide.goal_connected: da95d3a0dcbb
+  ui.market.order: 115485bf04b6
+  ui.market.reserve: 52a48ce44e92
+  ui.market.buyer: 9cf4e8175f98
+  ui.guide.goal_connected: d97549f5875c
   ui.boot.import_p1: 2cd88b4f3542
 ---
 
@@ -907,7 +907,7 @@ The Book of Far Roads
 
 ## ui.market.local_grant
 
-本地所得——只可往他埠发卖，方显其价
+在这里领的货，要到别处卖。
 
 ## ui.market.local_grant_count
 
@@ -927,11 +927,11 @@ The Book of Far Roads
 
 ## ui.market.abandon_tip
 
-弃一件于途，不取分文
+丢掉一件货，不收钱。
 
 ## ui.market.confirm_abandon
 
-确认——不取分文
+确认丢弃一件
 
 ## ui.local_shortage
 
@@ -983,7 +983,7 @@ The Book of Far Roads
 
 ## ui.route.departed
 
-启程 → %s（%d 日，%d 银）
+启程前往%s，路上要走 %d 天，路费 %s 银。
 
 ## ui.route.unknown
 
@@ -1343,15 +1343,15 @@ The Book of Far Roads
 
 ## ui.guide.goal_reach
 
-远行心愿：抵达%s。
+此行终点是%s。
 
 ## ui.guide.goal_network
 
-远行心愿：在%s结识同行者。
+去%s结识同行。
 
 ## ui.guide.goal_arrived
 
-已经抵达%s。下一段路可以从这里出发。
+已抵达%s。
 
 ## ui.guide.explore
 
@@ -1399,23 +1399,23 @@ The Book of Far Roads
 
 ## ui.market.left
 
- · 买后余 %s
+· 买后余 %s
 
 ## ui.market.order
 
-本城加价收购
+本地紧俏
 
 ## ui.market.reserve
 
-买后不够付当前可走的邻市路费
+买完这件货，余钱不够去邻城。
 
 ## ui.market.buyer
 
-%s 今日到手 %s · 路费 %s · 单件往程盈亏 %s
+按今天的价，在%s可卖 %s 银，扣去路费 %s 银，预计赚 %s 银。
 
 ## ui.guide.goal_connected
 
-心愿已成。你在%s有了相识。
+已在%s结识同行。
 
 ## ui.boot.import_p1
 

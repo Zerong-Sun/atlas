@@ -186,7 +186,7 @@ stamps:
 
 ## ev.zayton.ledger_consequence.title
 
-墨还没干
+墨色未干
 
 ## ev.zayton.ledger_consequence.body
 

@@ -1,503 +1,503 @@
 scenario,case,seed,date,city,balance_fen,expected_scene,action,opening,target,first_stop_or_site,mode,execution_fen,result
-detour,ev-voyage-coast1-1/florence,matrix,1292-05-12,florence,1000081,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,milan,horse,milan:horse-599 > open:ev-voyage-coast1-2a,PASS
-detour,ev-voyage-coast1-1/ragusa,matrix,1292-05-08,ragusa,999141,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,venice,ship,venice:ship-1109 > milan:horse-596 > open:ev-voyage-coast1-2a,PASS
-detour,ev-voyage-coast1-1/messina,matrix,1292-05-16,messina,998953,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,venice,ship,venice:ship-1297 > milan:horse-596 > open:ev-voyage-coast1-2a,PASS
-detour,ev-voyage-coast1-2a/venice,matrix,1292-05-29,venice,999858,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-596 > genoa:horse-514 > open:ev-voyage-coast1-3a,PASS
-detour,ev-voyage-coast1-2a/florence,matrix,1292-05-29,florence,999855,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-599 > genoa:horse-514 > open:ev-voyage-coast1-3a,PASS
-detour,ev-voyage-coast1-2a/paris,matrix,1292-06-19,paris,999598,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-856 > genoa:horse-514 > open:ev-voyage-coast1-3a,PASS
-detour,ev-voyage-coast1-3a/milan,matrix,1292-05-29,milan,999826,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,horse,genoa:horse-514 > pisa:horse-527 > open:ev-voyage-coast1-4a,PASS
-detour,ev-voyage-coast1-3a/marseille,matrix,1292-06-08,marseille,999700,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,horse,genoa:horse-640 > pisa:horse-527 > open:ev-voyage-coast1-4a,PASS
-detour,ev-voyage-coast1-3a/barcelona,matrix,1292-05-30,barcelona,998803,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,ship,genoa:ship-1137 > pisa:horse-527 > open:ev-voyage-coast1-4a,PASS
-detour,ev-voyage-coast1-4a/genoa,matrix,1292-06-07,genoa,999936,ev-voyage-coast1-5aa,depart,ev-voyage-coast1-1,florence,pisa,horse,pisa:horse-527 > florence:horse-480 > open:ev-voyage-coast1-5aa,PASS
-end,ev-voyage-coast1-5aa,matrix,1292-06-03,florence,1000783,ev-voyage-coast4-1,depart,ev-voyage-coast4-1,ragusa,venice,horse,venice:horse-569 > ragusa:ship-1109 > open:ev-voyage-coast4-1,PASS
-detour,ev-voyage-coast2-2a/london,matrix,1292-05-07,london,998232,ev-voyage-coast2-3a,depart,ev-voyage-coast2-1,paris,bruges,ship,bruges:ship-1009 > paris:horse-612 > open:ev-voyage-coast2-3a,PASS
-detour,ev-voyage-coast2-3a/bruges,matrix,1292-06-03,bruges,998817,ev-voyage-coast2-4a,depart,ev-voyage-coast2-1,milan,paris,horse,paris:horse-612 > milan:horse-856 > open:ev-voyage-coast2-4a,PASS
-detour,ev-voyage-coast2-3a/marseille,matrix,1292-06-24,marseille,998559,ev-voyage-coast2-4a,depart,ev-voyage-coast2-1,milan,paris,horse,paris:horse-870 > milan:horse-856 > open:ev-voyage-coast2-4a,PASS
-detour,ev-voyage-coast2-4a/genoa,matrix,1292-06-30,genoa,998709,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,milan,horse,milan:horse-514 > venice:horse-596 > open:ev-voyage-coast2-5aa,PASS
-detour,ev-voyage-coast2-4a/florence,matrix,1292-07-07,florence,998624,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,venice,horse,venice:horse-569 > open:ev-voyage-coast2-5aa,PASS
-detour,ev-voyage-coast2-4a/paris,matrix,1292-07-28,paris,998367,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,milan,horse,milan:horse-856 > venice:horse-596 > open:ev-voyage-coast2-5aa,PASS
-end,ev-voyage-coast2-5aa,matrix,1292-07-07,venice,999427,ev-voyage-coast1-1,explore,ev-voyage-coast1-1,venice,ev-voyage-coast1-1,,open:ev-voyage-coast1-1,PASS
-active,ev-voyage-coast2-5aa,matrix,1292-07-07,venice,999677,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,milan,horse,milan:horse-596 > open:ev-voyage-coast1-2a,PASS
-spent,ev-voyage-coast2-5aa,matrix,1292-08-20,venice,1000041,,explore,,venice,ev-thread-venice,,exclude:ev-voyage-coast1-1/button:ev-thread-venice,PASS
-detour,ev-voyage-coast3-1/tangier,matrix,1292-05-07,tangier,999166,ev-voyage-coast3-2a,depart,ev-voyage-coast3-1,seville,seville,ship,seville:ship-995 > open:ev-voyage-coast3-2a,PASS
-detour,ev-voyage-coast3-2a/lisbon,matrix,1292-06-04,lisbon,999768,ev-voyage-coast3-3a,depart,ev-voyage-coast3-1,granada,seville,horse,seville:horse-641 > granada:horse-575 > open:ev-voyage-coast3-3a,PASS
-detour,ev-voyage-coast3-2a/tangier,matrix,1292-05-21,tangier,999014,ev-voyage-coast3-3a,depart,ev-voyage-coast3-1,granada,seville,ship,seville:ship-995 > granada:horse-575 > open:ev-voyage-coast3-3a,PASS
-detour,ev-voyage-coast3-3a/seville,matrix,1292-06-13,seville,999659,ev-voyage-coast3-4a,depart,ev-voyage-coast3-1,valencia,granada,horse,granada:horse-575 > valencia:horse-685 > open:ev-voyage-coast3-4a,PASS
-detour,ev-voyage-coast3-4a/granada,matrix,1292-07-12,granada,999514,ev-voyage-coast3-5aa,depart,ev-voyage-coast3-1,barcelona,valencia,horse,valencia:horse-685 > barcelona:horse-635 > open:ev-voyage-coast3-5aa,PASS
-detour,ev-voyage-coast3-4a/algiers,matrix,1292-06-27,algiers,998731,ev-voyage-coast3-5aa,depart,ev-voyage-coast3-1,barcelona,valencia,ship,valencia:ship-1068 > barcelona:horse-635 > open:ev-voyage-coast3-5aa,PASS
-end,ev-voyage-coast3-5aa,matrix,1292-07-08,barcelona,1000364,ev-voyage-coast6-1,depart,ev-voyage-coast6-1,algiers,valencia,horse,valencia:horse-635 > algiers:ship-1068 > open:ev-voyage-coast6-1,PASS
-detour,ev-voyage-coast4-1/venice,matrix,1292-05-08,venice,999141,ev-voyage-coast4-2a,depart,ev-voyage-coast4-1,messina,messina,ship,messina:ship-1297 > open:ev-voyage-coast4-2a,PASS
-detour,ev-voyage-coast4-1/constantinopolis,matrix,1292-05-20,constantinopolis,998844,ev-voyage-coast4-2a,depart,ev-voyage-coast4-1,messina,ragusa,ship,ragusa:ship-1406 > messina:ship-1150 > open:ev-voyage-coast4-2a,PASS
-detour,ev-voyage-coast4-2a/ragusa,matrix,1292-05-19,ragusa,997950,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1150 > naples:ship-1034 > open:ev-voyage-coast4-3a,PASS
-detour,ev-voyage-coast4-2a/tunis,matrix,1292-05-17,tunis,998008,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,naples,ship,naples:ship-1115 > open:ev-voyage-coast4-3a,PASS
-detour,ev-voyage-coast4-2a/alexandria,matrix,1292-05-29,alexandria,997688,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1412 > naples:ship-1034 > open:ev-voyage-coast4-3a,PASS
-detour,ev-voyage-coast4-2a/venice,matrix,1292-05-25,venice,997803,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1297 > naples:ship-1034 > open:ev-voyage-coast4-3a,PASS
-detour,ev-voyage-coast4-3a/messina,matrix,1292-05-18,messina,997032,ev-voyage-coast4-4a,depart,ev-voyage-coast4-1,rome,naples,ship,naples:ship-1034 > rome:horse-559 > open:ev-voyage-coast4-4a,PASS
-detour,ev-voyage-coast4-3a/tunis,matrix,1292-05-21,tunis,996951,ev-voyage-coast4-4a,depart,ev-voyage-coast4-1,rome,naples,ship,naples:ship-1115 > rome:horse-559 > open:ev-voyage-coast4-4a,PASS
-detour,ev-voyage-coast4-4a/florence,matrix,1292-06-07,florence,997970,ev-voyage-coast4-5aa,depart,ev-voyage-coast4-1,marseille,rome,horse,rome:horse-587 > marseille:ship-1128 > open:ev-voyage-coast4-5aa,PASS
-detour,ev-voyage-coast4-4a/naples,matrix,1292-06-05,naples,997998,ev-voyage-coast4-5aa,depart,ev-voyage-coast4-1,marseille,rome,horse,rome:horse-559 > marseille:ship-1128 > open:ev-voyage-coast4-5aa,PASS
-end,ev-voyage-coast4-5aa,matrix,1292-06-02,marseille,997829,ev-voyage-west1-1,depart,ev-voyage-west1-1,alexandria,tunis,ship,tunis:ship-1195 > messina:ship-1092 > alexandria:ship-1412 > open:ev-voyage-west1-1,PASS
-detour,ev-voyage-coast5-1/marrakesh,matrix,1292-05-29,marrakesh,999883,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,fez,horse,fez:horse-692 > open:ev-voyage-coast5-2a,PASS
-detour,ev-voyage-coast5-1/seville,matrix,1292-05-04,seville,999255,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,tangier,ship,tangier:ship-995 > fez:horse-571 > open:ev-voyage-coast5-2a,PASS
-detour,ev-voyage-coast5-1/lisbon,matrix,1292-05-07,lisbon,999166,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,tangier,ship,tangier:ship-1084 > fez:horse-571 > open:ev-voyage-coast5-2a,PASS
-detour,ev-voyage-coast5-2a/tangier,matrix,1292-05-23,tangier,999908,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,marrakesh,horse,marrakesh:horse-767 > open:ev-voyage-coast5-3a,PASS
-detour,ev-voyage-coast5-2a/tlemcen,matrix,1292-06-01,tlemcen,999815,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,fez,horse,fez:horse-664 > marrakesh:horse-692 > open:ev-voyage-coast5-3a,PASS
-detour,ev-voyage-coast5-2a/sijilmasa,matrix,1292-05-30,sijilmasa,999835,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,marrakesh,horse,marrakesh:horse-668 > open:ev-voyage-coast5-3a,PASS
-detour,ev-voyage-coast5-3a/fez,matrix,1292-06-23,fez,999495,ev-voyage-coast5-4a,depart,ev-voyage-coast5-1,sijilmasa,sijilmasa,horse,sijilmasa:horse-644 > open:ev-voyage-coast5-4a,PASS
-detour,ev-voyage-coast5-3a/tangier,matrix,1292-06-30,tangier,999420,ev-voyage-coast5-4a,depart,ev-voyage-coast5-1,sijilmasa,fez,horse,fez:horse-571 > sijilmasa:horse-644 > open:ev-voyage-coast5-4a,PASS
-detour,ev-voyage-coast5-4a/marrakesh,matrix,1292-07-12,marrakesh,999501,ev-voyage-coast5-5aa,depart,ev-voyage-coast5-1,tlemcen,fez,horse,fez:horse-692 > tlemcen:horse-664 > open:ev-voyage-coast5-5aa,PASS
-detour,ev-voyage-coast5-4a/fez,matrix,1292-07-10,fez,999525,ev-voyage-coast5-5aa,depart,ev-voyage-coast5-1,tlemcen,tlemcen,horse,tlemcen:horse-664 > open:ev-voyage-coast5-5aa,PASS
-end,ev-voyage-coast5-5aa,matrix,1292-07-19,tlemcen,1000213,ev-voyage-coast6-1,depart,ev-voyage-coast6-1,algiers,algiers,horse,algiers:horse-730 > open:ev-voyage-coast6-1,PASS
-detour,ev-voyage-coast6-1/tlemcen,matrix,1292-05-26,tlemcen,999920,ev-voyage-coast6-2a,depart,ev-voyage-coast6-1,bejaia,algiers,horse,algiers:horse-730 > bejaia:horse-554 > open:ev-voyage-coast6-2a,PASS
-detour,ev-voyage-coast6-1/valencia,matrix,1292-05-07,valencia,999182,ev-voyage-coast6-2a,depart,ev-voyage-coast6-1,bejaia,algiers,ship,algiers:ship-1068 > bejaia:horse-554 > open:ev-voyage-coast6-2a,PASS
-detour,ev-voyage-coast6-2a/algiers,matrix,1292-05-21,algiers,999942,ev-voyage-coast6-3a,depart,ev-voyage-coast6-1,tunis,bejaia,horse,bejaia:horse-554 > tunis:horse-734 > open:ev-voyage-coast6-3a,PASS
-detour,ev-voyage-coast6-2a/barcelona,matrix,1292-05-18,barcelona,998981,ev-voyage-coast6-3a,depart,ev-voyage-coast6-1,tunis,bejaia,ship,bejaia:ship-1115 > tunis:horse-734 > open:ev-voyage-coast6-3a,PASS
-detour,ev-voyage-coast6-3a/bejaia,matrix,1292-06-30,bejaia,999428,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,horse,tunis:horse-734 > kairouan:horse-517 > open:ev-voyage-coast6-4a,PASS
-detour,ev-voyage-coast6-3a/tripoli-libya,matrix,1292-07-03,tripoli-libya,999388,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,kairouan,horse,kairouan:horse-712 > open:ev-voyage-coast6-4a,PASS
-detour,ev-voyage-coast6-3a/messina,matrix,1292-06-12,messina,998670,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1092 > kairouan:horse-517 > open:ev-voyage-coast6-4a,PASS
-detour,ev-voyage-coast6-3a/naples,matrix,1292-06-12,naples,998647,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1115 > kairouan:horse-517 > open:ev-voyage-coast6-4a,PASS
-detour,ev-voyage-coast6-3a/marseille,matrix,1292-06-16,marseille,998567,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1195 > kairouan:horse-517 > open:ev-voyage-coast6-4a,PASS
-detour,ev-voyage-coast6-4a/tunis,matrix,1292-06-19,tunis,999778,ev-voyage-coast6-5aa,depart,ev-voyage-coast6-1,tripoli-libya,tripoli-libya,horse,tripoli-libya:horse-774 > open:ev-voyage-coast6-5aa,PASS
-end,ev-voyage-coast6-5aa,matrix,1292-07-06,tripoli-libya,1000383,ev-voyage-west1-1,depart,ev-voyage-west1-1,alexandria,alexandria,horse,alexandria:horse-1480 > open:ev-voyage-west1-1,PASS
-detour,ev-voyage-coast7-1/jeddah,matrix,1292-05-16,jeddah,998945,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1316 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-1/socotra,matrix,1292-05-13,socotra,999010,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-1240 > zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-1/axuma,matrix,1292-05-29,axuma,999060,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,camel,aden:camel-990 > zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-1/cambaet,matrix,1292-10-27,cambaet,1009400,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-2070 > zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-1/dufar,matrix,1292-06-13,dufar,998670,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-1980 > zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-1/esher,matrix,1292-05-23,esher,999210,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-1440 > zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-detour,ev-voyage-coast7-2a/aden,matrix,1292-05-07,aden,998234,ev-voyage-coast7-3a,depart,ev-voyage-coast7-1,berbera,zeila,ship,zeila:ship-1008 > berbera:horse-565 > open:ev-voyage-coast7-3a,PASS
-detour,ev-voyage-coast7-2a/jeddah,matrix,1292-05-19,jeddah,997926,ev-voyage-coast7-3a,depart,ev-voyage-coast7-1,berbera,zeila,ship,zeila:ship-1316 > berbera:horse-565 > open:ev-voyage-coast7-3a,PASS
-detour,ev-voyage-coast7-3a/zeila,matrix,1292-05-26,zeila,998912,ev-voyage-coast7-4a,depart,ev-voyage-coast7-1,mogadishu,berbera,horse,berbera:horse-565 > mogadishu:ship-1527 > open:ev-voyage-coast7-4a,PASS
-detour,ev-voyage-coast7-3a/socotra,matrix,1292-10-14,socotra,1008018,ev-voyage-coast7-4a,depart,ev-voyage-coast7-1,mogadishu,mogadishu,ship,mogadishu:ship-1411 > open:ev-voyage-coast7-4a,PASS
-detour,ev-voyage-coast7-4a/berbera,matrix,1292-07-02,berbera,996273,ev-voyage-coast7-5aa,depart,ev-voyage-coast7-1,malindi,mogadishu,ship,mogadishu:ship-1527 > malindi:ship-1193 > open:ev-voyage-coast7-5aa,PASS
-detour,ev-voyage-coast7-4a/socotra,matrix,1292-10-20,socotra,1004822,ev-voyage-coast7-5aa,depart,ev-voyage-coast7-1,malindi,mogadishu,ship,mogadishu:ship-1411 > malindi:ship-1193 > open:ev-voyage-coast7-5aa,PASS
-end,ev-voyage-coast7-5aa,matrix,1292-06-19,malindi,997407,ev-voyage-coast8-1,explore,ev-voyage-coast8-1,malindi,ev-voyage-coast8-1,,open:ev-voyage-coast8-1,PASS
-active,ev-voyage-coast7-5aa,matrix,1292-06-19,malindi,997657,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,mombasa,horse,mombasa:horse-505 > open:ev-voyage-coast8-2a,PASS
-spent,ev-voyage-coast7-5aa,matrix,1292-08-22,malindi,992582,,explore,,malindi,ev-thread-malindi,,exclude:ev-voyage-coast8-1/button:ev-thread-malindi,PASS
-detour,ev-voyage-coast8-1/mogadishu,matrix,1292-05-12,mogadishu,999057,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,malindi,ship,malindi:ship-1193 > mombasa:horse-505 > open:ev-voyage-coast8-2a,PASS
-detour,ev-voyage-coast8-1/kannur,matrix,1292-11-22,kannur,1009206,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,malindi,ship,malindi:ship-2264 > mombasa:horse-505 > open:ev-voyage-coast8-2a,PASS
-detour,ev-voyage-coast8-2a/malindi,matrix,1292-05-15,malindi,1000040,ev-voyage-coast8-3a,depart,ev-voyage-coast8-1,zanzibar,mombasa,horse,mombasa:horse-505 > zanzibar:ship-1010 > open:ev-voyage-coast8-3a,PASS
-detour,ev-voyage-coast8-2a/kilwa,matrix,1292-05-15,kilwa,999039,ev-voyage-coast8-3a,depart,ev-voyage-coast8-1,zanzibar,zanzibar,ship,zanzibar:ship-1033 > open:ev-voyage-coast8-3a,PASS
-detour,ev-voyage-coast8-3a/mombasa,matrix,1292-05-14,mombasa,998125,ev-voyage-coast8-4a,depart,ev-voyage-coast8-1,kilwa,kilwa,ship,kilwa:ship-1106 > open:ev-voyage-coast8-4a,PASS
-detour,ev-voyage-coast8-3a/maldive,matrix,1292-11-19,maldive,1007439,ev-voyage-coast8-4a,depart,ev-voyage-coast8-1,kilwa,zanzibar,ship,zanzibar:ship-2182 > kilwa:ship-1033 > open:ev-voyage-coast8-4a,PASS
-detour,ev-voyage-coast8-4a/zanzibar,matrix,1292-05-19,zanzibar,997319,ev-voyage-coast8-5aa,depart,ev-voyage-coast8-1,sofala,kilwa,ship,kilwa:ship-1033 > sofala:ship-1383 > open:ev-voyage-coast8-5aa,PASS
-detour,ev-voyage-coast8-4a/mombasa,matrix,1292-05-22,mombasa,997246,ev-voyage-coast8-5aa,depart,ev-voyage-coast8-1,sofala,kilwa,ship,kilwa:ship-1106 > sofala:ship-1383 > open:ev-voyage-coast8-5aa,PASS
-end,ev-voyage-coast8-5aa,matrix,1292-06-02,sofala,997769,ev-voyage-south3-1,depart,ev-voyage-south3-1,kilwa,kilwa,ship,kilwa:ship-1383 > learn:rt-cail-maldive > learn:rt-cail-coilum > zanzibar:ship-1033 > work:99d+7260 > maldive:ship-2182 > cail:ship-1380 > coilum:camel-480 > open:ev-voyage-south3-1,PASS
-detour,ev-voyage-coast9-1/tana,matrix,1292-05-25,tana,999933,ev-voyage-coast9-2a,depart,ev-voyage-coast9-1,honnavar,goa,horse,goa:horse-717 > honnavar:horse-528 > open:ev-voyage-coast9-2a,PASS
-detour,ev-voyage-coast9-1/muscat,matrix,1292-10-24,muscat,1009958,ev-voyage-coast9-2a,depart,ev-voyage-coast9-1,honnavar,goa,ship,goa:ship-1512 > honnavar:horse-528 > open:ev-voyage-coast9-2a,PASS
-detour,ev-voyage-coast9-2a/goa,matrix,1292-05-17,goa,999994,ev-voyage-coast9-3a,depart,ev-voyage-coast9-1,mangalore,honnavar,horse,honnavar:horse-528 > mangalore:horse-542 > open:ev-voyage-coast9-3a,PASS
-detour,ev-voyage-coast9-3a/honnavar,matrix,1292-05-29,honnavar,999838,ev-voyage-coast9-4a,depart,ev-voyage-coast9-1,kannur,mangalore,horse,mangalore:horse-542 > kannur:horse-517 > open:ev-voyage-coast9-4a,PASS
-detour,ev-voyage-coast9-3a/tana,matrix,1292-06-27,tana,999463,ev-voyage-coast9-4a,depart,ev-voyage-coast9-1,kannur,mangalore,horse,mangalore:horse-917 > kannur:horse-517 > open:ev-voyage-coast9-4a,PASS
-detour,ev-voyage-coast9-4a/mangalore,matrix,1292-06-02,mangalore,999996,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,kannur,horse,kannur:horse-517 > cranganore:ship-999 > open:ev-voyage-coast9-5aa,PASS
-detour,ev-voyage-coast9-4a/melibar,matrix,1292-06-01,melibar,1000025,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,cranganore,horse,cranganore:horse-517 > open:ev-voyage-coast9-5aa,PASS
-detour,ev-voyage-coast9-4a/malindi,matrix,1292-11-22,malindi,1007235,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,kannur,ship,kannur:ship-2264 > cranganore:ship-999 > open:ev-voyage-coast9-5aa,PASS
-end,ev-voyage-coast9-5aa,matrix,1292-05-29,cranganore,999914,ev-voyage-south3-1,depart,ev-voyage-south3-1,coilum,coilum,horse,coilum:horse-537 > open:ev-voyage-south3-1,PASS
-detour,ev-voyage-coast10-1/cambaet,matrix,1292-05-05,cambaet,1000164,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,horse,bharuch:horse-486 > multan:horse-1065 > open:ev-voyage-coast10-2a,PASS
-detour,ev-voyage-coast10-1/tana,matrix,1292-05-05,tana,999220,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,ship,bharuch:ship-1030 > multan:horse-1065 > open:ev-voyage-coast10-2a,PASS
-detour,ev-voyage-coast10-1/muscat,matrix,1292-10-20,muscat,1010068,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,ship,bharuch:ship-1402 > multan:horse-1065 > open:ev-voyage-coast10-2a,PASS
-detour,ev-voyage-coast10-2a/bharuch,matrix,1292-08-13,bharuch,998920,ev-voyage-coast10-3a,depart,ev-voyage-coast10-1,lahore,multan,horse,multan:horse-1065 > lahore:horse-640 > open:ev-voyage-coast10-3a,PASS
-detour,ev-voyage-coast10-2a/cabul,matrix,1292-07-21,cabul,999202,ev-voyage-coast10-3a,depart,ev-voyage-coast10-1,lahore,lahore,horse,lahore:horse-817 > open:ev-voyage-coast10-3a,PASS
-detour,ev-voyage-coast10-3a/multan,matrix,1292-07-26,multan,999105,ev-voyage-coast10-4a,depart,ev-voyage-coast10-1,delli,lahore,horse,lahore:horse-640 > delli:horse-718 > open:ev-voyage-coast10-4a,PASS
-detour,ev-voyage-coast10-3a/cabul,matrix,1292-08-10,cabul,998928,ev-voyage-coast10-4a,depart,ev-voyage-coast10-1,delli,lahore,horse,lahore:horse-817 > delli:horse-718 > open:ev-voyage-coast10-4a,PASS
-detour,ev-voyage-coast10-4a/lahore,matrix,1292-08-26,lahore,998959,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,horse,delli:horse-718 > varanasi:horse-885 > open:ev-voyage-coast10-5aa,PASS
-detour,ev-voyage-coast10-4a/cambaet,matrix,1292-09-05,cambaet,997937,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1140 > varanasi:horse-885 > open:ev-voyage-coast10-5aa,PASS
-detour,ev-voyage-coast10-4a/cotan,matrix,1292-09-09,cotan,997817,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1260 > varanasi:horse-885 > open:ev-voyage-coast10-5aa,PASS
-detour,ev-voyage-coast10-4a/keshimur,matrix,1292-08-28,keshimur,998117,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-960 > varanasi:horse-885 > open:ev-voyage-coast10-5aa,PASS
-detour,ev-voyage-coast10-4a/semenat,matrix,1292-09-15,semenat,997667,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1410 > varanasi:horse-885 > open:ev-voyage-coast10-5aa,PASS
-end,ev-voyage-coast10-5aa,matrix,1292-09-09,varanasi,999592,ev-voyage-inner4-1,depart,ev-voyage-inner4-1,delli,delli,horse,delli:horse-885 > open:ev-voyage-inner4-1,PASS
-detour,ev-voyage-coast11-1/varanasi,matrix,1292-06-04,varanasi,999817,ev-voyage-coast11-2a,depart,ev-voyage-coast11-1,chittagong,satgaon,horse,satgaon:horse-833 > chittagong:horse-673 > open:ev-voyage-coast11-2a,PASS
-detour,ev-voyage-coast11-2a/satgaon,matrix,1292-06-10,satgaon,999704,ev-voyage-coast11-3a,depart,ev-voyage-coast11-1,galle,chittagong,horse,chittagong:horse-673 > galle:ship-1624 > open:ev-voyage-coast11-3a,PASS
-detour,ev-voyage-coast11-2a/samara,matrix,1292-10-25,samara,1008199,ev-voyage-coast11-3a,depart,ev-voyage-coast11-1,galle,galle,ship,galle:ship-1459 > open:ev-voyage-coast11-3a,PASS
-detour,ev-voyage-coast11-3a/maabar,matrix,1292-06-24,maabar,997243,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1110 > colombo:horse-507 > open:ev-voyage-coast11-4a,PASS
-detour,ev-voyage-coast11-3a/chittagong,matrix,1292-07-14,chittagong,996729,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1624 > colombo:horse-507 > open:ev-voyage-coast11-4a,PASS
-detour,ev-voyage-coast11-3a/maldive,matrix,1292-06-27,maldive,997177,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1176 > colombo:horse-507 > open:ev-voyage-coast11-4a,PASS
-detour,ev-voyage-coast11-3a/samara,matrix,1292-10-22,samara,1004667,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1459 > colombo:horse-507 > open:ev-voyage-coast11-4a,PASS
-detour,ev-voyage-coast11-4a/galle,matrix,1292-07-01,galle,998389,ev-voyage-coast11-5aa,depart,ev-voyage-coast11-1,coilum,colombo,horse,colombo:horse-507 > coilum:ship-1066 > open:ev-voyage-coast11-5aa,PASS
-detour,ev-voyage-coast11-4a/melibar,matrix,1292-07-03,melibar,997356,ev-voyage-coast11-5aa,depart,ev-voyage-coast11-1,coilum,coilum,ship,coilum:ship-1170 > open:ev-voyage-coast11-5aa,PASS
-end,ev-voyage-coast11-5aa,matrix,1292-06-30,coilum,998230,ev-voyage-south3-1,explore,ev-voyage-south3-1,coilum,ev-voyage-south3-1,,open:ev-voyage-south3-1,PASS
-active,ev-voyage-coast11-5aa,matrix,1292-06-30,coilum,998230,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1170 > open:ev-voyage-south3-2a,PASS
-spent,ev-voyage-coast11-5aa,matrix,1292-12-16,coilum,994465,,explore,,coilum,ev-coilum-site-gap,,exclude:ev-voyage-south3-1/button:ev-coilum-site-gap,PASS
-detour,ev-voyage-coast12-1/mecha,matrix,1292-05-05,mecha,1000171,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,jeddah,horse,jeddah:horse-479 > aden:ship-1305 > open:ev-voyage-coast12-2a,PASS
-detour,ev-voyage-coast12-1/medina,matrix,1292-05-19,medina,999994,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,jeddah,horse,jeddah:horse-656 > aden:ship-1305 > open:ev-voyage-coast12-2a,PASS
-detour,ev-voyage-coast12-1/zeila,matrix,1292-05-16,zeila,998934,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,aden,ship,aden:ship-1008 > open:ev-voyage-coast12-2a,PASS
-detour,ev-voyage-coast12-2a/jeddah,matrix,1292-05-31,jeddah,997640,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1305 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-2a/zeila,matrix,1292-05-19,zeila,997937,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1008 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-2a/axuma,matrix,1292-06-13,axuma,997755,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,camel,aden:camel-990 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-2a/cambaet,matrix,1292-10-27,cambaet,1006995,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-2070 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-2a/dufar,matrix,1292-06-28,dufar,997365,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1980 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-2a/esher,matrix,1292-06-07,esher,997905,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1440 > socotra:ship-1240 > open:ev-voyage-coast12-3a,PASS
-detour,ev-voyage-coast12-3a/aden,matrix,1292-06-09,aden,996465,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1240 > muscat:ship-1346 > open:ev-voyage-coast12-4a,PASS
-detour,ev-voyage-coast12-3a/mogadishu,matrix,1292-10-20,mogadishu,1005534,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1411 > muscat:ship-1346 > open:ev-voyage-coast12-4a,PASS
-detour,ev-voyage-coast12-3a/melibar,matrix,1292-10-30,melibar,1005267,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1678 > muscat:ship-1346 > open:ev-voyage-coast12-4a,PASS
-detour,ev-voyage-coast12-3a/berbera,matrix,1292-10-14,berbera,1005693,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1252 > muscat:ship-1346 > open:ev-voyage-coast12-4a,PASS
-detour,ev-voyage-coast12-4a/calatu,matrix,1292-06-21,calatu,996489,ev-voyage-coast12-5aa,prepare,ev-voyage-coast12-1,ormus,ormus,ship,work:102d+7480 > ormus:ship-1125 > open:ev-voyage-coast12-5aa,PASS
-detour,ev-voyage-coast12-4a/socotra,matrix,1292-07-01,socotra,995263,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1346 > ormus:ship-1074 > open:ev-voyage-coast12-5aa,PASS
-detour,ev-voyage-coast12-4a/bharuch,matrix,1292-10-20,bharuch,1003200,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1402 > ormus:ship-1074 > open:ev-voyage-coast12-5aa,PASS
-detour,ev-voyage-coast12-4a/goa,matrix,1292-10-24,goa,1003090,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1512 > ormus:ship-1074 > open:ev-voyage-coast12-5aa,PASS
-end,ev-voyage-coast12-5aa,matrix,1292-06-20,ormus,996335,ev-voyage-inner2-1,depart,ev-voyage-inner2-1,cobinan,cobinan,camel,cobinan:camel-780 > open:ev-voyage-inner2-1,PASS
+detour,ev-voyage-coast1-1/florence,matrix,1292-05-12,florence,1000100,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,milan,horse,milan:horse-600 > open:ev-voyage-coast1-2a,PASS
+detour,ev-voyage-coast1-1/ragusa,matrix,1292-05-08,ragusa,999150,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,venice,ship,venice:ship-1100 > milan:horse-600 > open:ev-voyage-coast1-2a,PASS
+detour,ev-voyage-coast1-1/messina,matrix,1292-05-16,messina,998950,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,venice,ship,venice:ship-1300 > milan:horse-600 > open:ev-voyage-coast1-2a,PASS
+detour,ev-voyage-coast1-2a/venice,matrix,1292-05-29,venice,999850,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-600 > genoa:horse-500 > open:ev-voyage-coast1-3a,PASS
+detour,ev-voyage-coast1-2a/florence,matrix,1292-05-29,florence,999850,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-600 > genoa:horse-500 > open:ev-voyage-coast1-3a,PASS
+detour,ev-voyage-coast1-2a/paris,matrix,1292-06-19,paris,999600,ev-voyage-coast1-3a,depart,ev-voyage-coast1-1,genoa,milan,horse,milan:horse-850 > genoa:horse-500 > open:ev-voyage-coast1-3a,PASS
+detour,ev-voyage-coast1-3a/milan,matrix,1292-05-29,milan,999850,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,horse,genoa:horse-500 > pisa:horse-550 > open:ev-voyage-coast1-4a,PASS
+detour,ev-voyage-coast1-3a/marseille,matrix,1292-06-08,marseille,999700,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,horse,genoa:horse-650 > pisa:horse-550 > open:ev-voyage-coast1-4a,PASS
+detour,ev-voyage-coast1-3a/barcelona,matrix,1292-05-30,barcelona,998800,ev-voyage-coast1-4a,depart,ev-voyage-coast1-1,pisa,genoa,ship,genoa:ship-1150 > pisa:horse-550 > open:ev-voyage-coast1-4a,PASS
+detour,ev-voyage-coast1-4a/genoa,matrix,1292-06-07,genoa,999900,ev-voyage-coast1-5aa,depart,ev-voyage-coast1-1,florence,pisa,horse,pisa:horse-550 > florence:horse-500 > open:ev-voyage-coast1-5aa,PASS
+end,ev-voyage-coast1-5aa,matrix,1292-06-03,florence,1000750,ev-voyage-coast4-1,depart,ev-voyage-coast4-1,ragusa,venice,horse,venice:horse-550 > ragusa:ship-1100 > open:ev-voyage-coast4-1,PASS
+detour,ev-voyage-coast2-2a/london,matrix,1292-05-07,london,998250,ev-voyage-coast2-3a,depart,ev-voyage-coast2-1,paris,bruges,ship,bruges:ship-1000 > paris:horse-600 > open:ev-voyage-coast2-3a,PASS
+detour,ev-voyage-coast2-3a/bruges,matrix,1292-06-03,bruges,998850,ev-voyage-coast2-4a,depart,ev-voyage-coast2-1,milan,paris,horse,paris:horse-600 > milan:horse-850 > open:ev-voyage-coast2-4a,PASS
+detour,ev-voyage-coast2-3a/marseille,matrix,1292-06-24,marseille,998600,ev-voyage-coast2-4a,depart,ev-voyage-coast2-1,milan,paris,horse,paris:horse-850 > milan:horse-850 > open:ev-voyage-coast2-4a,PASS
+detour,ev-voyage-coast2-4a/genoa,matrix,1292-06-30,genoa,998750,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,milan,horse,milan:horse-500 > venice:horse-600 > open:ev-voyage-coast2-5aa,PASS
+detour,ev-voyage-coast2-4a/florence,matrix,1292-07-07,florence,998650,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,venice,horse,venice:horse-550 > open:ev-voyage-coast2-5aa,PASS
+detour,ev-voyage-coast2-4a/paris,matrix,1292-07-28,paris,998400,ev-voyage-coast2-5aa,depart,ev-voyage-coast2-1,venice,milan,horse,milan:horse-850 > venice:horse-600 > open:ev-voyage-coast2-5aa,PASS
+end,ev-voyage-coast2-5aa,matrix,1292-07-07,venice,999450,ev-voyage-coast1-1,explore,ev-voyage-coast1-1,venice,ev-voyage-coast1-1,,open:ev-voyage-coast1-1,PASS
+active,ev-voyage-coast2-5aa,matrix,1292-07-07,venice,999700,ev-voyage-coast1-2a,depart,ev-voyage-coast1-1,milan,milan,horse,milan:horse-600 > open:ev-voyage-coast1-2a,PASS
+spent,ev-voyage-coast2-5aa,matrix,1292-08-20,venice,1000050,,explore,,venice,ev-thread-venice,,exclude:ev-voyage-coast1-1/button:ev-thread-venice,PASS
+detour,ev-voyage-coast3-1/tangier,matrix,1292-05-07,tangier,999150,ev-voyage-coast3-2a,depart,ev-voyage-coast3-1,seville,seville,ship,seville:ship-1000 > open:ev-voyage-coast3-2a,PASS
+detour,ev-voyage-coast3-2a/lisbon,matrix,1292-06-04,lisbon,999750,ev-voyage-coast3-3a,depart,ev-voyage-coast3-1,granada,seville,horse,seville:horse-650 > granada:horse-600 > open:ev-voyage-coast3-3a,PASS
+detour,ev-voyage-coast3-2a/tangier,matrix,1292-05-21,tangier,999000,ev-voyage-coast3-3a,depart,ev-voyage-coast3-1,granada,seville,ship,seville:ship-1000 > granada:horse-600 > open:ev-voyage-coast3-3a,PASS
+detour,ev-voyage-coast3-3a/seville,matrix,1292-06-13,seville,999600,ev-voyage-coast3-4a,depart,ev-voyage-coast3-1,valencia,granada,horse,granada:horse-600 > valencia:horse-700 > open:ev-voyage-coast3-4a,PASS
+detour,ev-voyage-coast3-4a/granada,matrix,1292-07-12,granada,999450,ev-voyage-coast3-5aa,depart,ev-voyage-coast3-1,barcelona,valencia,horse,valencia:horse-700 > barcelona:horse-650 > open:ev-voyage-coast3-5aa,PASS
+detour,ev-voyage-coast3-4a/algiers,matrix,1292-06-27,algiers,998700,ev-voyage-coast3-5aa,depart,ev-voyage-coast3-1,barcelona,valencia,ship,valencia:ship-1050 > barcelona:horse-650 > open:ev-voyage-coast3-5aa,PASS
+end,ev-voyage-coast3-5aa,matrix,1292-07-08,barcelona,1000300,ev-voyage-coast6-1,depart,ev-voyage-coast6-1,algiers,valencia,horse,valencia:horse-650 > algiers:ship-1050 > open:ev-voyage-coast6-1,PASS
+detour,ev-voyage-coast4-1/venice,matrix,1292-05-08,venice,999150,ev-voyage-coast4-2a,depart,ev-voyage-coast4-1,messina,messina,ship,messina:ship-1300 > open:ev-voyage-coast4-2a,PASS
+detour,ev-voyage-coast4-1/constantinopolis,matrix,1292-05-20,constantinopolis,998850,ev-voyage-coast4-2a,depart,ev-voyage-coast4-1,messina,ragusa,ship,ragusa:ship-1400 > messina:ship-1150 > open:ev-voyage-coast4-2a,PASS
+detour,ev-voyage-coast4-2a/ragusa,matrix,1292-05-19,ragusa,997950,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1150 > naples:ship-1050 > open:ev-voyage-coast4-3a,PASS
+detour,ev-voyage-coast4-2a/tunis,matrix,1292-05-17,tunis,998000,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,naples,ship,naples:ship-1100 > open:ev-voyage-coast4-3a,PASS
+detour,ev-voyage-coast4-2a/alexandria,matrix,1292-05-29,alexandria,997700,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1400 > naples:ship-1050 > open:ev-voyage-coast4-3a,PASS
+detour,ev-voyage-coast4-2a/venice,matrix,1292-05-25,venice,997800,ev-voyage-coast4-3a,depart,ev-voyage-coast4-1,naples,messina,ship,messina:ship-1300 > naples:ship-1050 > open:ev-voyage-coast4-3a,PASS
+detour,ev-voyage-coast4-3a/messina,matrix,1292-05-18,messina,997000,ev-voyage-coast4-4a,depart,ev-voyage-coast4-1,rome,naples,ship,naples:ship-1050 > rome:horse-550 > open:ev-voyage-coast4-4a,PASS
+detour,ev-voyage-coast4-3a/tunis,matrix,1292-05-21,tunis,996950,ev-voyage-coast4-4a,depart,ev-voyage-coast4-1,rome,naples,ship,naples:ship-1100 > rome:horse-550 > open:ev-voyage-coast4-4a,PASS
+detour,ev-voyage-coast4-4a/florence,matrix,1292-06-07,florence,997950,ev-voyage-coast4-5aa,depart,ev-voyage-coast4-1,marseille,rome,horse,rome:horse-600 > marseille:ship-1150 > open:ev-voyage-coast4-5aa,PASS
+detour,ev-voyage-coast4-4a/naples,matrix,1292-06-05,naples,998000,ev-voyage-coast4-5aa,depart,ev-voyage-coast4-1,marseille,rome,horse,rome:horse-550 > marseille:ship-1150 > open:ev-voyage-coast4-5aa,PASS
+end,ev-voyage-coast4-5aa,matrix,1292-06-02,marseille,997800,ev-voyage-west1-1,depart,ev-voyage-west1-1,alexandria,tunis,ship,tunis:ship-1200 > messina:ship-1100 > alexandria:ship-1400 > open:ev-voyage-west1-1,PASS
+detour,ev-voyage-coast5-1/marrakesh,matrix,1292-05-29,marrakesh,999900,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,fez,horse,fez:horse-700 > open:ev-voyage-coast5-2a,PASS
+detour,ev-voyage-coast5-1/seville,matrix,1292-05-04,seville,999250,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,tangier,ship,tangier:ship-1000 > fez:horse-550 > open:ev-voyage-coast5-2a,PASS
+detour,ev-voyage-coast5-1/lisbon,matrix,1292-05-07,lisbon,999150,ev-voyage-coast5-2a,depart,ev-voyage-coast5-1,fez,tangier,ship,tangier:ship-1100 > fez:horse-550 > open:ev-voyage-coast5-2a,PASS
+detour,ev-voyage-coast5-2a/tangier,matrix,1292-05-23,tangier,999950,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,marrakesh,horse,marrakesh:horse-750 > open:ev-voyage-coast5-3a,PASS
+detour,ev-voyage-coast5-2a/tlemcen,matrix,1292-06-01,tlemcen,999850,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,fez,horse,fez:horse-650 > marrakesh:horse-700 > open:ev-voyage-coast5-3a,PASS
+detour,ev-voyage-coast5-2a/sijilmasa,matrix,1292-05-30,sijilmasa,999850,ev-voyage-coast5-3a,depart,ev-voyage-coast5-1,marrakesh,marrakesh,horse,marrakesh:horse-650 > open:ev-voyage-coast5-3a,PASS
+detour,ev-voyage-coast5-3a/fez,matrix,1292-06-23,fez,999500,ev-voyage-coast5-4a,depart,ev-voyage-coast5-1,sijilmasa,sijilmasa,horse,sijilmasa:horse-650 > open:ev-voyage-coast5-4a,PASS
+detour,ev-voyage-coast5-3a/tangier,matrix,1292-06-30,tangier,999450,ev-voyage-coast5-4a,depart,ev-voyage-coast5-1,sijilmasa,fez,horse,fez:horse-550 > sijilmasa:horse-650 > open:ev-voyage-coast5-4a,PASS
+detour,ev-voyage-coast5-4a/marrakesh,matrix,1292-07-12,marrakesh,999550,ev-voyage-coast5-5aa,depart,ev-voyage-coast5-1,tlemcen,fez,horse,fez:horse-700 > tlemcen:horse-650 > open:ev-voyage-coast5-5aa,PASS
+detour,ev-voyage-coast5-4a/fez,matrix,1292-07-10,fez,999550,ev-voyage-coast5-5aa,depart,ev-voyage-coast5-1,tlemcen,tlemcen,horse,tlemcen:horse-650 > open:ev-voyage-coast5-5aa,PASS
+end,ev-voyage-coast5-5aa,matrix,1292-07-19,tlemcen,1000250,ev-voyage-coast6-1,depart,ev-voyage-coast6-1,algiers,algiers,horse,algiers:horse-750 > open:ev-voyage-coast6-1,PASS
+detour,ev-voyage-coast6-1/tlemcen,matrix,1292-05-26,tlemcen,999900,ev-voyage-coast6-2a,depart,ev-voyage-coast6-1,bejaia,algiers,horse,algiers:horse-750 > bejaia:horse-550 > open:ev-voyage-coast6-2a,PASS
+detour,ev-voyage-coast6-1/valencia,matrix,1292-05-07,valencia,999200,ev-voyage-coast6-2a,depart,ev-voyage-coast6-1,bejaia,algiers,ship,algiers:ship-1050 > bejaia:horse-550 > open:ev-voyage-coast6-2a,PASS
+detour,ev-voyage-coast6-2a/algiers,matrix,1292-05-21,algiers,999950,ev-voyage-coast6-3a,depart,ev-voyage-coast6-1,tunis,bejaia,horse,bejaia:horse-550 > tunis:horse-750 > open:ev-voyage-coast6-3a,PASS
+detour,ev-voyage-coast6-2a/barcelona,matrix,1292-05-18,barcelona,999000,ev-voyage-coast6-3a,depart,ev-voyage-coast6-1,tunis,bejaia,ship,bejaia:ship-1100 > tunis:horse-750 > open:ev-voyage-coast6-3a,PASS
+detour,ev-voyage-coast6-3a/bejaia,matrix,1292-06-30,bejaia,999400,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,horse,tunis:horse-750 > kairouan:horse-500 > open:ev-voyage-coast6-4a,PASS
+detour,ev-voyage-coast6-3a/tripoli-libya,matrix,1292-07-03,tripoli-libya,999400,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,kairouan,horse,kairouan:horse-700 > open:ev-voyage-coast6-4a,PASS
+detour,ev-voyage-coast6-3a/messina,matrix,1292-06-12,messina,998650,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1100 > kairouan:horse-500 > open:ev-voyage-coast6-4a,PASS
+detour,ev-voyage-coast6-3a/naples,matrix,1292-06-12,naples,998650,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1100 > kairouan:horse-500 > open:ev-voyage-coast6-4a,PASS
+detour,ev-voyage-coast6-3a/marseille,matrix,1292-06-16,marseille,998550,ev-voyage-coast6-4a,depart,ev-voyage-coast6-1,kairouan,tunis,ship,tunis:ship-1200 > kairouan:horse-500 > open:ev-voyage-coast6-4a,PASS
+detour,ev-voyage-coast6-4a/tunis,matrix,1292-06-19,tunis,999800,ev-voyage-coast6-5aa,depart,ev-voyage-coast6-1,tripoli-libya,tripoli-libya,horse,tripoli-libya:horse-750 > open:ev-voyage-coast6-5aa,PASS
+end,ev-voyage-coast6-5aa,matrix,1292-07-06,tripoli-libya,1000400,ev-voyage-west1-1,depart,ev-voyage-west1-1,alexandria,alexandria,horse,alexandria:horse-1500 > open:ev-voyage-west1-1,PASS
+detour,ev-voyage-coast7-1/jeddah,matrix,1292-05-16,jeddah,998950,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1300 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-1/socotra,matrix,1292-05-13,socotra,999000,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-1250 > zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-1/axuma,matrix,1292-05-29,axuma,999050,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,camel,aden:camel-1000 > zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-1/cambaet,matrix,1292-10-27,cambaet,1009400,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-2050 > zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-1/dufar,matrix,1292-06-13,dufar,998650,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-2000 > zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-1/esher,matrix,1292-05-23,esher,999200,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,aden,ship,aden:ship-1450 > zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+detour,ev-voyage-coast7-2a/aden,matrix,1292-05-07,aden,998250,ev-voyage-coast7-3a,depart,ev-voyage-coast7-1,berbera,zeila,ship,zeila:ship-1000 > berbera:horse-550 > open:ev-voyage-coast7-3a,PASS
+detour,ev-voyage-coast7-2a/jeddah,matrix,1292-05-19,jeddah,997950,ev-voyage-coast7-3a,depart,ev-voyage-coast7-1,berbera,zeila,ship,zeila:ship-1300 > berbera:horse-550 > open:ev-voyage-coast7-3a,PASS
+detour,ev-voyage-coast7-3a/zeila,matrix,1292-05-26,zeila,998950,ev-voyage-coast7-4a,depart,ev-voyage-coast7-1,mogadishu,berbera,horse,berbera:horse-550 > mogadishu:ship-1550 > open:ev-voyage-coast7-4a,PASS
+detour,ev-voyage-coast7-3a/socotra,matrix,1292-10-14,socotra,1008000,ev-voyage-coast7-4a,depart,ev-voyage-coast7-1,mogadishu,mogadishu,ship,mogadishu:ship-1400 > open:ev-voyage-coast7-4a,PASS
+detour,ev-voyage-coast7-4a/berbera,matrix,1292-07-02,berbera,996250,ev-voyage-coast7-5aa,depart,ev-voyage-coast7-1,malindi,mogadishu,ship,mogadishu:ship-1550 > malindi:ship-1200 > open:ev-voyage-coast7-5aa,PASS
+detour,ev-voyage-coast7-4a/socotra,matrix,1292-10-20,socotra,1004800,ev-voyage-coast7-5aa,depart,ev-voyage-coast7-1,malindi,mogadishu,ship,mogadishu:ship-1400 > malindi:ship-1200 > open:ev-voyage-coast7-5aa,PASS
+end,ev-voyage-coast7-5aa,matrix,1292-06-19,malindi,997400,ev-voyage-coast8-1,explore,ev-voyage-coast8-1,malindi,ev-voyage-coast8-1,,open:ev-voyage-coast8-1,PASS
+active,ev-voyage-coast7-5aa,matrix,1292-06-19,malindi,997650,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,mombasa,horse,mombasa:horse-500 > open:ev-voyage-coast8-2a,PASS
+spent,ev-voyage-coast7-5aa,matrix,1292-08-22,malindi,992550,,explore,,malindi,ev-thread-malindi,,exclude:ev-voyage-coast8-1/button:ev-thread-malindi,PASS
+detour,ev-voyage-coast8-1/mogadishu,matrix,1292-05-12,mogadishu,999050,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,malindi,ship,malindi:ship-1200 > mombasa:horse-500 > open:ev-voyage-coast8-2a,PASS
+detour,ev-voyage-coast8-1/kannur,matrix,1292-11-22,kannur,1009200,ev-voyage-coast8-2a,depart,ev-voyage-coast8-1,mombasa,malindi,ship,malindi:ship-2250 > mombasa:horse-500 > open:ev-voyage-coast8-2a,PASS
+detour,ev-voyage-coast8-2a/malindi,matrix,1292-05-15,malindi,1000050,ev-voyage-coast8-3a,depart,ev-voyage-coast8-1,zanzibar,mombasa,horse,mombasa:horse-500 > zanzibar:ship-1000 > open:ev-voyage-coast8-3a,PASS
+detour,ev-voyage-coast8-2a/kilwa,matrix,1292-05-15,kilwa,999050,ev-voyage-coast8-3a,depart,ev-voyage-coast8-1,zanzibar,zanzibar,ship,zanzibar:ship-1050 > open:ev-voyage-coast8-3a,PASS
+detour,ev-voyage-coast8-3a/mombasa,matrix,1292-05-14,mombasa,998150,ev-voyage-coast8-4a,depart,ev-voyage-coast8-1,kilwa,kilwa,ship,kilwa:ship-1100 > open:ev-voyage-coast8-4a,PASS
+detour,ev-voyage-coast8-3a/maldive,matrix,1292-11-19,maldive,1007400,ev-voyage-coast8-4a,depart,ev-voyage-coast8-1,kilwa,zanzibar,ship,zanzibar:ship-2200 > kilwa:ship-1050 > open:ev-voyage-coast8-4a,PASS
+detour,ev-voyage-coast8-4a/zanzibar,matrix,1292-05-19,zanzibar,997300,ev-voyage-coast8-5aa,depart,ev-voyage-coast8-1,sofala,kilwa,ship,kilwa:ship-1050 > sofala:ship-1400 > open:ev-voyage-coast8-5aa,PASS
+detour,ev-voyage-coast8-4a/mombasa,matrix,1292-05-22,mombasa,997250,ev-voyage-coast8-5aa,depart,ev-voyage-coast8-1,sofala,kilwa,ship,kilwa:ship-1100 > sofala:ship-1400 > open:ev-voyage-coast8-5aa,PASS
+end,ev-voyage-coast8-5aa,matrix,1292-06-02,sofala,997750,ev-voyage-south3-1,depart,ev-voyage-south3-1,kilwa,kilwa,ship,kilwa:ship-1400 > learn:rt-cail-maldive > learn:rt-cail-coilum > zanzibar:ship-1050 > work:99d+7250 > maldive:ship-2200 > cail:ship-1400 > coilum:camel-500 > open:ev-voyage-south3-1,PASS
+detour,ev-voyage-coast9-1/tana,matrix,1292-05-25,tana,999950,ev-voyage-coast9-2a,depart,ev-voyage-coast9-1,honnavar,goa,horse,goa:horse-700 > honnavar:horse-550 > open:ev-voyage-coast9-2a,PASS
+detour,ev-voyage-coast9-1/muscat,matrix,1292-10-24,muscat,1009950,ev-voyage-coast9-2a,depart,ev-voyage-coast9-1,honnavar,goa,ship,goa:ship-1500 > honnavar:horse-550 > open:ev-voyage-coast9-2a,PASS
+detour,ev-voyage-coast9-2a/goa,matrix,1292-05-17,goa,999950,ev-voyage-coast9-3a,depart,ev-voyage-coast9-1,mangalore,honnavar,horse,honnavar:horse-550 > mangalore:horse-550 > open:ev-voyage-coast9-3a,PASS
+detour,ev-voyage-coast9-3a/honnavar,matrix,1292-05-29,honnavar,999800,ev-voyage-coast9-4a,depart,ev-voyage-coast9-1,kannur,mangalore,horse,mangalore:horse-550 > kannur:horse-500 > open:ev-voyage-coast9-4a,PASS
+detour,ev-voyage-coast9-3a/tana,matrix,1292-06-27,tana,999450,ev-voyage-coast9-4a,depart,ev-voyage-coast9-1,kannur,mangalore,horse,mangalore:horse-900 > kannur:horse-500 > open:ev-voyage-coast9-4a,PASS
+detour,ev-voyage-coast9-4a/mangalore,matrix,1292-06-02,mangalore,1000000,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,kannur,horse,kannur:horse-500 > cranganore:ship-1000 > open:ev-voyage-coast9-5aa,PASS
+detour,ev-voyage-coast9-4a/melibar,matrix,1292-06-01,melibar,1000000,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,cranganore,horse,cranganore:horse-500 > open:ev-voyage-coast9-5aa,PASS
+detour,ev-voyage-coast9-4a/malindi,matrix,1292-11-22,malindi,1007200,ev-voyage-coast9-5aa,depart,ev-voyage-coast9-1,cranganore,kannur,ship,kannur:ship-2250 > cranganore:ship-1000 > open:ev-voyage-coast9-5aa,PASS
+end,ev-voyage-coast9-5aa,matrix,1292-05-29,cranganore,999900,ev-voyage-south3-1,depart,ev-voyage-south3-1,coilum,coilum,horse,coilum:horse-550 > open:ev-voyage-south3-1,PASS
+detour,ev-voyage-coast10-1/cambaet,matrix,1292-05-05,cambaet,1000150,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,horse,bharuch:horse-500 > multan:horse-1050 > open:ev-voyage-coast10-2a,PASS
+detour,ev-voyage-coast10-1/tana,matrix,1292-05-05,tana,999200,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,ship,bharuch:ship-1050 > multan:horse-1050 > open:ev-voyage-coast10-2a,PASS
+detour,ev-voyage-coast10-1/muscat,matrix,1292-10-20,muscat,1010050,ev-voyage-coast10-2a,depart,ev-voyage-coast10-1,multan,bharuch,ship,bharuch:ship-1400 > multan:horse-1050 > open:ev-voyage-coast10-2a,PASS
+detour,ev-voyage-coast10-2a/bharuch,matrix,1292-08-13,bharuch,998950,ev-voyage-coast10-3a,depart,ev-voyage-coast10-1,lahore,multan,horse,multan:horse-1050 > lahore:horse-650 > open:ev-voyage-coast10-3a,PASS
+detour,ev-voyage-coast10-2a/cabul,matrix,1292-07-21,cabul,999200,ev-voyage-coast10-3a,depart,ev-voyage-coast10-1,lahore,lahore,horse,lahore:horse-800 > open:ev-voyage-coast10-3a,PASS
+detour,ev-voyage-coast10-3a/multan,matrix,1292-07-26,multan,999100,ev-voyage-coast10-4a,depart,ev-voyage-coast10-1,delli,lahore,horse,lahore:horse-650 > delli:horse-700 > open:ev-voyage-coast10-4a,PASS
+detour,ev-voyage-coast10-3a/cabul,matrix,1292-08-10,cabul,998950,ev-voyage-coast10-4a,depart,ev-voyage-coast10-1,delli,lahore,horse,lahore:horse-800 > delli:horse-700 > open:ev-voyage-coast10-4a,PASS
+detour,ev-voyage-coast10-4a/lahore,matrix,1292-08-26,lahore,999000,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,horse,delli:horse-700 > varanasi:horse-900 > open:ev-voyage-coast10-5aa,PASS
+detour,ev-voyage-coast10-4a/cambaet,matrix,1292-09-05,cambaet,997950,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1150 > varanasi:horse-900 > open:ev-voyage-coast10-5aa,PASS
+detour,ev-voyage-coast10-4a/cotan,matrix,1292-09-09,cotan,997850,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1250 > varanasi:horse-900 > open:ev-voyage-coast10-5aa,PASS
+detour,ev-voyage-coast10-4a/keshimur,matrix,1292-08-28,keshimur,998150,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-950 > varanasi:horse-900 > open:ev-voyage-coast10-5aa,PASS
+detour,ev-voyage-coast10-4a/semenat,matrix,1292-09-15,semenat,997700,ev-voyage-coast10-5aa,depart,ev-voyage-coast10-1,varanasi,delli,camel,delli:camel-1400 > varanasi:horse-900 > open:ev-voyage-coast10-5aa,PASS
+end,ev-voyage-coast10-5aa,matrix,1292-09-09,varanasi,999600,ev-voyage-inner4-1,depart,ev-voyage-inner4-1,delli,delli,horse,delli:horse-900 > open:ev-voyage-inner4-1,PASS
+detour,ev-voyage-coast11-1/varanasi,matrix,1292-06-04,varanasi,999800,ev-voyage-coast11-2a,depart,ev-voyage-coast11-1,chittagong,satgaon,horse,satgaon:horse-850 > chittagong:horse-650 > open:ev-voyage-coast11-2a,PASS
+detour,ev-voyage-coast11-2a/satgaon,matrix,1292-06-10,satgaon,999750,ev-voyage-coast11-3a,depart,ev-voyage-coast11-1,galle,chittagong,horse,chittagong:horse-650 > galle:ship-1600 > open:ev-voyage-coast11-3a,PASS
+detour,ev-voyage-coast11-2a/samara,matrix,1292-10-25,samara,1008200,ev-voyage-coast11-3a,depart,ev-voyage-coast11-1,galle,galle,ship,galle:ship-1450 > open:ev-voyage-coast11-3a,PASS
+detour,ev-voyage-coast11-3a/maabar,matrix,1292-06-24,maabar,997300,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1100 > colombo:horse-500 > open:ev-voyage-coast11-4a,PASS
+detour,ev-voyage-coast11-3a/chittagong,matrix,1292-07-14,chittagong,996800,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1600 > colombo:horse-500 > open:ev-voyage-coast11-4a,PASS
+detour,ev-voyage-coast11-3a/maldive,matrix,1292-06-27,maldive,997200,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1200 > colombo:horse-500 > open:ev-voyage-coast11-4a,PASS
+detour,ev-voyage-coast11-3a/samara,matrix,1292-10-22,samara,1004700,ev-voyage-coast11-4a,depart,ev-voyage-coast11-1,colombo,galle,ship,galle:ship-1450 > colombo:horse-500 > open:ev-voyage-coast11-4a,PASS
+detour,ev-voyage-coast11-4a/galle,matrix,1292-07-01,galle,998450,ev-voyage-coast11-5aa,depart,ev-voyage-coast11-1,coilum,colombo,horse,colombo:horse-500 > coilum:ship-1050 > open:ev-voyage-coast11-5aa,PASS
+detour,ev-voyage-coast11-4a/melibar,matrix,1292-07-03,melibar,997400,ev-voyage-coast11-5aa,depart,ev-voyage-coast11-1,coilum,coilum,ship,coilum:ship-1150 > open:ev-voyage-coast11-5aa,PASS
+end,ev-voyage-coast11-5aa,matrix,1292-06-30,coilum,998300,ev-voyage-south3-1,explore,ev-voyage-south3-1,coilum,ev-voyage-south3-1,,open:ev-voyage-south3-1,PASS
+active,ev-voyage-coast11-5aa,matrix,1292-06-30,coilum,998300,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1150 > open:ev-voyage-south3-2a,PASS
+spent,ev-voyage-coast11-5aa,matrix,1292-12-16,coilum,994550,,explore,,coilum,ev-coilum-site-gap,,exclude:ev-voyage-south3-1/button:ev-coilum-site-gap,PASS
+detour,ev-voyage-coast12-1/mecha,matrix,1292-05-05,mecha,1000150,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,jeddah,horse,jeddah:horse-500 > aden:ship-1300 > open:ev-voyage-coast12-2a,PASS
+detour,ev-voyage-coast12-1/medina,matrix,1292-05-19,medina,1000000,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,jeddah,horse,jeddah:horse-650 > aden:ship-1300 > open:ev-voyage-coast12-2a,PASS
+detour,ev-voyage-coast12-1/zeila,matrix,1292-05-16,zeila,998950,ev-voyage-coast12-2a,depart,ev-voyage-coast12-1,aden,aden,ship,aden:ship-1000 > open:ev-voyage-coast12-2a,PASS
+detour,ev-voyage-coast12-2a/jeddah,matrix,1292-05-31,jeddah,997650,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1300 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-2a/zeila,matrix,1292-05-19,zeila,997950,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1000 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-2a/axuma,matrix,1292-06-13,axuma,997750,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,camel,aden:camel-1000 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-2a/cambaet,matrix,1292-10-27,cambaet,1007000,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-2050 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-2a/dufar,matrix,1292-06-28,dufar,997350,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-2000 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-2a/esher,matrix,1292-06-07,esher,997900,ev-voyage-coast12-3a,depart,ev-voyage-coast12-1,socotra,aden,ship,aden:ship-1450 > socotra:ship-1250 > open:ev-voyage-coast12-3a,PASS
+detour,ev-voyage-coast12-3a/aden,matrix,1292-06-09,aden,996450,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1250 > muscat:ship-1350 > open:ev-voyage-coast12-4a,PASS
+detour,ev-voyage-coast12-3a/mogadishu,matrix,1292-10-20,mogadishu,1005500,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1400 > muscat:ship-1350 > open:ev-voyage-coast12-4a,PASS
+detour,ev-voyage-coast12-3a/melibar,matrix,1292-10-30,melibar,1005200,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1700 > muscat:ship-1350 > open:ev-voyage-coast12-4a,PASS
+detour,ev-voyage-coast12-3a/berbera,matrix,1292-10-14,berbera,1005650,ev-voyage-coast12-4a,depart,ev-voyage-coast12-1,muscat,socotra,ship,socotra:ship-1250 > muscat:ship-1350 > open:ev-voyage-coast12-4a,PASS
+detour,ev-voyage-coast12-4a/calatu,matrix,1292-06-21,calatu,996500,ev-voyage-coast12-5aa,prepare,ev-voyage-coast12-1,ormus,ormus,ship,work:102d+7450 > ormus:ship-1150 > open:ev-voyage-coast12-5aa,PASS
+detour,ev-voyage-coast12-4a/socotra,matrix,1292-07-01,socotra,995250,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1350 > ormus:ship-1050 > open:ev-voyage-coast12-5aa,PASS
+detour,ev-voyage-coast12-4a/bharuch,matrix,1292-10-20,bharuch,1003150,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1400 > ormus:ship-1050 > open:ev-voyage-coast12-5aa,PASS
+detour,ev-voyage-coast12-4a/goa,matrix,1292-10-24,goa,1003050,ev-voyage-coast12-5aa,depart,ev-voyage-coast12-1,ormus,muscat,ship,muscat:ship-1500 > ormus:ship-1050 > open:ev-voyage-coast12-5aa,PASS
+end,ev-voyage-coast12-5aa,matrix,1292-06-20,ormus,996350,ev-voyage-inner2-1,depart,ev-voyage-inner2-1,cobinan,cobinan,camel,cobinan:camel-800 > open:ev-voyage-inner2-1,PASS
 detour,ev-voyage-east1-1/cacanfu,matrix,1292-05-19,cacanfu,999050,ev-voyage-east1-2a,depart,ev-voyage-east1-1,cambaluc,cambaluc,camel,cambaluc:camel-450 > open:ev-voyage-east1-2a,PASS
-detour,ev-voyage-east1-1/chinangli,matrix,1292-05-19,chinangli,999050,ev-voyage-east1-2a,depart,ev-voyage-east1-1,cambaluc,cambaluc,camel,cambaluc:camel-480 > open:ev-voyage-east1-2a,PASS
-detour,ev-voyage-east1-1/sachiu,matrix,1292-07-12,sachiu,997700,ev-voyage-east1-2a,depart,ev-voyage-east1-1,cambaluc,chandu,camel,chandu:camel-2100 > cambaluc:camel-570 > open:ev-voyage-east1-2a,PASS
-detour,ev-voyage-east1-2a/chinangli,matrix,1292-05-19,chinangli,998550,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-360 > open:ev-voyage-east1-3a,PASS
-detour,ev-voyage-east1-2a/kinsay,matrix,1292-06-25,kinsay,997620,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cambaluc,camel,cambaluc:camel-1410 > cacanfu:camel-450 > open:ev-voyage-east1-3a,PASS
-detour,ev-voyage-east1-2a/chandu,matrix,1292-05-23,chandu,998460,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-750 > open:ev-voyage-east1-3a,PASS
-detour,ev-voyage-east1-2a/tenduc,matrix,1292-05-30,tenduc,998280,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-780 > open:ev-voyage-east1-3a,PASS
-detour,ev-voyage-east1-3a/cambaluc,matrix,1292-05-24,cambaluc,997930,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-480 > open:ev-voyage-east1-4a,PASS
-detour,ev-voyage-east1-3a/linju,matrix,1292-05-23,linju,997960,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-420 > open:ev-voyage-east1-4a,PASS
-detour,ev-voyage-east1-3a/chandu,matrix,1292-06-05,chandu,997630,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-750 > open:ev-voyage-east1-4a,PASS
-detour,ev-voyage-east1-3a/tenduc,matrix,1292-06-06,tenduc,997600,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,cacanfu,camel,cacanfu:camel-780 > chinangli:camel-360 > open:ev-voyage-east1-4a,PASS
-detour,ev-voyage-east1-4a/cacanfu,matrix,1292-05-22,cacanfu,997460,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,linju,camel,linju:camel-420 > open:ev-voyage-east1-5ac,PASS
-detour,ev-voyage-east1-4a/cambaluc,matrix,1292-05-27,cambaluc,997340,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,cacanfu,camel,cacanfu:camel-450 > linju:camel-420 > open:ev-voyage-east1-5ac,PASS
-detour,ev-voyage-east1-4a/chandu,matrix,1292-06-07,chandu,997070,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,cacanfu,camel,cacanfu:camel-750 > linju:camel-420 > open:ev-voyage-east1-5ac,PASS
-end,ev-voyage-east1-5ac,matrix,1292-05-25,linju,997400,ev-voyage-east4-1,ask,ev-voyage-east4-1,coigangiu,,,learn:rt-sinjumatu-coigangiu > sinjumatu:camel-510 > coigangiu:camel-600 > open:ev-voyage-east4-1,PASS
-detour,ev-voyage-east2-1/mien,matrix,1292-06-26,mien,998090,ev-voyage-east2-2a,depart,ev-voyage-east2-1,kenjanfu,sindafu,camel,sindafu:camel-1710 > kenjanfu:camel-900 > open:ev-voyage-east2-2a,PASS
+detour,ev-voyage-east1-1/chinangli,matrix,1292-05-19,chinangli,999050,ev-voyage-east1-2a,depart,ev-voyage-east1-1,cambaluc,cambaluc,camel,cambaluc:camel-500 > open:ev-voyage-east1-2a,PASS
+detour,ev-voyage-east1-1/sachiu,matrix,1292-07-12,sachiu,997700,ev-voyage-east1-2a,depart,ev-voyage-east1-1,cambaluc,chandu,camel,chandu:camel-2100 > cambaluc:camel-550 > open:ev-voyage-east1-2a,PASS
+detour,ev-voyage-east1-2a/chinangli,matrix,1292-05-19,chinangli,998550,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-350 > open:ev-voyage-east1-3a,PASS
+detour,ev-voyage-east1-2a/kinsay,matrix,1292-06-25,kinsay,997650,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cambaluc,camel,cambaluc:camel-1400 > cacanfu:camel-450 > open:ev-voyage-east1-3a,PASS
+detour,ev-voyage-east1-2a/chandu,matrix,1292-05-23,chandu,998500,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-750 > open:ev-voyage-east1-3a,PASS
+detour,ev-voyage-east1-2a/tenduc,matrix,1292-05-30,tenduc,998300,ev-voyage-east1-3a,depart,ev-voyage-east1-1,cacanfu,cacanfu,camel,cacanfu:camel-800 > open:ev-voyage-east1-3a,PASS
+detour,ev-voyage-east1-3a/cambaluc,matrix,1292-05-24,cambaluc,997950,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-500 > open:ev-voyage-east1-4a,PASS
+detour,ev-voyage-east1-3a/linju,matrix,1292-05-23,linju,998000,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-400 > open:ev-voyage-east1-4a,PASS
+detour,ev-voyage-east1-3a/chandu,matrix,1292-06-05,chandu,997650,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,chinangli,camel,chinangli:camel-750 > open:ev-voyage-east1-4a,PASS
+detour,ev-voyage-east1-3a/tenduc,matrix,1292-06-06,tenduc,997600,ev-voyage-east1-4a,depart,ev-voyage-east1-1,chinangli,cacanfu,camel,cacanfu:camel-800 > chinangli:camel-350 > open:ev-voyage-east1-4a,PASS
+detour,ev-voyage-east1-4a/cacanfu,matrix,1292-05-22,cacanfu,997500,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,linju,camel,linju:camel-400 > open:ev-voyage-east1-5ac,PASS
+detour,ev-voyage-east1-4a/cambaluc,matrix,1292-05-27,cambaluc,997350,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,cacanfu,camel,cacanfu:camel-450 > linju:camel-400 > open:ev-voyage-east1-5ac,PASS
+detour,ev-voyage-east1-4a/chandu,matrix,1292-06-07,chandu,997100,ev-voyage-east1-5ac,depart,ev-voyage-east1-1,linju,cacanfu,camel,cacanfu:camel-750 > linju:camel-400 > open:ev-voyage-east1-5ac,PASS
+end,ev-voyage-east1-5ac,matrix,1292-05-25,linju,997450,ev-voyage-east4-1,ask,ev-voyage-east4-1,coigangiu,,,learn:rt-sinjumatu-coigangiu > sinjumatu:camel-500 > coigangiu:camel-600 > open:ev-voyage-east4-1,PASS
+detour,ev-voyage-east2-1/mien,matrix,1292-06-26,mien,998100,ev-voyage-east2-2a,depart,ev-voyage-east2-1,kenjanfu,sindafu,camel,sindafu:camel-1700 > kenjanfu:camel-900 > open:ev-voyage-east2-2a,PASS
 detour,ev-voyage-east2-1/cachanfu,matrix,1292-05-31,cachanfu,998750,ev-voyage-east2-2a,depart,ev-voyage-east2-1,kenjanfu,kenjanfu,camel,kenjanfu:camel-450 > open:ev-voyage-east2-2a,PASS
-detour,ev-voyage-east2-1/saianfu,matrix,1292-06-01,saianfu,998720,ev-voyage-east2-2a,depart,ev-voyage-east2-1,kenjanfu,kenjanfu,camel,kenjanfu:camel-690 > open:ev-voyage-east2-2a,PASS
-detour,ev-voyage-east2-2a/cachanfu,matrix,1292-05-31,cachanfu,998250,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,egrigaia,camel,egrigaia:camel-840 > open:ev-voyage-east2-3a,PASS
-detour,ev-voyage-east2-2a/saianfu,matrix,1292-06-10,saianfu,998010,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,kenjanfu,camel,kenjanfu:camel-690 > egrigaia:camel-810 > open:ev-voyage-east2-3a,PASS
-detour,ev-voyage-east2-2a/sindafu,matrix,1292-06-18,sindafu,997800,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,kenjanfu,camel,kenjanfu:camel-900 > egrigaia:camel-810 > open:ev-voyage-east2-3a,PASS
-detour,ev-voyage-east2-3a/cachanfu,matrix,1292-07-06,cachanfu,996850,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-840 > tenduc:camel-780 > open:ev-voyage-east2-4a,PASS
-detour,ev-voyage-east2-3a/campichu,matrix,1292-07-04,campichu,996880,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-810 > tenduc:camel-780 > open:ev-voyage-east2-4a,PASS
-detour,ev-voyage-east2-3a/kenjanfu,matrix,1292-07-04,kenjanfu,996880,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-810 > tenduc:camel-780 > open:ev-voyage-east2-4a,PASS
-detour,ev-voyage-east2-3a/etzina,matrix,1292-07-07,etzina,996820,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-870 > tenduc:camel-780 > open:ev-voyage-east2-4a,PASS
-detour,ev-voyage-east2-4a/egrigaia,matrix,1292-07-22,egrigaia,995930,ev-voyage-east2-5ac,depart,ev-voyage-east2-1,cambaluc,tenduc,camel,tenduc:camel-780 > cambaluc:camel-750 > open:ev-voyage-east2-5ac,PASS
-detour,ev-voyage-east2-4a/cacanfu,matrix,1292-07-22,cacanfu,995930,ev-voyage-east2-5ac,depart,ev-voyage-east2-1,cambaluc,cambaluc,camel,cambaluc:camel-450 > open:ev-voyage-east2-5ac,PASS
-end,ev-voyage-east2-5ac,matrix,1292-07-21,cambaluc,995960,ev-voyage-east1-1,depart,ev-voyage-east1-1,chandu,chandu,camel,chandu:camel-570 > open:ev-voyage-east1-1,PASS
-detour,ev-voyage-east3-1/egrigaia,matrix,1292-05-23,egrigaia,998960,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,cachanfu,camel,cachanfu:camel-840 > saianfu:camel-660 > open:ev-voyage-east3-2a,PASS
-detour,ev-voyage-east3-1/kenjanfu,matrix,1292-05-07,kenjanfu,999350,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,saianfu,camel,saianfu:camel-690 > open:ev-voyage-east3-2a,PASS
-detour,ev-voyage-east3-1/sindafu,matrix,1292-05-31,sindafu,998750,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,saianfu,camel,saianfu:camel-1080 > open:ev-voyage-east3-2a,PASS
-detour,ev-voyage-east3-2a/cachanfu,matrix,1292-05-29,cachanfu,998280,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-660 > sinjumatu:camel-870 > open:ev-voyage-east3-3a,PASS
-detour,ev-voyage-east3-2a/kenjanfu,matrix,1292-05-31,kenjanfu,998250,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-690 > sinjumatu:camel-870 > open:ev-voyage-east3-3a,PASS
-detour,ev-voyage-east3-2a/sindafu,matrix,1292-06-15,sindafu,997860,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-1080 > sinjumatu:camel-870 > open:ev-voyage-east3-3a,PASS
-detour,ev-voyage-east3-3a/linju,matrix,1292-06-15,linju,997360,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-510 > siju:camel-480 > open:ev-voyage-east3-4a,PASS
-detour,ev-voyage-east3-3a/saianfu,matrix,1292-06-30,saianfu,997000,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-870 > siju:camel-480 > open:ev-voyage-east3-4a,PASS
-detour,ev-voyage-east3-3a/coigangiu,matrix,1292-06-19,coigangiu,997270,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,siju,camel,siju:camel-420 > open:ev-voyage-east3-4a,PASS
-detour,ev-voyage-east3-4a/coigangiu,matrix,1292-06-19,coigangiu,996770,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,camel,paukin:camel-360 > open:ev-voyage-east3-5ac,PASS
-detour,ev-voyage-east3-4a/coiganju,matrix,1292-06-20,coiganju,996740,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,foot,paukin:foot-30 > open:ev-voyage-east3-5ac,PASS
-detour,ev-voyage-east3-4a/sinjumatu,matrix,1292-06-21,sinjumatu,996710,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,siju,camel,siju:camel-480 > paukin:camel-480 > open:ev-voyage-east3-5ac,PASS
-end,ev-voyage-east3-5ac,matrix,1292-06-21,paukin,996710,ev-voyage-east4-1,depart,ev-voyage-east4-1,coigangiu,coigangiu,camel,coigangiu:camel-360 > open:ev-voyage-east4-1,PASS
-detour,ev-voyage-east4-1/paukin,matrix,1292-05-03,paukin,999440,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,foot,coiganju:foot-30 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-1/tiju,matrix,1292-05-07,tiju,999350,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-420 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-1/siju,matrix,1292-05-06,siju,999380,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-450 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-1/sinjumatu,matrix,1292-05-13,sinjumatu,999200,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coigangiu,camel,coigangiu:camel-600 > coiganju:foot-30 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-2a/coigangiu,matrix,1292-05-03,coigangiu,998940,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-450 > open:ev-voyage-east4-3a,PASS
-detour,ev-voyage-east4-2a/paukin,matrix,1292-05-03,paukin,998940,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-390 > open:ev-voyage-east4-3a,PASS
-detour,ev-voyage-east4-2a/siju,matrix,1292-05-08,siju,998820,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,coigangiu,camel,coigangiu:camel-420 > tiju:camel-450 > open:ev-voyage-east4-3a,PASS
-detour,ev-voyage-east4-3a/caiju,matrix,1292-05-09,caiju,998290,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,sinju,foot,sinju:foot-30 > open:ev-voyage-east4-4a,PASS
-detour,ev-voyage-east4-3a/coigangiu,matrix,1292-05-13,coigangiu,998200,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-450 > sinju:camel-360 > open:ev-voyage-east4-4a,PASS
-detour,ev-voyage-east4-3a/coiganju,matrix,1292-05-12,coiganju,998230,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-420 > sinju:camel-360 > open:ev-voyage-east4-4a,PASS
-detour,ev-voyage-east4-3a/paukin,matrix,1292-05-11,paukin,998260,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-390 > sinju:camel-360 > open:ev-voyage-east4-4a,PASS
-detour,ev-voyage-east4-4a/caiju,matrix,1292-05-10,caiju,997760,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
-detour,ev-voyage-east4-4a/chinghianfu,matrix,1292-05-10,chinghianfu,997760,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
-detour,ev-voyage-east4-4a/tiju,matrix,1292-05-11,tiju,997730,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,sinju,camel,sinju:camel-360 > nanghin:camel-570 > open:ev-voyage-east4-5ac,PASS
-end,ev-voyage-east4-5ac,matrix,1292-05-20,nanghin,997520,ev-voyage-east5-1,depart,ev-voyage-east5-1,caiju,caiju,camel,caiju:camel-600 > open:ev-voyage-east5-1,PASS
-detour,ev-voyage-east5-1/sinju,matrix,1292-05-02,sinju,999470,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,foot,chinghianfu:foot-30 > open:ev-voyage-east5-2a,PASS
-detour,ev-voyage-east5-1/tiju,matrix,1292-05-03,tiju,999440,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,caiju,camel,caiju:camel-360 > chinghianfu:ship-930 > open:ev-voyage-east5-2a,PASS
-detour,ev-voyage-east5-1/chinginju,matrix,1292-05-03,chinginju,999440,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,camel,chinghianfu:camel-360 > open:ev-voyage-east5-2a,PASS
+detour,ev-voyage-east2-1/saianfu,matrix,1292-06-01,saianfu,998700,ev-voyage-east2-2a,depart,ev-voyage-east2-1,kenjanfu,kenjanfu,camel,kenjanfu:camel-700 > open:ev-voyage-east2-2a,PASS
+detour,ev-voyage-east2-2a/cachanfu,matrix,1292-05-31,cachanfu,998250,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,egrigaia,camel,egrigaia:camel-850 > open:ev-voyage-east2-3a,PASS
+detour,ev-voyage-east2-2a/saianfu,matrix,1292-06-10,saianfu,998000,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,kenjanfu,camel,kenjanfu:camel-700 > egrigaia:camel-800 > open:ev-voyage-east2-3a,PASS
+detour,ev-voyage-east2-2a/sindafu,matrix,1292-06-18,sindafu,997800,ev-voyage-east2-3a,depart,ev-voyage-east2-1,egrigaia,kenjanfu,camel,kenjanfu:camel-900 > egrigaia:camel-800 > open:ev-voyage-east2-3a,PASS
+detour,ev-voyage-east2-3a/cachanfu,matrix,1292-07-06,cachanfu,996850,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-850 > tenduc:camel-800 > open:ev-voyage-east2-4a,PASS
+detour,ev-voyage-east2-3a/campichu,matrix,1292-07-04,campichu,996900,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-800 > tenduc:camel-800 > open:ev-voyage-east2-4a,PASS
+detour,ev-voyage-east2-3a/kenjanfu,matrix,1292-07-04,kenjanfu,996900,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-800 > tenduc:camel-800 > open:ev-voyage-east2-4a,PASS
+detour,ev-voyage-east2-3a/etzina,matrix,1292-07-07,etzina,996850,ev-voyage-east2-4a,depart,ev-voyage-east2-1,tenduc,egrigaia,camel,egrigaia:camel-850 > tenduc:camel-800 > open:ev-voyage-east2-4a,PASS
+detour,ev-voyage-east2-4a/egrigaia,matrix,1292-07-22,egrigaia,995900,ev-voyage-east2-5ac,depart,ev-voyage-east2-1,cambaluc,tenduc,camel,tenduc:camel-800 > cambaluc:camel-750 > open:ev-voyage-east2-5ac,PASS
+detour,ev-voyage-east2-4a/cacanfu,matrix,1292-07-22,cacanfu,995900,ev-voyage-east2-5ac,depart,ev-voyage-east2-1,cambaluc,cambaluc,camel,cambaluc:camel-450 > open:ev-voyage-east2-5ac,PASS
+end,ev-voyage-east2-5ac,matrix,1292-07-21,cambaluc,995950,ev-voyage-east1-1,depart,ev-voyage-east1-1,chandu,chandu,camel,chandu:camel-550 > open:ev-voyage-east1-1,PASS
+detour,ev-voyage-east3-1/egrigaia,matrix,1292-05-23,egrigaia,998950,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,cachanfu,camel,cachanfu:camel-850 > saianfu:camel-650 > open:ev-voyage-east3-2a,PASS
+detour,ev-voyage-east3-1/kenjanfu,matrix,1292-05-07,kenjanfu,999350,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,saianfu,camel,saianfu:camel-700 > open:ev-voyage-east3-2a,PASS
+detour,ev-voyage-east3-1/sindafu,matrix,1292-05-31,sindafu,998750,ev-voyage-east3-2a,depart,ev-voyage-east3-1,saianfu,saianfu,camel,saianfu:camel-1100 > open:ev-voyage-east3-2a,PASS
+detour,ev-voyage-east3-2a/cachanfu,matrix,1292-05-29,cachanfu,998300,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-650 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
+detour,ev-voyage-east3-2a/kenjanfu,matrix,1292-05-31,kenjanfu,998250,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-700 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
+detour,ev-voyage-east3-2a/sindafu,matrix,1292-06-15,sindafu,997850,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-1100 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
+detour,ev-voyage-east3-3a/linju,matrix,1292-06-15,linju,997400,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-500 > siju:camel-500 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-3a/saianfu,matrix,1292-06-30,saianfu,997050,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-850 > siju:camel-500 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-3a/coigangiu,matrix,1292-06-19,coigangiu,997300,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,siju,camel,siju:camel-400 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-4a/coigangiu,matrix,1292-06-19,coigangiu,996800,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,camel,paukin:camel-350 > open:ev-voyage-east3-5ac,PASS
+detour,ev-voyage-east3-4a/coiganju,matrix,1292-06-20,coiganju,996750,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,foot,paukin:foot-50 > open:ev-voyage-east3-5ac,PASS
+detour,ev-voyage-east3-4a/sinjumatu,matrix,1292-06-21,sinjumatu,996700,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,siju,camel,siju:camel-500 > paukin:camel-500 > open:ev-voyage-east3-5ac,PASS
+end,ev-voyage-east3-5ac,matrix,1292-06-21,paukin,996700,ev-voyage-east4-1,depart,ev-voyage-east4-1,coigangiu,coigangiu,camel,coigangiu:camel-350 > open:ev-voyage-east4-1,PASS
+detour,ev-voyage-east4-1/paukin,matrix,1292-05-03,paukin,999450,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,foot,coiganju:foot-50 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-1/tiju,matrix,1292-05-07,tiju,999350,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-400 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-1/siju,matrix,1292-05-06,siju,999400,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-450 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-1/sinjumatu,matrix,1292-05-13,sinjumatu,999200,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coigangiu,camel,coigangiu:camel-600 > coiganju:foot-50 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-2a/coigangiu,matrix,1292-05-03,coigangiu,998900,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-450 > open:ev-voyage-east4-3a,PASS
+detour,ev-voyage-east4-2a/paukin,matrix,1292-05-03,paukin,998900,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-400 > open:ev-voyage-east4-3a,PASS
+detour,ev-voyage-east4-2a/siju,matrix,1292-05-08,siju,998800,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,coigangiu,camel,coigangiu:camel-400 > tiju:camel-450 > open:ev-voyage-east4-3a,PASS
+detour,ev-voyage-east4-3a/caiju,matrix,1292-05-09,caiju,998300,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,sinju,foot,sinju:foot-50 > open:ev-voyage-east4-4a,PASS
+detour,ev-voyage-east4-3a/coigangiu,matrix,1292-05-13,coigangiu,998200,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-450 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
+detour,ev-voyage-east4-3a/coiganju,matrix,1292-05-12,coiganju,998250,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-400 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
+detour,ev-voyage-east4-3a/paukin,matrix,1292-05-11,paukin,998250,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-400 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
+detour,ev-voyage-east4-4a/caiju,matrix,1292-05-10,caiju,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
+detour,ev-voyage-east4-4a/chinghianfu,matrix,1292-05-10,chinghianfu,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
+detour,ev-voyage-east4-4a/tiju,matrix,1292-05-11,tiju,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,sinju,camel,sinju:camel-350 > nanghin:camel-550 > open:ev-voyage-east4-5ac,PASS
+end,ev-voyage-east4-5ac,matrix,1292-05-20,nanghin,997550,ev-voyage-east5-1,depart,ev-voyage-east5-1,caiju,caiju,camel,caiju:camel-600 > open:ev-voyage-east5-1,PASS
+detour,ev-voyage-east5-1/sinju,matrix,1292-05-02,sinju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,foot,chinghianfu:foot-50 > open:ev-voyage-east5-2a,PASS
+detour,ev-voyage-east5-1/tiju,matrix,1292-05-03,tiju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,caiju,camel,caiju:camel-350 > chinghianfu:ship-950 > open:ev-voyage-east5-2a,PASS
+detour,ev-voyage-east5-1/chinginju,matrix,1292-05-03,chinginju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,camel,chinghianfu:camel-350 > open:ev-voyage-east5-2a,PASS
 detour,ev-voyage-east5-1/nanghin,matrix,1292-05-13,nanghin,999200,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,camel,chinghianfu:camel-600 > open:ev-voyage-east5-2a,PASS
-detour,ev-voyage-east5-2a/caiju,matrix,1292-05-03,caiju,998140,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,ship,chinghianfu:ship-930 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/nanghin,matrix,1292-05-14,nanghin,998270,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,camel,chinghianfu:camel-600 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/sinju,matrix,1292-05-03,sinju,998540,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,foot,chinghianfu:foot-30 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/chinginju,matrix,1292-05-04,chinginju,998510,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,suju,camel,suju:camel-390 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-3a/kinsay,matrix,1292-05-13,kinsay,997800,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-480 > open:ev-voyage-east5-4a,PASS
-detour,ev-voyage-east5-3a/chinghianfu,matrix,1292-05-14,chinghianfu,997770,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-360 > open:ev-voyage-east5-4a,PASS
-detour,ev-voyage-east5-3a/tanpiju,matrix,1292-05-15,tanpiju,997740,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-510 > open:ev-voyage-east5-4a,PASS
-detour,ev-voyage-east5-4a/caiju,matrix,1292-05-14,caiju,997270,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-360 > kinsay:camel-480 > open:ev-voyage-east5-5ac,PASS
-detour,ev-voyage-east5-4a/chinghianfu,matrix,1292-05-14,chinghianfu,997270,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-360 > kinsay:camel-480 > open:ev-voyage-east5-5ac,PASS
-detour,ev-voyage-east5-4a/suju,matrix,1292-05-16,suju,997240,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-420 > open:ev-voyage-east5-5ac,PASS
-detour,ev-voyage-east5-4a/tanpiju,matrix,1292-05-20,tanpiju,997120,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-360 > open:ev-voyage-east5-5ac,PASS
-end,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997150,ev-voyage-east6-1,explore,ev-voyage-east6-1,kinsay,ev-voyage-east6-1,,open:ev-voyage-east6-1,PASS
-active,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997150,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-360 > open:ev-voyage-east6-2a,PASS
-spent,ev-voyage-east5-5ac,matrix,1292-11-17,kinsay,998456,,explore,,kinsay,ev-kinsay-a,,exclude:ev-voyage-east6-1/button:ev-kinsay-a,PASS
-detour,ev-voyage-east6-1/cambaluc,matrix,1292-06-14,cambaluc,998390,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,kinsay,camel,kinsay:camel-1410 > tanpiju:camel-360 > open:ev-voyage-east6-2a,PASS
-detour,ev-voyage-east6-1/fuju,matrix,1292-05-20,fuju,999020,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-720 > open:ev-voyage-east6-2a,PASS
-detour,ev-voyage-east6-1/chinginju,matrix,1292-05-08,chinginju,999320,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-510 > open:ev-voyage-east6-2a,PASS
-detour,ev-voyage-east6-1/suju,matrix,1292-05-06,suju,999380,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-480 > open:ev-voyage-east6-2a,PASS
-detour,ev-voyage-east6-1/zayton,matrix,1292-05-26,zayton,998870,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-870 > open:ev-voyage-east6-2a,PASS
-detour,ev-voyage-east6-2a/fuju,matrix,1292-05-20,fuju,998520,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-450 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-2a/kinsay,matrix,1292-05-05,kinsay,998880,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-930 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-2a/chinginju,matrix,1292-05-11,chinginju,998730,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,tanpiju,camel,tanpiju:camel-510 > zayton:camel-870 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-2a/suju,matrix,1292-05-10,suju,998760,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,kinsay,camel,kinsay:camel-420 > zayton:camel-930 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-3a/chamba,matrix,1292-10-14,chamba,1006271,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,ship,fuju:ship-1530 > open:ev-voyage-east6-4a,PASS
-detour,ev-voyage-east6-3a/kinsay,matrix,1292-06-20,kinsay,997240,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-780 > open:ev-voyage-east6-4a,PASS
-detour,ev-voyage-east6-3a/tanpiju,matrix,1292-06-18,tanpiju,997300,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-720 > open:ev-voyage-east6-4a,PASS
-detour,ev-voyage-east6-4a/kinsay,matrix,1292-06-20,kinsay,996740,ev-voyage-east6-5ac,depart,ev-voyage-east6-1,chamba,zayton,foot,zayton:foot-630 > work:74d+5426 > chamba:ship-1485 > open:ev-voyage-east6-5ac,PASS
-detour,ev-voyage-east6-4a/tanpiju,matrix,1292-06-18,tanpiju,996800,ev-voyage-east6-5ac,depart,ev-voyage-east6-1,chamba,zayton,foot,zayton:foot-570 > work:78d+5720 > chamba:ship-1485 > open:ev-voyage-east6-5ac,PASS
-detour,ev-voyage-east6-4a/zayton,matrix,1292-06-07,zayton,997070,ev-voyage-east6-5ac,prepare,ev-voyage-east6-1,chamba,chamba,ship,work:116d+8506 > chamba:ship-1485 > open:ev-voyage-east6-5ac,PASS
-end,ev-voyage-east6-5ac,matrix,1292-10-15,chamba,1005136,ev-voyage-south1-1,depart,ev-voyage-south1-1,mien,mien,camel,mien:camel-2040 > open:ev-voyage-south1-1,PASS
-detour,ev-voyage-south1-1/sindafu,matrix,1292-06-26,sindafu,998090,ev-voyage-south1-2a,depart,ev-voyage-south1-1,chamba,mien,camel,mien:camel-1710 > chamba:camel-2040 > open:ev-voyage-south1-2a,PASS
-detour,ev-voyage-south1-2a/fuju,matrix,1292-10-15,fuju,1002316,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,ship,chamba:ship-1530 > pentam:ship-1485 > open:ev-voyage-south1-3a,PASS
-detour,ev-voyage-south1-2a/zayton,matrix,1292-10-14,zayton,1002361,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,ship,chamba:ship-1485 > pentam:ship-1485 > open:ev-voyage-south1-3a,PASS
-detour,ev-voyage-south1-2a/java-major,matrix,1292-10-20,java-major,1002091,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,pentam,ship,pentam:ship-1215 > open:ev-voyage-south1-3a,PASS
-detour,ev-voyage-south1-2a/mien,matrix,1292-09-18,mien,995520,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,camel,chamba:camel-2040 > pentam:ship-1485 > open:ev-voyage-south1-3a,PASS
-detour,ev-voyage-south1-2a/samara,matrix,1292-07-25,samara,995090,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,pentam,ship,pentam:ship-2040 > open:ev-voyage-south1-3a,PASS
-detour,ev-voyage-south1-3a/chamba,matrix,1292-10-27,chamba,1000876,ev-voyage-south1-4a,depart,ev-voyage-south1-1,java-major,java-major,ship,java-major:ship-1755 > open:ev-voyage-south1-4a,PASS
-detour,ev-voyage-south1-3a/samara,matrix,1292-10-24,samara,1000321,ev-voyage-south1-4a,depart,ev-voyage-south1-1,java-major,java-major,ship,java-major:ship-2730 > open:ev-voyage-south1-4a,PASS
-detour,ev-voyage-south1-4a/chamba,matrix,1292-11-09,chamba,999391,ev-voyage-south1-5ac,depart,ev-voyage-south1-1,samara,samara,ship,samara:ship-2670 > open:ev-voyage-south1-5ac,PASS
-detour,ev-voyage-south1-4a/pentam,matrix,1292-10-28,pentam,999931,ev-voyage-south1-5ac,depart,ev-voyage-south1-1,samara,samara,ship,samara:ship-2040 > open:ev-voyage-south1-5ac,PASS
-end,ev-voyage-south1-5ac,matrix,1292-11-06,samara,998416,ev-voyage-south2-1,explore,ev-voyage-south2-1,samara,ev-voyage-south2-1,,open:ev-voyage-south2-1,PASS
-active,ev-voyage-south1-5ac,matrix,1292-11-06,samara,998416,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,cail,ship,cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-spent,ev-voyage-south1-5ac,matrix,1293-01-31,samara,990677,,explore,,samara,ev-samara-site-gap,,exclude:ev-voyage-south2-1/button:ev-samara-site-gap,PASS
-detour,ev-voyage-south2-1/galle,matrix,1292-10-22,galle,1009761,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-1459 > cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-detour,ev-voyage-south2-1/chittagong,matrix,1292-10-25,chittagong,1009689,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-1531 > cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-detour,ev-voyage-south2-1/java-major,matrix,1292-05-17,java-major,997270,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2730 > work:121d+8873 > cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-detour,ev-voyage-south2-1/chamba,matrix,1292-05-16,chamba,997330,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2670 > work:123d+9020 > cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-detour,ev-voyage-south2-1/pentam,matrix,1292-05-11,pentam,997960,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2040 > work:133d+9753 > cail:ship-1620 > open:ev-voyage-south2-2a,PASS
-detour,ev-voyage-south2-2a/coilum,matrix,1292-10-24,coilum,1008920,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,camel,cail:camel-480 > maldive:ship-1380 > open:ev-voyage-south2-3a,PASS
-detour,ev-voyage-south2-2a/melibar,matrix,1292-11-02,melibar,1008710,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,maldive,ship,maldive:ship-1220 > open:ev-voyage-south2-3a,PASS
-detour,ev-voyage-south2-2a/samara,matrix,1292-11-02,samara,1007980,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,ship,cail:ship-1620 > maldive:ship-1380 > open:ev-voyage-south2-3a,PASS
-detour,ev-voyage-south2-2a/maabar,matrix,1292-10-29,maabar,1008800,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,ship,cail:ship-1200 > maldive:ship-1380 > open:ev-voyage-south2-3a,PASS
-detour,ev-voyage-south2-3a/galle,matrix,1292-11-10,galle,1007044,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,maldive,ship,maldive:ship-1176 > melibar:ship-1220 > open:ev-voyage-south2-4a,PASS
-detour,ev-voyage-south2-3a/zanzibar,matrix,1292-12-19,zanzibar,1006038,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,maldive,ship,maldive:ship-2182 > melibar:ship-1220 > open:ev-voyage-south2-4a,PASS
-detour,ev-voyage-south2-3a/cail,matrix,1292-11-14,cail,1006840,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,melibar,camel,melibar:camel-690 > open:ev-voyage-south2-4a,PASS
-detour,ev-voyage-south2-4a/kannur,matrix,1292-11-16,kannur,1006912,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,horse,melibar:horse-488 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/cranganore,matrix,1292-11-17,cranganore,1006883,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,horse,melibar:horse-517 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/colombo,matrix,1292-11-19,colombo,1005860,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1140 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/socotra,matrix,1292-12-09,socotra,1005322,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1678 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/cail,matrix,1292-11-26,cail,1006110,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,maabar,ship,maabar:ship-1200 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/coilum,matrix,1292-11-21,coilum,1006230,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,maabar,camel,maabar:camel-720 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/tana,matrix,1292-12-17,tana,1005570,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1830 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
-detour,ev-voyage-south2-4a/maldive,matrix,1292-11-20,maldive,1005780,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,cail,ship,cail:ship-1380 > maabar:ship-1200 > open:ev-voyage-south2-5ac,PASS
-end,ev-voyage-south2-5ac,matrix,1292-11-28,maabar,1006050,ev-voyage-south3-1,depart,ev-voyage-south3-1,coilum,coilum,camel,coilum:camel-720 > open:ev-voyage-south3-1,PASS
-detour,ev-voyage-south3-1/cranganore,matrix,1292-05-09,cranganore,999863,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,horse,melibar:horse-517 > open:ev-voyage-south3-2a,PASS
-detour,ev-voyage-south3-1/colombo,matrix,1292-05-07,colombo,998934,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1140 > open:ev-voyage-south3-2a,PASS
-detour,ev-voyage-south3-1/cail,matrix,1292-05-08,cail,999320,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,camel,melibar:camel-690 > open:ev-voyage-south3-2a,PASS
-detour,ev-voyage-south3-1/maabar,matrix,1292-05-18,maabar,999080,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1350 > open:ev-voyage-south3-2a,PASS
-detour,ev-voyage-south3-2a/kannur,matrix,1292-05-18,kannur,999142,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,horse,melibar:horse-488 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/cranganore,matrix,1292-05-19,cranganore,999113,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,horse,melibar:horse-517 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/colombo,matrix,1292-05-21,colombo,998090,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1140 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/socotra,matrix,1292-10-30,socotra,1007965,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1678 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/cail,matrix,1292-05-28,cail,998340,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,camel,melibar:camel-690 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/coilum,matrix,1292-05-23,coilum,998460,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1170 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/maabar,matrix,1292-05-30,maabar,998280,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1350 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-2a/maldive,matrix,1292-05-22,maldive,998010,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1220 > tana:ship-1830 > open:ev-voyage-south3-3a,PASS
-detour,ev-voyage-south3-3a/goa,matrix,1292-07-12,goa,997483,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-317 > work:57d+4180 > semenat:ship-1035 > open:ev-voyage-south3-4a,PASS
-detour,ev-voyage-south3-3a/mangalore,matrix,1292-07-27,mangalore,997283,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-517 > work:27d+1980 > semenat:ship-1035 > open:ev-voyage-south3-4a,PASS
-detour,ev-voyage-south3-3a/bharuch,matrix,1292-06-22,bharuch,996770,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,ship,tana:ship-1030 > work:97d+7113 > semenat:ship-1035 > open:ev-voyage-south3-4a,PASS
-detour,ev-voyage-south3-3a/cambaet,matrix,1292-07-02,cambaet,996940,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,semenat,camel,semenat:camel-570 > open:ev-voyage-south3-4a,PASS
-detour,ev-voyage-south3-3a/melibar,matrix,1292-07-25,melibar,996370,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-930 > work:25d+1833 > semenat:ship-1035 > open:ev-voyage-south3-4a,PASS
-detour,ev-voyage-south3-4a/delli,matrix,1292-11-17,delli,1002855,ev-voyage-south3-5ac,depart,ev-voyage-south3-1,cambaet,cambaet,camel,cambaet:camel-1140 > open:ev-voyage-south3-5ac,PASS
-detour,ev-voyage-south3-4a/tana,matrix,1292-10-07,tana,1003430,ev-voyage-south3-5ac,depart,ev-voyage-south3-1,cambaet,cambaet,ship,cambaet:ship-1260 > open:ev-voyage-south3-5ac,PASS
-end,ev-voyage-south3-5ac,matrix,1292-10-15,cambaet,1003695,ev-voyage-south4-1,explore,ev-voyage-south4-1,cambaet,ev-voyage-south4-1,,open:ev-voyage-south4-1,PASS
-active,ev-voyage-south3-5ac,matrix,1292-10-15,cambaet,1003695,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,aden,ship,aden:ship-2070 > open:ev-voyage-south4-2a,PASS
-spent,ev-voyage-south3-5ac,matrix,1293-05-10,cambaet,993215,,explore,,cambaet,ev-cambaet-site-gap,,exclude:ev-voyage-south4-1/button:ev-cambaet-site-gap,PASS
-detour,ev-voyage-south4-1/bharuch,matrix,1292-05-05,bharuch,999914,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-86 > work:145d+10633 > aden:ship-2070 > open:ev-voyage-south4-2a,PASS
-detour,ev-voyage-south4-1/semenat,matrix,1292-05-12,semenat,999230,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-270 > work:129d+9460 > aden:ship-2070 > open:ev-voyage-south4-2a,PASS
-detour,ev-voyage-south4-1/tana,matrix,1292-05-15,tana,999140,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-360 > work:122d+8946 > aden:ship-2070 > open:ev-voyage-south4-2a,PASS
-detour,ev-voyage-south4-1/delli,matrix,1292-06-04,delli,998660,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-840 > work:80d+5866 > aden:ship-2070 > open:ev-voyage-south4-2a,PASS
-detour,ev-voyage-south4-2a/jeddah,matrix,1292-11-11,jeddah,1007845,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1305 > esher:ship-1440 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-2a/zeila,matrix,1292-10-30,zeila,1008142,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1008 > esher:ship-1440 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-2a/socotra,matrix,1292-11-08,socotra,1007910,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1240 > esher:ship-1440 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-2a/axuma,matrix,1292-11-24,axuma,1007960,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,esher,camel,esher:camel-1470 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-2a/cambaet,matrix,1292-11-22,cambaet,1007080,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-2070 > esher:ship-1440 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-2a/dufar,matrix,1292-12-09,dufar,1007570,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,esher,ship,esher:ship-1440 > open:ev-voyage-south4-3a,PASS
-detour,ev-voyage-south4-3a/aden,matrix,1292-12-10,aden,1007070,ev-voyage-south4-4a,depart,ev-voyage-south4-1,dufar,dufar,ship,dufar:ship-1980 > open:ev-voyage-south4-4a,PASS
-detour,ev-voyage-south4-3a/axuma,matrix,1293-01-04,axuma,1006440,ev-voyage-south4-4a,depart,ev-voyage-south4-1,dufar,esher,camel,esher:camel-1470 > dufar:ship-1440 > open:ev-voyage-south4-4a,PASS
-detour,ev-voyage-south4-4a/aden,matrix,1293-01-22,aden,1005490,ev-voyage-south4-5ac,depart,ev-voyage-south4-1,calatu,dufar,ship,dufar:ship-1980 > calatu:ship-1740 > open:ev-voyage-south4-5ac,PASS
-detour,ev-voyage-south4-4a/esher,matrix,1293-01-01,esher,1006030,ev-voyage-south4-5ac,depart,ev-voyage-south4-1,calatu,dufar,ship,dufar:ship-1440 > calatu:ship-1740 > open:ev-voyage-south4-5ac,PASS
-end,ev-voyage-south4-5ac,matrix,1293-01-13,calatu,1005730,ev-voyage-coast7-1,depart,ev-voyage-coast7-1,aden,dufar,ship,dufar:ship-1740 > aden:ship-1980 > open:ev-voyage-coast7-1,PASS
+detour,ev-voyage-east5-2a/caiju,matrix,1292-05-03,caiju,998100,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,ship,chinghianfu:ship-950 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/nanghin,matrix,1292-05-14,nanghin,998250,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,camel,chinghianfu:camel-600 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/sinju,matrix,1292-05-03,sinju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,foot,chinghianfu:foot-50 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/chinginju,matrix,1292-05-04,chinginju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,suju,camel,suju:camel-400 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-3a/kinsay,matrix,1292-05-13,kinsay,997800,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-500 > open:ev-voyage-east5-4a,PASS
+detour,ev-voyage-east5-3a/chinghianfu,matrix,1292-05-14,chinghianfu,997750,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-350 > open:ev-voyage-east5-4a,PASS
+detour,ev-voyage-east5-3a/tanpiju,matrix,1292-05-15,tanpiju,997700,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-500 > open:ev-voyage-east5-4a,PASS
+detour,ev-voyage-east5-4a/caiju,matrix,1292-05-14,caiju,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:camel-500 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/chinghianfu,matrix,1292-05-14,chinghianfu,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:camel-500 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/suju,matrix,1292-05-16,suju,997200,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-400 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/tanpiju,matrix,1292-05-20,tanpiju,997100,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-350 > open:ev-voyage-east5-5ac,PASS
+end,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997100,ev-voyage-east6-1,explore,ev-voyage-east6-1,kinsay,ev-voyage-east6-1,,open:ev-voyage-east6-1,PASS
+active,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997100,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-350 > open:ev-voyage-east6-2a,PASS
+spent,ev-voyage-east5-5ac,matrix,1292-11-17,kinsay,998350,,explore,,kinsay,ev-kinsay-a,,exclude:ev-voyage-east6-1/button:ev-kinsay-a,PASS
+detour,ev-voyage-east6-1/cambaluc,matrix,1292-06-14,cambaluc,998400,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,kinsay,camel,kinsay:camel-1400 > tanpiju:camel-350 > open:ev-voyage-east6-2a,PASS
+detour,ev-voyage-east6-1/fuju,matrix,1292-05-20,fuju,999000,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-700 > open:ev-voyage-east6-2a,PASS
+detour,ev-voyage-east6-1/chinginju,matrix,1292-05-08,chinginju,999300,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-500 > open:ev-voyage-east6-2a,PASS
+detour,ev-voyage-east6-1/suju,matrix,1292-05-06,suju,999400,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-500 > open:ev-voyage-east6-2a,PASS
+detour,ev-voyage-east6-1/zayton,matrix,1292-05-26,zayton,998850,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-850 > open:ev-voyage-east6-2a,PASS
+detour,ev-voyage-east6-2a/fuju,matrix,1292-05-20,fuju,998550,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-450 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-2a/kinsay,matrix,1292-05-05,kinsay,998900,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-950 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-2a/chinginju,matrix,1292-05-11,chinginju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,tanpiju,camel,tanpiju:camel-500 > zayton:camel-850 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-2a/suju,matrix,1292-05-10,suju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,kinsay,camel,kinsay:camel-400 > zayton:camel-950 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-3a/chamba,matrix,1292-10-14,chamba,1006250,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,ship,fuju:ship-1550 > open:ev-voyage-east6-4a,PASS
+detour,ev-voyage-east6-3a/kinsay,matrix,1292-06-20,kinsay,997250,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-800 > open:ev-voyage-east6-4a,PASS
+detour,ev-voyage-east6-3a/tanpiju,matrix,1292-06-18,tanpiju,997350,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-700 > open:ev-voyage-east6-4a,PASS
+detour,ev-voyage-east6-4a/kinsay,matrix,1292-06-20,kinsay,996750,ev-voyage-east6-5ac,depart,ev-voyage-east6-1,chamba,zayton,foot,zayton:foot-650 > work:74d+5400 > chamba:ship-1500 > open:ev-voyage-east6-5ac,PASS
+detour,ev-voyage-east6-4a/tanpiju,matrix,1292-06-18,tanpiju,996850,ev-voyage-east6-5ac,depart,ev-voyage-east6-1,chamba,zayton,foot,zayton:foot-550 > work:78d+5700 > chamba:ship-1500 > open:ev-voyage-east6-5ac,PASS
+detour,ev-voyage-east6-4a/zayton,matrix,1292-06-07,zayton,997100,ev-voyage-east6-5ac,prepare,ev-voyage-east6-1,chamba,chamba,ship,work:116d+8500 > chamba:ship-1500 > open:ev-voyage-east6-5ac,PASS
+end,ev-voyage-east6-5ac,matrix,1292-10-15,chamba,1005100,ev-voyage-south1-1,depart,ev-voyage-south1-1,mien,mien,camel,mien:camel-2050 > open:ev-voyage-south1-1,PASS
+detour,ev-voyage-south1-1/sindafu,matrix,1292-06-26,sindafu,998100,ev-voyage-south1-2a,depart,ev-voyage-south1-1,chamba,mien,camel,mien:camel-1700 > chamba:camel-2050 > open:ev-voyage-south1-2a,PASS
+detour,ev-voyage-south1-2a/fuju,matrix,1292-10-15,fuju,1002250,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,ship,chamba:ship-1550 > pentam:ship-1500 > open:ev-voyage-south1-3a,PASS
+detour,ev-voyage-south1-2a/zayton,matrix,1292-10-14,zayton,1002300,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,ship,chamba:ship-1500 > pentam:ship-1500 > open:ev-voyage-south1-3a,PASS
+detour,ev-voyage-south1-2a/java-major,matrix,1292-10-20,java-major,1002050,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,pentam,ship,pentam:ship-1200 > open:ev-voyage-south1-3a,PASS
+detour,ev-voyage-south1-2a/mien,matrix,1292-09-18,mien,995500,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,chamba,camel,chamba:camel-2050 > pentam:ship-1500 > open:ev-voyage-south1-3a,PASS
+detour,ev-voyage-south1-2a/samara,matrix,1292-07-25,samara,995100,ev-voyage-south1-3a,depart,ev-voyage-south1-1,pentam,pentam,ship,pentam:ship-2050 > open:ev-voyage-south1-3a,PASS
+detour,ev-voyage-south1-3a/chamba,matrix,1292-10-27,chamba,1000800,ev-voyage-south1-4a,depart,ev-voyage-south1-1,java-major,java-major,ship,java-major:ship-1750 > open:ev-voyage-south1-4a,PASS
+detour,ev-voyage-south1-3a/samara,matrix,1292-10-24,samara,1000250,ev-voyage-south1-4a,depart,ev-voyage-south1-1,java-major,java-major,ship,java-major:ship-2750 > open:ev-voyage-south1-4a,PASS
+detour,ev-voyage-south1-4a/chamba,matrix,1292-11-09,chamba,999350,ev-voyage-south1-5ac,depart,ev-voyage-south1-1,samara,samara,ship,samara:ship-2650 > open:ev-voyage-south1-5ac,PASS
+detour,ev-voyage-south1-4a/pentam,matrix,1292-10-28,pentam,999900,ev-voyage-south1-5ac,depart,ev-voyage-south1-1,samara,samara,ship,samara:ship-2050 > open:ev-voyage-south1-5ac,PASS
+end,ev-voyage-south1-5ac,matrix,1292-11-06,samara,998350,ev-voyage-south2-1,explore,ev-voyage-south2-1,samara,ev-voyage-south2-1,,open:ev-voyage-south2-1,PASS
+active,ev-voyage-south1-5ac,matrix,1292-11-06,samara,998350,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,cail,ship,cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+spent,ev-voyage-south1-5ac,matrix,1293-01-31,samara,990650,,explore,,samara,ev-samara-site-gap,,exclude:ev-voyage-south2-1/button:ev-samara-site-gap,PASS
+detour,ev-voyage-south2-1/galle,matrix,1292-10-22,galle,1009750,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-1450 > cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+detour,ev-voyage-south2-1/chittagong,matrix,1292-10-25,chittagong,1009650,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-1550 > cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+detour,ev-voyage-south2-1/java-major,matrix,1292-05-17,java-major,997250,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2750 > work:121d+8850 > cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+detour,ev-voyage-south2-1/chamba,matrix,1292-05-16,chamba,997350,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2650 > work:123d+9000 > cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+detour,ev-voyage-south2-1/pentam,matrix,1292-05-11,pentam,997950,ev-voyage-south2-2a,depart,ev-voyage-south2-1,cail,samara,ship,samara:ship-2050 > work:133d+9750 > cail:ship-1600 > open:ev-voyage-south2-2a,PASS
+detour,ev-voyage-south2-2a/coilum,matrix,1292-10-24,coilum,1008900,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,camel,cail:camel-500 > maldive:ship-1400 > open:ev-voyage-south2-3a,PASS
+detour,ev-voyage-south2-2a/melibar,matrix,1292-11-02,melibar,1008700,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,maldive,ship,maldive:ship-1200 > open:ev-voyage-south2-3a,PASS
+detour,ev-voyage-south2-2a/samara,matrix,1292-11-02,samara,1008000,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,ship,cail:ship-1600 > maldive:ship-1400 > open:ev-voyage-south2-3a,PASS
+detour,ev-voyage-south2-2a/maabar,matrix,1292-10-29,maabar,1008800,ev-voyage-south2-3a,depart,ev-voyage-south2-1,maldive,cail,ship,cail:ship-1200 > maldive:ship-1400 > open:ev-voyage-south2-3a,PASS
+detour,ev-voyage-south2-3a/galle,matrix,1292-11-10,galle,1007000,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,maldive,ship,maldive:ship-1200 > melibar:ship-1200 > open:ev-voyage-south2-4a,PASS
+detour,ev-voyage-south2-3a/zanzibar,matrix,1292-12-19,zanzibar,1006000,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,maldive,ship,maldive:ship-2200 > melibar:ship-1200 > open:ev-voyage-south2-4a,PASS
+detour,ev-voyage-south2-3a/cail,matrix,1292-11-14,cail,1006800,ev-voyage-south2-4a,depart,ev-voyage-south2-1,melibar,melibar,camel,melibar:camel-700 > open:ev-voyage-south2-4a,PASS
+detour,ev-voyage-south2-4a/kannur,matrix,1292-11-16,kannur,1006900,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,horse,melibar:horse-500 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/cranganore,matrix,1292-11-17,cranganore,1006900,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,horse,melibar:horse-500 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/colombo,matrix,1292-11-19,colombo,1005850,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1150 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/socotra,matrix,1292-12-09,socotra,1005300,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1700 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/cail,matrix,1292-11-26,cail,1006100,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,maabar,ship,maabar:ship-1200 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/coilum,matrix,1292-11-21,coilum,1006250,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,maabar,camel,maabar:camel-700 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/tana,matrix,1292-12-17,tana,1005550,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,melibar,ship,melibar:ship-1850 > maabar:ship-1350 > open:ev-voyage-south2-5ac,PASS
+detour,ev-voyage-south2-4a/maldive,matrix,1292-11-20,maldive,1005800,ev-voyage-south2-5ac,depart,ev-voyage-south2-1,maabar,cail,ship,cail:ship-1400 > maabar:ship-1200 > open:ev-voyage-south2-5ac,PASS
+end,ev-voyage-south2-5ac,matrix,1292-11-28,maabar,1006050,ev-voyage-south3-1,depart,ev-voyage-south3-1,coilum,coilum,camel,coilum:camel-700 > open:ev-voyage-south3-1,PASS
+detour,ev-voyage-south3-1/cranganore,matrix,1292-05-09,cranganore,999850,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,horse,melibar:horse-500 > open:ev-voyage-south3-2a,PASS
+detour,ev-voyage-south3-1/colombo,matrix,1292-05-07,colombo,998950,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1150 > open:ev-voyage-south3-2a,PASS
+detour,ev-voyage-south3-1/cail,matrix,1292-05-08,cail,999300,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,camel,melibar:camel-700 > open:ev-voyage-south3-2a,PASS
+detour,ev-voyage-south3-1/maabar,matrix,1292-05-18,maabar,999100,ev-voyage-south3-2a,depart,ev-voyage-south3-1,melibar,melibar,ship,melibar:ship-1350 > open:ev-voyage-south3-2a,PASS
+detour,ev-voyage-south3-2a/kannur,matrix,1292-05-18,kannur,999150,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,horse,melibar:horse-500 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/cranganore,matrix,1292-05-19,cranganore,999150,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,horse,melibar:horse-500 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/colombo,matrix,1292-05-21,colombo,998100,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1150 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/socotra,matrix,1292-10-30,socotra,1007950,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1700 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/cail,matrix,1292-05-28,cail,998350,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,camel,melibar:camel-700 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/coilum,matrix,1292-05-23,coilum,998500,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1150 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/maabar,matrix,1292-05-30,maabar,998300,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1350 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-2a/maldive,matrix,1292-05-22,maldive,998050,ev-voyage-south3-3a,depart,ev-voyage-south3-1,tana,melibar,ship,melibar:ship-1200 > tana:ship-1850 > open:ev-voyage-south3-3a,PASS
+detour,ev-voyage-south3-3a/goa,matrix,1292-07-12,goa,997500,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-300 > work:57d+4150 > semenat:ship-1050 > open:ev-voyage-south3-4a,PASS
+detour,ev-voyage-south3-3a/mangalore,matrix,1292-07-27,mangalore,997300,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-500 > work:27d+1950 > semenat:ship-1050 > open:ev-voyage-south3-4a,PASS
+detour,ev-voyage-south3-3a/bharuch,matrix,1292-06-22,bharuch,996750,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,ship,tana:ship-1050 > work:97d+7100 > semenat:ship-1050 > open:ev-voyage-south3-4a,PASS
+detour,ev-voyage-south3-3a/cambaet,matrix,1292-07-02,cambaet,996950,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,semenat,camel,semenat:camel-550 > open:ev-voyage-south3-4a,PASS
+detour,ev-voyage-south3-3a/melibar,matrix,1292-07-25,melibar,996350,ev-voyage-south3-4a,depart,ev-voyage-south3-1,semenat,tana,foot,tana:foot-950 > work:25d+1800 > semenat:ship-1050 > open:ev-voyage-south3-4a,PASS
+detour,ev-voyage-south3-4a/delli,matrix,1292-11-17,delli,1002850,ev-voyage-south3-5ac,depart,ev-voyage-south3-1,cambaet,cambaet,camel,cambaet:camel-1150 > open:ev-voyage-south3-5ac,PASS
+detour,ev-voyage-south3-4a/tana,matrix,1292-10-07,tana,1003400,ev-voyage-south3-5ac,depart,ev-voyage-south3-1,cambaet,cambaet,ship,cambaet:ship-1250 > open:ev-voyage-south3-5ac,PASS
+end,ev-voyage-south3-5ac,matrix,1292-10-15,cambaet,1003700,ev-voyage-south4-1,explore,ev-voyage-south4-1,cambaet,ev-voyage-south4-1,,open:ev-voyage-south4-1,PASS
+active,ev-voyage-south3-5ac,matrix,1292-10-15,cambaet,1003700,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,aden,ship,aden:ship-2050 > open:ev-voyage-south4-2a,PASS
+spent,ev-voyage-south3-5ac,matrix,1293-05-10,cambaet,993200,,explore,,cambaet,ev-cambaet-site-gap,,exclude:ev-voyage-south4-1/button:ev-cambaet-site-gap,PASS
+detour,ev-voyage-south4-1/bharuch,matrix,1292-05-05,bharuch,999900,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-100 > work:145d+10600 > aden:ship-2050 > open:ev-voyage-south4-2a,PASS
+detour,ev-voyage-south4-1/semenat,matrix,1292-05-12,semenat,999250,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-250 > work:129d+9450 > aden:ship-2050 > open:ev-voyage-south4-2a,PASS
+detour,ev-voyage-south4-1/tana,matrix,1292-05-15,tana,999150,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-350 > work:122d+8900 > aden:ship-2050 > open:ev-voyage-south4-2a,PASS
+detour,ev-voyage-south4-1/delli,matrix,1292-06-04,delli,998650,ev-voyage-south4-2a,depart,ev-voyage-south4-1,aden,cambaet,foot,cambaet:foot-850 > work:80d+5850 > aden:ship-2050 > open:ev-voyage-south4-2a,PASS
+detour,ev-voyage-south4-2a/jeddah,matrix,1292-11-11,jeddah,1007850,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1300 > esher:ship-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-2a/zeila,matrix,1292-10-30,zeila,1008150,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1000 > esher:ship-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-2a/socotra,matrix,1292-11-08,socotra,1007900,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-1250 > esher:ship-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-2a/axuma,matrix,1292-11-24,axuma,1007950,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,esher,camel,esher:camel-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-2a/cambaet,matrix,1292-11-22,cambaet,1007100,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,aden,ship,aden:ship-2050 > esher:ship-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-2a/dufar,matrix,1292-12-09,dufar,1007550,ev-voyage-south4-3a,depart,ev-voyage-south4-1,esher,esher,ship,esher:ship-1450 > open:ev-voyage-south4-3a,PASS
+detour,ev-voyage-south4-3a/aden,matrix,1292-12-10,aden,1007050,ev-voyage-south4-4a,depart,ev-voyage-south4-1,dufar,dufar,ship,dufar:ship-2000 > open:ev-voyage-south4-4a,PASS
+detour,ev-voyage-south4-3a/axuma,matrix,1293-01-04,axuma,1006450,ev-voyage-south4-4a,depart,ev-voyage-south4-1,dufar,esher,camel,esher:camel-1450 > dufar:ship-1450 > open:ev-voyage-south4-4a,PASS
+detour,ev-voyage-south4-4a/aden,matrix,1293-01-22,aden,1005450,ev-voyage-south4-5ac,depart,ev-voyage-south4-1,calatu,dufar,ship,dufar:ship-2000 > calatu:ship-1750 > open:ev-voyage-south4-5ac,PASS
+detour,ev-voyage-south4-4a/esher,matrix,1293-01-01,esher,1006000,ev-voyage-south4-5ac,depart,ev-voyage-south4-1,calatu,dufar,ship,dufar:ship-1450 > calatu:ship-1750 > open:ev-voyage-south4-5ac,PASS
+end,ev-voyage-south4-5ac,matrix,1293-01-13,calatu,1005700,ev-voyage-coast7-1,depart,ev-voyage-coast7-1,aden,dufar,ship,dufar:ship-1750 > aden:ship-2000 > open:ev-voyage-coast7-1,PASS
 detour,ev-voyage-south5-1/babylonia-cairus,matrix,1292-06-30,babylonia-cairus,998000,ev-voyage-south5-2a,depart,ev-voyage-south5-1,axuma,dongola,camel,dongola:camel-1800 > axuma:camel-1350 > open:ev-voyage-south5-2a,PASS
-detour,ev-voyage-south5-2a/aden,matrix,1292-07-10,aden,997260,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-990 > mecha:ship-1710 > open:ev-voyage-south5-3a,PASS
-detour,ev-voyage-south5-2a/dongola,matrix,1292-07-24,dongola,996900,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-1350 > mecha:ship-1710 > open:ev-voyage-south5-3a,PASS
-detour,ev-voyage-south5-2a/esher,matrix,1292-07-29,esher,996780,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-1470 > mecha:ship-1710 > open:ev-voyage-south5-3a,PASS
-detour,ev-voyage-south5-3a/jeddah,matrix,1292-07-18,jeddah,997061,ev-voyage-south5-4a,depart,ev-voyage-south5-1,medina,medina,horse,medina:horse-656 > open:ev-voyage-south5-4a,PASS
-detour,ev-voyage-south5-3a/axuma,matrix,1292-08-15,axuma,995830,ev-voyage-south5-4a,depart,ev-voyage-south5-1,medina,mecha,ship,mecha:ship-1710 > medina:camel-630 > open:ev-voyage-south5-4a,PASS
-detour,ev-voyage-south5-4a/jeddah,matrix,1292-08-14,jeddah,996054,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,medina,horse,medina:horse-656 > petra:camel-1080 > open:ev-voyage-south5-5ac,PASS
-detour,ev-voyage-south5-4a/mecha,matrix,1292-08-09,mecha,995480,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,medina,camel,medina:camel-630 > petra:camel-1080 > open:ev-voyage-south5-5ac,PASS
-detour,ev-voyage-south5-4a/bethleem,matrix,1292-09-01,bethleem,994910,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,petra,camel,petra:camel-450 > open:ev-voyage-south5-5ac,PASS
-end,ev-voyage-south5-5ac,matrix,1292-08-27,petra,995030,ev-voyage-west2-1,depart,ev-voyage-west2-1,accon,accon,camel,accon:camel-600 > open:ev-voyage-west2-1,PASS
-detour,ev-voyage-west1-1/tripoli-libya,matrix,1292-07-25,tripoli-libya,998920,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,horse,alexandria:horse-1480 > babylonia-cairus:camel-480 > open:ev-voyage-west1-2a,PASS
-detour,ev-voyage-west1-1/messina,matrix,1292-05-20,messina,998588,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,ship,alexandria:ship-1412 > babylonia-cairus:camel-480 > open:ev-voyage-west1-2a,PASS
-detour,ev-voyage-west1-1/bethleem,matrix,1292-05-21,bethleem,998990,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,babylonia-cairus,camel,babylonia-cairus:camel-720 > open:ev-voyage-west1-2a,PASS
-detour,ev-voyage-west1-1/hierusalem,matrix,1292-05-21,hierusalem,998990,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,ship,alexandria:ship-1410 > babylonia-cairus:camel-480 > open:ev-voyage-west1-2a,PASS
-detour,ev-voyage-west1-2a/alexandria,matrix,1292-05-15,alexandria,998640,ev-voyage-west1-3a,depart,ev-voyage-west1-1,bethleem,bethleem,ship,bethleem:ship-1410 > open:ev-voyage-west1-3a,PASS
+detour,ev-voyage-south5-2a/aden,matrix,1292-07-10,aden,997250,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-1000 > mecha:ship-1700 > open:ev-voyage-south5-3a,PASS
+detour,ev-voyage-south5-2a/dongola,matrix,1292-07-24,dongola,996900,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-1350 > mecha:ship-1700 > open:ev-voyage-south5-3a,PASS
+detour,ev-voyage-south5-2a/esher,matrix,1292-07-29,esher,996800,ev-voyage-south5-3a,depart,ev-voyage-south5-1,mecha,axuma,camel,axuma:camel-1450 > mecha:ship-1700 > open:ev-voyage-south5-3a,PASS
+detour,ev-voyage-south5-3a/jeddah,matrix,1292-07-18,jeddah,997050,ev-voyage-south5-4a,depart,ev-voyage-south5-1,medina,medina,horse,medina:horse-650 > open:ev-voyage-south5-4a,PASS
+detour,ev-voyage-south5-3a/axuma,matrix,1292-08-15,axuma,995850,ev-voyage-south5-4a,depart,ev-voyage-south5-1,medina,mecha,ship,mecha:ship-1700 > medina:camel-650 > open:ev-voyage-south5-4a,PASS
+detour,ev-voyage-south5-4a/jeddah,matrix,1292-08-14,jeddah,996050,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,medina,horse,medina:horse-650 > petra:camel-1100 > open:ev-voyage-south5-5ac,PASS
+detour,ev-voyage-south5-4a/mecha,matrix,1292-08-09,mecha,995450,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,medina,camel,medina:camel-650 > petra:camel-1100 > open:ev-voyage-south5-5ac,PASS
+detour,ev-voyage-south5-4a/bethleem,matrix,1292-09-01,bethleem,994900,ev-voyage-south5-5ac,depart,ev-voyage-south5-1,petra,petra,camel,petra:camel-450 > open:ev-voyage-south5-5ac,PASS
+end,ev-voyage-south5-5ac,matrix,1292-08-27,petra,995000,ev-voyage-west2-1,depart,ev-voyage-west2-1,accon,accon,camel,accon:camel-600 > open:ev-voyage-west2-1,PASS
+detour,ev-voyage-west1-1/tripoli-libya,matrix,1292-07-25,tripoli-libya,998900,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,horse,alexandria:horse-1500 > babylonia-cairus:camel-500 > open:ev-voyage-west1-2a,PASS
+detour,ev-voyage-west1-1/messina,matrix,1292-05-20,messina,998600,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,ship,alexandria:ship-1400 > babylonia-cairus:camel-500 > open:ev-voyage-west1-2a,PASS
+detour,ev-voyage-west1-1/bethleem,matrix,1292-05-21,bethleem,999000,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,babylonia-cairus,camel,babylonia-cairus:camel-700 > open:ev-voyage-west1-2a,PASS
+detour,ev-voyage-west1-1/hierusalem,matrix,1292-05-21,hierusalem,999000,ev-voyage-west1-2a,depart,ev-voyage-west1-1,babylonia-cairus,alexandria,ship,alexandria:ship-1400 > babylonia-cairus:camel-500 > open:ev-voyage-west1-2a,PASS
+detour,ev-voyage-west1-2a/alexandria,matrix,1292-05-15,alexandria,998600,ev-voyage-west1-3a,depart,ev-voyage-west1-1,bethleem,bethleem,ship,bethleem:ship-1400 > open:ev-voyage-west1-3a,PASS
 detour,ev-voyage-west1-2a/petra,matrix,1292-05-25,petra,998400,ev-voyage-west1-3a,depart,ev-voyage-west1-1,bethleem,bethleem,camel,bethleem:camel-450 > open:ev-voyage-west1-3a,PASS
-detour,ev-voyage-west1-2a/dongola,matrix,1292-07-07,dongola,997320,ev-voyage-west1-3a,depart,ev-voyage-west1-1,bethleem,babylonia-cairus,camel,babylonia-cairus:camel-1800 > bethleem:camel-720 > open:ev-voyage-west1-3a,PASS
-detour,ev-voyage-west1-3a/alexandria,matrix,1292-06-14,alexandria,997390,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,hierusalem,ship,hierusalem:ship-1410 > open:ev-voyage-west1-4a,PASS
-detour,ev-voyage-west1-3a/babylonia-cairus,matrix,1292-06-11,babylonia-cairus,997480,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,bethleem,camel,bethleem:camel-720 > hierusalem:foot-30 > open:ev-voyage-west1-4a,PASS
-detour,ev-voyage-west1-3a/accon,matrix,1292-05-31,accon,997750,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,hierusalem,camel,hierusalem:camel-420 > open:ev-voyage-west1-4a,PASS
+detour,ev-voyage-west1-2a/dongola,matrix,1292-07-07,dongola,997300,ev-voyage-west1-3a,depart,ev-voyage-west1-1,bethleem,babylonia-cairus,camel,babylonia-cairus:camel-1800 > bethleem:camel-700 > open:ev-voyage-west1-3a,PASS
+detour,ev-voyage-west1-3a/alexandria,matrix,1292-06-14,alexandria,997400,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,hierusalem,ship,hierusalem:ship-1400 > open:ev-voyage-west1-4a,PASS
+detour,ev-voyage-west1-3a/babylonia-cairus,matrix,1292-06-11,babylonia-cairus,997500,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,bethleem,camel,bethleem:camel-700 > hierusalem:foot-50 > open:ev-voyage-west1-4a,PASS
+detour,ev-voyage-west1-3a/accon,matrix,1292-05-31,accon,997750,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,hierusalem,camel,hierusalem:camel-400 > open:ev-voyage-west1-4a,PASS
 detour,ev-voyage-west1-3a/petra,matrix,1292-05-31,petra,997750,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,hierusalem,camel,hierusalem:camel-450 > open:ev-voyage-west1-4a,PASS
-detour,ev-voyage-west1-3a/medina,matrix,1292-06-30,medina,997000,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,bethleem,camel,bethleem:camel-1200 > hierusalem:foot-30 > open:ev-voyage-west1-4a,PASS
-detour,ev-voyage-west1-4a/alexandria,matrix,1292-06-15,alexandria,996860,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,hierusalem,ship,hierusalem:ship-1410 > accon:camel-420 > open:ev-voyage-west1-5ac,PASS
-detour,ev-voyage-west1-4a/bethleem,matrix,1292-05-27,bethleem,997340,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,accon,camel,accon:camel-450 > open:ev-voyage-west1-5ac,PASS
-detour,ev-voyage-west1-4a/petra,matrix,1292-06-01,petra,997220,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,accon,camel,accon:camel-600 > open:ev-voyage-west1-5ac,PASS
+detour,ev-voyage-west1-3a/medina,matrix,1292-06-30,medina,997000,ev-voyage-west1-4a,depart,ev-voyage-west1-1,hierusalem,bethleem,camel,bethleem:camel-1200 > hierusalem:foot-50 > open:ev-voyage-west1-4a,PASS
+detour,ev-voyage-west1-4a/alexandria,matrix,1292-06-15,alexandria,996850,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,hierusalem,ship,hierusalem:ship-1400 > accon:camel-400 > open:ev-voyage-west1-5ac,PASS
+detour,ev-voyage-west1-4a/bethleem,matrix,1292-05-27,bethleem,997300,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,accon,camel,accon:camel-450 > open:ev-voyage-west1-5ac,PASS
+detour,ev-voyage-west1-4a/petra,matrix,1292-06-01,petra,997200,ev-voyage-west1-5ac,depart,ev-voyage-west1-1,accon,accon,camel,accon:camel-600 > open:ev-voyage-west1-5ac,PASS
 end,ev-voyage-west1-5ac,matrix,1292-05-31,accon,997250,ev-voyage-west2-1,explore,ev-voyage-west2-1,accon,ev-voyage-west2-1,,open:ev-voyage-west2-1,PASS
-active,ev-voyage-west1-5ac,matrix,1292-05-31,accon,997250,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-spent,ev-voyage-west1-5ac,matrix,1292-07-09,accon,993260,,explore,,accon,ev-accon-battuta-a,,exclude:ev-voyage-west2-1/button:ev-accon-battuta-a,PASS
-detour,ev-voyage-west2-1/hierusalem,matrix,1292-05-06,hierusalem,999380,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-420 > damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-detour,ev-voyage-west2-1/tyrus,matrix,1292-05-02,tyrus,999470,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-detour,ev-voyage-west2-1/bethleem,matrix,1292-05-07,bethleem,999350,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-450 > damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-detour,ev-voyage-west2-1/petra,matrix,1292-05-13,petra,999200,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-600 > damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-detour,ev-voyage-west2-1/tripolis,matrix,1292-05-08,tripolis,999320,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-420 > open:ev-voyage-west2-2a,PASS
-detour,ev-voyage-west2-2a/accon,matrix,1292-05-11,accon,998760,ev-voyage-west2-3a,depart,ev-voyage-west2-1,tyrus,tyrus,foot,tyrus:foot-30 > open:ev-voyage-west2-3a,PASS
-detour,ev-voyage-west2-2a/tripolis,matrix,1292-05-11,tripolis,998760,ev-voyage-west2-3a,depart,ev-voyage-west2-1,tyrus,tyrus,camel,tyrus:camel-450 > open:ev-voyage-west2-3a,PASS
-detour,ev-voyage-west2-3a/accon,matrix,1292-05-12,accon,998230,ev-voyage-west2-4a,depart,ev-voyage-west2-1,tripolis,tripolis,camel,tripolis:camel-480 > open:ev-voyage-west2-4a,PASS
-detour,ev-voyage-west2-3a/damascus,matrix,1292-05-16,damascus,998140,ev-voyage-west2-4a,depart,ev-voyage-west2-1,tripolis,tripolis,camel,tripolis:camel-420 > open:ev-voyage-west2-4a,PASS
-detour,ev-voyage-west2-4a/damascus,matrix,1292-05-22,damascus,997490,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-420 > antiochia:camel-510 > open:ev-voyage-west2-5ac,PASS
-detour,ev-voyage-west2-4a/tarsus,matrix,1292-05-19,tarsus,997120,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,antiochia,ship,antiochia:ship-1050 > open:ev-voyage-west2-5ac,PASS
-detour,ev-voyage-west2-4a/accon,matrix,1292-05-24,accon,997430,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-480 > antiochia:camel-510 > open:ev-voyage-west2-5ac,PASS
-detour,ev-voyage-west2-4a/tyrus,matrix,1292-05-23,tyrus,997460,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-450 > antiochia:camel-510 > open:ev-voyage-west2-5ac,PASS
-end,ev-voyage-west2-5ac,matrix,1292-05-25,antiochia,997400,ev-voyage-west3-1,depart,ev-voyage-west3-1,tripolis,tripolis,camel,tripolis:camel-510 > open:ev-voyage-west3-1,PASS
-detour,ev-voyage-west3-1/antiochia,matrix,1292-05-09,antiochia,999290,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tarsus,ship,tarsus:ship-1050 > open:ev-voyage-west3-2a,PASS
-detour,ev-voyage-west3-1/damascus,matrix,1292-05-06,damascus,999380,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-420 > tarsus:ship-990 > open:ev-voyage-west3-2a,PASS
-detour,ev-voyage-west3-1/accon,matrix,1292-05-08,accon,999320,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-480 > tarsus:ship-990 > open:ev-voyage-west3-2a,PASS
-detour,ev-voyage-west3-1/tyrus,matrix,1292-05-07,tyrus,999350,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-450 > tarsus:ship-990 > open:ev-voyage-west3-2a,PASS
-detour,ev-voyage-west3-2a/antiochia,matrix,1292-05-09,antiochia,998360,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,edessa,camel,edessa:camel-570 > open:ev-voyage-west3-3a,PASS
-detour,ev-voyage-west3-2a/berrhoea,matrix,1292-05-11,berrhoea,998300,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,edessa,camel,edessa:camel-480 > open:ev-voyage-west3-3a,PASS
-detour,ev-voyage-west3-2a/tripolis,matrix,1292-05-05,tripolis,998020,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,tarsus,ship,tarsus:ship-990 > edessa:camel-660 > open:ev-voyage-west3-3a,PASS
-detour,ev-voyage-west3-3a/antiochia,matrix,1292-05-28,antiochia,997380,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-390 > open:ev-voyage-west3-4a,PASS
-detour,ev-voyage-west3-3a/tarsus,matrix,1292-05-31,tarsus,997290,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-510 > open:ev-voyage-west3-4a,PASS
-detour,ev-voyage-west3-3a/trapezus,matrix,1292-06-04,trapezus,997200,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-870 > open:ev-voyage-west3-4a,PASS
-detour,ev-voyage-west3-4a/antiochia,matrix,1292-05-28,antiochia,996880,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,berrhoea,camel,berrhoea:camel-390 > trapezus:camel-870 > open:ev-voyage-west3-5ac,PASS
-detour,ev-voyage-west3-4a/edessa,matrix,1292-05-31,edessa,996790,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,trapezus,camel,trapezus:camel-750 > open:ev-voyage-west3-5ac,PASS
-detour,ev-voyage-west3-4a/tarsus,matrix,1292-06-01,tarsus,996760,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,berrhoea,camel,berrhoea:camel-510 > trapezus:camel-870 > open:ev-voyage-west3-5ac,PASS
+active,ev-voyage-west1-5ac,matrix,1292-05-31,accon,997250,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+spent,ev-voyage-west1-5ac,matrix,1292-07-09,accon,993300,,explore,,accon,ev-accon-battuta-a,,exclude:ev-voyage-west2-1/button:ev-accon-battuta-a,PASS
+detour,ev-voyage-west2-1/hierusalem,matrix,1292-05-06,hierusalem,999400,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-400 > damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+detour,ev-voyage-west2-1/tyrus,matrix,1292-05-02,tyrus,999450,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+detour,ev-voyage-west2-1/bethleem,matrix,1292-05-07,bethleem,999350,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-450 > damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+detour,ev-voyage-west2-1/petra,matrix,1292-05-13,petra,999200,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,accon,camel,accon:camel-600 > damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+detour,ev-voyage-west2-1/tripolis,matrix,1292-05-08,tripolis,999300,ev-voyage-west2-2a,depart,ev-voyage-west2-1,damascus,damascus,camel,damascus:camel-400 > open:ev-voyage-west2-2a,PASS
+detour,ev-voyage-west2-2a/accon,matrix,1292-05-11,accon,998800,ev-voyage-west2-3a,depart,ev-voyage-west2-1,tyrus,tyrus,foot,tyrus:foot-50 > open:ev-voyage-west2-3a,PASS
+detour,ev-voyage-west2-2a/tripolis,matrix,1292-05-11,tripolis,998800,ev-voyage-west2-3a,depart,ev-voyage-west2-1,tyrus,tyrus,camel,tyrus:camel-450 > open:ev-voyage-west2-3a,PASS
+detour,ev-voyage-west2-3a/accon,matrix,1292-05-12,accon,998250,ev-voyage-west2-4a,depart,ev-voyage-west2-1,tripolis,tripolis,camel,tripolis:camel-500 > open:ev-voyage-west2-4a,PASS
+detour,ev-voyage-west2-3a/damascus,matrix,1292-05-16,damascus,998200,ev-voyage-west2-4a,depart,ev-voyage-west2-1,tripolis,tripolis,camel,tripolis:camel-400 > open:ev-voyage-west2-4a,PASS
+detour,ev-voyage-west2-4a/damascus,matrix,1292-05-22,damascus,997550,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-400 > antiochia:camel-500 > open:ev-voyage-west2-5ac,PASS
+detour,ev-voyage-west2-4a/tarsus,matrix,1292-05-19,tarsus,997150,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,antiochia,ship,antiochia:ship-1050 > open:ev-voyage-west2-5ac,PASS
+detour,ev-voyage-west2-4a/accon,matrix,1292-05-24,accon,997450,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-500 > antiochia:camel-500 > open:ev-voyage-west2-5ac,PASS
+detour,ev-voyage-west2-4a/tyrus,matrix,1292-05-23,tyrus,997500,ev-voyage-west2-5ac,depart,ev-voyage-west2-1,antiochia,tripolis,camel,tripolis:camel-450 > antiochia:camel-500 > open:ev-voyage-west2-5ac,PASS
+end,ev-voyage-west2-5ac,matrix,1292-05-25,antiochia,997450,ev-voyage-west3-1,depart,ev-voyage-west3-1,tripolis,tripolis,camel,tripolis:camel-500 > open:ev-voyage-west3-1,PASS
+detour,ev-voyage-west3-1/antiochia,matrix,1292-05-09,antiochia,999300,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tarsus,ship,tarsus:ship-1050 > open:ev-voyage-west3-2a,PASS
+detour,ev-voyage-west3-1/damascus,matrix,1292-05-06,damascus,999400,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-400 > tarsus:ship-1000 > open:ev-voyage-west3-2a,PASS
+detour,ev-voyage-west3-1/accon,matrix,1292-05-08,accon,999300,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-500 > tarsus:ship-1000 > open:ev-voyage-west3-2a,PASS
+detour,ev-voyage-west3-1/tyrus,matrix,1292-05-07,tyrus,999350,ev-voyage-west3-2a,depart,ev-voyage-west3-1,tarsus,tripolis,camel,tripolis:camel-450 > tarsus:ship-1000 > open:ev-voyage-west3-2a,PASS
+detour,ev-voyage-west3-2a/antiochia,matrix,1292-05-09,antiochia,998350,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,edessa,camel,edessa:camel-550 > open:ev-voyage-west3-3a,PASS
+detour,ev-voyage-west3-2a/berrhoea,matrix,1292-05-11,berrhoea,998300,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,edessa,camel,edessa:camel-500 > open:ev-voyage-west3-3a,PASS
+detour,ev-voyage-west3-2a/tripolis,matrix,1292-05-05,tripolis,998000,ev-voyage-west3-3a,depart,ev-voyage-west3-1,edessa,tarsus,ship,tarsus:ship-1000 > edessa:camel-650 > open:ev-voyage-west3-3a,PASS
+detour,ev-voyage-west3-3a/antiochia,matrix,1292-05-28,antiochia,997400,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-400 > open:ev-voyage-west3-4a,PASS
+detour,ev-voyage-west3-3a/tarsus,matrix,1292-05-31,tarsus,997300,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-500 > open:ev-voyage-west3-4a,PASS
+detour,ev-voyage-west3-3a/trapezus,matrix,1292-06-04,trapezus,997200,ev-voyage-west3-4a,depart,ev-voyage-west3-1,berrhoea,berrhoea,camel,berrhoea:camel-850 > open:ev-voyage-west3-4a,PASS
+detour,ev-voyage-west3-4a/antiochia,matrix,1292-05-28,antiochia,996850,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,berrhoea,camel,berrhoea:camel-400 > trapezus:camel-850 > open:ev-voyage-west3-5ac,PASS
+detour,ev-voyage-west3-4a/edessa,matrix,1292-05-31,edessa,996750,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,trapezus,camel,trapezus:camel-750 > open:ev-voyage-west3-5ac,PASS
+detour,ev-voyage-west3-4a/tarsus,matrix,1292-06-01,tarsus,996750,ev-voyage-west3-5ac,depart,ev-voyage-west3-1,trapezus,berrhoea,camel,berrhoea:camel-500 > trapezus:camel-850 > open:ev-voyage-west3-5ac,PASS
 end,ev-voyage-west3-5ac,matrix,1292-06-16,trapezus,996400,ev-voyage-west5-1,explore,ev-voyage-west5-1,trapezus,ev-voyage-west5-1,,open:ev-voyage-west5-1,PASS
-active,ev-voyage-west3-5ac,matrix,1292-06-16,trapezus,996400,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,tana-azov,ship,tana-azov:ship-1590 > open:ev-voyage-west5-2a,PASS
-spent,ev-voyage-west3-5ac,matrix,1292-11-28,trapezus,988785,,explore,,trapezus,ev-gap-trapezus-scene,,exclude:ev-voyage-west5-1/button:ev-gap-trapezus-scene,PASS
-detour,ev-voyage-west4-1/constantinopolis,matrix,1292-05-14,constantinopolis,999170,ev-voyage-west4-2a,depart,ev-voyage-west4-1,ephesus,ephesus,camel,ephesus:camel-660 > open:ev-voyage-west4-2a,PASS
-detour,ev-voyage-west4-1/nicaea,matrix,1292-05-14,nicaea,999170,ev-voyage-west4-2a,depart,ev-voyage-west4-1,ephesus,ephesus,camel,ephesus:camel-630 > open:ev-voyage-west4-2a,PASS
-detour,ev-voyage-west4-2a/constantinopolis,matrix,1292-05-17,constantinopolis,998580,ev-voyage-west4-3a,depart,ev-voyage-west4-1,nicaea,nicaea,ship,nicaea:ship-990 > open:ev-voyage-west4-3a,PASS
-detour,ev-voyage-west4-2a/smyrna,matrix,1292-05-05,smyrna,998880,ev-voyage-west4-3a,depart,ev-voyage-west4-1,nicaea,nicaea,camel,nicaea:camel-630 > open:ev-voyage-west4-3a,PASS
-detour,ev-voyage-west4-3a/ephesus,matrix,1292-05-29,ephesus,997780,ev-voyage-west4-4a,depart,ev-voyage-west4-1,constantinopolis,constantinopolis,camel,constantinopolis:camel-660 > open:ev-voyage-west4-4a,PASS
-detour,ev-voyage-west4-3a/smyrna,matrix,1292-05-29,smyrna,997780,ev-voyage-west4-4a,depart,ev-voyage-west4-1,constantinopolis,constantinopolis,camel,constantinopolis:camel-630 > open:ev-voyage-west4-4a,PASS
-detour,ev-voyage-west4-4a/ragusa,matrix,1292-06-08,ragusa,996614,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,ship,constantinopolis:ship-1406 > caffa:ship-1170 > open:ev-voyage-west4-5ac,PASS
-detour,ev-voyage-west4-4a/ephesus,matrix,1292-06-03,ephesus,997160,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,camel,constantinopolis:camel-660 > caffa:ship-1170 > open:ev-voyage-west4-5ac,PASS
-detour,ev-voyage-west4-4a/nicaea,matrix,1292-05-24,nicaea,997430,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,ship,constantinopolis:ship-990 > caffa:ship-1170 > open:ev-voyage-west4-5ac,PASS
-detour,ev-voyage-west4-4a/smyrna,matrix,1292-06-02,smyrna,997190,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,camel,constantinopolis:camel-630 > caffa:ship-1170 > open:ev-voyage-west4-5ac,PASS
-end,ev-voyage-west4-5ac,matrix,1292-05-26,caffa,996850,ev-voyage-west5-1,depart,ev-voyage-west5-1,trapezus,trapezus,ship,trapezus:ship-1125 > open:ev-voyage-west5-1,PASS
-detour,ev-voyage-west5-1/caffa,matrix,1292-05-06,caffa,998875,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,tana-azov,ship,tana-azov:ship-1290 > open:ev-voyage-west5-2a,PASS
-detour,ev-voyage-west5-1/berrhoea,matrix,1292-05-24,berrhoea,998930,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,trapezus,camel,trapezus:camel-870 > tana-azov:ship-1590 > open:ev-voyage-west5-2a,PASS
-detour,ev-voyage-west5-1/edessa,matrix,1292-05-19,edessa,999050,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,trapezus,camel,trapezus:camel-750 > tana-azov:ship-1590 > open:ev-voyage-west5-2a,PASS
-detour,ev-voyage-west5-2a/caffa,matrix,1292-06-14,caffa,997920,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,tana-azov,ship,tana-azov:ship-1290 > novogardia:camel-1680 > open:ev-voyage-west5-3a,PASS
-detour,ev-voyage-west5-2a/kiovia,matrix,1292-06-28,kiovia,997560,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,novogardia,camel,novogardia:camel-1200 > open:ev-voyage-west5-3a,PASS
-detour,ev-voyage-west5-2a/moscovia,matrix,1292-07-06,moscovia,997350,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,novogardia,camel,novogardia:camel-780 > open:ev-voyage-west5-3a,PASS
-detour,ev-voyage-west5-2a/trapezus,matrix,1292-06-26,trapezus,997620,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,tana-azov,ship,tana-azov:ship-1590 > novogardia:camel-1680 > open:ev-voyage-west5-3a,PASS
-detour,ev-voyage-west5-3a/kiovia,matrix,1292-08-28,kiovia,995530,ev-voyage-west5-4a,depart,ev-voyage-west5-1,moscovia,moscovia,camel,moscovia:camel-1050 > open:ev-voyage-west5-4a,PASS
-detour,ev-voyage-west5-3a/tana-azov,matrix,1292-09-16,tana-azov,995050,ev-voyage-west5-4a,depart,ev-voyage-west5-1,moscovia,moscovia,camel,moscovia:camel-1260 > open:ev-voyage-west5-4a,PASS
-detour,ev-voyage-west5-4a/novogardia,matrix,1292-08-30,novogardia,994970,ev-voyage-west5-5ac,depart,ev-voyage-west5-1,kiovia,kiovia,camel,kiovia:camel-1200 > open:ev-voyage-west5-5ac,PASS
-detour,ev-voyage-west5-4a/tana-azov,matrix,1292-09-18,tana-azov,994490,ev-voyage-west5-5ac,depart,ev-voyage-west5-1,kiovia,kiovia,camel,kiovia:camel-1050 > open:ev-voyage-west5-5ac,PASS
-end,ev-voyage-west5-5ac,matrix,1292-09-10,kiovia,994700,ev-voyage-west4-1,ask,ev-voyage-west4-1,smyrna,,,learn:rt-caffa-constantinopolis > learn:rt-constantinopolis-smyrna > caffa:camel-990 > constantinopolis:ship-1170 > smyrna:camel-630 > open:ev-voyage-west4-1,PASS
-detour,ev-voyage-west6-1/baldacum,matrix,1292-05-24,baldacum,998930,ev-voyage-west6-2a,depart,ev-voyage-west6-1,ninive,ninive,camel,ninive:camel-660 > open:ev-voyage-west6-2a,PASS
-detour,ev-voyage-west6-1/ctesiphon,matrix,1292-05-24,ctesiphon,998930,ev-voyage-west6-2a,depart,ev-voyage-west6-1,ninive,ninive,camel,ninive:camel-690 > open:ev-voyage-west6-2a,PASS
-detour,ev-voyage-west6-2a/ctesiphon,matrix,1292-05-30,ctesiphon,998280,ev-voyage-west6-3a,depart,ev-voyage-west6-1,baldacum,baldacum,foot,baldacum:foot-30 > open:ev-voyage-west6-3a,PASS
-detour,ev-voyage-west6-2a/tauris,matrix,1292-05-27,tauris,998340,ev-voyage-west6-3a,depart,ev-voyage-west6-1,baldacum,baldacum,camel,baldacum:camel-870 > open:ev-voyage-west6-3a,PASS
-detour,ev-voyage-west6-3a/basora,matrix,1292-06-15,basora,997360,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-720 > open:ev-voyage-west6-4a,PASS
-detour,ev-voyage-west6-3a/ninive,matrix,1292-06-11,ninive,997450,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-690 > open:ev-voyage-west6-4a,PASS
-detour,ev-voyage-west6-3a/ormus,matrix,1292-07-21,ormus,996460,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,baldacum,camel,baldacum:camel-1650 > ctesiphon:foot-30 > open:ev-voyage-west6-4a,PASS
-detour,ev-voyage-west6-3a/tauris,matrix,1292-06-20,tauris,997240,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-870 > open:ev-voyage-west6-4a,PASS
-detour,ev-voyage-west6-4a/baldacum,matrix,1292-05-30,baldacum,997250,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,basora,camel,basora:camel-750 > open:ev-voyage-west6-5ac,PASS
-detour,ev-voyage-west6-4a/ninive,matrix,1292-06-14,ninive,996890,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,baldacum,camel,baldacum:camel-660 > basora:camel-750 > open:ev-voyage-west6-5ac,PASS
-detour,ev-voyage-west6-4a/tauris,matrix,1292-06-21,tauris,996710,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,ctesiphon,camel,ctesiphon:camel-870 > basora:camel-720 > open:ev-voyage-west6-5ac,PASS
-end,ev-voyage-west6-5ac,matrix,1292-06-15,basora,996860,ev-voyage-inner1-1,depart,ev-voyage-inner1-1,ispahan,ispahan,camel,ispahan:camel-750 > open:ev-voyage-inner1-1,PASS
-detour,ev-voyage-inner1-1/basora,matrix,1292-05-19,basora,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,ispahan,camel,ispahan:camel-750 > yasdi:camel-570 > open:ev-voyage-inner1-2a,PASS
-detour,ev-voyage-inner1-1/cobinan,matrix,1292-05-19,cobinan,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,yasdi,camel,yasdi:camel-480 > open:ev-voyage-inner1-2a,PASS
+active,ev-voyage-west3-5ac,matrix,1292-06-16,trapezus,996400,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,tana-azov,ship,tana-azov:ship-1600 > open:ev-voyage-west5-2a,PASS
+spent,ev-voyage-west3-5ac,matrix,1292-11-28,trapezus,988700,,explore,,trapezus,ev-gap-trapezus-scene,,exclude:ev-voyage-west5-1/button:ev-gap-trapezus-scene,PASS
+detour,ev-voyage-west4-1/constantinopolis,matrix,1292-05-14,constantinopolis,999150,ev-voyage-west4-2a,depart,ev-voyage-west4-1,ephesus,ephesus,camel,ephesus:camel-650 > open:ev-voyage-west4-2a,PASS
+detour,ev-voyage-west4-1/nicaea,matrix,1292-05-14,nicaea,999150,ev-voyage-west4-2a,depart,ev-voyage-west4-1,ephesus,ephesus,camel,ephesus:camel-650 > open:ev-voyage-west4-2a,PASS
+detour,ev-voyage-west4-2a/constantinopolis,matrix,1292-05-17,constantinopolis,998600,ev-voyage-west4-3a,depart,ev-voyage-west4-1,nicaea,nicaea,ship,nicaea:ship-1000 > open:ev-voyage-west4-3a,PASS
+detour,ev-voyage-west4-2a/smyrna,matrix,1292-05-05,smyrna,998900,ev-voyage-west4-3a,depart,ev-voyage-west4-1,nicaea,nicaea,camel,nicaea:camel-650 > open:ev-voyage-west4-3a,PASS
+detour,ev-voyage-west4-3a/ephesus,matrix,1292-05-29,ephesus,997750,ev-voyage-west4-4a,depart,ev-voyage-west4-1,constantinopolis,constantinopolis,camel,constantinopolis:camel-650 > open:ev-voyage-west4-4a,PASS
+detour,ev-voyage-west4-3a/smyrna,matrix,1292-05-29,smyrna,997750,ev-voyage-west4-4a,depart,ev-voyage-west4-1,constantinopolis,constantinopolis,camel,constantinopolis:camel-650 > open:ev-voyage-west4-4a,PASS
+detour,ev-voyage-west4-4a/ragusa,matrix,1292-06-08,ragusa,996600,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,ship,constantinopolis:ship-1400 > caffa:ship-1150 > open:ev-voyage-west4-5ac,PASS
+detour,ev-voyage-west4-4a/ephesus,matrix,1292-06-03,ephesus,997150,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,camel,constantinopolis:camel-650 > caffa:ship-1150 > open:ev-voyage-west4-5ac,PASS
+detour,ev-voyage-west4-4a/nicaea,matrix,1292-05-24,nicaea,997400,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,ship,constantinopolis:ship-1000 > caffa:ship-1150 > open:ev-voyage-west4-5ac,PASS
+detour,ev-voyage-west4-4a/smyrna,matrix,1292-06-02,smyrna,997150,ev-voyage-west4-5ac,depart,ev-voyage-west4-1,caffa,constantinopolis,camel,constantinopolis:camel-650 > caffa:ship-1150 > open:ev-voyage-west4-5ac,PASS
+end,ev-voyage-west4-5ac,matrix,1292-05-26,caffa,996850,ev-voyage-west5-1,depart,ev-voyage-west5-1,trapezus,trapezus,ship,trapezus:ship-1150 > open:ev-voyage-west5-1,PASS
+detour,ev-voyage-west5-1/caffa,matrix,1292-05-06,caffa,998850,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,tana-azov,ship,tana-azov:ship-1300 > open:ev-voyage-west5-2a,PASS
+detour,ev-voyage-west5-1/berrhoea,matrix,1292-05-24,berrhoea,998950,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,trapezus,camel,trapezus:camel-850 > tana-azov:ship-1600 > open:ev-voyage-west5-2a,PASS
+detour,ev-voyage-west5-1/edessa,matrix,1292-05-19,edessa,999050,ev-voyage-west5-2a,depart,ev-voyage-west5-1,tana-azov,trapezus,camel,trapezus:camel-750 > tana-azov:ship-1600 > open:ev-voyage-west5-2a,PASS
+detour,ev-voyage-west5-2a/caffa,matrix,1292-06-14,caffa,997900,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,tana-azov,ship,tana-azov:ship-1300 > novogardia:camel-1700 > open:ev-voyage-west5-3a,PASS
+detour,ev-voyage-west5-2a/kiovia,matrix,1292-06-28,kiovia,997550,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,novogardia,camel,novogardia:camel-1200 > open:ev-voyage-west5-3a,PASS
+detour,ev-voyage-west5-2a/moscovia,matrix,1292-07-06,moscovia,997350,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,novogardia,camel,novogardia:camel-800 > open:ev-voyage-west5-3a,PASS
+detour,ev-voyage-west5-2a/trapezus,matrix,1292-06-26,trapezus,997600,ev-voyage-west5-3a,depart,ev-voyage-west5-1,novogardia,tana-azov,ship,tana-azov:ship-1600 > novogardia:camel-1700 > open:ev-voyage-west5-3a,PASS
+detour,ev-voyage-west5-3a/kiovia,matrix,1292-08-28,kiovia,995500,ev-voyage-west5-4a,depart,ev-voyage-west5-1,moscovia,moscovia,camel,moscovia:camel-1050 > open:ev-voyage-west5-4a,PASS
+detour,ev-voyage-west5-3a/tana-azov,matrix,1292-09-16,tana-azov,995000,ev-voyage-west5-4a,depart,ev-voyage-west5-1,moscovia,moscovia,camel,moscovia:camel-1250 > open:ev-voyage-west5-4a,PASS
+detour,ev-voyage-west5-4a/novogardia,matrix,1292-08-30,novogardia,994900,ev-voyage-west5-5ac,depart,ev-voyage-west5-1,kiovia,kiovia,camel,kiovia:camel-1200 > open:ev-voyage-west5-5ac,PASS
+detour,ev-voyage-west5-4a/tana-azov,matrix,1292-09-18,tana-azov,994450,ev-voyage-west5-5ac,depart,ev-voyage-west5-1,kiovia,kiovia,camel,kiovia:camel-1050 > open:ev-voyage-west5-5ac,PASS
+end,ev-voyage-west5-5ac,matrix,1292-09-10,kiovia,994650,ev-voyage-west4-1,ask,ev-voyage-west4-1,smyrna,,,learn:rt-caffa-constantinopolis > learn:rt-constantinopolis-smyrna > caffa:camel-1000 > constantinopolis:ship-1150 > smyrna:camel-650 > open:ev-voyage-west4-1,PASS
+detour,ev-voyage-west6-1/baldacum,matrix,1292-05-24,baldacum,998950,ev-voyage-west6-2a,depart,ev-voyage-west6-1,ninive,ninive,camel,ninive:camel-650 > open:ev-voyage-west6-2a,PASS
+detour,ev-voyage-west6-1/ctesiphon,matrix,1292-05-24,ctesiphon,998950,ev-voyage-west6-2a,depart,ev-voyage-west6-1,ninive,ninive,camel,ninive:camel-700 > open:ev-voyage-west6-2a,PASS
+detour,ev-voyage-west6-2a/ctesiphon,matrix,1292-05-30,ctesiphon,998250,ev-voyage-west6-3a,depart,ev-voyage-west6-1,baldacum,baldacum,foot,baldacum:foot-50 > open:ev-voyage-west6-3a,PASS
+detour,ev-voyage-west6-2a/tauris,matrix,1292-05-27,tauris,998300,ev-voyage-west6-3a,depart,ev-voyage-west6-1,baldacum,baldacum,camel,baldacum:camel-850 > open:ev-voyage-west6-3a,PASS
+detour,ev-voyage-west6-3a/basora,matrix,1292-06-15,basora,997350,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-700 > open:ev-voyage-west6-4a,PASS
+detour,ev-voyage-west6-3a/ninive,matrix,1292-06-11,ninive,997450,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-700 > open:ev-voyage-west6-4a,PASS
+detour,ev-voyage-west6-3a/ormus,matrix,1292-07-21,ormus,996450,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,baldacum,camel,baldacum:camel-1650 > ctesiphon:foot-50 > open:ev-voyage-west6-4a,PASS
+detour,ev-voyage-west6-3a/tauris,matrix,1292-06-20,tauris,997250,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-850 > open:ev-voyage-west6-4a,PASS
+detour,ev-voyage-west6-4a/baldacum,matrix,1292-05-30,baldacum,997200,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,basora,camel,basora:camel-750 > open:ev-voyage-west6-5ac,PASS
+detour,ev-voyage-west6-4a/ninive,matrix,1292-06-14,ninive,996850,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,baldacum,camel,baldacum:camel-650 > basora:camel-750 > open:ev-voyage-west6-5ac,PASS
+detour,ev-voyage-west6-4a/tauris,matrix,1292-06-21,tauris,996700,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,ctesiphon,camel,ctesiphon:camel-850 > basora:camel-700 > open:ev-voyage-west6-5ac,PASS
+end,ev-voyage-west6-5ac,matrix,1292-06-15,basora,996850,ev-voyage-inner1-1,depart,ev-voyage-inner1-1,ispahan,ispahan,camel,ispahan:camel-750 > open:ev-voyage-inner1-1,PASS
+detour,ev-voyage-inner1-1/basora,matrix,1292-05-19,basora,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,ispahan,camel,ispahan:camel-750 > yasdi:camel-550 > open:ev-voyage-inner1-2a,PASS
+detour,ev-voyage-inner1-1/cobinan,matrix,1292-05-19,cobinan,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,yasdi,camel,yasdi:camel-500 > open:ev-voyage-inner1-2a,PASS
 detour,ev-voyage-inner1-2a/cobinan,matrix,1292-05-19,cobinan,998550,ev-voyage-inner1-3a,depart,ev-voyage-inner1-1,kerman,kerman,camel,kerman:camel-450 > open:ev-voyage-inner1-3a,PASS
-detour,ev-voyage-inner1-2a/ispahan,matrix,1292-05-23,ispahan,998460,ev-voyage-inner1-3a,depart,ev-voyage-inner1-1,kerman,yasdi,camel,yasdi:camel-570 > kerman:camel-600 > open:ev-voyage-inner1-3a,PASS
-detour,ev-voyage-inner1-3a/cobinan,matrix,1292-05-30,cobinan,997780,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,camadi,camel,camadi:camel-630 > open:ev-voyage-inner1-4a,PASS
-detour,ev-voyage-inner1-3a/yasdi,matrix,1292-06-05,yasdi,997630,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,kerman,camel,kerman:camel-600 > camadi:camel-480 > open:ev-voyage-inner1-4a,PASS
-detour,ev-voyage-inner1-3a/ormus,matrix,1292-06-07,ormus,997570,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,camadi,camel,camadi:camel-510 > open:ev-voyage-inner1-4a,PASS
-detour,ev-voyage-inner1-4a/cobinan,matrix,1292-06-13,cobinan,996920,ev-voyage-inner1-5ac,depart,ev-voyage-inner1-1,ormus,ormus,camel,ormus:camel-780 > open:ev-voyage-inner1-5ac,PASS
-detour,ev-voyage-inner1-4a/kerman,matrix,1292-06-07,kerman,997070,ev-voyage-inner1-5ac,depart,ev-voyage-inner1-1,ormus,ormus,camel,ormus:camel-660 > open:ev-voyage-inner1-5ac,PASS
-end,ev-voyage-inner1-5ac,matrix,1292-06-08,ormus,997040,ev-voyage-inner2-1,depart,ev-voyage-inner2-1,cobinan,cobinan,camel,cobinan:camel-780 > open:ev-voyage-inner2-1,PASS
-detour,ev-voyage-inner2-1/camadi,matrix,1292-05-14,camadi,999170,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,ormus,camel,ormus:camel-510 > open:ev-voyage-inner2-2a,PASS
-detour,ev-voyage-inner2-1/kerman,matrix,1292-05-07,kerman,999350,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,ormus,camel,ormus:camel-660 > open:ev-voyage-inner2-2a,PASS
-detour,ev-voyage-inner2-1/yasdi,matrix,1292-05-08,yasdi,999320,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,cobinan,camel,cobinan:camel-480 > ormus:camel-780 > open:ev-voyage-inner2-2a,PASS
-detour,ev-voyage-inner2-1/ispahan,matrix,1292-05-19,ispahan,999050,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,cobinan,camel,cobinan:camel-750 > ormus:camel-780 > open:ev-voyage-inner2-2a,PASS
-detour,ev-voyage-inner2-2a/muscat,matrix,1292-05-26,muscat,997946,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,ship,ormus:ship-1074 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-2a/baldacum,matrix,1292-07-13,baldacum,997170,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-1650 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-2a/camadi,matrix,1292-05-28,camadi,998310,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-510 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-2a/calatu,matrix,1292-10-06,calatu,1007721,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,ship,ormus:ship-1125 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-2a/cobinan,matrix,1292-06-08,cobinan,998040,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-780 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-2a/kerman,matrix,1292-06-03,kerman,998160,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-660 > balc:camel-1770 > open:ev-voyage-inner2-3a,PASS
-detour,ev-voyage-inner2-3a/badashan,matrix,1292-07-31,badashan,996220,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-630 > sapurgan:camel-390 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-3a/samarcanda,matrix,1292-07-31,samarcanda,996220,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-660 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-3a/taican,matrix,1292-07-28,taican,996310,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-630 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-3a/cabul,matrix,1292-07-31,cabul,996220,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-630 > sapurgan:camel-390 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-3a/merva,matrix,1292-08-04,merva,996130,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-630 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-3a/ormus,matrix,1292-09-15,ormus,995080,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-1770 > sapurgan:camel-390 > open:ev-voyage-inner2-4a,PASS
-detour,ev-voyage-inner2-4a/balc,matrix,1292-07-26,balc,995870,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,merva,camel,merva:camel-720 > open:ev-voyage-inner2-5ac,PASS
+detour,ev-voyage-inner1-2a/ispahan,matrix,1292-05-23,ispahan,998500,ev-voyage-inner1-3a,depart,ev-voyage-inner1-1,kerman,yasdi,camel,yasdi:camel-550 > kerman:camel-600 > open:ev-voyage-inner1-3a,PASS
+detour,ev-voyage-inner1-3a/cobinan,matrix,1292-05-30,cobinan,997800,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,camadi,camel,camadi:camel-650 > open:ev-voyage-inner1-4a,PASS
+detour,ev-voyage-inner1-3a/yasdi,matrix,1292-06-05,yasdi,997650,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,kerman,camel,kerman:camel-600 > camadi:camel-500 > open:ev-voyage-inner1-4a,PASS
+detour,ev-voyage-inner1-3a/ormus,matrix,1292-06-07,ormus,997600,ev-voyage-inner1-4a,depart,ev-voyage-inner1-1,camadi,camadi,camel,camadi:camel-500 > open:ev-voyage-inner1-4a,PASS
+detour,ev-voyage-inner1-4a/cobinan,matrix,1292-06-13,cobinan,996900,ev-voyage-inner1-5ac,depart,ev-voyage-inner1-1,ormus,ormus,camel,ormus:camel-800 > open:ev-voyage-inner1-5ac,PASS
+detour,ev-voyage-inner1-4a/kerman,matrix,1292-06-07,kerman,997050,ev-voyage-inner1-5ac,depart,ev-voyage-inner1-1,ormus,ormus,camel,ormus:camel-650 > open:ev-voyage-inner1-5ac,PASS
+end,ev-voyage-inner1-5ac,matrix,1292-06-08,ormus,997050,ev-voyage-inner2-1,depart,ev-voyage-inner2-1,cobinan,cobinan,camel,cobinan:camel-800 > open:ev-voyage-inner2-1,PASS
+detour,ev-voyage-inner2-1/camadi,matrix,1292-05-14,camadi,999150,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,ormus,camel,ormus:camel-500 > open:ev-voyage-inner2-2a,PASS
+detour,ev-voyage-inner2-1/kerman,matrix,1292-05-07,kerman,999350,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,ormus,camel,ormus:camel-650 > open:ev-voyage-inner2-2a,PASS
+detour,ev-voyage-inner2-1/yasdi,matrix,1292-05-08,yasdi,999300,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,cobinan,camel,cobinan:camel-500 > ormus:camel-800 > open:ev-voyage-inner2-2a,PASS
+detour,ev-voyage-inner2-1/ispahan,matrix,1292-05-19,ispahan,999050,ev-voyage-inner2-2a,depart,ev-voyage-inner2-1,ormus,cobinan,camel,cobinan:camel-750 > ormus:camel-800 > open:ev-voyage-inner2-2a,PASS
+detour,ev-voyage-inner2-2a/muscat,matrix,1292-05-26,muscat,997950,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,ship,ormus:ship-1050 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-2a/baldacum,matrix,1292-07-13,baldacum,997150,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-1650 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-2a/camadi,matrix,1292-05-28,camadi,998300,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-500 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-2a/calatu,matrix,1292-10-06,calatu,1007650,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,ship,ormus:ship-1150 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-2a/cobinan,matrix,1292-06-08,cobinan,998000,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-800 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-2a/kerman,matrix,1292-06-03,kerman,998150,ev-voyage-inner2-3a,depart,ev-voyage-inner2-1,balc,ormus,camel,ormus:camel-650 > balc:camel-1750 > open:ev-voyage-inner2-3a,PASS
+detour,ev-voyage-inner2-3a/badashan,matrix,1292-07-31,badashan,996200,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-650 > sapurgan:camel-400 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-3a/samarcanda,matrix,1292-07-31,samarcanda,996200,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-650 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-3a/taican,matrix,1292-07-28,taican,996300,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-650 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-3a/cabul,matrix,1292-07-31,cabul,996200,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-650 > sapurgan:camel-400 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-3a/merva,matrix,1292-08-04,merva,996150,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,sapurgan,camel,sapurgan:camel-650 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-3a/ormus,matrix,1292-09-15,ormus,995100,ev-voyage-inner2-4a,depart,ev-voyage-inner2-1,sapurgan,balc,camel,balc:camel-1750 > sapurgan:camel-400 > open:ev-voyage-inner2-4a,PASS
+detour,ev-voyage-inner2-4a/balc,matrix,1292-07-26,balc,995850,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,merva,camel,merva:camel-700 > open:ev-voyage-inner2-5ac,PASS
 detour,ev-voyage-inner2-4a/bochara,matrix,1292-08-05,bochara,995600,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,merva,camel,merva:camel-600 > open:ev-voyage-inner2-5ac,PASS
-detour,ev-voyage-inner2-4a/samarcanda,matrix,1292-08-05,samarcanda,995600,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,sapurgan,camel,sapurgan:camel-660 > merva:camel-630 > open:ev-voyage-inner2-5ac,PASS
-detour,ev-voyage-inner2-4a/taican,matrix,1292-08-04,taican,995630,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,balc,camel,balc:camel-540 > merva:camel-720 > open:ev-voyage-inner2-5ac,PASS
-end,ev-voyage-inner2-5ac,matrix,1292-08-04,merva,995630,ev-voyage-inner3-1,explore,ev-voyage-inner3-1,merva,ev-voyage-inner3-1,,open:ev-voyage-inner3-1,PASS
-active,ev-voyage-inner2-5ac,matrix,1292-08-04,merva,995630,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,bochara,camel,bochara:camel-600 > open:ev-voyage-inner3-2a,PASS
-spent,ev-voyage-inner2-5ac,matrix,1292-11-27,merva,988750,,explore,,merva,ev-merva-site-gap,,exclude:ev-voyage-inner3-1/button:ev-merva-site-gap,PASS
-detour,ev-voyage-inner3-1/balc,matrix,1292-05-18,balc,999080,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,merva,camel,merva:camel-720 > bochara:camel-600 > open:ev-voyage-inner3-2a,PASS
-detour,ev-voyage-inner3-1/sapurgan,matrix,1292-05-14,sapurgan,999170,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,bochara,camel,bochara:camel-660 > open:ev-voyage-inner3-2a,PASS
-detour,ev-voyage-inner3-2a/merva,matrix,1292-05-25,merva,998400,ev-voyage-inner3-3a,depart,ev-voyage-inner3-1,samarcanda,bochara,camel,bochara:camel-600 > samarcanda:camel-510 > open:ev-voyage-inner3-3a,PASS
-detour,ev-voyage-inner3-2a/sapurgan,matrix,1292-05-27,sapurgan,998340,ev-voyage-inner3-3a,depart,ev-voyage-inner3-1,samarcanda,samarcanda,camel,samarcanda:camel-660 > open:ev-voyage-inner3-3a,PASS
-detour,ev-voyage-inner3-3a/balc,matrix,1292-06-03,balc,997660,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-630 > cascar:camel-1080 > open:ev-voyage-inner3-4a,PASS
-detour,ev-voyage-inner3-3a/bochara,matrix,1292-05-29,bochara,997780,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-510 > cascar:camel-1080 > open:ev-voyage-inner3-4a,PASS
-detour,ev-voyage-inner3-3a/sapurgan,matrix,1292-06-04,sapurgan,997630,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-660 > cascar:camel-1080 > open:ev-voyage-inner3-4a,PASS
-detour,ev-voyage-inner3-4a/badashan,matrix,1292-07-13,badashan,996170,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,cascar,camel,cascar:camel-840 > yarcan:camel-450 > open:ev-voyage-inner3-5ac,PASS
-detour,ev-voyage-inner3-4a/cotan,matrix,1292-07-08,cotan,996290,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,yarcan,camel,yarcan:camel-570 > open:ev-voyage-inner3-5ac,PASS
-detour,ev-voyage-inner3-4a/samarcanda,matrix,1292-07-22,samarcanda,995930,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,cascar,camel,cascar:camel-1080 > yarcan:camel-450 > open:ev-voyage-inner3-5ac,PASS
-end,ev-voyage-inner3-5ac,matrix,1292-06-27,yarcan,996560,ev-voyage-inner5-1,depart,ev-voyage-inner5-1,cascar,cascar,camel,cascar:camel-450 > open:ev-voyage-inner5-1,PASS
-detour,ev-voyage-inner4-1/lahore,matrix,1292-05-25,lahore,999682,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,horse,delli:horse-718 > keshimur:camel-960 > open:ev-voyage-inner4-2a,PASS
-detour,ev-voyage-inner4-1/varanasi,matrix,1292-06-08,varanasi,999515,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,horse,delli:horse-885 > keshimur:camel-960 > open:ev-voyage-inner4-2a,PASS
-detour,ev-voyage-inner4-1/cambaet,matrix,1292-06-04,cambaet,998660,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1140 > keshimur:camel-960 > open:ev-voyage-inner4-2a,PASS
-detour,ev-voyage-inner4-1/cotan,matrix,1292-06-08,cotan,998540,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1260 > keshimur:camel-960 > open:ev-voyage-inner4-2a,PASS
-detour,ev-voyage-inner4-1/semenat,matrix,1292-06-14,semenat,998390,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1410 > keshimur:camel-960 > open:ev-voyage-inner4-2a,PASS
-detour,ev-voyage-inner4-2a/delli,matrix,1292-06-22,delli,997680,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,keshimur,camel,keshimur:camel-960 > cabul:camel-810 > open:ev-voyage-inner4-3a,PASS
-detour,ev-voyage-inner4-2a/badashan,matrix,1292-06-16,badashan,997830,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,cabul,camel,cabul:camel-600 > open:ev-voyage-inner4-3a,PASS
-detour,ev-voyage-inner4-2a/yarcan,matrix,1292-06-18,yarcan,997800,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,keshimur,camel,keshimur:camel-840 > cabul:camel-810 > open:ev-voyage-inner4-3a,PASS
-detour,ev-voyage-inner4-3a/lahore,matrix,1292-07-18,lahore,997413,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,horse,cabul:horse-817 > taican:camel-540 > open:ev-voyage-inner4-4a,PASS
-detour,ev-voyage-inner4-3a/multan,matrix,1292-07-15,multan,997447,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,horse,cabul:horse-783 > taican:camel-540 > open:ev-voyage-inner4-4a,PASS
-detour,ev-voyage-inner4-3a/badashan,matrix,1292-06-28,badashan,997030,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,taican,camel,taican:camel-390 > open:ev-voyage-inner4-4a,PASS
-detour,ev-voyage-inner4-3a/balc,matrix,1292-06-29,balc,997000,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,taican,camel,taican:camel-540 > open:ev-voyage-inner4-4a,PASS
-detour,ev-voyage-inner4-3a/keshimur,matrix,1292-07-06,keshimur,996820,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,camel,cabul:camel-810 > taican:camel-540 > open:ev-voyage-inner4-4a,PASS
-detour,ev-voyage-inner4-4a/balc,matrix,1292-07-06,balc,996350,ev-voyage-inner4-5ac,depart,ev-voyage-inner4-1,badashan,badashan,camel,badashan:camel-630 > open:ev-voyage-inner4-5ac,PASS
+detour,ev-voyage-inner2-4a/samarcanda,matrix,1292-08-05,samarcanda,995600,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,sapurgan,camel,sapurgan:camel-650 > merva:camel-650 > open:ev-voyage-inner2-5ac,PASS
+detour,ev-voyage-inner2-4a/taican,matrix,1292-08-04,taican,995600,ev-voyage-inner2-5ac,depart,ev-voyage-inner2-1,merva,balc,camel,balc:camel-550 > merva:camel-700 > open:ev-voyage-inner2-5ac,PASS
+end,ev-voyage-inner2-5ac,matrix,1292-08-04,merva,995600,ev-voyage-inner3-1,explore,ev-voyage-inner3-1,merva,ev-voyage-inner3-1,,open:ev-voyage-inner3-1,PASS
+active,ev-voyage-inner2-5ac,matrix,1292-08-04,merva,995600,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,bochara,camel,bochara:camel-600 > open:ev-voyage-inner3-2a,PASS
+spent,ev-voyage-inner2-5ac,matrix,1292-11-27,merva,988700,,explore,,merva,ev-merva-site-gap,,exclude:ev-voyage-inner3-1/button:ev-merva-site-gap,PASS
+detour,ev-voyage-inner3-1/balc,matrix,1292-05-18,balc,999100,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,merva,camel,merva:camel-700 > bochara:camel-600 > open:ev-voyage-inner3-2a,PASS
+detour,ev-voyage-inner3-1/sapurgan,matrix,1292-05-14,sapurgan,999150,ev-voyage-inner3-2a,depart,ev-voyage-inner3-1,bochara,bochara,camel,bochara:camel-650 > open:ev-voyage-inner3-2a,PASS
+detour,ev-voyage-inner3-2a/merva,matrix,1292-05-25,merva,998400,ev-voyage-inner3-3a,depart,ev-voyage-inner3-1,samarcanda,bochara,camel,bochara:camel-600 > samarcanda:camel-500 > open:ev-voyage-inner3-3a,PASS
+detour,ev-voyage-inner3-2a/sapurgan,matrix,1292-05-27,sapurgan,998350,ev-voyage-inner3-3a,depart,ev-voyage-inner3-1,samarcanda,samarcanda,camel,samarcanda:camel-650 > open:ev-voyage-inner3-3a,PASS
+detour,ev-voyage-inner3-3a/balc,matrix,1292-06-03,balc,997650,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-650 > cascar:camel-1100 > open:ev-voyage-inner3-4a,PASS
+detour,ev-voyage-inner3-3a/bochara,matrix,1292-05-29,bochara,997800,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-500 > cascar:camel-1100 > open:ev-voyage-inner3-4a,PASS
+detour,ev-voyage-inner3-3a/sapurgan,matrix,1292-06-04,sapurgan,997650,ev-voyage-inner3-4a,depart,ev-voyage-inner3-1,cascar,samarcanda,camel,samarcanda:camel-650 > cascar:camel-1100 > open:ev-voyage-inner3-4a,PASS
+detour,ev-voyage-inner3-4a/badashan,matrix,1292-07-13,badashan,996150,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,cascar,camel,cascar:camel-850 > yarcan:camel-450 > open:ev-voyage-inner3-5ac,PASS
+detour,ev-voyage-inner3-4a/cotan,matrix,1292-07-08,cotan,996300,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,yarcan,camel,yarcan:camel-550 > open:ev-voyage-inner3-5ac,PASS
+detour,ev-voyage-inner3-4a/samarcanda,matrix,1292-07-22,samarcanda,995900,ev-voyage-inner3-5ac,depart,ev-voyage-inner3-1,yarcan,cascar,camel,cascar:camel-1100 > yarcan:camel-450 > open:ev-voyage-inner3-5ac,PASS
+end,ev-voyage-inner3-5ac,matrix,1292-06-27,yarcan,996550,ev-voyage-inner5-1,depart,ev-voyage-inner5-1,cascar,cascar,camel,cascar:camel-450 > open:ev-voyage-inner5-1,PASS
+detour,ev-voyage-inner4-1/lahore,matrix,1292-05-25,lahore,999700,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,horse,delli:horse-700 > keshimur:camel-950 > open:ev-voyage-inner4-2a,PASS
+detour,ev-voyage-inner4-1/varanasi,matrix,1292-06-08,varanasi,999500,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,horse,delli:horse-900 > keshimur:camel-950 > open:ev-voyage-inner4-2a,PASS
+detour,ev-voyage-inner4-1/cambaet,matrix,1292-06-04,cambaet,998650,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1150 > keshimur:camel-950 > open:ev-voyage-inner4-2a,PASS
+detour,ev-voyage-inner4-1/cotan,matrix,1292-06-08,cotan,998550,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1250 > keshimur:camel-950 > open:ev-voyage-inner4-2a,PASS
+detour,ev-voyage-inner4-1/semenat,matrix,1292-06-14,semenat,998400,ev-voyage-inner4-2a,depart,ev-voyage-inner4-1,keshimur,delli,camel,delli:camel-1400 > keshimur:camel-950 > open:ev-voyage-inner4-2a,PASS
+detour,ev-voyage-inner4-2a/delli,matrix,1292-06-22,delli,997700,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,keshimur,camel,keshimur:camel-950 > cabul:camel-800 > open:ev-voyage-inner4-3a,PASS
+detour,ev-voyage-inner4-2a/badashan,matrix,1292-06-16,badashan,997850,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,cabul,camel,cabul:camel-600 > open:ev-voyage-inner4-3a,PASS
+detour,ev-voyage-inner4-2a/yarcan,matrix,1292-06-18,yarcan,997800,ev-voyage-inner4-3a,depart,ev-voyage-inner4-1,cabul,keshimur,camel,keshimur:camel-850 > cabul:camel-800 > open:ev-voyage-inner4-3a,PASS
+detour,ev-voyage-inner4-3a/lahore,matrix,1292-07-18,lahore,997450,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,horse,cabul:horse-800 > taican:camel-550 > open:ev-voyage-inner4-4a,PASS
+detour,ev-voyage-inner4-3a/multan,matrix,1292-07-15,multan,997450,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,horse,cabul:horse-800 > taican:camel-550 > open:ev-voyage-inner4-4a,PASS
+detour,ev-voyage-inner4-3a/badashan,matrix,1292-06-28,badashan,997050,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,taican,camel,taican:camel-400 > open:ev-voyage-inner4-4a,PASS
+detour,ev-voyage-inner4-3a/balc,matrix,1292-06-29,balc,997000,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,taican,camel,taican:camel-550 > open:ev-voyage-inner4-4a,PASS
+detour,ev-voyage-inner4-3a/keshimur,matrix,1292-07-06,keshimur,996850,ev-voyage-inner4-4a,depart,ev-voyage-inner4-1,taican,cabul,camel,cabul:camel-800 > taican:camel-550 > open:ev-voyage-inner4-4a,PASS
+detour,ev-voyage-inner4-4a/balc,matrix,1292-07-06,balc,996350,ev-voyage-inner4-5ac,depart,ev-voyage-inner4-1,badashan,badashan,camel,badashan:camel-650 > open:ev-voyage-inner4-5ac,PASS
 detour,ev-voyage-inner4-4a/cabul,matrix,1292-07-06,cabul,996350,ev-voyage-inner4-5ac,depart,ev-voyage-inner4-1,badashan,badashan,camel,badashan:camel-600 > open:ev-voyage-inner4-5ac,PASS
-detour,ev-voyage-inner4-4a/sapurgan,matrix,1292-07-09,sapurgan,996260,ev-voyage-inner4-5ac,depart,ev-voyage-inner4-1,badashan,taican,camel,taican:camel-630 > badashan:camel-390 > open:ev-voyage-inner4-5ac,PASS
-end,ev-voyage-inner4-5ac,matrix,1292-06-30,badashan,996500,ev-voyage-inner5-1,depart,ev-voyage-inner5-1,cascar,cascar,camel,cascar:camel-840 > open:ev-voyage-inner5-1,PASS
-detour,ev-voyage-inner5-1/badashan,matrix,1292-05-23,badashan,998960,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cascar,camel,cascar:camel-840 > cotan:camel-720 > open:ev-voyage-inner5-2a,PASS
-detour,ev-voyage-inner5-1/yarcan,matrix,1292-05-07,yarcan,999350,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cotan,camel,cotan:camel-570 > open:ev-voyage-inner5-2a,PASS
-detour,ev-voyage-inner5-1/samarcanda,matrix,1292-06-01,samarcanda,998720,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cascar,camel,cascar:camel-1080 > cotan:camel-720 > open:ev-voyage-inner5-2a,PASS
-detour,ev-voyage-inner5-2a/cascar,matrix,1292-06-04,cascar,998160,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-720 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
-detour,ev-voyage-inner5-2a/charchan,matrix,1292-06-07,charchan,998070,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,pein,camel,pein:camel-660 > open:ev-voyage-inner5-3a,PASS
-detour,ev-voyage-inner5-2a/lop,matrix,1292-06-17,lop,997830,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-1050 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
-detour,ev-voyage-inner5-2a/yarcan,matrix,1292-05-29,yarcan,998310,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,pein,camel,pein:camel-720 > open:ev-voyage-inner5-3a,PASS
-detour,ev-voyage-inner5-2a/delli,matrix,1292-06-25,delli,997620,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-1260 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
-detour,ev-voyage-inner5-3a/cotan,matrix,1292-05-30,cotan,997780,ev-voyage-inner5-4a,depart,ev-voyage-inner5-1,charchan,charchan,camel,charchan:camel-810 > open:ev-voyage-inner5-4a,PASS
-detour,ev-voyage-inner5-3a/yarcan,matrix,1292-06-10,yarcan,997510,ev-voyage-inner5-4a,depart,ev-voyage-inner5-1,charchan,cotan,camel,cotan:camel-570 > charchan:camel-810 > open:ev-voyage-inner5-4a,PASS
-detour,ev-voyage-inner5-4a/cotan,matrix,1292-06-27,cotan,996560,ev-voyage-inner5-5ac,depart,ev-voyage-inner5-1,lop,lop,camel,lop:camel-1050 > open:ev-voyage-inner5-5ac,PASS
-detour,ev-voyage-inner5-4a/pein,matrix,1292-06-21,pein,996710,ev-voyage-inner5-5ac,depart,ev-voyage-inner5-1,lop,charchan,camel,charchan:camel-660 > lop:camel-540 > open:ev-voyage-inner5-5ac,PASS
-end,ev-voyage-inner5-5ac,matrix,1292-06-17,lop,996830,ev-voyage-inner6-1,explore,ev-voyage-inner6-1,lop,ev-voyage-inner6-1,,open:ev-voyage-inner6-1,PASS
-active,ev-voyage-inner5-5ac,matrix,1292-06-17,lop,996830,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,sachiu,camel,sachiu:camel-870 > open:ev-voyage-inner6-2a,PASS
-spent,ev-voyage-inner5-5ac,matrix,1292-11-05,lop,990290,,explore,,lop,ev-lop-bazaar,,exclude:ev-voyage-inner6-1/button:ev-lop-bazaar,PASS
-detour,ev-voyage-inner6-1/camul,matrix,1292-05-26,camul,998870,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,sachiu,camel,sachiu:camel-600 > open:ev-voyage-inner6-2a,PASS
-detour,ev-voyage-inner6-1/charchan,matrix,1292-05-11,charchan,999260,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,lop,camel,lop:camel-540 > sachiu:camel-870 > open:ev-voyage-inner6-2a,PASS
-detour,ev-voyage-inner6-1/cotan,matrix,1292-05-31,cotan,998750,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,lop,camel,lop:camel-1050 > sachiu:camel-870 > open:ev-voyage-inner6-2a,PASS
-detour,ev-voyage-inner6-2a/camul,matrix,1292-06-05,camul,998130,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-600 > campichu:camel-810 > open:ev-voyage-inner6-3a,PASS
-detour,ev-voyage-inner6-2a/lop,matrix,1292-06-16,lop,997860,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-870 > campichu:camel-810 > open:ev-voyage-inner6-3a,PASS
-detour,ev-voyage-inner6-2a/chandu,matrix,1292-08-04,chandu,996630,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-2100 > campichu:camel-810 > open:ev-voyage-inner6-3a,PASS
-detour,ev-voyage-inner6-2a/etzina,matrix,1292-06-16,etzina,997860,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,campichu,camel,campichu:camel-630 > open:ev-voyage-inner6-3a,PASS
-detour,ev-voyage-inner6-3a/caracoron,matrix,1292-07-20,caracoron,996490,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-930 > open:ev-voyage-inner6-4a,PASS
-detour,ev-voyage-inner6-3a/egrigaia,matrix,1292-07-03,egrigaia,996910,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-870 > open:ev-voyage-inner6-4a,PASS
-detour,ev-voyage-inner6-3a/sachiu,matrix,1292-07-03,sachiu,996910,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-870 > open:ev-voyage-inner6-4a,PASS
-detour,ev-voyage-inner6-4a/campichu,matrix,1292-07-09,campichu,996260,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,caracoron,camel,caracoron:camel-1230 > open:ev-voyage-inner6-5ac,PASS
-detour,ev-voyage-inner6-4a/camul,matrix,1292-07-21,camul,995960,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,caracoron,camel,caracoron:camel-1170 > open:ev-voyage-inner6-5ac,PASS
-detour,ev-voyage-inner6-4a/egrigaia,matrix,1292-07-19,egrigaia,996020,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,etzina,camel,etzina:camel-870 > caracoron:camel-930 > open:ev-voyage-inner6-5ac,PASS
-detour,ev-voyage-inner6-4a/sachiu,matrix,1292-07-19,sachiu,996020,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,etzina,camel,etzina:camel-870 > caracoron:camel-930 > open:ev-voyage-inner6-5ac,PASS
-end,ev-voyage-inner6-5ac,matrix,1292-07-21,caracoron,995960,ev-voyage-inner7-1,explore,ev-voyage-inner7-1,caracoron,ev-voyage-inner7-1,,open:ev-voyage-inner7-1,PASS
-active,ev-voyage-inner6-5ac,matrix,1292-07-21,caracoron,995960,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,camul,camel,camul:camel-1170 > open:ev-voyage-inner7-2a,PASS
-spent,ev-voyage-inner6-5ac,matrix,1293-04-07,caracoron,985480,,explore,,caracoron,ev-caracoron-site-gap,,exclude:ev-voyage-inner7-1/button:ev-caracoron-site-gap,PASS
-detour,ev-voyage-inner7-1/campichu,matrix,1292-06-07,campichu,998570,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,caracoron,camel,caracoron:camel-1230 > camul:camel-1170 > open:ev-voyage-inner7-2a,PASS
-detour,ev-voyage-inner7-1/etzina,matrix,1292-05-26,etzina,998870,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,camul,camel,camul:camel-930 > open:ev-voyage-inner7-2a,PASS
-detour,ev-voyage-inner7-2a/etzina,matrix,1292-06-30,etzina,997500,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,sachiu,camel,sachiu:camel-870 > open:ev-voyage-inner7-3a,PASS
-detour,ev-voyage-inner7-2a/lop,matrix,1292-06-30,lop,997500,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,sachiu,camel,sachiu:camel-870 > open:ev-voyage-inner7-3a,PASS
-detour,ev-voyage-inner7-2a/caracoron,matrix,1292-07-10,caracoron,997260,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,camul,camel,camul:camel-1170 > sachiu:camel-600 > open:ev-voyage-inner7-3a,PASS
-detour,ev-voyage-inner7-3a/camul,matrix,1292-06-29,camul,997030,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-600 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
-detour,ev-voyage-inner7-3a/lop,matrix,1292-07-10,lop,996760,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-870 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
-detour,ev-voyage-inner7-3a/campichu,matrix,1292-07-07,campichu,996820,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-810 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
-detour,ev-voyage-inner7-3a/etzina,matrix,1292-07-10,etzina,996760,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-870 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
-detour,ev-voyage-inner7-4a/cacanfu,matrix,1292-09-15,cacanfu,994580,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,cambaluc,camel,cambaluc:camel-450 > open:ev-voyage-inner7-5ac,PASS
-detour,ev-voyage-inner7-4a/chinangli,matrix,1292-09-15,chinangli,994580,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,cambaluc,camel,cambaluc:camel-480 > open:ev-voyage-inner7-5ac,PASS
-detour,ev-voyage-inner7-4a/sachiu,matrix,1292-11-08,sachiu,993230,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,chandu,camel,chandu:camel-2100 > cambaluc:camel-570 > open:ev-voyage-inner7-5ac,PASS
-end,ev-voyage-inner7-5ac,matrix,1292-09-08,cambaluc,994760,ev-voyage-east1-1,depart,ev-voyage-east1-1,chandu,chandu,camel,chandu:camel-570 > open:ev-voyage-east1-1,PASS
-hub,aden/0,matrix,1292-11-22,aden,1002770,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-hub,aden/1,matrix,1292-11-22,aden,1002770,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1008 > open:ev-voyage-coast7-2a,PASS
-hub,ormus/0,matrix,1292-11-16,ormus,985380,ev-voyage-inner2-2a,explore,ev-voyage-inner2-1,ormus,ev-voyage-inner2-2a,,open:ev-voyage-inner2-2a,PASS
-hub,ormus/1,matrix,1292-11-16,ormus,985380,ev-voyage-inner2-2a,explore,ev-voyage-inner2-1,ormus,ev-voyage-inner2-2a,,open:ev-voyage-inner2-2a,PASS
-hub,cambaluc/0,matrix,1293-04-24,cambaluc,984030,ev-voyage-east1-2a,explore,ev-voyage-east1-1,cambaluc,ev-voyage-east1-2a,,open:ev-voyage-east1-2a,PASS
-hub,cambaluc/1,matrix,1293-04-24,cambaluc,984030,ev-voyage-east1-2a,explore,ev-voyage-east1-1,cambaluc,ev-voyage-east1-2a,,open:ev-voyage-east1-2a,PASS
+detour,ev-voyage-inner4-4a/sapurgan,matrix,1292-07-09,sapurgan,996250,ev-voyage-inner4-5ac,depart,ev-voyage-inner4-1,badashan,taican,camel,taican:camel-650 > badashan:camel-400 > open:ev-voyage-inner4-5ac,PASS
+end,ev-voyage-inner4-5ac,matrix,1292-06-30,badashan,996500,ev-voyage-inner5-1,depart,ev-voyage-inner5-1,cascar,cascar,camel,cascar:camel-850 > open:ev-voyage-inner5-1,PASS
+detour,ev-voyage-inner5-1/badashan,matrix,1292-05-23,badashan,998950,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cascar,camel,cascar:camel-850 > cotan:camel-700 > open:ev-voyage-inner5-2a,PASS
+detour,ev-voyage-inner5-1/yarcan,matrix,1292-05-07,yarcan,999350,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cotan,camel,cotan:camel-550 > open:ev-voyage-inner5-2a,PASS
+detour,ev-voyage-inner5-1/samarcanda,matrix,1292-06-01,samarcanda,998700,ev-voyage-inner5-2a,depart,ev-voyage-inner5-1,cotan,cascar,camel,cascar:camel-1100 > cotan:camel-700 > open:ev-voyage-inner5-2a,PASS
+detour,ev-voyage-inner5-2a/cascar,matrix,1292-06-04,cascar,998200,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-700 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
+detour,ev-voyage-inner5-2a/charchan,matrix,1292-06-07,charchan,998100,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,pein,camel,pein:camel-650 > open:ev-voyage-inner5-3a,PASS
+detour,ev-voyage-inner5-2a/lop,matrix,1292-06-17,lop,997850,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-1050 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
+detour,ev-voyage-inner5-2a/yarcan,matrix,1292-05-29,yarcan,998350,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,pein,camel,pein:camel-700 > open:ev-voyage-inner5-3a,PASS
+detour,ev-voyage-inner5-2a/delli,matrix,1292-06-25,delli,997650,ev-voyage-inner5-3a,depart,ev-voyage-inner5-1,pein,cotan,camel,cotan:camel-1250 > pein:camel-450 > open:ev-voyage-inner5-3a,PASS
+detour,ev-voyage-inner5-3a/cotan,matrix,1292-05-30,cotan,997800,ev-voyage-inner5-4a,depart,ev-voyage-inner5-1,charchan,charchan,camel,charchan:camel-800 > open:ev-voyage-inner5-4a,PASS
+detour,ev-voyage-inner5-3a/yarcan,matrix,1292-06-10,yarcan,997550,ev-voyage-inner5-4a,depart,ev-voyage-inner5-1,charchan,cotan,camel,cotan:camel-550 > charchan:camel-800 > open:ev-voyage-inner5-4a,PASS
+detour,ev-voyage-inner5-4a/cotan,matrix,1292-06-27,cotan,996600,ev-voyage-inner5-5ac,depart,ev-voyage-inner5-1,lop,lop,camel,lop:camel-1050 > open:ev-voyage-inner5-5ac,PASS
+detour,ev-voyage-inner5-4a/pein,matrix,1292-06-21,pein,996750,ev-voyage-inner5-5ac,depart,ev-voyage-inner5-1,lop,charchan,camel,charchan:camel-650 > lop:camel-550 > open:ev-voyage-inner5-5ac,PASS
+end,ev-voyage-inner5-5ac,matrix,1292-06-17,lop,996850,ev-voyage-inner6-1,explore,ev-voyage-inner6-1,lop,ev-voyage-inner6-1,,open:ev-voyage-inner6-1,PASS
+active,ev-voyage-inner5-5ac,matrix,1292-06-17,lop,996850,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,sachiu,camel,sachiu:camel-850 > open:ev-voyage-inner6-2a,PASS
+spent,ev-voyage-inner5-5ac,matrix,1292-11-05,lop,990300,,explore,,lop,ev-lop-bazaar,,exclude:ev-voyage-inner6-1/button:ev-lop-bazaar,PASS
+detour,ev-voyage-inner6-1/camul,matrix,1292-05-26,camul,998850,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,sachiu,camel,sachiu:camel-600 > open:ev-voyage-inner6-2a,PASS
+detour,ev-voyage-inner6-1/charchan,matrix,1292-05-11,charchan,999250,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,lop,camel,lop:camel-550 > sachiu:camel-850 > open:ev-voyage-inner6-2a,PASS
+detour,ev-voyage-inner6-1/cotan,matrix,1292-05-31,cotan,998750,ev-voyage-inner6-2a,depart,ev-voyage-inner6-1,sachiu,lop,camel,lop:camel-1050 > sachiu:camel-850 > open:ev-voyage-inner6-2a,PASS
+detour,ev-voyage-inner6-2a/camul,matrix,1292-06-05,camul,998150,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-600 > campichu:camel-800 > open:ev-voyage-inner6-3a,PASS
+detour,ev-voyage-inner6-2a/lop,matrix,1292-06-16,lop,997900,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-850 > campichu:camel-800 > open:ev-voyage-inner6-3a,PASS
+detour,ev-voyage-inner6-2a/chandu,matrix,1292-08-04,chandu,996650,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,sachiu,camel,sachiu:camel-2100 > campichu:camel-800 > open:ev-voyage-inner6-3a,PASS
+detour,ev-voyage-inner6-2a/etzina,matrix,1292-06-16,etzina,997900,ev-voyage-inner6-3a,depart,ev-voyage-inner6-1,campichu,campichu,camel,campichu:camel-650 > open:ev-voyage-inner6-3a,PASS
+detour,ev-voyage-inner6-3a/caracoron,matrix,1292-07-20,caracoron,996500,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-950 > open:ev-voyage-inner6-4a,PASS
+detour,ev-voyage-inner6-3a/egrigaia,matrix,1292-07-03,egrigaia,996950,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-850 > open:ev-voyage-inner6-4a,PASS
+detour,ev-voyage-inner6-3a/sachiu,matrix,1292-07-03,sachiu,996950,ev-voyage-inner6-4a,depart,ev-voyage-inner6-1,etzina,etzina,camel,etzina:camel-850 > open:ev-voyage-inner6-4a,PASS
+detour,ev-voyage-inner6-4a/campichu,matrix,1292-07-09,campichu,996250,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,caracoron,camel,caracoron:camel-1250 > open:ev-voyage-inner6-5ac,PASS
+detour,ev-voyage-inner6-4a/camul,matrix,1292-07-21,camul,995950,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,caracoron,camel,caracoron:camel-1150 > open:ev-voyage-inner6-5ac,PASS
+detour,ev-voyage-inner6-4a/egrigaia,matrix,1292-07-19,egrigaia,996050,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,etzina,camel,etzina:camel-850 > caracoron:camel-950 > open:ev-voyage-inner6-5ac,PASS
+detour,ev-voyage-inner6-4a/sachiu,matrix,1292-07-19,sachiu,996050,ev-voyage-inner6-5ac,depart,ev-voyage-inner6-1,caracoron,etzina,camel,etzina:camel-850 > caracoron:camel-950 > open:ev-voyage-inner6-5ac,PASS
+end,ev-voyage-inner6-5ac,matrix,1292-07-21,caracoron,995950,ev-voyage-inner7-1,explore,ev-voyage-inner7-1,caracoron,ev-voyage-inner7-1,,open:ev-voyage-inner7-1,PASS
+active,ev-voyage-inner6-5ac,matrix,1292-07-21,caracoron,995950,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,camul,camel,camul:camel-1150 > open:ev-voyage-inner7-2a,PASS
+spent,ev-voyage-inner6-5ac,matrix,1293-04-07,caracoron,985550,,explore,,caracoron,ev-caracoron-site-gap,,exclude:ev-voyage-inner7-1/button:ev-caracoron-site-gap,PASS
+detour,ev-voyage-inner7-1/campichu,matrix,1292-06-07,campichu,998550,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,caracoron,camel,caracoron:camel-1250 > camul:camel-1150 > open:ev-voyage-inner7-2a,PASS
+detour,ev-voyage-inner7-1/etzina,matrix,1292-05-26,etzina,998850,ev-voyage-inner7-2a,depart,ev-voyage-inner7-1,camul,camul,camel,camul:camel-950 > open:ev-voyage-inner7-2a,PASS
+detour,ev-voyage-inner7-2a/etzina,matrix,1292-06-30,etzina,997500,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,sachiu,camel,sachiu:camel-850 > open:ev-voyage-inner7-3a,PASS
+detour,ev-voyage-inner7-2a/lop,matrix,1292-06-30,lop,997500,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,sachiu,camel,sachiu:camel-850 > open:ev-voyage-inner7-3a,PASS
+detour,ev-voyage-inner7-2a/caracoron,matrix,1292-07-10,caracoron,997300,ev-voyage-inner7-3a,depart,ev-voyage-inner7-1,sachiu,camul,camel,camul:camel-1150 > sachiu:camel-600 > open:ev-voyage-inner7-3a,PASS
+detour,ev-voyage-inner7-3a/camul,matrix,1292-06-29,camul,997050,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-600 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
+detour,ev-voyage-inner7-3a/lop,matrix,1292-07-10,lop,996800,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-850 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
+detour,ev-voyage-inner7-3a/campichu,matrix,1292-07-07,campichu,996850,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-800 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
+detour,ev-voyage-inner7-3a/etzina,matrix,1292-07-10,etzina,996800,ev-voyage-inner7-4a,depart,ev-voyage-inner7-1,chandu,sachiu,camel,sachiu:camel-850 > chandu:camel-2100 > open:ev-voyage-inner7-4a,PASS
+detour,ev-voyage-inner7-4a/cacanfu,matrix,1292-09-15,cacanfu,994600,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,cambaluc,camel,cambaluc:camel-450 > open:ev-voyage-inner7-5ac,PASS
+detour,ev-voyage-inner7-4a/chinangli,matrix,1292-09-15,chinangli,994600,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,cambaluc,camel,cambaluc:camel-500 > open:ev-voyage-inner7-5ac,PASS
+detour,ev-voyage-inner7-4a/sachiu,matrix,1292-11-08,sachiu,993250,ev-voyage-inner7-5ac,depart,ev-voyage-inner7-1,cambaluc,chandu,camel,chandu:camel-2100 > cambaluc:camel-550 > open:ev-voyage-inner7-5ac,PASS
+end,ev-voyage-inner7-5ac,matrix,1292-09-08,cambaluc,994800,ev-voyage-east1-1,depart,ev-voyage-east1-1,chandu,chandu,camel,chandu:camel-550 > open:ev-voyage-east1-1,PASS
+hub,aden/0,matrix,1292-11-22,aden,1002800,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+hub,aden/1,matrix,1292-11-22,aden,1002800,ev-voyage-coast7-2a,depart,ev-voyage-coast7-1,zeila,zeila,ship,zeila:ship-1000 > open:ev-voyage-coast7-2a,PASS
+hub,ormus/0,matrix,1292-11-16,ormus,985350,ev-voyage-inner2-2a,explore,ev-voyage-inner2-1,ormus,ev-voyage-inner2-2a,,open:ev-voyage-inner2-2a,PASS
+hub,ormus/1,matrix,1292-11-16,ormus,985350,ev-voyage-inner2-2a,explore,ev-voyage-inner2-1,ormus,ev-voyage-inner2-2a,,open:ev-voyage-inner2-2a,PASS
+hub,cambaluc/0,matrix,1293-04-24,cambaluc,984000,ev-voyage-east1-2a,explore,ev-voyage-east1-1,cambaluc,ev-voyage-east1-2a,,open:ev-voyage-east1-2a,PASS
+hub,cambaluc/1,matrix,1293-04-24,cambaluc,984000,ev-voyage-east1-2a,explore,ev-voyage-east1-1,cambaluc,ev-voyage-east1-2a,,open:ev-voyage-east1-2a,PASS

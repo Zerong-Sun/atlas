@@ -20,7 +20,7 @@ Talk or visit again →
 
 ## ui.market.trade_hint
 
-Prices change every 14 days. Nearby estimates use today’s quote for one unit and one fare. Prices and cargo may change en route.
+Prices change every fourteen days. Estimates assume one item and a one-way fare at today’s prices. Cargo can be lost and prices can change.
 
 ## ui.market.bought
 

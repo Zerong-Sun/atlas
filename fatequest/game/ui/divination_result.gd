@@ -338,7 +338,8 @@ static func describe_effect(e: Dictionary) -> String:
 		var n := int(v)
 		if n == 0:
 			return ""
-		return "%s %s%d" % [name, "+" if n > 0 else "−", absi(n)]
+		var amount := Panels.money(absi(n)) if op == "coins" else str(absi(n))
+		return "%s %s%s" % [name, "+" if n > 0 else "−", amount]
 	# Everything else is a named thing gained, revealed or set.
 	return name
 

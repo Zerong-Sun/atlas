@@ -56,13 +56,7 @@ static func style_button(b: Button, focusable: bool = true) -> Button:
 
 ## Currency stays exact at the point of choice: 350 fen is 3.5 silver, not 3.
 static func money(fen: int) -> String:
-	var amount := absi(fen)
-	var whole := amount / Market.FEN
-	var cents := amount % Market.FEN
-	var sign_prefix := "-" if fen < 0 else ""
-	if cents == 0:
-		return "%s%d" % [sign_prefix, whole]
-	return ("%s%d.%02d" % [sign_prefix, whole, cents]).trim_suffix("0")
+	return Market.Silver.text(fen)
 
 
 static func explain_reason(reason: String) -> String:

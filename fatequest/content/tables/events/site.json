@@ -1313,7 +1313,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -40,
+              "value": -50,
               "reason": "bought-dried-bokhara-melons"
             },
             {
@@ -1324,7 +1324,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 40
+              "min": 50
             }
           }
         }
@@ -1892,7 +1892,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -180,
+              "value": -200,
               "reason": "bought-dates-at-calatu"
             },
             {
@@ -1908,7 +1908,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 180
+              "min": 200
             }
           }
         },
@@ -1991,7 +1991,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "bought-dates-on-the-plain"
             },
             {
@@ -2012,7 +2012,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           }
         },
@@ -2712,7 +2712,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -60,
+              "value": -50,
               "reason": "bought-dried-melon-spirals"
             },
             {
@@ -2734,7 +2734,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 60
+              "min": 50
             }
           }
         },
@@ -3985,13 +3985,13 @@
           "resultText": "ev.ev_cotan_b.choice_3_result",
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "bought-dye-samples"
             },
             {
@@ -4220,7 +4220,7 @@
             },
             {
               "op": "coins",
-              "value": 80,
+              "value": 100,
               "reason": "hina-paid-for-sorting-letters"
             },
             {
@@ -7738,13 +7738,13 @@
             },
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "caravan-share"
             }
           ],
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           }
         },
@@ -7759,7 +7759,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -80,
+              "value": -100,
               "reason": "a-years-provisions"
             },
             {
@@ -7775,7 +7775,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 80
+              "min": 100
             }
           }
         }
@@ -10618,13 +10618,13 @@
           "resultText": "ev.ev_tauris_c.choice_2_result",
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           },
           "effects": [
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "bought-dried-apricots-and-pistachios"
             },
             {
@@ -10731,7 +10731,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -120,
+              "value": -100,
               "reason": "offered-at-the-nestorian-church"
             },
             {
@@ -10744,7 +10744,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 120
+              "min": 100
             }
           }
         }

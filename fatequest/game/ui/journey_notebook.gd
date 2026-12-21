@@ -44,7 +44,12 @@ static func brief(main, kind: String, id: String, choice := -1) -> String:
 		var action := I18n.t(event.choices[choice].label).get_slice("，收 ", 0)
 		if action.length() <= 10 and action not in ["回街上去", "继续"] and not action.contains("《"):
 			return action
-	return title.get_slice("（", 0).split(" · ")[-1]
+	# Keep the event after a modern place name, e.g. 喀法初见 vs 喀法街谈.
+	var alias_start := title.find("（")
+	var alias_end := title.find("）")
+	if alias_start >= 0 and alias_end > alias_start:
+		title = title.left(alias_start) + title.substr(alias_end + 1)
+	return title.split(" · ")[-1]
 
 
 static func notice(main, kind: String, id: String, choice := -1) -> String:
@@ -66,9 +71,46 @@ static func receipt(main, id: String, choice: int) -> String:
 	return ""
 
 
+static func award(main) -> String:
+	var goal := Guide.goal_for(main.state, main.db)
+	if goal.get("type") not in ["network", "reach"] or not goal.has("target"):
+		return ""
+	if not main.state.flags.get("earned.wish." + goal.type + "." + goal.target, false):
+		return ""
+	return I18n.t("ui.wish.earned") % [I18n.t("ui.wish.award_" + goal.type), main._city_name(goal.target)]
+
+
+static func announce(main, text: String) -> void:
+	# Let entry scenes finish first. No extra modal, input grab or animation.
+	var banner := PanelContainer.new()
+	banner.name = "WishAward"
+	banner.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	banner.add_theme_stylebox_override("panel", Palette.panel_style())
+	var label := Panels.label(text, UiScale.body(), Palette.ink())
+	label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	banner.add_child(label)
+	main._city_view.add_child(banner)
+	# Place the notice over the illustration, clear of the purse and city actions.
+	banner.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	banner.offset_right = -24
+	banner.offset_left = banner.offset_right - minf(560, main._city_view.size.x * 0.49)
+	banner.offset_top = main._city_view._columns.offset_top + main._city_view._head.get_combined_minimum_size().y + 12
+	banner.offset_bottom = banner.offset_top
+	main.get_tree().create_timer(4.0).timeout.connect(banner.queue_free)
+
+
 static func _summary(main, row: Dictionary) -> String:
 	var title := ""
-	if row.kind == "route":
+	if row.kind in ["wish", "achievement"]:
+		if not main.db.get_record(row.source).has("coord") or not main.db.get_record(row.city).has("coord"):
+			return ""
+		if row.kind == "achievement":
+			title = I18n.t("ui.wish.award_" + row.id)
+		else:
+			title = I18n.t("ui.wish." + row.id) % main._city_name(row.source)
+	elif row.kind == "route":
 		var dest: String = main.travel.other_end(main.db.get_record(row.id), row.source)
 		if not dest.is_empty():
 			title = main._city_name(row.source) + " → " + main._city_name(dest)
@@ -115,6 +157,16 @@ static func open(main) -> void:
 	search.accessibility_name = search.placeholder_text
 	var entries := []
 	var rows := Notebook.entries(main.state, main.db)
+	# Pin the personal destination above the dated entries. A lead or a
+	# temporary city bookmark never replaces the original itinerary.
+	main._bag.erase("wish")
+	var pinned := rows.find_custom(func(row): return row.kind == "wish")
+	if pinned >= 0:
+		var wish: Dictionary = rows.pop_at(pinned)
+		var summary := _summary(main, wish)
+		if not summary.is_empty():
+			var terms: String = summary + " " + main._goal_text() + " " + I18n.t("ui.track.wish")
+			main._bag.wish = {"row":wish, "summary":summary, "search":terms}
 	# Volumes are appended at succession. Read newest first without
 	# reversing the original array (successors can start in earlier eras).
 	var volumes: Array = main.state.legacy.get("volumes", [])
@@ -161,6 +213,9 @@ static func filter_rows(main, query: String, start := 0) -> void:
 	var entries: Array = main._bag.get("entries", [])
 	var matches := 0
 	var needle := _search_term(query)
+	var wish: Dictionary = main._bag.get("wish", {})
+	if not wish.is_empty() and (needle.is_empty() or wish.search.findn(needle) >= 0):
+		_add_entry(main, list, wish, true)
 	for item in entries:
 		if not needle.is_empty() and item.search.findn(needle) == -1:
 			continue
@@ -174,25 +229,50 @@ static func filter_rows(main, query: String, start := 0) -> void:
 	if start > 0:
 		var previous: Button = main._action(list, I18n.t("ui.notebook.previous"), filter_rows.bind(main, query, start - PAGE_SIZE))
 		list.move_child(previous, 0)
-	if matches == 0:
+	if matches == 0 and list.get_child_count() == 0:
 		main._note(list, I18n.t("ui.notebook.empty" if entries.is_empty() else "ui.notebook.none"))
 	(list.get_parent() as ScrollContainer).scroll_vertical = 0
 
 
-static func _add_entry(main, list: VBoxContainer, item: Dictionary) -> void:
+static func _add_entry(main, list: VBoxContainer, item: Dictionary, pinned := false) -> void:
 	var details := VBoxContainer.new()
 	details.hide()
 	var button: Button = main._action(list, item.summary, func():
 		if details.get_child_count() == 0:
 			_read(main, details, item.row)
 		details.visible = not details.visible)
-	button.set_meta("entry", item.row.id)
+	if pinned:
+		button.set_meta("wish", item.row.source)
+	else:
+		button.set_meta("entry", item.row.id)
 	button.alignment = HORIZONTAL_ALIGNMENT_LEFT
 	list.add_child(details)
 
 
 static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 	var id: String = row.id
+	if row.kind == "achievement":
+		main._note(details, I18n.t("ui.guide.goal_connected" if id == "network" else "ui.guide.goal_arrived") % main._city_name(row.city))
+		return
+	if row.kind == "wish":
+		var target: String = row.source
+		main._note(details, I18n.t("ui.wish.intro") % [main._city_name(row.city), main._city_name(target)])
+		if row.has("archive"):
+			return
+		var earned := award(main)
+		if not earned.is_empty():
+			main._note(details, earned)
+			return
+		if id == "network":
+			if target in main.state.visited:
+				main._note(details, I18n.t("ui.wish.pending") % main._city_name(target))
+			main._note(details, I18n.t("ui.wish.contact") % main._city_name(target))
+		if main.state.pursuit.get("kind") == "wish":
+			main._note(details, I18n.t("ui.wish.current"))
+		elif main._reading_checkpoint.is_empty() and CityLife.blocked_reason(main.state).is_empty() and Guide.valid(main.state, main.db, "wish", target):
+			var follow: Button = main._action(details, I18n.t("ui.track.wish"), main._track.bind("wish", target))
+			follow.set_meta("track_wish", target)
+		return
 	if row.kind == "route":
 		var dest: String = main.travel.other_end(main.db.get_record(id), row.source)
 		main._note(details, I18n.t("ui.track.directions") % [main._city_name(row.source), main._city_name(dest)])

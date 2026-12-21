@@ -30,10 +30,13 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 	var seen := {}
 	if rows is Array:
 		for row in rows:
-			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route", "field"]:
+			if not row is Dictionary or row.get("kind") not in ["event", "lead", "soundings", "route", "field", "wish", "achievement"]:
 				continue
 			if not row.get("id") is String or row.id.is_empty() or not row.get("city") is String:
 				continue
+			if row.kind in ["wish", "achievement"]:
+				if row.id not in ["reach", "network"] or row.city.is_empty() or not row.get("source") is String or row.source.is_empty():
+					continue
 			if row.kind == "field" and not valid_field(row.id):
 				continue
 			if row.kind == "lead" and not is_opening(row.id):

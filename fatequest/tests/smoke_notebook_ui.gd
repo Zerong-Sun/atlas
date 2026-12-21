@@ -26,6 +26,8 @@ func _run() -> void:
 	I18n.load_lang("zh")
 	main._begin(main.db.get_record("cartographer"))
 	await frames()
+	check(View.brief(main, "event", "ev-caffa-entry") == "喀法初见", "arrival summary")
+	check(View.brief(main, "event", "ev-thread-caffa-view") == "喀法街谈", "street summary")
 	main._city_view.guide_button.pressed.emit()
 	main._on_dialog_choice(0)
 	await frames()
@@ -54,19 +56,23 @@ func _run() -> void:
 	var snap := SaveGame.serialize(main.state, main.clock)
 	main._open_notebook()
 	check(visible_ids() == [FIRST, "ev-zayton-entry", FIRST], "recent volumes before earlier ones")
+	var inherited := 0
 	for child in main._bag.list.get_children():
 		if child.has_meta("entry"):
 			child.pressed.emit()
 			var details: Node = main._bag.list.get_child(child.get_index()+1)
-			if child.get_index() > 0:
-				check(not details.get_children().any(func(n): return n is Button), "no tracking for inherited notes")
+			for city in ["kinsay", "zayton"]:
+				if child.text.begins_with(I18n.t("ui.track.inherited") % main._city_name(city)):
+					inherited += 1
+					check(not details.get_children().any(func(n): return n is Button), "no tracking for inherited notes")
+	check(inherited == 2, "read both inherited volumes")
 	check(SaveGame.serialize(main.state, main.clock) == snap, "archive read-only")
 	main._bag.layer.hide()
 	for day in 17:
 		main.state.notebook.append(Book.entry("event", "ev-road-22", "zayton", jdn+day, 0, "rt-kinsay-zayton"))
 	main._open_notebook()
 	check(visible_ids().size() == View.PAGE_SIZE, "long notebook paginates")
-	check(main._bag.list.get_child(0).text.contains(main._city_name("kinsay") + " → " + main._city_name("zayton")), "road direction")
+	check(button(main._bag.list, "entry", "ev-road-22").text.contains(main._city_name("kinsay") + " → " + main._city_name("zayton")), "road direction")
 	main._bag.list.get_child(-1).pressed.emit()
 	check(visible_ids().size() == 5, "last page")
 	main._bag.list.get_child(0).pressed.emit()

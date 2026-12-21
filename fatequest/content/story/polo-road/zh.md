@@ -2,7 +2,7 @@
 unit: polo-road
 lang: zh
 source: en
-source_rev: 252e180ed845
+source_rev: 3f11ce496b5e
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -60,10 +60,10 @@ stamps:
   ev.ev_road_07.choice_2_result: 969ef1456efc
   ev.road.08.title: 7afcb50aea88
   ev.road.08.body: fd0f0a9130bc
-  ev.road.08.choice.choice_0: 737e7020cbdf
-  ev.road.08.choice.choice_1: 5775d5d3234d
+  ev.road.08.choice.choice_0: 92b994e2d8f3
+  ev.road.08.choice.choice_1: 296cca24ff12
   ev.ev_road_08.choice_1_result: 5ce7e2c2770b
-  ev.ev_road_08.choice_2_result: aeaf11cc0d6d
+  ev.ev_road_08.choice_2_result: 03a33f0f87f9
   ev.road.09.title: 0d277f4e8251
   ev.road.09.body: 18a52f370d36
   ev.road.09.choice.choice_0: f6e71500f631
@@ -143,11 +143,11 @@ stamps:
   ev.ev_road_21.choice_1_result: d998abc7d8bf
   ev.ev_road_21.choice_2_result: 25555f9edd53
   ev.road.22.title: 7db90093adf9
-  ev.road.22.body: 16402bcd26b9
+  ev.road.22.body: cb4655f2fc61
   ev.road.22.choice.choice_0: 2441c31b404e
-  ev.road.22.choice.choice_1: 126059dc6e03
+  ev.road.22.choice.choice_1: 3f1e27c2df71
   ev.ev_road_22.choice_1_result: 113e4b74f613
-  ev.ev_road_22.choice_2_result: 164aea2a66d7
+  ev.ev_road_22.choice_2_result: 0607d12703e9
   ev.road.23.title: 5c6821739a74
   ev.road.23.body: 4a71e7e0c85a
   ev.road.23.choice.choice_0: f05c278805c2
@@ -461,11 +461,11 @@ stamps:
 
 ## ev.road.08.choice.choice_0
 
-付 0.7 银搭车，等他们换骡子（多一天）
+付 0.5 银搭车，等他们换骡子（多一天）
 
 ## ev.road.08.choice.choice_1
 
-替老头送杯子（多两天，得 0.3 银）
+替老头送杯子（多两天，得 0.5 银）
 
 ## ev.ev_road_08.choice_1_result
 
@@ -473,7 +473,7 @@ stamps:
 
 ## ev.ev_road_08.choice_2_result
 
-茶铺掌柜往杯里倒满水，等到地上干透也没漏一滴。她数出 0.3 银，另外递来一张回执。“有空再来。下回给你倒茶。”
+茶铺掌柜往杯里倒满水，等到地上干透也没漏一滴。她数出 0.5 银，另外递来一张回执。“有空再来。下回给你倒茶。”
 
 ## ev.road.09.title
 
@@ -799,7 +799,7 @@ stamps:
 
 哥哥拔开塞子。隔着桌子，你闻到一股芝麻香。
 
-“明天我就得把它送到驿站。谁肯绕一天路替我跑这一趟，我出零点二银。”脚夫笑出了声。“为了盏灯跑一万里？傻子才去。”
+“明天我就得把它送到驿站。谁肯绕一天路替我跑这一趟，我出半银。”脚夫笑出了声。“为了盏灯跑一万里？傻子才去。”
 
 ## ev.road.22.choice.choice_0
 
@@ -807,7 +807,7 @@ stamps:
 
 ## ev.road.22.choice.choice_1
 
-替商人送芝麻油（多走一天，得 0.2 银）
+替商人送芝麻油（多走一天，得 0.5 银）
 
 ## ev.ev_road_22.choice_1_result
 
@@ -817,7 +817,7 @@ stamps:
 
 ## ev.ev_road_22.choice_2_result
 
-驿站的厨子一把夺过小瓶，转身就往锅里倒。你赶了一天路，才明白那兄弟俩为什么笑得那么开心。厨子按约付了 0.2 银。
+驿站的厨子一把夺过小瓶，转身就往锅里倒。你赶了一天路，才明白那兄弟俩为什么笑得那么开心。厨子按约付了 0.5 银。
 
 ## ev.road.23.title
 

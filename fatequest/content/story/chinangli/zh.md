@@ -154,7 +154,7 @@ stamps:
 
 ## ev.ev_chinangli_a_followup.title
 
-谁付纤钱
+纤钱谁付
 
 ## ev.ev_chinangli_a_followup.body
 

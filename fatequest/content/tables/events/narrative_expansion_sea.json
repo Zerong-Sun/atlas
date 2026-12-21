@@ -160,7 +160,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 20,
+              "value": 50,
               "reason": "paid-for-copying-family-letter"
             }
           ]
@@ -201,7 +201,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 30,
+              "value": 50,
               "reason": "shoemaker-shared-repair-fee"
             }
           ]
@@ -334,7 +334,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 25,
+              "value": 50,
               "reason": "paid-for-sail-repair"
             }
           ]
@@ -439,7 +439,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 25,
+              "value": 50,
               "reason": "paid-for-awning-repair"
             }
           ]
@@ -467,7 +467,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 30,
+              "value": 50,
               "reason": "received-share-of-hook-repair"
             }
           ]
@@ -600,7 +600,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 25,
+              "value": 50,
               "reason": "paid-for-market-counting"
             }
           ]
@@ -687,7 +687,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": 25,
+              "value": 50,
               "reason": "paid-for-finishing-family-mat"
             }
           ]

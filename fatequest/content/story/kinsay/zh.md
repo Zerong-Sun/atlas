@@ -2,7 +2,7 @@
 unit: kinsay
 lang: zh
 source: en
-source_rev: 548200ea3684
+source_rev: 51b08b689db6
 status: translated
 translator: Codex
 notes: >
@@ -99,7 +99,7 @@ stamps:
   ev.ev_kinsay_mentor_followup.choice_3_result: 21ff0fee9d7e
   ev.ev_kinsay_consequence_b_resolution.choice_2: 31cd0ba36447
   ev.ev_kinsay_consequence_b_resolution.choice_2_result: f5d7f57d7195
-  ev.ev_kinsay_entry.choice_3_result: d096c88ae7a8
+  ev.ev_kinsay_entry.choice_3_result: 8dbcdbe0de3d
   ev.kinsay.umbrellastall.title: 420da76a2f03
   ev.kinsay.umbrellastall.body: 006bbba5fef2
   ev.kinsay.umbrellastall.choice.deliver: da3f77ad0fa6
@@ -518,7 +518,7 @@ stamps:
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-秀娘给你指了窑商的铺子。傍晚，花 145.8 银买下的一整件白瓷送到埠头。你忍不住掀盖看了一眼。好在一只鸟也没有。
+秀娘给你指了窑商的铺子。傍晚，花 146 银买下的一整件白瓷送到埠头。你忍不住掀盖看了一眼。好在一只鸟也没有。
 
 ## ev.kinsay.umbrellastall.title
 

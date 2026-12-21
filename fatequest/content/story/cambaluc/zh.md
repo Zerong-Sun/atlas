@@ -2,7 +2,7 @@
 unit: cambaluc
 lang: zh
 source: en
-source_rev: 4f358f0b10dd
+source_rev: 9dfc486424f5
 status: draft
 notes: >
   据游记中的城市风物取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/。
@@ -101,7 +101,7 @@ stamps:
   ev.ev_cambaluc_consequence_a_resolution.choice_2_result: 7561897e3a01
   ev.ev_cambaluc_consequence_b_resolution.choice_2: 7bdf4a997c86
   ev.ev_cambaluc_consequence_b_resolution.choice_2_result: 82f0fdf6df01
-  ev.ev_cambaluc_entry.choice_3_result: d8274bc4ba89
+  ev.ev_cambaluc_entry.choice_3_result: 1ff49e7d1fe7
   ev.ev_cambaluc_b.choice_2_result: c7b1eaae3e29
   ev.cambaluc.oil-lamp.title: 8f9d13235af4
   ev.cambaluc.oil-lamp.body: 8711708284a1
@@ -533,7 +533,7 @@ stamps:
 
 ## ev.ev_cambaluc_entry.choice_3_result
 
-你付了 145.8 银。卖家从早到晚，剥开一层又一层稻草，终于露出一件白瓷。“醒酒了？”你问。“早醒了。舍不得卖。”
+你付了 146 银。卖家从早到晚，剥开一层又一层稻草，终于露出一件白瓷。“醒酒了？”你问。“早醒了。舍不得卖。”
 
 ## ev.ev_cambaluc_b.choice_2_result
 

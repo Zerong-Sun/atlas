@@ -19,7 +19,7 @@ stamps:
 
 ## ev.ev_unique_sinjumatu.title
 
-谁先装
+两班脚夫争跳板
 
 ## ev.ev_unique_sinjumatu.body
 

@@ -135,6 +135,7 @@ func road_choices() -> void:
 	var s: WorldState = main.state
 	s.jdn = GameDate.from_gregorian(1291, 12, 31).jdn
 	s.coins = 0
+	s.city_life.erase("work_credit")
 	s.city = "accon"
 	s.character.archetype_id = ""
 	var road := "rt-accon-damascus"
@@ -164,7 +165,7 @@ func road_choices() -> void:
 	earn.pressed.emit()
 	earn.pressed.emit()
 	await frames()
-	check(s.coins == 146 and s.jdn == initial + 94, "two days paid once")
+	check(s.coins == 100 and s.jdn == initial + 94, "two days paid once")
 	# Exercise the reduced-motion arrival without a random event replacing
 	# the transit plate. Other cases run the natural queue and restore path.
 	for i in 30:
@@ -175,11 +176,11 @@ func road_choices() -> void:
 	ticket.pressed.emit()
 	main._travel_confirm.cancelled.emit()
 	await frames()
-	check(s.coins == 146 and s.jdn == initial + 94, "cancel without debit")
+	check(s.coins == 100 and s.jdn == initial + 94, "cancel without debit")
 	ticket.pressed.emit()
 	main._travel_confirm._confirm.pressed.emit()
 	main._travel_confirm._confirm.pressed.emit()
-	check(s.city == "damascus" and s.coins == 26, "one fare")
+	check(s.city == "damascus" and s.coins == 0, "one fare")
 	await frames()
 	check(s.active_journey.is_empty(), "no unskippable tail with motion disabled")
 	await drain()

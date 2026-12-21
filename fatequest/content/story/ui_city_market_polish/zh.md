@@ -9,7 +9,7 @@ stamps:
   ui.city.card_ready: 207b750f9f0b
   ui.city.card_repeat: 2299ea52c3d7
   ui.city.card_done: df366566e759
-  ui.market.trade_hint: b02d399e92f9
+  ui.market.trade_hint: 511807d0e1fa
   ui.market.bought: 753f56e223a8
   ui.market.sold: 9d430d99dab6
   ui.market.abandoned: 68850f2fc718
@@ -34,7 +34,7 @@ stamps:
 
 ## ui.market.trade_hint
 
-行情每十四天更新。邻市估算按今日卖一件、付一趟路费计算，途中可能变价或损货。
+每十四天换一次价。邻城利润按今天卖一件、付一次路费估算。路上可能损货，到时也可能变价。
 
 ## ui.market.bought
 

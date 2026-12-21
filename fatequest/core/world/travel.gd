@@ -1,6 +1,8 @@
 class_name Travel
 extends RefCounted
 
+const Silver = preload("res://core/econ/silver.gd")
+
 ## Resolves moving along a route: cost, time, hazards, arrival.
 
 const Stay = preload("res://core/city/city_life.gd")
@@ -113,7 +115,7 @@ func total_days(route: Dictionary, mode: String) -> int:
 func total_cost(route: Dictionary, mode: String) -> int:
 	var t := db.get_record(mode)
 	# Route cost scales with distance; the mode adds its own hire price.
-	return maxi(0, int(route.get("cost", 0)) + int(t.get("cost", 0)))
+	return Silver.price(int(route.get("cost", 0)) + int(t.get("cost", 0)))
 
 
 func total_risk(route: Dictionary, mode: String) -> int:

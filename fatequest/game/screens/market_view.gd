@@ -367,6 +367,9 @@ func _stock_row(good: Dictionary) -> Control:
 
 	var check := market.can_buy(good, _city, state, jdn)
 	var demand := _demand_note(good)
+	var order := market.order_price(_city.id, good.id)
+	if order > 0 and not state.once_fired.get("ev-order-" + _city.id, false):
+		panel.note(I18n.t("ui.market.contract") % Panels.money(order))
 	var sub := "" if _gallery else demand
 	var money := Panels.money(check.price)
 	var bulk := int(good.get("bulk",1))
@@ -522,6 +525,8 @@ func _restore_trade_focus(gid: String, action: String, revision: int) -> void:
 ## Same-frame presses, including a stale button signal after refresh, cannot
 ## buy a second unit. Intentional purchases on later frames stay immediate.
 func _begin_trade(good: Dictionary, feedback_key: String) -> bool:
+	if not is_visible_in_tree() or state.city != _city.id or jdn != state.jdn:
+		return false
 	var frame := Engine.get_process_frames()
 	if frame == _last_trade_frame or not _pending.is_empty():
 		return false

@@ -286,7 +286,7 @@ stamps:
 
 ## ev.road.geomancy_counsel.title
 
-没吹散的沙
+墙根的细沙
 
 ## ev.road.geomancy_counsel.body
 

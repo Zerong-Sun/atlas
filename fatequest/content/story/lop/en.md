@@ -47,11 +47,11 @@ Hire Arslan for 2 silver
 
 ## ev.lop.caravanserai.choice.provision
 
-Buy provisions only (0.8 silver)
+Buy provisions only (1 silver)
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-Pay 1.2 silver and wait eight days for the next caravan
+Pay 1 silver and wait eight days for the next caravan
 
 ## ev.lop.caravanserai.title
 
@@ -373,7 +373,7 @@ Ask Tuma to read the old inscription
 
 ## ev.ev_lop_shrine_followup.choice_2
 
-Spend another 0.3 silver to light both pairs
+Spend another 0.5 silver to light both pairs
 
 ## ev.ev_lop_shrine_followup.choice_2_result
 
@@ -445,11 +445,11 @@ Saran pushes a waterskin under water. Bubbles stream up. Three stoppers later th
 
 ## ev.lop.stopper.choice.deliver
 
-Pinch the seam, patch it and deliver it (earn 0.8 silver)
+Pinch the seam, patch it and deliver it (earn 1 silver)
 
 ## ev.lop.stopper.result.deliver
 
-Silence. Saran grins and threads a needle. At the orchard the owner pays you 0.8 silver for the delivery.
+Silence. Saran grins and threads a needle. At the orchard the owner pays you 1 silver for the delivery.
 
 ## ev.lop.stopper.choice.learn
 

@@ -189,7 +189,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -190,
+              "value": -200,
               "reason": "unique-site-cachanfu"
             },
             {
@@ -206,7 +206,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 190
+              "min": 200
             }
           }
         }
@@ -343,7 +343,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -180,
+              "value": -200,
               "reason": "unique-site-chinghianfu"
             },
             {
@@ -355,7 +355,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 180
+              "min": 200
             }
           }
         }
@@ -415,7 +415,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -240,
+              "value": -250,
               "reason": "unique-site-chinginju"
             },
             {
@@ -432,7 +432,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 240
+              "min": 250
             }
           }
         }
@@ -496,7 +496,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -180,
+              "value": -200,
               "reason": "unique-site-coigangiu"
             },
             {
@@ -513,7 +513,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 180
+              "min": 200
             }
           }
         }
@@ -568,7 +568,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -260,
+              "value": -250,
               "reason": "unique-site-coiganju"
             },
             {
@@ -587,7 +587,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 260
+              "min": 250
             }
           }
         }
@@ -645,7 +645,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -160,
+              "value": -150,
               "reason": "unique-site-etzina"
             },
             {
@@ -662,7 +662,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 160
+              "min": 150
             }
           }
         }
@@ -703,7 +703,7 @@
             },
             {
               "op": "coins",
-              "value": 220,
+              "value": 200,
               "reason": "unique-site-fuju"
             },
             {
@@ -803,7 +803,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -190,
+              "value": -200,
               "reason": "unique-site-linju"
             },
             {
@@ -814,7 +814,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 190
+              "min": 200
             }
           }
         }
@@ -937,7 +937,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -230,
+              "value": -250,
               "reason": "unique-site-nanghin"
             },
             {
@@ -950,7 +950,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 230
+              "min": 250
             }
           }
         }
@@ -1085,7 +1085,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -190,
+              "value": -200,
               "reason": "unique-site-sindafu"
             },
             {
@@ -1102,7 +1102,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 190
+              "min": 200
             }
           }
         }
@@ -1220,7 +1220,7 @@
             },
             {
               "op": "coins",
-              "value": 190,
+              "value": 200,
               "reason": "unique-site-tiju"
             },
             {
@@ -1243,7 +1243,7 @@
           "effects": [
             {
               "op": "coins",
-              "value": -180,
+              "value": -200,
               "reason": "unique-site-tiju"
             },
             {
@@ -1260,7 +1260,7 @@
           ],
           "needs": {
             "coins": {
-              "min": 180
+              "min": 200
             }
           }
         }

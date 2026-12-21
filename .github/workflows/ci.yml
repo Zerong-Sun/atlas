@@ -143,7 +143,7 @@ jobs:
           set -eo pipefail
           logs=$(mktemp -d)
           python3 tools/lore/handoff_inquiry.py
-          for test in test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
+          for test in test_silver test_ports smoke_journey_wish test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
             smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
             test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
             test_passage_plan smoke_p1_exploration; do

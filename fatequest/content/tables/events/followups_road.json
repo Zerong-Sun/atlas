@@ -245,13 +245,13 @@
             },
             {
               "op": "coins",
-              "value": -20,
+              "value": -50,
               "reason": "paid-inn-and-fodder"
             }
           ],
           "needs": {
             "coins": {
-              "min": 20
+              "min": 50
             }
           }
         },

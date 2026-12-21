@@ -67,7 +67,7 @@ func play(first: String, second: String, finished: bool) -> void:
 	check(not Case.act(state, executor, "checked"), "do not settle twice")
 	check(Case.act(state, executor, second), "other proof remains accessible")
 	check(state.leads.has(Case.LEAD) != finished, "only suggest an unopened story")
-	check(state.coins == 10000 - 4 * 1383, "only paid fares")
+	check(state.coins == 10000 - 4 * 1400, "only paid fares")
 	sail(state, "sofala")
 	check(Case.act(state, executor, "report"), "report back")
 	check(not Case.act(restore(state), executor, "report"), "no duplicate delivery")

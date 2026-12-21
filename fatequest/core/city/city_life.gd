@@ -2,6 +2,7 @@ class_name CityLife
 extends RefCounted
 
 ## Quotes are pure; only EffectExecutor commits employment, loans and retirement.
+const Silver = preload("res://core/econ/silver.gd")
 const TEAM_PAY := 1800
 const MONTHS := [1, 3, 6, 12, 24]
 const PRINCIPAL := 10000
@@ -79,18 +80,26 @@ static func work_history(state: WorldState) -> Array:
 	return state.city_life.get("work_history", [])
 
 
-## Casual work includes board. Use a fixed 30-day rate, round down once,
-## and reserve reputation gains for full employment contracts.
+## Carry the fractional part of accrued pay between shifts. Splitting a
+## thirty-day job into daily jobs must neither lose nor mint money.
+const PAY_STEP := 30 * Silver.STEP
+
+
+static func _credit(state: WorldState) -> int:
+	return clampi(int(state.city_life.get("work_credit", 0)), 0, PAY_STEP - 1)
+
+
 static func day_quote(state: WorldState, days: int, team := false) -> Dictionary:
 	if days < 1 or days > 366 or not blocked_reason(state).is_empty():
 		return {}
 	var job: Dictionary = {"id":"team", "pay":TEAM_PAY} if team else jobs(state)[0]
+	var earned := int(job.pay) * days + _credit(state)
 	return {"city": state.city, "start_jdn": state.jdn, "job": job.id, "days": days,
-		"months": 0, "reputation": 0, "income": int(job.pay) * days / 30}
+		"months": 0, "reputation": 0, "income": earned / PAY_STEP * Silver.STEP, "credit": earned % PAY_STEP}
 
 
-static func days_to_earn(state: WorldState, amount: int) -> int:
+static func days_to_earn(state: WorldState, amount: int, team := false) -> int:
 	if amount <= 0:
 		return 0
-	var pay := int(jobs(state)[0].pay)
-	return (amount * 30 + pay - 1) / pay
+	var pay := TEAM_PAY if team else int(jobs(state)[0].pay)
+	return (Silver.up(amount) * 30 - _credit(state) + pay - 1) / pay

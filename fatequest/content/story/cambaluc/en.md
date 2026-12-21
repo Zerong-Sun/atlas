@@ -140,7 +140,7 @@ Everyone you meet on the day’s walk calls her Auntie. Back at the inn, a grain
 
 ## ev.ev_cambaluc_entry.choice_3_result
 
-You pay 145.8 silver. It takes the seller all day to unwrap one piece of white porcelain. “Sober now?” you ask. “Hours ago. I hate to part with it.”
+You pay 146 silver. It takes the seller all day to unwrap one piece of white porcelain. “Sober now?” you ask. “Hours ago. I hate to part with it.”
 
 ## ev.ev_cambaluc_mentor_iching.choice_1_result
 
