@@ -2,7 +2,7 @@
 unit: badashan
 lang: zh
 source: en
-source_rev: 27f14f14182f
+source_rev: ea6c569f9c69
 status: translated
 translator: 人工校译
 notes: >
@@ -37,7 +37,7 @@ stamps:
   ev.ev_badashan_b.choice_2_result: a4a0791bf4fa
   ev.ev_badashan_b.choice_3_result: eb9216371dcd
   ev.ev_badashan_a_followup.title: c60f33bd8bb8
-  ev.ev_badashan_a_followup.body: 2fdea1653e54
+  ev.ev_badashan_a_followup.body: 63e554db5256
   ev.ev_badashan_a_followup.choice_1: 9e8118fe5fa4
   ev.ev_badashan_a_followup.choice_1_result: 915389016544
   ev.ev_badashan_a_followup.choice_2: d228751ca8c3
@@ -172,7 +172,7 @@ stamps:
 
 ## ev.ev_badashan_a_followup.body
 
-牙人写下“一包青金，一百三十五银”，忽然瞥见摊主那双蓝手，一把捂住账本。
+牙人写下“上等青金一包”，忽然瞥见摊主那双蓝手，一把捂住账本。
 
 “且慢，我得再看一眼成色。你要买这一包，还是来问过关的价？”
 

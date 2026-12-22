@@ -91,7 +91,7 @@ You climb the wall and wait for a lull to free the sheet from a crack. The guard
 
 ## ev.ev_calatu_a.choice_2_result
 
-The sack on board costs a hundred and twenty silver, tied tight against the wind. A guard finds the manifest on the wall and tosses it down wrapped round a stone.
+The sack on board is yours, tied tight against the wind. A guard finds the manifest on the wall and tosses it down wrapped round a stone.
 
 ## ev.ev_calatu_a.choice_3_result
 
@@ -115,7 +115,7 @@ Margin price
 
 ## ev.ev_calatu_a_followup.body
 
-The captain pins down the manifest with last night’s sack. “There it is. A hundred and eight silver. This one’s still off the books. Any takers? Hold the paper down once you’ve read it.”
+The captain pins down the manifest with last night’s sack. “There. One sack left aboard. This one’s still off the books. Any takers? Hold the paper down once you’ve read it.”
 
 ## ev.ev_calatu_a_followup.choice_1
 

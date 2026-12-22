@@ -14,20 +14,11 @@ func run() -> bool:
 	var market_event := db.get_record("ev-tauris-entry")
 	var bargain_index := -1
 	var bargain_price := 0
-	var market_choices: Array = market_event.get("choices", [])
-	for i in market_choices.size():
-		var has_steel := false
-		var price := 0
-		for effect in market_choices[i].get("effects", []):
-			if String(effect.get("op", "")) == "goods" \
-					and String(effect.get("id", "")) == "damascus-steel":
-				has_steel = true
-			if String(effect.get("op", "")) == "coins" \
-					and int(effect.get("value", 0)) < 0:
-				price = -int(effect["value"])
-		if has_steel:
+	var options := machine.choice_states(market_event, trader)
+	for i in options.size():
+		if options[i].choice.get("purchase", {}).get("id") == "damascus-steel":
 			bargain_index = i
-			bargain_price = price
+			bargain_price = options[i].choice.offer.total
 			break
 	_check(bargain_index >= 0 and bargain_price > 0,
 		"Tauris steel bargain retains a real price")
@@ -80,10 +71,11 @@ func run() -> bool:
 	var silk_event := db.get_record("ev-unique-cacanfu")
 	var silk_buyer := WorldState.new()
 	silk_buyer.city = "cacanfu"
-	silk_buyer.coins = 8999
+	var silk_price: int = machine.choice_states(silk_event, silk_buyer)[1].choice.offer.total
+	silk_buyer.coins = silk_price - 50
 	_check(not bool(machine.choice_states(silk_event, silk_buyer)[1].enabled),
 		"a city silk purchase is gated below its full price")
-	silk_buyer.coins = 9000
+	silk_buyer.coins = silk_price
 	var silk_result := machine.choose(silk_event, 1, silk_buyer, rng)
 	_check(silk_result.resolved and silk_buyer.coins == 0
 		and int(silk_buyer.goods.get("silk", 0)) == 1,

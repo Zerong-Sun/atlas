@@ -120,18 +120,11 @@
         {
           "label": "ev.aden.a.choice.buy-pepper",
           "resultText": "ev.ev_aden_a.choice_2_result",
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-malabar-pepper"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-malabar-pepper"
-            },
             {
               "op": "codex",
               "value": "cx-aden",
@@ -142,12 +135,7 @@
               "value": "ev-aden-a-followup",
               "reason": "aden-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.aden.a.choice.ask-routes",
@@ -223,29 +211,17 @@
         {
           "label": "ev.aden.b.choice.pay-frankincense",
           "resultText": "ev.ev_aden_b.choice_2_result",
+          "purchase": {
+            "id": "frankincense",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "paid-harbour-fee-and-bought-frankincense"
-            },
-            {
-              "op": "goods",
-              "id": "frankincense",
-              "value": 1,
-              "reason": "bought-frankincense-at-the-mole"
-            },
             {
               "op": "reveal_map",
               "value": "esher",
               "reason": "somali-trader-named-the-red-sea-road"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.aden.b.choice.listen-prayer",
@@ -518,18 +494,11 @@
         {
           "label": "ev.badashan.a.choice.buy-lapis",
           "resultText": "ev.ev_badashan_a.choice_2_result",
+          "purchase": {
+            "id": "lapis",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-raw-lapis-lazuli"
-            },
-            {
-              "op": "goods",
-              "id": "lapis",
-              "value": 1,
-              "reason": "bought-raw-lapis-lazuli"
-            },
             {
               "op": "reveal_map",
               "value": "balc",
@@ -540,12 +509,7 @@
               "value": "ev-badashan-a-followup",
               "reason": "badashan-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.badashan.a.choice.ask-mines",
@@ -653,29 +617,17 @@
         {
           "label": "ev.badashan.b.choice.buy-ruby",
           "resultText": "ev.ev_badashan_b.choice_3_result",
+          "purchase": {
+            "id": "balas-ruby",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-a-balas-ruby"
-            },
-            {
-              "op": "goods",
-              "id": "balas-ruby",
-              "value": 1,
-              "reason": "bought-a-balas-ruby"
-            },
             {
               "op": "codex",
               "value": "cx-badashan",
               "reason": "held-a-stone-from-syghinan"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -792,46 +744,20 @@
         {
           "label": "ev.balc.b.choice.lapis",
           "resultText": "ev.ev_balc_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "lapis",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-raw-lapis-lazuli"
-            },
-            {
-              "op": "goods",
-              "id": "lapis",
-              "value": 1,
-              "reason": "bought-raw-lapis-lazuli"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.balc.b.choice.ruby",
           "resultText": "ev.ev_balc_b.choice_2_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "balas-ruby",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-a-balas-ruby"
-            },
-            {
-              "op": "goods",
-              "id": "balas-ruby",
-              "value": 1,
-              "reason": "bought-a-balas-ruby"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.balc.b.choice.talk_traders",
@@ -997,23 +923,11 @@
         {
           "label": "ev.baldacum.a.choice.treasure",
           "resultText": "ev.ev_baldacum_a.choice_2_result",
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
+          "purchase": {
+            "id": "damascus-steel",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "bribes-in-the-ruins"
-            },
-            {
-              "op": "goods",
-              "id": "damascus-steel",
-              "value": 1,
-              "reason": "found-a-blade-in-the-treasure-rubble"
-            },
             {
               "op": "codex",
               "value": "cx-baldacum",
@@ -1068,24 +982,11 @@
         {
           "label": "ev.baldacum.b.choice.brocade",
           "resultText": "ev.ev_baldacum_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "baghdad-brocade",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-baghdad-brocade"
-            },
-            {
-              "op": "goods",
-              "id": "baghdad-brocade",
-              "value": 1,
-              "reason": "bought-baghdad-brocade"
-            },
-
             {
               "op": "queue_event",
               "value": "ev-baldacum-b-followup",
@@ -1481,18 +1382,11 @@
         {
           "label": "ev.cail.a.choice.buy_charger",
           "resultText": "ev.ev_cail_a.choice_2_result",
+          "purchase": {
+            "id": "arabian-horse",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -18000,
-              "reason": "bought-an-arabian-charger"
-            },
-            {
-              "op": "goods",
-              "id": "arabian-horse",
-              "value": 1,
-              "reason": "bought-an-arabian-charger"
-            },
             {
               "op": "codex",
               "value": "cx-cail",
@@ -1503,12 +1397,7 @@
               "value": "ev-cail-a-followup",
               "reason": "cail-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 18000
-            }
-          }
+          ]
         },
         {
           "label": "ev.cail.a.choice.ask_routes",
@@ -1604,18 +1493,11 @@
         {
           "label": "ev.cail.b.choice.buy_cotton",
           "resultText": "ev.ev_cail_b.choice_3_result",
+          "purchase": {
+            "id": "cotton-cloth",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-cotton-cloth-at-cail"
-            },
-            {
-              "op": "goods",
-              "id": "cotton-cloth",
-              "value": 1,
-              "reason": "bought-cotton-cloth-at-cail"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -1623,12 +1505,7 @@
               "id": "india",
               "reason": "traded-at-the-harbour-fair"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -1708,23 +1585,11 @@
         {
           "label": "ev.cail.battuta_a.choice.ruby",
           "resultText": "ev.ev_cail_battuta_a.choice_3_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "balas-ruby",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-a-ruby-sold-by-the-islanders"
-            },
-            {
-              "op": "goods",
-              "id": "balas-ruby",
-              "value": 1,
-              "reason": "bought-a-ruby-sold-by-the-islanders"
-            },
             {
               "op": "flag",
               "value": "fl-cail-battuta-told",
@@ -1787,18 +1652,11 @@
         {
           "label": "ev.calatu.a.choice.buy_pepper",
           "resultText": "ev.ev_calatu_a.choice_2_result",
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -12000,
-              "reason": "bought-pepper-at-calatu"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-pepper-at-calatu"
-            },
             {
               "op": "codex",
               "value": "cx-calatu",
@@ -1809,12 +1667,7 @@
               "value": "ev-calatu-a-followup",
               "reason": "calatu-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 12000
-            }
-          }
+          ]
         },
         {
           "label": "ev.calatu.a.choice.count_ships",
@@ -2130,18 +1983,11 @@
         {
           "label": "ev.camadi.b.choice.buy_cotton",
           "resultText": "ev.ev_camadi_b.choice_3_result",
+          "purchase": {
+            "id": "cotton-cloth",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-cotton-on-the-plain"
-            },
-            {
-              "op": "goods",
-              "id": "cotton-cloth",
-              "value": 1,
-              "reason": "bought-cotton-on-the-plain"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -2149,12 +1995,7 @@
               "id": "west_asia",
               "reason": "traded-on-the-descent"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -2312,23 +2153,11 @@
         {
           "label": "ev.cambaluc.b.choice.silk",
           "resultText": "ev.ev_cambaluc_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-silk-at-cambaluc-price"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-silk-at-cambaluc-price"
-            },
             {
               "op": "codex",
               "value": "cx-cambaluc",
@@ -2514,18 +2343,11 @@
         {
           "label": "ev.campichu.a.choice.caravan",
           "resultText": "ev.ev_campichu_a.choice_2_result",
+          "purchase": {
+            "id": "tea",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-tea-from-desert-traders"
-            },
-            {
-              "op": "goods",
-              "id": "tea",
-              "value": 1,
-              "reason": "bought-tea-from-desert-traders"
-            },
             {
               "op": "codex",
               "value": "cx-campichu",
@@ -2536,12 +2358,7 @@
               "value": "ev-campichu-a-followup",
               "reason": "campichu-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.campichu.a.choice.pass",
@@ -2991,23 +2808,11 @@
         {
           "label": "ev.cascar.b.choice.carpet",
           "resultText": "ev.ev_cascar_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 11600
-            }
+          "purchase": {
+            "id": "persian-carpet",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -11600,
-              "reason": "bought-a-cascar-carpet"
-            },
-            {
-              "op": "goods",
-              "id": "persian-carpet",
-              "value": 1,
-              "reason": "bought-a-cascar-carpet"
-            },
             {
               "op": "sticker",
               "value": "st-cascar-carpet",
@@ -3219,18 +3024,11 @@
         {
           "label": "ev.chamba.a.choice.buy_sandalwood",
           "resultText": "ev.ev_chamba_a.choice_3_result",
+          "purchase": {
+            "id": "sandalwood",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "paid-for-one-full-lot-of-goods"
-            },
-            {
-              "op": "goods",
-              "id": "sandalwood",
-              "value": 1,
-              "reason": "bought-sandalwood-at-chamba"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -3238,12 +3036,7 @@
               "id": "maritime_asia",
               "reason": "traded-at-the-chamba-harbour"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -3302,18 +3095,11 @@
         {
           "label": "ev.chamba.b.choice.buy_pepper",
           "resultText": "ev.ev_chamba_b.choice_2_result",
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "paid-for-one-full-lot-of-goods"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-pepper-at-chamba"
-            },
             {
               "op": "codex",
               "value": "cx-chamba",
@@ -3324,12 +3110,7 @@
               "value": "ev-chamba-b-followup",
               "reason": "chamba-b-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.chamba.b.choice.ask_sea_road",
@@ -3656,18 +3437,11 @@
         {
           "label": "ev.chinangli.a.choice.silk",
           "resultText": "ev.ev_chinangli_a.choice_2_result",
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-silk-at-the-river-quay"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-silk-at-the-river-quay"
-            },
             {
               "op": "reveal_map",
               "value": "cacanfu",
@@ -3678,12 +3452,7 @@
               "value": "ev-chinangli-a-followup",
               "reason": "chinangli-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.chinangli.a.choice.spice",
@@ -3752,18 +3521,11 @@
         {
           "label": "ev.chinangli.b.choice.porcelain",
           "resultText": "ev.ev_chinangli_b.choice_2_result",
+          "purchase": {
+            "id": "porcelain",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-porcelain-with-paper-money"
-            },
-            {
-              "op": "goods",
-              "id": "porcelain",
-              "value": 1,
-              "reason": "bought-porcelain-with-paper-money"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -3771,12 +3533,7 @@
               "id": "china",
               "reason": "paid-in-the-khans-currency"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.chinangli.b.choice.clerks",
@@ -3864,24 +3621,11 @@
         {
           "label": "ev.cotan.a.choice.jade",
           "resultText": "ev.ev_cotan_a.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-mutton-fat-jade"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-mutton-fat-jade"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.cotan.a.choice.wade",
@@ -3940,24 +3684,11 @@
         {
           "label": "ev.cotan.b.choice.silk",
           "resultText": "ev.ev_cotan_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-a-bolt-of-cotan-silk"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-a-bolt-of-cotan-silk"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.cotan.b.choice.weave",
@@ -4427,29 +4158,17 @@
         {
           "label": "ev.esher.a.choice.buy_horse",
           "resultText": "ev.ev_esher_a.choice_3_result",
+          "purchase": {
+            "id": "arabian-horse",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -16000,
-              "reason": "bought-a-horse-at-esher"
-            },
-            {
-              "op": "goods",
-              "id": "arabian-horse",
-              "value": 1,
-              "reason": "bought-a-horse-at-esher"
-            },
             {
               "op": "codex",
               "value": "cx-esher",
               "reason": "noted-the-charger-export"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 16000
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -4480,29 +4199,17 @@
         {
           "label": "ev.esher.b.choice.buy_frankincense",
           "resultText": "ev.ev_esher_b.choice_1_result",
+          "purchase": {
+            "id": "frankincense",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-frankincense-at-esher"
-            },
-            {
-              "op": "goods",
-              "id": "frankincense",
-              "value": 1,
-              "reason": "bought-frankincense-at-esher"
-            },
             {
               "op": "codex",
               "value": "cx-esher",
               "reason": "learned-the-incense-monopoly"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.esher.b.choice.buy_dates",
@@ -6581,24 +6288,11 @@
         {
           "label": "ev.java-major.battuta_a.choice.aloes",
           "resultText": "ev.ev_java_major_battuta_a.choice_2_result",
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
+          "purchase": {
+            "id": "aloeswood",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "paid-for-one-lot-of-aloeswood"
-            },
-            {
-              "op": "goods",
-              "id": "aloeswood",
-              "value": 1,
-              "reason": "bought-one-lot-of-aloeswood"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.java-major.battuta_a.choice.army",
@@ -6667,18 +6361,11 @@
         {
           "label": "ev.kenjanfu.a.choice.silk",
           "resultText": "ev.ev_kenjanfu_a.choice_2_result",
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-raw-silk-at-the-cocoon-market"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-raw-silk-at-the-cocoon-market"
-            },
             {
               "op": "reveal_map",
               "value": "egrigaia",
@@ -6689,12 +6376,7 @@
               "value": "ev-kenjanfu-a-followup",
               "reason": "kenjanfu-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.kenjanfu.a.choice.watch",
@@ -6763,18 +6445,11 @@
         {
           "label": "ev.kenjanfu.b.choice.lacquer",
           "resultText": "ev.ev_kenjanfu_b.choice_2_result",
+          "purchase": {
+            "id": "lacquerware",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-lacquerware-in-the-industrial-quarter"
-            },
-            {
-              "op": "goods",
-              "id": "lacquerware",
-              "value": 1,
-              "reason": "bought-lacquerware-in-the-industrial-quarter"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -6782,12 +6457,7 @@
               "id": "kenjanfu",
               "reason": "dealt-with-the-workshop-masters"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.kenjanfu.b.choice.palace",
@@ -6856,18 +6526,11 @@
         {
           "label": "ev.kerman.a.choice.buy-turquoise",
           "resultText": "ev.ev_kerman_a.choice_2_result",
+          "purchase": {
+            "id": "turquoise",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-rough-turquoise"
-            },
-            {
-              "op": "goods",
-              "id": "turquoise",
-              "value": 1,
-              "reason": "bought-rough-turquoise"
-            },
             {
               "op": "codex",
               "value": "cx-kerman",
@@ -6878,12 +6541,7 @@
               "value": "ev-kerman-a-followup",
               "reason": "kerman-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.kerman.a.choice.ask-roads",
@@ -6953,57 +6611,33 @@
         {
           "label": "ev.kerman.b.choice.buy-silk",
           "resultText": "ev.ev_kerman_b.choice_2_result",
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-embroidered-silk"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-embroidered-silk"
-            },
             {
               "op": "fate",
               "id": "rapport",
               "value": 1,
               "reason": "brought-a-kerman-gift"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.kerman.b.choice.visit-mews",
           "resultText": "ev.ev_kerman_b.choice_3_result",
+          "purchase": {
+            "id": "hunting-falcon",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-a-kerman-falcon"
-            },
-            {
-              "op": "goods",
-              "id": "hunting-falcon",
-              "value": 1,
-              "reason": "bought-a-kerman-falcon"
-            },
             {
               "op": "reveal_map",
               "value": "camadi",
               "reason": "falconers-named-the-eastern-pass"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -7189,18 +6823,11 @@
         {
           "label": "ev.keshimur.b.choice.buy_turquoise",
           "resultText": "ev.ev_keshimur_b.choice_3_result",
+          "purchase": {
+            "id": "turquoise",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-turquoise-at-keshimur"
-            },
-            {
-              "op": "goods",
-              "id": "turquoise",
-              "value": 1,
-              "reason": "bought-turquoise-at-keshimur"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -7208,12 +6835,7 @@
               "id": "central_asia",
               "reason": "traded-in-the-mountain-market"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -7339,23 +6961,11 @@
         {
           "label": "ev.kinsay.b.choice.pepper",
           "resultText": "ev.ev_kinsay_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 21600
-            }
+          "purchase": {
+            "id": "pepper",
+            "quantity": 2
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -21600,
-              "reason": "bought-pepper-at-kinsay"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 2,
-              "reason": "bought-pepper-at-kinsay"
-            },
             {
               "op": "codex",
               "value": "cx-kinsay",
@@ -7625,23 +7235,11 @@
         {
           "label": "ev.lop.bazaar.choice.buy_jade",
           "resultText": "ev.ev_lop_bazaar.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-river-jade"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-river-jade"
-            },
             {
               "op": "sticker",
               "value": "st-lop-jade",
@@ -8106,18 +7704,11 @@
         {
           "label": "ev.melibar.a.choice.buy-pepper",
           "resultText": "ev.ev_melibar_a.choice_2_result",
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-pepper-at-melibar"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-pepper-at-melibar"
-            },
             {
               "op": "reveal_map",
               "value": "cail",
@@ -8128,12 +7719,7 @@
               "value": "ev-melibar-a-followup",
               "reason": "melibar-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.melibar.a.choice.ask-south",
@@ -8226,30 +7812,18 @@
         {
           "label": "ev.melibar.b.choice.buy-pearls",
           "resultText": "ev.ev_melibar_b.choice_3_result",
+          "purchase": {
+            "id": "pearls",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-pearls-at-melibar"
-            },
-            {
-              "op": "goods",
-              "id": "pearls",
-              "value": 1,
-              "reason": "bought-pearls-at-melibar"
-            },
             {
               "op": "fate",
               "id": "rapport",
               "value": 1,
               "reason": "traded-with-a-shrine-pilgrim"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -8301,23 +7875,11 @@
         {
           "label": "ev.melibar.battuta_a.choice.trade",
           "resultText": "ev.ev_melibar_battuta_a.choice_2_result",
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "paid-the-harbour-merchant-for-pepper"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-a-full-sack-of-pepper"
-            },
             {
               "op": "flag",
               "value": "fl-melibar-battuta-told",
@@ -8506,23 +8068,11 @@
         {
           "label": "ev.ormus.b.choice.pepper",
           "resultText": "ev.ev_ormus_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 15000
-            }
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -15000,
-              "reason": "bought-pepper-at-monsoon-price"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-pepper-at-monsoon-price"
-            },
             {
               "op": "codex",
               "value": "cx-ormus",
@@ -8800,18 +8350,11 @@
         {
           "label": "ev.saianfu.a.choice.silk",
           "resultText": "ev.ev_saianfu_a.choice_2_result",
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-fine-silk-at-saianfu"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-fine-silk-at-saianfu"
-            },
             {
               "op": "reveal_map",
               "value": "cachanfu",
@@ -8822,12 +8365,7 @@
               "value": "ev-saianfu-a-followup",
               "reason": "saianfu-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.saianfu.a.choice.magistrates",
@@ -8896,18 +8434,11 @@
         {
           "label": "ev.saianfu.b.choice.ginger",
           "resultText": "ev.ev_saianfu_b.choice_2_result",
+          "purchase": {
+            "id": "ginger",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-ginger-at-saianfu"
-            },
-            {
-              "op": "goods",
-              "id": "ginger",
-              "value": 1,
-              "reason": "bought-ginger-at-saianfu"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -8915,12 +8446,7 @@
               "id": "china",
               "reason": "bought-at-the-noble-market"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.saianfu.b.choice.walls",
@@ -9087,23 +8613,11 @@
         {
           "label": "ev.samarcanda.b.choice.paper",
           "resultText": "ev.ev_samarcanda_b.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
+          "purchase": {
+            "id": "paper",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-samarcand-paper"
-            },
-            {
-              "op": "goods",
-              "id": "paper",
-              "value": 1,
-              "reason": "bought-samarcand-paper"
-            },
             {
               "op": "sticker",
               "value": "st-samarcanda-paper",
@@ -9361,18 +8875,11 @@
         {
           "label": "ev.siju.a.choice.sugar",
           "resultText": "ev.ev_siju_a.choice_2_result",
+          "purchase": {
+            "id": "sugar",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-sugar-at-siju"
-            },
-            {
-              "op": "goods",
-              "id": "sugar",
-              "value": 1,
-              "reason": "bought-sugar-at-siju"
-            },
             {
               "op": "reveal_map",
               "value": "coigangiu",
@@ -9383,12 +8890,7 @@
               "value": "ev-siju-a-followup",
               "reason": "siju-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.siju.a.choice.grain",
@@ -9464,30 +8966,18 @@
         {
           "label": "ev.siju.b.choice.paper-money",
           "resultText": "ev.ev_siju_b.choice_2_result",
+          "purchase": {
+            "id": "paper-money",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-paper-money-near-the-cremation-ground"
-            },
-            {
-              "op": "goods",
-              "id": "paper-money",
-              "value": 1,
-              "reason": "bought-paper-money-near-the-cremation-ground"
-            },
             {
               "op": "fate",
               "id": "rapport",
               "value": 1,
               "reason": "spoke-with-a-funeral-clerk"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.siju.b.choice.ask",
@@ -9561,18 +9051,11 @@
         {
           "label": "ev.sinju.a.choice.tea",
           "resultText": "ev.ev_sinju_a.choice_2_result",
+          "purchase": {
+            "id": "tea",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-tea-from-a-river-bargeman"
-            },
-            {
-              "op": "goods",
-              "id": "tea",
-              "value": 1,
-              "reason": "bought-tea-from-a-river-bargeman"
-            },
             {
               "op": "reveal_map",
               "value": "nanghin",
@@ -9583,12 +9066,7 @@
               "value": "ev-sinju-a-followup",
               "reason": "sinju-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.sinju.a.choice.toll",
@@ -9657,18 +9135,11 @@
         {
           "label": "ev.sinju.b.choice.porcelain",
           "resultText": "ev.ev_sinju_b.choice_2_result",
+          "purchase": {
+            "id": "porcelain",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-porcelain-at-sinju"
-            },
-            {
-              "op": "goods",
-              "id": "porcelain",
-              "value": 1,
-              "reason": "bought-porcelain-at-sinju"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -9676,12 +9147,7 @@
               "id": "sinju",
               "reason": "traded-on-the-busy-quay"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.sinju.b.choice.harbour",
@@ -9755,18 +9221,11 @@
         {
           "label": "ev.suju.a.choice.silk",
           "resultText": "ev.ev_suju_a.choice_2_result",
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -15000,
-              "reason": "bought-gold-brocade-at-suju"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-gold-brocade-at-suju"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -9779,12 +9238,7 @@
               "value": "ev-suju-a-followup",
               "reason": "suju-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 15000
-            }
-          }
+          ]
         },
         {
           "label": "ev.suju.a.choice.circuit",
@@ -9858,30 +9312,18 @@
         {
           "label": "ev.suju.b.choice.rhubarb",
           "resultText": "ev.ev_suju_b.choice_2_result",
+          "purchase": {
+            "id": "rhubarb",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-rhubarb-in-the-canal-gardens"
-            },
-            {
-              "op": "goods",
-              "id": "rhubarb",
-              "value": 1,
-              "reason": "bought-rhubarb-in-the-canal-gardens"
-            },
             {
               "op": "fate",
               "id": "rapport",
               "value": 1,
               "reason": "spoke-with-a-wealthy-merchant"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.suju.b.choice.bridges",
@@ -9956,18 +9398,11 @@
         {
           "label": "ev.taican.a.choice.buy_cotton",
           "resultText": "ev.ev_taican_a.choice_2_result",
+          "purchase": {
+            "id": "cotton-cloth",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-cotton-at-taican"
-            },
-            {
-              "op": "goods",
-              "id": "cotton-cloth",
-              "value": 1,
-              "reason": "bought-cotton-at-taican"
-            },
             {
               "op": "reputation",
               "value": 1,
@@ -9980,12 +9415,7 @@
               "value": "ev-taican-a-followup",
               "reason": "taican-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.taican.a.choice.ask_balc",
@@ -10037,29 +9467,17 @@
         {
           "label": "ev.taican.b.choice.buy_salt",
           "resultText": "ev.ev_taican_b.choice_1_result",
+          "purchase": {
+            "id": "salt",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-taican-salt"
-            },
-            {
-              "op": "goods",
-              "id": "salt",
-              "value": 1,
-              "reason": "bought-taican-salt"
-            },
             {
               "op": "codex",
               "value": "cx-taican",
               "reason": "learned-the-mountains-of-salt"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.taican.b.choice.watch_miners",
@@ -10199,18 +9617,11 @@
         {
           "label": "ev.tanpiju.a.choice.tea",
           "resultText": "ev.ev_tanpiju_a.choice_2_result",
+          "purchase": {
+            "id": "tea",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-tea-in-the-garden-country"
-            },
-            {
-              "op": "goods",
-              "id": "tea",
-              "value": 1,
-              "reason": "bought-tea-in-the-garden-country"
-            },
             {
               "op": "reveal_map",
               "value": "fuju",
@@ -10221,12 +9632,7 @@
               "value": "ev-tanpiju-a-followup",
               "reason": "tanpiju-a-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.tanpiju.a.choice.mulberry",
@@ -10279,12 +9685,11 @@
         {
           "label": "ev.tanpiju.b.choice.market",
           "resultText": "ev.ev_tanpiju_b.choice_1_result",
+          "purchase": {
+            "id": "hangzhou-fan",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-fan"
-            },
             {
               "op": "days",
               "value": 1,
@@ -10296,22 +9701,11 @@
               "reason": "learned-tanpiju-under-kinsay"
             },
             {
-              "op": "goods",
-              "id": "hangzhou-fan",
-              "value": 1,
-              "reason": "bought-a-fan-from-kinsay-stock"
-            },
-            {
               "op": "queue_event",
               "value": "ev-tanpiju-b-followup",
               "reason": "tanpiju-b-followup"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.tanpiju.b.choice.funeral",
@@ -10345,29 +9739,17 @@
         {
           "label": "ev.tanpiju.b.choice.lacquer",
           "resultText": "ev.ev_tanpiju_b.choice_3_result",
+          "purchase": {
+            "id": "lacquerware",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-lacquerware-from-kinsay-stock"
-            },
-            {
-              "op": "goods",
-              "id": "lacquerware",
-              "value": 1,
-              "reason": "bought-lacquerware-from-kinsay-stock"
-            },
             {
               "op": "reveal_map",
               "value": "kinsay",
               "reason": "traders-named-the-heaven-road"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         }
       ],
       "lore": {
@@ -10424,24 +9806,11 @@
         {
           "label": "ev.tauris.a.choice.pearls",
           "resultText": "ev.ev_tauris_a.choice_2_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "tabriz-pearls",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "bought-one-full-lot-of-tabriz-pearls"
-            },
-            {
-              "op": "goods",
-              "id": "tabriz-pearls",
-              "value": 1,
-              "reason": "bought-one-full-lot-of-tabriz-pearls"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.tauris.a.choice.view",
@@ -10793,30 +10162,18 @@
         {
           "label": "ev.tenduc.b.choice.buy-cloth",
           "resultText": "ev.ev_tenduc_b.choice_2_result",
+          "purchase": {
+            "id": "cotton-cloth",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10800,
-              "reason": "bought-coloured-cotton-cloth"
-            },
-            {
-              "op": "goods",
-              "id": "cotton-cloth",
-              "value": 1,
-              "reason": "bought-coloured-cotton-cloth"
-            },
             {
               "op": "fate",
               "id": "rapport",
               "value": 1,
               "reason": "traded-with-the-nestorian-weavers"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10800
-            }
-          }
+          ]
         },
         {
           "label": "ev.tenduc.b.choice.ask-north",

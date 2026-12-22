@@ -51,7 +51,9 @@ func run() -> bool:
 
 	# ------------------------------------------------- preview isolation
 	state.coins = 100000
-	var buy: Array = db.get_record("ev-lop-bazaar")["choices"][0]["effects"]
+	var events := EventMachine.new(db, ce, ex)
+	var bazaar := db.get_record("ev-lop-bazaar")
+	var buy: Array = events.choice_states(bazaar, state)[0].choice.effects
 	var jade_price := 0
 	for effect in buy:
 		if String(effect.get("op", "")) == "coins" and int(effect.get("value", 0)) < 0:
@@ -60,21 +62,23 @@ func run() -> bool:
 	var before := state.coins
 	var pv := ex.preview(state, buy, {"event_id": "preview-test"})
 	_ok(state.coins == before, "preview does NOT mutate the real state")
-	_ok(pv.applied.size() == 4, "preview still reports what would apply")
+	_ok(pv.applied.size() == 5, "preview still reports what would apply")
 
 	# ------------------------------------------------- execute
 	var res := ex.execute(state, buy, {"event_id": "ev-lop-bazaar"})
 	_ok(state.coins == before - jade_price, "coins deducted")
 	_ok(state.goods.get("jade", 0) == 1, "jade acquired")
 	_ok("st-lop-jade" in state.stickers, "sticker recorded")
-	_ok(res.applied.size() == 4 and res.rejected.is_empty(), "all four effects applied")
-	_ok(res.log_lines.size() == 4, "log lines emitted for UI")
+	_ok(res.applied == pv.applied and res.rejected.is_empty(), "all previewed effects applied")
+	_ok(res.log_lines.size() == 5, "log lines emitted for UI")
 
 	# ------------------------------------------------- guards
 	var poor := WorldState.new()
 	poor.seed = "poor"
 	poor.coins = 10
-	var r2 := ex.execute(poor, buy, {"event_id": "guard-test"})
+	poor.city = "lop"
+	_ok(not events.choose(bazaar, 0, poor, Rng.new("poor")).resolved and poor.goods.is_empty(), "no unpaid jade")
+	var r2 := ex.execute(poor, [buy[0]], {"event_id": "guard-test"})
 	_ok(poor.coins == 10, "cannot go into debt")
 	_ok(r2.rejected.size() >= 1, "insufficient funds rejected")
 

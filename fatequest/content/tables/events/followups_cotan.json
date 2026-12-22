@@ -17,24 +17,11 @@
         {
           "label": "ev.ev_cotan_a_followup.choice_1",
           "resultText": "ev.ev_cotan_a_followup.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-a-full-jade-parcel"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-the-divers-jade-parcel"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.ev_cotan_a_followup.choice_2",

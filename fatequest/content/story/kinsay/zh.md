@@ -2,7 +2,7 @@
 unit: kinsay
 lang: zh
 source: en
-source_rev: 6df404d5ede1
+source_rev: 1dd8dd8e6873
 status: translated
 translator: Codex
 notes: >
@@ -15,7 +15,7 @@ stamps:
   ev.kinsay.a.choice.walk: 8dd29af6cecc
   ev.kinsay.b.choice.bath: 456358ef1c54
   ev.kinsay.b.choice.count_pepper: 47b842b78b45
-  ev.kinsay.b.choice.pepper: bf55957654ab
+  ev.kinsay.b.choice.pepper: bea682b89b1e
   ev.kinsay.c.choice.boat: 4e008ab04f16
   ev.kinsay.c.choice.moonlight: e7a6e70a7f3f
   ev.kinsay.c.choice.watch: b8dd7372c431
@@ -24,7 +24,7 @@ stamps:
   ev.kinsay.entry.choice.market: 99a36edf9a51
   ev.kinsay.a.body: b6fa2e3b744a
   ev.kinsay.a.title: 976383e04377
-  ev.kinsay.b.body: b527d081cc00
+  ev.kinsay.b.body: 299085f7b8dc
   ev.kinsay.b.title: 70e0a2d9a5f0
   ev.kinsay.c.body: 06926ad94670
   ev.kinsay.c.title: 41f6e21b2d84
@@ -74,9 +74,9 @@ stamps:
   ev.ev_kinsay_a_followup.choice_3: a0122a20a9d4
   ev.ev_kinsay_a_followup.choice_3_result: 959acda8ecc1
   ev.ev_kinsay_b_followup.title: 44911db51f3f
-  ev.ev_kinsay_b_followup.body: 1260a58a56e4
-  ev.ev_kinsay_b_followup.choice_1: 8cab677c4505
-  ev.ev_kinsay_b_followup.choice_1_result: f2d68b8211b7
+  ev.ev_kinsay_b_followup.body: cfdcfe9e9a5d
+  ev.ev_kinsay_b_followup.choice_1: f927808a870b
+  ev.ev_kinsay_b_followup.choice_1_result: 57e79e25fe56
   ev.ev_kinsay_b_followup.choice_2: d6560fb4cf07
   ev.ev_kinsay_b_followup.choice_2_result: ca5f7ff07bca
   ev.ev_kinsay_b_followup.choice_3: 23078e0f636a
@@ -99,7 +99,7 @@ stamps:
   ev.ev_kinsay_mentor_followup.choice_3_result: 21ff0fee9d7e
   ev.ev_kinsay_consequence_b_resolution.choice_2: 31cd0ba36447
   ev.ev_kinsay_consequence_b_resolution.choice_2_result: f5d7f57d7195
-  ev.ev_kinsay_entry.choice_3_result: 8dbcdbe0de3d
+  ev.ev_kinsay_entry.choice_3_result: bd22de625497
   ev.kinsay.umbrellastall.title: 420da76a2f03
   ev.kinsay.umbrellastall.body: 006bbba5fef2
   ev.kinsay.umbrellastall.choice.deliver: da3f77ad0fa6
@@ -136,7 +136,7 @@ stamps:
 
 ## ev.kinsay.b.choice.pepper
 
-付二百一十六银，两件全要
+两包胡椒全要
 
 ## ev.kinsay.c.choice.boat
 
@@ -182,7 +182,7 @@ stamps:
 
 屋里一串喷嚏。伙计手一抖，半罐胡椒撒进了锅。
 
-乔掌柜笑够了，才把脚边两包干货踢到秤下。“一包一百零八银。你要是打算先去吃碗面，记得多叫一壶水。”
+乔掌柜笑够了，才把脚边两包干货踢到秤下。“两包一样重。你要是打算先去吃碗面，记得多叫一壶水。”
 
 ## ev.kinsay.b.title
 
@@ -416,15 +416,15 @@ stamps:
 
 隔壁桌有人递来一壶凉茶。乔掌柜端着自己的空碗坐下来。
 
-“吃完了？好汉！库里刚送来一件干胡椒，老价钱。你若不急，咱们也可以合计合计，这一街的人到底吃得下多少。”
+“吃完了？好汉！库里刚送来一件干胡椒，要不要带走。你若不急，咱们也可以合计合计，这一街的人到底吃得下多少。”
 
 ## ev.ev_kinsay_b_followup.choice_1
 
-按原价买一件，一百零八银
+买下刚送来的胡椒
 
 ## ev.ev_kinsay_b_followup.choice_1_result
 
-掌柜刚收下一百零八银，厨子就端来一碗面，说是买胡椒送的。乔掌柜赶紧把碗推远了。
+掌柜刚收下银子，厨子就端来一碗面，说是买胡椒送的。乔掌柜赶紧把碗推远了。
 
 ## ev.ev_kinsay_b_followup.choice_2
 
@@ -520,7 +520,7 @@ stamps:
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-秀娘给你指了窑商的铺子。傍晚，花 146 银买下的一整件白瓷送到埠头。你忍不住掀盖看了一眼。好在一只鸟也没有。
+秀娘给你指了窑商的铺子。傍晚，你买下的一整件白瓷送到埠头。你忍不住掀盖看了一眼。好在一只鸟也没有。
 
 ## ev.kinsay.umbrellastall.title
 

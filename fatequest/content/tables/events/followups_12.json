@@ -85,24 +85,11 @@
         {
           "label": "ev.ev_balc_b_followup.choice_1",
           "resultText": "ev.ev_balc_b_followup.choice_1_result",
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
-            {
-              "op": "goods",
-              "id": "lapis",
-              "value": 1,
-              "reason": "bought-lapis-at-the-caravan-masters-price"
-            }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          "purchase": {
+            "id": "lapis",
+            "quantity": 1
+          },
+          "effects": []
         },
         {
           "label": "ev.ev_balc_b_followup.choice_2",

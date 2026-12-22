@@ -2,7 +2,7 @@
 unit: cotan
 lang: zh
 source: en
-source_rev: e86f5c726271
+source_rev: 1f22fc114813
 status: translated
 translator: 人工校译
 notes: >
@@ -77,7 +77,7 @@ stamps:
   ev.cotan.mentor_closure.choice_3: ebdf8cc00bc4
   ev.cotan.mentor_closure.choice_3_result: fb51af73986b
   ev.ev_cotan_a_followup.title: 22edef300b91
-  ev.ev_cotan_a_followup.body: b9017fe75d04
+  ev.ev_cotan_a_followup.body: 8ea47d7ef02f
   ev.ev_cotan_a_followup.choice_1: f4d10b65a392
   ev.ev_cotan_a_followup.choice_1_result: 945cc7dfa48b
   ev.ev_cotan_a_followup.choice_2: 2e5e7346e872
@@ -392,7 +392,7 @@ stamps:
 
 ## ev.ev_cotan_a_followup.body
 
-你沿她指的白水往上走。河水退了一尺，刚露出的石窝还盛着清水。她伸手从水底捧起一把碎玉。“昨天要够着这儿，得把脑袋也浸进去。整包一百三十五银。”
+你沿她指的白水往上走。河水退了一尺，刚露出的石窝还盛着清水。她伸手从水底捧起一把碎玉。“昨天要够着这儿，得把脑袋也浸进去。要买就整包拿去吧。”
 
 ## ev.ev_cotan_a_followup.choice_1
 

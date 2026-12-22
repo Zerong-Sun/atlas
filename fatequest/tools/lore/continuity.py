@@ -270,6 +270,12 @@ def dynamic_pages(pages):
         "port.late": ["port.reunion"],
     }
     for key in list(pages):
+        if key.startswith("ui.field.work.") and key.endswith(".proof"):
+            stem = key.removeprefix("ui.field.").removesuffix("proof")
+            links[stem+"proof"] = [stem+"used_a", stem+"used_b"]
+            pair(stem+"open")
+            for side in ("a", "b"):
+                pair("ui.field."+stem+"used_"+side+".action")
         if key.startswith("ui.field.handoff.") and key.endswith((".a", ".b")):
             stem, side = key.removeprefix("ui.field.").rsplit(".", 1)
             links[stem+"."+side] = [stem+".verify_"+side]

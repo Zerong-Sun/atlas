@@ -15,7 +15,7 @@ Dew
 
 ## ev.ev_unique_cacanfu.body
 
-The buyer squeezes a drop from a skein and suspects he’s paying for water. The seller stamps at the morning mist. “One dry lot indoors, ninety silver. The rest you can leave in the sun. Weigh it when it dries.”
+The buyer squeezes a drop from a skein and suspects he’s paying for water. The seller stamps at the morning mist. “One dry lot indoors. Weigh it yourself. The rest you can leave in the sun. Weigh it when it dries.”
 
 ## ev.ev_unique_cacanfu.choice_a
 

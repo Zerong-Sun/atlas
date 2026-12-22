@@ -17,24 +17,11 @@
         {
           "label": "ev.ev_tauris_b_followup.choice_1",
           "resultText": "ev.ev_tauris_b_followup.choice_1_result",
-          "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-full-lot-of-goods"
-            },
-            {
-              "op": "goods",
-              "id": "tabriz-pearls",
-              "value": 1,
-              "reason": "bought-one-full-lot-of-pearls-from-the-merchant"
-            }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          "purchase": {
+            "id": "tabriz-pearls",
+            "quantity": 1
+          },
+          "effects": []
         },
         {
           "label": "ev.ev_tauris_b_followup.choice_2",

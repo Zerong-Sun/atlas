@@ -79,29 +79,17 @@
         {
           "label": "ev.ev_samarcanda_b_followup.choice_1",
           "resultText": "ev.ev_samarcanda_b_followup.choice_1_result",
+          "purchase": {
+            "id": "paper",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "bought-the-masters-finest-paper"
-            },
-            {
-              "op": "goods",
-              "id": "paper",
-              "value": 1,
-              "reason": "bought-the-masters-finest-paper"
-            },
             {
               "op": "sticker",
               "value": "st-samarcanda-paper",
               "reason": "carried-the-worlds-finest-paper"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
-          }
+          ]
         },
         {
           "label": "ev.ev_samarcanda_b_followup.choice_2",

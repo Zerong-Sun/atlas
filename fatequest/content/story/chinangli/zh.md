@@ -2,7 +2,7 @@
 unit: chinangli
 lang: zh
 source: en
-source_rev: 6fceee363543
+source_rev: 201c123fdd00
 status: translated
 translator: 人工校译
 notes: >
@@ -37,7 +37,7 @@ stamps:
   ev.ev_chinangli_b.choice_2_result: 2afdd7808a8f
   ev.ev_chinangli_b.choice_3_result: 3201ac86f8ff
   ev.ev_chinangli_a_followup.title: cc118861f95e
-  ev.ev_chinangli_a_followup.body: e709188c5a9e
+  ev.ev_chinangli_a_followup.body: de0a53b60c57
   ev.ev_chinangli_a_followup.choice_1: 33a0e16cda00
   ev.ev_chinangli_a_followup.choice_1_result: d86cc680af5d
   ev.ev_chinangli_a_followup.choice_2: e1ca27356c71
@@ -160,7 +160,7 @@ stamps:
 
 ## ev.ev_chinangli_a_followup.body
 
-经纪人把运费那行盖在掌下。“只谈货，一捆一百银。要送去大都，我得把拉船那几位的工钱添上。嫌贵，还有车走陆路。”
+经纪人把运费那行盖在掌下。“这才是货价，一捆算一件。要送去大都，我得把拉船那几位的工钱添上。嫌贵，还有车走陆路。”
 
 ## ev.ev_chinangli_a_followup.choice_1
 

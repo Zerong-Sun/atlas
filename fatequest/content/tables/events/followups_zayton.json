@@ -17,23 +17,11 @@
         {
           "label": "ev.ev_zayton_harbour_followup.choice_1",
           "resultText": "ev.ev_zayton_harbour_followup.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 12000
-            }
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -12000,
-              "reason": "paid-the-merchants-price-for-the-pepper"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-the-pepper-at-the-merchants-price"
-            },
             {
               "op": "codex",
               "value": "cx-pepper-freight",
@@ -94,24 +82,11 @@
         {
           "label": "ev.ev_zayton_fanfang_followup.choice_1",
           "resultText": "ev.ev_zayton_fanfang_followup.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 10000
-            }
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -10000,
-              "reason": "paid-the-weavers-price-for-the-bolt"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-the-bolt-at-the-weavers-price"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.ev_zayton_fanfang_followup.choice_2",

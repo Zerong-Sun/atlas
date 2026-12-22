@@ -15,6 +15,11 @@ const SOUNDINGS := {
 
 
 static func valid_field(id: String) -> bool:
+	if id.begins_with("local."):
+		return preload("res://core/city/neighbours.gd").valid(id)
+	if id.begins_with("work."):
+		return id.get_slice_count(".") == 3 and id.get_slice(".", 1) in FirstFour.STARTERS \
+				and id.get_slice(".", 2) in ["proof", "used_a", "used_b"]
 	if id.get_slice(".", 0) not in ["east", "port", "handoff", "journey"] or not id.contains("."):
 		return false
 	for part in id.split("."):

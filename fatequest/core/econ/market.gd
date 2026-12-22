@@ -3,6 +3,7 @@ extends RefCounted
 
 ## Quotes stay fixed for a fortnight. Persistent local orders give two nearby
 ## towns a reason to trade without making waiting in one town profitable.
+const Freight = preload("res://core/econ/freight.gd")
 const QUOTE_DAYS := 14
 const POSTAGE := 50
 const LETTER_DELAY := 2
@@ -125,8 +126,10 @@ func buy_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> in
 
 func sell_price(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> int:
 	var spread := float(city.get("market", {}).get("spread", 0.2))
-	var gross := float(mid_price(good, city, jdn, seed)) * (1.0 - spread * 0.5)
-	return Silver.price(roundi(gross))
+	# When a local order lifts the ask, use the same implied midpoint
+	# for the bid. Otherwise the two sides can be a factor of two apart.
+	var mid := maxf(mid_price(good, city, jdn, seed), order_price(city.id, good.id) / (1.0 + spread * 0.5))
+	return Silver.price(roundi(mid * (1.0 - spread * 0.5)))
 
 
 ## One source of truth for the market screen, route hints and sale effects.
@@ -135,6 +138,18 @@ func proceeds(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 	var gross := sell_price(good, city, jdn, seed)
 	var cut := exchange_penalty(from_band, city.band, gross) if not from_band.is_empty() else 0
 	return {"gross": gross, "cut": cut, "net": gross - cut}
+
+
+## The guarantee is net of exchange. A stronger spot market still wins.
+func sale_quote(good: Dictionary, city: Dictionary, jdn: int, seed: String, basis: Dictionary) -> Dictionary:
+	var quote := proceeds(good, city, jdn, seed, str(basis.get("band", "")))
+	var order: Dictionary = basis.get("freight", {})
+	quote["delivery"] = order.get("target") == city.id and int(order.get("due", 0)) >= jdn \
+		and basis.get("bought", 0) > 0 and order.get("id") == good.id
+	quote["blocked"] = not quote.delivery and int(basis.get("granted", {}).get(city.id, 0)) > 0
+	quote["top_up"] = maxi(0, int(order.net) - int(quote.net)) if quote.delivery else 0
+	quote.net += quote.top_up
+	return quote
 
 
 ## Only quote direct roads available now. Keep enough money and room for this
@@ -152,7 +167,8 @@ func departures(city: Dictionary, state: WorldState, jdn: int) -> Array:
 		for mode in road.modes:
 			var q := travel.availability(road, state, month, mode)
 			if q.ok:
-				out.append({"city": target, "fare": q.cost, "room": q.cargo_capacity - q.cargo_used})
+				out.append({"city": target, "fare": q.cost, "room": q.cargo_capacity - q.cargo_used,
+					"mode":mode, "days":q.days, "risk":q.risk, "route":road.id})
 	return out
 
 
@@ -319,7 +335,33 @@ func _has_guard(_state: WorldState) -> bool:
 ## Effects for a purchase. Trade goes through the effect executor like
 ## everything else — no system writes WorldState directly (ARCHITECTURE §2.1).
 func buy_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> Array:
-	var price := buy_price(good, city, jdn, seed)
+	return _purchase(good, city, buy_price(good, city, jdn, seed))
+
+
+## Buying directly from the owner skips the retail markup. An outstanding
+## local order is a floor, just as it is for retail stock. Quote the whole
+## lot up front, including one-off imports that the stalls do not carry.
+func story_offer(lot: Dictionary, state: WorldState) -> Dictionary:
+	var city := db.get_record(state.city)
+	var good := db.get_record(lot.id)
+	var count := int(lot.quantity)
+	if count <= 0 or not good.has("base") or not city.has("band"):
+		return {}
+	var bid := sell_price(good, city, state.jdn, state.seed)
+	var unit := maxi(bid, order_price(city.id, good.id))
+	var total := unit * count
+	var bulk := int(good.bulk) * count
+	var ask := 0
+	if good.id in city.get("market", {}).get("goods", []):
+		ask = buy_price(good, city, state.jdn, state.seed) * count
+	var effects := []
+	for i in count:
+		effects.append_array(_purchase(good, city, unit))
+	return {"total":total, "ask":ask, "bid":bid * count if city.has("market") else 0,
+		"bulk":bulk, "fits":cargo_free(state) >= bulk, "effects":effects}
+
+
+func _purchase(good: Dictionary, city: Dictionary, price: int) -> Array:
 	var gid := String(good.get("id", ""))
 	var why := "bought-%s-at-%s" % [gid, city.get("id", "")]
 	return [
@@ -350,26 +392,26 @@ func buy_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String) -> 
 func sell_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 		basis: Dictionary = {}) -> Array:
 	# The travel brake (GDD §9.2): units granted in this very city cannot be
-	# flipped back to it at market price — events sell cheap at the source, and
+	# flipped back to it at market price — free goods cost nothing, and
 	# an ungated same-city resale turns every such bargain into a money mint.
 	# Granted counts are per-city and survive market buys and other-city
 	# grants (the scalar mark they replaced was laundered by one purchase);
 	# pure market lots carry no grant and stay liquidatable at a spread loss.
-	if int(basis.get("granted", {}).get(String(city.get("id", "")), 0)) > 0:
+	var quote := sale_quote(good, city, jdn, seed, basis)
+	if quote.blocked:
 		return []
-	var quote := proceeds(good, city, jdn, seed, String(basis.get("band", "")))
-	var gross := int(quote.gross)
+	var net := int(quote.net)
 	var loss := int(quote.cut)
 	var gid := String(good.id)
 	var why := "sold-%s-at-%s" % [gid, city.get("id", "")]
 	var out: Array = [
-		{"op": "goods", "id": gid, "value": -1, "reason": why},
-		{"op": "coins", "value": gross - loss, "reason": why},
+		{"op": "goods", "id": gid, "value": -1, "reason": why, "delivered":quote.delivery},
+		{"op": "coins", "value": net, "reason": why},
 	]
 	if loss > 0:
 		out.append({"op": "flag", "value": "fl-paid-exchange", "reason": "money-changer-took-a-cut"})
-	if basis.has("unit") and basis.get("granted", {}).is_empty():
-		out.append({"op": "trade", "id": gid, "value": gross - loss - int(basis["unit"]),
+	if basis.has("unit") and (quote.delivery or basis.get("granted", {}).is_empty()):
+		out.append({"op": "trade", "id": gid, "value": net - int(basis["unit"]),
 			"reason": why})
 	return out
 

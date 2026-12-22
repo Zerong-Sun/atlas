@@ -13,7 +13,7 @@ stamps:
   ev.lop.entry.title: 1df269195ae2
   ev.lop.bazaar.body: e8065c0f5e5d
   ev.lop.bazaar.choice.ask_prices: b4cb4120bb20
-  ev.lop.bazaar.choice.buy_jade: 3baa4741ce79
+  ev.lop.bazaar.choice.buy_jade: 911d5725b037
   ev.lop.bazaar.title: e1b103301242
   ev.lop.caravanserai.body: 0633aa880324
   ev.lop.caravanserai.choice.hire_guide: 9f7e02222028
@@ -68,7 +68,7 @@ stamps:
   ev.lop.mentor_closure.choice_3_result: 343adef55326
   ev.ev_lop_bazaar_followup.title: 6ddf6bc140e1
   ev.ev_lop_bazaar_followup.body: 29187ccabe31
-  ev.ev_lop_bazaar_followup.choice_1: 38fba7a34a20
+  ev.ev_lop_bazaar_followup.choice_1: 7779bf1113bd
   ev.ev_lop_bazaar_followup.choice_1_result: 6d2bf033fef8
   ev.ev_lop_bazaar_followup.choice_2: a7b17398ddc2
   ev.ev_lop_bazaar_followup.choice_2_result: b0a4d7600a5f
@@ -139,7 +139,7 @@ stamps:
 
 ## ev.lop.bazaar.choice.buy_jade
 
-“石头您留着。”买下这包玉（135 银）
+“石头您留着。”买下这包玉
 
 ## ev.lop.bazaar.title
 
@@ -397,7 +397,7 @@ stamps:
 
 ## ev.ev_lop_bazaar_followup.choice_1
 
-再买第二包玉（另付 135 银）
+再买第二包玉
 
 ## ev.ev_lop_bazaar_followup.choice_1_result
 

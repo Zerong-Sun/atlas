@@ -2,7 +2,7 @@
 unit: aden
 lang: zh
 source: en
-source_rev: b196357cc5e5
+source_rev: 6780c816e2c7
 status: translated
 translator: 人工校译
 notes: >
@@ -34,10 +34,10 @@ stamps:
   ev.ev_aden_a.choice_2_result: 05663b0ff1ef
   ev.ev_aden_a.choice_3_result: ee1340746c11
   ev.ev_aden_b.choice_1_result: e7682bb32243
-  ev.ev_aden_b.choice_2_result: 5058257423f0
+  ev.ev_aden_b.choice_2_result: 637d79d2911a
   ev.ev_aden_b.choice_3_result: 656ac4eafff5
   ev.ev_aden_a_followup.title: 94aa77c0a2fc
-  ev.ev_aden_a_followup.body: ff11bb7c2111
+  ev.ev_aden_a_followup.body: 26637e7f1217
   ev.ev_aden_a_followup.choice_1: d81d6b1255c7
   ev.ev_aden_a_followup.choice_1_result: 77296f829ce5
   ev.ev_aden_a_followup.choice_2: 115e42a84e83
@@ -150,7 +150,7 @@ stamps:
 
 ## ev.ev_aden_b.choice_2_result
 
-你付清一百银，关吏把税印压在袋口。“这是呵舍儿来的乳香。想再进货，找刚才在这儿过秤的船主。”
+你付清货款，关吏把税印压在袋口。“这是呵舍儿来的乳香。想再进货，找刚才在这儿过秤的船主。”
 
 ## ev.ev_aden_b.choice_3_result
 
@@ -162,7 +162,7 @@ stamps:
 
 ## ev.ev_aden_a_followup.body
 
-驼夫才走两步又坐下了。领队卸下自家那袋胡椒，扶他上骆驼。“这袋我原打算运到亚历山大卖的。谁肯照进价出一百零八银，谁就拿去。”
+驼夫才走两步又坐下了。领队卸下自家那袋胡椒，扶他上骆驼。“这袋我原打算运到亚历山大卖的。谁肯出个收货价，谁就拿去。”
 
 ## ev.ev_aden_a_followup.choice_1
 

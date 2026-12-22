@@ -338,23 +338,11 @@
         {
           "label": "ev.zayton.harbour.choice.pepper",
           "resultText": "ev.ev_zayton_harbour.choice_1_result",
-          "needs": {
-            "coins": {
-              "min": 18000
-            }
+          "purchase": {
+            "id": "pepper",
+            "quantity": 1
           },
           "effects": [
-            {
-              "op": "coins",
-              "value": -18000,
-              "reason": "bought-pepper-at-the-quay"
-            },
-            {
-              "op": "goods",
-              "id": "pepper",
-              "value": 1,
-              "reason": "bought-pepper-at-the-quay"
-            },
             {
               "op": "codex",
               "value": "cx-pepper-freight",
@@ -491,24 +479,11 @@
         {
           "label": "ev.zayton.fanfang.choice.silk",
           "resultText": "ev.ev_zayton_fanfang.choice_3_result",
-          "needs": {
-            "coins": {
-              "min": 12000
-            }
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -12000,
-              "reason": "bought-a-bolt-of-silk"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "bought-a-bolt-of-silk"
-            }
-          ]
+          "effects": []
         }
       ],
       "lore": {

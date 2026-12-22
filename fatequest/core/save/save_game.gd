@@ -290,7 +290,7 @@ static func _document_status(doc: Dictionary) -> Dictionary:
 	}
 
 
-static func deserialize(doc: Dictionary) -> Dictionary:
+static func deserialize(doc: Dictionary, db: ContentDb = null) -> Dictionary:
 	var status := _document_status(doc)
 	if status.get("status", "") != "ok":
 		push_error("SaveGame: cannot deserialize %s" % status.get("code", "SAVE_INVALID"))
@@ -338,7 +338,10 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 	st.goods = (src.get("goods", {}) as Dictionary).duplicate(true)
 	st.revealed = (src.get("revealed", {}) as Dictionary).duplicate(true)
 	if src.get("memory_days") is Dictionary:
-		st.memory_days = src["memory_days"].duplicate()
+		for key in src.memory_days:
+			var day: Variant = src.memory_days[key]
+			if day is int and day >= 0 and day <= st.days_elapsed:
+				st.memory_days[key] = day
 	# Additive v4 fields. A bad bookmark must never invalidate the journey.
 	st.notebook = Notebook.restore(src.get("notebook", []), st.jdn)
 	if src.get("pursuit") is Dictionary and src.pursuit.get("kind") is String \
@@ -368,6 +371,7 @@ static func deserialize(doc: Dictionary) -> Dictionary:
 	st.longest_leg = (src.get("longest_leg", {}) as Dictionary).duplicate(true)
 	st.best_trade = (src.get("best_trade", {}) as Dictionary).duplicate(true)
 	st.purchases = (src.get("purchases", {}) as Dictionary).duplicate(true)
+	Market.Freight.restore(st, db)
 	st.etiquette = (src.get("etiquette", {}) as Dictionary).duplicate(true)
 	st.active_journey = (src.get("active_journey", {}) as Dictionary).duplicate(true)
 	st.recovery = (src.get("recovery", {}) as Dictionary).duplicate(true)

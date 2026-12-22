@@ -26,4 +26,7 @@ func _draw() -> void:
 				if x == 1 and y == 1: continue
 				draw_texture_rect_region(frame, Rect2(dx[x], dy[y], dx[x + 1] - dx[x], dy[y + 1] - dy[y]), Rect2(sx[x], sy[y], sx[x + 1] - sx[x], sy[y + 1] - sy[y]), tint)
 	if scene != null and not UiScale.high_contrast:
-		draw_texture_rect(scene, Rect2(Vector2.ZERO, size), false, Color(1, 1, 1, 0.035))
+		var source := scene.get_size()
+		var crop := size / maxf(size.x/source.x, size.y/source.y)
+		draw_texture_rect_region(scene, Rect2(Vector2.ZERO, size),
+			Rect2((source-crop)*.5, crop), Color(1,1,1,.145))

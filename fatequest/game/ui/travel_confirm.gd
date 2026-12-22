@@ -95,6 +95,9 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	var details := I18n.t("ui.road_advice.estimate") % [
 		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), preload("res://game/ui/road_advice.gd").danger(quote.risk)]
 	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
+	var contract := Market.Freight.active(state)
+	if not contract.is_empty():
+		details += "\n" + preload("res://game/ui/freight_board.gd").passage(db, state, contract, quote)
 	var wages := Roster.new(db).wages_due(state, quote.days)
 	if wages > 0:
 		details += "\n" + I18n.t("ui.road_advice.wage") % Panels.money(wages)

@@ -2,7 +2,7 @@
 unit: calatu
 lang: zh
 source: en
-source_rev: fcd0db71f941
+source_rev: 3d12bc894ed4
 status: translated
 translator: 人工校译
 notes: >
@@ -31,13 +31,13 @@ stamps:
   ev.ev_calatu_entry.choice_2_result: 03a0b0a66aa5
   ev.ev_calatu_entry.choice_3_result: f8711a77a18c
   ev.ev_calatu_a.choice_1_result: f0a0093c191d
-  ev.ev_calatu_a.choice_2_result: 2b2179b661ed
+  ev.ev_calatu_a.choice_2_result: 055267240a6e
   ev.ev_calatu_a.choice_3_result: 85b8bbf96944
   ev.ev_calatu_b.choice_1_result: 785bfe08dc30
   ev.ev_calatu_b.choice_2_result: 6465d591f03f
   ev.ev_calatu_b.choice_3_result: e48176d25a40
   ev.ev_calatu_a_followup.title: ccd8f56cf7c3
-  ev.ev_calatu_a_followup.body: b65cd78dd6cc
+  ev.ev_calatu_a_followup.body: 17a18b02be3a
   ev.ev_calatu_a_followup.choice_1: d8a3f0c6a8a9
   ev.ev_calatu_a_followup.choice_1_result: d66dccd0db0c
   ev.ev_calatu_a_followup.choice_2: 700178819e0c
@@ -134,7 +134,7 @@ stamps:
 
 ## ev.ev_calatu_a.choice_2_result
 
-船上这袋一百二十银，扎好了连风也吹不散。城头的守兵捡着那张船单，卷在石子上丢了下来。
+船上这袋胡椒归你了，袋口扎得紧，连风也吹不散。城头的守兵捡着那张船单，卷在石子上丢了下来。
 
 ## ev.ev_calatu_a.choice_3_result
 
@@ -158,7 +158,7 @@ stamps:
 
 ## ev.ev_calatu_a_followup.body
 
-船长赶忙拿昨晚那袋胡椒压住船单。“这回看清了，一百零八银。这袋还没上账，谁要？看完价先把纸抓牢了。”
+船长赶忙拿昨晚那袋胡椒压住船单。“这回看清了，船上还剩一袋。这袋还没上账，谁要？看完价先把纸抓牢了。”
 
 ## ev.ev_calatu_a_followup.choice_1
 

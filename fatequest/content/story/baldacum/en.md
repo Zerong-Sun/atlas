@@ -28,7 +28,7 @@ Spend a day clearing the channel with Yusuf
 
 ## ev.baldacum.a.choice.treasure
 
-“I’ll take the steel. Throw in some dates.” (146 silver)
+“I’ll take the steel. Throw in some dates.”
 
 ## ev.baldacum.a.title
 
@@ -40,11 +40,11 @@ Mariam shakes out a length of Baghdad brocade. Sixteen gold birds turn their hea
 
 “Fifteen and a half,” says a pearl dealer. “One’s missing an eye. Half price.”
 
-She puts the silk in your arms. “Hold it up at the door. If you like what you see, 135 silver.”
+She puts the silk in your arms. “Hold it up at the door. If the eye is still missing, you can have it for nothing.”
 
 ## ev.baldacum.b.choice.brocade
 
-Hold it to the light and buy the bolt (135 silver)
+Hold it to the light and buy the bolt
 
 ## ev.baldacum.b.choice.sherbet
 
@@ -176,7 +176,7 @@ In two days along the water Yusuf shows you the channel south to Basra and finds
 
 ## ev.ev_baldacum_a.choice_2_result
 
-For 146 silver the merchant slides you the bundle. After much rummaging he produces one last date.
+The merchant takes your silver and slides you the bundle. After much rummaging he produces one last date.
 
 ## ev.ev_baldacum_a.choice_3_result
 
@@ -184,7 +184,7 @@ Two baskets of stones by dusk. In half a lifetime guarding the gate, Yusuf has n
 
 ## ev.ev_baldacum_b.choice_1_result
 
-One turn and the eye lights up. You pay 135 silver and tuck the bolt under your arm. The dealer runs after you.
+One turn and the eye lights up. You pay and tuck the bolt under your arm. The dealer runs after you.
 
 ## ev.ev_baldacum_b.choice_2_result
 
@@ -362,11 +362,11 @@ On the second bolt the birds fly the other way. Together the two make a pair of 
 
 ## ev.ev_baldacum_b_followup.choice_1
 
-Keep him waiting and buy the second bolt (135 silver)
+Keep him waiting and buy the second bolt
 
 ## ev.ev_baldacum_b_followup.choice_1_result
 
-Another 135 silver. As the two bolts meet, he says, “Could I borrow them for one night? My daughter marries tomorrow.”
+You pay for the second bolt. As the two bolts meet, he says, “Could I borrow them for one night? My daughter marries tomorrow.”
 
 ## ev.ev_baldacum_b_followup.choice_2
 

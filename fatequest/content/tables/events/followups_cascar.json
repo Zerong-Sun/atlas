@@ -80,29 +80,17 @@
         {
           "label": "ev.ev_cascar_b_followup.choice_1",
           "resultText": "ev.ev_cascar_b_followup.choice_1_result",
+          "purchase": {
+            "id": "persian-carpet",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -11600,
-              "reason": "paid-for-the-bargain"
-            },
-            {
-              "op": "goods",
-              "id": "persian-carpet",
-              "value": 1,
-              "reason": "bought-a-carpet-at-the-dyers-price"
-            },
             {
               "op": "sticker",
               "value": "st-cascar-carpet",
               "reason": "bought-a-carpet-at-the-dyers-price"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 11600
-            }
-          }
+          ]
         },
         {
           "label": "ev.ev_cascar_b_followup.choice_2",

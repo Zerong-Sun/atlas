@@ -117,7 +117,7 @@ Who pays towage?
 
 ## ev.ev_chinangli_a_followup.body
 
-The broker covers the freight line. “A hundred silver a bale here. For Dadu I have to add the towmen’s wages. If that’s too dear, there’s a cart going by land.”
+The broker covers the freight line. “Here’s the price per bale. For Dadu I have to add the towmen’s wages. If that’s too dear, there’s a cart going by land.”
 
 ## ev.ev_chinangli_a_followup.choice_1
 

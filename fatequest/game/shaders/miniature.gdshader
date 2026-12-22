@@ -20,8 +20,9 @@ void fragment() {
 	float edge = max(d.x,d.y) + rag + fiber*.12;
 	if (layer == 1) {
 		vec3 paper = texture(ground, .06 + .88*page).rgb;
-		float wash = .15 + .31 * smoothstep(.56, 1.24, length(p));
-		wash *= 1.0 - .76*smoothstep(.53,.87,abs(p.y));
+		// Retain the scene on the edges, with a light pool under play pieces.
+		float wash = .24 + .40 * smoothstep(.60, 1.04, max(d.x, d.y));
+		wash *= 1.0 - .46*smoothstep(.47,.9,d.y)*(1.0-smoothstep(.56,.89,d.x));
 		vec3 paint = mix(paper * vec3(1.0,.963,.886), COLOR.rgb, wash);
 		COLOR = vec4(paint, 1.0-smoothstep(.88,1.0,edge));
 	} else if (layer == 2) {

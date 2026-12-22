@@ -35,6 +35,7 @@ func markets() -> bool:
 				var ask := market.buy_price(good, city, day, "p1")
 				var sale := market.proceeds(good, city, day, "p1", "china")
 				check(ask > 0 and ask % 50 == 0 and sale.gross <= ask, "spread " + city.id)
+				check(sale.gross * 4 >= ask * 3, "no half-price buyback " + city.id + "/" + good.id)
 				check(sale.net % 50 == 0 and sale.net + sale.cut == sale.gross and sale.cut % 50 == 0, "exchange")
 		if order.is_empty():
 			continue

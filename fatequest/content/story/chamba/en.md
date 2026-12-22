@@ -151,7 +151,7 @@ Last sailing
 
 ## ev.ev_chamba_b_followup.body
 
-The broker tears down the new sailing notice. “Pilot says the wind’s changed. Last boat leaves early. Anyone for pepper? A hundred and eight silver for the last lot. Anyone who can write, stay. We need a new notice.”
+The broker tears down the new sailing notice. “Pilot says the wind’s changed. Last boat leaves early. Anyone for pepper? One last lot to sell. Anyone who can write, stay. We need a new notice.”
 
 ## ev.ev_chamba_b_followup.choice_1
 

@@ -16,7 +16,7 @@ Tauris
 
 Narin flicks back the velvet. A pearl rolls out of his stall and stops against your boot.
 
-“Quick feet. Care to buy the lot? 135 silver.”
+“Quick feet. Care to buy the lot? You’ve earned the stray one.”
 
 Two merchants laugh. The man from Baldacum says that on the southern road someone will always pick up a stray pearl. The man from Trapezus says to go north, where at least the mules get a drink.
 
@@ -28,7 +28,7 @@ Two merchants laugh. The man from Baldacum says that on the southern road someon
 
 ## ev.tauris.a.choice.pearls
 
-Buy the whole parcel, stray pearl included (135 silver)
+Buy the whole parcel, stray pearl included
 
 ## ev.tauris.a.choice.view
 
@@ -172,7 +172,7 @@ Two fingers trail north and south from a puddle of wine on the table. At the fir
 
 ## ev.ev_tauris_a.choice_2_result
 
-For 135 silver Narin sews your pearls into a double pouch. You shake it twice. Nothing falls out.
+Narin takes your silver and sews your pearls into a double pouch. You shake it twice. Nothing falls out.
 
 ## ev.ev_tauris_a.choice_3_result
 
@@ -356,15 +356,15 @@ Miriam holds out her hand. Both men point at each other.
 
 “That hardly needs translating.”
 
-The weaver produces a parcel of pearls. If someone pays 135 silver, he can pay her in coin. A clerk pushes through with his tax roll. The caravan for Nineveh wants him to reckon its dues, and he needs Miriam.
+The weaver produces a parcel of pearls. If someone buys the parcel, he can pay her in coin. A clerk pushes through with his tax roll. The caravan for Nineveh wants him to reckon its dues, and he needs Miriam.
 
 ## ev.ev_tauris_b_followup.choice_1
 
-Buy the weaver’s parcel of pearls for 135 silver
+Buy the weaver’s parcel of pearls
 
 ## ev.ev_tauris_b_followup.choice_1_result
 
-You take the pearls. The instant the full 135 silver touches the weaver’s palm, Miriam picks out her share.
+You take the pearls. The instant the silver touches the weaver’s palm, Miriam picks out her share.
 
 ## ev.ev_tauris_b_followup.choice_2
 

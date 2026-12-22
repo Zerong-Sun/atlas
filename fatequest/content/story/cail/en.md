@@ -41,7 +41,7 @@ A royal delay
 
 Halfway down the plank an Arabian horse snorts at its reflection. The rest are stuck aboard.
 
-The broker offers a lump of sugar. “Coax him down and he’s yours for a hundred and eighty silver. Second horse goes at the agreed price.”
+The broker offers a lump of sugar. “Coax him down and I’ll sell him to you. Once he’s out of the way you can pick another.”
 
 ## ev.cail.a.choice.watch_landing
 
@@ -121,7 +121,7 @@ Empty saddle
 
 The broker dusts the second saddle and whistles towards the last horses ashore.
 
-“This one walks down the plank on his own. A hundred and twenty-four silver as agreed. I know the buyers on the west coast too.”
+“This one walks down the plank on his own. He knows that whistle. I know the buyers on the west coast too.”
 
 ## ev.ev_cail_a_followup.choice_1
 

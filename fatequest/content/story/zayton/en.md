@@ -129,7 +129,7 @@ A bolt of flowered silk bars the lane. Qing the weaver grips one end, Farid the 
 
 Farid rattles off a long reply. The interpreter gives you two words. “He refuses.”
 
-You touch the hem. Qing lets go. “A hundred and twenty silver. Take it and spare me the wait.”
+You touch the hem. Qing lets go. “Cash will do. Take it and spare me the wait.”
 
 ## ev.zayton.fanfang.choice.interpreter
 
@@ -141,7 +141,7 @@ Ask in Persian, “Did your guest sail for Champa?”
 
 ## ev.zayton.fanfang.choice.silk
 
-“Cash now.” Buy the silk for 120 silver
+“Cash now.” Buy the silk
 
 ## ev.zayton.fanfang.title
 
@@ -151,7 +151,7 @@ Who will stand surety?
 
 Zheng bites through a peppercorn and sucks air through his teeth.
 
-“Dry as dust. From India. A hundred and eighty silver. Decide now. Once that cargo hits the quay, the price will change.”
+“Dry as dust. From India. Try one, buy the sack. Decide now. Once that cargo hits the quay, the price will change.”
 
 His daughter Miao holds up two fingers from the jetty. Zheng knots the sack shut.
 
@@ -161,7 +161,7 @@ His daughter Miao holds up two fingers from the jetty. Zheng knots the sack shut
 
 ## ev.zayton.harbour.choice.pepper
 
-Buy the sack for 180 silver
+Buy the sack
 
 ## ev.zayton.harbour.choice.watch
 
@@ -437,15 +437,15 @@ The price of the second sack
 
 ## ev.ev_zayton_harbour_followup.body
 
-Next door the same sack sells for 120 silver.
+The pepper next door has just come ashore. Water drips from the sacks. Miao opens her fist and shows you the black stain on her palm.
 
-“One part in ten for customs, forty-four in a hundred for freight,” protests Zheng. “I have to eat!”
+“Customs takes a tenth, the shipowner forty-four parts in a hundred,” says Zheng. “Then I pay men to turn the pepper as it dries.”
 
-Miao nudges another sack forward. “Let this one go for a hundred and twenty, Father. Skip a couple of meals.”
+Miao puts a second dry sack on the scales. “Father, they’ll think we pay for the sun too.”
 
 ## ev.ev_zayton_harbour_followup.choice_1
 
-“I’ll take that one too.” Pay 120 silver
+“I’ll take that one too.”
 
 ## ev.ev_zayton_harbour_followup.choice_1_result
 
@@ -473,13 +473,13 @@ The guarantor’s supper
 
 ## ev.ev_zayton_fanfang_followup.body
 
-The guest does come home. Halfway through his second bowl he decides the flowers are too bright. Qing flings the silk your way. “A hundred silver! For you alone.”
+The guest does come home. Halfway through his second bowl he decides the flowers are too bright. Qing flings the silk your way. “This time it’s yours alone!”
 
 Farid shifts his stool. “Sit beside me. Next time I stand surety for anyone, kick me.”
 
 ## ev.ev_zayton_fanfang_followup.choice_1
 
-Take the flowered silk for 100 silver
+Take the flowered silk
 
 ## ev.ev_zayton_fanfang_followup.choice_1_result
 

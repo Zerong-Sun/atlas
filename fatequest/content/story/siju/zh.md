@@ -2,7 +2,7 @@
 unit: siju
 lang: zh
 source: en
-source_rev: 1dab2ad5d42c
+source_rev: 8f5bf59809c5
 status: translated
 translator: 人工校译
 notes: >
@@ -34,7 +34,7 @@ stamps:
   ev.ev_siju_a.choice_2_result: e2e3d920a97f
   ev.ev_siju_a.choice_3_result: 59de65e159c9
   ev.ev_siju_b.choice_1_result: 91ed59413880
-  ev.ev_siju_b.choice_2_result: 7f30a5e2b7b9
+  ev.ev_siju_b.choice_2_result: 17136d26bdbf
   ev.ev_siju_b.choice_3_result: 87b47a4a5f08
   ev.ev_siju_a_followup.title: 241d9e15db7e
   ev.ev_siju_a_followup.body: 84ca57f3e373
@@ -146,7 +146,7 @@ stamps:
 
 ## ev.ev_siju_b.choice_2_result
 
-等送葬的人走远，伙计才揭开柜上的布，照一百三十五银的数目给你点了一叠盖印的交钞。
+等送葬的人走远，伙计才揭开柜上的布，收妥银子，给你点了一叠盖印的交钞。
 
 ## ev.ev_siju_b.choice_3_result
 

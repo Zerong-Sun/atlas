@@ -32,6 +32,24 @@ static func _resize_mask(image: TextureRect) -> void:
 	image.material.set_shader_parameter("bounds", extent)
 	image.material.set_shader_parameter("offset", (image.size-extent)*.5)
 
+## Paint the room around the playable manuscript. The existing scrim
+## still catches outside clicks, and the board stays legible on paper.
+static func room(layer: Control, scene: Texture2D) -> void:
+	var view := layer.get_node_or_null("RoomPainting") as TextureRect
+	if not view:
+		view = TextureRect.new()
+		view.name = "RoomPainting"
+		view.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		view.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		view.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		view.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		view.set_meta("decorative_panel_art",true)
+		layer.add_child(view)
+		layer.move_child(view,0)
+	view.texture = scene
+	view.visible = not UiScale.high_contrast and scene != null
+
+
 static func surface(canvas: Control, scene: Texture2D) -> TextureRect:
 	var paper := TextureRect.new()
 	paper.name = "PaintedGround"

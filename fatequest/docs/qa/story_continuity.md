@@ -100,7 +100,7 @@
 - **逐选项执行**　每个选项独立准备城镇、货物、语言、学过的占法等前提，再调用游戏的条件判断和结算。逐项检查实际生效、笔记中的原始时间地点、十字以内的中文标题、选择序号、实际银钱变化和排入的后续。限定一组满足条件的状态，未穷举随机种子、所有年代或所有资源组合。
 - **连续回放**　五城路线测试按实际路段、票价、季节推进，每幕存读档，检查没到地方不能提前读、抵达后只有正确的下一幕、结局不重复领奖。界面测试直接布置到场地点，实际按按钮，验证结果页、选项可见性、重复点击，以及第四、五幕的自动存档。两者分开，可区分交通错误和界面错误。
 - **语义**　上表记录按人物、道具和消息来源逐线核对的依据。另给红手印、船歌、桨手、种子、短篓耳加了回归断言。文本可连读、分支可运行，仍需真人盲读判断玩家能否第一次就理解、是否喜欢，以及英文表达是否自然。虚构人物的对白不作史料引证。
-- **银钱**　旧表中亚丁买胡椒的价格已经失效。现在花 108 银，结果页和重读笔记都写「付出 108 银」。测试从 150 银开始，读档后仍余 42 银。按旧表位置重查现行事件，71 笔付款、14 笔收入、7 次非银钱回报。笔记只记录实际变化，不会按当前价格倒推旧档。
+- **银钱**　亚丁买胡椒按当天的收货价付款。测试从 150 银开始，先核对选项里的货价、市集零售价和回收价，再核对结果页、读档余额和重读笔记。按旧表位置重查现行事件，71 笔付款、14 笔收入、7 次非银钱回报。笔记只记录实际变化，不会按当前价格倒推旧档。
 
 ### 复跑
 
@@ -121,7 +121,7 @@ done
 node tools/validate/validate.mjs
 
 for test in run_tests test_story_continuity test_voyages test_first_four test_threads \
-  test_letters test_trade_stories test_notebook test_silver test_handoff_inquiry \
+  test_letters test_trade_stories test_notebook test_silver test_trade_prices smoke_freight test_handoff_inquiry \
   test_exploration_matrix test_east_inquiry test_port_inquiry test_soundings \
   test_traveller_story test_companions test_passage_plan smoke_first_four \
   smoke_voyage_log smoke_voyage_finales smoke_zayton_port smoke_sofala_return \

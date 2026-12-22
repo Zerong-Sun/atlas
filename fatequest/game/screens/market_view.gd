@@ -19,6 +19,8 @@ var jdn: int = 0
 const Reports = preload("res://game/ui/market_reports.gd")
 var _price_good := ""
 var _reports := VBoxContainer.new()
+const FreightBoard = preload("res://game/ui/freight_board.gd")
+var _freight := VBoxContainer.new()
 var _departures: Array = []
 var _city: Dictionary = {}
 const FolioMotion := preload("res://game/fx/folio_motion.gd")
@@ -102,9 +104,19 @@ func _build() -> void:
 	_reports.add_theme_constant_override("separation", Metrics.sm())
 	prices.add_child(_reports)
 	_tabs.add_child(prices)
+	var board := ScrollContainer.new()
+	board.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	board.follow_focus = true
+	_freight.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_freight.add_theme_constant_override("separation", Metrics.sm())
+	board.add_child(_freight)
+	_tabs.add_child(board)
 	_tabs.tab_alignment = TabBar.ALIGNMENT_LEFT
 	_tabs.tab_changed.connect(func(index: int):
-		_switch.visible = index != 2
+		_switch.visible = index < 2
+		if index == 3 and state != null:
+			FreightBoard.show(self)
+			return
 		if index == 2 and state != null:
 			Reports.show(self)
 			return
@@ -164,7 +176,7 @@ func _input(event: InputEvent) -> void:
 	if mouse.button_index != MOUSE_BUTTON_LEFT or not mouse.pressed or not mouse.double_click:
 		return
 	var point := get_canvas_transform().affine_inverse() * mouse.position
-	if _trade_control_at(_stock_box, point) or _trade_control_at(_hold_box, point):
+	if _trade_control_at(_stock_box, point) or _trade_control_at(_hold_box, point) or _trade_control_at(_freight, point):
 		get_viewport().set_input_as_handled()
 
 
@@ -293,6 +305,7 @@ func _relabel() -> void:
 	_tabs.set_tab_title(0, I18n.t("ui.local_goods"))
 	_tabs.set_tab_title(1, I18n.t("ui.your_bag"))
 	_tabs.set_tab_title(2, I18n.t("ui.intel.tab"))
+	_tabs.set_tab_title(3, I18n.t("ui.freight.tab"))
 	_tabs.set_tab_tooltip(0, I18n.t("ui.tab.buy"))
 	_tabs.set_tab_tooltip(1, I18n.t("ui.tab.sell"))
 	var hint := "ui.market.gallery_hint" if _gallery else "ui.intel.help"
@@ -315,7 +328,8 @@ func open(city: Dictionary, p_state: WorldState, p_jdn: int) -> void:
 	_expanded.clear()
 	_anchors.clear()
 	_resetting_tab = true
-	_tabs.current_tab = 0
+	var order := Market.Freight.active(state)
+	_tabs.current_tab = 3 if order.get("target") == state.city else 0
 	_resetting_tab = false
 	_relabel()
 	refresh()
@@ -354,12 +368,36 @@ func refresh() -> void:
 	if _hold_box.get_child_count() == 0:
 		_hold_box.add_child(Panels.label(I18n.t("ui.market.empty"), UiScale.ui(), Palette.ink_soft()))
 	_fit_columns()
+	if _tabs.current_tab == 3:
+		FreightBoard.show(self)
+		return
 	if _tabs.current_tab == 2:
 		Reports.show(self)
 		return
 	_restore_anchor(_stock_box if _tabs.current_tab == 0 else _hold_box)
 	if not focus_good.is_empty():
 		_restore_trade_focus.call_deferred(focus_good, focus_action, _refresh_revision)
+
+
+func freight_action(row: Dictionary, action: String) -> void:
+	if _tabs.current_tab != 3 or state.city != _city.id or jdn != state.jdn:
+		return
+	var good := db.get_record(row.id)
+	if action in ["sign", "express"]:
+		var effects := Market.Freight.sign(market, state, row, action == "express")
+		if effects.is_empty() or not _begin_trade(good, "ui.freight.signed"):
+			return
+		_pending = effects
+	elif row != Market.Freight.active(state):
+		return
+	elif action == "deliver" and row.target == state.city:
+		_sell(good)
+		return
+	elif action == "cancel" and _begin_trade(good, "ui.freight.cancelled"):
+		_pending = [{"op":"freight", "id":row.id, "value":null, "reason":"cancel-freight"}]
+	else:
+		return
+	traded.emit()
 
 
 func record_report(action: String, city: String, good: String) -> void:
@@ -401,6 +439,8 @@ func _stock_row(good: Dictionary) -> Control:
 	if order > 0 and not state.once_fired.get("ev-order-" + _city.id, false):
 		panel.note(I18n.t("ui.market.contract") % Panels.money(order))
 	var sub := "" if _gallery else demand
+	var bid := market.sell_price(good, _city, jdn, state.seed)
+	sub += I18n.gap() + I18n.t("ui.market.story_bid") % Panels.money(bid)
 	var money := Panels.money(check.price)
 	var bulk := int(good.get("bulk",1))
 	if not _gallery:
@@ -438,26 +478,33 @@ func _hold_row(good: Dictionary, count: int) -> Control:
 	var title := "%s ×%d" % [I18n.t(good.name),count]
 	var basis: Dictionary = state.purchases.get(String(good.get("id", "")), {})
 	var granted_here := int(basis.get("granted", {}).get(String(_city.get("id", "")), 0))
-	var quote := market.proceeds(good, _city, jdn, state.seed, String(basis.get("band", "")))
+	var quote := market.sale_quote(good, _city, jdn, state.seed, basis)
 	if granted_here > 0:
 		title += " — " + I18n.t("ui.market.local_grant_count") % granted_here
 	var panel := _listing(good,title,false)
+	if basis.has("freight"):
+		if int(basis.freight.due) < jdn:
+			panel.note(I18n.t("ui.freight.late"))
+		elif quote.delivery:
+			panel.note(I18n.t("ui.freight.ready") % Panels.money(quote.top_up))
+		else:
+			panel.note(FreightBoard.summary(db, basis.freight))
 	var summary := I18n.t("ui.market.sell_sub") % [Panels.money(quote.net), _demand_note(good)]
-	if granted_here > 0:
+	if quote.blocked:
 		summary = I18n.t("ui.market.sell_local_quote") % Panels.money(quote.gross)
 	if not _gallery:
 		panel.note(summary)
 	elif I18n.has("good.%s.desc" % good.id):
 		panel.note(I18n.t("good.%s.desc" % good.id),true)
-	if granted_here <= 0:
+	if not quote.blocked:
 		if int(quote.cut) > 0:
 			panel.note(I18n.t("ui.market.exchange_cut") % Panels.money(quote.cut))
-		if basis.has("unit") and basis.get("granted", {}).is_empty():
+		if basis.has("unit") and (quote.delivery or basis.get("granted", {}).is_empty()):
 			panel.note(I18n.t("ui.market.margin") % [
 				Panels.money(basis.unit), Panels.money(int(quote.net) - int(basis.unit))])
 	panel.summary(summary)
 	var sell := Panels.primary_button(I18n.t("ui.sell"), Callable())
-	if granted_here > 0:
+	if quote.blocked:
 		sell.disabled = true
 		sell.tooltip_text = I18n.t("ui.market.local_grant")
 	panel.add_action(sell, "sell", _sell.bind(good))
@@ -491,9 +538,10 @@ func _sell(good: Dictionary) -> void:
 	if int(state.goods.get(String(good.get("id", "")), 0)) < 1:
 		return
 	var basis: Dictionary = state.purchases.get(String(good.get("id", "")), {})
-	if int(basis.get("granted", {}).get(String(_city.get("id", "")), 0)) > 0:
-		return  # the gate held even if the button was somehow pressed
-	if not _begin_trade(good, "ui.market.sold"):
+	var quote := market.sale_quote(good, _city, jdn, state.seed, basis)
+	if quote.blocked:
+		return
+	if not _begin_trade(good, "ui.freight.done" if quote.delivery else "ui.market.sold"):
 		return
 	_pending = market.sell_effects(good, _city, jdn, state.seed, basis)
 	traded.emit()

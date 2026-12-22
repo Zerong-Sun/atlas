@@ -42,7 +42,7 @@ A Gift of Rain
 
 His daughter scratches a mark on the wall. “Father, that’s three times you’ve counted that empty cart.”
 
-One cart really is laden with silk, at 100 silver a bale. Its driver rushes off to find two households for the granary.
+One cart really is laden with silk, for sale by the bale. Its driver rushes off to find two households for the granary.
 
 ## ev.cambaluc.b.choice.count
 
@@ -54,7 +54,7 @@ Help the driver find those families
 
 ## ev.cambaluc.b.choice.silk
 
-Inspect the silk and buy a bale (100 silver)
+Inspect the silk and buy a bale
 
 ## ev.cambaluc.b.title
 
@@ -142,7 +142,7 @@ Everyone you meet on the day’s walk calls her Auntie. Back at the inn, a grain
 
 ## ev.ev_cambaluc_entry.choice_3_result
 
-You pay 146 silver. It takes the seller all day to unwrap one piece of white porcelain. “Sober now?” you ask. “Hours ago. I hate to part with it.”
+You pay for the porcelain. It takes the seller all day to unwrap one piece of white porcelain. “Sober now?” you ask. “Hours ago. I hate to part with it.”
 
 ## ev.ev_cambaluc_mentor_iching.choice_1_result
 
@@ -166,7 +166,7 @@ The guard points out Kinsay. “Mind yourself. Someone brought a basket of snake
 
 ## ev.ev_cambaluc_b.choice_1_result
 
-You pay 100 silver and lift your bale. The daughter adds a stroke. You stare. “This wall’s for customers.”
+You pay and lift your bale. The daughter adds a stroke. You stare. “This wall’s for customers.”
 
 ## ev.ev_cambaluc_b.choice_2_result
 
@@ -340,11 +340,11 @@ She points to yours. “You can vouch for this one. Does that one count as comin
 
 ## ev.ev_cambaluc_b_followup.choice_1
 
-“Count it sold.” Buy another bale (100 silver)
+“Count it sold.” Buy another bale
 
 ## ev.ev_cambaluc_b_followup.choice_1_result
 
-Another 100 silver changes hands. As you take the second bale she calls, “Father! Hire one fewer cart tonight!”
+You count out the silver again. As you take the second bale she calls, “Father! Hire one fewer cart tonight!”
 
 ## ev.ev_cambaluc_b_followup.choice_2
 

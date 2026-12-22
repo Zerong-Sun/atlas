@@ -85,7 +85,7 @@ Two hawks
 
 Someone wants a falcon as a gift. An embroiderer and a falconer each bring one. The live bird tilts its head at the frame.
 
-“Mine needs no feeding,” says the embroiderer. “A hundred silver.”
+“Mine needs no feeding,” says the embroiderer. “Saves you a cage too.”
 
 ## ev.kerman.b.choice.browse
 
@@ -117,7 +117,7 @@ Two faces
 
 ## ev.ev_kerman_a_followup.body
 
-Rashid turns over the buckle. A turquoise slips neatly into an empty setting at the back. “Stones sold separately. A hundred and forty-six silver for this piece of Damascus steel, including my work on the buckle.”
+Rashid turns over the buckle. A turquoise slips neatly into an empty setting at the back. “Stones sold separately. Buy this piece of Damascus steel and I’ll throw in the buckle.”
 
 ## ev.ev_kerman_a_followup.choice_1
 

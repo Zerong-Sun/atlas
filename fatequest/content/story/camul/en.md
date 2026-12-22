@@ -121,7 +121,7 @@ Which half?
 
 The grower fits the two rinds together. A trail of holes runs past the price.
 
-“Camel men from the east pricked those in for watering stops. For the road I’ll pick whole melons. A hundred and eight silver a lot.”
+“Camel men from the east pricked those in for watering stops. For the road I’ll pick whole melons. No holes in those.”
 
 ## ev.ev_camul_a_followup.choice_1
 

@@ -2,7 +2,7 @@
 unit: suju
 lang: zh
 source: en
-source_rev: 6f22d5d932c2
+source_rev: 59449499119c
 status: translated
 translator: 人工校译
 notes: >
@@ -37,7 +37,7 @@ stamps:
   ev.ev_suju_b.choice_2_result: ca915f8c4c2d
   ev.ev_suju_b.choice_3_result: 38a14a8bab32
   ev.ev_suju_a_followup.title: ba5540cd2f54
-  ev.ev_suju_a_followup.body: 77f5b83fcb33
+  ev.ev_suju_a_followup.body: 2262b6295615
   ev.ev_suju_a_followup.choice_1: 06d9c90aea63
   ev.ev_suju_a_followup.choice_1_result: 6ea25bef1fd6
   ev.ev_suju_a_followup.choice_2: 52809b611694
@@ -160,7 +160,7 @@ stamps:
 
 到了桥边，阿雯把另一匹锦铺在背阴的栏杆上。水里也多了一匹，花纹跟着桨尖抖。
 
-“这一匹丝少些，一百银。您仔细挑，河里那匹算我送的。”
+“这一匹用的丝少些，拿着轻。您仔细挑，河里那匹算我送的。”
 
 ## ev.ev_suju_a_followup.choice_1
 

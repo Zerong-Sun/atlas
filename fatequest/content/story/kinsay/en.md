@@ -44,7 +44,7 @@ Counting Bridges
 
 A volley of sneezes. A cook’s hand slips and half a jar goes into the pot.
 
-When Qiao stops laughing he nudges two dry bales onto the scale. “A hundred and eight silver each. If you’re eating first, ask for extra water.”
+When Qiao stops laughing he nudges two dry bales onto the scale. “Both weigh the same. If you’re eating first, ask for extra water.”
 
 ## ev.kinsay.b.choice.bath
 
@@ -56,7 +56,7 @@ Spend a day and 1 silver on a hot bath and noodles
 
 ## ev.kinsay.b.choice.pepper
 
-Buy both lots for 216 silver
+Buy both lots
 
 ## ev.kinsay.b.title
 
@@ -128,7 +128,7 @@ One push of the pole takes you past three back doors. A rice shop passes out emp
 
 ## ev.ev_kinsay_entry.choice_3_result
 
-Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain arrives at the landing, yours for 146 silver. You peek under the lid. Not a bird in sight.
+Xiuniang directs you to the kiln merchant. By dusk a full lot of white porcelain arrives at the landing. You peek under the lid. Not a bird in sight.
 
 ## ev.ev_kinsay_mentor_jiaobei.choice_1_result
 
@@ -326,15 +326,15 @@ Over a Bowl of Noodles
 
 A pot of cold tea arrives from the next table. Qiao sits down with his empty bowl.
 
-“Finished it? Brave soul! One more dry lot just in from the warehouse, same price. Or if you’ve time, help me work out how much pepper this street really eats.”
+“Finished it? Brave soul! One more dry lot just in from the warehouse. Want it? Or if you’ve time, help me work out how much pepper this street really eats.”
 
 ## ev.ev_kinsay_b_followup.choice_1
 
-Buy one lot at 108 silver
+Buy the fresh lot of pepper
 
 ## ev.ev_kinsay_b_followup.choice_1_result
 
-Qiao takes your 108 silver. The cook brings a bowl of noodles with the purchase. Qiao hastily pushes it out of reach.
+Qiao takes your money. The cook brings a bowl of noodles with the purchase. Qiao hastily pushes it out of reach.
 
 ## ev.ev_kinsay_b_followup.choice_2
 

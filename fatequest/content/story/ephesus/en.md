@@ -68,7 +68,7 @@ Liquid gold
 
 Petros is driving to Smyrna to buy oil. Marika insists he smell hers first. She drips fresh olive oil on the back of your hand.
 
-“You try too. A hundred and twenty silver a jar. If you still want to go, I’ll let the cart through.”
+“You try too. Take a jar if you like it. If you still want to go, I’ll let the cart through.”
 
 ## ev.ephesus.olivejar.choice.buy
 

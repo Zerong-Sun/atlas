@@ -25,7 +25,7 @@ Ask her daughter which way the caravan came
 
 ## ev.lop.bazaar.choice.buy_jade
 
-“Keep the stone.” Buy the jade (135 silver)
+“Keep the stone.” Buy the jade
 
 ## ev.lop.bazaar.title
 
@@ -295,7 +295,7 @@ Mira closes her eyes. “Would a word home have killed him?”
 
 ## ev.ev_lop_bazaar_followup.choice_1
 
-Buy the second sack too (another 135 silver)
+Buy the second sack too
 
 ## ev.ev_lop_bazaar_followup.choice_1_result
 

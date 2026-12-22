@@ -93,12 +93,15 @@ var _city_view: Control
 var _walk: Control
 var _dialog: PanelContainer
 var _dialog_layer: Control
+const SceneWork = preload("res://core/narrative/scene_work.gd")
+var _scene_work: Control
 var _port_shot: TextureRect
 const Atmosphere = preload("res://game/fx/atmosphere.gd")
 var _story_air: Atmosphere
 var _travel_air: Atmosphere
 var _south_market: Control
 var _city_table: Control
+var _street: Control
 var _current_event: Dictionary = {}
 var _last_modal: Control
 var _modal_focus_history: Dictionary = {}
@@ -1201,6 +1204,24 @@ func _build_map() -> void:
 	add_child(_city_view)
 	_city_view.guide_requested.connect(_follow_guide)
 	_city_view.site_chosen.connect(_on_site_chosen)
+	_street = preload("res://game/ui/street.gd").new()
+	add_child(_street)
+	_city_view.rest_behind(_street)
+	_city_view.street_requested.connect(func():
+		if _top_modal() != null or not _city_view.is_visible_in_tree():
+			return
+		var site: Button = _city_view.street_site()
+		_street.explore(db,state,executor,site.get_meta("street_title",site.text) if site else ""))
+	_street.visit.connect(func():
+		var site: Button = _city_view.street_site()
+		if site != null:
+			site.pressed.emit())
+	_street.shop.connect(_open_market)
+	_street.changed.connect(func():
+		_refresh_hud()
+		_city_view.refresh_street()
+		_sync_city_status()
+		_autosave())
 	_city_table = preload("res://game/minigames/city_table.gd").new()
 	add_child(_city_table)
 	_city_view.rest_behind(_city_table)
@@ -1258,12 +1279,20 @@ func _build_map() -> void:
 	_dialog = preload("res://game/ui/event_dialog.gd").new()
 	centre.add_child(_dialog)
 	_dialog.setup_illustration(_dialog_layer)
+	_scene_work = preload("res://game/ui/scene_work.gd").new()
+	_dialog_layer.add_child(_scene_work)
+	_scene_work.changed.connect(_work_changed)
+	_scene_work.sound.connect(func(cue: String):
+		if _audio_ready():
+			_audio.sfx(cue))
+	_dialog.work_requested.connect(_work_requested)
 	_dialog.choice_taken.connect(_on_dialog_choice)
 	_dialog.reading_changed.connect(func(active: bool):
 		executor.execute(state, [{"op":"flag" if active else "unflag", "value":"reading.join", "reason":"reading-preference"}])
 		_autosave())
 	_dialog.dismissed.connect(func(): FolioMotion.dismiss(_dialog_layer, _on_event_dismissed))
 	_dialog_layer.hidden.connect(func() -> void:
+		_scene_work.close()
 		if _audio_ready():
 			_audio.close_voyage())
 
@@ -1448,9 +1477,15 @@ func _modal_entries() -> Dictionary:
 	if _dialog_layer != null and is_instance_valid(_dialog_layer):
 		layers.append(_dialog_layer)
 		closers.append(func() -> void: _dialog.request_dismiss())
+	if is_instance_valid(_scene_work):
+		layers.append(_scene_work)
+		closers.append(_scene_work.close)
 	if _hire_ui != null and is_instance_valid(_hire_ui) and _hire_ui._layer != null:
 		layers.append(_hire_ui._layer)
 		closers.append(_hire_ui._on_cancel)
+	if is_instance_valid(_street):
+		layers.append(_street)
+		closers.append(_street.close)
 	if is_instance_valid(_city_table):
 		layers.append(_city_table)
 		closers.append(_city_table.close)
@@ -3280,6 +3315,9 @@ func _open_bag(enquire := false, receipt := "") -> void:
 	_add_pursuits(list, enquire)
 	(list.get_parent() as ScrollContainer).scroll_vertical = 0
 	list.add_child(Panels.heading(I18n.t("ui.folio.cargo")))
+	var order := Market.Freight.active(state)
+	if not order.is_empty():
+		_note(list, preload("res://game/ui/freight_board.gd").summary(db, order))
 	var here := db.get_record(state.city)
 	var rows := 0
 	for gid in state.goods:
@@ -3290,10 +3328,10 @@ func _open_bag(enquire := false, receipt := "") -> void:
 		var line := I18n.t("ui.cargo.bulk_line") % [I18n.t(g.get("name", "")), n, int(g.get("bulk", 1)) * n]
 		if here.has("market"):
 			var basis: Dictionary = state.purchases.get(gid, {})
-			if int(basis.get("granted", {}).get(state.city, 0)) > 0:
+			var offer := _market.sale_quote(g, here, state.jdn, state.seed, basis)
+			if offer.blocked:
 				line += I18n.gap() + I18n.t("ui.market.local_grant")
 			else:
-				var offer := _market.proceeds(g, here, state.jdn, state.seed, String(basis.get("band", "")))
 				line += I18n.gap() + I18n.t("ui.cargo.sell_here") % Panels.money(offer.net)
 		list.add_child(_icon_line(MapArt.goods_icon(String(gid)), line, String(gid)))
 		rows += 1
@@ -3686,11 +3724,13 @@ func _load(slot: String) -> bool:
 
 
 func _restore_document(doc: Dictionary) -> bool:
-	var back := SaveGame.deserialize(doc)
+	var back := SaveGame.deserialize(doc, db)
 	if back.is_empty():
 		return false
 	if is_instance_valid(_city_table):
 		_city_table.reset_session()
+	if is_instance_valid(_street):
+		_street.close()
 	state = back["state"]
 	EffectExecutor.restore_purse(state)
 	_pending_award = ""
@@ -3932,7 +3972,32 @@ func _restyle_all() -> void:
 		_map.queue_redraw()
 
 
+func _work_requested(id: String) -> void:
+	if _top_modal() != _dialog_layer or id != _current_event.get("id") or _dialog.is_result_page():
+		return
+	var page := SceneWork.entry(db, state, id)
+	if page.is_empty() or page.done:
+		return
+	if page.first:
+		_scene_work.open(db, state, executor, page)
+	elif SceneWork.act(db, state, executor, id, "show"):
+		_work_changed()
+		if _audio_ready():
+			_audio.sfx("page")
+
+
+func _work_changed() -> void:
+	_dialog.work_page = SceneWork.entry(db, state, _current_event.id)
+	if _dialog.work_page.get("done", false):
+		_dialog.refresh_work()
+		_dialog.reveal_response.call_deferred()
+		_sync_city_status()
+	_autosave()
+
+
 func _show_event(ev: Dictionary) -> void:
+	_scene_work.close()
+	_dialog.work_page = SceneWork.entry(db, state, ev.id)
 	ev = FirstFour.page(ev, FirstFour.line_of(state.character), state.flags)
 	_current_event = ev
 	_result_then_chain = false  # a new page invalidates any stale result-then-chain
@@ -4079,6 +4144,7 @@ func _start_lesson(ev: Dictionary, index: int, method: String) -> void:
 	_dialog_layer.visible = false
 	_lesson_ui.start(method, divination_catalog.merge_lesson(method, lesson), rng.fork(
 		"lesson:%s:%s" % [ev.get("id", "?"), method]))
+	preload("res://game/minigames/atelier.gd").room(_lesson_layer, _lesson_ui._frame.scene)
 	_lesson_layer.visible = true
 
 
@@ -4173,6 +4239,7 @@ func _practice_annex_method(method: String) -> void:
 	_lesson_annex = true
 	_lesson_ui.start(method, divination_catalog.merge_lesson(method, lesson),
 		rng.fork("annex-lesson:%s:%d" % [method, state.jdn]))
+	preload("res://game/minigames/atelier.gd").room(_lesson_layer, _lesson_ui._frame.scene)
 	_lesson_layer.visible = true
 
 
@@ -4558,6 +4625,7 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			return a_unvisited
 		return _city_name(a_dest).naturalcasecmp_to(_city_name(b_dest)) < 0
 	)
+	var freight := Market.Freight.active(state)
 	for r in known_routes:
 		var dest := travel.other_end(r, state.city)
 		if any:
@@ -4574,6 +4642,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
 			if av.ok:
 				btn.text += "\n" + I18n.t("ui.road_advice.estimate") % [RoadAdvice.date(state.jdn + days), RoadAdvice.danger(av.risk)]
+				if freight.get("target") == dest:
+					btn.text += "\n" + preload("res://game/ui/freight_board.gd").passage(db, state, freight, av)
 			if _map != null:
 				btn.focus_entered.connect(_map.preview.bind(dest, String(mode)))
 				btn.mouse_entered.connect(_map.preview.bind(dest, String(mode)))
@@ -4737,8 +4807,11 @@ func _perform_depart(route: Dictionary, mode: String) -> void:
 	# Spoilage and theft resolve per leg — GDD §9.2's brake is fares AND losses.
 	var losses := _market.travel_losses(state, route, int(trip["days"]), rng.fork("cargo"))
 	if not losses.is_empty():
+		var contract := Market.Freight.active(state)
 		var lr := executor.execute(state, losses, {"rng": rng, "event_id": "cargo-loss"})
 		_log_effects(lr)
+		if not contract.is_empty() and Market.Freight.active(state).is_empty():
+			_say(I18n.t("ui.freight.lost") % I18n.t(db.get_record(contract.id).name))
 	clock = WorldClock.new(state.jdn)
 	if _audio_ready(): _audio.set_jdn(state.jdn)
 	_say("[color=#4a6a4a]%s[/color]" % I18n.t("ui.route.departed") % [
@@ -4813,33 +4886,6 @@ func _complete_journey() -> void:
 	clock = WorldClock.new(state.jdn)
 	Companions.arrive(self)
 	_arrive()
-
-
-## Cargo that no longer fits has to go somewhere. It is sold at a loss rather
-## than vanishing — the player should feel the cost, not merely be told of it.
-func _shed_overflow(units: int) -> void:
-	var here := db.get_record(state.city)
-	var left := units
-	for gid in state.goods.keys():
-		if left <= 0:
-			break
-		var g := db.get_record(String(gid))
-		if g.is_empty():
-			continue
-		var bulk := maxi(1, int(g.get("bulk", 1)))
-		while left > 0 and int(state.goods.get(gid, 0)) > 0:
-			var price := 0
-			if here.has("market"):
-				var basis: Dictionary = state.purchases.get(gid, {})
-				if not basis.get("granted", {}).has(state.city):
-					var sale := _market.proceeds(g, here, state.jdn, state.seed, basis.get("band", ""))
-					price = int(sale.net) / Market.FEN * Market.Silver.STEP
-			executor.execute(state, [
-				{"op": "goods", "id": String(gid), "value": -1, "reason": "shed-no-room"},
-				{"op": "coins", "value": price, "reason": "shed-no-room"},
-			], {"rng": rng, "event_id": "shed"})
-			left -= bulk
-	_refresh_hud()
 
 
 ## Map cards are information about any known place, never a teleport action.

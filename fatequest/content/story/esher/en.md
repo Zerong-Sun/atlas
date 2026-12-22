@@ -115,7 +115,7 @@ Under the saddle
 
 ## ev.ev_esher_a_followup.body
 
-You turn the page. “Frankincense” completes the line. The groom sighs and takes a sack down. “Good thing nobody bought it with the horse. A hundred silver here. Send it on and there’s freight to pay.”
+You turn the page. “Frankincense” completes the line. The groom sighs and takes a sack down. “Good thing nobody bought it with the horse. That’s the price ashore. Send it on and there’s freight to pay.”
 
 ## ev.ev_esher_a_followup.choice_1
 

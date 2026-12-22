@@ -53,7 +53,7 @@ Spend 3 silver on dried ginger to chew
 
 ## ev.ormus.b.choice.pepper
 
-Taste a grain and buy the sack for 150 silver
+Taste a grain and buy the sack
 
 ## ev.ormus.b.choice.trade_routes
 
@@ -153,7 +153,7 @@ A ship that has unloaded its pearls still sits low. The watchman says there’s 
 
 ## ev.ev_ormus_b.choice_1_result
 
-You pay 150 silver for the sack. Before you can seal the bargain with a word, you sneeze. Someone behind the curtain applauds.
+You pay for the sack. Before you can seal the bargain with a word, you sneeze. Someone behind the curtain applauds.
 
 ## ev.ev_ormus_b.choice_2_result
 
@@ -321,17 +321,17 @@ Behind the Curtain
 
 A young man emerges rubbing his nose. Another sack sits at his feet.
 
-“This one’s mine. Yours for 108 silver.”
+“This one’s mine to sell. I’ll carry it to your ship too.”
 
-His father switches languages to scold him. The porter translates. “Forty-two silver too little.”
+His father switches languages to scold him. The porter translates. “His father says delivery costs extra.”
 
 ## ev.ev_ormus_b_followup.choice_1
 
-Pay 108 silver for the second sack of pepper
+Buy the second sack of pepper
 
 ## ev.ev_ormus_b_followup.choice_1_result
 
-He pockets 108 silver and shoulders your second sack. Only when he’s past his father does he dare sneeze again.
+He pockets the money and shoulders your second sack. Only when he’s past his father does he dare sneeze again.
 
 ## ev.ev_ormus_b_followup.choice_2
 

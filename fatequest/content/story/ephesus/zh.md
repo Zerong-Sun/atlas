@@ -2,7 +2,7 @@
 unit: ephesus
 lang: zh
 source: en
-source_rev: 1e489effdb70
+source_rev: 148df74c8d1f
 status: draft
 translator: 人工校译
 notes: >
@@ -23,7 +23,7 @@ stamps:
   ev.gap.ephesus.scene.result.talk: fe9e6f8e4460
   ev.gap.ephesus.scene.result.route: c27d5f09ad0b
   ev.ephesus.olivejar.title: 577ca5f4e2d4
-  ev.ephesus.olivejar.body: 24714d17701d
+  ev.ephesus.olivejar.body: a0445e450615
   ev.ephesus.olivejar.choice.buy: fb56aeb4f0f0
   ev.ephesus.olivejar.choice.walk: ad7e43033c92
   ev.ephesus.olivejar.result.buy: 32ca19edee95
@@ -90,7 +90,7 @@ stamps:
 
 彼得赶着车去士麦那收油，玛丽卡偏要他先闻闻自家的。她往你手背滴了滴新榨的橄榄油。
 
-“你也试试。一罐一百二十银。闻完还要赶路，我就让车过去。”
+“你也试试。喜欢就带一罐。闻完还要赶路，我就让车过去。”
 
 ## ev.ephesus.olivejar.choice.buy
 

@@ -1,9 +1,12 @@
 extends PanelContainer
 
 signal choice_taken(index: int)
+signal work_requested(id: String)
 signal dismissed()
 signal reading_changed(active: bool)
 
+var work_page := {}
+var _work_box: VBoxContainer
 var companion_present := false
 var join_results := false
 var _tools: VBoxContainer
@@ -105,6 +108,9 @@ func _ready() -> void:
 	_field_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_page.add_child(_field_context)
 	_page.add_child(_body)
+	_work_box = VBoxContainer.new()
+	_page.add_child(_work_box)
+	_work_box.minimum_size_changed.connect(_fit_scroll.call_deferred)
 	_tools = VBoxContainer.new()
 	_page.add_child(_tools)
 	_receipt = Label.new()
@@ -240,6 +246,7 @@ func _render_page() -> void:
 	_field_context.visible = not field_context.is_empty()
 	_receipt.text = receipt if is_result else ""
 	_receipt.visible = not _receipt.text.is_empty()
+	refresh_work()
 	_reading_options(is_result)
 	_footer.visible = not is_result
 	if is_result:
@@ -361,6 +368,13 @@ func _make_choice(s: Dictionary, index: int) -> Button:
 	# The action and any agreed price stay visible, the outcome waits.
 	for suffix in [" · 声望 +1", " · Standing +1"]:
 		label = label.trim_suffix(suffix)
+	if s.choice.has("offer"):
+		var offer: Dictionary = s.choice.offer
+		label += "\n" + I18n.t("ui.market.story_space") % offer.bulk
+		if offer.ask:
+			label += " · " + I18n.t("ui.market.story_ask") % Panels.money(offer.ask)
+		if offer.bid:
+			label += " · " + I18n.t("ui.market.story_bid") % Panels.money(offer.bid)
 	var btn := Panels.styled_button(label, Callable())
 	if s.choice.has("fee") and s.choice.fee > 0:
 		btn.text += I18n.t("trade.fee") % Panels.money(s.choice.fee)
@@ -398,7 +412,7 @@ func _choice_cost_hint(choice: Dictionary) -> String:
 	if coins_spent > 0:
 		parts.append(I18n.t("ui.choice.cost_coins") % Panels.money(coins_spent))
 	if days > 0:
-		parts.append(I18n.t("ui.choice.cost_days") % days)
+		parts.append(I18n.t("ui.choice.cost_one_day") if days == 1 else I18n.t("ui.choice.cost_days") % days)
 	if parts.is_empty():
 		return ""
 	return I18n.t("ui.choice.cost_hint") % I18n.list(PackedStringArray(parts))
@@ -491,13 +505,22 @@ func _fit_scroll() -> void:
 	var compact := vp.y < 700 or vp.x < 920
 	# Keep both alternatives in sight while reading a longer scene. Small
 	# windows and large type can still scroll the entire page as one unit.
-	var personal := _event.has("personal")
+	var personal := _event.has("personal") or _work_box.visible
 	var pin := personal and not is_result_page() and vp.y >= 600 and vp.x >= 900 and UiScale.body() <= 21
 	if pin and _choices.get_parent() == _page:
 		_choices.reparent(_root, false)
 		_root.move_child(_choices, _footer.get_index())
 	elif not pin and _choices.get_parent() == _root:
 		_choices.reparent(_page, false)
+	# Keep the optional action beside the decisions. Longer follow-up prose
+	# belongs in the scrollable page, even if the choices remain pinned.
+	var pin_work: bool = pin and _work_box.visible and not work_page.get("done", false)
+	if pin_work and _work_box.get_parent() == _page:
+		_work_box.reparent(_root, false)
+		_root.move_child(_work_box, _choices.get_index())
+	elif not pin_work and _work_box.get_parent() == _root:
+		_work_box.reparent(_page, false)
+		_page.move_child(_work_box, _body.get_index() + 1)
 	var width := minf(vp.x - 36, clampf(vp.x * (0.53 if personal else 0.49), 560, 780) + (UiScale.body() - 17) * 12)
 	var centre := get_parent() as CenterContainer
 	if centre != null:
@@ -561,6 +584,40 @@ static func _auto_paragraphs(text: String, max_chars: int = 120) -> String:
 			buf = ""
 	out += buf
 	return out.strip_edges()
+
+
+func refresh_work() -> void:
+	for node in _work_box.get_children():
+		_work_box.remove_child(node)
+		node.queue_free()
+	_work_box.visible = not is_result_page() and not work_page.is_empty() and work_page.id == _event.get("id")
+	if not _work_box.visible:
+		return
+	var note := "ui.field." + str(work_page.note)
+	var key := str(work_page.prefix) + "open" if work_page.first else note + ".action"
+	if work_page.done:
+		var copy := I18n.t("ui.notebook.saved") % I18n.t(note + ".title")
+		if not work_page.first:
+			copy = I18n.t(note + ".body") + "\n" + copy + " · " + I18n.t("work.standing")
+		var line := Panels.label(copy, UiScale.body(), Palette.accent())
+		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_work_box.add_child(line)
+		return
+	var token := _generation
+	var id := str(work_page.id)
+	var action := Panels.primary_button(I18n.t(key), Callable())
+	action.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	action.set_meta("scene_work", id)
+	action.pressed.connect(func():
+		if token == _generation and action.is_visible_in_tree() and not _submitted:
+			work_requested.emit(id))
+	_work_box.add_child(action)
+
+
+func reveal_response() -> void:
+	_fit_scroll()
+	if _work_box.visible and work_page.get("done", false) and not work_page.first:
+		_scroll.ensure_control_visible.call_deferred(_work_box)
 
 
 func _reading_options(is_result: bool) -> void:

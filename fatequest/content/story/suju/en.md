@@ -117,7 +117,7 @@ Twin brocade
 
 At the bridge Awen lays another bolt over the shaded rail. A second appears in the river, its flowers trembling at the touch of an oar.
 
-“Less silk in this one. A hundred silver. Take your time. I’ll throw in the one in the river.”
+“Less silk in this one. Take your time. I’ll throw in the one in the river.”
 
 ## ev.ev_suju_a_followup.choice_1
 

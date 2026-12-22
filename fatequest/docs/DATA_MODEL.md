@@ -221,6 +221,7 @@ routes ──from,to───────────────→ cities
        ──lore.storyId──────────→ lore:stories
 
 events ──choices[].effects[].id→ goods|items|routes|retainers|divinations
+       ──choices[].purchase.id─→ goods
        ──choices[].divination──→ divinations
        ──scene.npc─────────────→ retainers
 

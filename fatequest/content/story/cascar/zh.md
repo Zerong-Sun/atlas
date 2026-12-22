@@ -11,7 +11,7 @@ stamps:
   ev.cascar.a.choice.grapes: 94c47a86aeec
   ev.cascar.a.choice.melon: 61f2aa4ce702
   ev.cascar.a.choice.orchard: e0956964bec4
-  ev.cascar.b.choice.carpet: 83ef0b6cc6be
+  ev.cascar.b.choice.carpet: 5000bfea73eb
   ev.cascar.b.choice.dyes: 561c441242a7
   ev.cascar.b.choice.learn_weave: cbc5d0deebce
   ev.cascar.c.choice.both: b51520866a70
@@ -26,7 +26,7 @@ stamps:
   ev.cascar.b.title: dbd16c3aece8
   ev.cascar.c.body: aceb548141ce
   ev.cascar.c.title: ec80ccce3b52
-  ev.cascar.entry.body: 47a9b3341a20
+  ev.cascar.entry.body: 5438da25b900
   ev.cascar.entry.title: 6a91d52a351c
   ev.ev_cascar_entry.choice_1_result: 055db2c31eb5
   ev.ev_cascar_entry.choice_2_result: 4648f319926d
@@ -82,7 +82,7 @@ stamps:
   ev.ev_cascar_a_followup.choice_3_result: 4f7ce6e6aea1
   ev.ev_cascar_b_followup.title: 001d1da5fcd9
   ev.ev_cascar_b_followup.body: c612ea593812
-  ev.ev_cascar_b_followup.choice_1: 9c178c91f6ff
+  ev.ev_cascar_b_followup.choice_1: db3291adb378
   ev.ev_cascar_b_followup.choice_1_result: 59335010a8de
   ev.ev_cascar_b_followup.choice_2: 1946d9b0602c
   ev.ev_cascar_b_followup.choice_2_result: cdd643c65d1b
@@ -130,7 +130,7 @@ stamps:
 
 ## ev.cascar.b.choice.carpet
 
-照她的价买下整张毯子（116 银）
+照她的价买下整张毯子
 
 ## ev.cascar.b.choice.dyes
 
@@ -208,7 +208,7 @@ stamps:
 
 果园里传来一声口哨。马松开嘴，两只耳朵齐齐转了过去。
 
-塔里克捂着胳膊说：“你要是来收玉的，整包一百三十五银。别问我怎么卸下来。”
+塔里克捂着胳膊说：“你要是来收玉的，得整包买走。别问我怎么卸下来。”
 
 他揉揉胳膊，指了指果园那边的后门。“还有件事。领口粮得十二个人齐，我得给少的那个留着饭。”
 
@@ -454,7 +454,7 @@ stamps:
 
 ## ev.ev_cascar_b_followup.choice_1
 
-就要这张变色的毯子（116 银）
+就要这张变色的毯子
 
 ## ev.ev_cascar_b_followup.choice_1_result
 

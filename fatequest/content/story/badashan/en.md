@@ -121,7 +121,7 @@ Wet ink
 
 ## ev.ev_badashan_a_followup.body
 
-The broker writes “One parcel of lapis, 135 silver”, sees the seller’s blue hands and covers the book.
+The broker writes “One parcel of first-grade lapis”, sees the seller’s blue hands and covers the book.
 
 “Wait. Let me check the grade. Are you buying this parcel or asking about tolls?”
 

@@ -16,6 +16,10 @@ signal party_requested()
 signal settings_requested()
 signal livelihood_requested()
 signal game_requested()
+signal street_requested()
+const Local = preload("res://core/city/neighbours.gd")
+var street_button: Button
+var _keepsake: TextureButton
 const CityGames = preload("res://core/minigames/city_games.gd")
 var _game_btn: Button
 
@@ -89,6 +93,13 @@ func _build() -> void:
 	col.offset_bottom = -18
 	col.add_theme_constant_override("separation", 12)
 	add_child(col)
+	_keepsake = TextureButton.new()
+	_keepsake.ignore_texture_size = true
+	_keepsake.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_CENTERED
+	_keepsake.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	_keepsake.pressed.connect(func(): street_requested.emit())
+	_keepsake.hide()
+	add_child(_keepsake)
 	_head = PanelContainer.new()
 	Panels.apply_card(_head, "atlas")
 	col.add_child(_head)
@@ -143,6 +154,8 @@ func _build() -> void:
 	_hint.size_flags_stretch_ratio = 10
 	_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	row.add_child(_hint)
+	street_button = Panels.styled_button("", func(): street_requested.emit())
+	row.add_child(street_button)
 	local.add_child(Panels.rule())
 	_figure_scroll = ScrollContainer.new()
 	_figure_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -212,6 +225,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		_game_btn.text = I18n.t(game_key)
 	_city = city
 	_state = state
+	refresh_street()
 	_cond = cond
 	_ctx = ctx
 	_choice_pending = false
@@ -262,6 +276,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 			place.text = I18n.t("ui.track.other") + " · " + place.text
 			place.accessibility_name = place.text
 		place.set_meta("scene_slot", slot)
+		place.set_meta("street_title", I18n.t(ev.get("title","")))
 		_figures.add_child(place)
 		if not done:
 			offered += 1
@@ -289,10 +304,44 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	_layout_cards.call_deferred()
 
 
+func refresh_street() -> void:
+	street_button.visible = _state.city in Local.PLACES and CityLife.blocked_reason(_state).is_empty()
+	_keepsake.texture_normal = null
+	_keepsake.hide()
+	if not street_button.visible:
+		return
+	if Local.homecoming(_state):
+		_keepsake.texture_normal = preload("res://game/ui/keepsakes.gd").picture(_state.city)
+		_keepsake.tooltip_text = I18n.t("local."+Local.role(_state.city)+".object")
+		_keepsake.accessibility_name = _keepsake.tooltip_text
+		_keepsake.show()
+	var home := Local.active(_state)
+	var label := "local.enter"
+	if not home.is_empty():
+		var actions := Local.options(_state)
+		if "answer" in actions:
+			label = "local.inquire"
+		elif "kept" in actions or "late" in actions or "lie" in actions:
+			label = "local.report"
+	elif Local.homecoming(_state) or Local.status(_state,_state.city) in ["kept","late","miss","lie","mend"]:
+		label = "local.friend"
+	street_button.text = I18n.t(label)
+
+
+func street_site() -> Button:
+	for child in _figures.get_children():
+		if child is Button and not child.disabled and not child.get_meta("done",false) and child.has_meta("event_id"):
+			return child
+	return null
+
+
 func _fit_index() -> void:
 	var width := maxf(240, size.x - 48)
 	var rail := minf(width, maxf(350, width * (0.42 if UiScale.step == UiScale.Size.LARGE else 0.36)))
 	_index.custom_minimum_size.x = width if _chart_open else rail
+	var side := minf(170, minf(width-rail-26,size.y*.23))
+	_keepsake.size = Vector2.ONE * maxf(1,side)
+	_keepsake.position = Vector2(size.x-side-38,(size.y-side)*.55)
 	_foot.custom_minimum_size.x = minf(width, 825 if I18n.lang() == "en" else 680)
 	Panels.apply_card(_index, "atlas" if _chart_open else "book")
 
@@ -368,6 +417,7 @@ func _layout_port(width: float) -> void:
 func set_walking(enabled: bool) -> void:
 	# Prevent keyboard focus reaching city cards behind the field notes.
 	_columns.visible = not enabled
+	_keepsake.visible = not enabled and _keepsake.texture_normal != null
 	_bg.visible = not enabled
 	_scrim.visible = not enabled
 

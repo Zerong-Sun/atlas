@@ -3,6 +3,7 @@ extends RefCounted
 ## The notebook shares the inventory's focus trap, scrolling and back button.
 ## Keep translated summaries in the open view only. Reopening a page never
 ## runs the event or reveals choices the traveller did not take.
+const Neighbours = preload("res://core/city/neighbours.gd")
 const Notebook = preload("res://core/world/notebook.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
 const Guide = preload("res://core/world/journey_guide.gd")
@@ -27,10 +28,33 @@ static func _title(main, kind: String, id: String) -> String:
 	return I18n.t(key).trim_prefix("远行 · ").trim_prefix("Voyage · ")
 
 
+static func field_text(id: String, part: String) -> String:
+	if id.begins_with("local.") and Notebook.valid_field(id):
+		var origin := id.get_slice(".",1)
+		var step := id.get_slice(".",2)
+		var who := Neighbours.role(origin)
+		var prefix := "local." + who + "."
+		if part == "title":
+			return I18n.t("local." + step + ".title")
+		var body := I18n.t(prefix + step) if step in ["look","answer","home"] else I18n.t("local." + step + ".body")
+		if step == "take":
+			body = I18n.t(prefix + "ask") + "\n" + body
+		elif step in ["kept","late"]:
+			body += "\n" + I18n.t(prefix + "change")
+		return I18n.t("city." + origin + ".name") + " · " + I18n.t(prefix + "name") + "\n" + body
+	var key := "ui.field." + id + "." + part
+	return I18n.t(key) if I18n.has(key) else ""
+
+
+static func deadline(s: WorldState, home: String) -> String:
+	var left := Neighbours.remaining(s,home)
+	var key := "local.deadline" if left >= 0 else "local.overdue"
+	return I18n.t(key) % [I18n.t("city." + home + ".name"),absi(left)]
+
+
 static func brief(main, kind: String, id: String, choice := -1) -> String:
 	if kind == "field":
-		var title_key := "ui.field." + id + ".title"
-		return I18n.t(title_key) if I18n.has(title_key) else ""
+		return field_text(id,"title")
 	var key := "ui.notebook.brief."
 	match kind:
 		"lead": key += "lead." + id.get_slice("-", 2)
@@ -224,7 +248,7 @@ static func open(main) -> void:
 			if row.kind == "quote":
 				search_text += " " + Reports.report(row)
 			if row.kind == "field":
-				search_text += " " + I18n.t("ui.field." + row.id + ".body")
+				search_text += " " + field_text(row.id,"body")
 			if row.kind in ["event", "lead"]:
 				search_text += " " + _title(main, row.kind, row.id)
 			entries.append({"row": row, "summary": summary, "search": search_text})
@@ -255,6 +279,11 @@ static func filter_rows(main, query: String, start := 0) -> void:
 	var wish: Dictionary = main._bag.get("wish", {})
 	if not wish.is_empty() and (needle.is_empty() or wish.search.findn(needle) >= 0):
 		_add_entry(main, list, wish, true)
+	var order := Market.Freight.active(main.state)
+	if not order.is_empty():
+		var text := preload("res://game/ui/freight_board.gd").summary(main.db, order)
+		if needle.is_empty() or text.findn(needle) >= 0:
+			main._note(list, text)
 	for item in entries:
 		if not needle.is_empty() and item.search.findn(needle) == -1:
 			continue
@@ -342,8 +371,17 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 			main._action(details, I18n.t("ui.track.track") % main._city_name(dest), main._track.bind("city", dest))
 		return
 	if row.kind == "field":
-		main._note(details, I18n.t("ui.field." + id + ".body"))
+		main._note(details, field_text(id,"body"))
 		var section := id.get_slice(".", 0)
+		if section == "local" and not row.has("archive"):
+			var home := id.get_slice(".",1)
+			if home == Neighbours.active(main.state) and id.get_slice(".",2) in ["take","answer"]:
+				main._note(details,deadline(main.state,home))
+				if Neighbours.status(main.state,home) == "answer" and main.state.city != home:
+					main._note(details,I18n.t("local.carry"))
+					if main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",home):
+						main._action(details,I18n.t("ui.track.track") % main._city_name(home),main._track.bind("city",home))
+			return
 		if section == "handoff" and not row.has("archive"):
 			var line := id.get_slice(".", 1)
 			var handoff = main.FieldDesk.VIEWS.handoff

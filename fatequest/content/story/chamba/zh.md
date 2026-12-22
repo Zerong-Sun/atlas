@@ -2,7 +2,7 @@
 unit: chamba
 lang: zh
 source: en
-source_rev: b331a05926a6
+source_rev: 6e2cee921100
 status: translated
 translator: 人工校译
 notes: >
@@ -44,7 +44,7 @@ stamps:
   ev.ev_chamba_a_followup.choice_3: a0ee26c2f6a6
   ev.ev_chamba_a_followup.choice_3_result: 7190fad67c1f
   ev.ev_chamba_b_followup.title: 46342e9d915c
-  ev.ev_chamba_b_followup.body: b8cea0c7e82e
+  ev.ev_chamba_b_followup.body: a6f79e552bfc
   ev.ev_chamba_b_followup.choice_1: 99dff05f2e3c
   ev.ev_chamba_b_followup.choice_1_result: 54ca5e882905
   ev.ev_chamba_b_followup.choice_2: 6497dd7bbe3f
@@ -198,7 +198,7 @@ stamps:
 
 ## ev.ev_chamba_b_followup.body
 
-船期刚贴上墙，经纪人又来撕。“领航的说风转了，末班船要提早开。谁还要胡椒？剩下这一批，一百零八银。会写字的也请留步，告示得重抄了。”
+船期刚贴上墙，经纪人又来撕。“领航的说风转了，末班船要提早开。谁还要胡椒？只剩这一批了。会写字的也请留步，告示得重抄了。”
 
 ## ev.ev_chamba_b_followup.choice_1
 

@@ -2,7 +2,7 @@
 unit: balc
 lang: zh
 source: en
-source_rev: 7427e2c1bfc9
+source_rev: 4c61cb19c419
 status: translated
 translator: 人工校译
 notes: >
@@ -26,7 +26,7 @@ stamps:
   ev.balc.entry.choice.market: 286b99455020
   ev.balc.a.body: 6c19368a4dcd
   ev.balc.a.title: 8acd5b8985a7
-  ev.balc.b.body: 382831d2ca60
+  ev.balc.b.body: 44e1ec54f230
   ev.balc.b.title: 34c9b9153b5d
   ev.balc.c.body: 2b76e314bbde
   ev.balc.c.title: 88079e0eedcd
@@ -184,7 +184,7 @@ stamps:
 
 掌柜叫醒他。“床钱另算。要不，问问这位客人肯不肯买你一袋？”
 
-“一百三十五银。随便哪袋。”
+“随便哪袋。卖掉一袋，我也有床睡了。”
 
 ## ev.balc.b.title
 

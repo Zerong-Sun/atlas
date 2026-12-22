@@ -2,7 +2,7 @@
 unit: zayton
 lang: zh
 source: en
-source_rev: eb740c5f8999
+source_rev: 64276bda0d21
 status: draft
 translator: AI 辅助改写，待人工审校
 notes: >
@@ -34,14 +34,14 @@ stamps:
   city.zayton.shrine.name: f445f38318d3
   city.zayton.shrine.desc: 507cd105975e
   city.zayton.market.desc: 6b8e9cbaefbe
-  ev.zayton.fanfang.body: 64a3939b075e
+  ev.zayton.fanfang.body: 677508f1d908
   ev.zayton.fanfang.choice.interpreter: 932d14ae405c
   ev.zayton.fanfang.choice.persian: 13d3d9292ef0
-  ev.zayton.fanfang.choice.silk: 40e08ea5d20d
+  ev.zayton.fanfang.choice.silk: 4abfcfe475d1
   ev.zayton.fanfang.title: 25214f9db3b3
-  ev.zayton.harbour.body: 0ce1bfa397e5
+  ev.zayton.harbour.body: 1b2001644e5d
   ev.zayton.harbour.choice.monsoon: 593ff9661434
-  ev.zayton.harbour.choice.pepper: 793c8531afcd
+  ev.zayton.harbour.choice.pepper: 74d271695446
   ev.zayton.harbour.choice.watch: af9f3ef45ca1
   ev.zayton.harbour.title: 506bb24cf880
   ev.zayton.mazu.body: acf1f38fb84f
@@ -98,16 +98,16 @@ stamps:
   ev.ev_zayton_watch_consequence_resolution.choice_1: e6a24293ea0f
   ev.ev_zayton_watch_consequence_resolution.choice_2: 69b08c91050c
   ev.ev_zayton_harbour_followup.title: 8beffa994343
-  ev.ev_zayton_harbour_followup.body: 851267995326
-  ev.ev_zayton_harbour_followup.choice_1: 29d8d2059c46
+  ev.ev_zayton_harbour_followup.body: 50332a7a9192
+  ev.ev_zayton_harbour_followup.choice_1: 871461fc3e26
   ev.ev_zayton_harbour_followup.choice_1_result: abf430209928
   ev.ev_zayton_harbour_followup.choice_2: aa2e3728179e
   ev.ev_zayton_harbour_followup.choice_2_result: cd844ad18e4d
   ev.ev_zayton_harbour_followup.choice_3: 493501041788
   ev.ev_zayton_harbour_followup.choice_3_result: 06c052fd7dca
   ev.ev_zayton_fanfang_followup.title: 49ebfe1e1ac8
-  ev.ev_zayton_fanfang_followup.body: 64f3e68df333
-  ev.ev_zayton_fanfang_followup.choice_1: 58cec5aac7a5
+  ev.ev_zayton_fanfang_followup.body: 58de0b05727e
+  ev.ev_zayton_fanfang_followup.choice_1: b8ae740b7766
   ev.ev_zayton_fanfang_followup.choice_1_result: 734caef245f7
   ev.ev_zayton_fanfang_followup.choice_2: 5f049c31159e
   ev.ev_zayton_fanfang_followup.choice_2_result: e02fc9852c7c
@@ -268,7 +268,7 @@ stamps:
 
 法里德一串急话，通译只译了三个字：“他不认。”
 
-阿青见你摸了摸绸边，立刻松了手。“一百二十银。卖给你，省得我等那人回来。”
+阿青见你摸了摸绸边，立刻松了手。“现钱就行。卖给你，省得我等那人回来。”
 
 ## ev.zayton.fanfang.choice.interpreter
 
@@ -280,7 +280,7 @@ stamps:
 
 ## ev.zayton.fanfang.choice.silk
 
-“我现付。”花一百二十银买绸
+“我现付。”买绸
 
 ## ev.zayton.fanfang.title
 
@@ -290,7 +290,7 @@ stamps:
 
 老郑用牙咬开一粒胡椒，辣得直吸气。
 
-“印度来的，干透了。一百八十银。要就快点，船上那批还没卸，等他们抬下来，价可就变了。”
+“印度来的，干透了。开袋验过，整袋卖。要就快点，船上那批还没卸，等他们抬下来，价可就变了。”
 
 他女儿阿苗在栈桥上竖起两根指头。老郑一把将麻袋口扎紧。
 
@@ -300,7 +300,7 @@ stamps:
 
 ## ev.zayton.harbour.choice.pepper
 
-付一百八十银，买下整袋
+买下整袋
 
 ## ev.zayton.harbour.choice.watch
 
@@ -540,15 +540,15 @@ stamps:
 
 ## ev.ev_zayton_harbour_followup.body
 
-隔壁摊上，同样一袋胡椒，只卖一百二十银。
+隔壁摊的胡椒刚卸船，袋底还在滴水。阿苗抓起一把，摊开手。湿胡椒把她掌心染黑了。
 
-“十成里，税关拿走一成，船主要四成四，”老郑急了，“我也得吃饭哪！”
+“十成里，税关拿走一成，船主要四成四，”老郑说，“我还得雇人翻晒。”
 
-阿苗把第二袋往前推了推。“爹，这一袋卖他一百二十。就当你今天少吃两顿。”
+阿苗把自家的第二袋推到秤上。“爹，您再说下去，人家还当咱们连太阳都得花钱请呢。”
 
 ## ev.ev_zayton_harbour_followup.choice_1
 
-“这袋也给我。”付一百二十银
+“这袋也给我。”
 
 ## ev.ev_zayton_harbour_followup.choice_1_result
 
@@ -576,13 +576,13 @@ stamps:
 
 ## ev.ev_zayton_fanfang_followup.body
 
-客人果然回来了，吃到第二碗饭才说嫌花样太艳。阿青气得把绸子抛给你。“一百银！只卖你。”
+客人果然回来了，吃到第二碗饭才说嫌花样太艳。阿青气得把绸子抛给你。“这回只卖你！”
 
 法里德挪了挪凳子。“来，你坐我旁边。下回我再替人作保，劳你踢我一脚。”
 
 ## ev.ev_zayton_fanfang_followup.choice_1
 
-花一百银买下花绸
+买下花绸
 
 ## ev.ev_zayton_fanfang_followup.choice_1_result
 

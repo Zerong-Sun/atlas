@@ -47,7 +47,7 @@ On the entire carpet just one bird is missing a leg.
 
 ## ev.cascar.b.choice.carpet
 
-Pay her price for the carpet (116 silver)
+Pay her price for the carpet
 
 ## ev.cascar.b.choice.dyes
 
@@ -91,7 +91,7 @@ In the post yard at Cascar, eleven riders scramble out of the way of a riderless
 
 Someone whistles in the orchard. The horse lets go. Both ears swivel towards the trees.
 
-“If you came for the jade,” says Tariq, nursing his arm, “it’s 135 silver for the lot. Getting it off is your affair.”
+“If you came for the jade,” says Tariq, nursing his arm, “I only sell it by the sack. Getting it off is your affair.”
 
 He rubs his arm and points to the back gate by the orchard. “One more thing. Twelve men to account for at supper. I've got to save that fellow a place.”
 
@@ -349,7 +349,7 @@ Her aunt snaps her fingers at the dye merchant. “Come here. Still saying they 
 
 ## ev.ev_cascar_b_followup.choice_1
 
-Buy the shifting blue carpet (116 silver)
+Buy the shifting blue carpet
 
 ## ev.ev_cascar_b_followup.choice_1_result
 

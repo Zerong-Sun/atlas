@@ -107,7 +107,7 @@ The sultan takes a share. Goods pass.
 
 ## ev.ev_aden_b.choice_2_result
 
-You pay a hundred silver. The officer stamps the seal. “Frankincense from Esher. For more, ask the skipper who brought it to my scales.”
+You pay for the incense. The officer stamps the seal. “Frankincense from Esher. For more, ask the skipper who brought it to my scales.”
 
 ## ev.ev_aden_b.choice_3_result
 
@@ -119,7 +119,7 @@ Room for one
 
 ## ev.ev_aden_a_followup.body
 
-Two steps and the driver sits again. The leader unloads his own sack of pepper to give him a ride. “I meant to sell this in Alexandria. Anyone who’ll pay what it cost me can have it. A hundred and eight silver.”
+Two steps and the driver sits again. The leader unloads his own sack of pepper to give him a ride. “I meant to sell this in Alexandria. Anyone who’ll pay the going wholesale rate can have it.”
 
 ## ev.ev_aden_a_followup.choice_1
 

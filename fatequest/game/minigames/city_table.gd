@@ -105,6 +105,7 @@ func open(state: WorldState, executor: EffectExecutor) -> void:
 	else:
 		landscape.texture = load("res://assets/art/city-%s-entry.webp"%state.city)
 	landscape.visible = not UiScale.high_contrast
+	Leaf.room(self, landscape.texture)
 	board.set_scene(landscape.texture,state.city)
 	effects = executor
 	title.text = I18n.t(Games.entry(world.city)) + "   ·   " + I18n.t("city."+world.city+".name")

@@ -25,7 +25,7 @@ func setup(config: Dictionary) -> void:
 	backdrop.texture = Art.scene(config)
 	backdrop.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	backdrop.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-	backdrop.modulate = Color(1, 1, 1, 0.4)
+	backdrop.modulate = Color(1, 1, 1, 0.86)
 	backdrop.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	Leaf.mask(backdrop)
 	backdrop.set_meta("decorative_panel_art",true)

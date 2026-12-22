@@ -11,6 +11,7 @@ const Trades = preload("res://core/character/trade_stories.gd")
 var db: ContentDb
 var conditions: ConditionEvaluator
 var executor: EffectExecutor
+var _market: Market
 
 
 func _init(p_db: ContentDb, p_cond: ConditionEvaluator, p_exec: EffectExecutor) -> void:
@@ -85,19 +86,36 @@ func prior_response(ev: Dictionary, state: WorldState) -> String:
 	return ""
 
 
+## Rebuild from the live state both when drawing the button and on press.
+## Never write a particular day's price into a shared event record.
+func _choice_state(ch: Dictionary, state: WorldState, ctx: Dictionary) -> Dictionary:
+	var visible := conditions.evaluate(ch.get("showWhen", null), state, ctx)
+	var needs = ch.get("needs", null)
+	var ok := conditions.evaluate(needs, state, ctx)
+	var reasons: Array = [] if ok else conditions.explain(needs, state, ctx)
+	if ch.has("purchase"):
+		if _market == null:
+			_market = Market.new(db)
+		var offer := _market.story_offer(ch.purchase, state)
+		if offer.is_empty():
+			return {"choice":ch, "visible":false, "enabled":false, "reasons":[]}
+		ch = ch.duplicate()
+		ch["offer"] = offer
+		ch["effects"] = offer.effects + ch.effects
+		if state.coins < offer.total:
+			reasons.append("explain.need_coins:" + Market.Silver.text(offer.total))
+			ok = false
+		if not offer.fits:
+			reasons.append("trade.no_cargo_room:%d" % offer.bulk)
+			ok = false
+	return {"choice":ch, "visible":visible, "enabled":visible and ok, "reasons":reasons}
+
+
 ## Which choices the player may take, and why the others are barred.
 func choice_states(ev: Dictionary, state: WorldState, ctx: Dictionary = {}) -> Array:
 	var out: Array = []
 	for ch in ev.get("choices", []):
-		var visible := conditions.evaluate(ch.get("showWhen", null), state, ctx)
-		var needs = ch.get("needs", null)
-		var ok := conditions.evaluate(needs, state, ctx)
-		out.append({
-			"choice": ch,
-			"visible": visible,
-			"enabled": visible and ok,
-			"reasons": [] if ok else conditions.explain(needs, state, ctx),
-		})
+		out.append(_choice_state(ch, state, ctx))
 	return out
 
 
@@ -120,7 +138,9 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 			and not conditions.evaluate(ev.get("when", null), state, ctx):
 		push_error("event %s is no longer available" % ev.get("id", "?"))
 		return EffectExecutor.EffectResult.new()
-	if not conditions.evaluate(ch.get("showWhen", null), state, ctx):
+	var option := _choice_state(ch, state, ctx)
+	ch = option.choice
+	if not option.visible:
 		push_error("choice %d of %s is hidden" % [index, ev.get("id", "?")])
 		return EffectExecutor.EffectResult.new()
 
@@ -131,7 +151,9 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 	if ev.get("once", false) and played(state, ev.get("id", "")):
 		return EffectExecutor.EffectResult.new()
 
-	if not conditions.evaluate(ch.get("needs", null), state, ctx):
+	if not option.enabled:
+		if ch.has("purchase"):
+			return EffectExecutor.EffectResult.new()
 		push_error("choice %d of %s is not available" % [index, ev.get("id", "?")])
 		return EffectExecutor.EffectResult.new()
 	# Learning is a gameplay gate, not merely a presentation convention.

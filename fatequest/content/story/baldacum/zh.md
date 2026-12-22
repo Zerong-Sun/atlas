@@ -2,7 +2,7 @@
 unit: baldacum
 lang: zh
 source: en
-source_rev: a4aa0d10a77e
+source_rev: 77e1c37e1c3a
 status: draft
 notes: >
   据游记中的城市风物取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/。
@@ -11,8 +11,8 @@ stamps:
   city.baldacum.name: d3515eab261e
   ev.baldacum.a.choice.explore: 353e7da938f7
   ev.baldacum.a.choice.listen: 998bf4afe705
-  ev.baldacum.a.choice.treasure: 34b2c68c0fa2
-  ev.baldacum.b.choice.brocade: 2d71536d9f7f
+  ev.baldacum.a.choice.treasure: 8ef0a9b214a8
+  ev.baldacum.b.choice.brocade: 297b3f6db5b4
   ev.baldacum.b.choice.sherbet: 6c6b8ba582a4
   ev.baldacum.b.choice.spices: 63bf1301c994
   ev.baldacum.c.choice.listen: 7a299c6062d1
@@ -27,7 +27,7 @@ stamps:
   ev.baldacum.mentor_bazi.title: ce5a827e1593
   ev.baldacum.a.body: 9c3df48e9430
   ev.baldacum.a.title: a1abe0325640
-  ev.baldacum.b.body: 48c4c598596b
+  ev.baldacum.b.body: b604f662e7ec
   ev.baldacum.b.title: 1c8b7861d1a2
   ev.baldacum.c.body: e39438abaaa7
   ev.baldacum.c.title: 11038facbbb7
@@ -44,9 +44,9 @@ stamps:
   ev.ev_baldacum_geomancy_court.choice_1_result: 71d965d033ab
   ev.ev_baldacum_geomancy_court.choice_2_result: 62b78dc31be9
   ev.ev_baldacum_a.choice_1_result: fa2ae01ec0a8
-  ev.ev_baldacum_a.choice_2_result: 6e6512ce9211
+  ev.ev_baldacum_a.choice_2_result: 9a44b70bdbb9
   ev.ev_baldacum_a.choice_3_result: 72443d167f6b
-  ev.ev_baldacum_b.choice_1_result: f12f46adb9c5
+  ev.ev_baldacum_b.choice_1_result: 3406bbc8e786
   ev.ev_baldacum_b.choice_2_result: c0bf16672578
   ev.ev_baldacum_b.choice_3_result: e3f90c4a8619
   ev.ev_baldacum_c.choice_1_result: 22dbe18d6596
@@ -81,8 +81,8 @@ stamps:
   ev.ev_baldacum_a_followup.choice_3_result: ff0bf43aa779
   ev.ev_baldacum_b_followup.title: f467bf6f643f
   ev.ev_baldacum_b_followup.body: 001c443c0bc1
-  ev.ev_baldacum_b_followup.choice_1: 26c3268061a8
-  ev.ev_baldacum_b_followup.choice_1_result: 3ef4eb067c26
+  ev.ev_baldacum_b_followup.choice_1: e08e61d7b75d
+  ev.ev_baldacum_b_followup.choice_1_result: 5f134740977b
   ev.ev_baldacum_b_followup.choice_2: 0a10e20d60c8
   ev.ev_baldacum_b_followup.choice_2_result: dff5e5d41910
   ev.ev_baldacum_b_followup.choice_3: 9d78bec0cf12
@@ -138,11 +138,11 @@ stamps:
 
 ## ev.baldacum.a.choice.treasure
 
-“钢我要了，枣也分我几颗。”（146 银）
+“钢我要了，枣也分我几颗。”
 
 ## ev.baldacum.b.choice.brocade
 
-迎着光看，买下整匹（135 银）
+迎着光看，买下整匹
 
 ## ev.baldacum.b.choice.sherbet
 
@@ -214,7 +214,7 @@ stamps:
 
 “十五只半。”珍珠商说，“这只瞎了一只眼。价钱也该少一半。”
 
-织工把布往你怀里一送。“去门口对着光看。看过了要是喜欢，135 银。”
+织工把布往你怀里一送。“去门口对着光看。要是还缺一只眼，我白送你。”
 
 ## ev.baldacum.b.title
 
@@ -294,7 +294,7 @@ stamps:
 
 ## ev.ev_baldacum_a.choice_2_result
 
-商人收了 146 银，把一包钢材推给你。他从怀里摸了半天，摸出最后一颗枣。
+商人收下银子，把一包钢材推给你。他从怀里摸了半天，摸出最后一颗枣。
 
 ## ev.ev_baldacum_a.choice_3_result
 
@@ -302,7 +302,7 @@ stamps:
 
 ## ev.ev_baldacum_b.choice_1_result
 
-你一侧身，那只眼睛就亮了。你付了 135 银，把整匹锦卷在臂弯里。珍珠商追出门来。
+你一侧身，那只眼睛就亮了。你付了钱，把整匹锦卷在臂弯里。珍珠商追出门来。
 
 ## ev.ev_baldacum_b.choice_2_result
 
@@ -460,11 +460,11 @@ stamps:
 
 ## ev.ev_baldacum_b_followup.choice_1
 
-让他再等一回，买下第二匹（135 银）
+让他再等一回，买下第二匹
 
 ## ev.ev_baldacum_b_followup.choice_1_result
 
-又花了 135 银。两匹锦合在一起，珍珠商终于开口：“能不能先借我挂一晚上？明天我女儿出嫁。”
+你数清第二匹的钱。两匹锦合在一起，珍珠商终于开口：“能不能先借我挂一晚上？明天我女儿出嫁。”
 
 ## ev.ev_baldacum_b_followup.choice_2
 

@@ -2,7 +2,7 @@
 unit: esher
 lang: zh
 source: en
-source_rev: d31da88352ae
+source_rev: 141d366b77c7
 status: translated
 translator: 人工校译
 notes: >
@@ -36,7 +36,7 @@ stamps:
   ev.ev_esher_b.choice_1_result: 6081415889e2
   ev.ev_esher_b.choice_2_result: b50b9061e75b
   ev.ev_esher_a_followup.title: 9ec0be132044
-  ev.ev_esher_a_followup.body: 00f332cf7c73
+  ev.ev_esher_a_followup.body: cf39183e2044
   ev.ev_esher_a_followup.choice_1: 1b0ba0e1596e
   ev.ev_esher_a_followup.choice_1_result: cfbfe3ebf29c
   ev.ev_esher_a_followup.choice_2: 86195bfd2c80
@@ -154,7 +154,7 @@ stamps:
 
 ## ev.ev_esher_a_followup.body
 
-你把船单翻到背面，头一行接着“乳香”。马夫松了口气，解下一袋。“好在还没叫人连马带香买了去。这袋岸上卖一百银，运出去就得另算船钱。”
+你把船单翻到背面，头一行接着“乳香”。马夫松了口气，解下一袋。“好在还没叫人连马带香买了去。这是岸上的价，运出去就得另算船钱。”
 
 ## ev.ev_esher_a_followup.choice_1
 

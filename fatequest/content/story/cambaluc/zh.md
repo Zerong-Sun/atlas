@@ -2,7 +2,7 @@
 unit: cambaluc
 lang: zh
 source: en
-source_rev: 7f16c8bd7772
+source_rev: 9dcc2f43df1d
 status: draft
 notes: >
   据游记中的城市风物取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/。
@@ -14,7 +14,7 @@ stamps:
   ev.cambaluc.a.choice.talk_guards: 3c07b9c0429e
   ev.cambaluc.b.choice.count: b490bab84cd4
   ev.cambaluc.b.choice.granary: d3a1ce2d0de7
-  ev.cambaluc.b.choice.silk: cd8378bbf205
+  ev.cambaluc.b.choice.silk: 4c57c7036cdc
   ev.cambaluc.c.choice.evening: f840c944372a
   ev.cambaluc.c.choice.gardener: bbeb67812f71
   ev.cambaluc.c.choice.walk: 30862d160283
@@ -27,7 +27,7 @@ stamps:
   ev.cambaluc.mentor_iching.title: 7583c3a82501
   ev.cambaluc.a.body: 2e946669d75c
   ev.cambaluc.a.title: 42d4a0e361f4
-  ev.cambaluc.b.body: aa21a2836486
+  ev.cambaluc.b.body: ea757def0cb0
   ev.cambaluc.b.title: a3a9e51fd1f6
   ev.cambaluc.c.body: be38d43eafba
   ev.cambaluc.c.title: 4efad93aea77
@@ -40,7 +40,7 @@ stamps:
   ev.ev_cambaluc_a.choice_1_result: a3e4871971cf
   ev.ev_cambaluc_a.choice_2_result: 3a27063f30b2
   ev.ev_cambaluc_a.choice_3_result: e44df173e0bb
-  ev.ev_cambaluc_b.choice_1_result: 605611eac620
+  ev.ev_cambaluc_b.choice_1_result: ebdbbf79349d
   ev.ev_cambaluc_b.choice_3_result: f2bf6d3a4930
   ev.ev_cambaluc_c.choice_1_result: 61ee9d610d65
   ev.ev_cambaluc_c.choice_2_result: 98f3c2fa1e7e
@@ -75,8 +75,8 @@ stamps:
   ev.ev_cambaluc_a_followup.choice_3_result: e77738505d2e
   ev.ev_cambaluc_b_followup.title: 9cca385fb37c
   ev.ev_cambaluc_b_followup.body: d487b0257c5b
-  ev.ev_cambaluc_b_followup.choice_1: bd1e607b7e76
-  ev.ev_cambaluc_b_followup.choice_1_result: 156aae287614
+  ev.ev_cambaluc_b_followup.choice_1: 9f177086cff7
+  ev.ev_cambaluc_b_followup.choice_1_result: 486799c49e75
   ev.ev_cambaluc_b_followup.choice_2: 4bc87d212e72
   ev.ev_cambaluc_b_followup.choice_2_result: 3bc4901b6ff3
   ev.ev_cambaluc_b_followup.choice_3: 85f2312f1275
@@ -101,7 +101,7 @@ stamps:
   ev.ev_cambaluc_consequence_a_resolution.choice_2_result: 7561897e3a01
   ev.ev_cambaluc_consequence_b_resolution.choice_2: 7bdf4a997c86
   ev.ev_cambaluc_consequence_b_resolution.choice_2_result: 82f0fdf6df01
-  ev.ev_cambaluc_entry.choice_3_result: 1ff49e7d1fe7
+  ev.ev_cambaluc_entry.choice_3_result: 2293e96a55d1
   ev.ev_cambaluc_b.choice_2_result: c7b1eaae3e29
   ev.cambaluc.oil-lamp.title: 8f9d13235af4
   ev.cambaluc.oil-lamp.body: 8711708284a1
@@ -137,7 +137,7 @@ stamps:
 
 ## ev.cambaluc.b.choice.silk
 
-拆开验丝，买下一件（100 银）
+拆开验丝，买下一件
 
 ## ev.cambaluc.c.choice.evening
 
@@ -203,7 +203,7 @@ stamps:
 
 他女儿在墙上划了一道。“爹，那辆空车你已经算了三回。”
 
-有辆车真装着丝，一件卖 100 银。车夫忙着给粮仓找两户人家，撂下货便跑。
+有辆车真装着丝，拆开了卖。车夫忙着给粮仓找两户人家，撂下货便跑。
 
 ## ev.cambaluc.b.title
 
@@ -267,7 +267,7 @@ stamps:
 
 ## ev.ev_cambaluc_b.choice_1_result
 
-你付清 100 银，抱起一件丝。掌柜的女儿在墙上又划了一道。你盯着她。她说：“这边数的是买主。”
+你付清货款，抱起一件丝。掌柜的女儿在墙上又划了一道。你盯着她。她说：“这边数的是买主。”
 
 ## ev.ev_cambaluc_b.choice_3_result
 
@@ -423,11 +423,11 @@ stamps:
 
 ## ev.ev_cambaluc_b_followup.choice_1
 
-“算卖掉了。”再买一件（100 银）
+“算卖掉了。”再买一件
 
 ## ev.ev_cambaluc_b_followup.choice_1_result
 
-你又付了 100 银。她把第二件丝交给你，冲后院喊：“爹！今晚少雇一辆车！”
+你又数了一回钱。她把第二件丝交给你，冲后院喊：“爹！今晚少雇一辆车！”
 
 ## ev.ev_cambaluc_b_followup.choice_2
 
@@ -535,7 +535,7 @@ stamps:
 
 ## ev.ev_cambaluc_entry.choice_3_result
 
-你付了 146 银。卖家从早到晚，剥开一层又一层稻草，终于露出一件白瓷。“醒酒了？”你问。“早醒了。舍不得卖。”
+你付过钱。卖家从早到晚，剥开一层又一层稻草，终于露出一件白瓷。“醒酒了？”你问。“早醒了。舍不得卖。”
 
 ## ev.ev_cambaluc_b.choice_2_result
 

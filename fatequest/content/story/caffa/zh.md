@@ -2,7 +2,7 @@
 unit: caffa
 lang: zh
 source: en
-source_rev: 3e6859be0fec
+source_rev: d51a4f0d6a62
 status: draft
 translator: 人工校译
 notes: >
@@ -23,7 +23,7 @@ stamps:
   ev.caffa.site_gap.result.route: 652cba520da3
   ev.caffa.site_gap.result.cargo: 8bf98d75d4ef
   ev.caffa.leathercut.title: e5d6d05836c6
-  ev.caffa.leathercut.body: 4e626b22d153
+  ev.caffa.leathercut.body: 094743f4c111
   ev.caffa.leathercut.choice.buy: 99785941f8d0
   ev.caffa.leathercut.choice.work: 415150b595cd
   ev.caffa.leathercut.result.buy: a5c3f31e683e
@@ -90,7 +90,7 @@ stamps:
 
 ## ev.caffa.leathercut.body
 
-阿尔斯兰把整捆皮子倒在你脚边。“想做行囊就挑能卷紧的，一张一百二十银。”
+阿尔斯兰把整捆皮子倒在你脚边。“想做行囊就挑能卷紧的。您试试这张。”
 
 铺子后头还有十几捆没开。他揉了揉腰。“想挣工钱，咱们也好商量。”
 

@@ -115,24 +115,11 @@
         {
           "label": "ev.ev_unique_cacanfu.choice_b",
           "resultText": "ev.ev_unique_cacanfu.choice_b_result",
-          "effects": [
-            {
-              "op": "coins",
-              "value": -9000,
-              "reason": "unique-site-cacanfu"
-            },
-            {
-              "op": "goods",
-              "id": "silk",
-              "value": 1,
-              "reason": "unique-site-cacanfu"
-            }
-          ],
-          "needs": {
-            "coins": {
-              "min": 9000
-            }
-          }
+          "purchase": {
+            "id": "silk",
+            "quantity": 1
+          },
+          "effects": []
         }
       ],
       "lore": {

@@ -2,7 +2,7 @@
 unit: ormus
 lang: zh
 source: en
-source_rev: 63b47a2eb7f7
+source_rev: f58a00708b74
 status: translated
 translator: 人工校译
 notes: >
@@ -16,7 +16,7 @@ stamps:
   ev.ormus.a.choice.toll: 5dad09520ddf
   ev.ormus.a.choice.watch_ships: 55169bb92c9d
   ev.ormus.b.choice.ginger: b7900880fdc8
-  ev.ormus.b.choice.pepper: a5fb9f2aaf7d
+  ev.ormus.b.choice.pepper: c78fc9923d39
   ev.ormus.b.choice.trade_routes: a99be2fa82ea
   ev.ormus.c.choice.guide: 7403c9147797
   ev.ormus.c.choice.observe: 9dc26fc77b1f
@@ -42,7 +42,7 @@ stamps:
   ev.ev_ormus_a.choice_1_result: daca8f050d57
   ev.ev_ormus_a.choice_2_result: 2a45e0e0d132
   ev.ev_ormus_a.choice_3_result: 704acc3d3635
-  ev.ev_ormus_b.choice_1_result: 3123b5b5fe82
+  ev.ev_ormus_b.choice_1_result: 0dfd6f5e31b9
   ev.ev_ormus_b.choice_2_result: afdac1387f9e
   ev.ev_ormus_b.choice_3_result: 8c37223ae1a4
   ev.ev_ormus_c.choice_1_result: 04cb6995869a
@@ -77,9 +77,9 @@ stamps:
   ev.ev_ormus_a_followup.choice_3: 763f412b297b
   ev.ev_ormus_a_followup.choice_3_result: b8cdbaf9897f
   ev.ev_ormus_b_followup.title: ed7fbf602805
-  ev.ev_ormus_b_followup.body: 9d39b84e26e6
-  ev.ev_ormus_b_followup.choice_1: 597326d5e431
-  ev.ev_ormus_b_followup.choice_1_result: b6ca3415b558
+  ev.ev_ormus_b_followup.body: 8369ed94ee03
+  ev.ev_ormus_b_followup.choice_1: 7532613f8927
+  ev.ev_ormus_b_followup.choice_1_result: f6db98abf125
   ev.ev_ormus_b_followup.choice_2: bbfe22091142
   ev.ev_ormus_b_followup.choice_2_result: e42558c75bc1
   ev.ev_ormus_b_followup.choice_3: bf6b08f8a016
@@ -134,7 +134,7 @@ stamps:
 
 ## ev.ormus.b.choice.pepper
 
-自己尝一粒，付 150 银买下整袋
+自己尝一粒，买下整袋
 
 ## ev.ormus.b.choice.trade_routes
 
@@ -256,7 +256,7 @@ stamps:
 
 ## ev.ev_ormus_b.choice_1_result
 
-你付了 150 银，正想说声成交，先打了个响亮的喷嚏。帘后传来一声喝彩。
+你刚把钱递过去，正想说声成交，先打了个响亮的喷嚏。帘后传来一声喝彩。
 
 ## ev.ev_ormus_b.choice_2_result
 
@@ -410,17 +410,17 @@ stamps:
 
 帘子一掀，一个小伙子揉着鼻子走出来，脚边还有一袋。
 
-“这一袋归我，108 银。”
+“这一袋归我卖。我还管送到船上。”
 
-他父亲气得换了种话骂他。老脚夫替你翻译：“他爹说，少了 42 银。”
+他父亲气得换了种话骂他。老脚夫替你翻译：“他爹说，扛到船边得另收脚钱。”
 
 ## ev.ev_ormus_b_followup.choice_1
 
-再出 108 银，买下第二袋胡椒
+买下第二袋胡椒
 
 ## ev.ev_ormus_b_followup.choice_1_result
 
-小伙子收好 108 银，亲自替你把第二袋扛出去。经过父亲身边，他才敢打下一个喷嚏。
+小伙子收好钱，亲自替你把第二袋扛出去。经过父亲身边，他才敢打下一个喷嚏。
 
 ## ev.ev_ormus_b_followup.choice_2
 

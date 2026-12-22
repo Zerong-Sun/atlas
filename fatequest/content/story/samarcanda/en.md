@@ -53,7 +53,7 @@ Buy the illuminated manuscript by the window for 10 silver
 
 ## ev.samarcanda.b.choice.paper
 
-Buy a full parcel of dry paper for 100 silver
+Buy a full parcel of dry paper
 
 ## ev.samarcanda.b.title
 
@@ -129,7 +129,7 @@ By dusk even the boy washing cups has a version. Some say the church returned th
 
 ## ev.ev_samarcanda_entry.choice_3_result
 
-You spend the day inspecting the jade and pay 135 silver for the lot. The carter ties it up. “If a church borrows it to prop up a pillar, get that in writing.”
+You spend the day inspecting the jade and pay for the lot. The carter ties it up. “If a church borrows it to prop up a pillar, get that in writing.”
 
 ## ev.ev_samarcanda_a.choice_1_result
 
@@ -145,7 +145,7 @@ Beans are wilting on both banks. You help raise the sluice. At last the gardener
 
 ## ev.ev_samarcanda_b.choice_1_result
 
-You pay 100 silver. Maryam wraps the parcel with a blue-flecked sheet on the outside.
+You pay for the paper. Maryam wraps the parcel with a blue-flecked sheet on the outside.
 
 ## ev.ev_samarcanda_b.choice_2_result
 
@@ -353,11 +353,11 @@ Yusuf reaches for his burnishing stone. She holds down the corner. “If you smo
 
 ## ev.ev_samarcanda_b_followup.choice_1
 
-Buy the batch for 100 silver and leave her this sheet
+Buy the batch and leave her this sheet
 
 ## ev.ev_samarcanda_b_followup.choice_1_result
 
-You pay 100 silver for a full parcel of blue-flecked paper. She waves her letter. “I get the most precious sheet.”
+You pay for a full parcel of blue-flecked paper. She waves her letter. “I get the most precious sheet.”
 
 ## ev.ev_samarcanda_b_followup.choice_2
 

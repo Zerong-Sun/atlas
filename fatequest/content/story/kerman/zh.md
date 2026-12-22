@@ -2,7 +2,7 @@
 unit: kerman
 lang: zh
 source: en
-source_rev: 35d3ffa5a09b
+source_rev: 54f8f4024949
 status: draft
 translator: 人工校译
 notes: >
@@ -27,7 +27,7 @@ stamps:
   ev.ev_kerman_a.choice_2_result: 33d6c56d3b39
   ev.ev_kerman_a.choice_3_result: f767c736079e
   ev.kerman.b.title: be412cc8dcc9
-  ev.kerman.b.body: 39092d23a77d
+  ev.kerman.b.body: 8def7eb5965a
   ev.kerman.b.choice.browse: c4df01e1ce96
   ev.kerman.b.choice.buy-silk: 2a4a1e00f2da
   ev.kerman.b.choice.visit-mews: ae7317c4c8a7
@@ -35,7 +35,7 @@ stamps:
   ev.ev_kerman_b.choice_2_result: 12778d14b5e4
   ev.ev_kerman_b.choice_3_result: b80216132ddd
   ev.ev_kerman_a_followup.title: 3428d8f2cda1
-  ev.ev_kerman_a_followup.body: 753e94adce30
+  ev.ev_kerman_a_followup.body: efc87f052b8c
   ev.ev_kerman_a_followup.choice_1: 64b606e8e319
   ev.ev_kerman_a_followup.choice_1_result: 88baeb8a4c30
   ev.ev_kerman_a_followup.choice_2: 6a8c23ffc265
@@ -128,7 +128,7 @@ stamps:
 
 送礼的人要买一只鹰，绣娘和鹰师各拿来一只。架上的真鹰歪着头打量绣架上的同伴。
 
-“我这只带回家不用喂。”绣娘先报了价，“一百银。”
+“我这只带回家不用喂。”绣娘先开了口，“还省副笼子。”
 
 ## ev.kerman.b.choice.browse
 
@@ -160,7 +160,7 @@ stamps:
 
 ## ev.ev_kerman_a_followup.body
 
-拉希德翻转马扣，背后有个空座，绿松石恰好能从背面嵌进去。“石头另算。这一件大马士革花纹钢，连我打的扣，收你一百四十六银。”
+拉希德翻转马扣，背后有个空座，绿松石恰好能从背面嵌进去。“石头另算。这一件大马士革花纹钢，卖给您，连我打的扣一道带走。”
 
 ## ev.ev_kerman_a_followup.choice_1
 

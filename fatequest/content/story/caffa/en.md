@@ -67,7 +67,7 @@ Soft hide
 
 ## ev.caffa.leathercut.body
 
-Arslan drops a bale of leather at your feet. “For a travelling bag, pick one that rolls up tight. A hundred and twenty silver a hide.”
+Arslan drops a bale of leather at your feet. “For a travelling bag, pick one that rolls up tight. Try this one.”
 
 A dozen bales wait out back. He rubs his back. “If it’s work you want, we can talk about that too.”
 

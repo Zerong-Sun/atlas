@@ -285,7 +285,7 @@ Water falls a foot
 
 ## ev.ev_cotan_a_followup.body
 
-You follow the white water upstream. The river has dropped a foot. She scoops jade chips out of a newly exposed pool. “Yesterday I’d have had to put my head under to reach these. A hundred and thirty-five silver for the parcel.”
+You follow the white water upstream. The river has dropped a foot. She scoops jade chips out of a newly exposed pool. “Yesterday I’d have had to put my head under to reach these. I sell these by the parcel.”
 
 ## ev.ev_cotan_a_followup.choice_1
 

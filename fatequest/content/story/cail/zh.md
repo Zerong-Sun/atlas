@@ -2,7 +2,7 @@
 unit: cail
 lang: zh
 source: en
-source_rev: 484a9c4acec4
+source_rev: a0bae0583ff2
 status: translated
 translator: 人工校译
 notes: >
@@ -18,7 +18,7 @@ stamps:
   ev.cail.entry.body: 88c13b316056
   ev.cail.entry.title: 1d31c05a067e
   ev.cail.a.title: 726775066978
-  ev.cail.a.body: 3ac8ec21b07f
+  ev.cail.a.body: 3e466246f968
   ev.cail.a.choice.watch_landing: f1278d0cf796
   ev.cail.a.choice.buy_charger: f0e058845990
   ev.cail.a.choice.ask_routes: ec7f91d684d0
@@ -37,7 +37,7 @@ stamps:
   ev.ev_cail_b.choice_2_result: 52bd213bbbe4
   ev.ev_cail_b.choice_3_result: c15ae4563918
   ev.ev_cail_a_followup.title: 7abd44ea64f4
-  ev.ev_cail_a_followup.body: 3ce89938c8e6
+  ev.ev_cail_a_followup.body: 15a80e61334a
   ev.ev_cail_a_followup.choice_1: 01c6d88fd4f0
   ev.ev_cail_a_followup.choice_1_result: 9086f0d756c4
   ev.ev_cail_a_followup.choice_3: b6da4b054c90
@@ -84,7 +84,7 @@ stamps:
 
 头一匹阿拉伯马走到跳板中间，朝水里自己的影子喷了一鼻子气，后面的马全堵在船上。
 
-牙人递来一小块糖。“哄得下来的，头一匹一百八十银。第二匹按说好的价。”
+牙人递来一小块糖。“您要是能把头一匹哄下来，我就卖给您。等它让出道来，后头的随您挑。”
 
 ## ev.cail.a.choice.watch_landing
 
@@ -134,7 +134,7 @@ stamps:
 
 ## ev.ev_cail_a.choice_1_result
 
-马夫倒着牵它下船，等末一匹也下了地，才腾出嘴来。“沿海下一批接马的人在没来。想在这儿挑，等牙人拿第二副鞍来。”
+马夫倒着牵它下船，等末一匹也下了地，才腾出嘴来。“下一批买马的人在古里等着。想在这儿挑，等牙人拿第二副鞍来。”
 
 ## ev.ev_cail_a.choice_2_result
 
@@ -164,7 +164,7 @@ stamps:
 
 牙人掸净第二副鞍，朝卸马的队尾打了个唿哨。
 
-“这匹肯自己走跳板。说好的一百二十四银。你要送去西岸，接马的人我也认得。”
+“这匹肯自己走跳板。您听见我打唿哨，它也听得懂。你要送去西岸，接马的人我也认得。”
 
 ## ev.ev_cail_a_followup.choice_1
 

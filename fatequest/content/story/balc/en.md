@@ -41,7 +41,7 @@ Lapis on one bed, rubies on the other. The caravan chief dozes on the floor with
 
 The innkeeper wakes him. “Extra charge for the beds. Perhaps this guest would buy a sack?”
 
-“A hundred and thirty-five silver. Either one.”
+“Either sack. Sell one and I get a bed too.”
 
 ## ev.balc.b.choice.lapis
 

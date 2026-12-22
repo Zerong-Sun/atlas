@@ -2,7 +2,7 @@
 unit: tauris
 lang: zh
 source: en
-source_rev: 1723577973a4
+source_rev: 68d6bd3703c2
 status: draft
 notes: >
   据游记中的商贸与果园描写取景，人物与剧情为游戏创作。逐事件说明见 docs/narrative/tauris.md。
@@ -10,7 +10,7 @@ notes: >
 stamps:
   city.tauris.name: 0d76dc9ff8f7
   ev.tauris.a.choice.merchants: acb720402926
-  ev.tauris.a.choice.pearls: c2567525cf40
+  ev.tauris.a.choice.pearls: 70348171565b
   ev.tauris.a.choice.view: 47323ec3a174
   ev.tauris.b.choice.browse: 8096280636e0
   ev.tauris.b.choice.dragoman: 5c63aade044c
@@ -25,7 +25,7 @@ stamps:
   ev.tauris.mentor_tarot.choice.ask: dd5b162f01f9
   ev.tauris.mentor_tarot.choice.learn: dc95d99a281e
   ev.tauris.mentor_tarot.title: 151c08cda302
-  ev.tauris.a.body: b94edd1abc70
+  ev.tauris.a.body: 3b1e6e7f88f1
   ev.tauris.a.title: a682157fced9
   ev.tauris.b.body: ad44e21b0ca6
   ev.tauris.b.title: 2dd0de9b56c5
@@ -42,7 +42,7 @@ stamps:
   ev.ev_tauris_mentor_astrodice.choice_1_result: f4593c69be82
   ev.ev_tauris_mentor_astrodice.choice_2_result: 74ab62e22d8d
   ev.ev_tauris_a.choice_1_result: ecdf06f49d7b
-  ev.ev_tauris_a.choice_2_result: fc0bc290f123
+  ev.ev_tauris_a.choice_2_result: 7afe2266e8ab
   ev.ev_tauris_a.choice_3_result: f334b48760fc
   ev.ev_tauris_b.choice_1_result: 26bfa3eedc00
   ev.ev_tauris_b.choice_2_result: 79ab09015b9c
@@ -79,9 +79,9 @@ stamps:
   ev.ev_tauris_a_merchants_followup.choice_3: 25d0883068a8
   ev.ev_tauris_a_merchants_followup.choice_3_result: df234a25c563
   ev.ev_tauris_b_followup.title: 9226e613d35a
-  ev.ev_tauris_b_followup.body: 49cc1dd7fda2
-  ev.ev_tauris_b_followup.choice_1: 7acfd6eef814
-  ev.ev_tauris_b_followup.choice_1_result: e0719371fb28
+  ev.ev_tauris_b_followup.body: a37e518cfb09
+  ev.ev_tauris_b_followup.choice_1: 2419c449e371
+  ev.ev_tauris_b_followup.choice_1_result: 3dac3528fcd1
   ev.ev_tauris_b_followup.choice_2: fc2e6beaf55a
   ev.ev_tauris_b_followup.choice_2_result: 0160ea5bffb2
   ev.ev_tauris_b_followup.choice_3: 79770fb85737
@@ -132,7 +132,7 @@ stamps:
 
 ## ev.tauris.a.choice.pearls
 
-买下整包珍珠，连脚边那颗也算上（135 银）
+买下整包珍珠，连脚边那颗也算上
 
 ## ev.tauris.a.choice.view
 
@@ -200,7 +200,7 @@ stamps:
 
 纳林一掀黑绒布，一颗珍珠滚出了铺子。你伸脚一挡，正好拦住它。
 
-“好脚法。买下这一包吧，135 银。”
+“好脚法。买下这一包吧，您刚才救的那颗也归您。”
 
 两个商人笑出了声。报达来的那个说，南路滚掉一颗珠子，还有人替你捡。特拉布宗来的那个说，走北路吧，至少骡子有水喝。
 
@@ -286,7 +286,7 @@ stamps:
 
 ## ev.ev_tauris_a.choice_2_result
 
-纳林收了 135 银，把一包珍珠缝进双层布里。你抖了两下。这回一颗也没掉。
+纳林收下银子，把一包珍珠缝进双层布里。你抖了两下。这回一颗也没掉。
 
 ## ev.ev_tauris_a.choice_3_result
 
@@ -456,15 +456,15 @@ stamps:
 
 “这句话倒用不着翻。”她叹了口气。
 
-织工解下一包珍珠，说谁肯出 135 银，他就有现钱付她。市集的书记抱着税簿挤进来，催米丽亚姆走。去尼尼微的商队还等他算税。
+织工解下一包珍珠，说谁肯买下这包珍珠，他就有现钱付她。市集的书记抱着税簿挤进来，催米丽亚姆走。去尼尼微的商队还等他算税。
 
 ## ev.ev_tauris_b_followup.choice_1
 
-付 135 银，买织工的整包珍珠
+买织工的整包珍珠
 
 ## ev.ev_tauris_b_followup.choice_1_result
 
-你拿走一包珍珠。织工刚收齐 135 银，米丽亚姆就从他掌心拣走了自己的那份。
+你拿走一包珍珠。织工刚收齐银子，米丽亚姆就从他掌心拣走了自己的那份。
 
 ## ev.ev_tauris_b_followup.choice_2
 

@@ -51,7 +51,7 @@ for (const row of rows) {
   if (!choice || choice.resultText !== row.key) { errors.push("stale choice " + row.key); continue; }
   const delta = choice.effects.filter(e => e.op === "coins").reduce((sum, e) => sum + e.value, 0);
   if (!Number.isSafeInteger(delta) || delta % 50 !== 0) errors.push("invalid silver " + row.key);
-  if (delta < 0) paid++;
+  if (choice.purchase || delta < 0) paid++;
   else if (delta > 0) received++;
   else {
     noncash++;
@@ -61,6 +61,8 @@ for (const row of rows) {
   for (const [lang, dict] of [["zh", zh], ["en", en]]) {
     const value = dict[row.key];
     if (typeof value !== "string") { errors.push(`missing ${lang} ${row.key}`); continue; }
+    if (choice.purchase && /\d+\s*(银|silver)/i.test(value))
+      errors.push("fixed price on variable purchase " + row.key);
     if (delta) {
       const receipt = dict[delta < 0 ? "ui.notebook.paid" : "ui.notebook.received"];
       const amount = Math.abs(delta) / 100;

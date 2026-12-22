@@ -2,7 +2,7 @@
 unit: camul
 lang: zh
 source: en
-source_rev: a1a31af4ff33
+source_rev: 10aa86f57a04
 status: translated
 translator: 人工校译
 notes: >
@@ -37,7 +37,7 @@ stamps:
   ev.ev_camul_b.choice_2_result: 4a6f0539e971
   ev.ev_camul_b.choice_3_result: a443ec4f1009
   ev.ev_camul_a_followup.title: 0793f3bebfd3
-  ev.ev_camul_a_followup.body: c3dea5a5724b
+  ev.ev_camul_a_followup.body: 8d71f87c7cad
   ev.ev_camul_a_followup.choice_1: 1cc320a01748
   ev.ev_camul_a_followup.choice_1_result: 8711983f3da1
   ev.ev_camul_a_followup.choice_2: 7b0c2cb1093b
@@ -164,7 +164,7 @@ stamps:
 
 瓜农把两半瓜皮扣起来。除去刻价的地方，瓜皮上还有一串小孔。
 
-“东来的驼夫扎的，说是路上打水的地方。你要买瓜上路，我挑个囫囵的，一件一百零八银。”
+“东来的驼夫扎的，说是路上打水的地方。你要买瓜上路，我挑个囫囵的，保准一个孔也没有。”
 
 ## ev.ev_camul_a_followup.choice_1
 

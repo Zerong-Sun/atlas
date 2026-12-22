@@ -2,7 +2,7 @@
 unit: samarcanda
 lang: zh
 source: en
-source_rev: 4cb4bd0cea4c
+source_rev: 9f9bbd4f40e6
 status: translated
 translator: 人工校译
 notes: >
@@ -17,7 +17,7 @@ stamps:
   ev.samarcanda.a.choice.madrasa: 9d0fd2811420
   ev.samarcanda.b.choice.learn: 152947e4bff9
   ev.samarcanda.b.choice.manuscript: 30a931a2da42
-  ev.samarcanda.b.choice.paper: 67773152984d
+  ev.samarcanda.b.choice.paper: cc9781c4db35
   ev.samarcanda.c.choice.pray: ec6a72346454
   ev.samarcanda.c.choice.touch: 5991c027a5ab
   ev.samarcanda.c.choice.watch_pilgrims: 36c729222c82
@@ -34,11 +34,11 @@ stamps:
   ev.samarcanda.entry.title: efe602678098
   ev.ev_samarcanda_entry.choice_1_result: 6859476866e8
   ev.ev_samarcanda_entry.choice_2_result: eac658753d5c
-  ev.ev_samarcanda_entry.choice_3_result: 97146b6d5f68
+  ev.ev_samarcanda_entry.choice_3_result: b89389e39ed5
   ev.ev_samarcanda_a.choice_1_result: c57a7b104880
   ev.ev_samarcanda_a.choice_2_result: 0447fb31ef8e
   ev.ev_samarcanda_a.choice_3_result: 0ef8ab85775e
-  ev.ev_samarcanda_b.choice_1_result: 4776c0e6bcca
+  ev.ev_samarcanda_b.choice_1_result: e6b1b77c1c25
   ev.ev_samarcanda_b.choice_2_result: e3c832227d89
   ev.ev_samarcanda_b.choice_3_result: 8f28bb9b786d
   ev.ev_samarcanda_c.choice_1_result: 9ddb0d33e76d
@@ -86,8 +86,8 @@ stamps:
   ev.ev_samarcanda_a_followup.choice_3_result: 7eb9a028eb5d
   ev.ev_samarcanda_b_followup.title: 5f35cce58cb6
   ev.ev_samarcanda_b_followup.body: 353f7ecbab74
-  ev.ev_samarcanda_b_followup.choice_1: e0936c1ecc22
-  ev.ev_samarcanda_b_followup.choice_1_result: 9b5251ed19d9
+  ev.ev_samarcanda_b_followup.choice_1: 370e97575aac
+  ev.ev_samarcanda_b_followup.choice_1_result: 297ca59559e3
   ev.ev_samarcanda_b_followup.choice_2: 696401332df4
   ev.ev_samarcanda_b_followup.choice_2_result: d5507edcdd68
   ev.ev_samarcanda_b_followup.choice_3: 9ccb177648f1
@@ -142,7 +142,7 @@ stamps:
 
 ## ev.samarcanda.b.choice.paper
 
-付 100 银，买架上晾好的整包纸
+买架上晾好的整包纸
 
 ## ev.samarcanda.c.choice.pray
 
@@ -236,7 +236,7 @@ stamps:
 
 ## ev.ev_samarcanda_entry.choice_3_result
 
-你用一天挑完这包玉，付清了 135 银。车主替你扎紧包袱。“日后教堂里有人来借去垫柱子，记得叫他立个字据。”
+你用一天挑完这包玉，当面付清了钱。车主替你扎紧包袱。“日后教堂里有人来借去垫柱子，记得叫他立个字据。”
 
 ## ev.ev_samarcanda_a.choice_1_result
 
@@ -252,7 +252,7 @@ stamps:
 
 ## ev.ev_samarcanda_b.choice_1_result
 
-你付清 100 银。玛丽亚姆替你包纸，特意挑了一张带蓝丝的贴在外头。
+你付清了钱。玛丽亚姆替你包纸，特意挑了一张带蓝丝的贴在外头。
 
 ## ev.ev_samarcanda_b.choice_2_result
 
@@ -460,11 +460,11 @@ stamps:
 
 ## ev.ev_samarcanda_b_followup.choice_1
 
-花 100 银买下这批纸，给她留这一张
+买下这批纸，给她留这一张
 
 ## ev.ev_samarcanda_b_followup.choice_1_result
 
-你付了 100 银，带走一整包蓝丝纸。她朝你晃晃手里的信。“最贵的这一张归我。”
+你付了钱，带走一整包蓝丝纸。她朝你晃晃手里的信。“最贵的这一张归我。”
 
 ## ev.ev_samarcanda_b_followup.choice_2
 

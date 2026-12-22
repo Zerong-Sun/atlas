@@ -314,12 +314,11 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 					prev["granted"] = g
 					state.purchases[id] = prev
 				elif int(val) < 0:
-					# Units leaving the hold consume granted units first, so a
-					# mark dies only with the units it belongs to. Anything
-					# left comes out of the bought pool.
+					# Deliver the paid unit named by the contract. Other removals
+					# still consume gifts first, preserving their city of origin.
 					var left := -int(val)
 					var g: Dictionary = prev.get("granted", {})
-					for c in g.keys():
+					for c in ([] if e.get("delivered", false) else g.keys()):
 						if left <= 0:
 							break
 						var have := int(g[c])
@@ -343,6 +342,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 								prev.unit = Market.Silver.share(total, held)
 						prev.bought = held
 						prev.total = total
+					if e.get("delivered", false) or int(prev.get("bought", 0)) == 0:
+						prev.erase("freight")
 					state.purchases[id] = prev
 		"item":
 			if String(val) not in state.items:
@@ -483,6 +484,9 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			var total := int(prev.get("total", old_unit * (bought_cnt - 1))) + unit
 			var out := {"band": String(e.get("band", "")), "unit": Market.Silver.share(total, bought_cnt),
 				"total": total, "bought": bought_cnt}
+			out["origin"] = state.city
+			if prev.has("freight"):
+				out["freight"] = prev.freight
 			if prev.has("granted"):
 				var g: Dictionary = prev["granted"]
 				var c := String(state.city)
@@ -494,6 +498,15 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 				if not g.is_empty():
 					out["granted"] = g
 			state.purchases[bid] = out
+		"freight":
+			var basis: Dictionary = state.purchases.get(id, {})
+			if val == null:
+				return basis.erase("freight")
+			if not Market.Freight.active(state).is_empty() or basis.get("origin") != state.city \
+					or basis.has("granted") or int(basis.get("bought", 0)) < 1 \
+					or not Market.Freight.valid_terms(val, id, state.jdn) or val.origin != state.city or val.issued != state.jdn:
+				return false
+			basis["freight"] = val.duplicate()
 		"trade":
 			# The best single sale, for {richestTrade}. Losses are ignored — the
 			# field asks what the player is remembered for, not their worst day.

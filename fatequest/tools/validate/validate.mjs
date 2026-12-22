@@ -323,7 +323,17 @@ for (const e of byTable.events ?? []) {
     for (const eff of ch.lessonFailEffects ?? [])
       if (eff.op === "learn_divination")
         err("G10", f, `${e.id}.choices[${i}].lessonFailEffects: failed lesson cannot teach a method`);
-    const authoredEffectCount = (ch.effects?.length ?? 0) +
+    if (ch.purchase) {
+      const {id, quantity} = ch.purchase;
+      if (!goodIds.has(id) || !Number.isSafeInteger(quantity) || quantity < 1 || quantity > 100 ||
+          ch.divination || ch.needs?.coins || !Array.isArray(ch.effects) ||
+          ch.effects.some(e => ["coins", "goods"].includes(e.op)))
+        err("G10", f, `${e.id}.choices[${i}]: invalid purchase or duplicate settlement`);
+    } else if (ch.effects?.some(x => x.op === "coins" && x.value < 0) &&
+               ch.effects.some(x => x.op === "goods" && x.value > 0)) {
+      err("G10", f, `${e.id}.choices[${i}]: use purchase for market-priced goods`);
+    }
+    const authoredEffectCount = Number(!!ch.purchase) + (ch.effects?.length ?? 0) +
       (ch.pass?.effects?.length ?? 0) + (ch.fail?.effects?.length ?? 0);
     if (!ch.divination && authoredEffectCount < 1)
       err("G10", f, `${e.id}.choices[${i}]: choice has no outcome effects`);
@@ -339,7 +349,7 @@ for (const e of byTable.events ?? []) {
           const target = (byTable.events ?? []).find((candidate) => candidate.id === eff.value);
           if (target?.choices?.length < 1)
             err("G2", f, `${e.id}.choices[${i}].queue_event -> "${eff.value}" has no choices`);
-          if (target && !target.choices.some((choice) => !choice.needs && !choice.showWhen))
+          if (target && !target.choices.some((choice) => !choice.needs && !choice.showWhen && !choice.purchase))
             err("G2", f,
               `${e.id}.choices[${i}].queue_event -> "${eff.value}" needs an unconditional fallback choice`);
           mark(eff.value);

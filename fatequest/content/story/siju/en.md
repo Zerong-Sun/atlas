@@ -103,7 +103,7 @@ Flame takes the tail. People leave.
 
 ## ev.ev_siju_b.choice_2_result
 
-Once the mourners have gone, the assistant uncovers the counter and counts out a bundle of stamped notes for your hundred and thirty-five silver.
+Once the mourners have gone, the assistant uncovers the counter and counts out a bundle of stamped notes in exchange for your silver.
 
 ## ev.ev_siju_b.choice_3_result
 

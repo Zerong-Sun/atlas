@@ -17,29 +17,17 @@
         {
           "label": "ev.ev_lop_bazaar_followup.choice_1",
           "resultText": "ev.ev_lop_bazaar_followup.choice_1_result",
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-the-dealers-private-reserve"
-            },
             {
               "op": "sticker",
               "value": "st-lop-jade",
               "reason": "bought-the-dealers-private-reserve"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.ev_lop_bazaar_followup.choice_2",

@@ -2,7 +2,7 @@
 unit: unique-site-cacanfu
 lang: zh
 source: en
-source_rev: 6d4a49230b5d
+source_rev: 663f605a8576
 status: translated
 translator: 人工校译
 notes: >
@@ -10,7 +10,7 @@ notes: >
 
 stamps:
   ev.ev_unique_cacanfu.title: 02619168e605
-  ev.ev_unique_cacanfu.body: a4041eb6254f
+  ev.ev_unique_cacanfu.body: b270cfa7709d
   ev.ev_unique_cacanfu.choice_a: 8db8093129f9
   ev.ev_unique_cacanfu.choice_a_result: 88f2f58faf41
   ev.ev_unique_cacanfu.choice_b: 590b29a99d04
@@ -23,7 +23,7 @@ stamps:
 
 ## ev.ev_unique_cacanfu.body
 
-买主从丝束里捻出一滴水，疑心主人拿湿丝压秤。主人指着满院晨雾直跺脚。“昨夜收进屋的还有一束干的，九十银。外头这批随你们晒，干透了再上秤。”
+买主从丝束里捻出一滴水，疑心主人拿湿丝压秤。主人指着满院晨雾直跺脚。“昨夜收进屋的还有一束干的，敢不敢当面过秤？外头这批随你们晒，干透了再上秤。”
 
 ## ev.ev_unique_cacanfu.choice_a
 

@@ -453,24 +453,11 @@
         {
           "label": "ev.ephesus.olivejar.choice.buy",
           "resultText": "ev.ephesus.olivejar.result.buy",
-          "needs": {
-            "coins": {
-              "min": 12000
-            }
+          "purchase": {
+            "id": "olive-oil",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -12000,
-              "reason": "bought-marikas-olive-oil"
-            },
-            {
-              "op": "goods",
-              "id": "olive-oil",
-              "value": 1,
-              "reason": "bought-marikas-olive-oil"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.ephesus.olivejar.choice.walk",
@@ -569,24 +556,11 @@
         {
           "label": "ev.caffa.leathercut.choice.buy",
           "resultText": "ev.caffa.leathercut.result.buy",
-          "needs": {
-            "coins": {
-              "min": 12000
-            }
+          "purchase": {
+            "id": "leather",
+            "quantity": 1
           },
-          "effects": [
-            {
-              "op": "coins",
-              "value": -12000,
-              "reason": "bought-arslans-leather"
-            },
-            {
-              "op": "goods",
-              "id": "leather",
-              "value": 1,
-              "reason": "bought-arslans-leather"
-            }
-          ]
+          "effects": []
         },
         {
           "label": "ev.caffa.leathercut.choice.work",

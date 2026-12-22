@@ -620,12 +620,11 @@
         {
           "label": "ev.balc.entry.choice.market",
           "resultText": "ev.ev_balc_entry.choice_3_result",
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -635,19 +634,8 @@
               "op": "codex",
               "value": "cx-balc",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.balc",
@@ -736,12 +724,11 @@
         {
           "label": "ev.baldacum.entry.choice.market",
           "resultText": "ev.ev_baldacum_entry.choice_3_result",
+          "purchase": {
+            "id": "damascus-steel",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -751,19 +738,8 @@
               "op": "codex",
               "value": "cx-baldacum",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "damascus-steel",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.baldacum",
@@ -1815,12 +1791,11 @@
         {
           "label": "ev.cambaluc.entry.choice.market",
           "resultText": "ev.ev_cambaluc_entry.choice_3_result",
+          "purchase": {
+            "id": "dehua-porcelain",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -1832,22 +1807,11 @@
               "reason": "bargained-with-the-merchants"
             },
             {
-              "op": "goods",
-              "id": "dehua-porcelain",
-              "value": 1,
-              "reason": "bought-local-specialty"
-            },
-            {
               "op": "flag",
               "value": "fl-reached-cambaluc",
               "reason": "stood-in-the-great-khans-city"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.cambaluc",
@@ -2184,12 +2148,11 @@
         {
           "label": "ev.cascar.entry.choice.market",
           "resultText": "ev.ev_cascar_entry.choice_3_result",
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -2199,19 +2162,8 @@
               "op": "codex",
               "value": "cx-cascar",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.cascar",
@@ -2377,29 +2329,17 @@
         {
           "label": "ev.chandu.entry.choice.market",
           "resultText": "ev.ev_chandu_entry.choice_3_result",
+          "purchase": {
+            "id": "camlet",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-a-full-lot-of-camlet"
-            },
             {
               "op": "days",
               "value": 1,
               "reason": "spent-a-day-at-the-camp-market"
-            },
-            {
-              "op": "goods",
-              "id": "camlet",
-              "value": 1,
-              "reason": "bought-one-lot-of-camlet"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.chandu",
@@ -3122,12 +3062,11 @@
         {
           "label": "ev.cotan.entry.choice.market",
           "resultText": "ev.ev_cotan_entry.choice_3_result",
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -3137,19 +3076,8 @@
               "op": "codex",
               "value": "cx-cotan",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.cotan",
@@ -4502,12 +4430,11 @@
         {
           "label": "ev.kinsay.entry.choice.market",
           "resultText": "ev.ev_kinsay_entry.choice_3_result",
+          "purchase": {
+            "id": "dehua-porcelain",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -4517,19 +4444,8 @@
               "op": "codex",
               "value": "cx-kinsay",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "dehua-porcelain",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.kinsay.entry.choice.battuta",
@@ -5649,12 +5565,11 @@
         {
           "label": "ev.ormus.entry.choice.market",
           "resultText": "ev.ev_ormus_entry.choice_3_result",
+          "purchase": {
+            "id": "damascus-steel",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -5664,19 +5579,8 @@
               "op": "codex",
               "value": "cx-ormus",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "damascus-steel",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.ormus",
@@ -6247,12 +6151,11 @@
         {
           "label": "ev.samarcanda.entry.choice.market",
           "resultText": "ev.ev_samarcanda_entry.choice_3_result",
+          "purchase": {
+            "id": "jade",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -13500,
-              "reason": "paid-for-the-bargain"
-            },
             {
               "op": "days",
               "value": 1,
@@ -6262,19 +6165,8 @@
               "op": "codex",
               "value": "cx-samarcanda",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "jade",
-              "value": 1,
-              "reason": "bought-local-specialty"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 13500
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.samarcanda",
@@ -7352,12 +7244,11 @@
         {
           "label": "ev.tauris.entry.choice.market",
           "resultText": "ev.ev_tauris_entry.choice_3_result",
+          "purchase": {
+            "id": "damascus-steel",
+            "quantity": 1
+          },
           "effects": [
-            {
-              "op": "coins",
-              "value": -14600,
-              "reason": "paid-for-the-full-lot-of-goods"
-            },
             {
               "op": "days",
               "value": 1,
@@ -7367,19 +7258,8 @@
               "op": "codex",
               "value": "cx-tauris",
               "reason": "bargained-with-the-merchants"
-            },
-            {
-              "op": "goods",
-              "id": "damascus-steel",
-              "value": 1,
-              "reason": "bought-one-lot-of-damascus-steel"
             }
-          ],
-          "needs": {
-            "coins": {
-              "min": 14600
-            }
-          }
+          ]
         },
         {
           "label": "ev.thread.arrival.tauris",
