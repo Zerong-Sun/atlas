@@ -1,4 +1,4 @@
-extends "res://game/ui/story_visit.gd"
+extends "res://game/ui/story_links.gd"
 
 const Local = preload("res://core/city/neighbours.gd")
 const Journal = preload("res://game/ui/journey_notebook.gd")
@@ -100,6 +100,8 @@ func _painting() -> void:
 		var follow := _button(label,"story_visit",_open_visit.bind(line))
 		follow.set_meta("primary_action",true)
 		Panels.style_button(follow)
+	if not _person:
+		_link_buttons()
 	for i in 2:
 		var label := near if i == 0 else far
 		var pos := Vector2(place[1+2*i],place[2+2*i]) / 100.0

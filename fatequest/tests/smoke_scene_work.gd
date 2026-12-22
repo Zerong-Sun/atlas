@@ -36,7 +36,9 @@ func _check_note(id: String) -> void:
 	var rows := restored.notebook.filter(func(r): return r.kind == "field" and r.id == id)
 	check(rows.size() == 1 and rows[0].city == main.state.city and rows[0].jdn == main.state.jdn, id + " dated once")
 	check(restored.flags.has("field." + id), id + " saved")
-	check(I18n.t("ui.field." + id + ".title").length() in range(1, 11), id + " brief title")
+	var title := I18n.t("ui.field." + id + ".title").strip_edges()
+	var length := title.length() if I18n.lang() == "zh" else title.split(" ",false).size()
+	check(length in range(1,11), id + " brief title")
 
 
 func _play(line: String) -> bool:

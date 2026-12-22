@@ -3,6 +3,7 @@ extends RefCounted
 ## The notebook shares the inventory's focus trap, scrolling and back button.
 ## Keep translated summaries in the open view only. Reopening a page never
 ## runs the event or reveals choices the traveller did not take.
+const Links = preload("res://core/city/story_links.gd")
 const Visit = preload("res://core/city/story_visit.gd")
 const Neighbours = preload("res://core/city/neighbours.gd")
 const Notebook = preload("res://core/world/notebook.gd")
@@ -380,8 +381,27 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		if row.has("coin_delta"):
 			main._note(details,payment(row))
 		var section := id.get_slice(".", 0)
+		if section == "link":
+			var case_id := id.get_slice(".",1)
+			if not Links.valid(id):
+				return
+			if not id.ends_with(".carry") and row.get("source","") in Neighbours.ORIGINS:
+				var next: String = Neighbours.ORIGINS[row.source]
+				main._note(details,I18n.t("link.tip."+next))
+				if not row.has("archive") and main._reading_checkpoint.is_empty() and not Logbook.started(main.state,"ev-voyage-"+next+"-1"):
+					_follow_link(main,details,next)
+			elif id.ends_with(".carry") and row.get("source","") in Links.places(case_id):
+				var city: String = row.source
+				main._note(details,I18n.t("link.sent") % main._city_name(city))
+				if not row.has("archive") and main._reading_checkpoint.is_empty() and Links.destination(main.state,case_id) == city:
+					main._note(details,I18n.t("link.destination") % main._city_name(city))
+					if city != main.state.city and Guide.valid(main.state,main.db,"city",city):
+						main._action(details,I18n.t("ui.track.track") % main._city_name(city),main._track.bind("city",city))
+			return
 		if section in ["work","visit"] and not row.has("archive"):
 			var line := id.get_slice(".",1)
+			if section == "visit" and main._reading_checkpoint.is_empty() and line in Visit.TOWNS:
+				_link_hints(main,details,line)
 			var dest := Visit.destination(main.state,line)
 			if dest.is_empty():
 				return
@@ -464,3 +484,44 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		else:
 			var track: Button = main._action(details, I18n.t("ui.track.track") % city, main._track.bind(kind, opening))
 			track.set_meta("opening", opening)
+
+
+static func _link_hints(main, details: VBoxContainer, line: String) -> void:
+	var s: WorldState = main.state
+	if Visit.first(s,line,Visit.ENDS[line]).is_empty():
+		return
+	for id in Links.CASES:
+		var pair: Array = Links.CASES[id]
+		if line not in pair or Links.done(s,id) or not Links.destination(s,id).is_empty():
+			continue
+		var towns := Links.places(id)
+		if pair[1] == "local":
+			if Visit.destination(s,line).is_empty():
+				if Neighbours.marked(s,towns[0],"look"):
+					main._note(details,I18n.t("link.ready") % [main._city_name(towns[0]),I18n.t("link."+id+".title")])
+				else:
+					main._note(details,I18n.t("link.local") % main._city_name(towns[0]))
+		elif not Links.host(s,id).is_empty():
+			var city := Links.host(s,id)
+			main._note(details,I18n.t("link.ready") % [main._city_name(city),I18n.t("link."+id+".title")])
+			if Guide.valid(s,main.db,"city",city):
+				main._action(details,I18n.t("ui.track.track") % main._city_name(city),main._track.bind("city",city))
+		elif not Links.sources(s,id).is_empty():
+			main._note(details,I18n.t("link.pair") % [main._city_name(towns[0]),main._city_name(towns[1]),I18n.t("link."+id+".title")])
+	var next := Links.suggestion(s,line)
+	if not next.is_empty() and (not Visit.branch(s,next).is_empty() or Guide.valid(s,main.db,"city",Neighbours.ORIGINS.find_key(next))):
+		_follow_link(main,details,next)
+
+
+static func _follow_link(main, details: VBoxContainer, next: String) -> void:
+	var s: WorldState = main.state
+	var target: String = Visit.TOWNS[next]
+	if Visit.branch(s,next).is_empty():
+		var home: String = Neighbours.ORIGINS.find_key(next)
+		var opening := _title(main,"event","ev-voyage-"+next+"-1")
+		main._note(details,I18n.t("link.follow") % [main._city_name(home),opening,main._city_name(target)])
+		target = home
+	else:
+		main._note(details,I18n.t("link.resume") % [main._city_name(target),I18n.t("visit."+next+".title")])
+	if target != s.city and Guide.valid(s,main.db,"city",target):
+		main._action(details,I18n.t("ui.track.track") % main._city_name(target),main._track.bind("city",target))

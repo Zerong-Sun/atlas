@@ -157,12 +157,13 @@ jobs:
             smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
             test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
             test_passage_plan smoke_p1_exploration test_letters smoke_discovery smoke_road_advice \
-            test_companions smoke_companions smoke_market_reports test_traveller_story smoke_traveller_story test_first_four smoke_first_four smoke_scene_work test_neighbours smoke_street test_story_visit smoke_story_visit audit_play_surfaces audit_scene_animation; do
+            test_companions smoke_companions smoke_market_reports test_traveller_story smoke_traveller_story test_first_four smoke_first_four smoke_scene_work test_neighbours smoke_street test_story_visit smoke_story_visit test_story_links smoke_story_links audit_play_surfaces audit_scene_animation; do
             node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
             # Save errors may be reported even when the Godot process exits cleanly.
             if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
           done
           FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_visit.gd
+          FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_links.gd
           for batch in 1 2 3 4; do
             # Alternate both personal actions with the four single-action variants.
             FQ_TRAVELLER_SINGLE=$((batch % 2)) FQ_TRAVELLER_BATCH="$batch" \

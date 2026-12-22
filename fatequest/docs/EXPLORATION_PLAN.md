@@ -17,7 +17,7 @@
 
 ### 从画面进入故事
 
-[现场操作与四城后续](SCENE_PARTICIPATION.md)记录了开场证据在镇江、米兰、霍纳瓦尔和蒙巴萨的用途，以及分工、交易和返乡结果。见[本轮 P1 验收](qa/P1_STREET_STORIES.md)。
+[现场操作与四城后续](SCENE_PARTICIPATION.md)记录了开场证据在镇江、米兰、霍纳瓦尔和蒙巴萨的用途，以及分工、交易和返乡结果。见[本轮 P1 验收](qa/P1_STREET_STORIES.md)。[P2 交会故事](qa/P2_STORY_LINKS.md)让四条远行各接起一桩家乡见闻，再两两交会。
 
 ### 地方时间线与旅行见闻
 

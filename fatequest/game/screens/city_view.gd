@@ -328,6 +328,8 @@ func refresh_street() -> void:
 	var follow := preload("res://core/city/story_visit.gd").here(_state)
 	if not follow.is_empty() and label in ["local.enter","local.friend"]:
 		label = "visit.home" if _state.city in Local.ORIGINS else "visit."+follow+".title"
+	elif label in ["local.enter","local.friend"] and not preload("res://core/city/story_links.gd").available(_state).is_empty():
+		label = "link.enter"
 	street_button.text = I18n.t(label)
 
 
