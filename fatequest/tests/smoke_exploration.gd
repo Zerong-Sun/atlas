@@ -4,6 +4,7 @@ var main
 var failures := 0
 var elapsed := 0.0
 const FIRST := "ev-voyage-east6-1"
+const FIRST_NOTE := "ui.notebook.brief.ev-voyage-east6-1.0"
 const SECOND := "ev-voyage-south1-1"
 
 
@@ -123,7 +124,8 @@ func _run() -> void:
 	main._on_dialog_choice(0)
 	await frames()
 	check(main._load("auto") and main._dialog.is_result_page(),"opening result")
-	check(main._dialog._receipt.text == "阿萝教船娘说占城话，已写入笔记本", "receipt after reload")
+	check(I18n.t(FIRST_NOTE) == "请两人各讲一件旧事", "first choice describes the two memories")
+	check(main._dialog._receipt.text == I18n.t("ui.notebook.saved") % I18n.t(FIRST_NOTE), "receipt after reload")
 	check(main._dialog._choices.get_child_count() == 1, "no redundant record decision")
 	if DisplayServer.get_name() != "headless":
 		await frames()
@@ -189,15 +191,14 @@ func _run() -> void:
 		check(main._bag.search.is_visible_in_tree(), "bag to notebook")
 		check(root.get_visible_rect().grow(2).encloses(main._bag.panel.get_global_rect()), "notebook fits " + lang)
 		var place: String = main._city_name("kinsay")
-		for query in [place, "1292", I18n.t("ev.voyage.east6_1.title").get_slice(" · ", 1)]:
+		for query in [place, "1292", I18n.t(FIRST_NOTE), I18n.t("ev.voyage.east6_1.title").get_slice(" · ", 1)]:
 			main._bag.search.text = query
 			main._bag.search.text_changed.emit(query)
 			var entry := button(main._bag.list, "entry", FIRST)
 			if entry == null:
 				continue
 			check(entry.text.contains(place) and entry.text.contains("1292-"), "dated place " + lang)
-			if lang == "zh":
-				check(entry.text.contains("阿萝教船娘说占城话"), "plain-language summary")
+			check(entry.text.ends_with(I18n.t(FIRST_NOTE)), "selected summary " + lang + " " + query)
 			entry.pressed.emit()
 			await frames()
 			var details: Control = main._bag.list.get_child(entry.get_index() + 1)
