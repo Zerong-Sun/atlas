@@ -3,6 +3,7 @@ extends RefCounted
 ## The notebook shares the inventory's focus trap, scrolling and back button.
 ## Keep translated summaries in the open view only. Reopening a page never
 ## runs the event or reveals choices the traveller did not take.
+const Visit = preload("res://core/city/story_visit.gd")
 const Neighbours = preload("res://core/city/neighbours.gd")
 const Notebook = preload("res://core/world/notebook.gd")
 const Trades = preload("res://core/character/trade_stories.gd")
@@ -371,8 +372,34 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 			main._action(details, I18n.t("ui.track.track") % main._city_name(dest), main._track.bind("city", dest))
 		return
 	if row.kind == "field":
+		if id in ["visit.coast9.watch","visit.coast9.chase"] and not row.get("source","").is_empty():
+			var member: Dictionary = main.db.get_record(row.source)
+			if member.has("roles"):
+				main._note(details,I18n.t(member.name))
 		main._note(details, field_text(id,"body"))
+		if row.has("coin_delta"):
+			main._note(details,payment(row))
 		var section := id.get_slice(".", 0)
+		if section in ["work","visit"] and not row.has("archive"):
+			var line := id.get_slice(".",1)
+			var dest := Visit.destination(main.state,line)
+			if dest.is_empty():
+				return
+			var target: String = main._city_name(dest)
+			var result := Visit.outcome(main.state,line)
+			if result in ["unsold","expired"]:
+				main._note(details,I18n.t("visit.coast1.missed") if result == "expired" else field_text("visit.coast1.unsold","body"))
+			if dest == Visit.TOWNS[line]:
+				main._note(details,I18n.t("visit.find") % [target,I18n.t("visit."+line+".title")])
+				if result == "sample":
+					var start: int = main.state.jdn - Visit.age(main.state)
+					var road = preload("res://game/ui/road_advice.gd")
+					main._note(details,I18n.t("visit.coast1.dates") % [road.date(start+Visit.READY),road.date(start+Visit.LAST)])
+			else:
+				main._note(details,I18n.t("visit."+("deliver" if dest=="genoa" else "later")) % target)
+			if dest != main.state.city and main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",dest):
+				main._action(details,I18n.t("ui.track.track") % target,main._track.bind("city",dest))
+			return
 		if section == "local" and not row.has("archive"):
 			var home := id.get_slice(".",1)
 			if home == Neighbours.active(main.state) and id.get_slice(".",2) in ["take","answer"]:

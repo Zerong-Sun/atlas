@@ -15,6 +15,8 @@ const SOUNDINGS := {
 
 
 static func valid_field(id: String) -> bool:
+	if id.begins_with("visit."):
+		return preload("res://core/city/story_visit.gd").valid(id)
 	if id.begins_with("local."):
 		return preload("res://core/city/neighbours.gd").valid(id)
 	if id.begins_with("work."):
@@ -63,7 +65,7 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 			if not source is String or date < 0 or date > latest_jdn or int(date) != date or int(choice) != choice:
 				continue
 			var note := entry(row.kind, row.id, row.city, int(date), maxi(-1, int(choice)), source)
-			if row.kind == "event" and row.has("coin_delta"):
+			if row.kind in ["event","field"] and row.has("coin_delta"):
 				var delta: Variant = row.coin_delta
 				if (delta is int or delta is float) and absf(float(delta)) <= EffectExecutor.COIN_MAX \
 						and delta != 0 and int(delta) == delta and int(delta) % 50 == 0:

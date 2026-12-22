@@ -46,6 +46,9 @@ static func valid_terms(order: Variant, gid: String, today: int) -> bool:
 	for place in ["origin", "target"]:
 		if not order.get(place) is String or order[place].is_empty():
 			return false
+	if order.has("sample") and (order.sample != true or gid != "glass-bead" \
+			or order.origin != "milan" or order.target != "genoa"):
+		return false
 	for key in ["issued", "due", "net", "days"]:
 		if not order.get(key) is int:
 			return false
@@ -87,7 +90,7 @@ static func offers(market: Market, state: WorldState) -> Array:
 	for leg in legs.values():
 		for good in held:
 			var cost := int(state.purchases[good.id].unit)
-			var row := _offer(market, state, city, leg, good, cost, true)
+			var row := offer(market, state, city, leg, good, cost, true)
 			if row.margin > 0:
 				rows.append(row)
 		# Rotate among affordable staples. A fresh written bid also opens
@@ -99,7 +102,7 @@ static func offers(market: Market, state: WorldState) -> Array:
 			var check := market.can_buy(good, city, state, state.jdn)
 			if not check.ok or check.price + leg.fare > state.coins:
 				continue
-			var row := _offer(market, state, city, leg, good, check.price, false)
+			var row := offer(market, state, city, leg, good, check.price, false)
 			if row.letter:
 				rows.append(row)
 			elif pool.size() < 3:
@@ -111,7 +114,7 @@ static func offers(market: Market, state: WorldState) -> Array:
 	return rows
 
 
-static func _offer(market: Market, state: WorldState, city: Dictionary, leg: Dictionary,
+static func offer(market: Market, state: WorldState, city: Dictionary, leg: Dictionary,
 		good: Dictionary, cost: int, held: bool) -> Dictionary:
 	var ask := market.buy_price(good, city, state.jdn, state.seed)
 	var mail := Market.latest(state, leg.city.id, good.id, ["letter"])

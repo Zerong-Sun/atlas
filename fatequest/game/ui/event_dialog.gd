@@ -599,6 +599,7 @@ func refresh_work() -> void:
 		var copy := I18n.t("ui.notebook.saved") % I18n.t(note + ".title")
 		if not work_page.first:
 			copy = I18n.t(note + ".body") + "\n" + copy + " · " + I18n.t("work.standing")
+			copy += "\n" + I18n.t("visit.after") % I18n.t("visit."+work_page.line+".title")
 		var line := Panels.label(copy, UiScale.body(), Palette.accent())
 		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		_work_box.add_child(line)

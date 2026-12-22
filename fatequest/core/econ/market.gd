@@ -408,6 +408,8 @@ func sell_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 		{"op": "goods", "id": gid, "value": -1, "reason": why, "delivered":quote.delivery},
 		{"op": "coins", "value": net, "reason": why},
 	]
+	if quote.delivery and basis.freight.get("sample",false) and gid == "glass-bead" and city.id == "genoa":
+		out.append({"op":"field_note","id":"visit.coast1.delivered","remember":true,"receipt":true,"reason":"genoa-sample"})
 	if loss > 0:
 		out.append({"op": "flag", "value": "fl-paid-exchange", "reason": "money-changer-took-a-cut"})
 	if basis.has("unit") and (quote.delivery or basis.get("granted", {}).is_empty()):

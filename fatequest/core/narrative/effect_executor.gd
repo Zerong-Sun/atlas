@@ -139,7 +139,11 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 
 		if _apply(state, e, res, place):
 			if e.op == "field_note":
-				_remember(state, Notebook.entry("field", e.id, place, date))
+				var recorded := state.jdn if e.get("receipt",false) else date
+				var row := Notebook.entry("field", e.id, place, recorded, -1, str(e.get("source","")))
+				if e.get("receipt",false) and decision.is_empty():
+					decision = row
+				_remember(state, row)
 			elif e.op == "lead":
 				_remember(state, Notebook.entry("lead", e.id, place, date, -1, str(e.value)))
 			elif e.op == "reveal_route" and e.has("origin"):

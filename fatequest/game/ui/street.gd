@@ -1,4 +1,4 @@
-extends "res://game/ui/scene_work.gd"
+extends "res://game/ui/story_visit.gd"
 
 const Local = preload("res://core/city/neighbours.gd")
 const Journal = preload("res://game/ui/journey_notebook.gd")
@@ -13,6 +13,7 @@ var _far := false
 func explore(data: ContentDb, world: WorldState, exec: EffectExecutor, site: String) -> void:
 	if world.city not in Local.PLACES or not CityLife.blocked_reason(world).is_empty():
 		return
+	_line_id = ""
 	_person = false
 	_far = false
 	_receipt = ""
@@ -93,6 +94,12 @@ func _painting() -> void:
 	instruction.text = intro.strip_edges()
 	instruction.visible = not instruction.text.is_empty()
 	speech.text = _receipt
+	var line := Visit.here(state)
+	if not line.is_empty() and not _person:
+		var label := I18n.t("visit.home") if Local.ORIGINS.has(city) else I18n.t("visit."+line+".title")
+		var follow := _button(label,"story_visit",_open_visit.bind(line))
+		follow.set_meta("primary_action",true)
+		Panels.style_button(follow)
 	for i in 2:
 		var label := near if i == 0 else far
 		var pos := Vector2(place[1+2*i],place[2+2*i]) / 100.0

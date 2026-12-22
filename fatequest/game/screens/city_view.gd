@@ -325,6 +325,9 @@ func refresh_street() -> void:
 			label = "local.report"
 	elif Local.homecoming(_state) or Local.status(_state,_state.city) in ["kept","late","miss","lie","mend"]:
 		label = "local.friend"
+	var follow := preload("res://core/city/story_visit.gd").here(_state)
+	if not follow.is_empty() and label in ["local.enter","local.friend"]:
+		label = "visit.home" if _state.city in Local.ORIGINS else "visit."+follow+".title"
 	street_button.text = I18n.t(label)
 
 
