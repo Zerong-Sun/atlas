@@ -26,6 +26,7 @@ static func archive(state: WorldState, ending_id: String = "") -> Dictionary:
 			pages.append(id)
 	return {
 		"voyage_pages": pages,
+		"question_city": preload("res://core/city/passage_help.gd").question(state),
 		"personal_actions": state.flags.keys().filter(func(k): return str(k).begins_with("first.")),
 		"family_document": preload("res://core/life/traveller_story.gd").bequest(state),
 		"notebook": state.notebook.duplicate(true),

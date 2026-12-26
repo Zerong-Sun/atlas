@@ -16,7 +16,8 @@ const SOUNDINGS := {
 
 static func valid_field(id: String) -> bool:
 	if id.begins_with("trail."):
-		return id.trim_prefix("trail.") in preload("res://core/city/wayside.gd").NOTES
+		var fact := id.trim_prefix("trail.")
+		return fact in preload("res://core/city/wayside.gd").NOTES or preload("res://core/city/passage_help.gd").valid(fact)
 	if id.begins_with("link."):
 		return preload("res://core/city/story_links.gd").valid(id)
 	if id.begins_with("visit."):

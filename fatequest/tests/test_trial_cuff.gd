@@ -59,4 +59,11 @@ func verify(s: WorldState) -> void:
 		if day <= order.due:
 			var result := "accepted" if day <= due else "borrowed"
 			check(at.flags.has(Visit.key("coast1",result)),"return pattern")
+			if day == due or day == due+1:
+				var back := at.duplicate_state()
+				go(back,"milan")
+				var key := "star" if day==due else "patch"
+				var action := "winter" if day==due else "lining"
+				check(Travel.Wayside.act(db,back,executor,key,action),"workshop revisited")
+				check(not Travel.Wayside.act(db,back,executor,key,action),"winter cuff once")
 			home(at,"coast1","delivered")

@@ -31,6 +31,8 @@ static func _title(main, kind: String, id: String) -> String:
 
 
 static func field_text(id: String, part: String) -> String:
+	if id.begins_with("trail.") and Travel.Wayside.Help.valid(id.trim_prefix("trail.")):
+		return I18n.t("ui.field.trail."+id.get_slice(".",1)+"."+part)
 	if id.begins_with("local.") and Notebook.valid_field(id):
 		var origin := id.get_slice(".",1)
 		var step := id.get_slice(".",2)
@@ -378,6 +380,10 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 			if member.has("roles"):
 				main._note(details,I18n.t(member.name))
 		main._note(details, field_text(id,"body"))
+		if id.begins_with("trail.") and Travel.Wayside.Help.valid(id.trim_prefix("trail.")) and row.get("source","") in Neighbours.PLACES:
+			main._note(details,main._city_name(row.city)+" → "+main._city_name(row.source))
+		if id == "trail.bequeath" and row.has("archive") and main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",row.city):
+			main._action(details,I18n.t("ui.track.track") % main._city_name(row.city),main._track.bind("city",row.city))
 		if row.has("coin_delta"):
 			main._note(details,payment(row))
 		var section := id.get_slice(".", 0)

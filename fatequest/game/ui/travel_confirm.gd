@@ -97,6 +97,17 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
 	if route.id == "rt-kilwa-sofala" and origin == "kilwa" and not state.once_fired.has("ev-kilwa-shoal"):
 		details += "\n"+I18n.t("trail.sand.body")
+	var reflection := Travel.Wayside.Help.reflection(state)
+	if not reflection.is_empty():
+		details += "\n"+I18n.t("ui.field.trail."+reflection+".body")
+	var hazard := Travel.Wayside.Help.weather(route,state.jdn)
+	if not hazard.is_empty():
+		details += "\n"+I18n.t("trail."+hazard)
+	for service in Travel.Wayside.Help.SERVICES:
+		if Travel.Company.ready(state,route,service):
+			details += "\n"+I18n.t("ui.field.trail."+service+".body")
+	if Travel.Wayside.wrapped(state):
+		details += "\n"+I18n.t("trail.packed.body")
 	if Travel.Wayside.ferry_discount(state,route,mode) > 0:
 		details += "\n"+I18n.t("trail.rebate")
 	var contract := Market.Freight.active(state)

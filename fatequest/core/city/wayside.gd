@@ -2,9 +2,10 @@ extends RefCounted
 
 ## A decision is offered and applied from the same freshly-built list. Dates
 ## come from first observations, never from opening a page or reading a note.
+const Help = preload("res://core/city/passage_help.gd")
 const Local = preload("res://core/city/neighbours.gd")
 const NOTES := ["ruts","boards","vendor","beans","letter","reply","meeting","missed","alone","listen","quiet",
-	"stamp","water","well","guide","posts","chain","sample","weft","reed","chart","lesson"]
+	"stamp","water","well","guide","posts","chain","sample","weft","reed","chart","lesson","winter","lining","news"] + Help.LETTERS
 const FERRY := "rt-caiju-chinghianfu"
 
 
@@ -87,8 +88,10 @@ static func wages(s: WorldState) -> Dictionary:
 		return {"bean_board":{"beans":[note("beans")],"alone":[day(),note("alone")]}}
 	if s.city == "chinghianfu" and Local.arrived(s,carry):
 		return {"margin":{"letter":[note("letter")],"alone":[day(),note("alone")]}}
+	if has(s,"news"):
+		return {}
 	if (s.city != "caiju" and Local.arrived(s,keep)) or (s.city != "chinghianfu" and Local.arrived(s,carry)):
-		return {"news_home" if s.flags.has(keep) else "news_shop":{}}
+		return {"news_home" if s.flags.has(keep) else "news_shop":{"news":[note("news")]}}
 	return {}
 
 
@@ -114,6 +117,13 @@ static func discoveries(db: ContentDb, s: WorldState) -> Dictionary:
 	var actions := {}
 	var job: String = s.character.get("archetype_id","")
 	match s.city:
+		"milan":
+			if has(s,"winter") or has(s,"lining") or not Local.arrived(s,"field.visit.coast1.delivered"):
+				return {}
+			if s.flags.has("field.visit.coast1.accepted"):
+				return {"star":{"winter":[note("winter")]}}
+			if s.flags.has("field.visit.coast1.borrowed"):
+				return {"patch":{"lining":[note("lining")]}}
 		"charchan":
 			if not has(s,"stamp"):
 				return {"seal":{"rub":[note("stamp")]}}
@@ -171,6 +181,24 @@ static func packing(db: ContentDb, s: WorldState) -> Dictionary:
 	return {}
 
 
+static func leaves(s: WorldState) -> Dictionary:
+	var out := {}
+	var question := Help.reflection(s)
+	if not question.is_empty():
+		if Local.arrived(s,"field.trail."+question):
+			out.reflect = {"kept_word":[note("kept_word")],"changed":[note("changed")]}
+	elif not s.learned_divinations.is_empty() and not has(s,"kept_word") and not has(s,"changed"):
+		out.consult = {"delay":[note("delay")],"promise":[note("promise")]}
+	if not has(s,"bequeath") and Local.marked(s,s.city,"look"):
+		out.pass_on = {"bequeath":[note("bequeath"),{"op":"flag","value":"trail.question."+s.city,"reason":"open-question"}]}
+	if Help.inherited(s)==s.city and not has(s,"agree") and not has(s,"amend"):
+		if has(s,"witness"):
+			out.annotate = {"agree":[note("agree")],"amend":[note("amend")]}
+		else:
+			out.family = {"witness":[note("witness")]}
+	return out
+
+
 static func pages(db: ContentDb, s: WorldState) -> Dictionary:
 	if not CityLife.blocked_reason(s).is_empty() or s.city not in Local.PLACES:
 		return {}
@@ -178,6 +206,8 @@ static func pages(db: ContentDb, s: WorldState) -> Dictionary:
 	out.merge(landing(s))
 	out.merge(discoveries(db,s))
 	out.merge(packing(db,s))
+	out.merge(Help.routes(db,s))
+	out.merge(leaves(s))
 	for page in out:
 		for action in out[page].keys():
 			if out[page][action].is_empty():
@@ -185,8 +215,26 @@ static func pages(db: ContentDb, s: WorldState) -> Dictionary:
 	return out
 
 
+static func follow(db: ContentDb, s: WorldState, page: String) -> String:
+	var choices := pages(db,s)
+	if choices.has(page):
+		return page
+	var group := {}
+	match page:
+		"tracks","high": group = landing(s)
+		"wrap","packed","teacher","wick": group = packing(db,s)
+		"seal","salt","holes","flood","cloth": group = discoveries(db,s)
+		"bean_board","margin","sent","mail","early","present","late": group = wages(s)
+		"family": return "annotate" if choices.has("annotate") else ""
+	return "" if group.is_empty() else group.keys()[0]
+
+
 static func act(db: ContentDb, s: WorldState, executor: EffectExecutor, page: String, action: String) -> bool:
+	return not apply_choice(db,s,executor,page,action).is_empty()
+
+
+static func apply_choice(db: ContentDb, s: WorldState, executor: EffectExecutor, page: String, action: String) -> Array:
 	var effects: Array = pages(db,s).get(page,{}).get(action,[])
 	if effects.is_empty() or not executor.preview(s,effects).rejected.is_empty():
-		return false
-	return executor.execute(s,effects).rejected.is_empty()
+		return []
+	return effects if executor.execute(s,effects).rejected.is_empty() else []
