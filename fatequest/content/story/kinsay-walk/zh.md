@@ -2,7 +2,7 @@
 unit: kinsay-walk
 lang: zh
 source: en
-source_rev: b24f89761e24
+source_rev: e9053d5005a2
 status: translated
 translator: Codex
 
@@ -108,6 +108,9 @@ stamps:
   walk.tune: 7a8dc678cc02
   walk.ready: 38debfc5f373
   walk.fail: 0c959622dc83
+  walk.3d.legend: 971243174891
+  walk.3d.controls: b417671343f9
+  walk.3d.foot: 2777211b1324
 ---
 
 ## walk.start
@@ -513,3 +516,15 @@ stamps:
 ## walk.fail
 
 自动存档失败，请到城中事务手动存档。
+
+## walk.3d.legend
+
+金色为当前线索，红色为你的位置
+
+## walk.3d.controls
+
+WASD 行走   Shift 快跑   Q / E 转向   右键环视   滚轮缩放   F 互动
+
+## walk.3d.foot
+
+方向键转动视角   M 水城图   Esc 城中事务

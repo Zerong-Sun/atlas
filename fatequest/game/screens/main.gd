@@ -90,7 +90,9 @@ var _panel: VBoxContainer
 var _city_life_layer: Control
 var _city_life_view: PanelContainer
 var _city_view: Control
+var _use_3d := OS.get_environment("FQ_3D") == "1"
 var _walk: Control
+var _walk_restore: Dictionary = {}
 var _dialog: PanelContainer
 var _dialog_layer: Control
 const SceneWork = preload("res://core/narrative/scene_work.gd")
@@ -872,6 +874,7 @@ func _begin(archetype: Dictionary) -> void:
 	_roster = Roster.new(db)
 	_ending = Ending.new(db)
 
+	_walk_restore = {}
 	state = WorldState.new()
 	_archetype_id = String(archetype.get("id", ""))
 	state.seed = rng_seed(archetype)
@@ -1049,6 +1052,7 @@ func _begin_loaded(slot: String) -> bool:
 	_market = Market.new(db)
 	_roster = Roster.new(db)
 	_ending = Ending.new(db)
+	_walk_restore = {}
 	state = WorldState.new()
 	rng = Rng.new("resume")
 	_build_map()
@@ -3571,7 +3575,10 @@ func _open_walk() -> void:
 	if state.city != "kinsay" or not state.active_journey.is_empty():
 		return
 	if not is_instance_valid(_walk):
-		_walk = preload("res://game/kinsay/walk.gd").new()
+		if _use_3d:
+			_walk = load("res://game/kinsay/walk_3d.gd").new()
+		else:
+			_walk = preload("res://game/kinsay/walk.gd").new()
 		_walk.name = "KinsayWalk"
 		_walk.blocked = func(): return _top_modal() != null
 		_walk.city_requested.connect(_show_city_menu)
@@ -3579,10 +3586,15 @@ func _open_walk() -> void:
 		_walk.market_requested.connect(_open_market)
 		_walk.changed.connect(_on_walk_changed)
 		_city_view.add_child(_walk)
-		_walk.air.rest_behind(_port_shot)
-		_walk.air.rest_behind(_transit_tex)
+		if not _use_3d:
+			_walk.air.rest_behind(_port_shot)
+			_walk.air.rest_behind(_transit_tex)
 	_city_view.set_walking(true)
-	_walk.bind(state, db, conditions, executor, _ctx())
+	if _use_3d:
+		_walk.bind(state, db, conditions, executor, _ctx(), _walk_restore)
+		_walk_restore = {}
+	else:
+		_walk.bind(state, db, conditions, executor, _ctx())
 
 
 func _show_city_menu() -> void:
@@ -3692,6 +3704,11 @@ func _write_snapshot(slot: String, create_only := false) -> bool:
 		"chain_page": _pending_pages_in_sequence, "reading": _reading_checkpoint}
 	if not _active_slot.is_empty():
 		extra["journey_slot"] = _active_slot
+	if state.city == "kinsay":
+		if is_instance_valid(_walk) and _use_3d and _walk.state == state:
+			extra["kinsay_view"] = _walk.street.snapshot()
+		elif not _walk_restore.is_empty():
+			extra["kinsay_view"] = _walk_restore
 	var saved := SaveGame.write(slot, state, clock, extra,
 		Time.get_datetime_string_from_system(true), create_only)
 	if saved:
@@ -3732,6 +3749,8 @@ func _restore_document(doc: Dictionary) -> bool:
 	if is_instance_valid(_street):
 		_street.close()
 	state = back["state"]
+	var view_data: Variant = back.extra.get("kinsay_view", {})
+	_walk_restore = view_data if view_data is Dictionary and state.city == "kinsay" else {}
 	EffectExecutor.restore_purse(state)
 	_pending_award = ""
 	_register_first_clear()

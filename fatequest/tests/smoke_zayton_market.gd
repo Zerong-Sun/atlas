@@ -38,6 +38,7 @@ func _initialize() -> void:
 	await frame("city")
 	var city = main._city_view
 	var market = main._south_market
+	var use_3d := OS.get_environment("FQ_3D") == "1"
 	var start: int = main.state.coins
 	city._chart_btn.pressed.emit()
 	await frame("plan")
@@ -46,7 +47,7 @@ func _initialize() -> void:
 			city._chart.get_child(site.get_index()).pressed.emit()
 	await frame("hall")
 	check(main._top_modal() == market and market.place == "hall", "select dance from map")
-	check(market._music.playing and market._stage.visible and market._stage.texture.resource_path.ends_with("pose_hall.png"), "music and performance")
+	check(market._music.playing and market._stage.visible and (market._stage is SubViewportContainer if use_3d else market._stage.texture.resource_path.ends_with("pose_hall.png")), "music and performance")
 	if market._director != null:
 		check(market._director._song_timer.paused, "defer background music during the performance")
 	market._actions.get_child(0).pressed.emit()
@@ -64,7 +65,7 @@ func _initialize() -> void:
 	check(not market._paused and not market._music.stream_paused and market._music.get_playback_position() > 0, "restart")
 	market._nav.get_node("song").pressed.emit()
 	await frame("song")
-	check(market._stage.texture.resource_path.ends_with("pose_song.png"), "song pose")
+	check(market._shader.get_shader_parameter("singing") if use_3d else market._stage.texture.resource_path.ends_with("pose_song.png"), "song pose")
 	market._nav.get_node("cakes").pressed.emit()
 	await frame("cakes")
 	check(not market._music.playing and not market._stage.visible, "stop at stall")

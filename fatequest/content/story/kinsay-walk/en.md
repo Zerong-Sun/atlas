@@ -406,3 +406,15 @@ Recorded in field notes
 ## walk.fail
 
 Autosave failed. Try a manual save in the city menu.
+
+## walk.3d.legend
+
+Gold marks a lead. Red marks your position.
+
+## walk.3d.controls
+
+WASD walk    Shift run    Q / E turn    RMB look    Wheel zoom    F interact
+
+## walk.3d.foot
+
+Arrows turn the camera    M map    Esc city menu

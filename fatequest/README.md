@@ -83,7 +83,7 @@
 
 [P2 系统与试玩包验收](docs/P2_ACCEPTANCE.md)记录职业心愿、短工、存档升级和发布准备。
 
-[P1 验收与复跑](docs/VOYAGE_P1.md)覆盖全部 36 条远行。[144 个结局对照表](docs/STORY_ROUTES.md)含剧透。[三条样板](docs/VOYAGE_TRIO.md)记录最初的人物与分支设计。[当前制作清单](docs/STORY_PRODUCTION.md)汇总双语文本、音乐、美术与试玩需求。3D 原型独立保存在 `codex/fatequest-3d`，恢复方式见[版本记录](docs/REPOSITORY_2026-12-20.md)。
+[P1 验收与复跑](docs/VOYAGE_P1.md)覆盖全部 36 条远行。[144 个结局对照表](docs/STORY_ROUTES.md)含剧透。[三条样板](docs/VOYAGE_TRIO.md)记录最初的人物与分支设计。[当前制作清单](docs/STORY_PRODUCTION.md)汇总双语文本、音乐、美术与试玩需求。默认采用二维画面，杭州和刺桐可[开启 3D 原型](docs/KINSAY_WALK.md#可选的-3d-原型)。
 
 **无头测试**（不需要图形界面）：
 
