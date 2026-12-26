@@ -69,7 +69,7 @@ func _run() -> void:
 		rig.set_process(false)
 		rig.viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 		for cycle in 2:
-			var clip: String = (["Explain","Encourage"] if teaching else ["Offer","Rue"])[cycle]
+			var clip: String = (["Explain","Encourage"] if teaching else ["Offer","Salute"])[cycle]
 			rig.player.play(clip)
 			rig.player.pause()
 			var length := roundi(30*rig.player.current_animation_length)

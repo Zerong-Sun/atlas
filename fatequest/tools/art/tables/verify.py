@@ -31,6 +31,11 @@ def verify(name, notes):
         require(packed.get(original.name) == original.read_bytes(), name + " packed " + original.name)
 
     pieces = {"Head", "GripL", "GripR", "Mantle"}
+    cloth = {"Mantle"} | {f"{part}Form{side}" for part in ("Arm", "Sleeve", "Cuff") for side in "LR"}
+    pieces.update(cloth)
+    for action in bpy.data.actions:
+        require(all(curve.data_path.endswith(".rotation_quaternion") for curve in action.fcurves),
+                f"{name}/{action.name} unexpected scale or translation")
     if name == "tauris":
         pieces.add("Brocade")
     if name == "ormus":
@@ -40,7 +45,9 @@ def verify(name, notes):
     for part, obj in meshes.items():
         label = f"{name}/{part}"
         require(obj.find_armature() is not None, label + " missing armature")
-        require(all(0 < len(v.groups) <= 4 for v in obj.data.vertices), label + " bone influence")
+        require(len(obj.vertex_groups) == 1 and all(
+            len(v.groups) == 1 and abs(v.groups[0].weight - 1) < 1e-6 for v in obj.data.vertices
+        ), label + " needs a rigid binding")
         surface = bmesh.new()
         try:
             surface.from_mesh(obj.data)
@@ -61,6 +68,8 @@ def verify(name, notes):
         attributes = {"POSITION", "NORMAL", "JOINTS_0", "WEIGHTS_0"}
         if mesh["name"] != "Pearls":
             attributes.add("TEXCOORD_0")
+        if mesh["name"] in cloth:
+            attributes.update({"COLOR_0", "TEXCOORD_1"})
         for primitive in mesh["primitives"]:
             require(attributes <= primitive["attributes"].keys(), name + " GLB " + mesh["name"])
     print(f"{name}: {len(pieces)} closed meshes, {len(expected)} actions")

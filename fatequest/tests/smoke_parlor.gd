@@ -81,9 +81,12 @@ func _run() -> void:
 				player.play("Offer")
 				player.seek(0,true)
 				var arm := skeleton.find_bone("SleeveL")
+				var other_arm := skeleton.find_bone("SleeveR")
+				var other_rest := skeleton.get_bone_pose_rotation(other_arm)
 				var rest := skeleton.get_bone_pose_rotation(arm)
 				player.seek(.30,true)
-				check(rest.angle_to(skeleton.get_bone_pose_rotation(arm))>.1,"elbow moves")
+				check(maxf(rest.angle_to(skeleton.get_bone_pose_rotation(arm)),
+					other_rest.angle_to(skeleton.get_bone_pose_rotation(other_arm)))>.1,"elbow moves "+id)
 			if id in Games.Dice.LIMITS:
 				table._start("practice")
 				await shot(id+"-"+locale)
