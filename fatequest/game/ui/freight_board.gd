@@ -4,9 +4,12 @@ const Road = preload("res://game/ui/road_advice.gd")
 
 
 static func summary(db: ContentDb, order: Dictionary) -> String:
-	return I18n.t("ui.freight.summary") % [I18n.t(db.get_record(order.id).name),
+	var text := I18n.t("ui.freight.summary") % [I18n.t(db.get_record(order.id).name),
 		I18n.t(db.get_record(order.origin).name), I18n.t(db.get_record(order.target).name),
 		Road.date(order.issued), Road.date(order.due), Panels.money(order.net)]
+	if order.has("fitting_due"):
+		text += "\n"+I18n.t("depth.terms") % [Road.date(order.fitting_due),Panels.money(order.net+Market.Freight.FITTING)]
+	return text
 
 
 static func passage(db: ContentDb, state: WorldState, order: Dictionary, quote: Dictionary) -> String:
@@ -17,7 +20,10 @@ static func passage(db: ContentDb, state: WorldState, order: Dictionary, quote: 
 	if order.target != quote.destination:
 		return I18n.t("ui.freight.detour") % [name, I18n.t(db.get_record(order.target).name), days]
 	var basis: Dictionary = state.purchases[order.id]
-	var balance := int(order.net) - int(basis.unit) - int(quote.cost)
+	var arrival: int = state.jdn + quote.days
+	var balance := Market.Freight.guaranteed(order,arrival) - int(basis.unit) - int(quote.cost)
+	if order.has("fitting_due"):
+		return I18n.t("depth.trip") % [Road.date(order.fitting_due),I18n.t("depth.yes" if arrival <= order.fitting_due else "depth.no"),Panels.money(balance)]
 	return I18n.t("ui.freight.passage") % [name, days, Panels.money(balance)]
 
 

@@ -29,7 +29,7 @@ static func valid(id: String) -> bool:
 		return true
 	if line == "coast9" and step in JOBS:
 		return true
-	if line == "coast1" and step in ["paid","expired","delivered","home_paid","home_expired","home_delivered","home_unsold"]:
+	if line == "coast1" and step in ["fitted","accepted","borrowed","paid","expired","delivered","home_paid","home_expired","home_delivered","home_unsold"]:
 		return true
 	return step in ENDS[line] or (step.begins_with("home_") and step.trim_prefix("home_") in ENDS[line] and step not in ["home_sample","home_ship"])
 
@@ -167,6 +167,31 @@ static func quote(market: Market, s: WorldState) -> Dictionary:
 	return q
 
 
+## The clerk's opening date is fixed by the investigation, not by signing.
+## Older proofs without a dated evidence page keep the ordinary shipment.
+static func fitting_due(s: WorldState) -> int:
+	var evidence := key("coast1","evidence_"+branch(s,"coast1"))
+	var day: int = s.memory_days.get(evidence,-1)
+	if day < 0 or day > s.days_elapsed:
+		return 0
+	return s.jdn - s.days_elapsed + day + (7 if s.seed.hash() % 2 == 0 else 9)
+
+
+static func fitting_routes(market: Market, s: WorldState, q: Dictionary) -> Array:
+	var rows := []
+	if not q.reason.is_empty() or fitting_due(s) <= s.jdn:
+		return rows
+	for leg in market.departures(market.db.get_record(s.city),s,s.jdn+1):
+		if leg.city.id != "genoa" or leg.room < q.lot.bulk or leg.fare + q.lot.total > s.coins:
+			continue
+		var eta: int = s.jdn + 1 + leg.days
+		var on_time := eta <= fitting_due(s)
+		var net: int = q.order.net + (Market.Freight.FITTING if on_time else 0)
+		rows.append({"eta":eta,"mode":leg.mode,"risk":leg.risk,"on_time":on_time,
+			"profit":net-q.lot.total-leg.fare,"fare":leg.fare})
+	return rows
+
+
 static func progress(s: WorldState) -> int:
 	for i in 2:
 		if not inspected(s,"coast8","step"+str(i)):
@@ -243,7 +268,7 @@ static func _effects(market: Market, s: WorldState, line: String, action: String
 			else:
 				return []
 		"choose":
-			if action not in ENDS[line]:
+			if action not in ENDS[line] and not (line == "coast1" and action == "fit"):
 				return []
 			match action:
 				"notice": effects.append(_trust(s.city,2))
@@ -255,13 +280,21 @@ static func _effects(market: Market, s: WorldState, line: String, action: String
 					effects.append(_change("coins",50))
 					effects.append(_trust(s.city,1))
 				"sample": effects.append(_change("coins",50))
-				"ship":
+				"ship","fit":
 					var q := quote(market,s)
 					if not q.reason.is_empty():
 						return []
+					if action == "fit":
+						if not fitting_routes(market,s,q).any(func(leg): return leg.on_time):
+							return []
+						q.order.fitting_due = fitting_due(s)
 					effects.append_array(q.lot.effects)
 					effects.append({"op":"freight","id":BEAD,"value":q.order,"reason":"milan-glass"})
 				"witness","crew": effects.append(_trust(s.city,1))
+			if action == "fit":
+				effects.append(_change("days",1))
+				effects.append(_note(line,"fitted"))
+				action = "ship"
 			effects.append(_note(line,action))
 	return effects
 

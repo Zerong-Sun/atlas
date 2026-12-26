@@ -102,7 +102,12 @@ static func show(view) -> void:
 		_note(list, I18n.t(db.get_record(target).name))
 		var exact := Market.latest(state, target, good.id, Market.PRICED)
 		if not exact.is_empty() and Market.fresh(exact, state.jdn):
-			_note(list, report(exact))
+			_note(list, report(exact) + " · " + preload("res://game/ui/road_advice.gd").date(exact.jdn))
+			var margin := market.comparison(state,good,exact)
+			if not margin.is_empty():
+				_note(list,I18n.t("depth.margin") % [Panels.money(margin.extra),Panels.money(margin.dedicated),Panels.money(margin.fare)])
+			if target == "genoa" and exact.medium == "letter" and state.city == "milan":
+				_note(list,I18n.t("depth.tip"))
 			continue
 		if not exact.is_empty():
 			_note(list, I18n.t("ui.intel.expired"))

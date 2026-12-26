@@ -2,6 +2,7 @@ extends RefCounted
 
 ## One buyer guarantees the net proceeds of ONE paid unit, across quote
 ## periods. The lot remains ordinary cargo subject to theft and spoilage.
+const FITTING := 550
 const GRACE := 7
 const EXPRESS_GRACE := 1
 const EXPRESS_PREMIUM := 300
@@ -43,6 +44,10 @@ static func _backed(state: WorldState, gid: String, basis: Dictionary, db: Conte
 static func valid_terms(order: Variant, gid: String, today: int) -> bool:
 	if not order is Dictionary or order.get("id") != gid:
 		return false
+	if order.has("fitting_due") and (order.get("sample") != true or not order.fitting_due is int \
+			or not order.get("issued") is int or order.fitting_due <= order.issued \
+			or order.fitting_due > order.issued + 9):
+		return false
 	for place in ["origin", "target"]:
 		if not order.get(place) is String or order[place].is_empty():
 			return false
@@ -55,6 +60,12 @@ static func valid_terms(order: Variant, gid: String, today: int) -> bool:
 	return order.origin != order.target and order.issued > 0 and order.issued <= today \
 		and order.days > 0 and (order.due - order.issued - order.days) in [GRACE, EXPRESS_GRACE] \
 		and order.net > 0 and order.net % Market.Silver.STEP == 0
+
+
+static func guaranteed(order: Dictionary, arrival: int) -> int:
+	if arrival > order.due:
+		return 0
+	return int(order.net) + (FITTING if arrival <= order.get("fitting_due",-1) else 0)
 
 
 static func active(state: WorldState) -> Dictionary:

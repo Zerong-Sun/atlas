@@ -108,6 +108,10 @@ func _visit_page() -> void:
 				instruction.text = _copy("missed")
 			else:
 				instruction.text = I18n.t("ui.field.visit."+_line_id+"."+result+".body")
+			if _line_id == "coast1" and result == "delivered":
+				var response := Visit.first(state,"coast1",["accepted","borrowed"])
+				if not response.is_empty():
+					instruction.text += "\n"+I18n.t("ui.field.visit.coast1."+response+".body")
 			_choice(_copy("return"),"home")
 	if phase in ["judge","choose","assign","home"]:
 		_review_pin()
@@ -169,8 +173,33 @@ func _offer() -> void:
 		var row: Dictionary = q.order
 		_choice(_copy("ship") % [Panels.money(row.cost),Panels.money(row.fare),
 			Road.date(row.due),Panels.money(row.net),Panels.money(row.margin)],"ship",true)
+		var routes := Visit.fitting_routes(_market,state,q)
+		if not routes.is_empty():
+			var terms := I18n.t("depth.terms") % [Road.date(Visit.fitting_due(state)),Panels.money(row.net+Market.Freight.FITTING)]
+			_button(terms,"trial",_trial.bind(routes,terms))
 	else:
 		speech.text += "\n"+_copy(q.reason)
+
+
+func _trial(routes: Array, terms: String, retry := false) -> void:
+	_clear()
+	var arm := Visit.branch(state,"coast1")
+	instruction.text = terms+"\n"+I18n.t("depth.pattern."+arm)
+	for leg in routes:
+		speech.text += I18n.t("depth.leg") % [I18n.t("transport."+leg.mode+".name"),Road.date(leg.eta),
+			Panels.money(leg.fare),Road.danger(leg.risk),I18n.t("depth.yes" if leg.on_time else "depth.no"),Panels.money(leg.profit)]+"\n"
+	if retry:
+		instruction.text += "\n"+I18n.t("depth.retry")
+	if routes.any(func(leg): return leg.on_time):
+		var receipt := I18n.t("depth.confirm") % [Panels.money(_shown_order.cost),terms,Road.date(_shown_order.due)]
+		if arm == "a":
+			_button(I18n.t("depth.ink"),"ink",_trial.bind(routes,terms,true))
+		_button(I18n.t("depth.hand."+arm),"hand",_confirm_visit.bind(receipt,"fit"))
+		_button(I18n.t("depth.tailor"),"tailor",_confirm_visit.bind(receipt,"fit"))
+	else:
+		instruction.text += "\n"+I18n.t("depth.too_late")
+	_button(I18n.t("visit.rethink"),"rethink",_visit_page)
+	_footer()
 
 
 func _reply() -> void:
@@ -192,7 +221,7 @@ func _visit_act(action: String) -> void:
 		return
 	var phase := Visit.phase(state,line)
 	var result := Visit.outcome(state,line)
-	var stale: bool = action == "ship" and Visit.quote(_market,state).order != _shown_order
+	var stale: bool = action in ["ship","fit"] and Visit.quote(_market,state).order != _shown_order
 	if stale or not Visit.act(_market,state,executor,line,action):
 		if phase == "judge":
 			var arm := Visit.branch(state,line)
@@ -207,6 +236,8 @@ func _visit_act(action: String) -> void:
 		_visit_page()
 		return
 	var step := "home_"+result if phase == "home" else action.get_slice(":",0)
+	if action == "fit":
+		step = "fitted"
 	var key := "ui.field.visit."+line+"."+step
 	_clear()
 	title.text = I18n.t(key+".title")

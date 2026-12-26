@@ -147,7 +147,7 @@ func sale_quote(good: Dictionary, city: Dictionary, jdn: int, seed: String, basi
 	quote["delivery"] = order.get("target") == city.id and int(order.get("due", 0)) >= jdn \
 		and basis.get("bought", 0) > 0 and order.get("id") == good.id
 	quote["blocked"] = not quote.delivery and int(basis.get("granted", {}).get(city.id, 0)) > 0
-	quote["top_up"] = maxi(0, int(order.net) - int(quote.net)) if quote.delivery else 0
+	quote["top_up"] = maxi(0, Freight.guaranteed(order,jdn) - int(quote.net)) if quote.delivery else 0
 	quote.net += quote.top_up
 	return quote
 
@@ -185,6 +185,30 @@ static func latest(state: WorldState, target: String, good: String, media: Array
 				and (media.is_empty() or row.medium in media):
 			return row
 	return {}
+
+
+## Compare a dated bid with the marginal cost and the whole cheapest leg.
+## No future price is sampled. Do not assume a free berth on a smaller cart.
+func comparison(state: WorldState, good: Dictionary, row: Dictionary) -> Dictionary:
+	var origin := db.get_record(state.city)
+	var target := db.get_record(row.source)
+	if not fresh(row,state.jdn) or row.medium not in PRICED or row.id != good.id \
+			or not target.has("market") or good not in stock(origin) or cargo_free(state) < good.bulk:
+		return {}
+	var passage := -1
+	var loaded := -1
+	var cost := buy_price(good,origin,state.jdn,state.seed)
+	for leg in departures(origin,state,state.jdn):
+		if leg.city.id != target.id:
+			continue
+		if passage < 0 or leg.fare < passage:
+			passage = leg.fare
+		if leg.room >= good.bulk and (loaded < 0 or leg.fare < loaded):
+			loaded = leg.fare
+	if loaded < 0:
+		return {}
+	var net: int = row.choice - exchange_penalty(origin.band,target.band,row.choice) - cost
+	return {"extra":net-loaded+passage,"dedicated":net-loaded,"fare":loaded}
 
 
 func correspondents(state: WorldState) -> Array[String]:
@@ -409,6 +433,9 @@ func sell_effects(good: Dictionary, city: Dictionary, jdn: int, seed: String,
 		{"op": "coins", "value": net, "reason": why},
 	]
 	if quote.delivery and basis.freight.get("sample",false) and gid == "glass-bead" and city.id == "genoa":
+		if basis.freight.has("fitting_due"):
+			var result := "accepted" if jdn <= basis.freight.fitting_due else "borrowed"
+			out.append({"op":"field_note","id":"visit.coast1."+result,"remember":true,"reason":"trial-sleeve"})
 		out.append({"op":"field_note","id":"visit.coast1.delivered","remember":true,"receipt":true,"reason":"genoa-sample"})
 	if loss > 0:
 		out.append({"op": "flag", "value": "fl-paid-exchange", "reason": "money-changer-took-a-cut"})
