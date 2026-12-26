@@ -2,7 +2,14 @@ extends VBoxContainer
 
 ## A small stage next to the board. The rig never advances the game clock.
 const Leaf = preload("res://game/minigames/atelier.gd")
-const ROLES := ["venice","ormus","zayton","tauris"]
+const Art = preload("res://game/ui/lesson_art.gd")
+const INK = preload("res://game/shaders/portrait_ink.gdshader")
+const EDGE = preload("res://game/shaders/portrait_edge.gdshader")
+const NACRE = preload("res://game/shaders/portrait_pearl.gdshader")
+const ROLES := {
+	"venice":"npc-dock-chr", "ormus":"npc-scribe-isl",
+	"zayton":"npc-dock-mazu", "tauris":"npc-job-translator-isl"
+}
 # Only keep the packed models that have been seen. The skeleton, pose and
 # animation time always belong to the live instance on this particular desk.
 static var _models: Dictionary = {}
@@ -14,6 +21,10 @@ var actor: Node3D
 var player: AnimationPlayer
 var port := ""
 var idle_elapsed := 0.0
+var _still := false
+
+static func wants_still() -> bool:
+	return Motion.reduce_motion or Motion.duration_scale <= 0
 
 func _ready() -> void:
 	set_process(false)
@@ -33,24 +44,16 @@ func _ready() -> void:
 	var camera := Camera3D.new()
 	viewport.add_child(camera)
 	camera.projection = Camera3D.PROJECTION_ORTHOGONAL
-	camera.size = 2.23
-	camera.position = Vector3(.84,1.75,4.5)
-	camera.look_at(Vector3(0,.99,0))
-	var light := DirectionalLight3D.new()
-	viewport.add_child(light)
-	light.rotation_degrees = Vector3(-35,-35,0)
-	light.light_color = Color("fff0d8")
-	light.light_energy = 1.04
-	var env := Environment.new()
-	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	env.ambient_light_color = Color("ffe7d2")
-	env.ambient_light_energy = .52
-	camera.environment = env
+	camera.size = 2.15
+	camera.position = Vector3(0,1,4.5)
 	var image := TextureRect.new()
 	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	image.mouse_filter = MOUSE_FILTER_IGNORE
 	image.texture = viewport.get_texture()
+	var edge := ShaderMaterial.new()
+	edge.shader = EDGE
+	image.material = edge
 	stage.add_child(image)
 	image.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	role = Panels.label("",20,Palette.accent())
@@ -64,11 +67,14 @@ func _ready() -> void:
 	visibility_changed.connect(_activity)
 
 func seat(city: String, background: Texture2D, teaching := false) -> void:
-	if not teaching and city not in ROLES:
+	if (teaching and city not in Art.CAST) or (not teaching and city not in ROLES):
 		hide()
 		return
 	if city != port:
 		if actor:
+			# A narrow table queues the new caption while the stage is hidden.
+			# CityTable._enter already cleared the old one before layout.
+			if visible: line.text = ""
 			viewport.remove_child(actor)
 			actor.queue_free()
 		port = city
@@ -76,16 +82,35 @@ func seat(city: String, background: Texture2D, teaching := false) -> void:
 			_models[city] = load("res://assets/minigames/players/"+city+".glb")
 		var scene: PackedScene = _models[city]
 		actor = scene.instantiate()
+		var ink := ShaderMaterial.new()
+		ink.shader = INK
+		var drawing: Texture2D = Art.portrait(city) if teaching else load("res://assets/art/"+ROLES[city]+".webp")
+		ink.set_shader_parameter("pigment",drawing)
+		for part in actor.find_children("*","MeshInstance3D",true,false):
+			match part.name:
+				"Pearls":
+					var nacre := ShaderMaterial.new()
+					nacre.shader = NACRE
+					part.material_override = nacre
+				"Brocade":
+					var silk := ink.duplicate() as ShaderMaterial
+					silk.set_shader_parameter("pigment",load("res://assets/minigames/1942.1078.jpg"))
+					part.material_override = silk
+				_:
+					part.material_override = ink
 		viewport.add_child(actor)
 		player = actor.find_child("AnimationPlayer",true,false) as AnimationPlayer
 		player.animation_finished.connect(_finish)
+		player.get_animation("Watch").loop_mode = Animation.LOOP_LINEAR
 	stage.texture = null if UiScale.high_contrast else background
 	stage.custom_minimum_size.y = 170 if teaching else 246
 	for child in get_children():
 		if child is Control and child != stage: child.visible = not teaching
 	if not teaching: role.text = I18n.t("parlor."+city)
-	show()
-	_activity()
+	if visible:
+		_activity()
+	else:
+		show()  # visibility_changed starts the pose once the parent is visible.
 
 func _activity() -> void:
 	set_process(false)
@@ -93,8 +118,12 @@ func _activity() -> void:
 	if not player: return
 	player.stop()
 	if not is_visible_in_tree(): return
+	# Keep watching the preference while the stage is visible, even during
+	# a gesture. A still portrait only requests a single draw.
+	set_process(true)
+	_still = wants_still()
 	player.play("Watch")
-	if Motion.reduce_motion or Motion.duration_scale <= 0:
+	if _still:
 		player.seek(0,true)
 		player.pause()
 		viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
@@ -106,9 +135,12 @@ func _activity() -> void:
 func _idle() -> void:
 	idle_elapsed = 0.0
 	viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
-	set_process(true)
 
 func _process(delta: float) -> void:
+	if _still != wants_still():
+		_activity()
+		return
+	if _still or player.current_animation != "Watch": return
 	idle_elapsed += delta
 	if idle_elapsed >= 1.0/30.0:
 		idle_elapsed = fmod(idle_elapsed,1.0/30.0)
@@ -116,12 +148,16 @@ func _process(delta: float) -> void:
 
 func _finish(_clip: StringName) -> void:
 	if not is_visible_in_tree(): return
+	if wants_still():
+		_activity()
+		return
 	player.play("Watch",.14)
 	_idle()
 
 func react(clip: String, copy: String) -> void:
 	line.text = copy
-	if is_visible_in_tree() and player and not Motion.reduce_motion and Motion.duration_scale>0:
-		set_process(false)
-		viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
-		player.play(clip,.11)
+	if not is_visible_in_tree() or not player: return
+	if _still != wants_still(): _activity()
+	if _still or not player.has_animation(clip): return
+	viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	player.play(clip,.11)

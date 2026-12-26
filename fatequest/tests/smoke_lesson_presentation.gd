@@ -47,6 +47,12 @@ func _run() -> void:
 			_ok(figure.visible and figure.port == view._mentor.mentor_id, "teacher seated "+method)
 			var skeleton: Skeleton3D = figure.actor.find_child("*Skeleton*",true,false)
 			_ok(skeleton != null and skeleton.get_bone_count() == 12, "teacher skeleton "+method)
+			for part in ["Head","GripL","GripR","Mantle"]:
+				var surface := figure.actor.find_child(part,true,false) as MeshInstance3D
+				_ok(surface != null and surface.skin != null and surface.get_aabb().size.z > .12,"sculpted "+part+" "+method)
+				if surface:
+					var ink := surface.material_override as ShaderMaterial
+					_ok(ink != null and ink.get_shader_parameter("pigment") == Art.portrait(figure.port),"portrait pigment "+part+" "+method)
 			_ok(figure.player.has_animation("Explain") and figure.player.has_animation("Encourage"), "teacher responses "+method)
 			_ok(Art.prop(Art.instrument(engine.config)) != null, "instrument " + method)
 			_ok(main._lesson_ui._frame.scene != null, "scene " + method)

@@ -1,344 +1,324 @@
-"""Original carved table players. Run with Blender 4.2 (or its Python module)."""
+"""Build the hand-bound portrait busts with Blender 4.2. See MINIGAME_REVIEW.md."""
+import sys
 from pathlib import Path
-from math import sin, cos, tau, radians
+from math import radians, sin, cos, tau
+
+import numpy as np
+from PIL import Image, ImageDraw
+from scipy import ndimage as nd
+from scipy.spatial import Delaunay
 import bpy
-from mathutils import Vector, Euler
+from mathutils import Vector
 
-root = Path(__file__).resolve().parents[3]
-(root.parent / 'model-sources/tables').mkdir(parents=True, exist_ok=True)
-(root / 'assets/minigames/players').mkdir(parents=True, exist_ok=True)
-gold, cream, ink, rose = 'e2aa52', 'fff0cb', '251a21', '9e4236'
-cast = {
-    'venice': ('dc8f5e', '6b3426', '9e382d', '283b51'),
-    'zayton': ('df9964', '251e26', '246467', '253046'),
-    'ormus': ('bb6a40', '35242c', '1f5263', 'f2d49e'),
-    'tauris': ('c37848', '503430', '632c40', '36807c'),
-    'zhou': ('d79461','352c2b','485f72','83382b'),
-    'lin': ('d58b55','282023','596245','803c28'),
-    'jin': ('dc9966','aa9a88','293f53','a33825'),
-    'beatrice': ('f2ae7e','85371f','902433','57452b'),
-    'bjorn': ('d59967','c5b7a0','53543e','6b3927'),
-    'selma': ('d4925c','332224','d99a3d','226765'),
-    'mira': ('db9163','261b22','155266','ce8a37'),
-    'sahl': ('b37046','2e2022','a54225','1c5055'),
-    'nadir': ('b67147','46312c','254b55','963924')
-}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sitters import cast
+
+ROOT = Path(__file__).resolve().parents[3]
+SOURCES = ROOT.parent / "model-sources/tables"
+OUTPUT = ROOT / "assets/minigames/players"
 
 
-mentors = tuple(cast)[4:]
-ladies = ('jin','beatrice','selma','mira')
-def form(bone, color, center, sections, tilt=(0,0,0), n=24):
-    # Sections run from bottom to top. Local depth is negative toward camera.
-    start = len(vertices)
-    rot = Euler(tuple(map(radians,tilt))).to_matrix()
-    for j, (z,rx,ry,*offset) in enumerate(sections):
-        for i in range(n):
-            a = tau*i/n
-            pos = (rx*cos(a)+(offset[0] if offset else 0),ry*sin(a),z)
-            vertices.append(Vector(center)+rot@Vector(pos))
-            weights.setdefault(bone,[]).append(len(vertices)-1)
-            if j:
-                k = start+j*n+i
-                l = start+j*n+(i+1)%n
-                faces.append((k-n,l-n,l,k))
-                colors.append(color)
-    faces.extend([tuple(reversed(range(start,start+n))),tuple(range(len(vertices)-n,len(vertices)))])
-    colors.extend([color,color])
+# All cuts, feature loops and pivots use the registration frame in sitters.py.
+S = 2
+W, H = 320*S, 384*S
+Y, X = np.mgrid[:H, :W].astype('f')/S
 
 
-def oval(bone,color,pos,r,tilt=(0,0,0),n=16):
-    a,b,c = r
-    form(bone,color,pos,[(c*sin(t),a*cos(t),b*cos(t))
-                         for t in [(i/10-.5)*3.08 for i in range(11)]],tilt,n)
+def polygon(text):
+    canvas = Image.new('1', (W, H))
+    ImageDraw.Draw(canvas).polygon([int(s)*S for s in text.split()], fill=1)
+    return np.asarray(canvas)
 
 
-def shape(city):
-    skin, hair, coat, wrap = cast[city]
-    east = city=='zayton'
-    pearls = city=='ormus'
-    ven = city=='venice'
-    form('Chest',coat,(0,0,0),[(0,.49,.31),(.37,.50,.34),(.58,.55,.32),
-        (.71,.50,.28),(.78,.38,.25),(.83,.2,.17)])
-    oval('Chest',skin,(0,0,.85),(.187,.16,.21))
-    for i in (-1,1):
-        # Cross collar, edging and fastenings.
-        for dy, width, color in [(0,.069,wrap),(-.016,.016,gold)]:
-            oval('Chest',color,(i*.126,-.298+dy,.58),(.32,.04,width),(0,-i*49,0))
-        side = 'L' if i<0 else 'R'
-        oval('Arm'+side,coat,(i*.504,0,.442),(.176,.194,.342),(0,-i*17,0))
-        oval('Sleeve'+side,coat,(i*.478,-.226,.267),(.184,.31,.161),(-13,0,-i*24))
-        for j,col in enumerate([gold,wrap,gold]):
-            oval('Sleeve'+side,col,(i*(.4-.014*j),-.37-.028*j,.302+.009*j),
-                 (.164,.048,.16),(-13,0,-i*24))
-        oval('Hand'+side,skin,(i*.314,-.52,.348),(.127,.141,.096),(-14,0,-i*26))
-        for j in range(4):
-            oval('Hand'+side,skin,(i*(.208+j*.05),-.623+.014*j,.34-.008*j),
-                 (.034,.095-.007*j,.043),(11,0,-i*16),10)
-        oval('Hand'+side,skin,(i*.213,-.524,.389),(.051,.100,.053),(17,0,-i*42))
-        if pearls or city=='tauris':
-            oval('Hand'+side,gold,(i*.31,-.617,.354),(.04,.02,.046))
-    for j in range(3):
-        oval('Chest',gold,(0,-.34,.19+j*.072),(.032,.019,.032))
-    form('Head',skin,(0,0,0),[(.83,.14,.18),(.87,.24,.24),(.98,.349,.314),
-        (1.14,.407,.355),(1.32,.417,.356),(1.47,.371,.33),(1.58,.24,.24),(1.62,.12,.1)],n=32)
-    oval('Head',hair,(0,.105,1.294),(.433,.345,.425))
-    if not east and city not in ladies:
-        form('Head',hair,(0,-.112,0),[(.685 if pearls else .795,.095,.09),
-            (.853,.234,.22),(.978,.329,.244),(1.047,.342,.219),(1.10,.33,.195)])
-        for j in range(-2,3):
-            oval('Head',hair,(j*.092,-.263,.919),(.097,.094,(.235 if pearls else .135)-.012*abs(j)),(8,j*7,0))
-    for i in (-1,1):
-        oval('Head',skin,(i*.399,-.014,1.135),(.084,.073,.121))
-        oval('Head',rose,(i*.431,-.068,1.137),(.035,.024,.067))
-        oval('Head',hair,(i*.36,-.106,1.331),(.079,.117,.187),(0,0,i*14))
-        if ven:
-            for j in range(3):
-                oval('Head',hair,(i*(.341+j*.027),-.036,1.026+.09*j),(.10,.154,.113))
-        if not east and city not in ladies:
-            oval('Head',hair,(i*.103,-.35,1.039),(.137,.060,.05),(0,i*17,i*14))
-        oval('Head','c36948' if east or ven else 'a4513e',(i*.265,-.264,1.124),(.086,.015,.042),(0,0,i*38))
-        side = 'L' if i<0 else 'R'
-        oval('Eyes',cream,(i*.158,-.328,1.213),(.095,.036,.071),(0,0,i*20))
-        oval('Eyes',ink,(i*.149,-.356,1.208),(.051,.026,.065),(0,0,i*20))
-        oval('Eyes',cream,(i*.148-.014,-.38,1.232),(.014,.008,.017),n=10)
-        arch = {'jin':-7,'mira':0,'selma':1,'beatrice':-3,'lin':5,'bjorn':-4,'zhou':-2,
-                'sahl':2,'nadir':0}.get(city,11)
-        if city in mentors:
-            oval('Brow'+side,hair,(i*.168,-.328,1.342),(.116,.033,.026),(0,-i*arch,i*24))
-        else:
-            oval('Brow'+side,hair,(i*.168,-.328,1.33),(.128,.033,.031),(0,-i*arch,i*24))
-    oval('Head',ink,(0,-.358,.989),(.079,.016,.021))
-    oval('Head',skin,(0,-.353,1.146),(.069,.083,.113),(-14,0,0))
-    oval('Head',skin,(0,-.39,1.097),(.091,.083,.059))
-    if city in mentors:
-        attire(city,hair,coat,wrap)
-    elif east:
-        form('Head',wrap,(0,0,0),[(1.414,.444,.386),(1.52,.46,.38),
-             (1.718,.325,.27),(1.75,.192,.164)])
-        oval('Head',ink,(0,.031,1.764),(.164,.148,.11))
-        for j in range(2):
-            oval('Head',coat,(0,.35,1.29-j*.19),(.09,.055,.433),(12,26-j*15,0))
-        oval('Head',gold,(0,-.39,1.496),(.071,.017,.05))
-        oval('Head',coat,(0,-.402,1.496),(.046,.012,.035))
-    elif ven:
-        form('Head',coat,(0,0,0),[(1.43,.45,.384),(1.55,.488,.421),
-             (1.67,.45,.38,-.054),(1.76,.316,.299,-.127),(1.8,.137,.12,-.247)],(0,0,0))
-        oval('Head',cream,(.352,-.26,1.686),(.053,.036,.2),(0,29,27))
-        oval('Head',gold,(.289,-.316,1.565),(.058,.04,.061))
+def largest(mask):
+    labels, count = nd.label(mask)
+    sizes = np.bincount(labels.ravel())
+    return labels == (sizes[1:].argmax()+1)
+
+
+def soften(mask, radius):
+    return nd.gaussian_filter(mask.astype('f'), radius*S)
+
+
+def read_sitter(name, notes):
+    source = notes.texture+'.webp' if notes.texture else 'lessons/unified/mentor-'+name+'.png'
+    path = ROOT / 'assets/art' / source
+    with Image.open(path) as page:
+        aspect = page.height/page.width*320/384
+        proof = np.asarray(page.convert('RGBA').resize((W,H)))
+    if notes.texture:
+        figure = (proof[:,:,3] > 152) & (proof[:,:,2] < 185)
     else:
-        oval('Head',coat,(0,.013,1.596),(.471,.415,.292))
-        for j in range(5):
-            oval('Head',wrap if j%2==0 else ('e4b973' if pearls else '28585f'),
-                 (0,0,1.555+.046*j),(.535-.016*j,.453-.009*j,.127),(0,(-1)**j*14,0),32)
-        oval('Head',gold,(0,-.441,1.606),(.075,.036,.105))
-        oval('Head',coat,(0,-.461,1.606),(.051,.031,.076))
-        if pearls:
-            for j in range(-5,6):
-                oval('Head',cream,(.35*sin(j*.17),-.29*cos(j*.17),.524+j*j*.009),(.032,)*3,n=10)
-    if ven or east:
-        form('Head',gold,(0,0,0),[(1.433,.45,.394),(1.452,.453,.394)])
-    form('Table','533530',(0,-.282,0),[(.001,.84,.653),(.12,.84,.653),(.168,.863,.68),(.199,.854,.67)],n=48)
-    form('Table',gold,(0,-.282,0),[(.121,.854,.671),(.143,.86,.679)],n=48)
-    oval('Table',coat,(0,-.49,.196),(.581,.371,.012),n=36)
-    if city in mentors:
-        instrument(city,coat,wrap)
-        return
-    for j in range(5):
-        oval('Table',gold,((j-2)*.073,-.766,.208),(.034,.034,.009))
+        # The wash on the page and the fine contours of the veils have similar hue.
+        # Trace the outside ink, retain enclosed pale fabric and exclude paper.
+        ink = (proof[:,:,0] < 211) | (proof[:,:,1] < 177) | (proof[:,:,2] < 138)
+        # Keep open curls outside the face free of the light paper.
+        if name=='jin':
+            ink &= ~((X>195)&(Y>85)&(Y<130)&(proof[:,:,0]>202))
+        figure = nd.binary_fill_holes(nd.binary_closing(ink, iterations=5))
+        if name == 'zhou':
+            figure |= polygon('72 295 235 301 235 371 70 371')
+        if name == 'beatrice':
+            figure |= polygon('50 158 81 59 94 88 103 156')
+        if name == 'jin':
+            figure &= ~polygon('194 54 193 74 196 94 192 112 185 123 187 129 227 132 227 54')
+            figure &= ~polygon('103 112 130 125 127 136 119 140 102 137')
+        if name == 'zhou':
+            figure &= ~polygon('192 56 194 75 196 88 192 112 224 110 224 57')
+    figure = largest(soften(figure, .88) > .48)
+    head = figure & polygon(notes.jaw+' 320 0 0 0')
+    left = figure & polygon(notes.grip_l)
+    right = figure & polygon(notes.grip_r) & ~left
+    head = largest(head & ~left & ~right)
+    body = figure & ~head & ~left & ~right
+    # The neck extends behind the head. Build cloth underneath the grips so the
+    # fronts can occlude one another as the wrists turn in depth.
+    neck_x, neck_y = notes.neck
+    neck = ((X-neck_x)/27)**2+((Y-neck_y)/39)**2 < 1
+    chest = nd.binary_fill_holes(nd.binary_closing(body, iterations=6))
+    chest |= (figure & (left | right) & (Y > neck_y+33) &
+              (np.abs(X-156) < (Y-neck_y)*.68+32))
+    # Slip the collar beneath the jawline with room for a full downward nod.
+    seam = head & nd.binary_dilation(body,iterations=12*S) & (Y>neck_y-25)
+    chest = largest((chest | neck | seam) & (Y < 383))
+    chest = nd.binary_fill_holes(soften(chest,2) > .44)
+    if notes.texture:
+        chest &= figure | neck | seam
+    if name == 'sahl':
+        right |= polygon('130 251 170 251 177 278 145 278')
+    if name == 'jin':
+        chest &= ~polygon('63 142 94 142 109 156 84 162 62 197')
+    if name == 'zayton':
+        chest |= polygon('89 121 134 144 127 181 73 165 62 143')
+    if name == 'tauris':
+        right |= polygon('160 247 187 244 214 258 213 274 186 270 167 259')
+    layers = {
+        'Mantle': (chest, body),
+        'Head': (head, head),
+        'GripL': (largest(left), left),
+        'GripR': (largest(right), right),
+    }
+    yy,xx = np.where(figure)
+    scale = min(1.82/np.ptp(xx), 2.03/(np.ptp(yy)*aspect))*S
+    center = (xx.min()+xx.max())/(2*S), (yy.min()+yy.max())/(2*S)
+    def world(x,y,depth):
+        return ((x-center[0])*scale,-depth*scale,1+(center[1]-y)*scale*aspect)
+    pigment = proof[:,:,:3].mean(axis=-1).astype('f')
+    folds = (soften(pigment,1.8) - soften(pigment,6))/27
+    return path, world, layers, folds
 
-def attire(city,hair,coat,wrap):
-    if city in ('zhou','lin'):
-        # Folded cap or winged hat; bound beard and ivory pin.
-        form('Head',ink,(0,0,0),[(1.403,.436,.39),(1.51,.448,.39),
-             (1.53,.34,.339),(1.76,.318,.295),(1.795,.26,.265)],n=12)
-        oval('Head',hair,(0,-.223,.827),(.122,.119,.245),(12,0,0))
-        for i in (-1,1):
-            if city=='lin':
-                oval('Head',ink,(i*.514,.07,1.47),(.235,.051,.072),(0,-9*i,0))
+
+def bump(x,y,cx,cy,rx,ry):
+    return np.exp(-((x-cx)/rx)**2-((y-cy)/ry)**2)
+
+
+def sculpt(notes, layer, x, y, distance, folds):
+    """Cross-sections through the skull, ribcage, arm and grasped object.
+    The near and far surfaces meet at the silhouette. Depth increases toward us.
+    """
+    t = np.sqrt(np.clip(distance/6,0,1))
+    if layer == 'Head':
+        nx, ny = notes.nose
+        ex, ey = np.mean(notes.eyes, axis=0)
+        cx = ex - (25 if notes.texture else (nx-ex)*1.1)
+        radius = 54 if notes.texture else 48
+        dome = np.sqrt(np.clip(1-((x-cx)/radius)**2-((y-ey+10)/65)**2,0,1))
+        jaw = bump(x,y,ex,ny+11,34,26)
+        # A profile shows the nearer cheek and a foreshortened bridge.
+        relief = 9*jaw + (6 if notes.texture else 18)*bump(x,y,nx,ny,8,7)
+        relief += 8*bump(x,y,(nx+ex)/2,(ey+ny)/2,6,12)
+        relief += 4*bump(x,y,nx-3,ny+13,12,5)
+        for px,py in notes.eyes:
+            relief += (5*bump(x,y,px,py-7,13,6) - 5*bump(x,y,px,py,12,6)
+                       + 3*bump(x,y,px,py,7,3) + 7*bump(x,y,px-4,py+12,14,10))
+        front = 29 + t*(7 + 32*dome + relief + 1.1*folds)
+        back = 29 - t*(8+57*dome)
+    elif layer == 'Mantle':
+        cx, cy = notes.neck
+        chest = np.sqrt(np.clip(1-((x-157)/143)**2-((y-280)/196)**2,0,1))
+        neck = np.sqrt(np.clip(1-((x-cx)/31)**2,0,1))
+        roll = np.clip((y-cy-17)/53,0,1)
+        bulk = neck*(1-roll)*24+roll*(19+34*chest)
+        # Raised seams and carved folds catch a little of the side light.
+        sleeves = 0
+        for ex,ey,wx,wy in (notes.left, notes.right):
+            sleeves += 15*bump(x,y,ex,ey,45,53)+13*bump(x,y,wx,wy,35,41)
+        front = t*(bulk + sleeves + 2.2*folds)
+        back = -t*(bulk+7)
+    else:
+        _,_,wx,wy = notes.left if layer=='GripL' else notes.right
+        palm = bump(x,y,wx,wy-15,38,40)
+        mid = 68+7*palm+(4 if layer=='GripL' else 0)
+        bulk = 5+12*np.sqrt(np.clip(distance/20,0,1))
+        front = mid + t*(bulk+9*palm+1.4*folds)
+        back = mid - t*(bulk+7*palm)
+    return front,back
+
+
+def skin(notes, layer, x, y, near):
+    if layer == 'Head':
+        # Separate the lids and the brows from the bridge of the nose.
+        w = {}
+        for side,(px,py) in zip('LR',notes.eyes):
+            lid = near*bump(x,y,px,py,8.7,4.4)
+            w['Eyes'] = w.get('Eyes',0)+np.minimum(1,lid*1.48)
+            w['Brow'+side] = near*bump(x,y,px,py-8,10,4)
+        w['Head'] = np.maximum(0,1-sum(w.values()))
+        return w
+    if layer != 'Mantle':
+        return {'Hand'+layer[-1]:np.ones_like(x)}
+    w = {}
+    for side,(ex,ey,wx,wy) in zip('LR',(notes.left,notes.right)):
+        # Soft falloff from the shoulder to the bent elbow and into the cuff.
+        w['Arm'+side] = .86*bump(x,y,ex,ey-40,50,68)
+        w['Sleeve'+side] = .75*bump(x,y,(ex+wx)/2,(ey+wy)/2,48,32)
+        w['Hand'+side] = .74*bump(x,y,wx,wy,30,26)
+    w['Chest'] = np.maximum(.05,1-sum(w.values()))
+    return w
+
+
+def trim_boundary(triangles):
+    """Keep a single fan at each rim point before joining the front and back.
+
+    Clipping a Delaunay mesh against a narrow ink line may leave triangles
+    connected only at a vertex. An extrusion there would weld two side walls
+    to the same edge. Trim the smaller fan and recheck its neighbours.
+    """
+    while True:
+        edges = np.vstack([triangles[:, [i, (i+1)%3]] for i in range(3)])
+        pairs, count = np.unique(np.sort(edges, axis=1), axis=0, return_counts=True)
+        rim_degree = np.bincount(pairs[count == 1].ravel())
+        pinches = np.flatnonzero(rim_degree > 2)
+        if not len(pinches):
+            return triangles
+        drop = set()
+        for point in pinches:
+            incident = np.flatnonzero((triangles == point).any(axis=1))
+            fans = []
+            for index in incident:
+                neighbours = set(triangles[index]) - {point}
+                group = {index}
+                for other, faces in fans[:]:
+                    if neighbours & other:
+                        fans.remove((other, faces))
+                        neighbours.update(other)
+                        group.update(faces)
+                fans.append((neighbours, group))
+            largest_fan = max(fans, key=lambda fan: len(fan[1]))[1]
+            drop.update(set(incident) - largest_fan)
+        if not drop:
+            raise ValueError('Unresolved boundary in portrait')
+        triangles = np.delete(triangles, sorted(drop), axis=0)
+
+
+def close_shell(front, offset):
+    """Add the matching reverse surface and one quad per exposed edge."""
+    boundary = set()
+    for face in front:
+        for a,b in zip(face, face[1:]+face[:1]):
+            if (b,a) in boundary:
+                boundary.remove((b,a))
             else:
-                oval('Head','524245',(i*.152,-.243,1.58),(.205,.056,.068),(0,22*i,0))
-        oval('Head',gold,(0,-.395,1.467),(.054,.027,.05))
-    elif city=='bjorn':
-        for i in range(-2,3):
-            oval('Head',hair,(.098*i,-.283,.876),(.091,.1,.244-.027*abs(i)),(7,0,0))
-        form('Head','624034',(0,0,0),[(1.40,.44,.38),(1.53,.46,.409),
-            (1.665,.38,.325), (1.728,.294,.242),(1.76,.15,.118)])
-        form('Head','ac7243',(0,0,0),[(1.4,.448,.389),(1.46,.463,.408)])
-        for i in (-1,1):
-            for j in range(6):
-                oval('Chest','866140' if j%2 else 'aa825a',(i*(.22+.069*j),-.122,.74-.035*j),(.116,.156,.141))
-            oval('Chest',gold,(.34*i,-.277,.642),(.084,.026,.084))
-    elif city in ('nadir','sahl'):
-        oval('Head',cream,(0,.03,1.564),(.475,.44,.285))
-        for j in range(4):
-            oval('Head',('dfb176' if city=='nadir' else 'e6ca94') if j%2 else cream,
-                 (0,0,1.506+.069*j),(.531-j*.018,.451-j*.022,.113),(0,(-1)**j*16,0),28)
-        oval('Head',wrap,(0,-.439,1.554),(.088,.025,.125))
-        oval('Head',gold,(0,-.464,1.546),(.047,.019,.071))
-        oval('Chest',cream,(.453,.014,.83),(.113,.174,.61),(0,-11,0))
+                boundary.add((a,b))
+    back = [[i+offset for i in reversed(face)] for face in front]
+    return front + back + [[b,a,a+offset,b+offset] for a,b in sorted(boundary)]
+
+
+def contours(mask, head, notes):
+    """Dense topology at eyelids and contours, coarser topology in the robe."""
+    dy,dx = np.indices(mask.shape)
+    edge = mask & ~nd.binary_erosion(mask)
+    stride = 4 if head else 8
+    take = mask & (dy%stride==0) & (dx%stride==0)
+    take |= edge & ((dx%3==0)|(dy%3==0))
+    if head:
+        for px,py in notes.eyes:
+            take |= mask & (abs(dx/S-px)<15) & (abs(dy/S-py)<13) & (dy%2==0) & (dx%2==0)
+    y,x = np.where(take)
+    tri = Delaunay(np.c_[x,y]).simplices
+    keep = mask[np.rint(y[tri].mean(axis=1)).astype(int),np.rint(x[tri].mean(axis=1)).astype(int)]
+    keep &= (np.ptp(x[tri],axis=1)<=stride*2) & (np.ptp(y[tri],axis=1)<=stride*2)
+    indices, remap = np.unique(trim_boundary(tri[keep]).ravel(),return_inverse=True)
+    return x[indices],y[indices],remap.reshape(-1,3)
+
+
+def volume(layer, mask, paint, sitter, world, relief, paint_mat, rig):
+    mask = soften(mask,1)>.48
+    xx,yy,tri = contours(mask,layer=='Head',sitter)
+    depth = soften(nd.distance_transform_edt(mask)/S,2.6)[yy,xx]
+    x,y = xx/S,yy/S
+    front,back = sculpt(sitter,layer,x,y,depth,relief[yy,xx])
+    n = len(x)
+    # Keep UVs strictly on the pigment. Hidden surfaces borrow the adjoining
+    # collar or cuff, never a second instance of a lifted hand.
+    clean = nd.binary_erosion(paint,iterations=3)
+    iy,ix = nd.distance_transform_edt(~clean,return_distances=False,return_indices=True)
+    uv = np.c_[(ix[yy,xx]+.5)/W,1-(iy[yy,xx]+.5)/H]
+    # No second face on the reverse. Sample hair and headdress from the temple.
+    if layer=='Head':
+        cx,cy = sitter.neck
+        ux = int((cx-25)*S)
+        uy = int((cy-70)*S)
+        uv_b = np.c_[np.full(n,ix[uy,ux]/W)+.00032*(x-cx),
+                      np.full(n,1-iy[uy,ux]/H)-.0004*(y-cy)]
     else:
-        veil = {'selma':'246968','mira':'ead3a7','jin':hair,'beatrice':'ffedd1'}[city]
-        oval('Head',veil,(0,.108,1.44),(.468,.436,.356))
-        for i in (-1,1):
-            # Swept hair, curled braid and a pair of dangling ear jewels.
-            oval('Head',hair,(i*.159,-.242,1.506),(.261,.143,.122),(0,i*28,i*23))
-            oval('Head',veil,(i*.39,.12,1.173),(.147,.245,.57),(0,-i*9,0))
-            if city in ('beatrice','selma'):
-                for j in range(7):
-                    oval('Head',hair,(i*(.355+.019*(j%2)),-.105,.99-.067*j),(.065,.074,.092))
-            for j,col in enumerate([gold,coat,cream]):
-                oval('Head',col,(i*.415,-.128,1.062-j*.064),(.034,.032,.051))
-            oval('Head',ink,(i*.221,-.335,1.248),(.062,.021,.014),(0,-i*9,i*12))
-            oval('Head',rose,(i*.038,-.36,1.002),(.059,.013,.02),(0,-i*16,0))
-        if city=='jin':
-            oval('Head',hair,(0,.117,1.755),(.188,.18,.142))
-            oval('Head',gold,(.12,0,1.739),(.4,.025,.025),(0,-10,0))
-            for i in (-1,1):
-                oval('Head',gold,(i*.396,-.172,1.419),(.068,.057,.072))
-        else:
-            for i in (-1,1):
-                oval('Head',veil,(i*.245,-.132,1.621),(.303,.203,.117),(0,i*33,0))
-                oval('Head',gold,(i*.227,-.302,1.612),(.238,.036,.019),(0,i*31,i*20))
-        for j in range(-4,5):
-            oval('Chest',gold if j else wrap,(.05*j,-.355,.525+j*j*.009),(.031 if j else .066,.036,.036 if j else .076))
-
-
-def instrument(city,coat,wrap):
-    # Volumetric tools sit on the desk or follow the gesturing hand.
-    bone = 'HandL'
-    if city=='beatrice':
-        for i in (-1,0,1):
-            # Squared ivory cards, inset coloured lozenge.
-            for col,y,w,h in [(gold,0,.127,.191),(cream,-.011,.116,.178),(coat,-.022,.059,.081)]:
-                form(bone,col,(-.32+i*.126,-.65+i*.03+y,.492-abs(i)*.027),
-                     [(-h,w,.009),(h,w,.009)],(0,i*28,0),n=8)
-    elif city in ('lin','zhou','bjorn'):
-        oval(bone,'bc8447' if city=='bjorn' else '724731',(-.32,-.586,.529),
-             (.111 if city=='bjorn' else .029,.034,.381),(0,-18,0))
-        if city=='bjorn':
-            for i in (-1,1):
-                oval(bone,ink,(-.364,-.622,.667+.06*i),(.079,.013,.014),(0,i*41,0))
-        else:
-            oval(bone,cream,(-.423,-.588,.855),(.049,.045,.072),(0,-18,0))
-        for i in range(3):
-            oval('Table',cream,(.011,-.717+.044*i,.228),(.231,.034,.018))
-    elif city=='mira':
-        for i,col in enumerate([gold,ink,'cf8d39',coat]):
-            r=.208-i*.021
-            oval(bone,col,(-.335,-.569-.012*i,.577),(r,.029,r),n=24)
-        for angle in range(0,180,45):
-            oval(bone,gold,(-.335,-.645,.577),(.16,.013,.012),(0,angle,0))
-        oval(bone,cream,(-.335,-.656,.577),(.036,.02,.036))
-    elif city=='jin':
-        for i in (-1,1):
-            oval('Table',rose,(i*.092,-.747,.243),(.059,.128,.041),(0,0,-26*i))
-        for i in range(5):
-            oval(bone,gold,(-.318+(i-2)*.043,-.534,.513+(i%2)*.034),(.021,.021,.227),(0,7*(i-2),0))
-        form(bone,wrap,(-.318,-.53,.46),[(-.112,.094,.087),(.069,.122,.118)])
-    elif city=='selma':
-        form(bone,cream,(-.303,-.556,.464),[(-.06,.072,.063),(.078,.138,.126)])
-        oval(bone,wrap,(-.303,-.556,.511),(.137,.124,.018))
-        oval(bone,'4f2a17',(-.303,-.556,.545),(.116,.11,.01))
-        oval('Table',cream,(0,-.717,.226),(.178,.12,.02))
-    elif city=='nadir':
-        oval(bone,gold,(-.322,-.55,.436),(.164,.115,.075))
-        oval(bone,gold,(-.459,-.54,.481),(.127,.039,.032),(0,22,0))
-        oval(bone,'f48224',(-.56,-.539,.621),(.055,.049,.14),(0,-12,0))
-        oval(bone,'fff09a',(-.56,-.577,.601),(.037,.033,.091))
-    else:
-        oval('Table','cd8346',(0,-.761,.254),(.24,.127,.048))
-        oval('Table','f4d59c',(0,-.761,.279),(.212,.103,.027))
-        for i in range(-2,3):
-            oval('Table',ink,(i*.057,-.788,.306),(.015,.019,.009),n=8)
-        oval(bone,gold,(-.28,-.59,.495),(.024,.026,.25),(0,31,0))
-
-
-def build(city):
-    bpy.ops.wm.read_factory_settings(use_empty=True)
-    bpy.context.preferences.filepaths.save_version = 0
-    scene = bpy.context.scene
-    scene.render.fps = 30
-    shape(city)
-    arm = bpy.data.armatures.new('Carving')
-    rig = bpy.data.objects.new('Player',arm)
-    scene.collection.objects.link(rig)
-    bpy.context.view_layer.objects.active = rig
-    bpy.ops.object.mode_set(mode='EDIT')
-    def joint(name,pos,parent=None):
-        bone = arm.edit_bones.new(name)
-        bone.head = pos
-        bone.tail = Vector(pos)+Vector((0,0,.12))
-        if parent:
-            bone.parent = arm.edit_bones[parent]
-    joint('Table',(0,0,0))
-    joint('Chest',(0,0,.15),'Table')
-    joint('Head',(0,0,.84),'Chest')
-    joint('Eyes',(0,-.35,1.21),'Head')
-    for i, side in [(-1,'L'),(1,'R')]:
-        joint('Brow'+side,(i*.168,-.33,1.33),'Head')
-        joint('Arm'+side,(i*.417,0,.676),'Chest')
-        joint('Sleeve'+side,(i*.562,-.06,.227),'Arm'+side)
-        joint('Hand'+side,(i*.375,-.44,.319),'Sleeve'+side)
-    bpy.ops.object.mode_set(mode='OBJECT')
-    mesh = bpy.data.meshes.new('Painted wood')
-    mesh.from_pydata(vertices,[],faces)
-    obj = bpy.data.objects.new(city,mesh)
-    scene.collection.objects.link(obj)
-    palette = sorted(set(colors))
-    for color in palette:
-        mat = bpy.data.materials.new(color)
-        mat.diffuse_color = [((v/255+.055)/1.055)**2.4 for v in bytes.fromhex(color)]+[1]
-        mat.roughness = .81
-        mesh.materials.append(mat)
-    for poly,color in zip(mesh.polygons,colors):
-        poly.material_index = palette.index(color)
-        poly.use_smooth = len(poly.vertices)==4
-    for name,ids in weights.items():
-        obj.vertex_groups.new(name=name).add(ids,1,'REPLACE')
+        uv_b = uv
+    vertices = np.array(world(np.tile(x,2),np.tile(y,2),np.r_[front,back])).T
+    faces = close_shell(tri[:,::-1].tolist(), n)
+    mesh = bpy.data.meshes.new(layer)
+    mesh.from_pydata(vertices.tolist(),[],faces)
+    mesh.update()
+    mesh.polygons.foreach_set('use_smooth',np.ones(len(faces),dtype=bool))
+    uv_map = mesh.uv_layers.new(name='Pigment')
+    indices = np.empty(len(mesh.loops),np.int32)
+    mesh.loops.foreach_get('vertex_index',indices)
+    uv_map.data.foreach_set('uv',np.vstack((uv,uv_b))[indices].astype('f').ravel())
+    mesh.materials.append(paint_mat)
+    obj = bpy.data.objects.new(layer,mesh)
+    bpy.context.scene.collection.objects.link(obj)
+    weights = skin(sitter,layer,np.tile(x,2),np.tile(y,2),np.r_[np.ones(n),np.zeros(n)])
+    by_name = {}
+    for k,v in weights.items():
+        if not np.any(v>.01): continue
+        by_name[k] = v
+    # Keep Blender and the four-influence glTF runtime in agreement.
+    if len(by_name)>4:
+        threshold = np.partition(np.stack(list(by_name.values())), -4, axis=0)[-4]
+        for key,v in by_name.items():
+            by_name[key] = np.where(v >= threshold,v,0)
+    total = sum(by_name.values())
+    for k,v in by_name.items():
+        group = obj.vertex_groups.new(name=k)
+        levels = np.rint(v/total*100).astype(int)
+        for level in np.unique(levels):
+            if level: group.add(np.where(levels==level)[0].tolist(),level/100,'REPLACE')
     obj.parent = rig
-    obj.modifiers.new('Jointed carving','ARMATURE').object = rig
-    # Angles are in bone space (local Y up). Ease the gaze ahead of the wrist.
-    rig.animation_data_create()
-    clips = animations.copy()
-    if city in mentors:
-        # Point to a detail, pause for a reply, then withdraw the hand.
-        clips['Explain'] = [(1,*rest),(7,10,12,4,0,3,0),(15,4,21,30,16,6,0),
-                            (29,6,20,28,18,4,0),(36,10,9,13,4,0,1),(45,*rest)]
-        clips['Encourage'] = [(1,*rest),(6,4,-3,6,2,2,0),(12,14,1,8,2,5,1),
-                              (20,2,6,10,2,5,0),(28,8,3,6,0,0,0),(39,*rest)]
-    for action, keys in clips.items():
-        clip = bpy.data.actions.new(action)
-        clip.use_fake_user = True
-        rig.animation_data.action = clip
-        for frame, tilt, look, lift, reach, brow, blink in keys:
-            if city in mentors:
-                if action not in ('Explain','Encourage'): look = -look
-                brow *= .6
-                lift *= (.58 if city in ('bjorn','mira','zhou','lin','nadir') else .8)
-                reach *= .76
-                tilt *= 1.18 if city in ('jin','bjorn') else .87
-            for bone in rig.pose.bones:
-                angles = {'Chest':(tilt*.26,look*.2,0),'Head':(tilt,look,brow*.45),
-                    'ArmL':(-lift*.13,reach*.36,-lift*.21),'SleeveL':(-lift,reach,0),
-                    'HandL':(lift*.52,0,lift*.75),'SleeveR':(-abs(tilt)*.6,0,0),
-                    'BrowL':(0,0,brow),'BrowR':(0,0,-brow)}
-                bone.rotation_mode = 'XYZ'
-                bone.rotation_euler = tuple(map(radians,angles.get(bone.name,(0,0,0))))
-                bone.keyframe_insert('rotation_euler',frame=frame)
-                if bone.name=='Eyes':
-                    bone.scale.y = 1-blink*.95
-                    bone.keyframe_insert('scale',frame=frame)
-                if bone.name.startswith('Brow'):
-                    bone.location.y = brow*.002
-                    bone.keyframe_insert('location',frame=frame)
-    rig.animation_data.action = bpy.data.actions['Watch']
-    scene.frame_end = 120
-    scene.frame_set(1)
-    bpy.ops.wm.save_as_mainfile(filepath=str(root.parent/'model-sources/tables'/f'{city}.blend'),compress=True)
-    bpy.ops.export_scene.gltf(filepath=str(root/'assets/minigames/players'/f'{city}.glb'),
-        export_format='GLB',export_animation_mode='ACTIONS',export_force_sampling=True,
-        export_optimize_animation_size=True,export_frame_range=False)
+    obj.modifiers.new('Pose','ARMATURE').object = rig
 
+
+def armature(sitter, world):
+    data = bpy.data.armatures.new('Portrait')
+    obj = bpy.data.objects.new('Player', data)
+    bpy.context.scene.collection.objects.link(obj)
+    bpy.context.view_layer.objects.active = obj
+    bpy.ops.object.mode_set(mode='EDIT')
+    def joint(label, xyz, parent=None):
+        bone = data.edit_bones.new(label)
+        bone.head = world(*xyz)
+        bone.tail = Vector(bone.head)+Vector((0,0,.10))
+        if parent: bone.parent = data.edit_bones[parent]
+    joint('Root',(160,375,0))
+    joint('Chest',(160,334,0),'Root')
+    joint('Head',(*sitter.neck,14),'Chest')
+    joint('Eyes',(*np.mean(sitter.eyes,axis=0),61),'Head')
+    for i,(side,(ex,ey,wx,wy)) in enumerate(zip('LR',(sitter.left,sitter.right))):
+        px,py = sitter.eyes[min(i,len(sitter.eyes)-1)]
+        joint('Brow'+side,(px,py-8,63),'Head')
+        joint('Arm'+side,(ex*.77+160*.23,sitter.neck[1]+55,8),'Chest')
+        joint('Sleeve'+side,(ex,ey,41),'Arm'+side)
+        joint('Hand'+side,(wx,wy,78),'Sleeve'+side)
+    bpy.ops.object.mode_set(mode='OBJECT')
+    return obj
 # frame, nod, gaze, elbow, sweep, eyebrow, eyelids
 rest = (4,-9,0,0,0,0)
 animations = {
@@ -353,8 +333,188 @@ animations = {
     'Think':[(1,*rest),(7,10,-12,13,5,-4,0),(16,6,-4,45,16,6,0),
         (26,7,-5,42,14,5,0),(36,*rest)]
 }
-import sys
-requested = sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else cast
-for player in requested:
-    vertices, faces, colors, weights = [], [], [], {}
-    build(player)
+
+
+def animate(name, sitter, rig, scene):
+    clips = animations.copy()
+    if not sitter.texture:
+        clips['Explain'] = [(1,*rest),(7,9,-15,5,0,3,0),(16,3,-19,29,10,6,0),
+                            (29,5,-17,27,11,4,0),(35,9,-12,11,4,0,1),(46,*rest)]
+        clips['Encourage'] = [(1,*rest),(6,4,-3,6,2,2,0),(12,14,1,8,2,5,1),
+                              (20,2,6,10,2,5,0),(28,8,3,6,0,0,0),(39,*rest)]
+    rig.animation_data_create()
+    for action,keys in clips.items():
+        clip = bpy.data.actions.new(action)
+        clip.use_fake_user = True
+        rig.animation_data.action = clip
+        for frame,tilt,look,lift,reach,brow,blink in keys:
+            nod = (tilt-4)*(.67 if name in ('lin','zhou','jin') else .84)
+            turn = (look+9)*(.52 if sitter.texture else .67)
+            # The head leads. The shoulder rolls forward before the hand lifts.
+            angles = {'Chest': (nod*.17,turn*.15,0), 'Head':(nod,turn,brow*.36)}
+            for side,sign,amount in zip('LR',(-1,1),sitter.gesture):
+                bend = lift*amount
+                # Let the forearm roll under a heavy object, with a counterturn
+                # at the wrist so the prop stays in contact with its other support.
+                roll = 0.
+                if action == 'Offer' and side=='L' and sitter.texture:
+                    roll = lift*.32
+                angles['Arm'+side] = (-bend*.045,sign*reach*.06*amount,sign*bend*.036)
+                angles['Sleeve'+side] = (-bend*.42,-sign*reach*.19*amount+roll,-sign*bend*.095)
+                angles['Hand'+side] = (bend*.18,sign*reach*.15*amount-roll,sign*bend*.12)
+                angles['Brow'+side] = (0,0,sign*brow*.33)
+            for bone in rig.pose.bones:
+                bone.rotation_mode = 'XYZ'
+                bone.rotation_euler = tuple(map(radians, angles.get(bone.name,(0,0,0))))
+                bone.keyframe_insert('rotation_euler',frame=frame)
+                if bone.name=='Eyes':
+                    bone.scale.y = 1-blink*(.75 if len(sitter.eyes)==1 else .44)
+                    bone.keyframe_insert('scale',frame=frame)
+                if bone.name.startswith('Brow'):
+                    bone.location.y = brow*.00155
+                    bone.keyframe_insert('location',frame=frame)
+    rig.animation_data.action = bpy.data.actions['Watch']
+    scene.frame_end = 121
+    scene.frame_set(1)
+
+
+def pigment(source):
+    mat = bpy.data.materials.new('Manuscript')
+    mat.use_nodes = True
+    nodes = mat.node_tree.nodes
+    paper = nodes.new('ShaderNodeTexImage')
+    paper.image = bpy.data.images.load(str(source))
+    paper.image.pack()
+    paper.location = (-610,290)
+    paint = nodes.get('Principled BSDF')
+    paint.inputs['Roughness'].default_value = 1
+    mat.node_tree.links.new(paper.outputs['Color'],paint.inputs['Base Color'])
+    mat.use_backface_culling = True
+    return mat
+
+
+def trade_prop(name, world, rig):
+    """A folded textile sample on the broker's roll and a graduating pearl strand."""
+    if name not in ('tauris','ormus'):
+        return
+    vertices, faces, uvs = [], [], []
+    if name == 'tauris':
+        label, hand = 'Brocade', 'HandR'
+        mat = pigment(ROOT/'assets/minigames/1942.1078.jpg')
+        for j in range(19):
+            v = j/18
+            for i in range(25):
+                u = i/24
+                x = 214 + 76*u - (28+3*u)*v
+                y = 165 + 15*u + (75+8*u)*v
+                d = 97 + 2*cos(u*tau*3) + 4*sin(v*tau*.5)
+                vertices.append(world(x,y,d))
+                uvs.append((.09+.80*u,.92-.82*v))
+                if i and j:
+                    k = len(vertices)-1
+                    faces.append((k-26,k-1,k,k-25))
+        faces = close_shell(faces, len(vertices))
+        vertices += [(x,y+.004,z) for x,y,z in vertices]
+        uvs *= 2
+    else:
+        label, hand = 'Pearls', 'HandL'
+        mat = bpy.data.materials.new('Nacre')
+        mat.diffuse_color = (.91,.78,.59,1)
+        for i in range(13):
+            a = (i-6)*.21
+            radius = 3.9-.21*abs(i-6)
+            cx,cy,cd = 188+34*sin(a),224+30*cos(a),76+25*cos(a)
+            start = len(vertices)
+            for j in range(9):
+                lat = (j/8-.5)*3.12
+                for k in range(12):
+                    lon = k/12*tau
+                    vertices.append(world(cx+radius*cos(lat)*cos(lon),cy-radius*sin(lat)*.84,
+                                          cd+radius*cos(lat)*sin(lon)))
+                    if j:
+                        p,q = start+j*12+k,start+j*12+(k+1)%12
+                        faces.append((p-12,p,q,q-12))
+            faces.extend([tuple(range(start,start+12)),tuple(reversed(range(start+96,start+108)))])
+    mesh = bpy.data.meshes.new(label)
+    mesh.from_pydata(vertices,[],faces)
+    mesh.update()
+    mesh.polygons.foreach_set('use_smooth',np.ones(len(faces),dtype=bool))
+    if uvs:
+        uv = mesh.uv_layers.new(name='Weave')
+        for loop in mesh.loops:
+            uv.data[loop.index].uv = uvs[loop.vertex_index]
+    mesh.materials.append(mat)
+    obj = bpy.data.objects.new(label,mesh)
+    bpy.context.scene.collection.objects.link(obj)
+    obj.parent = rig
+    obj.vertex_groups.new(name=hand).add(list(range(len(vertices))),1,'REPLACE')
+    obj.modifiers.new('Held','ARMATURE').object = rig
+
+
+def studio(scene):
+    # Store a working camera with the editable file. Godot supplies its own.
+    scene.view_settings.view_transform = 'Standard'
+    scene.world = bpy.data.worlds.new('Vellum')
+    scene.world.color = (.76,.72,.69)
+    camera = bpy.data.cameras.new('Plate')
+    camera.type = 'ORTHO'
+    camera.ortho_scale = 2.15
+    scene.camera = bpy.data.objects.new('Plate',camera)
+    scene.collection.objects.link(scene.camera)
+    scene.camera.location = (0,-5,1)
+    scene.camera.rotation_euler.x = radians(90)
+    scene.render.resolution_x = 864
+    scene.render.resolution_y = 984
+    scene.render.film_transparent = True
+    for area in bpy.context.screen.areas:
+        if area.type == 'VIEW_3D':
+            space = area.spaces.active
+            space.region_3d.view_perspective = 'CAMERA'
+            space.shading.color_type = 'TEXTURE'
+            space.shading.light = 'FLAT'
+            space.overlay.show_overlays = False
+
+
+def build(name):
+    print('Sculpting',name,flush=True)
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    bpy.context.preferences.filepaths.save_version = 0
+    scene = bpy.context.scene
+    scene.render.fps = 30
+    sitter = cast[name]
+    source,world,layers,relief = read_sitter(name,sitter)
+    paint_mat = pigment(source)
+    rig = armature(sitter, world)
+    for part,masks in layers.items():
+        volume(part, *masks, sitter, world, relief, paint_mat, rig)
+    trade_prop(name, world, rig)
+    animate(name, sitter, rig, scene)
+    studio(scene)
+    saved = bpy.ops.wm.save_as_mainfile(filepath=str(SOURCES/f'{name}.blend'), compress=True)
+    # Keep the packed original in Blender, reference the game's existing pigment
+    # in Godot to avoid duplicating all thirteen images in the export.
+    exported = bpy.ops.export_scene.gltf(filepath=str(OUTPUT/f'{name}.glb'),export_format='GLB',
+        export_materials='NONE',export_texcoords=True,export_tangents=False,
+        export_animation_mode='ACTIONS',export_force_sampling=True,
+        export_optimize_animation_size=True,export_frame_range=False)
+
+    if 'FINISHED' not in saved or 'FINISHED' not in exported:
+        raise RuntimeError('Incomplete build for '+name)
+
+if __name__ == '__main__':
+    requested = sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else list(cast)
+    if not requested or set(requested) - cast.keys():
+        raise ValueError('Expected one or more known portrait IDs')
+    SOURCES.mkdir(parents=True, exist_ok=True)
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    for key in requested:
+        build(key)
+
+# Blender 4.2's standalone macOS wheel can call bpy_class_free after Python
+# finalizes the GIL. Only exit the dedicated build process after both writes.
+if (__name__ == '__main__' and sys.platform == 'darwin' and not bpy.app.binary_path and
+        Path(sys.argv[0]).resolve() == Path(__file__).resolve()):
+    import os
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(0)

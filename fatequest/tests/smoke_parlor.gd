@@ -68,6 +68,14 @@ func _run() -> void:
 				var player: AnimationPlayer = table.opponent.player
 				var skeleton: Skeleton3D = table.opponent.actor.find_child("*Skeleton*",true,false)
 				check(skeleton != null and skeleton.get_bone_count()>=10,"rig")
+				var face := table.opponent.actor.find_child("Head",true,false) as MeshInstance3D
+				check(face != null and face.get_aabb().size.z > .4 and face.skin != null,"modeled head "+id)
+				if face:
+					var pigment := face.material_override as ShaderMaterial
+					check(pigment != null and pigment.get_shader_parameter("pigment") is Texture2D,"ink "+id)
+				if id == "ormus" or id == "tauris":
+					var prop := table.opponent.actor.find_child("Pearls" if id == "ormus" else "Brocade",true,false) as MeshInstance3D
+					check(prop != null and prop.skin != null and prop.material_override != null,"trade prop "+id)
 				for clip in ["Watch","Offer","Think","Salute","Rue"]:
 					check(player.has_animation(clip),"clip "+clip)
 				player.play("Offer")

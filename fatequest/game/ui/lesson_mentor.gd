@@ -97,19 +97,26 @@ func respond(code: String, action: String, mistakes: int, moves: int, status: St
 	elif code == "round": react("round")
 	elif moves > 0 and moves % 4 == 0: react("action")
 
+func _process(_delta: float) -> void:
+	if portrait and is_visible_in_tree() and portrait.visible != figure.wants_still():
+		_sync_portrait()
+
+func _sync_portrait() -> void:
+	var quiet := figure.wants_still()
+	portrait.visible = quiet
+	if quiet and not portrait.texture: portrait.texture = Art.portrait(mentor_id)
+	if not quiet and not figure.actor: figure.seat(mentor_id,null,true)
+	figure.visible = not quiet
+
 func react(kind: String, force: bool = false) -> void:
+	_sync_portrait()
 	# Repeated failed submissions never repeatedly fire the same taunt.
 	if kind == _last_mood and not force: return
 	_last_mood = kind
 	mood.text = I18n.t("lesson.stage.mood_%s" % kind)
 	spoken.emit(line(kind), kind)
 	if _tween != null and _tween.is_valid(): _tween.kill()
-	# A quiet reading uses the original portrait. No tween ever moves the painting.
-	var quiet := Motion.reduce_motion or Motion.duration_scale <= 0
-	portrait.visible = quiet
-	if quiet and not portrait.texture: portrait.texture = Art.portrait(mentor_id)
-	if not quiet and not figure.actor: figure.seat(mentor_id,null,true)
-	figure.visible = not quiet
+	var quiet := portrait.visible
 	if not quiet:
 		match kind:
 			"intro","retry","chat": figure.react("Offer","")
