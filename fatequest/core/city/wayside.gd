@@ -7,6 +7,10 @@ const Local = preload("res://core/city/neighbours.gd")
 const NOTES := ["ruts","boards","vendor","beans","letter","reply","meeting","missed","alone","listen","quiet",
 	"stamp","water","well","guide","posts","chain","sample","weft","reed","chart","lesson","winter","lining","news"] + Help.LETTERS
 const FERRY := "rt-caiju-chinghianfu"
+const PORTER_FEE := 50
+const MARKET_DAY := 2
+const LETTER_WINDOW := 14
+const REPLY_DELAY := 2
 
 
 static func has(s: WorldState, id: String) -> bool:
@@ -21,18 +25,27 @@ static func day(count := 1) -> Dictionary:
 	return {"op":"days","value":count,"reason":"wayside"}
 
 
-static func age(s: WorldState, id: String) -> int:
-	return s.days_elapsed - int(s.memory_days.get("field.trail."+id,s.days_elapsed))
+## A missing date cannot be reconstructed from the current day. Let the
+## porter leave a forwarding address rather than resetting a wait forever.
+static func remaining(s: WorldState) -> int:
+	var target := appointment(s)
+	if target.is_empty():
+		return -1
+	var post := target == "suju"
+	var start: Variant = s.memory_days.get("field.trail.letter" if post else "field.trail.beans")
+	if not start is int or start < 0 or start > s.days_elapsed:
+		return -1
+	return (LETTER_WINDOW if post else MARKET_DAY) - (s.days_elapsed - start)
 
 
 static func low(jdn: int) -> bool:
 	return jdn % 2 == 0
 
 
-static func ferry_discount(s: WorldState, route: Dictionary, mode: String) -> int:
-	if s.city == "caiju" and route.get("id") == FERRY and mode == "ship" and low(s.jdn) \
-			and has(s,"ruts") and not s.goods.is_empty():
-		return 50
+static func ferry_discount(s: WorldState, route: Dictionary, mode: String, loading := false, date := -1) -> int:
+	if s.city == "caiju" and route.get("id") == FERRY and mode == "ship" \
+			and low(s.jdn if date < 0 else date) and has(s,"ruts") and (loading or not s.goods.is_empty()):
+		return PORTER_FEE
 	return 0
 
 
@@ -67,15 +80,15 @@ static func wages(s: WorldState) -> Dictionary:
 	var target := appointment(s)
 	if not target.is_empty():
 		var post := target == "suju"
-		var elapsed := age(s,"letter" if post else "beans")
-		var until := (14 if post else 2) - elapsed
+		var until := remaining(s)
 		if until < 0:
 			if s.city == "caiju":
 				return {"late":{"find":[day(),note("missed")]}}
 			return {"away":{}}
 		if post and not has(s,"reply"):
-			if elapsed < 2:
-				return {"sent":{"await_reply":[day(2-elapsed)]}}
+			var wait := until - (LETTER_WINDOW - REPLY_DELAY)
+			if wait > 0:
+				return {"sent":{"await_reply":[day(wait)]}}
 			return {"mail":{"reply":[note("reply")]}}
 		if s.city != target:
 			return {"to_port" if post else "to_home":{}}

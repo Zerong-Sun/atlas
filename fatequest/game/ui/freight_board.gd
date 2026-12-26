@@ -8,7 +8,7 @@ static func summary(db: ContentDb, order: Dictionary) -> String:
 		I18n.t(db.get_record(order.origin).name), I18n.t(db.get_record(order.target).name),
 		Road.date(order.issued), Road.date(order.due), Panels.money(order.net)]
 	if order.has("fitting_due"):
-		text += "\n"+I18n.t("depth.terms") % [Road.date(order.fitting_due),Panels.money(order.net+Market.Freight.FITTING)]
+		text += "\n"+I18n.t("depth.signed") % [Road.date(order.fitting_due),Panels.money(order.net+Market.Freight.FITTING)]
 	return text
 
 
@@ -18,7 +18,10 @@ static func passage(db: ContentDb, state: WorldState, order: Dictionary, quote: 
 	if days < 0:
 		return I18n.t("ui.freight.too_late") % [name, -days]
 	if order.target != quote.destination:
-		return I18n.t("ui.freight.detour") % [name, I18n.t(db.get_record(order.target).name), days]
+		var detour := I18n.t("ui.freight.detour") % [name, I18n.t(db.get_record(order.target).name), days]
+		if order.has("fitting_due"):
+			detour += "\n"+I18n.t("depth.detour") % Road.date(order.fitting_due)
+		return detour
 	var basis: Dictionary = state.purchases[order.id]
 	var arrival: int = state.jdn + quote.days
 	var balance := Market.Freight.guaranteed(order,arrival) - int(basis.unit) - int(quote.cost)

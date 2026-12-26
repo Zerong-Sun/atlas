@@ -110,6 +110,26 @@ func _run() -> void:
 			if b is Button and b.text.contains(I18n.t("city.damascus.name")) and not b.disabled:
 				enabled += 1
 		check(enabled == 1, "only affordable mode enabled")
+		var boat := main.db.get_record(Travel.Wayside.FERRY)
+		s.city = "caiju"
+		s.revealed[boat.id] = 1
+		s.flags["field.trail.ruts"] = true
+		s.goods["sugar"] = 1
+		s.jdn += s.jdn % 2
+		s.coins = 900
+		main.clock = WorldClock.new(s.jdn)
+		main._show_roads()
+		var expected := I18n.t("ui.route_button_fmt") % [I18n.t("city.chinghianfu.name"),I18n.t("transport.ship.name"),1,"9"]
+		var found := false
+		for b in main._panel.get_children():
+			if b.get_meta("route_id","")==boat.id:
+				found = not b.disabled and b.text.begins_with(expected) and not b.text.contains("9.5") and not b.tooltip_text.contains("9.5")
+		check(found,"actual low-water price on boarding button and tooltip")
+		s.days_elapsed = Travel.Wayside.MARKET_DAY
+		s.flags["field.trail.beans"] = true
+		s.memory_days["field.trail.beans"] = 0
+		card.open(boat,"ship",s.city,s,MainScreen.TREATMENT_COST)
+		check(card._intro.text.contains(I18n.t("trail.miss_by") % 1),"appointment expires during voyage")
 		check(I18n.missing_keys().is_empty(), str(I18n.missing_keys()))
 	main._panel.free()
 	main._city_view.free()

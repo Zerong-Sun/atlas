@@ -77,7 +77,7 @@ static func _less(a: Dictionary, b: Dictionary) -> bool:
 ## but never authorise a ticket. Skip paths that return to the origin.
 static func _least_fare(travel: Travel, road: Dictionary, mode: String) -> int:
 	# A bound must remain optimistic even if a later low tide saves a porter fee.
-	return travel.total_cost(road,mode) - (50 if road.id == Travel.Wayside.FERRY and mode == "ship" else 0)
+	return travel.total_cost(road,mode) - (Travel.Wayside.PORTER_FEE if road.id == Travel.Wayside.FERRY and mode == "ship" else 0)
 
 
 static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: String) -> Dictionary:

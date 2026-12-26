@@ -4,6 +4,7 @@ extends PanelContainer
 ## Current passage information -> explicit confirmation -> transit animation. Selecting
 ## a mode is planning; pressing confirm is the state-changing departure.
 
+const Road = preload("res://game/ui/road_advice.gd")
 signal confirmed(route: Dictionary, mode: String)
 signal cancelled()
 
@@ -87,16 +88,18 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 		quote.days,
 		Panels.money(quote.cost),
 	]
-	_facts.text += "\n" + preload("res://game/ui/road_advice.gd").confirmation(state, quote, care_cost)
+	_facts.text += "\n" + Road.confirmation(state, quote, care_cost)
 	_scroll.scroll_vertical = 0
 	# A ticket is not a window into the next scene.
 	_intro.text = I18n.t("ui.travel.returning" if dest in state.visited else "ui.travel.first") % I18n.t(city.name)
 	var by_sea := Travel.movement_kind(route, db.get_record(mode)) == "sea"
 	var details := I18n.t("ui.road_advice.estimate") % [
-		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), preload("res://game/ui/road_advice.gd").danger(quote.risk)]
+		Road.date(state.jdn + int(quote.days)), Road.danger(quote.risk)]
 	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
 	if route.id == "rt-kilwa-sofala" and origin == "kilwa" and not state.once_fired.has("ev-kilwa-shoal"):
 		details += "\n"+I18n.t("trail.sand.body")
+	if Travel.Wayside.remaining(state) >= 0:
+		details += "\n"+Road.appointment(state,quote.days)
 	var reflection := Travel.Wayside.Help.reflection(state)
 	if not reflection.is_empty():
 		details += "\n"+I18n.t("ui.field.trail."+reflection+".body")

@@ -167,7 +167,8 @@ func departures(city: Dictionary, state: WorldState, jdn: int) -> Array:
 		for mode in road.modes:
 			var q := travel.availability(road, state, month, mode)
 			if q.ok:
-				out.append({"city": target, "fare": q.cost, "room": q.cargo_capacity - q.cargo_used,
+				out.append({"city": target, "fare": travel.fare(road,mode,state,true,jdn),
+					"passage": travel.fare(road,mode,state,false,jdn), "room": q.cargo_capacity - q.cargo_used,
 					"mode":mode, "days":q.days, "risk":q.risk, "route":road.id})
 	return out
 
@@ -201,11 +202,11 @@ func comparison(state: WorldState, good: Dictionary, row: Dictionary) -> Diction
 	for leg in departures(origin,state,state.jdn):
 		if leg.city.id != target.id:
 			continue
-		if passage < 0 or leg.fare < passage:
-			passage = leg.fare
+		if passage < 0 or leg.passage < passage:
+			passage = leg.passage
 		if leg.room >= good.bulk and (loaded < 0 or leg.fare < loaded):
 			loaded = leg.fare
-	if loaded < 0:
+	if loaded < 0 or cost + loaded > state.coins:
 		return {}
 	var net: int = row.choice - exchange_penalty(origin.band,target.band,row.choice) - cost
 	return {"extra":net-loaded+passage,"dedicated":net-loaded,"fare":loaded}

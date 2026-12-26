@@ -95,6 +95,13 @@ jobs:
           node tools/test/run_isolated_godot.mjs tests/test_trade_prices.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_freight.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_navigation.gd
+      - name: Gameplay depth, appointments and bilingual delivery
+        working-directory: fatequest
+        run: |
+          for test in test_trial_cuff test_wayside test_crossing test_passage_help smoke_depth; do
+            node tools/test/run_isolated_godot.mjs "tests/$test.gd"
+          done
+          FQ_DEPTH_EN=1 node tools/test/run_isolated_godot.mjs tests/smoke_depth.gd
       - name: City navigation (no dead ends)
         working-directory: fatequest
         run: godot --headless --script tests/smoke_citynav.gd

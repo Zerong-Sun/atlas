@@ -74,7 +74,7 @@ func availability(route: Dictionary, state: WorldState, month: int, mode: String
 			or (route_kind == "coastal" and ("sea" in kinds or "land" in kinds))
 		if not compatible:
 			reasons.append("travel.mode_wrong_kind")
-	var cost := total_cost(route, mode) - Wayside.ferry_discount(state,route,mode)
+	var cost := fare(route,mode,state)
 	if state.coins < cost:
 		reasons.append("travel.cannot_afford:%d" % cost)
 	for n in t.get("needs", []):
@@ -118,6 +118,11 @@ func total_cost(route: Dictionary, mode: String) -> int:
 	var t := db.get_record(mode)
 	# Route cost scales with distance; the mode adds its own hire price.
 	return Silver.price(int(route.get("cost", 0)) + int(t.get("cost", 0)))
+
+
+## The market may be quoting a purchase that is not aboard yet.
+func fare(route: Dictionary, mode: String, state: WorldState, loading := false, date := -1) -> int:
+	return total_cost(route, mode) - Wayside.ferry_discount(state,route,mode,loading,date)
 
 
 func total_risk(route: Dictionary, mode: String) -> int:
@@ -406,11 +411,23 @@ func usable_fare(route: Dictionary, state: WorldState) -> int:
 	return best
 
 
+## A shift can change the tide. Start with the lowest possible fare,
+## then check what the boat actually costs on that payday.
+func earning_days(route: Dictionary, state: WorldState, price: int, team := false) -> int:
+	if route.get("id") != Wayside.FERRY or state.city != "caiju" or state.goods.is_empty() \
+			or not Wayside.has(state,"ruts"):
+		return Stay.days_to_earn(state, price - state.coins, team)
+	var base := total_cost(route,"ship")
+	var days := Stay.days_to_earn(state, base - Wayside.PORTER_FEE - state.coins, team)
+	var ticket := fare(route,"ship",state,false,state.jdn+days)
+	return maxi(days,Stay.days_to_earn(state,ticket-state.coins,team))
+
+
 func preparation_days(route: Dictionary, state: WorldState) -> int:
-	var fare := usable_fare(route, state)
-	if fare < 0:
+	var price := usable_fare(route, state)
+	if price < 0:
 		return 0
-	var days := Stay.days_to_earn(state, fare - state.coins)
+	var days := earning_days(route,state,price)
 	if days > 366:
 		return 0
 	var ready := WorldClock.new(state.jdn + days)

@@ -299,6 +299,15 @@ static func _effects(market: Market, s: WorldState, line: String, action: String
 	return effects
 
 
+## Preview the same time costs the executor will commit, including variable waits.
+static func duration(market: Market, s: WorldState, line: String, action: String) -> int:
+	var days := 0
+	for effect in _effects(market,s,line,action):
+		if effect.op == "days":
+			days += int(effect.value)
+	return days
+
+
 static func act(market: Market, s: WorldState, executor: EffectExecutor, line: String, action: String) -> bool:
 	if line.is_empty() or here(s) != line:
 		return false

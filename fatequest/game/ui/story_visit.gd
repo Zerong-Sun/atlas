@@ -47,6 +47,9 @@ func _footer() -> void:
 func _confirm_visit(label: String, action: String) -> void:
 	_clear()
 	instruction.text = label
+	var days := Visit.duration(_market,state,_line_id,action)
+	if days > 0:
+		speech.text = Road.expiring(state,days)
 	_button(I18n.t("visit.rethink"),"rethink",_visit_page)
 	_choice(I18n.t("visit.confirm"),action)
 	_footer()

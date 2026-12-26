@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Visit = preload("res://core/city/story_visit.gd")
+
 ## Only dated, perishable prices are quoted. Directional reports never turn
 ## into a price merely by opening a page or selecting another language.
 static func category(row: Dictionary) -> String:
@@ -106,7 +108,10 @@ static func show(view) -> void:
 			var margin := market.comparison(state,good,exact)
 			if not margin.is_empty():
 				_note(list,I18n.t("depth.margin") % [Panels.money(margin.extra),Panels.money(margin.dedicated),Panels.money(margin.fare)])
-			if target == "genoa" and exact.medium == "letter" and state.city == "milan":
+			if target == "genoa" and exact.medium == "letter" and state.city == "milan" \
+					and Visit.here(state) == "coast1" \
+					and Visit.fitting_due(state) > state.jdn \
+					and Visit.outcome(state,"coast1").is_empty():
 				_note(list,I18n.t("depth.tip"))
 			continue
 		if not exact.is_empty():

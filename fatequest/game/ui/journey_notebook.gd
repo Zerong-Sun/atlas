@@ -3,6 +3,7 @@ extends RefCounted
 ## The notebook shares the inventory's focus trap, scrolling and back button.
 ## Keep translated summaries in the open view only. Reopening a page never
 ## runs the event or reveals choices the traveller did not take.
+const Road = preload("res://game/ui/road_advice.gd")
 const Links = preload("res://core/city/story_links.gd")
 const Visit = preload("res://core/city/story_visit.gd")
 const Neighbours = preload("res://core/city/neighbours.gd")
@@ -382,6 +383,14 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 		main._note(details, field_text(id,"body"))
 		if id.begins_with("trail.") and Travel.Wayside.Help.valid(id.trim_prefix("trail.")) and row.get("source","") in Neighbours.PLACES:
 			main._note(details,main._city_name(row.city)+" → "+main._city_name(row.source))
+		if id in ["trail.beans","trail.letter","trail.reply"] and not row.has("archive"):
+			var meeting := Travel.Wayside.appointment(main.state)
+			if not meeting.is_empty():
+				main._note(details,Road.appointment(main.state))
+				if Travel.Wayside.remaining(main.state)<0:
+					meeting = "caiju"
+				if meeting != main.state.city and main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",meeting):
+					main._action(details,I18n.t("ui.track.track") % main._city_name(meeting),main._track.bind("city",meeting))
 		if id == "trail.bequeath" and row.has("archive") and main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",row.city):
 			main._action(details,I18n.t("ui.track.track") % main._city_name(row.city),main._track.bind("city",row.city))
 		if row.has("coin_delta"):
@@ -419,8 +428,7 @@ static func _read(main, details: VBoxContainer, row: Dictionary) -> void:
 				main._note(details,I18n.t("visit.find") % [target,I18n.t("visit."+line+".title")])
 				if result == "sample":
 					var start: int = main.state.jdn - Visit.age(main.state)
-					var road = preload("res://game/ui/road_advice.gd")
-					main._note(details,I18n.t("visit.coast1.dates") % [road.date(start+Visit.READY),road.date(start+Visit.LAST)])
+					main._note(details,I18n.t("visit.coast1.dates") % [Road.date(start+Visit.READY),Road.date(start+Visit.LAST)])
 			else:
 				main._note(details,I18n.t("visit."+("deliver" if dest=="genoa" else "later")) % target)
 			if dest != main.state.city and main._reading_checkpoint.is_empty() and Guide.valid(main.state,main.db,"city",dest):

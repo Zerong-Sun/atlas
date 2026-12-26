@@ -86,6 +86,40 @@ static func date(jdn: int) -> String:
 	return "%04d-%02d-%02d" % [day.year, day.month, day.day]
 
 
+static func appointment(state: WorldState, days := 0) -> String:
+	var target := Travel.Wayside.appointment(state)
+	if target.is_empty():
+		return ""
+	var left := Travel.Wayside.remaining(state)
+	if left < 0:
+		return I18n.t("trail.away.body")
+	var line := I18n.t("trail.post" if target == "suju" else "trail.home") % date(state.jdn+left)
+	if days > left:
+		line += " · "+I18n.t("trail.miss_by") % (days-left)
+	return line
+
+
+## Days spent in town can invalidate an agreement even without travelling.
+static func expiring(state: WorldState, days: int) -> String:
+	var warnings := PackedStringArray()
+	var left := Travel.Wayside.remaining(state)
+	if left >= 0 and days > left:
+		warnings.append(appointment(state,days))
+	var order := Market.Freight.active(state)
+	if not order.is_empty():
+		var due: int = order.get("fitting_due",-1)
+		if state.jdn+days > order.due:
+			warnings.append(I18n.t("trail.order_late") % date(order.due))
+		elif due >= state.jdn and state.jdn+days > due:
+			warnings.append(I18n.t("trail.trial_late") % date(due))
+	var home := Travel.Wayside.Local.active(state)
+	if not home.is_empty():
+		var remaining := Travel.Wayside.Local.remaining(state,home)
+		if remaining >= 0 and days > remaining:
+			warnings.append(I18n.t("trail.promise_late") % date(state.jdn+remaining))
+	return "\n".join(warnings)
+
+
 static func arrival(state: WorldState, city: String) -> String:
 	var leg := state.active_journey
 	if not leg.has("opening_coins"):

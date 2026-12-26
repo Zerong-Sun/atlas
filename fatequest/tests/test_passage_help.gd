@@ -38,10 +38,11 @@ func verify_local(city: Dictionary) -> void:
 	var first: String = pages.scout.keys()[0]
 	step(s,"scout",first)
 	check(s.jdn==before+1,"stranger spends a day")
-	step(other,"friend",Help.routes(db,other).friend.keys()[0])
+	var help: String = Help.routes(db,other).friend.keys()[0]
+	step(other,"friend",help)
 	check(other.jdn==before,"standing saves time")
 	check(Help.routes(db,other).is_empty(),"one favour per place")
-	check(Travel.Company.ready(other,db.get_record(first.get_slice(":",1)),first.get_slice(":",0)),"road preparation")
+	check(Travel.Company.ready(other,db.get_record(help.get_slice(":",1)),help.get_slice(":",0)),"road preparation")
 	check(not Journal.field_text(other.notebook.back().id,"title").is_empty(),"entry title")
 	check(Notes.restore(other.notebook)==other.notebook,"valid per-town notes")
 	check(not Notes.valid_field("trail.ask.forged"),"unknown city rejected")

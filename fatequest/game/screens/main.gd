@@ -4528,7 +4528,7 @@ func _stay_options(route: Dictionary, days: int) -> void:
 	_action(_panel, I18n.t("ui.road_advice.other"), func(): options.visible = not options.visible)
 	_panel.add_child(options)
 	options.hide()
-	var earn := CityLifeCore.days_to_earn(state, fare - state.coins)
+	var earn := travel.earning_days(route,state,fare)
 	if earn > 0 and earn < days:
 		_add_work_button(route, earn, "ui.road_advice.work_fare", options)
 	var month := Travel.next_open_month(route, clock.month())
@@ -4537,7 +4537,7 @@ func _stay_options(route: Dictionary, days: int) -> void:
 		var until := GameDate.from_gregorian(year, month, 1).jdn - state.jdn
 		if until > 1:
 			_add_work_button(route, until, "ui.road_advice.wait", options)
-	var team_days := CityLifeCore.days_to_earn(state, fare - state.coins, true)
+	var team_days := travel.earning_days(route,state,fare,true)
 	if team_days > 0:
 		_add_work_button(route, team_days, "ui.road_advice.team", options)
 	_add_work_button(route, 1, "ui.road_advice.manual", options)
@@ -4655,8 +4655,8 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			modes.push_front(guide_step.mode)
 		for mode in modes:
 			var av := travel.availability(r, state, clock.month(), String(mode))
-			var days := travel.total_days(r, String(mode))
-			var cost := Panels.money(travel.total_cost(r, String(mode)))
+			var days: int = av.days
+			var cost := Panels.money(av.cost)
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
 				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
 			if av.ok:

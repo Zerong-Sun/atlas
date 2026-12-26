@@ -84,13 +84,12 @@ func _trail(page: String, receipt := "") -> void:
 			for effect in effects:
 				if effect.op == "days":
 					label += I18n.t("trail.days") % effect.value
+					var warning := Road.expiring(state,effect.value)
+					if not warning.is_empty():
+						label += "\n"+warning
 			_button(label,"trail_do_"+action,_trail_act.bind(page,action))
-	var target := Travel.Wayside.appointment(state)
-	if not target.is_empty():
-		var post := target == "suju"
-		var due := state.jdn + (14 if post else 2) - Travel.Wayside.age(state,"letter" if post else "beans")
-		if due >= state.jdn:
-			speech.text += "\n"+I18n.t("trail.post" if post else "trail.home") % Road.date(due)
+	if Travel.Wayside.remaining(state) >= 0:
+		speech.text += "\n"+Road.appointment(state)
 	_button(I18n.t("visit.street"),"street",_painting)
 	_fit()
 	controls.get_child(0).grab_focus()

@@ -21,6 +21,9 @@ static func restore(state: WorldState, db: ContentDb) -> void:
 		if not basis.has("freight"):
 			continue
 		var order: Variant = basis.freight
+		# Losing a damaged optional rider must not void a valid ordinary contract.
+		if order is Dictionary and order.has("fitting_due") and not valid_terms(order,gid,state.jdn):
+			order.erase("fitting_due")
 		if not valid_terms(order, gid, state.jdn) or not _backed(state, gid, basis, db):
 			basis.erase("freight")
 		elif order.due >= state.jdn:
@@ -46,7 +49,7 @@ static func valid_terms(order: Variant, gid: String, today: int) -> bool:
 		return false
 	if order.has("fitting_due") and (order.get("sample") != true or not order.fitting_due is int \
 			or not order.get("issued") is int or order.fitting_due <= order.issued \
-			or order.fitting_due > order.issued + 9):
+			or order.fitting_due > order.issued + 9 or not order.get("due") is int or order.fitting_due > order.due):
 		return false
 	for place in ["origin", "target"]:
 		if not order.get(place) is String or order[place].is_empty():

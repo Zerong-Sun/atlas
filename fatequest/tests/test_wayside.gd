@@ -52,6 +52,16 @@ func appointments(end: String) -> void:
 	step(direct,page,"alone")
 	step(direct,"crossed","quiet")
 	step(s,page,"beans" if end=="keep" else "letter")
+	var advice = preload("res://game/ui/road_advice.gd")
+	var window := 2 if end=="keep" else 14
+	check(Trail.remaining(s)==window,"clock starts at the invitation")
+	check(advice.expiring(s,window).is_empty(),"can meet on last day")
+	check(advice.expiring(s,window+1).contains(I18n.t("trail.miss_by") % 1),"warn before crossing deadline")
+	var missing := s.duplicate_state()
+	missing.memory_days.clear()
+	missing = restore(missing)
+	check(Trail.wages(missing).has("late" if missing.city=="caiju" else "away"),"missing appointment clock has recovery")
+	check(not Trail.act(db,missing,executor,"early","wait_market") and not Trail.act(db,missing,executor,"sent","await_reply"),"no endless undated wait")
 	var late := s.duplicate_state()
 	days(late,16)
 	if late.city != "caiju":
@@ -93,6 +103,36 @@ func ferry() -> void:
 	s.coins = base-50
 	var quote := travel.availability(route,s,WorldClock.new(s.jdn).month(),"ship")
 	check(quote.ok and quote.cost == s.coins,"actual fare gate")
+	var worker := s.duplicate_state()
+	worker.coins -= 50
+	var work_days := travel.preparation_days(route,worker)
+	var work := CityLife.day_quote(worker,work_days)
+	executor.execute(worker,[{"op":"day_work","value":work,"reason":"ferry"}])
+	check(travel.availability(route,worker,WorldClock.new(worker.jdn).month(),"ship").ok,"work covers actual departure tide")
+	var empty := s.duplicate_state()
+	empty.goods.clear()
+	empty.coins = 10000
+	var good := db.get_record("sugar")
+	var price := market.buy_price(good,db.get_record("caiju"),empty.jdn,empty.seed)
+	var row := {"medium":"letter","jdn":empty.jdn,"id":good.id,"source":"chinghianfu","choice":price+1000}
+	var comparison := market.comparison(empty,good,row)
+	check(comparison.get("fare")==base-50 and comparison.get("extra")==1050 and comparison.get("dedicated")==100,"first lot unlocks cheaper loading")
+	for offer in Market.Freight.offers(market,empty):
+		if offer.target=="chinghianfu":
+			check(offer.fare==base-50,"signed offer includes loading concession")
+	empty.coins = price+base-100
+	check(market.comparison(empty,good,row).is_empty(),"cannot pay both fare and cost")
+	for parity in 2:
+		for team in [true,false]:
+			for coins in range(0,base+1,50):
+				var worker_state := s.duplicate_state()
+				worker_state.coins = coins
+				worker_state.jdn += parity
+				var count := travel.earning_days(route,worker_state,travel.usable_fare(route,worker_state),team)
+				for shift in count+1:
+					var income := int(CityLife.day_quote(worker_state,shift,team).get("income",0))
+					var ticket := base - (50 if (worker_state.jdn+shift)%2==0 else 0)
+					check((coins+income>=ticket)==(shift==count),"first feasible crossing")
 	var trip := travel.depart(route,"ship",s,Rng.new("ruts"))
 	check(trip.ok and s.coins == 0 and trip.cost == quote.cost,"ramp payment")
 	check(Trail.ferry_discount(s,route,"ship")==0,"outbound only")
