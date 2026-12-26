@@ -47,18 +47,17 @@ jobs:
   # engine can parse the scripts.
   godot-tests:
     runs-on: ubuntu-latest
-    # A hung headless test once spun for six hours before GitHub's default
-    # timeout killed it. Fail in fifteen minutes instead; the whole suite
-    # normally finishes in well under one.
+    # Keep independent 15-minute limits on the two headless suites.
     timeout-minutes: 15
-    env:
+    env: &godot-env
       GODOT_VERSION: "4.7.1"
       GODOT_BIN: /usr/local/bin/godot
     steps:
       - uses: actions/checkout@v4
         with:
           lfs: true
-      - name: Install Godot (headless)
+      - &godot-install
+        name: Install Godot (headless)
         run: |
           curl -fsSL -o godot.zip \
             "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
@@ -66,7 +65,8 @@ jobs:
           mv Godot_v${GODOT_VERSION}-stable_linux.x86_64 /usr/local/bin/godot
           chmod +x /usr/local/bin/godot
           godot --version
-      - name: Import project
+      - &godot-import
+        name: Import project
         working-directory: fatequest
         run: godot --headless --import
       - name: Run kernel test suite
@@ -153,41 +153,6 @@ jobs:
           node tools/test/run_isolated_godot.mjs tests/test_threads.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_p2.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_scene_motion.gd
-      - name: Exploration, detours and handoffs
-        working-directory: fatequest
-        shell: bash
-        run: |
-          set -eo pipefail
-          logs=$(mktemp -d)
-          python3 tools/lore/handoff_inquiry.py
-          for test in test_silver test_ports smoke_journey_wish test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
-            smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
-            test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
-            test_passage_plan smoke_p1_exploration test_letters smoke_discovery smoke_road_advice \
-            smoke_21city_followups smoke_kinsay_walk smoke_kinsay_walk_3d smoke_zayton_market \
-            test_companions smoke_companions smoke_market_reports test_traveller_story smoke_traveller_story test_first_four smoke_first_four smoke_scene_work test_neighbours smoke_street test_story_visit smoke_story_visit test_story_links smoke_story_links audit_play_surfaces audit_scene_animation; do
-            node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
-            # Save errors may be reported even when the Godot process exits cleanly.
-            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
-          done
-          for batch in 1 2 3 4; do
-            FQ_TOWN_BATCH="$batch" node tools/test/run_isolated_godot.mjs tests/smoke_town_station_followups.gd 2>&1 | tee "$logs/towns-$batch"
-            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/towns-$batch"; then exit 1; fi
-          done
-          FQ_3D=1 node tools/test/run_isolated_godot.mjs tests/smoke_zayton_market.gd
-          FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_visit.gd
-          FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_links.gd
-          for batch in 1 2 3 4; do
-            # Alternate both personal actions with the four single-action variants.
-            FQ_TRAVELLER_SINGLE=$((batch % 2)) FQ_TRAVELLER_BATCH="$batch" \
-              node tools/test/run_isolated_godot.mjs tests/smoke_first_four.gd 2>&1 | tee "$logs/desk-$batch"
-            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/desk-$batch"; then exit 1; fi
-            grep -q 'PLAY_ENDINGS OK' "$logs/desk-$batch"
-          done
-          sed -n 's/^CSV //p' "$logs/test_exploration_matrix" > "$logs/matrix.csv"
-          diff -u docs/qa/exploration_matrix.csv "$logs/matrix.csv"
-          sed -n 's/^HANDOFF_CSV //p' "$logs/test_handoff_inquiry" > "$logs/handoffs.csv"
-          diff -u docs/qa/voyage_handoffs.csv "$logs/handoffs.csv"
       - name: Story result continuation and lesson boundaries
         working-directory: fatequest
         run: >-
@@ -231,6 +196,52 @@ jobs:
       - name: Market trade order (GDLC ratchet)
         working-directory: fatequest
         run: godot --headless --script tests/audit_market_trades.gd
+
+  godot-exploration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: *godot-env
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - *godot-install
+      - *godot-import
+      - name: Exploration, detours and handoffs
+        working-directory: fatequest
+        shell: bash
+        run: |
+          set -eo pipefail
+          logs=$(mktemp -d)
+          python3 tools/lore/handoff_inquiry.py
+          for test in test_silver test_ports smoke_journey_wish test_exploration test_known_routes test_exploration_matrix test_notebook test_soundings \
+            smoke_notebook_ui smoke_exploration smoke_exploration_junctions test_east_inquiry test_port_inquiry \
+            test_handoff_inquiry test_handoff_crossroads smoke_handoff_ui smoke_sofala_return \
+            test_passage_plan smoke_p1_exploration test_letters smoke_discovery smoke_road_advice \
+            smoke_21city_followups smoke_kinsay_walk smoke_kinsay_walk_3d smoke_zayton_market \
+            test_companions smoke_companions smoke_market_reports test_traveller_story smoke_traveller_story test_first_four smoke_first_four smoke_scene_work test_neighbours smoke_street test_story_visit smoke_story_visit test_story_links smoke_story_links audit_play_surfaces audit_scene_animation; do
+            node tools/test/run_isolated_godot.mjs "tests/$test.gd" 2>&1 | tee "$logs/$test"
+            # Save errors may be reported even when the Godot process exits cleanly.
+            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/$test"; then exit 1; fi
+          done
+          for batch in 1 2 3 4; do
+            FQ_TOWN_BATCH="$batch" node tools/test/run_isolated_godot.mjs tests/smoke_town_station_followups.gd 2>&1 | tee "$logs/towns-$batch"
+            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/towns-$batch"; then exit 1; fi
+          done
+          FQ_3D=1 node tools/test/run_isolated_godot.mjs tests/smoke_zayton_market.gd
+          FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_visit.gd
+          FQ_VISIT_ALT=1 node tools/test/run_isolated_godot.mjs tests/smoke_story_links.gd
+          for batch in 1 2 3 4; do
+            # Alternate both personal actions with the four single-action variants.
+            FQ_TRAVELLER_SINGLE=$((batch % 2)) FQ_TRAVELLER_BATCH="$batch" \
+              node tools/test/run_isolated_godot.mjs tests/smoke_first_four.gd 2>&1 | tee "$logs/desk-$batch"
+            if grep -E '^(SCRIPT ERROR|ERROR):' "$logs/desk-$batch"; then exit 1; fi
+            grep -q 'PLAY_ENDINGS OK' "$logs/desk-$batch"
+          done
+          sed -n 's/^CSV //p' "$logs/test_exploration_matrix" > "$logs/matrix.csv"
+          diff -u docs/qa/exploration_matrix.csv "$logs/matrix.csv"
+          sed -n 's/^HANDOFF_CSV //p' "$logs/test_handoff_inquiry" > "$logs/handoffs.csv"
+          diff -u docs/qa/voyage_handoffs.csv "$logs/handoffs.csv"
 
   windows-journey:
     runs-on: windows-latest

@@ -44,10 +44,15 @@ func resolve_queue() -> void:
 			return
 		var id := s.pending_events.pop_front() as String
 		var event := db.get_record(id)
-		for option in machine.choice_states(event, s):
-			if option.enabled:
-				check(machine.choose(event, event.choices.find(option.choice), s, rng, {"event_committed":true}).resolved, id)
-				break
+		# Purchase options are priced copies, so equality with the authored
+		# dictionary cannot recover the index used by the dialog.
+		var options := machine.choice_states(event, s)
+		var index := options.find_custom(func(option: Dictionary) -> bool: return option.enabled)
+		if index < 0:
+			check(false, id + " has no available choice")
+			return
+		var result := machine.choose(event, index, s, rng, {"event_committed":true})
+		check(result.resolved and result.rejected.is_empty(), id)
 	check(false, "queue overflow")
 
 
@@ -101,6 +106,7 @@ func examples() -> void:
 	check(machine.choose(db.get_record("ev-chamba-a"), 0, s, rng).resolved, "grass")
 	resolve_queue()
 	reload_state()
+	check(s.goods.get("sandalwood",0)==1 and s.pending_events.is_empty(),"Chamba purchase saved once")
 	check(tip().get("destination") == "zayton", "return to Tanpiju")
 	check(not cond.evaluate(db.get_record("ev-voyage-east6-5ac").when, s), "no early finale")
 	start("merva")
