@@ -36,6 +36,7 @@
 - [x] 航线测试把固定选项当作滚动区子控件。现在分别验证滚动后的可见范围、固定选项是否完整落在正文与页脚之间。中英文 120 次选择、12 个结局通过。
 - [x] 61 城连续运行曾超过本机 180 秒进程时限。每次选择恢复初始旅人和时钟，避免累积前序见闻。CI 分四批运行，分别为 16、16、16、13 城，原有 183 项检查全部通过。未指定批次时仍跑全表。
 - [x] 占城后续的购买选项附带实时报价，测试用它反查原表会得到无效序号。改为直接按可用选项序号结算，并检查读档后檀香木恰有一件、后续队列已清空。探索回归拆为独立 CI 作业，与主套件各保留 15 分钟上限。
+- [x] 巴里黑青金石购买按钮附有动态报价，剧情测试按整段文字查找导致后续三条分支失败。改用按钮的原始选项序号，保留可见、可用和非空检查。补查购买后青金石增加一件且余额减少，四条分支均已跑通。
 
 ## 实际运行结果
 
@@ -62,7 +63,7 @@ for batch in 1 2 3 4
 do
   FQ_TOWN_BATCH="$batch" node tools/test/run_isolated_godot.mjs tests/smoke_town_station_followups.gd
 done
-for test in test_exploration test_story_continuity smoke_voyage_trio test_trial_cuff test_wayside test_crossing test_passage_help smoke_depth \
+for test in smoke_balc_followup test_exploration test_story_continuity smoke_voyage_trio test_trial_cuff test_wayside test_crossing test_passage_help smoke_depth \
   run_tests smoke_first_four test_story_visit test_story_links test_soundings \
   test_trade_prices test_passage_plan test_known_routes test_notebook \
   smoke_road_advice smoke_street smoke_story_visit smoke_story_links smoke_freight \

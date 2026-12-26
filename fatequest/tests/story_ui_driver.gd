@@ -17,7 +17,14 @@ static func choice(main: Node, index: int) -> bool:
 	var choices: Array = main._current_event.get("choices", [])
 	if index < 0 or index >= choices.size():
 		return false
-	return press(main._dialog._choices, I18n.t(choices[index].get("label", "")))
+	# The dialog can append a live price or remove a reward suffix. Its
+	# authored index stays stable even when earlier alternatives are hidden.
+	for button in main._dialog._choices.get_children():
+		if button is Button and button.get_meta("choice_index",-1) == index \
+				and button.is_visible_in_tree() and not button.disabled and not button.text.strip_edges().is_empty():
+			button.pressed.emit()
+			return true
+	return false
 
 static func continue_result(main: Node) -> bool:
 	return main._dialog_layer.visible \

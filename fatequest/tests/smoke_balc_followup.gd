@@ -29,7 +29,10 @@ func _init() -> void:
 	var branch_1: bool = await Driver.followup_branch(n, "ev-balc-a", 0, "ev-balc-a-followup", "")
 	print("BALC_FOLLOWUP: ev-balc-a -> ev-balc-a-followup: %s" % branch_1)
 	ok = branch_1 and ok
+	var lapis_before := int(n.state.goods.get("lapis",0))
+	var balance: int = n.state.coins
 	var branch_2: bool = await Driver.followup_branch(n, "ev-balc-b", 2, "ev-balc-b-followup", "")
+	branch_2 = branch_2 and n.state.goods.get("lapis",0) == lapis_before+1 and n.state.coins < balance
 	print("BALC_FOLLOWUP: ev-balc-b -> ev-balc-b-followup: %s" % branch_2)
 	ok = branch_2 and ok
 	var branch_3: bool = await Driver.followup_branch(n, "ev-balc-c", 1, "ev-balc-c-followup", "")
