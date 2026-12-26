@@ -20,17 +20,15 @@ func _walk(dir_path: String) -> void:
 	if d == null:
 		push_error("ContentDb: cannot open " + dir_path)
 		return
-	d.list_dir_begin()
-	var name := d.get_next()
-	while name != "":
-		var p := dir_path + "/" + name
-		if d.current_is_dir():
-			if not name.begins_with("."):
-				_walk(p)
-		elif name.ends_with(".json"):
-			_load_file(p)
-		name = d.get_next()
-	d.list_dir_end()
+	# Directory iteration order varies by filesystem. These sorted listings
+	# keep split tables (notably port_routes and routes) in the same order
+	# on desktop and in exported games. Keep each file's authored order.
+	for name in d.get_files():
+		if name.ends_with(".json"):
+			_load_file(dir_path.path_join(name))
+	for name in d.get_directories():
+		if not name.begins_with("."):
+			_walk(dir_path.path_join(name))
 
 
 func _load_file(path: String) -> void:
