@@ -6,6 +6,7 @@
 | 目录 | 角色 |
 |------|------|
 | [`fatequest/`](fatequest/) | **现行主项目** — 远行之书 The Book of Far Roads（**Godot 4** 游戏） |
+| [`model-sources/`](model-sources/) | 远行之书的 Blender 工程与源素材，含杭州街区、刺桐试制版和 13 份人物模型 |
 | [`fatequest/archive/`](fatequest/archive/) | 旧版本归档索引与初代网页快照（已冻结、不进 CI） |
 | [`atlas/`](atlas/) | 诸象 Atlas — Web / Expo 移动端 / Electron 桌面版，共享占卜引擎与文化内容 |
 
@@ -50,7 +51,7 @@
 
 **当前开发方向是二维剧情。** 从林安、马泰奥、扎西和法蒂玛中选一位，完成任一人的五城故事即可开放其余 16 人与地区出发。二十位旅人都有各自的五城故事、职业行动与个人后记。详见[新版说明](fatequest/docs/RELEASE_NOTES_v4.1.0.md)。当前有 155 个地点、301 条路线和 36 条五城故事。杭州步行与刺桐演出可[开启 3D 原型](fatequest/docs/KINSAY_WALK.md#可选的-3d-原型)。
 
-[制作清单](fatequest/docs/STORY_PRODUCTION.md) · [末幕改稿表](fatequest/docs/STORY_ROUTES.md) · [地点图乐对照](fatequest/docs/STORY_CITY_ASSETS.md) · [提交、分支和恢复方式](fatequest/docs/REPOSITORY_2026-12-20.md)
+[制作清单](fatequest/docs/STORY_PRODUCTION.md) · [末幕改稿表](fatequest/docs/STORY_ROUTES.md) · [地点图乐对照](fatequest/docs/STORY_CITY_ASSETS.md) · [小游戏与人物动画](fatequest/docs/MINIGAME_REVIEW.md) · [主线合并与旧版恢复](fatequest/docs/REPOSITORY_2026-12-20.md)
 
 用 **Godot 4.7.1** 打开 [`fatequest/`](fatequest/)（存在 `project.godot`），F5 运行。
 无头测试与门禁：

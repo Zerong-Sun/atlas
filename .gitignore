@@ -4,13 +4,11 @@ node_modules/
 .env.*
 !.env.example
 .expo/
-atlas/apps/mobile/.expo/
 .playwright-cli/
 .vscode/
 atlas/supabase/.branches
 atlas/supabase/.temp
 .DS_Store
-**/.DS_Store
 *.tsbuildinfo
 dist/
 build/
@@ -19,7 +17,6 @@ atlas/packages/corpus-scripts/.cache/
 atlas/corpus/raw/
 __pycache__/
 .venv/
-fatequest/scripts/art-gen-kit/.venv
 .vercel
 
 # Intermediate DEM tiles/mosaic from worldmap/scripts/build_real_terrain.py.
@@ -28,13 +25,17 @@ fatequest/scripts/art-gen-kit/.venv
 fatequest/worldmap/heightmap/_dem_raw.tif
 fatequest/worldmap/heightmap/_dem_tile*.tif
 
-# Godot import cache
+# Godot import cache and Blender's numbered backup files
 fatequest/.godot/
+*.blend[0-9]*
+
+# Local video projects and renders
+/远行之书预告片/
+/远行之书预告片精修版/
+/远行之书剧情版/
 
 # Local agent / editor worktrees & backups
 .claude/
-.claude/plans/
-.claude/settings.local.json
 
 # GDLC feedback drafts (transient recovery files, never committed)
 .gdlc/feedback-drafts/
