@@ -119,6 +119,8 @@ func show_city(city: Dictionary, state: WorldState) -> void:
 	_scene.texture = MapArt.city_scene(city) if level >= 2 else null
 	_scene.visible = _scene.texture != null
 	_body.text = _local_notes(city,level)
+	if cid == "caiju" and Travel.Wayside.has(state,"ruts"):
+		_body.text += "\n"+I18n.t("ui.field.trail.ruts.body")
 	_track.visible = not here and level > 0 and CityLife.blocked_reason(state).is_empty()
 	_track.text = I18n.t("ui.track.track") % _title.text
 	_compare_roads(cid,state)

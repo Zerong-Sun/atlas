@@ -1,6 +1,7 @@
 class_name Travel
 extends RefCounted
 
+const Wayside = preload("res://core/city/wayside.gd")
 const Company = preload("res://core/retainer/companions.gd")
 const Silver = preload("res://core/econ/silver.gd")
 
@@ -73,7 +74,7 @@ func availability(route: Dictionary, state: WorldState, month: int, mode: String
 			or (route_kind == "coastal" and ("sea" in kinds or "land" in kinds))
 		if not compatible:
 			reasons.append("travel.mode_wrong_kind")
-	var cost := total_cost(route, mode)
+	var cost := total_cost(route, mode) - Wayside.ferry_discount(state,route,mode)
 	if state.coins < cost:
 		reasons.append("travel.cannot_afford:%d" % cost)
 	for n in t.get("needs", []):
@@ -227,7 +228,7 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		}
 	var dest := other_end(route, state.city)
 	var days := total_days(route, mode)
-	var cost := total_cost(route, mode)
+	var cost: int = available.cost
 	var departure_jdn := state.jdn
 	var supplies := Company.ready(state, route, "supplies")
 	var encounters := encounter_ids(route, state, mode, rng, departure_jdn)

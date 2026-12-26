@@ -50,6 +50,53 @@ func _act(action: String, origin: String) -> void:
 	_painting()
 
 
+func _trail(page: String, receipt := "") -> void:
+	var pages := Travel.Wayside.pages(db,state)
+	_clear()
+	instruction.show()
+	title.text = I18n.t("city."+state.city+".name")
+	instruction.text = receipt
+	if pages.has(page):
+		title.text = I18n.t("trail."+page+".title")
+		speech.text = I18n.t("trail."+page+".body")
+		for action in pages[page]:
+			var effects: Array = pages[page][action]
+			var label := I18n.t("trail.act."+action)
+			for effect in effects:
+				if effect.op == "days":
+					label += I18n.t("trail.days") % effect.value
+			_button(label,"trail_do_"+action,_trail_act.bind(page,action))
+	var target := Travel.Wayside.appointment(state)
+	if not target.is_empty():
+		var post := target == "suju"
+		var due := state.jdn + (14 if post else 2) - Travel.Wayside.age(state,"letter" if post else "beans")
+		if due >= state.jdn:
+			speech.text += "\n"+I18n.t("trail.post" if post else "trail.home") % Road.date(due)
+	_button(I18n.t("visit.street"),"street",_painting)
+	_fit()
+	controls.get_child(0).grab_focus()
+
+
+func _trail_act(page: String, action: String) -> void:
+	var effects: Array = Travel.Wayside.pages(db,state).get(page,{}).get(action,[])
+	if not Travel.Wayside.act(db,state,executor,page,action):
+		_painting()
+		return
+	var receipt := ""
+	for effect in effects:
+		if effect.op == "field_note":
+			receipt += Journal.field_text(effect.id,"body")+"\n"
+	changed.emit()
+	sound.emit("page")
+	var pages := Travel.Wayside.pages(db,state)
+	var next := page if pages.has(page) else ""
+	if page in ["tracks","high"]:
+		next = "low" if Travel.Wayside.low(state.jdn) else "high"
+	elif next.is_empty() and not Travel.Wayside.wages(state).is_empty():
+		next = Travel.Wayside.wages(state).keys()[0]
+	_trail(next,receipt.strip_edges())
+
+
 func _painting() -> void:
 	_clear()
 	art.show()
@@ -102,6 +149,8 @@ func _painting() -> void:
 		Panels.style_button(follow)
 	if not _person:
 		_link_buttons()
+		for page in Travel.Wayside.pages(db,state):
+			_button(I18n.t("trail."+page+".title"),"trail_"+page,_trail.bind(page))
 	for i in 2:
 		var label := near if i == 0 else far
 		var pos := Vector2(place[1+2*i],place[2+2*i]) / 100.0

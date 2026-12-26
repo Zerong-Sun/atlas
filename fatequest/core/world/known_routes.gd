@@ -75,6 +75,11 @@ static func _less(a: Dictionary, b: Dictionary) -> bool:
 ## Compute lower bounds on the *known* directed network. The three minima
 ## need not be attainable on the same itinerary. They can rule out a detour
 ## but never authorise a ticket. Skip paths that return to the origin.
+static func _least_fare(travel: Travel, road: Dictionary, mode: String) -> int:
+	# A bound must remain optimistic even if a later low tide saves a porter fee.
+	return travel.total_cost(road,mode) - (50 if road.id == Travel.Wayside.FERRY and mode == "ship" else 0)
+
+
 static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: String) -> Dictionary:
 	var reverse := {}
 	var prices := {}
@@ -87,7 +92,7 @@ static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: Str
 				var fare := 1 << 60
 				var days := 1 << 60
 				for mode in road.modes:
-					fare = mini(fare, travel.total_cost(road, mode))
+					fare = mini(fare, _least_fare(travel,road,mode))
 					days = mini(days, travel.total_days(road, mode))
 				prices[road.id] = {"cost":fare,"days":days}
 			if not reverse.has(stop):
@@ -142,7 +147,7 @@ static func offers(travel: Travel, state: WorldState, dest: String, edges: Dicti
 	var affordable := false
 	for road in edges.get(state.city, []):
 		for mode in road.modes:
-			if travel.total_cost(road, mode) <= state.coins:
+			if _least_fare(travel,road,mode) <= state.coins:
 				affordable = true
 				break
 		if affordable:
@@ -217,7 +222,7 @@ static func _search(travel: Travel, state: WorldState, dest: String, edges: Dict
 			for mode in road.modes:
 				if detour \
 						and current.days + travel.total_days(road, mode) + rest.days >= fastest \
-						and current.cost + travel.total_cost(road, mode) + rest.cost >= cheapest:
+						and current.cost + _least_fare(travel,road,mode) + rest.cost >= cheapest:
 					continue
 				var q := travel.availability(road, preview, month, mode)
 				var wait := 0
