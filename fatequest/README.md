@@ -2,6 +2,8 @@
 
 [下载 Windows 与 macOS 体验版](https://github.com/Zerong-Sun/atlas/releases/tag/v4.1.0) · [更新说明与存档兼容性](docs/RELEASE_NOTES_v4.1.0.md) · [旅途玩法](docs/V4_JOURNEY_PROGRESS.md)
 
+开发版已合入[61 处城镇与驿站探索](docs/61_CITY_DEEPENING_MATRIX.md)。每处可直接结束，也可继续一轮对话，购买货物时按当前价格与货舱余量结算。
+
 ## 游戏定位
 
 **正式历史定位**　13至15世纪的亚非欧世界（1253—1453）

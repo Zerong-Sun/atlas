@@ -2,7 +2,7 @@
 unit: tiju
 lang: zh
 source: en
-source_rev: f4d2cdad3c1c
+source_rev: 1958abde1054
 status: translated
 translator: 人工校译
 notes: >
@@ -32,6 +32,22 @@ stamps:
   ev.tiju.saltbasket.choice.day: 9cc367fbae28
   ev.tiju.saltbasket.result.labels: 17a062efd5f5
   ev.tiju.saltbasket.result.day: 8fb1269035c1
+  ev.tiju.a.title: a240e561b12a
+  ev.tiju.a.body: fa847037586d
+  ev.tiju.a.choice.1: 3848b2641d89
+  ev.ev_tiju_a.choice_1_result: 0bfead831dc7
+  ev.tiju.a.choice.2: ab3da7c4b8ff
+  ev.ev_tiju_a.choice_2_result: 0518b847d9c2
+  ev.tiju.a.choice.3: cdad3463aec3
+  ev.ev_tiju_a.choice_3_result: fc8e5c50cc5f
+  ev.ev_tiju_a_followup.title: 3b5ac98e7920
+  ev.ev_tiju_a_followup.body: 00433444be82
+  ev.ev_tiju_a_followup.choice_1: aa48728b8564
+  ev.ev_tiju_a_followup.choice_1_result: b267eb4d09aa
+  ev.ev_tiju_a_followup.choice_2: 3fb3554e2ee3
+  ev.ev_tiju_a_followup.choice_2_result: df7f24b048cb
+  ev.ev_tiju_a_followup.choice_3: 409d93d6c9e1
+  ev.ev_tiju_a_followup.choice_3_result: 267c9d663fd9
 ---
 
 ## city.tiju.name
@@ -119,3 +135,67 @@ stamps:
 ## ev.tiju.saltbasket.result.day
 
 轻轻一摇，两篮唱起同一首歌。
+
+## ev.tiju.a.title
+
+泰州 · 城与海之间的盐田
+
+## ev.tiju.a.body
+
+在这座不大却无所不有的城，泰州的盐人经营着城与大海之间（东去三日）的盐田。一位自幼刮盐的场主说，海盐供应四方，城与海之间的每一处都在大量产盐——不闻海之季节便在此买盐的旅人，付的是双重的海价。
+
+## ev.tiju.a.choice.1
+
+按盐场主之价买下盐
+
+## ev.ev_tiju_a.choice_1_result
+
+他按公道价卖给你盐。盐是好盐，泰州的记述也随它同行。
+
+## ev.tiju.a.choice.2
+
+问盐场主通往真州的路
+
+## ev.ev_tiju_a.choice_2_result
+
+真州与宝应已标上你的舆图。盐乡之路清晰。
+
+## ev.tiju.a.choice.3
+
+在盐田间走一日，学一学卤水
+
+## ev.ev_tiju_a.choice_3_result
+
+你在盐田间过了一日。卤水之性已学，时运亦稍见眷顾。
+
+## ev.ev_tiju_a_followup.title
+
+泰州 · 盐场主的叮嘱
+
+## ev.ev_tiju_a_followup.body
+
+盐场主把你领到盐田靠海的一侧，指向东方。他说大海在三日程之外，海盐与城贸本是一桩生意——盐田养城，城运盐，大汗的岁入不可胜计。他问你要带走盐，还是带走海的尺度。
+
+## ev.ev_tiju_a_followup.choice_1
+
+按盐场主的城价买下丝绸
+
+## ev.ev_tiju_a_followup.choice_1_result
+
+他按公道价卖给你丝。布匹已封好待行北路。
+
+## ev.ev_tiju_a_followup.choice_2
+
+请他点名通往瓜州的路
+
+## ev.ev_tiju_a_followup.choice_2_result
+
+瓜州与淮阴已标上你的舆图。运河乡现已全图。
+
+## ev.ev_tiju_a_followup.choice_3
+
+等一日，学海盐之季
+
+## ev.ev_tiju_a_followup.choice_3_result
+
+你在盐田等了一日。海的季节已学，泰州的人也把你的名字多记了一分。

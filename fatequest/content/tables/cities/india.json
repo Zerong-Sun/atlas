@@ -114,7 +114,8 @@
         "ev-thread-axuma",
         "ev-thread-axuma-view",
         "ev-thread-p0-069",
-        "ev-axuma-parchment"
+        "ev-axuma-parchment",
+        "ev-axuma-a"
       ],
       "exits": [
         "rt-aden-axuma",
@@ -289,7 +290,8 @@
         "ev-thread-cambaet-return",
         "ev-thread-cambaet",
         "ev-thread-cambaet-view",
-        "ev-cambaet-tidemark"
+        "ev-cambaet-tidemark",
+        "ev-cambaet-a"
       ],
       "exits": [
         "rt-aden-cambaet",
@@ -352,7 +354,8 @@
         "ev-voyage-coast11-5aa",
         "ev-voyage-coast11-5ab",
         "ev-voyage-coast11-5ba",
-        "ev-voyage-coast11-5bb"
+        "ev-voyage-coast11-5bb",
+        "ev-coilum-a"
       ],
       "exits": [
         "rt-cail-coilum",
@@ -417,7 +420,8 @@
         "ev-thread-dongola",
         "ev-thread-dongola-view",
         "ev-thread-p1-017",
-        "ev-dongola-garden"
+        "ev-dongola-garden",
+        "ev-dongola-a"
       ],
       "exits": [
         "rt-axuma-dongola",
@@ -456,7 +460,8 @@
         "ev-thread-dufar",
         "ev-thread-dufar-view",
         "ev-dufar-sail",
-        "ev-leaf-02-24493"
+        "ev-leaf-02-24493",
+        "ev-dufar-a"
       ],
       "exits": [
         "rt-aden-dufar",
@@ -587,7 +592,8 @@
         "ev-thread-maabar-view",
         "ev-thread-p0-066",
         "ev-thread-p0-067",
-        "ev-maabar-courtyard"
+        "ev-maabar-courtyard",
+        "ev-maabar-a"
       ],
       "exits": [
         "rt-coilum-maabar",
@@ -656,7 +662,8 @@
         "ev-mecha-cloak",
         "ev-leaf-05-869",
         "ev-leaf-05-999",
-        "ev-leaf-05-1042"
+        "ev-leaf-05-1042",
+        "ev-mecha-a"
       ],
       "exits": [
         "rt-axuma-mecha",
@@ -722,7 +729,8 @@
         "ev-thread-p3-005",
         "ev-medina-lantern",
         "ev-leaf-05-1272",
-        "ev-leaf-05-1375"
+        "ev-leaf-05-1375",
+        "ev-medina-a"
       ],
       "exits": [
         "rt-mecha-medina",
@@ -851,7 +859,8 @@
         "ev-thread-semenat-return",
         "ev-thread-semenat",
         "ev-thread-semenat-view",
-        "ev-semenat-lamps"
+        "ev-semenat-lamps",
+        "ev-semenat-a"
       ],
       "exits": [
         "rt-cambaet-semenat",
@@ -907,7 +916,8 @@
         "ev-thread-tana-return",
         "ev-thread-tana",
         "ev-thread-tana-view",
-        "ev-tana-receipt"
+        "ev-tana-receipt",
+        "ev-tana-a"
       ],
       "exits": [
         "rt-cambaet-tana",

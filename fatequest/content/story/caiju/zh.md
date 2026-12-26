@@ -2,7 +2,7 @@
 unit: caiju
 lang: zh
 source: en
-source_rev: 94989a6336fa
+source_rev: 178dd73916cb
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,22 @@ stamps:
   ev.caiju.umbrella.result.sew: 084392328a0e
   ev.caiju.umbrella.choice.stay: ff3d3ca0af36
   ev.caiju.umbrella.result.stay: e8ed12d7b6a6
+  ev.caiju.a.title: b30acf5cbe38
+  ev.caiju.a.body: b91e3c11f568
+  ev.caiju.a.choice.1: 8a7c59002c12
+  ev.ev_caiju_a.choice_1_result: 682e08980788
+  ev.caiju.a.choice.2: ecf9d0864215
+  ev.ev_caiju_a.choice_2_result: 8db4d27d159a
+  ev.caiju.a.choice.3: 23aeac8fe849
+  ev.ev_caiju_a.choice_3_result: 5e4667542045
+  ev.ev_caiju_a_followup.title: 59f5bff8575a
+  ev.ev_caiju_a_followup.body: 45bf5ab6d33f
+  ev.ev_caiju_a_followup.choice_1: 7059fbfe92c1
+  ev.ev_caiju_a_followup.choice_1_result: 16bd91d1eee7
+  ev.ev_caiju_a_followup.choice_2: 63ba5ded7ca6
+  ev.ev_caiju_a_followup.choice_2_result: 95d048276556
+  ev.ev_caiju_a_followup.choice_3: 8cdf00466794
+  ev.ev_caiju_a_followup.choice_3_result: 037e6eb7a4fa
 ---
 
 ## city.caiju.name
@@ -109,3 +125,67 @@ stamps:
 ## ev.caiju.umbrella.result.stay
 
 等雨停的工夫，祖孙俩分你半屉热糕。
+
+## ev.caiju.a.title
+
+瓜州 · 粮运之渠
+
+## ev.caiju.a.body
+
+在运河接通河与湖的这座小城，瓜州的仓吏掌管北运汗八里宫廷的米谷。一位为粮船盖印的书吏说，自本城通达大都的水路尽在其册——不闻运渠时令的旅人，付出的日子是他人付出的钱钞。
+
+## ev.caiju.a.choice.1
+
+按仓道之价买下大黄
+
+## ev.ev_caiju_a.choice_1_result
+
+他按运河船认的价钱卖给你大黄。药材已包好待行水路。
+
+## ev.caiju.a.choice.2
+
+问书吏通往安庆的水路
+
+## ev.ev_caiju_a.choice_2_result
+
+安庆与常州已标上你的舆图。南去之渠清晰。
+
+## ev.caiju.a.choice.3
+
+与书吏清点一日粮船
+
+## ev.ev_caiju_a.choice_3_result
+
+你在粮船间过了一日。运渠的时令已记，仿佛风也顺了些。
+
+## ev.ev_caiju_a_followup.title
+
+瓜州 · 运渠的尺度
+
+## ev.ev_caiju_a_followup.body
+
+书吏用印在泥地上画出运河：此段水深，彼段水浅，何处船候闸口，瓜州与大城之间几日。他说此地之谷养着宫廷，识得水路的旅人，行渠如同行路。
+
+## ev.ev_caiju_a_followup.choice_1
+
+买下封好走运河的茶叶
+
+## ev.ev_caiju_a_followup.choice_1_result
+
+他按公道价卖给你茶。叶子已封好，南北皆可行。
+
+## ev.ev_caiju_a_followup.choice_2
+
+问他通往真州的水程
+
+## ev.ev_caiju_a_followup.choice_2_result
+
+真州与泰州连同其间水程已标上舆图。运河不再只是一条线。
+
+## ev.ev_caiju_a_followup.choice_3
+
+等一日，看粮船编队
+
+## ev.ev_caiju_a_followup.choice_3_result
+
+你等了一日粮船编队。船队的尺度已学，你的名字在瓜州也被多记了一分。

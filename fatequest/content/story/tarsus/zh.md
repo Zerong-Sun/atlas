@@ -2,7 +2,7 @@
 unit: tarsus
 lang: zh
 source: en
-source_rev: 6e27870ad69e
+source_rev: ff790d7bc843
 status: draft
 translator: 人工校译
 notes: >
@@ -28,6 +28,24 @@ stamps:
   ev.tarsus.reedbasket.choice.meal: d631e67f957b
   ev.tarsus.reedbasket.result.work: 5d2de2ccb523
   ev.tarsus.reedbasket.result.meal: f35c2b6cd3f5
+  codex.cx-tarsus.body: 042733977098
+  codex.cx-tarsus.name: 0c7d6d0143cf
+  ev.tarsus.a.title: a4eb5ddf49d5
+  ev.tarsus.a.body: 4e09415e5b9c
+  ev.tarsus.a.choice.1: fa7d2bc06a94
+  ev.ev_tarsus_a.choice_1_result: b38ea5993f80
+  ev.tarsus.a.choice.2: 2d06234ffa31
+  ev.ev_tarsus_a.choice_2_result: 331205879cc4
+  ev.tarsus.a.choice.3: fdc41a233eb6
+  ev.ev_tarsus_a.choice_3_result: 1c8e2e42699f
+  ev.ev_tarsus_a_followup.title: 3b93d826769a
+  ev.ev_tarsus_a_followup.body: 7c7596b48fcb
+  ev.ev_tarsus_a_followup.choice_1: 65f015ed7c7a
+  ev.ev_tarsus_a_followup.choice_1_result: 48a836372a8f
+  ev.ev_tarsus_a_followup.choice_2: d5765f1e7feb
+  ev.ev_tarsus_a_followup.choice_2_result: 3d9dba21c3d7
+  ev.ev_tarsus_a_followup.choice_3: 7627aa265ab3
+  ev.ev_tarsus_a_followup.choice_3_result: 91a86f142aeb
 ---
 
 ## city.tarsus.name
@@ -107,3 +125,75 @@ stamps:
 ## ev.tarsus.reedbasket.result.meal
 
 鱼分成八段，围桌正好八人。
+
+## codex.cx-tarsus.body
+
+你记下塔尔苏斯山口下的棉田——平原养着山口，山口护着平原。
+
+## codex.cx-tarsus.name
+
+塔尔苏斯
+
+## ev.tarsus.a.title
+
+塔尔苏斯 · 山口下的棉田
+
+## ev.tarsus.a.body
+
+在这座山口向北敞开的平原之城，塔尔苏斯的棉农经营着河渠浇灌的棉田，商货经山口运往内陆诸城。一位自幼种棉的农人说，此城坐落于平原与群山相会之处；在此读懂山口的旅人，可在海岸与高原之间选择——山口就是此城的全部地理。他问你的路转向哪边。
+
+## ev.tarsus.a.choice.1
+
+按农人之价买下棉布
+
+## ev.ev_tarsus_a.choice_1_result
+
+他按公道分量卖给你棉布。布织得精细，塔尔苏斯的记述也随它同行。
+
+## ev.tarsus.a.choice.2
+
+问农人通往昂都城的山口路
+
+## ev.ev_tarsus_a.choice_2_result
+
+昂都城与的黎波里已标上你的舆图。山口与海岸之路已通。
+
+## ev.tarsus.a.choice.3
+
+在田间走一日，学一学棉花的时节
+
+## ev.ev_tarsus_a.choice_3_result
+
+你在田间过了一日。棉花的时节已学，运势似也偏了你一分。
+
+## ev.ev_tarsus_a_followup.title
+
+塔尔苏斯 · 农人谈山口
+
+## ev.ev_tarsus_a_followup.body
+
+农人把你领到田边，指向山口。他说这道山关载过军队也载过商队，棉花在两者之间照常生长——平原养着山口，山口护着平原。他问你这多路的旅人，如何看待一座以山间缺口为运气的城。
+
+## ev.ev_tarsus_a_followup.choice_1
+
+按田边之价买下椰枣
+
+## ev.ev_tarsus_a_followup.choice_1_result
+
+他按公道分量卖给你椰枣。果子路上经得存放。
+
+## ev.ev_tarsus_a_followup.choice_2
+
+请他标出通往埃德萨的路
+
+## ev.ev_tarsus_a_followup.choice_2_result
+
+埃德萨连同其间的日子已标上舆图。山路已通。
+
+## ev.ev_tarsus_a_followup.choice_3
+
+在山口等一日，看来往的商旅
+
+## ev.ev_tarsus_a_followup.choice_3_result
+
+你在山口等了一日。商旅的尺度已学，你的名字在塔尔苏斯也被多记了一分。

@@ -2,7 +2,7 @@
 unit: tana
 lang: zh
 source: en
-source_rev: 2ef8cdeb1e4a
+source_rev: d751fb311209
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,22 @@ stamps:
   ev.tana.receipt.result.count: 492ec7c29c04
   ev.tana.receipt.choice.carry: 1455d2f5ed76
   ev.tana.receipt.result.carry: 3de0af1cbc72
+  ev.tana.a.title: 03f88ce545dc
+  ev.tana.a.body: a9fef551bc7c
+  ev.tana.a.choice.1: 2f16a5f1da23
+  ev.ev_tana_a.choice_1_result: 12fa2d40bae8
+  ev.tana.a.choice.2: 7dd3842371c2
+  ev.ev_tana_a.choice_2_result: 100dbe57d20f
+  ev.tana.a.choice.3: 55a5d6e83704
+  ev.ev_tana_a.choice_3_result: f41bf68fea0c
+  ev.ev_tana_a_followup.title: 17af91c20b03
+  ev.ev_tana_a_followup.body: 2f498647a1b2
+  ev.ev_tana_a_followup.choice_1: 0c531679ab85
+  ev.ev_tana_a_followup.choice_1_result: c53bcb742eaf
+  ev.ev_tana_a_followup.choice_2: 945023246d0f
+  ev.ev_tana_a_followup.choice_2_result: cd2f255103cd
+  ev.ev_tana_a_followup.choice_3: 9a19e08d00a9
+  ev.ev_tana_a_followup.choice_3_result: f160c1b70803
 ---
 
 ## city.tana.name
@@ -109,3 +125,67 @@ stamps:
 ## ev.tana.receipt.result.carry
 
 买主按十匹付清了账。
+
+## ev.tana.a.title
+
+塔那 · 皮革码头与私掠船
+
+## ev.tana.a.body
+
+在这片无胡椒而多乳香的西方大邦，塔那的鞣皮匠在码头鞣制各种上等皮革，麻布与棉布随之一同出口。一位浸了多年皮子的工匠说，此港船商云集；而在国王的默许下，许多私掠船也自港中出海劫掠——旅人须分清哪些码头可信，哪些该绕过。他问你要用哪一个。
+
+## ev.tana.a.choice.1
+
+按鞣皮匠的实价买下皮革
+
+## ev.ev_tana_a.choice_1_result
+
+他按公道价卖给你皮革。皮子鞣制精良，可作系带与鞍具。
+
+## ev.tana.a.choice.2
+
+问鞣皮匠通往马拉巴的海路
+
+## ev.ev_tana_a.choice_2_result
+
+马拉巴与坎巴叶已标上你的舆图。海路已通。
+
+## ev.tana.a.choice.3
+
+在码头走一日，学一学哪些可信
+
+## ev.ev_tana_a.choice_3_result
+
+你在码头间过了一日。可信与不可信已分得清楚，运势似也偏了你一分。
+
+## ev.ev_tana_a_followup.title
+
+塔那 · 鞣皮匠谈港
+
+## ev.ev_tana_a_followup.body
+
+鞣皮匠把你领到码头靠海的一端，压低声音说。他说私掠者与诚实商人从同一片水出海，王的默许就是这港的天气——时而晴，时而阴，读错的人货命俱失。他说皮货生意是稳妥的生意，问你是要运皮，还是去赌别的码头。
+
+## ev.ev_tana_a_followup.choice_1
+
+按鞣皮匠的次价买下棉布
+
+## ev.ev_tana_a_followup.choice_1_result
+
+他按公道价卖给你棉布。布质精细，沿岸可值其价。
+
+## ev.ev_tana_a_followup.choice_2
+
+请他标出通往苏门纳的安全之路
+
+## ev.ev_tana_a_followup.choice_2_result
+
+苏门纳连同其间安全站点已标上舆图。稳妥之路已通。
+
+## ev.ev_tana_a_followup.choice_3
+
+在鞣皮坊等一日，学港上的天气
+
+## ev.ev_tana_a_followup.choice_3_result
+
+你在鞣皮坊等了一日。港上的天气已学，塔那的人也把你的名字多记了一分。

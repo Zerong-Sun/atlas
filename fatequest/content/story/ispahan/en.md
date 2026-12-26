@@ -86,3 +86,75 @@ The caravan leader unpicks the letter from the blue cloth. “Southwest with us 
 ## ev.ispahan.clothnote.result.stitch
 
 You finish the arrow just as the tailor collecting the cloth raises his shears to trim the ends. He follows the arrow to the paper. “Close one. She learnt that habit from me.”
+
+## codex.cx-ispahan.body
+
+You noted the great bazaar of Ispahan under its long roof, where the roads of the plain settle accounts.
+
+## codex.cx-ispahan.name
+
+Ispahan
+
+## ev.ispahan.a.title
+
+Ispahan: The Great Bazaar of the Persian City
+
+## ev.ispahan.a.body
+
+At the great city of the Persian plateau, the bazaar of Ispahan runs under a single long roof where the carpets of the west and the silks of the east change hands, and the bridge over the river carries the roads of the province to the market door. A carpet merchant who has traded at the bazaar for years says the city is the meeting place of the plain — the roads from Basora, from Cobinan, and from Yasdi all end under this roof. He asks which road brought you.
+
+## ev.ispahan.a.choice.1
+
+Buy a persian carpet at the merchant's price
+
+## ev.ev_ispahan_a.choice_1_result
+
+He sells you a carpet at a fair price. The weave is fine and will carry its worth to any market west.
+
+## ev.ispahan.a.choice.2
+
+Ask the merchant the road toward Cobinan
+
+## ev.ev_ispahan_a.choice_2_result
+
+Cobinan and Yasdi are marked on your map. The plain's roads are open.
+
+## ev.ispahan.a.choice.3
+
+Walk the bazaar a day and learn its quarters
+
+## ev.ev_ispahan_a.choice_3_result
+
+You spend a day in the bazaar. Its quarters are learned, and a small turn of fortune favours you.
+
+## ev.ev_ispahan_a_followup.title
+
+Ispahan: The Carpet Merchant's Second Word on the Roof
+
+## ev.ev_ispahan_a_followup.body
+
+The carpet merchant takes you to the middle of the long roof and points at the four directions. He says the bazaar is the province's heart, and the roads beat through it like veins — the carpets come from the west, the silks from the east, and the coin of every caravan settles here. He asks what your road will leave in the bazaar and what it will carry away.
+
+## ev.ev_ispahan_a_followup.choice_1
+
+Buy brocade at the bazaar's mid-roof price
+
+## ev.ev_ispahan_a_followup.choice_1_result
+
+He sells you brocade at a fair price. The cloth is rich and ready for the road.
+
+## ev.ev_ispahan_a_followup.choice_2
+
+Ask him to mark the road toward Basora
+
+## ev.ev_ispahan_a_followup.choice_2_result
+
+Basora is marked on your map with the days between. The gulf road is open.
+
+## ev.ev_ispahan_a_followup.choice_3
+
+Sit a while at the roof's centre and hear the trade
+
+## ev.ev_ispahan_a_followup.choice_3_result
+
+You sit a while at the roof's centre. The trade is heard, and in Ispahan your name now carries a little more weight.

@@ -34,7 +34,8 @@
         "ev-thread-p2-033",
         "ev-caracoron-teapot",
         "ev-leaf-01-26640",
-        "ev-leaf-02-25214"
+        "ev-leaf-02-25214",
+        "ev-caracoron-a"
       ],
       "exits": [
         "rt-caracoron-campichu",
@@ -177,7 +178,8 @@
         "ev-thread-egrigaia-return",
         "ev-thread-egrigaia",
         "ev-thread-egrigaia-view",
-        "ev-egrigaia-whiteedge"
+        "ev-egrigaia-whiteedge",
+        "ev-egrigaia-a"
       ],
       "exits": [
         "rt-cachanfu-egrigaia",

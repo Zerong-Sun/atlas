@@ -99,6 +99,7 @@ func _reset_state(n: Node, city: String) -> void:
 	n.state.codex.clear()
 	n.state.revealed = {}
 	n.state.goods = {}
+	n.state.purchases.clear()
 
 
 ## Choice `choice_idx` must open `followup_id` and resolve back to the city with
@@ -131,10 +132,19 @@ func _walk_queued(n: Node, city: String, site: Dictionary, followup_id: String, 
 	return ""
 
 
-## Resolve the followup's first choice, dismiss its result page, and verify we
-## returned to the city view. Returns true on success.
+## Try the first choice. A previous purchase can fill the hold (e.g. a horse).
+## Check that the paid choice is blocked for capacity and a free path remains.
 func _resolve_followup(n: Node, followup_id: String) -> bool:
-	n._resolve_choice(n._current_event, 0)
+	var options: Array = n.events.choice_states(n._current_event, n.state, n._ctx())
+	var index := 0
+	if not options[0].enabled:
+		if not options[0].choice.has("purchase") or options[0].choice.offer.fits:
+			return false
+		index = options.find_custom(func(option: Dictionary) -> bool:
+			return option.enabled and not option.choice.has("purchase"))
+		if index < 0:
+			return false
+	n._resolve_choice(n._current_event, index)
 	await process_frame
 	if not (n._dialog_layer.visible and n._dialog.is_result_page()):
 		return false

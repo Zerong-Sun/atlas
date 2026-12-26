@@ -2,7 +2,7 @@
 unit: paukin
 lang: zh
 source: en
-source_rev: c922208d6484
+source_rev: edb23298391c
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,22 @@ stamps:
   ev.paukin.threadcover.choice.sew: f51045ef969d
   ev.paukin.threadcover.result.measure: c83a32d30609
   ev.paukin.threadcover.result.sew: c0ab52ffe6de
+  ev.paukin.a.title: c7292107da06
+  ev.paukin.a.body: 01ad23654ddb
+  ev.paukin.a.choice.1: df4a73f44f1a
+  ev.ev_paukin_a.choice_1_result: d2b08f299251
+  ev.paukin.a.choice.2: 46866f8110b9
+  ev.ev_paukin_a.choice_2_result: 983a98fd2b58
+  ev.paukin.a.choice.3: 925fb5c80fca
+  ev.ev_paukin_a.choice_3_result: 9c055a33a07d
+  ev.ev_paukin_a_followup.title: 8b09761dca5d
+  ev.ev_paukin_a_followup.body: bf00da6afab3
+  ev.ev_paukin_a_followup.choice_1: 9dbf6c2ca5cb
+  ev.ev_paukin_a_followup.choice_1_result: b43e480b124d
+  ev.ev_paukin_a_followup.choice_2: 7f787663a2fa
+  ev.ev_paukin_a_followup.choice_2_result: da57c0deffa3
+  ev.ev_paukin_a_followup.choice_3: cee03a5c1e77
+  ev.ev_paukin_a_followup.choice_3_result: 7c13f1c54ee2
 ---
 
 ## city.paukin.name
@@ -109,3 +125,67 @@ stamps:
 ## ev.paukin.threadcover.result.sew
 
 第二场雨落下来，水是清的。
+
+## ev.paukin.a.title
+
+宝应 · 石堤上的城门
+
+## ev.paukin.a.body
+
+在这座须经精石长堤方能抵达的城中，两侧皆是大水，除堤外无从进入蛮子——宝应的织工在城门影下织丝。一位看惯了旅人来去的织工说，此城以商贾与手艺为生，人死火葬，币用楮纸——走石堤而来的旅人已算是半个朋友，因为只有朋友才被水放行。
+
+## ev.paukin.a.choice.1
+
+按城门之价买下丝绸
+
+## ev.ev_paukin_a.choice_1_result
+
+他按公道价卖给你丝。布匹已封好，宝应的记述也随它同行。
+
+## ev.paukin.a.choice.2
+
+问织工通往泰州的路
+
+## ev.ev_paukin_a.choice_2_result
+
+泰州与邳州已标上你的舆图。过闸乡的路清晰。
+
+## ev.paukin.a.choice.3
+
+在石堤上走一日，看两边的水
+
+## ev.ev_paukin_a.choice_3_result
+
+你在石堤上过了一日。两侧水势之度已学，时运亦稍见眷顾。
+
+## ev.ev_paukin_a_followup.title
+
+宝应 · 织工谈水
+
+## ev.ev_paukin_a_followup.body
+
+织工放下梭子，把石堤说成此城第一道也是最后一道防线。他说兵马非此堤不能入蛮子，旅人非水之允不能出——这道门是路，也是法。他问你要带丝过门，还是带走守门之水的见识。
+
+## ev.ev_paukin_a_followup.choice_1
+
+买下封好出关之行的茶
+
+## ev.ev_paukin_a_followup.choice_1_result
+
+他按公道价卖给你茶，已封好防水乡之湿。
+
+## ev.ev_paukin_a_followup.choice_2
+
+请他点名通往淮安的路
+
+## ev.ev_paukin_a_followup.choice_2_result
+
+淮安与淮阴已标上你的舆图。闸乡已全然敞开。
+
+## ev.ev_paukin_a_followup.choice_3
+
+在门前等一日，学它的时令
+
+## ev.ev_paukin_a_followup.choice_3_result
+
+你在门前等了一日。其时令已学，你的名字在宝应也被多记了一分。

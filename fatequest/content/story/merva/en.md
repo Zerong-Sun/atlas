@@ -86,3 +86,67 @@ Watch all afternoon
 ## ev.merva.waterturn.result.wait
 
 The next farmer arrives as the tree’s shadow touches the third stone. Both families have wet clay ready this time. They pack the gap until the field is watered and the board can come out.
+
+## ev.merva.a.title
+
+Merva: The Gardens Among the Old Walls
+
+## ev.merva.a.body
+
+At the station built among walls older than the people who keep them, the gardeners of Merva tend their plots in the shadow of what was once a great city. An old gardener who remembers the tales of the ruin says the water still runs as it ran when the city was whole, and that the roads from here still lead where they led — to Balc, to Sapurgan, to Bochara — only the walls are shorter now.
+
+## ev.merva.a.choice.1
+
+Buy melons at the gardener's price for the desert road
+
+## ev.ev_merva_a.choice_1_result
+
+He sells you melons at a fair weight. The fruit will keep on the sand, and the account of Merva goes with it.
+
+## ev.merva.a.choice.2
+
+Ask the gardener the roads toward Sapurgan
+
+## ev.ev_merva_a.choice_2_result
+
+Sapurgan and Balc are marked on your map. The old roads still hold.
+
+## ev.merva.a.choice.3
+
+Walk the old walls a day and note what remains
+
+## ev.ev_merva_a.choice_3_result
+
+You spend a day among the walls. What remains is noted, and a small turn of fortune favours you.
+
+## ev.ev_merva_a_followup.title
+
+Merva: The Gardener's Tale of the Ruin
+
+## ev.ev_merva_a_followup.body
+
+The gardener sets down his hoe and tells the tale as his father told it: the great city that stood here, the war that came, and the water that outlived both. He says the canals were the city's true bones, and that where the water still runs the people return — gardens first, then houses, then trade. He asks whether you mean to remember the city, or to pass it.
+
+## ev.ev_merva_a_followup.choice_1
+
+Buy dates at the gardener's market price
+
+## ev.ev_merva_a_followup.choice_1_result
+
+He sells you dates at a fair weight. The fruit will keep on the long road.
+
+## ev.ev_merva_a_followup.choice_2
+
+Ask him to name the road toward Bochara
+
+## ev.ev_merva_a_followup.choice_2_result
+
+Bochara is marked on your map with the days between. The old road north is open.
+
+## ev.ev_merva_a_followup.choice_3
+
+Wait a day and help turn the water into a new plot
+
+## ev.ev_merva_a_followup.choice_3_result
+
+You spend a day with the water and the spade. The garden's measure is learned, and in Merva your name now carries a little more weight.

@@ -232,7 +232,8 @@
         "ev-thread-cabul",
         "ev-thread-cabul-view",
         "ev-cabul-bellstrap",
-        "ev-leaf-03-1251"
+        "ev-leaf-03-1251",
+        "ev-cabul-a"
       ],
       "exits": [
         "rt-badashan-cabul",
@@ -420,7 +421,8 @@
         "ev-thread-charchan",
         "ev-thread-charchan-view",
         "ev-charchan-stonebag",
-        "ev-leaf-01-22816"
+        "ev-leaf-01-22816",
+        "ev-charchan-a"
       ],
       "exits": [
         "rt-charchan-cotan",
@@ -772,7 +774,8 @@
         "ev-thread-p2-002",
         "ev-thread-p2-007",
         "ev-merva-waterturn",
-        "ev-leaf-04-551"
+        "ev-leaf-04-551",
+        "ev-merva-a"
       ],
       "exits": [
         "rt-bochara-merva",
@@ -812,7 +815,8 @@
         "ev-thread-pein-return",
         "ev-thread-pein",
         "ev-thread-pein-view",
-        "ev-pein-jarnames"
+        "ev-pein-jarnames",
+        "ev-pein-a"
       ],
       "exits": [
         "rt-charchan-pein",
@@ -874,7 +878,8 @@
         "ev-thread-sachiu",
         "ev-thread-sachiu-view",
         "ev-sachiu-trough",
-        "ev-leaf-01-23449"
+        "ev-leaf-01-23449",
+        "ev-sachiu-a"
       ],
       "exits": [
         "rt-camul-sachiu",
@@ -944,7 +949,8 @@
         "ev-thread-samara-view",
         "ev-thread-p0-064",
         "ev-thread-p1-016",
-        "ev-samara-ropebasket"
+        "ev-samara-ropebasket",
+        "ev-samara-a"
       ],
       "exits": [
         "rt-cail-samara",
@@ -1082,7 +1088,8 @@
         "ev-thread-sapurgan",
         "ev-thread-sapurgan-view",
         "ev-sapurgan-cupseal",
-        "ev-leaf-01-20349"
+        "ev-leaf-01-20349",
+        "ev-sapurgan-a"
       ],
       "exits": [
         "rt-balc-sapurgan",
@@ -1212,7 +1219,8 @@
         "ev-thread-yarcan-return",
         "ev-thread-yarcan",
         "ev-thread-yarcan-view",
-        "ev-yarcan-loomreed"
+        "ev-yarcan-loomreed",
+        "ev-yarcan-a"
       ],
       "exits": [
         "rt-cascar-yarcan",

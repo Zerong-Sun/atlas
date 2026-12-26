@@ -2,7 +2,7 @@
 unit: pein
 lang: zh
 source: en
-source_rev: f90105c62a78
+source_rev: 93cb13ffd4c0
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,22 @@ stamps:
   ev.pein.jarnames.result.deliver: f593c5a7c27b
   ev.pein.jarnames.choice.stay: 32ac22ff51db
   ev.pein.jarnames.result.stay: 75635a5a3876
+  ev.pein.a.title: dc5ece662c91
+  ev.pein.a.body: 04b95f1cdb3f
+  ev.pein.a.choice.1: d59ff057d840
+  ev.ev_pein_a.choice_1_result: 492f4379d528
+  ev.pein.a.choice.2: f9dc0bc7aa09
+  ev.ev_pein_a.choice_2_result: 7d8c3ac22b9c
+  ev.pein.a.choice.3: 93e9a42ff7b6
+  ev.ev_pein_a.choice_3_result: 3f70867374af
+  ev.ev_pein_a_followup.title: d84a0d1f6ee0
+  ev.ev_pein_a_followup.body: d160ea4a3fa1
+  ev.ev_pein_a_followup.choice_1: ac990b8261a3
+  ev.ev_pein_a_followup.choice_1_result: 1304dc51d9b6
+  ev.ev_pein_a_followup.choice_2: 0cbd04b19de0
+  ev.ev_pein_a_followup.choice_2_result: 5144db459ae5
+  ev.ev_pein_a_followup.choice_3: 40d97399ecbc
+  ev.ev_pein_a_followup.choice_3_result: 4119b5ad54df
 ---
 
 ## city.pein.name
@@ -109,3 +125,67 @@ stamps:
 ## ev.pein.jarnames.result.stay
 
 姐妹俩从前每喝一杯就刻一杠。你把旧记号描到两只杯子上，妹妹拿起来一比。“难怪总是我先喝完。你那只大这么多！”
+
+## ev.pein.a.title
+
+髣城 · 玉河与二十日之俗
+
+## ev.pein.a.body
+
+在这片纵长五日的省境，髣城人从河中取碧玉与玉髓，以手艺与商贾为生。一位自幼淘砾的河工说起此城的俗例，如说一条与河同样古老的规矩：丈夫出外行旅逾二十日不归，期限一过，其妻可另嫁——丈夫亦然。他说来不置褒贬，只问你来意。
+
+## ev.pein.a.choice.1
+
+按河上之价买下棉布
+
+## ev.ev_pein_a.choice_1_result
+
+他按公道分量卖给你棉布。此布可行于任何道路，髣城的记述也随它同行。
+
+## ev.pein.a.choice.2
+
+问河工通往鸦儿看的路
+
+## ev.ev_pein_a.choice_2_result
+
+鸦儿看与于阗已标上你的舆图。玉乡正在你面前展开。
+
+## ev.pein.a.choice.3
+
+在河边坐一日，听此城的俗例
+
+## ev.ev_pein_a.choice_3_result
+
+你在河边坐了一日。俗例入耳而不置褒贬，时运亦稍见眷顾。
+
+## ev.ev_pein_a_followup.title
+
+髣城 · 河工的见闻
+
+## ev.ev_pein_a_followup.body
+
+河工给你看长老们记的日子——那些划痕记着旅人已离多久、期限何时过去。他说这俗例不是轻慢，而是尺度：在这旅途漫长且有沙漠的地方，只要一匹马还可能活着，便无人算作死了；也无人该被一个影子拴住。他问你觉得这群以日子度量希望的人如何。
+
+## ev.ev_pein_a_followup.choice_1
+
+按河工之价买下一块玉
+
+## ev.ev_pein_a_followup.choice_1_result
+
+他按公道价卖给你玉。此石出自河中，到契丹可值其价。
+
+## ev.ev_pein_a_followup.choice_2
+
+请他标出通往车尔臣的路
+
+## ev.ev_pein_a_followup.choice_2_result
+
+车尔臣连同其间的日子已标上舆图。南去沙路清晰。
+
+## ev.ev_pein_a_followup.choice_3
+
+等一日，学一学日子划痕的记法
+
+## ev.ev_pein_a_followup.choice_3_result
+
+你等了一日，学会划痕的记法。这分度量已归你所有，你的名字在髣城也被多记了一分。

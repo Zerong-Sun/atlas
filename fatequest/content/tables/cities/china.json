@@ -31,7 +31,8 @@
         "ev-thread-p0-047",
         "ev-unique-cacanfu",
         "ev-cacanfu-noodle",
-        "ev-leaf-02-7842"
+        "ev-leaf-02-7842",
+        "ev-cacanfu-a"
       ],
       "exits": [
         "rt-cacanfu-cambaluc",
@@ -96,7 +97,8 @@
         "ev-thread-p0-053",
         "ev-thread-p0-054",
         "ev-unique-cachanfu",
-        "ev-cachanfu-rope"
+        "ev-cachanfu-rope",
+        "ev-cachanfu-a"
       ],
       "exits": [
         "rt-cachanfu-egrigaia",
@@ -159,7 +161,8 @@
         "ev-thread-caiju-view",
         "ev-unique-caiju",
         "ev-caiju-umbrella",
-        "ev-leaf-02-10030"
+        "ev-leaf-02-10030",
+        "ev-caiju-a"
       ],
       "exits": [
         "rt-caiju-chinghianfu",
@@ -464,7 +467,8 @@
         "ev-thread-chinghianfu-view",
         "ev-unique-chinghianfu",
         "ev-chinghianfu-binder",
-        "ev-leaf-02-10148"
+        "ev-leaf-02-10148",
+        "ev-chinghianfu-a"
       ],
       "exits": [
         "rt-caiju-chinghianfu",
@@ -528,7 +532,8 @@
         "ev-thread-chinginju",
         "ev-thread-chinginju-view",
         "ev-unique-chinginju",
-        "ev-chinginju-printer"
+        "ev-chinginju-printer",
+        "ev-chinginju-a"
       ],
       "exits": [
         "rt-chinginju-caiju",
@@ -591,7 +596,8 @@
         "ev-thread-coigangiu",
         "ev-thread-coigangiu-view",
         "ev-unique-coigangiu",
-        "ev-coigangiu-tablet"
+        "ev-coigangiu-tablet",
+        "ev-coigangiu-a"
       ],
       "exits": [
         "rt-coigangiu-coiganju",
@@ -634,7 +640,8 @@
         "ev-thread-coiganju",
         "ev-thread-coiganju-view",
         "ev-unique-coiganju",
-        "ev-coiganju-lantern"
+        "ev-coiganju-lantern",
+        "ev-coiganju-a"
       ],
       "exits": [
         "rt-coigangiu-coiganju",
@@ -698,7 +705,8 @@
         "ev-thread-etzina-view",
         "ev-unique-etzina",
         "ev-etzina-falcon-hood",
-        "ev-leaf-01-24564"
+        "ev-leaf-01-24564",
+        "ev-etzina-a"
       ],
       "exits": [
         "rt-campichu-etzina",
@@ -763,7 +771,8 @@
         "ev-thread-fuju-view",
         "ev-unique-fuju",
         "ev-fuju-sugar-jar",
-        "ev-leaf-02-13798"
+        "ev-leaf-02-13798",
+        "ev-fuju-a"
       ],
       "exits": [
         "rt-chamba-fuju",
@@ -995,7 +1004,8 @@
         "ev-thread-linju",
         "ev-thread-linju-view",
         "ev-unique-linju",
-        "ev-linju-basketlid"
+        "ev-linju-basketlid",
+        "ev-linju-a"
       ],
       "exits": [
         "rt-cacanfu-linju",
@@ -1058,7 +1068,8 @@
         "ev-thread-p0-056",
         "ev-thread-p0-057",
         "ev-unique-mien",
-        "ev-mien-gatelatch"
+        "ev-mien-gatelatch",
+        "ev-mien-a"
       ],
       "exits": [
         "rt-mien-chamba",
@@ -1121,7 +1132,8 @@
         "ev-thread-nanghin",
         "ev-thread-nanghin-view",
         "ev-unique-nanghin",
-        "ev-nanghin-bluehem"
+        "ev-nanghin-bluehem",
+        "ev-nanghin-a"
       ],
       "exits": [
         "rt-chinghianfu-nanghin",
@@ -1185,7 +1197,8 @@
         "ev-thread-paukin",
         "ev-thread-paukin-view",
         "ev-unique-paukin",
-        "ev-paukin-threadcover"
+        "ev-paukin-threadcover",
+        "ev-paukin-a"
       ],
       "exits": [
         "rt-coigangiu-paukin",
@@ -1388,7 +1401,8 @@
         "ev-thread-p0-055",
         "ev-unique-sindafu",
         "ev-sindafu-stoolleg",
-        "ev-leaf-02-3208"
+        "ev-leaf-02-3208",
+        "ev-sindafu-a"
       ],
       "exits": [
         "rt-mien-sindafu",
@@ -1521,7 +1535,8 @@
         "ev-thread-sinjumatu-view",
         "ev-unique-sinjumatu",
         "ev-sinjumatu-lampdish",
-        "ev-leaf-02-8184"
+        "ev-leaf-02-8184",
+        "ev-sinjumatu-a"
       ],
       "exits": [
         "rt-linju-sinjumatu",
@@ -1723,7 +1738,8 @@
         "ev-thread-tiju",
         "ev-thread-tiju-view",
         "ev-unique-tiju",
-        "ev-tiju-saltbasket"
+        "ev-tiju-saltbasket",
+        "ev-tiju-a"
       ],
       "exits": [
         "rt-caiju-tiju",

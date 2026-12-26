@@ -85,7 +85,7 @@ func stories() -> bool:
 			if event.id == "ev-aden-a":
 				print("ADEN pepper direct=", q.total, " retail=", q.ask, " bid=", q.bid)
 	print("STORY PURCHASES lots=", lots, " quotes=", prices)
-	return lots == 103
+	return lots == 103 + 61 + 57  # Existing lots, town sites and paid followups.
 
 
 func coverage() -> bool:

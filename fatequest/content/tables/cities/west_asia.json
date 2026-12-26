@@ -177,7 +177,8 @@
         "ev-thread-antiochia",
         "ev-thread-antiochia-view",
         "ev-thread-p2-016",
-        "ev-antiochia-two-names"
+        "ev-antiochia-two-names",
+        "ev-antiochia-a"
       ],
       "exits": [
         "rt-antiochia-berrhoea",
@@ -242,7 +243,8 @@
         "ev-leaf-05-508",
         "ev-leaf-05-528",
         "ev-leaf-05-574",
-        "ev-leaf-05-631"
+        "ev-leaf-05-631",
+        "ev-babylonia-cairus-a"
       ],
       "exits": [
         "rt-alexandria-babylonia-cairus",
@@ -409,7 +411,8 @@
         "ev-thread-basora",
         "ev-thread-basora-view",
         "ev-thread-p2-015",
-        "ev-basora-dateboat"
+        "ev-basora-dateboat",
+        "ev-basora-a"
       ],
       "exits": [
         "rt-baldacum-basora",
@@ -452,7 +455,8 @@
         "ev-thread-berrhoea-view",
         "ev-berrhoea-lentilpot",
         "ev-leaf-04-3082",
-        "ev-leaf-05-1659"
+        "ev-leaf-05-1659",
+        "ev-berrhoea-a"
       ],
       "exits": [
         "rt-antiochia-berrhoea",
@@ -518,7 +522,8 @@
         "ev-thread-bethleem-return",
         "ev-thread-bethleem",
         "ev-thread-bethleem-view",
-        "ev-bethleem-stool"
+        "ev-bethleem-stool",
+        "ev-bethleem-a"
       ],
       "exits": [
         "rt-alexandria-bethleem",
@@ -675,7 +680,8 @@
         "ev-thread-cobinan-return",
         "ev-thread-cobinan",
         "ev-thread-cobinan-view",
-        "ev-cobinan-mirrorcase"
+        "ev-cobinan-mirrorcase",
+        "ev-cobinan-a"
       ],
       "exits": [
         "rt-camadi-cobinan",
@@ -742,7 +748,8 @@
         "ev-constantinopolis-waterjar",
         "ev-leaf-03-1211",
         "ev-leaf-04-1822",
-        "ev-leaf-04-2794"
+        "ev-leaf-04-2794",
+        "ev-constantinopolis-a"
       ],
       "exits": [
         "rt-caffa-constantinopolis",
@@ -815,7 +822,8 @@
         "ev-thread-ctesiphon",
         "ev-thread-ctesiphon-view",
         "ev-thread-p3-006",
-        "ev-ctesiphon-shelter"
+        "ev-ctesiphon-shelter",
+        "ev-ctesiphon-a"
       ],
       "exits": [
         "rt-baldacum-ctesiphon",
@@ -859,7 +867,8 @@
         "ev-damascus-dyework",
         "ev-leaf-05-1766",
         "ev-leaf-05-1774",
-        "ev-leaf-05-1899"
+        "ev-leaf-05-1899",
+        "ev-damascus-a"
       ],
       "exits": [
         "rt-accon-damascus",
@@ -924,7 +933,8 @@
         "ev-thread-edessa-return",
         "ev-thread-edessa",
         "ev-thread-edessa-view",
-        "ev-edessa-clayletter"
+        "ev-edessa-clayletter",
+        "ev-edessa-a"
       ],
       "exits": [
         "rt-berrhoea-edessa",
@@ -964,7 +974,8 @@
         "ev-thread-ephesus",
         "ev-thread-ephesus-view",
         "ev-ephesus-olivejar",
-        "ev-leaf-03-1101"
+        "ev-leaf-03-1101",
+        "ev-ephesus-a"
       ],
       "exits": [
         "rt-constantinopolis-ephesus",
@@ -1003,7 +1014,8 @@
         "ev-thread-hierusalem",
         "ev-thread-hierusalem-view",
         "ev-thread-p0-006",
-        "ev-jerusalem-sandals"
+        "ev-jerusalem-sandals",
+        "ev-hierusalem-a"
       ],
       "exits": [
         "rt-accon-hierusalem",
@@ -1073,7 +1085,8 @@
         "ev-thread-p0-077",
         "ev-thread-p1-003",
         "ev-thread-p2-009",
-        "ev-ispahan-clothnote"
+        "ev-ispahan-clothnote",
+        "ev-ispahan-a"
       ],
       "exits": [
         "rt-basora-ispahan",
@@ -1247,7 +1260,8 @@
         "ev-thread-p2-028",
         "ev-thread-p2-031",
         "ev-moscovia-birchletter",
-        "ev-leaf-04-1935"
+        "ev-leaf-04-1935",
+        "ev-moscovia-a"
       ],
       "exits": [
         "rt-kiovia-moscovia",
@@ -1285,7 +1299,8 @@
         "ev-thread-nicaea-return",
         "ev-thread-nicaea",
         "ev-thread-nicaea-view",
-        "ev-nicaea-figpath"
+        "ev-nicaea-figpath",
+        "ev-nicaea-a"
       ],
       "exits": [
         "rt-constantinopolis-nicaea",
@@ -1323,7 +1338,8 @@
         "ev-thread-ninive-return",
         "ev-thread-ninive",
         "ev-thread-ninive-view",
-        "ev-ninive-ferrybowl"
+        "ev-ninive-ferrybowl",
+        "ev-ninive-a"
       ],
       "exits": [
         "rt-baldacum-ninive",
@@ -1377,7 +1393,8 @@
         "ev-novogardia-barknote",
         "ev-leaf-02-26086",
         "ev-leaf-04-1021",
-        "ev-leaf-04-1754"
+        "ev-leaf-04-1754",
+        "ev-novogardia-a"
       ],
       "exits": [
         "rt-moscovia-novogardia",
@@ -1515,7 +1532,8 @@
         "ev-thread-petra-return",
         "ev-thread-petra",
         "ev-thread-petra-view",
-        "ev-petra-goatbell"
+        "ev-petra-goatbell",
+        "ev-petra-a"
       ],
       "exits": [
         "rt-babylonia-cairus-petra",
@@ -1556,7 +1574,8 @@
         "ev-thread-smyrna-view",
         "ev-smyrna-grapes",
         "ev-leaf-03-1083",
-        "ev-leaf-03-1091"
+        "ev-leaf-03-1091",
+        "ev-smyrna-a"
       ],
       "exits": [
         "rt-constantinopolis-smyrna",
@@ -1609,7 +1628,8 @@
         "ev-leaf-04-1516",
         "ev-leaf-04-2454",
         "ev-leaf-04-2645",
-        "ev-leaf-04-1208"
+        "ev-leaf-04-1208",
+        "ev-tana-azov-a"
       ],
       "exits": [
         "rt-caffa-tana-azov",
@@ -1649,7 +1669,8 @@
         "ev-thread-tarsus-return",
         "ev-thread-tarsus",
         "ev-thread-tarsus-view",
-        "ev-tarsus-reedbasket"
+        "ev-tarsus-reedbasket",
+        "ev-tarsus-a"
       ],
       "exits": [
         "rt-antiochia-tarsus",
@@ -1772,7 +1793,8 @@
         "ev-thread-trapezus",
         "ev-thread-trapezus-view",
         "ev-trapezus-tworoads",
-        "ev-leaf-01-14071"
+        "ev-leaf-01-14071",
+        "ev-trapezus-a"
       ],
       "exits": [
         "rt-caffa-trapezus",
@@ -1830,7 +1852,8 @@
         "ev-thread-tripolis",
         "ev-thread-tripolis-view",
         "ev-tripolis-quay",
-        "ev-tripolis-oven"
+        "ev-tripolis-oven",
+        "ev-tripolis-a"
       ],
       "exits": [
         "rt-antiochia-tripolis",
@@ -1873,7 +1896,8 @@
         "ev-thread-tyrus-return",
         "ev-thread-tyrus",
         "ev-thread-tyrus-view",
-        "ev-tyrus-fishrack"
+        "ev-tyrus-fishrack",
+        "ev-tyrus-a"
       ],
       "exits": [
         "rt-accon-tyrus",

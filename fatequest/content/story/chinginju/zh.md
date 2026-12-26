@@ -2,7 +2,7 @@
 unit: chinginju
 lang: zh
 source: en
-source_rev: 6344667e21eb
+source_rev: cd63c70147c3
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,22 @@ stamps:
   ev.chinginju.printer.result.help: 0911be77f399
   ev.chinginju.printer.choice.stay: 1a46677f711e
   ev.chinginju.printer.result.stay: 957c184029f1
+  ev.chinginju.a.title: 885b58147a92
+  ev.chinginju.a.body: 2105883a21a7
+  ev.chinginju.a.choice.1: a478345431e7
+  ev.ev_chinginju_a.choice_1_result: b5bb1b3246ec
+  ev.chinginju.a.choice.2: f8740e2626a9
+  ev.ev_chinginju_a.choice_2_result: e67c975c5aec
+  ev.chinginju.a.choice.3: 21eb366cab3e
+  ev.ev_chinginju_a.choice_3_result: e8b3ac092680
+  ev.ev_chinginju_a_followup.title: 2dbf3c7308ae
+  ev.ev_chinginju_a_followup.body: 06dff155f660
+  ev.ev_chinginju_a_followup.choice_1: c19dfc85ce10
+  ev.ev_chinginju_a_followup.choice_1_result: 7f98937ac6be
+  ev.ev_chinginju_a_followup.choice_2: d87cab7e16d9
+  ev.ev_chinginju_a_followup.choice_2_result: 726cece26479
+  ev.ev_chinginju_a_followup.choice_3: 5bcb125edcbc
+  ev.ev_chinginju_a_followup.choice_3_result: c04cbd86e36c
 ---
 
 ## city.chinginju.name
@@ -109,3 +125,67 @@ stamps:
 ## ev.chinginju.printer.result.stay
 
 有一半糕签已经沾了腌菜汁。你守到天黑，末张新签揭起，掌柜请你把印版收回架上。“挨着那块刻桂花的放。”
+
+## ev.chinginju.a.title
+
+常州 · 闹市之衢
+
+## ev.chinginju.a.body
+
+在镇江府东南三日路程的大城，常州的市正守着蛮子最繁忙的街市。一位为丝与野味定价的市正说，此城以商贾与手艺为生，物产丰饶——但街巷仍记着征服时的一桩恶行，轻谈此事的生客会被人记下。他直截问你此行何干。
+
+## ev.chinginju.a.choice.1
+
+按市价买下丝绸
+
+## ev.ev_chinginju_a.choice_1_result
+
+他按公道价卖给你丝。布匹已封好，常州的记述也随它同行。
+
+## ev.chinginju.a.choice.2
+
+问通往苏州与海边的路
+
+## ev.ev_chinginju_a.choice_2_result
+
+苏州与镇江府已标上你的舆图。南方的丝城不再只是名字。
+
+## ev.chinginju.a.choice.3
+
+在闹市走一日，记下此城的脾性
+
+## ev.ev_chinginju_a.choice_3_result
+
+你在街市走了一日。此城繁忙而警觉，运势似也偏了你一分。
+
+## ev.ev_chinginju_a_followup.title
+
+常州 · 市正的叮嘱
+
+## ev.ev_chinginju_a_followup.body
+
+市正在摊后压低声音。他说此城之富在丝、在野味、在商贾，但其记忆在征服——街巷不忘的那桩恶行，与付出的代价。他把它当作告诫来讲，而非故事：只看摊位衡量一城之值的生客是愚人，往苏州的路正穿过记得往事的街巷。
+
+## ev.ev_chinginju_a_followup.choice_1
+
+买下封好南行的茶叶
+
+## ev.ev_chinginju_a_followup.choice_1_result
+
+他按公道价卖给你茶。叶子已封好，南行路上经得久。
+
+## ev.ev_chinginju_a_followup.choice_2
+
+请他点名通往行在的路
+
+## ev.ev_chinginju_a_followup.choice_2_result
+
+行在连同其间的日子已标上舆图。大都城正在靠近。
+
+## ev.ev_chinginju_a_followup.choice_3
+
+等一日，学会此城的戒慎
+
+## ev.ev_chinginju_a_followup.choice_3_result
+
+你等了一日，听在心上。戒慎已学，你的名字在常州也被多记了一分。

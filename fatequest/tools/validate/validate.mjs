@@ -87,7 +87,7 @@ for (const c of byTable.cities ?? []) {
 }
 
 // ------------------------------------------------ G26: tier-graded site counts
-// metropolis → at least 3; city → at least 2; town/station not forced (DATA_MODEL §6).
+// metropolis → at least 3; city → at least 2; town/station checked by G34 (DATA_MODEL §6).
 // A site whose event gates itself behind `when.flags` (e.g. a usage site that
 // only appears after learning the matching divination) is a dynamic unlock,
 // not one of the city's standing exploration sites, so it does not count
@@ -1544,12 +1544,85 @@ for (const e of byTable.events ?? [])
     err("G33", "content/world/map_tiles.json", "maxMemoryTiles must be between 32 and 512");
 }
 
+// G34–G36: the 61 archived town/station pairs coexist with later stories.
+// Check the actual records and their wiring, independently of the generator.
+{
+  const events = new Map((byTable.events ?? []).map(e => [e.id, e]));
+  const cities = new Map((byTable.cities ?? []).map(c => [c.id, c]));
+  const languages = ["en", "zh"].map(lang => JSON.parse(readFileSync(join(ROOT, "content/i18n", lang + ".json"), "utf8")));
+  const file = "content/tables/events/followups_town_station.json";
+  const followups = [...events.values()].filter(e => recordFile.get(e.id) === file);
+  if (followups.length !== 61) err("G34", file, `expected 61 followups, found ${followups.length}`);
+  for (const city of cities.values()) {
+    if (["town", "station"].includes(city.tier) && !city.sites?.length && !city.mentorEvent)
+      err("G34", recordFile.get(city.id), `${city.id} needs at least one site or mentor`);
+  }
+  const aliases = /持木筛你的名字|起儿漫|卡玛迪|天德州|塔伊坎|卡拉图|施赫尔|培因|车尔成|楮币|旱鸭子|补给点|大马色（大马色）/;
+  for (const followup of followups) {
+    const id = followup.when?.cities?.[0];
+    const city = cities.get(id);
+    const site = events.get(`ev-${id}-a`);
+    if (!["town", "station"].includes(city?.tier) || !site || !city.sites?.includes(site.id)
+        || site.kind !== "site" || !site.when?.cities?.includes(id)
+        || followup.id !== site.id + "-followup" || followup.kind !== "consequence") {
+      err("G34", file, `${followup.id}: missing town site or mismatched city`);
+      continue;
+    }
+    for (const event of [site, followup]) {
+      if (!event.once || event.choices?.length !== 3)
+        err("G34", file, `${event.id}: expected a one-time event with three choices`);
+      const keys = [event.title, event.body];
+      for (const [i, choice] of (event.choices ?? []).entries()) {
+        keys.push(choice.label, choice.resultText);
+        const effects = choice.effects ?? [];
+        const queue = effects.filter(e => e.op === "queue_event");
+        const continues = event === site && i < 2;
+        if (continues ? queue.length !== 1 || queue[0].value !== followup.id : queue.length)
+          err("G34", file, `${event.id} choice ${i + 1}: unexpected followup`);
+        for (const effect of effects) {
+          if (effect.op === "reveal_map" && !cityIds.has(effect.value) && !routeIds.has(effect.value))
+            err("G34", file, `${event.id}: unknown destination ${effect.value}`);
+          if (effect.op === "fate" && !["wealth", "travel", "rapport"].includes(effect.id))
+            err("G34", file, `${event.id}: unknown fate ${effect.id}`);
+          if (effect.op === "reputation" && !(effect.scope === "band"
+              ? [...cities.values()].some(c => c.band === effect.id) : cityIds.has(effect.id)))
+            err("G34", file, `${event.id}: unknown reputation target ${effect.id}`);
+        }
+      }
+      for (const key of keys) {
+        if (!key || !languages.every(dict => dict[key]?.trim()))
+          err("G34", file, `${event.id}: missing bilingual text ${key}`);
+        const text = languages[1][key] ?? "";
+        if (aliases.test(text) || /[㐀-鿿][;:,?!0-9]|[;:,?!0-9][㐀-鿿]/.test(text))
+          err("G35", file, `${key}: check Chinese place name, punctuation or numerals`);
+      }
+    }
+    const codex = "cx-" + id;
+    if (!site.choices?.[0]?.effects?.some(e => e.op === "codex" && e.value === codex)
+        || !languages.every(dict => dict["codex." + codex + ".name"] && dict["codex." + codex + ".body"]))
+      err("G36", file, `${site.id}: purchase must grant a bilingual ${codex} entry`);
+  }
+}
+
+// G37: resting a day must restore something or lead to a real encounter.
+for (const event of byTable.events ?? []) {
+  if (event.kind !== "entry") continue;
+  for (const choice of event.choices ?? []) {
+    if (!choice.label?.endsWith(".rest")) continue;
+    const effects = choice.effects ?? [];
+    const benefit = effects.some(e => (["fate", "reputation", "goods", "vitality"].includes(e.op) && e.value > 0)
+      || e.op === "codex" || (e.op === "queue_event" && eventIds.has(e.value)));
+    if (!effects.some(e => e.op === "days" && e.value > 0) || !benefit)
+      err("G37", recordFile.get(event.id), `${choice.label}: rest needs time and a benefit beyond map reveal`);
+  }
+}
+
 // ------------------------------------------------------------- report
 const quiet = process.argv.includes("--quiet");
 const counts = Object.entries(byTable).map(([t, r]) => `${t}:${r.length}`).join(" ");
 if (!quiet) {
   console.log(`\ncontent: ${files.length} files, ${counts}\n`);
-  const gates = ["G1","G2","G2b","G3","G7","G8","G10","G12","G13","G14","G15","G16","G9","G11","G17","G18","G21","G20","G22","G23","G24","G25","G26","G27","G28","G29","G30","G31","G32","G33"];
+  const gates = ["G1","G2","G2b","G3","G7","G8","G10","G12","G13","G14","G15","G16","G9","G11","G17","G18","G21","G20","G22","G23","G24","G25","G26","G27","G28","G29","G30","G31","G32","G33","G34","G35","G36","G37"];
   for (const g of gates) {
     const es = errors.filter((x) => x.gate === g);
     const ws = warnings.filter((x) => x.gate === g);

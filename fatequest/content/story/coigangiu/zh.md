@@ -2,7 +2,7 @@
 unit: coigangiu
 lang: zh
 source: en
-source_rev: 7a07d499a272
+source_rev: 4d61e9f30326
 status: translated
 translator: 人工校译
 notes: >
@@ -30,6 +30,24 @@ stamps:
   ev.coigangiu.tablet.result.return: 4b6953053776
   ev.coigangiu.tablet.choice.wait: e08ac9f48039
   ev.coigangiu.tablet.result.wait: 34e5743822fa
+  codex.cx-coigangiu.body: ba6264878ca3
+  codex.cx-coigangiu.name: 42481621bd13
+  ev.coigangiu.a.title: efa9603903d5
+  ev.coigangiu.a.body: b4e78625b4f8
+  ev.coigangiu.a.choice.1: 20446b745095
+  ev.ev_coigangiu_a.choice_1_result: c48ed1cfb26b
+  ev.coigangiu.a.choice.2: 94c5e5076e94
+  ev.ev_coigangiu_a.choice_2_result: aa2b71bee107
+  ev.coigangiu.a.choice.3: 47ea0f60839d
+  ev.ev_coigangiu_a.choice_3_result: 094d78c9dff4
+  ev.ev_coigangiu_a_followup.title: fd11800a3ad1
+  ev.ev_coigangiu_a_followup.body: 5623a79826b1
+  ev.ev_coigangiu_a_followup.choice_1: 03962d124b50
+  ev.ev_coigangiu_a_followup.choice_1_result: e30f231ba3b5
+  ev.ev_coigangiu_a_followup.choice_2: 7bfd7fe10f1d
+  ev.ev_coigangiu_a_followup.choice_2_result: 0e595b3f2f2f
+  ev.ev_coigangiu_a_followup.choice_3: 51d740fd0f11
+  ev.ev_coigangiu_a_followup.choice_3_result: 886e17f00b34
 ---
 
 ## city.coigangiu.name
@@ -109,3 +127,75 @@ stamps:
 ## ev.coigangiu.tablet.result.wait
 
 娘教儿子算船费，儿子教娘写名字。
+
+## codex.cx-coigangiu.body
+
+你记下大运河上的船镇淮阴，家家有船如同家家有门。
+
+## codex.cx-coigangiu.name
+
+淮阴
+
+## ev.coigangiu.a.title
+
+淮阴 · 船镇的木匠
+
+## ev.coigangiu.a.body
+
+大运河船镇里，淮阴的木匠在柳下修造舢板，家家有船如同家家有门。一位自小捻缝的船匠说，秋时粮船北上汗八里，识得大运河的人雇一条舢板如同他人雇一匹马。他问你要买的是木头的价钱，还是水路的价钱。
+
+## ev.coigangiu.a.choice.1
+
+按船价买下一份河盐备路
+
+## ev.ev_coigangiu_a.choice_1_result
+
+他按公道分量卖给你盐。此物存于任何路途，淮阴的记述也随它同行。
+
+## ev.coigangiu.a.choice.2
+
+问船匠通往宝应的水程
+
+## ev.ev_coigangiu_a.choice_2_result
+
+宝应与邳州已标上你的舆图。运河的水程清晰。
+
+## ev.coigangiu.a.choice.3
+
+帮工捻缝一日，学一学这条河
+
+## ev.ev_coigangiu_a.choice_3_result
+
+你在船壳间过了一日。河性已学，仿佛风也顺了些。
+
+## ev.ev_coigangiu_a_followup.title
+
+淮阴 · 船匠的河书
+
+## ev.ev_coigangiu_a_followup.body
+
+船匠放下锛子，把这条河说得像一个人。他说运河有脾性——秋有船队，春有浅滩，邳州上游的纤道会断——船家有一本父传子的河书。他愿给你一页，只要你只带走这分知晓。
+
+## ev.ev_coigangiu_a_followup.choice_1
+
+买下茶叶，备运河夜寒
+
+## ev.ev_coigangiu_a_followup.choice_1_result
+
+他按公道价卖给你茶。叶子已封好防潮。
+
+## ev.ev_coigangiu_a_followup.choice_2
+
+问船家通往泰州的水程
+
+## ev.ev_coigangiu_a_followup.choice_2_result
+
+泰州与淮安连同其间浅滩已标上舆图。河书你已得其页。
+
+## ev.ev_coigangiu_a_followup.choice_3
+
+与船家在岸边坐一个黄昏
+
+## ev.ev_coigangiu_a_followup.choice_3_result
+
+你在水边坐了一个黄昏。话里皆是水与货，淮阴的人也把你的名字多记了一分。

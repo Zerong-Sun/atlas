@@ -2,7 +2,7 @@
 unit: edessa
 lang: zh
 source: en
-source_rev: 41e5f702478c
+source_rev: 757025748656
 status: draft
 translator: 人工校译
 notes: >
@@ -29,6 +29,24 @@ stamps:
   ev.edessa.clayletter.choice.work: 45596755d05d
   ev.edessa.clayletter.result.copy: 5d716af6bafc
   ev.edessa.clayletter.result.work: 8221049c0ac0
+  codex.cx-edessa.body: cb27479f78d6
+  codex.cx-edessa.name: 6dee5632e505
+  ev.edessa.a.title: 92009a9db7be
+  ev.edessa.a.body: 191c087c7843
+  ev.edessa.a.choice.1: 1a267b43e340
+  ev.ev_edessa_a.choice_1_result: 7ce30a5c55ea
+  ev.edessa.a.choice.2: 4c8aaa747b2e
+  ev.ev_edessa_a.choice_2_result: 4e7c9eb2dd89
+  ev.edessa.a.choice.3: 5ee03ab72905
+  ev.ev_edessa_a.choice_3_result: e4a335b0ebd9
+  ev.ev_edessa_a_followup.title: a516c360562e
+  ev.ev_edessa_a_followup.body: 164cb757ba23
+  ev.ev_edessa_a_followup.choice_1: f94359f4cefe
+  ev.ev_edessa_a_followup.choice_1_result: 36f3796ad115
+  ev.ev_edessa_a_followup.choice_2: 4e5fa4b46962
+  ev.ev_edessa_a_followup.choice_2_result: 20a883897b74
+  ev.ev_edessa_a_followup.choice_3: 404a9cfe5e6c
+  ev.ev_edessa_a_followup.choice_3_result: 7be2482e470e
 ---
 
 ## city.edessa.name
@@ -108,3 +126,75 @@ stamps:
 ## ev.edessa.clayletter.result.work
 
 搬到日落，一个也没碎。工钱如数到手。
+
+## codex.cx-edessa.body
+
+你记下埃德萨的城寨与温泉——水侍奉过所有统治过此地的民族。
+
+## codex.cx-edessa.name
+
+埃德萨
+
+## ev.edessa.a.title
+
+埃德萨 · 平原之城的城寨与浴堂
+
+## ev.edessa.a.body
+
+在叙利亚与亚美尼亚诸路交会的平原之城，埃德萨的城寨矗立于自无人记得的年代便滋养此城的泉水之上。一位照料温泉多年的浴堂主说，此城历许多民族统治，各族各留下一堵墙或一种风俗——在泉中沐浴的旅人被视为半个市民，因为水不认任何主人的旗帜。他问你可愿入浴。
+
+## ev.edessa.a.choice.1
+
+按浴堂主之价买下椰枣
+
+## ev.ev_edessa_a.choice_1_result
+
+他按公道分量卖给你椰枣。果子路上经得存放，埃德萨的记述也随它同行。
+
+## ev.edessa.a.choice.2
+
+问浴堂主通往塔尔苏斯的路
+
+## ev.ev_edessa_a.choice_2_result
+
+塔尔苏斯与昂都城已标上你的舆图。交叉之路已通。
+
+## ev.edessa.a.choice.3
+
+在泉中沐一日，识一识此城的安宁
+
+## ev.ev_edessa_a.choice_3_result
+
+你在泉中沐了一会儿。此城的安宁已入心，仿佛风也顺了些。
+
+## ev.ev_edessa_a_followup.title
+
+埃德萨 · 浴堂主谈水
+
+## ev.ev_edessa_a_followup.body
+
+浴堂主与你坐在泉边，讲起统治过此地的各族。他说这泉水侍奉过他们所有人——古王、军队、商队——泉是此城唯一从未更换的主。他问你这多路的旅人，如何看待一座只听命于水、不听命于任何人的城。
+
+## ev.ev_edessa_a_followup.choice_1
+
+买下封好走山路的没药
+
+## ev.ev_edessa_a_followup.choice_1_result
+
+他按公道价卖给你没药，叶封完好。树脂在山路上经得存放。
+
+## ev.ev_edessa_a_followup.choice_2
+
+请他标出通往备鲁亚的路
+
+## ev.ev_edessa_a_followup.choice_2_result
+
+备鲁亚连同其间的日子已标上舆图。西路已通。
+
+## ev.ev_edessa_a_followup.choice_3
+
+在泉边等一日，听此城的旧事
+
+## ev.ev_edessa_a_followup.choice_3_result
+
+你在泉边等了一日。此城的旧事已入耳，埃德萨的人也把你的名字多记了一分。

@@ -2,7 +2,7 @@
 unit: medina
 lang: zh
 source: en
-source_rev: ebd82a2a4fdf
+source_rev: 15dbc77a0cde
 status: translated
 translator: 人工校译
 notes: >
@@ -31,6 +31,22 @@ stamps:
   ev.medina.lantern.result.tools: 01acbee9373a
   ev.medina.lantern.choice.evening: 0c6c5ceaab35
   ev.medina.lantern.result.evening: 37d0db96b028
+  ev.medina.a.title: 38da467f1bb9
+  ev.medina.a.body: 2b90a9c5cb15
+  ev.medina.a.choice.1: 50ee99b7223b
+  ev.ev_medina_a.choice_1_result: 8e4150591547
+  ev.medina.a.choice.2: 9df8b1724619
+  ev.ev_medina_a.choice_2_result: f2e38d236cba
+  ev.medina.a.choice.3: 7ee99f611178
+  ev.ev_medina_a.choice_3_result: 48b072901c23
+  ev.ev_medina_a_followup.title: 9ab623b3da77
+  ev.ev_medina_a_followup.body: 17c84fa2d34f
+  ev.ev_medina_a_followup.choice_1: c7d470b5bb3a
+  ev.ev_medina_a_followup.choice_1_result: 9126feb76a8d
+  ev.ev_medina_a_followup.choice_2: 3dfc25776822
+  ev.ev_medina_a_followup.choice_2_result: 1146a0b32293
+  ev.ev_medina_a_followup.choice_3: 746c22d11639
+  ev.ev_medina_a_followup.choice_3_result: e3e96ce2510f
 ---
 
 ## city.medina.name
@@ -110,3 +126,67 @@ stamps:
 ## ev.medina.lantern.result.evening
 
 起风时灯架就往墙边转。你把它系在门柱上，等到末一位客人稳稳跨进门，才在灯下打了个盹。一睁眼，天亮了。
+
+## ev.medina.a.title
+
+默德那 · 椰枣园与旅众的供水
+
+## ev.medina.a.body
+
+在这座朝觐者来此续水的尊崇之城，默德那的园主照看椰枣园与供众之井。一位掌管水账的园主说，自海岸至此须三日程；此城量水如量枣——不告而取者负人，开口相求者是客。他问你要做哪一种。
+
+## ev.medina.a.choice.1
+
+按园主之价买下椰枣
+
+## ev.ev_medina_a.choice_1_result
+
+他按公道分量卖给你椰枣。果子甘甜，路上经得存放。
+
+## ev.medina.a.choice.2
+
+问园主通往佩特拉的路
+
+## ev.ev_medina_a.choice_2_result
+
+佩特拉与伯利恒已标上你的舆图。北路已通。
+
+## ev.medina.a.choice.3
+
+在园中走一日，学一学水的守持
+
+## ev.ev_medina_a.choice_3_result
+
+你在园中过了一日。水的守持已学，仿佛风也顺了些。
+
+## ev.ev_medina_a_followup.title
+
+默德那 · 园主谈井
+
+## ev.ev_medina_a_followup.body
+
+园主把你领到供朝觐之路的井边，把水说成此城真正的钱。他说园林与井正是此路被筑成的原因；城中为每一位过路的旅众续水——水被汲取，枣被点数，祝语被说出。他问你要从这城的计量中取走什么。
+
+## ev.ev_medina_a_followup.choice_1
+
+按旅众之量买下封好的椰枣
+
+## ev.ev_medina_a_followup.choice_1_result
+
+他按园主自用之量卖给你椰枣，叶封完好。果子可存至下一处绿洲。
+
+## ev.ev_medina_a_followup.choice_2
+
+请他标出通往默伽的路
+
+## ev.ev_medina_a_followup.choice_2_result
+
+默伽连同其间的日子已标上舆图。南去朝觐路已通。
+
+## ev.ev_medina_a_followup.choice_3
+
+在井边等一日，相助为旅众汲水
+
+## ev.ev_medina_a_followup.choice_3_result
+
+你在井边过了一日。旅众的计量已学，默德那的人也把你的名字多记了一分。
