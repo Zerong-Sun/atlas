@@ -5,7 +5,13 @@ extends RefCounted
 ## A round is generated from a named seed; retry and undo never reroll evidence.
 const KINDS := ["cast", "parity", "rings", "route", "memory", "trace", "reading", "draft", "cycle", "numbers", "timing"]
 # Major arcana numbers. The first pair answers the guest's two specific clues.
-const READINGS := [[18, 9, 19, 0], [16, 17, 10, 19], [10, 8, 16, 9]]
+const Pack = preload("res://core/minigames/practice_pack.gd")
+const READINGS := [
+	[18,9,19,0], [16,17,10,19], [10,8,16,9],
+	[9,11,18,14], [0,1,7,9], [15,7,12,10],
+	[11,14,17,1], [12,20,7,15], [19,9,18,17]
+]
+var set_index := 0
 var config: Dictionary = {}
 var kind := ""
 var state: Dictionary = {}
@@ -20,6 +26,7 @@ var _rng: Rng
 var variant := ""
 
 func configure(source: Dictionary, rng: Rng) -> bool:
+	set_index = 0
 	config = source.duplicate(true)
 	variant = String(config.get("variant", ""))
 	kind = String(config.get("kind", ""))
@@ -29,6 +36,10 @@ func configure(source: Dictionary, rng: Rng) -> bool:
 		return false
 	retry()
 	return true
+
+func next_set() -> void:
+	set_index += 1
+	retry()
 
 func retry() -> void:
 	round_index = 0
@@ -43,6 +54,7 @@ func _generate() -> void:
 	history.clear()
 	state = {}
 	var rng := _rng.fork("challenge-round:%d" % round_index)
+	if set_index: rng = rng.fork("set:%d" % set_index)
 	match kind:
 		"cast":
 			var coins: Array = []
@@ -89,6 +101,10 @@ func _generate() -> void:
 			if config.get("variant") == "gates":
 				path = [20, 21, 22, 17, 11, 10, 5, 0]
 				blocked = [3, 6, 8, 13, 15, 18, 23]
+			if set_index > 0:
+				var map: Array = Pack.ROUTES[int(variant == "gates")][(set_index-1)%Pack.SIZE]
+				path = map[0].duplicate()
+				blocked = map[1].duplicate()
 			if mirror:
 				for i in path.size(): path[i] = _mirror(int(path[i]))
 				for i in blocked.size(): blocked[i] = _mirror(int(blocked[i]))
@@ -106,6 +122,19 @@ func _generate() -> void:
 				"cup": [3, 7, 11, 16, 17, 23], "water": [2, 6, 8, 12, 16, 18]}
 			var target: Array = patterns.get(config.get("variant", "cup"), patterns.cup).duplicate()
 			if variant == "palm" and round_index == 1: target = [5,6,11,12,13,18]
+			if set_index and variant in ["cup","face"]:
+				target = rng.shuffle(range(25)).slice(0,6)
+			if set_index and variant == "palm":
+				var start := rng.next_int(25)
+				var chain := [start]
+				while chain.size() < 6:
+					var options := []
+					for i in 25:
+						if i not in chain and abs(i%5-start%5)+abs(i/5-start/5)==1: options.append(i)
+					if options.is_empty(): break
+					start = rng.pick(options)
+					chain.append(start)
+				if chain.size()==6: target = chain
 			var rotation := rng.next_int(4)
 			for i in target.size():
 				for turn in rotation:
@@ -123,7 +152,7 @@ func _generate() -> void:
 					_ripple(i)
 				state.source = state.selected.duplicate()
 		"reading":
-			var scene := round_index % READINGS.size()
+			var scene := (3*set_index+round_index) % READINGS.size()
 			var cards := rng.shuffle(READINGS[scene])
 			state = {"scene": scene, "cards": cards, "selected": [],
 				"answer": [cards.find(READINGS[scene][0]), cards.find(READINGS[scene][1])]}
@@ -377,12 +406,25 @@ func _trace_complete() -> bool:
 		if cell not in state.selected: return false
 	return true
 
+# Check structural readiness only. Never disclose a hidden answer before submission.
+func ready_to_check() -> bool:
+	if status != "active": return false
+	match kind:
+		"cast": return state.cast and state.choice >= 0
+		"parity": return 0 not in state.cells
+		"route": return _at_destination(state.path)
+		"memory": return state.matched.size() == state.cards.size()
+		"trace": return not state.preview and (variant == "water" or state.selected.size() == state.target.size())
+		"reading": return state.selected.size() == 2
+		"draft","numbers": return state.selected.size() == state.limit
+	return true
+
 func submit() -> Dictionary:
 	if status != "active": return _result("locked")
+	if not ready_to_check(): return _result("incomplete")
 	var solved := false
 	match kind:
 		"cast":
-			if not state.cast or int(state.choice) < 0: return _result("incomplete")
 			solved = state.choice == state.answer
 		"parity", "cycle": solved = state.cells == state.target
 		"rings": solved = state.rings == state.target
@@ -390,13 +432,10 @@ func submit() -> Dictionary:
 			solved = _at_destination(state.path)
 		"memory": solved = state.matched.size() == state.cards.size()
 		"trace":
-			if state.preview: return _result("incomplete")
 			solved = _trace_complete()
 		"reading":
-			if state.selected.size() < 2: return _result("incomplete")
 			solved = state.selected == state.answer
 		"draft","numbers":
-			if state.selected.size() < 3: return _result("incomplete")
 			solved = valid_hand(state.selected)
 		"timing": solved = state.practice or (needle() >= float(state.low) and needle() <= float(state.high))
 	if not solved: return _mistake("wrong")

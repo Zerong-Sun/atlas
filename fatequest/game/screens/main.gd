@@ -103,6 +103,7 @@ var _story_air: Atmosphere
 var _travel_air: Atmosphere
 var _south_market: Control
 var _city_table: Control
+var _parlor: Control
 var _street: Control
 var _current_event: Dictionary = {}
 var _last_modal: Control
@@ -464,6 +465,9 @@ func _build_desk() -> void:
 	links.add_theme_constant_override("separation", Metrics.xl())
 	links.add_child(Panels.index_row(Panels.translated_button("ui.books_desk", func(): _open_book())))
 	links.add_child(Panels.index_row(Panels.translated_button("ui.settings", _open_desk_settings)))
+	var games := Panels.index_row(Panels.translated_button("parlor.title", _open_parlor))
+	games.name = "FreePlay"
+	links.add_child(games)
 	opening_leaf.add_child(links)
 	_desk_intro_nodes.assign([opening_leaf])
 	_draw_card = VBoxContainer.new()
@@ -487,6 +491,14 @@ func _draw_compass(strip: Control) -> void:
 		strip.draw_colored_polygon(PackedVector2Array([mid, mid + ray.orthogonal() * 4, tip]), Palette.accent())
 		strip.draw_colored_polygon(PackedVector2Array([mid, mid - ray.orthogonal() * 4, tip]), copper)
 	strip.draw_circle(mid, 3, Palette.ink() if UiScale.high_contrast else Palette.VERMILION)
+
+
+func _open_parlor() -> void:
+	if state != null or is_instance_valid(_parlor): return
+	_parlor = preload("res://game/minigames/parlor.gd").new()
+	_parlor.db = db
+	_parlor.catalogue = divination_catalog
+	add_child(_parlor)
 
 
 func _toggle_departures() -> void:
@@ -1229,7 +1241,7 @@ func _build_map() -> void:
 	_city_table = preload("res://game/minigames/city_table.gd").new()
 	add_child(_city_table)
 	_city_view.rest_behind(_city_table)
-	_city_view.game_requested.connect(func(): _city_table.open(state,executor))
+	_city_view.game_requested.connect(func(): _city_table.open(state,executor,travel))
 	_city_table.changed.connect(func():
 		_refresh_hud()
 		_sync_city_status()
@@ -1446,6 +1458,9 @@ func _wire_dismissal() -> void:
 func _modal_entries() -> Dictionary:
 	var layers: Array = []
 	var closers: Array = []
+	if is_instance_valid(_parlor):
+		layers.append(_parlor)
+		closers.append(_parlor.close)
 	for ui in [_settings, _ending_ui, _party, _bag]:
 		if ui is Dictionary and ui.has("layer") and is_instance_valid(ui["layer"]):
 			var l: Control = ui["layer"]

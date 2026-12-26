@@ -10,6 +10,7 @@ const PEARLS := ["pearls", "tabriz-pearls"]
 const WAGES := [200, 400, 600]
 # A loaded save creates a new WorldState even if seed, city and day match.
 var _owner: WorldState
+var sheet := 0
 var trial: Trial
 var dice: Dice
 var quay: Quay
@@ -33,6 +34,22 @@ static func entry(id: String) -> String:
 static func paid_key(world: WorldState) -> String:
 	return "harbor-%s-%d" % [world.city, world.jdn]
 
+# One local purse. A cash loss costs the captain one trading day per silver.
+# Dated flags survive old save formats without adding a new world-state field.
+static func purse_days(wager: String) -> int:
+	return int(STAKES[wager]) / 100 if wager in ["small","large"] else 0
+
+static func _win_key(city_id: String, date: int, wager: String) -> String:
+	return "harbor-win-%s-%d-%s" % [city_id,date,wager]
+
+static func cash_wait(world: WorldState) -> int:
+	for wager in ["large","small"]:
+		var days := purse_days(wager)
+		for age in days:
+			if world.flags.has(_win_key(world.city,world.jdn-age,wager)):
+				return days-age
+	return 0
+
 static func available(world: WorldState, wager: String) -> bool:
 	if world.city not in Dice.LIMITS or wager not in STAKES: return false
 	if not CityLife.blocked_reason(world).is_empty(): return false
@@ -41,7 +58,7 @@ static func available(world: WorldState, wager: String) -> bool:
 	if wager in PEARLS:
 		return world.city == "ormus" and int(world.goods.get(wager, 0)) > 0 \
 			and not world.flags.has("pearl-won") and not world.flags.has("pearl-lost")
-	return world.coins >= int(STAKES[wager])
+	return cash_wait(world)==0 and world.coins >= int(STAKES[wager])
 
 func _bind(world: WorldState) -> bool:
 	if _owner != null or not CityLife.blocked_reason(world).is_empty(): return false
@@ -58,20 +75,28 @@ func start(world: WorldState, wager: String, practice_index: int = 0) -> bool:
 	dice = Dice.new(city, Rng.new(seed))
 	return true
 
-func start_quay(world: WorldState, level: int) -> bool:
+func start_quay(world: WorldState, level: int, page := 0) -> bool:
+	if page < 0 or page > Trial.Pack.SIZE: return false
 	if world.city != "kinsay" or level not in range(Quay.LEVELS.size()) or not _bind(world): return false
-	quay = Quay.new(level)
+	sheet = page
+	quay = Quay.new(level,sheet)
 	return true
 
-func start_job(world: WorldState, level: int) -> bool:
+func start_job(world: WorldState, level: int, page := 0) -> bool:
+	if page < 0 or page > Trial.Pack.SIZE: return false
 	if world.city not in Trial.JOBS or level not in range(WAGES.size()) or not _bind(world): return false
-	trial = Trial.new(Trial.JOBS[city],level,Rng.new("%s:%s:%d:%d"%[world.seed,city,day,level]))
+	sheet = page
+	var seed := "%s:%s:%d:%d"%[world.seed,city,day,level]
+	if page != 0 and Trial.JOBS[city] == "tile": seed = "mosaic:%d:%d" % [level,page]
+	trial = Trial.new(Trial.JOBS[city],level,Rng.new(seed),sheet)
 	return true
 
 static func _effect(op: String, value: Variant, reason: String) -> Dictionary:
 	return {"op": op, "value": value, "reason": reason}
 
-func settle(world: WorldState, executor: EffectExecutor, surrender := false) -> bool:
+func settle(world: WorldState, executor: EffectExecutor, surrender := false, exhibition := false) -> bool:
+	if sheet > 0 and not exhibition: return false
+	if exhibition and dice != null and stake != "practice": return false
 	if settled or _owner == null or world != _owner or world.city != city or world.jdn != day:
 		return false
 	if not CityLife.blocked_reason(world).is_empty() or (surrender and (dice == null or dice.turn == Dice.ROUNDS)):
@@ -87,6 +112,8 @@ func settle(world: WorldState, executor: EffectExecutor, surrender := false) -> 
 			if delivered:
 				effects.append(_effect("flag","delivery-%s-%d" % [city,promised],"games.dice"))
 			effects.append(_effect("flag", paid_key(world), "games.dice"))
+			if result > 0 and purse_days(stake) > 0:
+				effects.append(_effect("flag",_win_key(city,day,stake),"games.dice"))
 			if stake in PEARLS and result != 0:
 				effects.append(_effect("flag", "pearl-won" if result > 0 else "pearl-lost", "games.dice"))
 			if stake in PEARLS and result < 0:
@@ -110,6 +137,12 @@ func settle(world: WorldState, executor: EffectExecutor, surrender := false) -> 
 		if first_clear:
 			reward = WAGES[level]
 			effects.append(_effect("flag", mark, reason))
+	# The opening desk only checks the outcome. Never dispatch effects from it.
+	if exhibition:
+		first_clear = false
+		reward = 0
+		settled = true
+		return true
 	# A captain will talk after a friendly game too. A wager never gates a fact.
 	var fact := ""
 	if quay != null:

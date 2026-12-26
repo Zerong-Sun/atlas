@@ -53,6 +53,12 @@ func _play() -> void:
 	check(score.stream == first, "same table preserves the phrase")
 	score.begin("reading")
 	check(score.playing and score.stream != first and town.stream_paused, "switch to tarot")
+	check(score.outgoing.playing and score.outgoing.stream==first,"old music fades under the new take")
+	await create_timer(.45).timeout
+	check(not score.outgoing.playing and score.volume_db>-5,"previous voice ends")
+	score.begin("echo")
+	score.listen()
+	check(score.stream_paused and not score.outgoing.playing,"call has the floor")
 	panel.hide()
 	check(not score.playing and town.playing and not town.stream_paused and bed.playing, "return to port")
 	panel.queue_free()

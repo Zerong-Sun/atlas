@@ -10,6 +10,9 @@ func check(ok: bool, label: String) -> void:
 		failed = true
 
 func run() -> bool:
+	_practice_sets()
+	_purse()
+	_preview_and_rhythm()
 	_session_boundaries()
 	_job_rules()
 	_lesson_variants()
@@ -260,3 +263,112 @@ func _session_boundaries() -> void:
 	for i in [0,1,3,5]: full.trial.play(i)
 	full.trial.play(10)
 	check(full.settle(w,executor) and full.first_clear and full.reward == 0 and w.flags.has("job-echo-1"),"first clear persists even with no room for wages")
+
+func _preview_and_rhythm() -> void:
+	for city in Games.Dice.LIMITS:
+		for seed_id in 30:
+			var a := Games.Dice.new(city,Rng.new(str(seed_id)))
+			var b := Games.Dice.new(city,Rng.new(str(seed_id)))
+			for turn in 6:
+				for i in 2:
+					for ship in 3:
+						a.preview(i,ship,true)
+						a.preview(i,ship,false)
+				check(a.pair==b.pair and a.fleet==b.fleet and a.rival==b.rival,"preview is pure")
+				var flip := turn == seed_id%6
+				var predicted := a.preview(turn%2,turn%3,flip)
+				check(predicted==b.play(turn%2,turn%3,flip) and a.play(turn%2,turn%3,flip)==predicted,"preview matched")
+			check(a.preview(1,2,false)==-1,"no preview after close")
+	var echo := Games.Trial.new("echo",0,Rng.new("early"))
+	echo.play(8)
+	var beat: float = Games.Trial.BEATS[0]
+	echo.tick(beat*8.05)
+	echo.play(10)
+	echo.tick(beat*2.45)
+	for i in 3:
+		echo.play(10)
+		echo.tick(beat*2)
+	check(echo.status=="won" and echo.s.faults==1 and echo.s.errors[0]=="early","one early hit costs one fault")
+
+func _purse() -> void:
+	for wager in ["small","large"]:
+		var w := WorldState.new()
+		w.seed = "port-purse"
+		w.city = "ormus"
+		w.jdn = 2222222
+		w.goods = {"pearls":1}
+		w.coins = 1200
+		var game := Games.new()
+		check(game.start(w,wager),"cash play starts")
+		for i in 6: game.dice.play(0,i%3,false)
+		game.dice.fleet = [[1,6],[2,6],[3,6]]
+		game.dice.rival = [[1,1],[1,1],[1,1]]
+		check(game.settle(w,EffectExecutor.new()),"cash win")
+		var wait_days := Games.purse_days(wager)
+		var restored: WorldState = SaveGame.deserialize(SaveGame.serialize(w,WorldClock.new(w.jdn))).state
+		restored.jdn += wait_days-1
+		check(Games.cash_wait(restored)==1 and not Games.available(restored,"large") and not Games.available(restored,"small"),"both stakes share a purse after reload")
+		check(Games.available(restored,"practice") and Games.available(restored,"pearls"),"story and practice independent")
+		restored.city = "venice"
+		check(Games.available(restored,"small"),"other port untouched")
+		restored.city = "ormus"
+		restored.jdn += 1
+		check(Games.available(restored,wager),"purse restored on due date")
+
+func _practice_sets() -> void:
+	var count := 0
+	var executor := EffectExecutor.new()
+	for city in ["kinsay","cascar","maldive","zayton","tauris","cotan","samarcanda"]:
+		var w := WorldState.new()
+		w.city = city
+		w.seed = "practice"
+		for stage in 3:
+			for sheet in range(1,Games.Trial.Pack.SIZE+1):
+				var game := Games.new()
+				if city == "kinsay":
+					check(game.start_quay(w,stage,sheet),"practice warehouse")
+					var q := game.quay
+					for step in q.par:
+						var move := q.hint()
+						if move<0 or not q.move(move):
+							check(false,"quay hint "+str([stage,sheet,step]))
+							break
+					check(q.solved() and q.history.size()==q.par,"verified par "+str([stage,sheet]))
+				else:
+					check(game.start_job(w,stage,sheet),"practice "+city)
+					var job := game.trial
+					match job.kind:
+						"chase","reef","tile":
+							while job.status=="play" and job.history.size()<40:
+								var before := job.s.duplicate(true)
+								var a := job.next_move()
+								check(before==job.s,"route hint pure")
+								if a<0 or not job.play(a): break
+							if job.kind=="chase": check(job.s.turn==4+2*stage,"earliest catch")
+							if job.kind=="reef": check(job.s.waits==stage,"minimum waits")
+						"bid":
+							var path: String = Games.Trial.Pack.AUCTION[stage][sheet-1][1]
+							job.play(4)
+							for a in path: job.play(int(a))
+						"echo":
+							job.play(9)
+							job.tick(10)
+							for i in 8:
+								if job.rhythm[i]=="1": job.play(i)
+							job.play(10)
+						"jade":
+							for weighing in 2:
+								var group: int = roundi(job.s.possible.size()/3.0)
+								if group<1: break
+								for i in group*2:
+									job.play(job.s.possible[i])
+									if i>=group: job.play(job.s.possible[i])
+								job.play(9)
+							if not job.s.guess: job.play(10)
+							check(job.s.possible.size()==1,"unique suspect")
+							job.play(job.s.possible[0])
+					check(job.status=="won","play set "+str([city,stage,sheet]))
+				check(not game.settle(w,executor),"a practice sheet cannot draw a wage")
+				check(game.settle(w,executor,false,true) and game.reward==0 and w.coins==0 and w.flags.is_empty(),"gallery settlement")
+				count += 1
+	print("practice sheets checked ",count)

@@ -73,11 +73,10 @@ func hit(game: Trial, point: Vector2) -> int:
 
 func paint(c, game: Trial) -> void:
 	var s := game.s
-	var stage := game.level
 	var t := smoothstep(0.0,1.0,c.progress)
 	match game.kind:
 		"chase": _caravan(c,game,t)
-		"reef": _pilot(c,s,stage,game.next_tide(),t)
+		"reef": _pilot(c,s,game.depths,game.next_tide(),t)
 		"tile": _mosaic(c,game,t)
 		"bid": _auction(c,game,t)
 		"jade": _balance(c,s,t)
@@ -85,8 +84,8 @@ func paint(c, game: Trial) -> void:
 
 func _caravan(c, game: Trial, t: float) -> void:
 	var s := game.s
-	var trail: Array = Trial.TRAILS[game.level]
-	var walls: Array = Trial.WALLS[game.level]
+	var trail: Array = game.trail
+	var walls: Array = game.walls
 	label(c,42,I18n.t("jobs.trail")%[s.turn,trail.size()-1],GOLD)
 	for i in 20:
 		var p := slot(i)
@@ -118,7 +117,7 @@ func _caravan(c, game: Trial, t: float) -> void:
 	Leaf.Art.place(c,Art.prop("traveler"),Rect2(here-Vector2(28,41+7*sin(t*PI)),Vector2(56,66)))
 	label(c,399,I18n.t("jobs.road"),TEAL,16)
 
-func _pilot(c, s: Dictionary, stage: int, next: int, t: float) -> void:
+func _pilot(c, s: Dictionary, depths: Array, next: int, t: float) -> void:
 	label(c,44,I18n.t("jobs.tide")%[next,2-s.waits],GOLD)
 	for x in 7:
 		var tide := int(Trial.TIDE[(x+1+s.waits)%4])
@@ -128,7 +127,7 @@ func _pilot(c, s: Dictionary, stage: int, next: int, t: float) -> void:
 			c._text(mark.x,75,str(tide),GOLD,18)
 		for y in 3:
 			var p := sea(x+1,y)
-			var n: int = Trial.REEFS[stage][y][x]
+			var n: int = depths[y][x]
 			var rect := _channel(x+1,y)
 			var tint: Color = [Color("a5c4bd"),Color("bacaaf"),Color("ddc798"),Color("c69c72")][n]
 			c.draw_rect(rect,tint)
@@ -186,7 +185,7 @@ func _mosaic(c, game: Trial, t: float) -> void:
 		c.draw_texture_rect(Leaf.ROSE,Rect2(p-Vector2.ONE*30,Vector2.ONE*60),false)
 		c._text(p.x,p.y+6,str(i+1),INK)
 	c.draw_texture_rect(Leaf.ARROW,Rect2(28,96,65,22),false,Color("65f4ef"))
-	c.draw_texture_rect(Leaf.ARROW,Rect2(427,96+112*(Trial.ROUTES[game.level].back()/3),65,22),false)
+	c.draw_texture_rect(Leaf.ARROW,Rect2(427,96+112*(game.ribbon.back()/3),65,22),false)
 	label(c,412,I18n.t("jobs.ribbon"),INK,15)
 
 func _auction(c, game: Trial, t: float) -> void:
@@ -206,6 +205,8 @@ func _auction(c, game: Trial, t: float) -> void:
 		var b := int(lot[0])
 		var text := I18n.t("jobs.open")%[b+lot[1],b+lot[2]] if s.checked else I18n.t("jobs.seal")%[b-1,b+1,b+1,b+5]
 		label(c,340,text,TEAL,17)
+		if not s.checked:
+			label(c,315,I18n.t("parlor.bidbase")%[b,I18n.t("parlor.rich" if lot[2]>=3 else "parlor.poor")],INK,15)
 	if not s.last.is_empty(): label(c,391,I18n.t("jobs.trade")%s.last,INK,15)
 
 # Positive canvas rotation lowers the right pan (positive Y is down).
@@ -217,7 +218,10 @@ func _balance(c, s: Dictionary, t: float) -> void:
 	label(c,39,I18n.t("jobs.scale")%[2-s.weighs,s.possible.size()],GOLD)
 	var reading: bool = not s.recent.is_empty() and not s.pans.has(1) and not s.pans.has(2)
 	var mid := Vector2(260,80)
-	var angle := beam_angle(s.recent[1] if reading else 0,t)
+	var past: bool = not previous.get("recent",[]).is_empty() and not previous.pans.has(1) and not previous.pans.has(2)
+	var before := beam_angle(previous.recent[1] if past else 0,1)
+	var after := beam_angle(s.recent[1] if reading else 0,1)
+	var angle := lerpf(before,after,t+.10*sin(t*TAU))
 	var base := Transform2D.IDENTITY.scaled(c.size/Vector2(520,436))
 	c.draw_set_transform_matrix(base*Transform2D(angle,mid))
 	Leaf.relief(c,BEAM,Rect2(-164,-16,328,32))
@@ -255,7 +259,7 @@ func _drums(c, game: Trial) -> void:
 		c._text(x,115,str(i+1),INK,16)
 		for row in 2:
 			var p := _drum(i,row)
-			var on: bool = (Trial.RHYTHMS[game.level][i] == "1" and shown) if row == 0 else i in s.hits
+			var on: bool = (game.rhythm[i] == "1" and shown) if row == 0 else i in s.hits
 			var active: bool = s.beat == i+row*8 and (not s.manual or call) and game.status == "play"
 			var lift := 4.0 if active and not Motion.reduce_motion else 0.0
 			Leaf.relief(c,DRUM,Rect2(p-Vector2.ONE*26,Vector2.ONE*52),lift)
@@ -263,6 +267,9 @@ func _drums(c, game: Trial) -> void:
 			if on:
 				var token := Art.prop("sun" if row == 0 else "wood")
 				c.draw_texture_rect(token,Rect2(p-Vector2(15,18+lift),Vector2.ONE*30),false)
+			if row == 1 and (s.errors.has(i) or s.offbeat.has(i)):
+				c.draw_line(p-Vector2(10,10),p+Vector2(10,10),Palette.RED,3,true)
+				c.draw_line(p+Vector2(10,-10),p+Vector2(-10,10),Palette.RED,3,true)
 			if active: c.draw_arc(p,29,0,TAU,36,Palette.RED,3,true)
 	if game.status == "play" and s.clock >= 0 and not (s.manual and not call) and not Motion.reduce_motion:
 		var x := 28+58*fposmod(s.clock/Trial.BEATS[game.level],8.0)

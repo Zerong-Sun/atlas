@@ -43,7 +43,11 @@ func _run() -> void:
 			var ground = board.get_node("PaintedGround")
 			_ok(ground.texture == Art.scene(engine.config) and ground.mouse_filter == Control.MOUSE_FILTER_IGNORE, "regional surface "+method)
 			_ok(view._mentor.portrait.material is ShaderMaterial, "portrait mask "+method)
-			_ok(view._mentor.portrait.texture != null, "portrait " + method)
+			var figure = view._mentor.figure
+			_ok(figure.visible and figure.port == view._mentor.mentor_id, "teacher seated "+method)
+			var skeleton: Skeleton3D = figure.actor.find_child("*Skeleton*",true,false)
+			_ok(skeleton != null and skeleton.get_bone_count() == 12, "teacher skeleton "+method)
+			_ok(figure.player.has_animation("Explain") and figure.player.has_animation("Encourage"), "teacher responses "+method)
 			_ok(Art.prop(Art.instrument(engine.config)) != null, "instrument " + method)
 			_ok(main._lesson_ui._frame.scene != null, "scene " + method)
 			_ok(not view._dialogue.text.contains("lesson."), "translated dialogue " + locale + method)
@@ -53,10 +57,17 @@ func _run() -> void:
 			view._mentor.talk()
 			_ok(conversation != view._dialogue.text, "talk alternates " + method)
 			view._mentor.inspect()
+			_ok(figure.player.current_animation == "Explain","inspect gestures "+method)
+			if OS.get_environment("FQ_TEACHERS")=="1" and locale=="zh" and DisplayServer.get_name()!="headless":
+				figure.player.seek(.5,true)
+				await RenderingServer.frame_post_draw
+				DirAccess.make_dir_recursive_absolute("res://build/playtest/teachers")
+				_ok(root.get_texture().get_image().save_png("res://build/playtest/teachers/"+method+".png")==OK, "teacher shot")
 			_ok(engine.moves == moves and not engine.assisted, "conversation has no puzzle side effects")
 			# Readable feedback remains available with all decorative motion disabled.
 			Motion.reduce_motion = true
 			view._mentor.react("tease", true)
+			_ok(not figure.visible and not figure.player.is_playing() and view._mentor.portrait.texture != null,"quiet portrait "+method)
 			_ok(view._dialogue.visible_characters == -1, "reduced motion reveals dialogue immediately")
 			view._mentor.respond("wrong", "submit", 2, 0, "active")
 			_ok(view._mentor._last_mood == "support", "repeat mistakes switch to support")

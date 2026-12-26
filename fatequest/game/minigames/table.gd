@@ -33,7 +33,9 @@ var selected := 0
 var flip := false
 const Die = preload("res://game/minigames/die_art.gd")
 const Plates = preload("res://game/minigames/plates.gd")
-const DELIVERY_END := .452
+const DELIVERY_END := .56
+signal landed
+var awaiting_landing := false
 var progress := 1.0
 var action := ""
 var flights: Array = []
@@ -64,11 +66,17 @@ func _highlight(id: int) -> void:
 	mouse_default_cursor_shape = CURSOR_POINTING_HAND if id >= 0 else CURSOR_ARROW
 	queue_redraw()
 
+func _land() -> void:
+	if not awaiting_landing: return
+	awaiting_landing = false
+	landed.emit()
+
 func stop_motion() -> void:
 	if _motion: _motion.kill()
 	flights.clear()
 	action = ""
 	progress = 1.0
+	_land()
 	queue_redraw()
 
 func animate(kind: String, duration: float) -> void:
@@ -83,6 +91,7 @@ func animate(kind: String, duration: float) -> void:
 
 func _advance(t: float) -> void:
 	progress = t
+	if t >= DELIVERY_END: _land()
 	queue_redraw()
 
 func deliver(ship: int, reply: int, index: int) -> void:
@@ -91,9 +100,11 @@ func deliver(ship: int, reply: int, index: int) -> void:
 		var lane := reply if row == 0 else ship
 		var hold: Array = game.dice.rival[lane] if row == 0 else game.dice.fleet[lane]
 		var source := 1-index if row == 0 else index
-		flights.append({"from":Vector2(206+108*source,367),"lane":lane,"face":hold.back(),
+		flights.append({"from":Vector2(206+108*source,361 if row == 1 else 367),"lane":lane,"face":hold.back(),
 			"to":Vector2(78+156*lane+52*(hold.size()-1),103+122*row)})
-	animate("load",.28 if game.dice.pair.is_empty() else .62)
+	awaiting_landing = not game.dice.pair.is_empty()
+	animate("load",.36 if not awaiting_landing else .65)
+	if progress >= DELIVERY_END: _land()
 
 func _text(x: float, y: float, copy: String, color := INK, pt := 17) -> void:
 	draw_string(get_theme_default_font(), Vector2(x - 80, y), copy, HORIZONTAL_ALIGNMENT_CENTER, 160, pt, color)
@@ -104,14 +115,7 @@ func _die(center: Vector2, n: int, side: float, face: Color) -> void:
 		draw_texture_rect(Leaf.ROSE,r.grow(-5),false,Color(1,1,1,.28))
 		return
 	Leaf.relief(self,Leaf.BONE,r,0,face)
-	var dots := []
-	if n % 2: dots.append(Vector2.ZERO)
-	if n >= 2: dots.append_array([Vector2(-1,-1),Vector2(1,1)])
-	if n >= 4: dots.append_array([Vector2(-1,1),Vector2(1,-1)])
-	if n == 6: dots.append_array([Vector2.LEFT, Vector2.RIGHT])
-	for d: Vector2 in dots:
-		draw_circle(center + d*side*.244 - Vector2(0,3),side*.082,Palette.RED if n in [1,4] else INK,true,-1,true)
-		draw_circle(center + d*side*.244 - Vector2(0,3),side*.030,Color("ddb77c"),true,-1,true)
+	Die.stamp(self,r,n)
 
 func delivering() -> bool:
 	if action != "load" or game == null or game.dice == null: return false
@@ -140,12 +144,10 @@ func _draw() -> void:
 	for i in 3:
 		var x := 104 + 156*i
 		var limit := int(dice.limits[i])
-		var lift := 3.0 if hover == i and not Motion.reduce_motion else 0.0
 		var column := Rect2(x-70,28,140,272)
-		Leaf.relief(self,HULL,column,lift,Color.WHITE if hover != i else Color("fff9ce"))
+		Leaf.relief(self,HULL,column,0,Color.WHITE if hover != i else Color("fff9ce"))
 		if promised == i:
 			var rim := column.grow(2)
-			rim.position.y -= lift
 			draw_rect(rim,Color("86501b"),false,4)
 			draw_rect(rim,Color("f6ca56"),false,2)
 			draw_texture_rect(Leaf.ROSE,Rect2(x-17,9,34,34),false)
@@ -160,7 +162,11 @@ func _draw() -> void:
 				_die(Vector2(x-26+j*52,y), hold[j] if j < hold.size() else 0, 43, Color("ffe0a1") if row == 0 else BONE)
 			var who := I18n.t("games.rival" if row == 0 else "games.you")
 			_text(x,y+48,"%s  %d%s" % [who,n," → 0" if n > limit else (" ✓" if n == limit and hold.size() == 2 else "")],tint)
-		Leaf.Art.place(self,SHIPS[game.city],Rect2(x-53,153,106,46))
+		if not in_flight and dice.turn < 6 and dice.fleet[i].size()==2 and dice.rival[i].size()==2:
+			var result := signi(dice.value(dice.fleet[i],i)-dice.value(dice.rival[i],i))
+			_text(x,181,I18n.t("games."+["ship_loss","ship_tie","ship_win"][result+1]),[RED,INK,SEA][result+1],17)
+		else:
+			Leaf.Art.place(self,SHIPS[game.city],Rect2(x-53,153,106,46))
 		if dice.turn == 6 and not in_flight:
 			var diff := dice.value(dice.fleet[i],i)-dice.value(dice.rival[i],i)
 			_text(x,366,I18n.t("games."+["ship_loss","ship_tie","ship_win"][signi(diff)+1]), [RED,INK,SEA][signi(diff)+1],22)
@@ -168,7 +174,7 @@ func _draw() -> void:
 		var time := progress if dice.turn == 6 else progress/DELIVERY_END
 		for row in 2:
 			var f: Dictionary = flights[row]
-			var t := clampf((time-.17*(1-row))/.83,0,1)
+			var t := clampf((time-.28*(1-row))/.72,0,1)
 			var pos: Vector2 = f.from.lerp(f.to,smoothstep(0.0,1.0,t))
 			pos.y -= 36*4*t*(1-t)
 			_die(pos,f.face,lerpf(68,43,t),Color("ffe0a1") if row == 0 else BONE)
@@ -186,7 +192,7 @@ func _draw() -> void:
 			var rolling := action == "roll" or action == "load" or (action == "flip" and chosen)
 			if rolling and progress < 1.0:
 				var t := inverse_lerp(DELIVERY_END,1.0,progress) if action == "load" else progress
-				Die.roll(self,p,62,face,BONE if chosen else Color("ffe0a1"),t,2*i-1,action == "flip")
+				Die.roll(self,p-Vector2(0,6*(1.0 if action == "flip" else smoothstep(0,1,t)) if chosen else 0),68,face,BONE if chosen else Color("ffe0a1"),t,2*i-1,action == "flip")
 			else:
 				var height := 6.0 if chosen else 0.0
 				if action == "select" and chosen: height *= smoothstep(0,1,progress)

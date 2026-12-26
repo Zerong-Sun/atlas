@@ -2,6 +2,7 @@ extends RefCounted
 
 ## Six local jobs. Everything here is a table simulation, including auction
 ## tokens. Only CityGames.settle may award the one-time wage.
+const Pack = preload("res://core/minigames/practice_pack.gd")
 const JOBS := {"cascar":"chase","tauris":"bid","zayton":"echo","maldive":"reef","samarcanda":"tile","cotan":"jade"}
 const WALLS := [[7,3,17],[2,12,16,3],[3,11,16,6,13]]
 const TRAILS := [[4,9,14,19,18,13,8],[4,9,8,13,14,19,18,17],[4,9,8,7,12,17,18,19,14]]
@@ -21,6 +22,11 @@ const LOTS := [[[4,0,4],[5,1,2],[4,-1,3]],[[4,1,4],[6,0,4],[3,1,1],[4,-1,3]],
 	[[3,1,2],[5,-1,3],[4,1,5],[6,0,1],[4,0,5]]]
 const CREDIT := [11,12,17]
 const GOALS := [3,5,7]
+var walls: Array
+var trail: Array
+var depths: Array
+var rhythm: String
+var ribbon: Array
 var level: int
 var kind: String
 var s: Dictionary
@@ -29,20 +35,26 @@ var status := "play"
 var solution := []
 var genuine := -1
 
-func _init(job: String, stage: int, rng: Rng) -> void:
+func _init(job: String, stage: int, rng: Rng, sheet := 0) -> void:
 	kind = job
 	level = stage
+	var page := sheet-1
+	walls = WALLS[level] if sheet == 0 else Pack.CHASE[level][page][0]
+	trail = TRAILS[level] if sheet == 0 else Pack.CHASE[level][page][1]
+	depths = REEFS[level] if sheet == 0 else Pack.REEF[level][page][0]
+	rhythm = RHYTHMS[level] if sheet == 0 else Pack.RHYTHMS[level][page]
+	ribbon = ROUTES[level] if sheet == 0 else ROUTES[(level+sheet)%ROUTES.size()]
 	match job:
 		"chase": s = {"pos":15,"turn":0,"sprint":true}
 		"reef": s = {"lane":1,"leg":0,"waits":0}
 		"bid":
-			s = {"lots":rng.shuffle(LOTS[level]),"turn":0,"profit":0,"cash":CREDIT[level],
+			s = {"lots":rng.shuffle(LOTS[level]) if sheet == 0 else Pack.AUCTION[level][page][0],"turn":0,"profit":0,"cash":CREDIT[level],
 				"checked":false,"last":[]}
 		"echo":
-			s = {"clock":-1.0,"beat":-1,"hits":[],"faults":0,"manual":false}
+			s = {"clock":-1.0,"beat":-1,"hits":[],"faults":0,"manual":false,"offbeat":{},"errors":{}}
 		"tile":
 			s = {"tiles":[],"turns":0,"budget":2-level}
-			var path: Array = ROUTES[level]
+			var path: Array = ribbon
 			for i in 9:
 				var at := path.find(i)
 				var prev := int(path[at-1])-i if at > 0 else -1
@@ -50,12 +62,12 @@ func _init(job: String, stage: int, rng: Rng) -> void:
 				var mask := (1 << [-3,1,3,-1].find(prev)) | (1 << [-3,1,3,-1].find(after))
 				solution.append(mask)
 				var turns := rng.next_int(2 if mask in [5,10] else 4) if i <= 4+2*level else 0
-				if i == 0: turns = 1
+				if i == 0: turns = 1 if sheet == 0 else 1+page%3
 				s.tiles.append(rotate(mask,4-turns))
 				s.budget += turns
 		"jade":
 			var count: int = [4,6,9][stage]
-			genuine = rng.next_int(count)
+			genuine = (rng.next_int(count)+sheet)%count
 			s = {"pans":[],"weighs":0,"recent":[],"guess":false,"possible":range(count)}
 			s.pans.resize(count)
 			s.pans.fill(0)
@@ -79,12 +91,14 @@ func connected() -> Array:
 	return trail
 
 func destination(action: int) -> int:
-	if action == 4: return s.pos
-	if action not in range(9) or (action > 4 and not s.sprint): return -1
-	var pos := int(s.pos)
+	return _destination(s.pos,s.sprint,action)
+
+func _destination(pos: int, sprint: bool, action: int) -> int:
+	if action == 4: return pos
+	if action not in range(9) or (action > 4 and not sprint): return -1
 	for i in (2 if action > 4 else 1):
 		var next := pos+int(STEPS[action%5])
-		if next not in range(20) or next in WALLS[level] or absi(next%5-pos%5)>1: return -1
+		if next not in range(20) or next in walls or absi(next%5-pos%5)>1: return -1
 		pos = next
 	return pos
 
@@ -106,8 +120,8 @@ func play(action: int) -> bool:
 			s.pos = dest
 			if action > 4: s.sprint = false
 			s.turn += 1
-			if dest == TRAILS[level][s.turn]: status = "won"
-			elif s.turn == TRAILS[level].size()-1: status = "escaped"
+			if dest == trail[s.turn]: status = "won"
+			elif s.turn == trail.size()-1: status = "escaped"
 		"reef":
 			if action not in range(4): return false
 			if action == 3:
@@ -118,7 +132,7 @@ func play(action: int) -> bool:
 				var lane := int(s.lane)+action-1
 				if lane not in range(3): return false
 				history.append(s.duplicate(true))
-				if REEFS[level][lane][s.leg] > next_tide(): status = "stranded"
+				if depths[lane][s.leg] > next_tide(): status = "stranded"
 				s.lane = lane
 				s.leg += 1
 				if status == "play" and s.leg == 7: status = "won"
@@ -128,7 +142,7 @@ func play(action: int) -> bool:
 			s.tiles[action] = rotate(s.tiles[action])
 			s.turns += 1
 			var path := connected()
-			if path.size() == 9 and path.back() == ROUTES[level].back() and (s.tiles[path.back()] & 2):
+			if path.size() == 9 and path.back() == ribbon.back() and (s.tiles[path.back()] & 2):
 				status = "won"
 			elif s.turns >= s.budget: status = "cracked"
 		"bid": return _auction(action)
@@ -197,7 +211,11 @@ func _answer(action: int) -> bool:
 		if action != 10 or s.beat < 8: return false
 		var i := int(s.beat)-8
 		var error := absf(s.clock/BEATS[level]-s.beat-.5)
-		if error > .35 or i in s.hits: s.faults += 1
+		if i in s.hits or s.offbeat.has(i):
+			s.faults += 1
+			s.errors[i] = "twice"
+		elif error > .35:
+			s.offbeat[i] = "early" if s.clock/BEATS[level] < s.beat+.5 else "late"
 		else: s.hits.append(i)
 	return true
 
@@ -211,5 +229,54 @@ func tick(delta: float) -> void:
 
 func _grade() -> void:
 	for i in 8:
-		if (i in s.hits) != (RHYTHMS[level][i] == "1"): s.faults += 1
+		var expected: bool = rhythm[i] == "1"
+		# An off-centre hit is one fault, never a second charge for a missing hit.
+		if s.offbeat.has(i) or (i in s.hits) != expected:
+			s.faults += 1
+			s.errors[i] = s.offbeat.get(i,"hear") if expected else "rest"
 	status = "won" if s.faults <= (0 if s.manual else 1) else "miss"
+
+# Breadth-first search from this exact position. The first move is all the
+# player sees. Neither preview nor backtracking can change the game state.
+func next_move() -> int:
+	if status != "play": return -1
+	if kind == "tile":
+		var need := 0
+		var first := -1
+		for i in ribbon:
+			var mask := int(s.tiles[i])
+			if mask != solution[i] and first < 0: first = i
+			while mask != solution[i]:
+				mask = rotate(mask)
+				need += 1
+		return first if s.turns+need <= s.budget else -1
+	if kind not in ["chase","reef"]: return -1
+	var start := Vector3i(s.pos,s.turn,int(s.sprint)) if kind == "chase" else Vector3i(s.lane,s.leg,s.waits)
+	var queue := [start]
+	var first := {start:-1}
+	var cursor := 0
+	while cursor < queue.size():
+		var at: Vector3i = queue[cursor]
+		cursor += 1
+		for a in (9 if kind == "chase" else 4):
+			var next := at
+			var choice: int = a if at == start else first[at]
+			if kind == "chase":
+				next.x = _destination(at.x,at.z == 1,a)
+				if next.x < 0: continue
+				if a > 4: next.z = 0
+				next.y += 1
+				if next.x == trail[next.y]: return choice
+				if next.y == trail.size()-1: continue
+			elif a == 3:
+				if at.z == 2: continue
+				next.z += 1
+			else:
+				next.x += a-1
+				if next.x not in range(3) or depths[next.x][at.y] > TIDE[(at.y+at.z+1)%4]: continue
+				next.y += 1
+				if next.y == 7: return choice
+			if not first.has(next):
+				queue.append(next)
+				first[next] = choice
+	return -1

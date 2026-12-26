@@ -122,6 +122,8 @@ func _run() -> void:
 		check(table.model.settled and main.state.coins == 2000,"practice settles without cost")
 		press("Again")
 		press("large")
+		check(table.actions.get_node("Reserve").text.contains(Panels.money(800)),"remaining silver before confirmation")
+		await shot("reserve-"+locale)
 		press("Cancel")
 		check(main.state.coins == 2000,"cancel")
 		await click_button(table.actions.find_child("small",true,false))

@@ -92,7 +92,7 @@ func setup(config: Dictionary, rng: Rng) -> void:
 	_mentor.setup(config)
 	_feedback = _label(_t("ready"))
 	_feedback.custom_minimum_size.y = 22
-	content.add_child(_feedback)
+	add_child(_feedback)
 	_toolbar = HFlowContainer.new()
 	_toolbar.add_theme_constant_override("h_separation", 8)
 	_toolbar.add_theme_constant_override("v_separation", 6)
@@ -131,7 +131,7 @@ func _button(parent: Node, text: String, action: String, index: int = 0) -> Butt
 	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	button.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	button.tooltip_text = text
-	button.disabled = engine.status != "active" and action not in ["retry", "leave", "continue"]
+	button.disabled = engine.status != "active" and action not in ["retry", "leave", "continue", "fresh"]
 	if _hint.get("action", "") == action and int(_hint.get("index", 0)) == index:
 		button.set_meta("primary_action", true)
 		Panels.style_button(button)
@@ -156,6 +156,77 @@ func _grid(columns: int) -> GridContainer:
 	_controls.add_child(grid)
 	return grid
 
+func _p(key: String) -> String:
+	return I18n.t("parlor."+key)
+
+func _progress_note() -> String:
+	var s: Dictionary = engine.state
+	match engine.kind:
+		"cast":
+			if not s.cast: return _t("cast")
+			if s.choice >= 0: return _t("submit")
+			if engine.variant != "blocks":
+				return "%d + %d + %d" % [2+s.coins[0],2+s.coins[1],2+s.coins[2]]
+		"parity": return _p("fill") % [4-s.cells.count(0),4]
+		"rings","cycle":
+			var cells: Array = s.rings if engine.kind == "rings" else s.cells
+			var same := 0
+			for i in cells.size():
+				if cells[i] == s.target[i]: same += 1
+			return _p("aligned") % [same,cells.size()]
+		"route":
+			if engine.ready_to_check(): return _p("ready")
+			if engine._next_stop(s.path) < 0: return _p("stop")
+		"trace","memory":
+			if s.preview: return _t("hide")
+			if engine.kind == "memory": return _p("matched") % (s.matched.size()/2)
+			if engine.variant == "water": return _p("unlit") % s.selected.size()
+			return _p("chosen") % [s.selected.size(),s.target.size()]
+		"reading","numbers","draft": return _p("chosen") % [s.selected.size(),s.get("limit",2)]
+	return ""
+
+func _explain() -> String:
+	var s: Dictionary = engine.state
+	match engine.kind:
+		"cast":
+			var observed: String
+			if engine.variant == "blocks":
+				observed = _t("flat" if s.coins[0] == 0 else "curved")+" + "+_t("flat" if s.coins[1] == 0 else "curved")
+			else:
+				observed = "%d + %d + %d = %d" % [2+s.coins[0],2+s.coins[1],2+s.coins[2],s.get("original",s.answer)]
+			return observed+"  ≠  "+_cast_option(s.choice)
+		"timing":
+			return "%s %.1f%%   ·   %s %.1f–%.1f%%" % [_t("current"),engine.needle()*100,_t("goal"),s.low*100,s.high*100]
+		"parity","rings","cycle":
+			var cells: Array = s.rings if engine.kind == "rings" else s.cells
+			for i in cells.size():
+				if cells[i] != s.target[i]: return _p("retry") % (i+1)
+		"trace":
+			if engine.variant == "water": return _p("unlit") % s.selected.size()
+			var count := 0
+			for cell in s.selected:
+				if cell in s.target: count += 1
+			return _p("trace") % count
+		"numbers":
+			var total := 0
+			for i in s.selected: total += s.values[i]
+			if engine.variant == "remainders":
+				return "%s (%d, %d)   ·   %s (%d, %d)" % [_t("current"),(total-1)%8+1,(total-1)%6+1,_t("goal"),s.upper,s.moving]
+			return _p("sum") % [total,absi(s.target-total)]
+		"draft":
+			if engine.variant == "story":
+				var labels: Array = _board.symbol_labels()
+				var needed: int = s.start
+				for i in s.selected.size():
+					var card: Array = s.cards[s.selected[i]]
+					if card[0] != needed: return _p("retry") % (i+1)+"  "+_t("expect") % labels[needed]
+					needed = card[1]
+				return "%s %s   ·   %s %s" % [_t("current"),labels[needed],_t("goal"),labels[s.end]]
+			var totals: Array = engine.totals()
+			for i in totals.size():
+				if totals[i] != s.target[i]: return _p("symbols") % (i+1)
+	return _t("wrong")
+
 func _render() -> void:
 	var focused := get_viewport().gui_get_focus_owner()
 	var focus_action := String(focused.get_meta("challenge_action", "")) if focused != null else ""
@@ -164,13 +235,18 @@ func _render() -> void:
 	_clear(_toolbar)
 	var s: Dictionary = engine.state
 	_progress.text = _t("progress") % [mini(engine.round_index + 1, int(engine.config.rounds)), int(engine.config.rounds), maxi(0, int(engine.config.lives) - engine.mistakes), engine.moves]
+	if engine.status == "active":
+		var note := _progress_note()
+		if not note.is_empty(): _progress.text += "    ·    " + note
 	if engine.status == "passed":
 		_feedback.text = _t("complete") % ["★".repeat(engine.stars()) + "☆".repeat(3 - engine.stars()), _t("assisted" if engine.assisted else "unassisted")]
 		if engine.kind == "reading":
-			_controls.add_child(_label(I18n.t("reading.farewell")))
+			_controls.add_child(_label(I18n.t("reading.farewell") if engine.records[0].scene==0 else _p("farewell")))
 			for record: Dictionary in engine.records:
 				_controls.add_child(_label(I18n.t("reading.why%d" % record.scene)))
 		_button(_controls, _t("continue"), "continue")
+		if engine.config.get("free_play",false):
+			_button(_toolbar,_p("chapter" if engine.kind=="reading" else "light"),"fresh")
 		_button(_toolbar, _t("retry"), "retry")
 		_button(_toolbar, _t("leave"), "leave")
 		set_process(false)
@@ -244,7 +320,13 @@ func _render() -> void:
 				if slot >= 0: title = "%d · %s" % [slot+1,title]
 				var button := _button(grid,title,"cell",i)
 				button.disabled = engine.status != "active" or (slot < 0 and s.selected.size() == 2)
-			_button(_controls,I18n.t("reading.ask"),"ask")
+			var tools := _grid(2)
+			_button(tools,I18n.t("reading.ask"),"ask")
+			_button(tools,_p("fold" if _board.examined>=0 else "look"),"look")
+			if _board.examined>=0:
+				_button(tools,_p("prev"),"prev")
+				_button(tools,_p("next"),"next")
+				_controls.add_child(_label(_p("detail%d"%s.cards[_board.examined])))
 			if not engine.records.is_empty():
 				_controls.add_child(_label(I18n.t("reading.why%d" % engine.records.back().scene)))
 		"draft":
@@ -278,16 +360,26 @@ func _render() -> void:
 		"timing":
 			_controls.add_child(_label(_t("practice") if s.practice else _t("timing_rule")))
 	_submit_button = _button(_toolbar, _t("steady" if engine.kind == "timing" else "submit"), "submit")
+	_submit_button.disabled = not engine.ready_to_check()
 	if engine.kind not in ["memory", "cast", "timing"]:
 		_button(_toolbar, _t("undo"), "undo").disabled = engine.history.is_empty() or engine.status != "active"
 	_button(_toolbar, _t("hint"), "hint")
 	_button(_toolbar, _t("retry"), "retry")
 	_button(_toolbar, _t("leave"), "leave")
-	if engine.status == "failed": _feedback.text = _t("failed")
+	if engine.status == "failed":
+		if engine.config.get("free_play",false): _button(_toolbar,_p("light"),"fresh")
+		_feedback.text = _t("failed")+"  "+_feedback.text
 	_board.queue_redraw()
 	set_process(engine.kind == "timing" and engine.status == "active")
 	if not _focus(focus_action, focus_index):
-		_focus("retry" if engine.status == "failed" else ("hide" if engine.kind in ["memory", "trace"] and s.get("preview", false) else "submit"), 0)
+		if engine.status == "failed": _focus("retry",0)
+		elif s.get("preview",false): _focus("hide",0)
+		elif engine.kind == "cast" and not s.cast: _focus("cast",0)
+		elif not _focus("submit",0):
+			for button in _controls.find_children("*","Button",true,false):
+				if not button.disabled:
+					button.grab_focus()
+					break
 
 func _focus(action: String, index: int) -> bool:
 	for parent in [_controls, _toolbar]:
@@ -307,6 +399,13 @@ func _find_button(parent: Node, action: String, index: int) -> Button:
 
 func _act(action: String, index: int = 0) -> void:
 	if _confirmed: return
+	if engine.kind=="reading" and action in ["look","next","prev"]:
+		if engine.status!="active": return
+		if action=="look": _board.examined = index if _board.examined<0 else -1
+		elif _board.examined>=0: _board.examined = posmod(_board.examined+(1 if action=="next" else -1),4)
+		_render()
+		_focus(action,0)
+		return
 	if action == "ask" and engine.kind == "reading":
 		_speak(I18n.t("reading.clue%d" % engine.state.scene),"inspect")
 		return
@@ -320,16 +419,23 @@ func _act(action: String, index: int = 0) -> void:
 		set_process(false)
 		abandoned.emit(engine.mistakes > 0)
 		return
+	_board.examined = -1
 	_hint = {}
 	var previous: Dictionary = engine.state.duplicate(true)
 	var result: Dictionary
-	if action == "retry":
+	if action == "fresh":
+		if not engine.config.get("free_play",false) or engine.status=="active": return
+		engine.next_set()
+		action = "retry"
+		result = {"code":"ready"}
+	elif action == "retry":
 		engine.retry()
 		result = {"code": "ready"}
 	elif action == "submit": result = engine.submit()
 	else: result = engine.act(action, index)
 	var code := String(result.get("code", "changed"))
 	_feedback.text = _t("undo_done" if code == "undo" else code)
+	if code == "wrong": _feedback.text = _explain()
 	if engine.kind == "reading" and code == "wrong":
 		var key := "next" if previous.selected[0] == previous.answer[0] else "wrong"
 		_feedback.text = I18n.t("reading.%s%d" % [key,previous.scene])
@@ -365,6 +471,9 @@ func _process(delta: float) -> void:
 func _board_action(action: String, index: int) -> void:
 	# The illustrated surface and accessible buttons share the same legal gate.
 	if _confirmed or engine.status != "active": return
+	if engine.kind=="reading" and action=="look":
+		_act(action,index)
+		return
 	var button := _find_button(self, action, index)
 	if button != null: _act(action, index)
 
@@ -384,10 +493,10 @@ func _speak(text: String, mood: String) -> void:
 		text += " " + (_rules.text if engine.variant in ["story","water","gates","moving","palaces","remainders"] else I18n.t("lesson.stage.tip_%s" % engine.kind))
 	_dialogue.text = text if mood == "inspect" and engine.kind == "reading" else _mentor.line("name") + " · " + text
 	_dialogue.visible_characters = -1
-	if not Motion.reduce_motion:
+	if not Motion.reduce_motion and mood not in ["inspect","support","hint"]:
 		_dialogue.visible_characters = 0
 		_dialogue_tween = create_tween()
-		_dialogue_tween.tween_property(_dialogue, "visible_characters", _dialogue.get_total_character_count(), minf(1.3, text.length() * 0.018))
+		_dialogue_tween.tween_property(_dialogue, "visible_characters", _dialogue.get_total_character_count(), minf(.62, text.length() * 0.014))
 
 func _dialogue_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed:

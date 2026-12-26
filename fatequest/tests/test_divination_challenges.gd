@@ -18,10 +18,12 @@ func run() -> bool:
 		_check(lesson.has("challenge"), "live lesson has challenge: " + lesson.method)
 		if not lesson.has("challenge"): continue
 		coverage[lesson.challenge.kind] = true
-		for seed_index in 8:
+		for seed_index in 16:
 			var game = Challenge.new()
 			var rng := Rng.new("challenge-test:%s:%d" % [lesson.method, seed_index])
 			_check(game.configure(lesson.challenge, rng), "configuration: " + lesson.method)
+			if seed_index>=8:
+				for i in range(seed_index-7): game.next_set()
 			var initial: Dictionary = game.state.duplicate(true)
 			if game.kind == "draft":
 				for pair in initial.cards:
@@ -29,6 +31,8 @@ func run() -> bool:
 					if game.variant != "story": _check(pair[0] <= pair[1],"no equivalent reversed faces")
 			var twin = Challenge.new()
 			twin.configure(lesson.challenge, rng)
+			if seed_index>=8:
+				for i in range(seed_index-7): twin.next_set()
 			_check(game.state == twin.state, "deterministic generation: " + lesson.method)
 			_check(game.act("bad-operation", -1).code == "illegal" and game.state == initial, "invalid action is inert")
 			# Exercise actual transitions to completion for every method and seed.

@@ -49,25 +49,32 @@ func _estimate(hold: Array, lane: int, against: Array) -> int:
 		score += cargo + 10 * signi(cargo - other)
 	return score
 
-func _respond(die: int) -> int:
+func _respond(die: int, against: Array) -> int:
 	var best := -1
 	var gain := -10000
 	for i in 3:
 		var hold: Array = rival[i]
 		if hold.size() == 2: continue
-		var change := _estimate(hold + [die], i, fleet[i]) - _estimate(hold, i, fleet[i])
+		var change := _estimate(hold + [die], i, against[i]) - _estimate(hold, i, against[i])
 		if change > gain:
 			best = i
 			gain = change
 	return best
 
-func play(index: int, lane: int, flip: bool) -> int:
+# Preview and commitment use the same public positions. Never advance the dice stream here.
+func preview(index: int, lane: int, flip: bool) -> int:
 	if turn >= ROUNDS or index not in [0, 1] or lane not in range(3) \
 			or fleet[lane].size() == 2 or (flip and flipped):
 		return -1
+	var after := fleet.duplicate()
+	after[lane] = fleet[lane] + [7 - pair[index] if flip else pair[index]]
+	return _respond(pair[1-index],after)
+
+func play(index: int, lane: int, flip: bool) -> int:
+	var destination := preview(index,lane,flip)
+	if destination < 0: return -1
 	fleet[lane].append(7 - pair[index] if flip else pair[index])
 	flipped = flipped or flip
-	var destination := _respond(pair[1 - index])
 	rival[destination].append(pair[1 - index])
 	turn += 1
 	if turn < ROUNDS: _roll()

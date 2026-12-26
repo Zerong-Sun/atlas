@@ -6,11 +6,11 @@ const Art = preload("res://game/ui/lesson_art.gd")
 var reading := false
 var mentor_id := "zhou"
 var portrait: TextureRect
+var figure := preload("res://game/minigames/opponent.gd").new()
 var mood: Label
 var _tween: Tween
 var _chat_count := 0
 var _last_mood := ""
-var _phase := 0.0
 
 func setup(config: Dictionary) -> void:
 	reading = config.kind == "reading"
@@ -33,13 +33,14 @@ func setup(config: Dictionary) -> void:
 	stage.add_child(backdrop)
 	backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	portrait = TextureRect.new()
-	portrait.texture = Art.portrait(mentor_id)
 	portrait.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	portrait.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	Leaf.mask(portrait,Leaf.Layer.PORTRAIT)
 	stage.add_child(portrait)
 	portrait.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	stage.add_child(figure)
+	figure.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var hit := Button.new()
 	hit.flat = true
 	hit.tooltip_text = line("name") + " · " + I18n.t("lesson.stage.talk")
@@ -103,20 +104,21 @@ func react(kind: String, force: bool = false) -> void:
 	mood.text = I18n.t("lesson.stage.mood_%s" % kind)
 	spoken.emit(line(kind), kind)
 	if _tween != null and _tween.is_valid(): _tween.kill()
-	portrait.rotation = 0
-	portrait.scale = Vector2.ONE
-	portrait.pivot_offset = portrait.size * Vector2(0.5, 0.8)
-	if Motion.reduce_motion: return
+	# A quiet reading uses the original portrait. No tween ever moves the painting.
+	var quiet := Motion.reduce_motion or Motion.duration_scale <= 0
+	portrait.visible = quiet
+	if quiet and not portrait.texture: portrait.texture = Art.portrait(mentor_id)
+	if not quiet and not figure.actor: figure.seat(mentor_id,null,true)
+	figure.visible = not quiet
+	if not quiet:
+		match kind:
+			"intro","retry","chat": figure.react("Offer","")
+			"hint","inspect","action": figure.react("Explain","")
+			"tease": figure.react("Think","")
+			"support": figure.react("Encourage","")
+			"round","win": figure.react("Salute","")
+	mood.modulate = Color.WHITE
+	if quiet or UiScale.high_contrast: return
+	mood.modulate.a = .72
 	_tween = create_tween()
-	if kind == "tease":
-		_tween.tween_property(portrait, "rotation", -0.035, 0.15)
-		_tween.tween_property(portrait, "rotation", 0.025, 0.18)
-		_tween.tween_property(portrait, "rotation", 0.0, 0.18)
-	else:
-		_tween.tween_property(portrait, "scale", Vector2(1.025, 0.98), 0.18)
-		_tween.tween_property(portrait, "scale", Vector2.ONE, 0.25)
-
-func _process(delta: float) -> void:
-	if portrait == null or not is_visible_in_tree(): return
-	_phase += delta
-	portrait.position.y = 0.0 if Motion.reduce_motion else sin(_phase * 1.3) * 1.3
+	_tween.tween_property(mood,"modulate:a",1.0,Motion.dur(.16))

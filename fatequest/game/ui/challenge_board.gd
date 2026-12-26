@@ -23,6 +23,8 @@ var _culture := ""
 var _font: Font
 var _requests: Array[String] = []
 var _faces: Dictionary = {}
+var _waiting_to_deal := false
+var examined := -1
 
 # A full-resolution card can take several frames to decode. Start on the back,
 # then expose only validated, ready faces. Keep references for the whole lesson.
@@ -42,6 +44,9 @@ func _process(_dt: float) -> void:
 		_requests.remove_at(i)
 		queue_redraw()
 	set_process(not _requests.is_empty())
+	if _requests.is_empty() and _waiting_to_deal:
+		_waiting_to_deal = false
+		_effect_tween.play()
 
 func _exit_tree() -> void:
 	# Balance requests if the player closes the page during the deal.
@@ -126,7 +131,7 @@ func _draw() -> void:
 				var target := center + Vector2.UP.rotated(int(s.target[i]) * TAU / 12.0) * radius
 				var angle := int(s.rings[i]) * TAU / 12.0
 				if _effect > 0 and _effect_action in ["left", "right"] and _previous.has("rings"):
-					angle = lerp_angle(int(_previous.rings[i]) * TAU / 12.0, angle, 1.0 - _effect)
+					angle = lerp_angle(int(_previous.rings[i]) * TAU / 12.0, angle, smoothstep(0,1,1.0 - _effect))
 				var current := center + Vector2.UP.rotated(angle) * radius
 				draw_arc(target,8,0,TAU,28,Color("fff6d7"),4,true)
 				draw_arc(target,8,0,TAU,28,GOLD,2,true)
@@ -143,6 +148,9 @@ func _draw() -> void:
 				else: draw_circle(p, 2, MUTED)
 				if cell in s.checkpoints:
 					_prop("waypoint", Rect2(p - Vector2(16, 20), Vector2(32, 40)))
+					if engine.variant == "gates":
+						draw_circle(p+Vector2(12,-12),10,INK)
+						draw_string(_font,p+Vector2(3,-7),str(1+s.checkpoints.find(cell)),HORIZONTAL_ALIGNMENT_CENTER,18,13,Color.WHITE)
 				if cell == int(s.goal): _prop("destination", Rect2(p - Vector2(21, 22), Vector2(42, 44)))
 			for i in range(1, s.path.size()): draw_line(_grid_point(int(s.path[i - 1])), _grid_point(int(s.path[i])), GOLD, 3, true)
 			var traveler := _grid_point(int(s.path.back()))
@@ -157,6 +165,7 @@ func _draw() -> void:
 				var revealed: bool = s.preview or i in s.open or i in s.matched
 				var runic: bool = engine.config.variant == "runes"
 				var sprite := "rune_back" if runic else "card_back"
+				if _effect_action == "cell" and _effect_index == i and _effect > .5: revealed = false
 				if revealed: sprite = Art.RUNES[int(s.cards[i])] if runic else "card_face"
 				_prop(sprite, Rect2(p, Vector2(61, 100)), 1.0, _effect_action == "cell" and _effect_index == i)
 				if revealed and not runic:
@@ -180,6 +189,14 @@ func _draw() -> void:
 				for i in range(1,line.size()): draw_line(_grid_point(line[i-1]),_grid_point(line[i]),GOLD,3,true)
 			_text(Vector2(16, 253), _t("preview" if s.preview else "covered"), MUTED, 12)
 		"reading":
+			if examined>=0:
+				var rank: int = s.cards[examined]
+				var face: Texture2D = _faces.get(MapArt.tarot_path("major-%d"%rank))
+				_turn_card(face,Rect2(24,20,135,244),1.0 if face else 0.0)
+				draw_string(_font,Vector2(166,112),I18n.t("parlor.location")%(examined+1),HORIZONTAL_ALIGNMENT_CENTER,166,16,GOLD)
+				draw_string(_font,Vector2(162,147),I18n.t("div.tarot.card.major-%d"%rank),HORIZONTAL_ALIGNMENT_CENTER,174,19,INK)
+				draw_string(_font,Vector2(166,204),I18n.t("parlor.fold"),HORIZONTAL_ALIGNMENT_CENTER,166,15,GOLD)
+				return
 			for i in 4:
 				var img: Texture2D = _faces.get(MapArt.tarot_path("major-%d" % s.cards[i]))
 				var rect := Rect2(13+i*82,47,76,140)
@@ -189,7 +206,7 @@ func _draw() -> void:
 				if img == null: t = 0.0
 				var lift := 1.0 if slot >= 0 else 0.0
 				if _effect_action == "cell" and i == _effect_index:
-					lift = lerpf(1.0 if i in _previous.get("selected",[]) else 0.0,lift,1.0-pow(_effect,5))
+					lift = lerpf(1.0 if i in _previous.get("selected",[]) else 0.0,lift,smoothstep(0,1,1.0-_effect))
 				var hover: bool = rect.grow(2).has_point(_hover) and not Motion.reduce_motion and engine.status == "active"
 				rect.position.y -= lift*12 + (5 if hover else 0)
 				if slot >= 0:
@@ -258,13 +275,11 @@ func _draw() -> void:
 	var target := action_at(_hover)
 	if not target.is_empty() and engine.status == "active":
 		Leaf.Art.flower(self,_hover+Vector2(10,9),_culture,.66)
-	if engine.kind != "reading" and _effect > 0 and not Motion.reduce_motion:
-		var color := BLUE if _effect_code not in ["wrong", "mismatch", "illegal"] else Palette.RED
+	if _effect_code in ["complete","round"] and engine.kind != "reading" and _effect > 0 and not Motion.reduce_motion:
 		var p := Vector2(size.x * 0.5, 130)
-		if _effect_action == "cell" and engine.kind in ["route", "trace"]: p = _grid_point(_effect_index)
 		for i in 8:
-			var dust := p + Vector2.UP.rotated(i * TAU / 8.0) * (16 + (1.0 - _effect) * 45)
-			draw_line(dust, dust+Vector2.UP.rotated(i*TAU/8)*_effect*6, Color(color,_effect*.72),1.6,true)
+			var dust := p + Vector2.UP.rotated(i * TAU / 8.0) * (16 + smoothstep(0,1,1.0 - _effect) * 45)
+			draw_line(dust, dust+Vector2.UP.rotated(i*TAU/8)*_effect*6, Color(BLUE,_effect*.72),1.6,true)
 
 # Perspective divide on both vertical edges keeps the leading edge larger.
 func _turn_card(img: Texture2D, rect: Rect2, t: float) -> void:
@@ -299,7 +314,7 @@ func _prop(name: String, rect: Rect2, opacity: float = 1.0, flip: bool = false) 
 	var area := Rect2(rect.get_center() - dimensions * 0.5, dimensions)
 	if flip and _effect > 0 and not Motion.reduce_motion:
 		var original_width := area.size.x
-		area.size.x *= maxf(0.12, absf(cos(_effect * PI * 2)))
+		area.size.x *= maxf(0.12, absf(cos(_effect * PI)))
 		area.position.x += (original_width - area.size.x) * 0.5
 	var raise := 0.0
 	if not Motion.reduce_motion and engine.status == "active":
@@ -313,6 +328,7 @@ func _prop(name: String, rect: Rect2, opacity: float = 1.0, flip: bool = false) 
 func animate(action: String, index: int, code: String, previous: Dictionary) -> void:
 	if _effect_tween != null and _effect_tween.is_valid(): _effect_tween.kill()
 	if engine.kind == "reading" and (action in ["deal","retry"] or code == "round"): _prepare_cards()
+	_waiting_to_deal = false
 	_effect_action = action
 	_effect_index = index
 	_effect_code = code
@@ -321,8 +337,11 @@ func animate(action: String, index: int, code: String, previous: Dictionary) -> 
 	if not Motion.reduce_motion:
 		_effect_tween = create_tween()
 		var dealing: bool = engine.kind == "reading" and (action in ["deal","retry"] or code == "round")
-		if action == "deal": _effect_tween.tween_interval(Motion.dur(.19))
-		_effect_tween.tween_method(func(value: float): _effect = value; queue_redraw(), 1.0, 0.0, Motion.dur(.62 if dealing else .45))
+		_effect_tween.tween_method(func(value: float): _effect = value; queue_redraw(), 1.0, 0.0, Motion.dur(.48 if dealing else (.30 if action == "cast" else .19)))
+		# Keep backs up until the last face is decoded. Never hold up input.
+		if dealing and not _requests.is_empty():
+			_waiting_to_deal = true
+			_effect_tween.pause()
 	queue_redraw()
 
 func action_at(point: Vector2, reverse: bool = false) -> Dictionary:
@@ -349,8 +368,9 @@ func action_at(point: Vector2, reverse: bool = false) -> Dictionary:
 			for i in 8:
 				if Rect2(26 + (i % 4) * 78, 22 + (i / 4) * 118, 61, 100).has_point(point): return {"action": "cell", "index": i}
 		"reading":
+			if examined>=0: return {"action":"look","index":0}
 			for i in 4:
-				if Rect2(10+i*82,30,82,214).has_point(point): return {"action": "cell", "index": i}
+				if Rect2(10+i*82,30,82,214).has_point(point): return {"action":"look" if reverse else "cell", "index":i}
 		"draft":
 			if engine.variant == "story":
 				if Rect2(22,14,306,246).has_point(point): return {"action":"inspect","index":0}

@@ -1,6 +1,8 @@
 extends RefCounted
 
 ## # wall, @ porter, $ crate, . marked berth. Coordinates are in tiles.
+const Pack = preload("res://core/minigames/practice_pack.gd")
+const PAR := [12,27,37]
 const LEVELS := [
 	["#######", "#  . ##", "#   $ #", "# # $.#", "#    @#", "#######"],
 	["#######", "# . # #", "## $$@#", "# .   #", "#     #", "#######"],
@@ -13,10 +15,15 @@ var boxes: Array[Vector2i] = []
 var porter: Vector2i
 var history: Array[Dictionary] = []
 var level: int
+var par: int
 
-func _init(index: int) -> void:
+static func target(index: int, sheet: int) -> int:
+	return PAR[index] if sheet == 0 else Pack.WAREHOUSE[index][sheet-1][1].length()
+
+func _init(index: int, sheet := 0) -> void:
 	level = index
-	var layout: Array = LEVELS[index]
+	par = target(level,sheet)
+	var layout: Array = LEVELS[index] if sheet == 0 else Pack.WAREHOUSE[index][sheet-1][0]
 	for y in layout.size():
 		for x in layout[y].length():
 			var p := Vector2i(x, y)

@@ -196,7 +196,7 @@ jobs:
           tests/smoke_tauris_mentor.gd
       - name: All 32 lesson and city games (Chinese and English)
         working-directory: fatequest
-        run: python3 tools/validate/playtest_local.py --timeout 180 tests/smoke_divination_challenges.gd tests/smoke_city_games.gd tests/smoke_city_jobs.gd tests/smoke_lesson_presentation.gd tests/smoke_lesson_art.gd
+        run: python3 tools/validate/playtest_local.py --timeout 180 tests/smoke_divination_challenges.gd tests/smoke_city_games.gd tests/smoke_city_jobs.gd tests/smoke_parlor.gd tests/smoke_lesson_presentation.gd tests/smoke_lesson_art.gd
       - name: Audio resource and culture mapping smoke
         working-directory: fatequest
         run: python3 tools/validate/playtest_local.py tests/smoke_audio_runtime.gd
