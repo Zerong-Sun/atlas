@@ -322,7 +322,7 @@ func exchange_penalty(from_band: String, to_band: String, amount: int) -> int:
 # -------------------------------------------------------------------- cargo
 
 func cargo_used(state: WorldState) -> int:
-	var used := 0
+	var used := int(Travel.Wayside.wrapped(state))
 	for gid in state.goods:
 		var g := db.get_record(String(gid))
 		used += int(g.get("bulk", 1)) * int(state.goods[gid])
@@ -471,6 +471,11 @@ func travel_losses(state: WorldState, route: Dictionary, days: int, rng: Rng) ->
 	# A paid bundle belongs to this leg only. Preserve every loss roll so
 	# packing one lot does not change which other lots would have been lost.
 	var journey := state.active_journey
+	if journey.get("tea_wrap",false) and journey.get("route") == route.get("id"):
+		for i in effects.size():
+			if effects[i].id == "tea" and effects[i].reason == "spoiled-on-the-road":
+				effects.remove_at(i)
+				break
 	if journey.get("supplies", false) and journey.get("route") == route.get("id") and not effects.is_empty():
 		effects.pop_front()
 	return effects

@@ -1,0 +1,125 @@
+{
+  "contentVersion": 1,
+  "table": "events",
+  "records": [
+    {
+      "id": "ev-kilwa-shoal",
+      "kind": "road",
+      "once": true,
+      "when": {
+        "cities": [
+          "kilwa"
+        ],
+        "routes": [
+          "rt-kilwa-sofala"
+        ],
+        "modes": [
+          "ship"
+        ]
+      },
+      "title": "shoal.title",
+      "body": "shoal.body",
+      "choices": [
+        {
+          "label": "shoal.stay",
+          "resultText": "shoal.stay.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "trail.underway",
+              "reason": "shoal"
+            }
+          ]
+        },
+        {
+          "label": "shoal.wide",
+          "resultText": "shoal.wide.end",
+          "effects": [
+            {
+              "op": "days",
+              "value": 1,
+              "reason": "outer-channel"
+            },
+            {
+              "op": "flag",
+              "value": "party.road.rt-kilwa-sofala.escort",
+              "reason": "shoal"
+            }
+          ]
+        },
+        {
+          "label": "shoal.pole",
+          "resultText": "shoal.pole.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "party.road.rt-kilwa-sofala.ask",
+              "reason": "shoal"
+            }
+          ],
+          "showWhen": {
+            "any": [
+              {
+                "flags": [
+                  "field.trail.reed"
+                ]
+              },
+              {
+                "flags": [
+                  "soundings.trace"
+                ]
+              },
+              {
+                "flags": [
+                  "job-reef-0"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "shoal.line",
+          "resultText": "shoal.line.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "party.road.rt-kilwa-sofala.supplies",
+              "reason": "shoal"
+            }
+          ],
+          "showWhen": {
+            "has_retainer": {
+              "role": "sailor"
+            }
+          }
+        },
+        {
+          "label": "shoal.chart",
+          "resultText": "shoal.chart.end",
+          "effects": [
+            {
+              "op": "flag",
+              "value": "party.road.rt-kilwa-sofala.ask",
+              "reason": "shoal"
+            },
+            {
+              "op": "reputation",
+              "scope": "city",
+              "id": "sofala",
+              "value": 1,
+              "reason": "soundings-copy"
+            }
+          ],
+          "showWhen": {
+            "flags": [
+              "field.trail.chart"
+            ]
+          }
+        }
+      ],
+      "lore": {
+        "origin": "authored"
+      }
+    }
+  ]
+}

@@ -92,7 +92,13 @@ func _trail_act(page: String, action: String) -> void:
 	var next := page if pages.has(page) else ""
 	if page in ["tracks","high"]:
 		next = "low" if Travel.Wayside.low(state.jdn) else "high"
-	elif next.is_empty() and not Travel.Wayside.wages(state).is_empty():
+	elif page in ["wrap","packed","teacher","wick"]:
+		var packs := Travel.Wayside.packing(db,state)
+		next = "" if packs.is_empty() else packs.keys()[0]
+	elif page in ["seal","salt","holes","flood","cloth"]:
+		var sites := Travel.Wayside.discoveries(db,state)
+		next = "" if sites.is_empty() else sites.keys()[0]
+	elif page in ["bean_board","margin","sent","mail","early","present","late"] and not Travel.Wayside.wages(state).is_empty():
 		next = Travel.Wayside.wages(state).keys()[0]
 	_trail(next,receipt.strip_edges())
 

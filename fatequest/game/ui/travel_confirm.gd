@@ -95,6 +95,8 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	var details := I18n.t("ui.road_advice.estimate") % [
 		preload("res://game/ui/road_advice.gd").date(state.jdn + int(quote.days)), preload("res://game/ui/road_advice.gd").danger(quote.risk)]
 	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
+	if route.id == "rt-kilwa-sofala" and origin == "kilwa" and not state.once_fired.has("ev-kilwa-shoal"):
+		details += "\n"+I18n.t("trail.sand.body")
 	if Travel.Wayside.ferry_discount(state,route,mode) > 0:
 		details += "\n"+I18n.t("trail.rebate")
 	var contract := Market.Freight.active(state)

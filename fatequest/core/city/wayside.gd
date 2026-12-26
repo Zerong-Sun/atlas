@@ -3,7 +3,8 @@ extends RefCounted
 ## A decision is offered and applied from the same freshly-built list. Dates
 ## come from first observations, never from opening a page or reading a note.
 const Local = preload("res://core/city/neighbours.gd")
-const NOTES := ["ruts","boards","vendor","beans","letter","reply","meeting","missed","alone","listen","quiet"]
+const NOTES := ["ruts","boards","vendor","beans","letter","reply","meeting","missed","alone","listen","quiet",
+	"stamp","water","well","guide","posts","chain","sample","weft","reed","chart","lesson"]
 const FERRY := "rt-caiju-chinghianfu"
 
 
@@ -99,11 +100,88 @@ static func meeting_place(s: WorldState) -> String:
 	return "suju" if has(s,"letter") else "caiju"
 
 
+## A road favour uses the same consume-on-departure mark as paid services.
+## Never overwrite a service already bought.
+static func favour(s: WorldState, road: String, service: String, id: String) -> Array:
+	var key := "party.road."+road+"."+service
+	if s.flags.has(key):
+		return []
+	return [note(id),{"op":"flag","value":key,"reason":"local-help"},
+		{"op":"reveal_map","value":road,"reason":"local-help"}]
+
+
+static func discoveries(db: ContentDb, s: WorldState) -> Dictionary:
+	var actions := {}
+	var job: String = s.character.get("archetype_id","")
+	match s.city:
+		"charchan":
+			if not has(s,"stamp"):
+				return {"seal":{"rub":[note("stamp")]}}
+			if has(s,"well") or has(s,"guide"):
+				return {}
+			if not has(s,"water"):
+				actions.taste = [note("water")]
+			if has(s,"water") or job in ["merchant","polo"] or s.flags.has("trade.skill.merchant"):
+				actions.well = favour(s,"rt-charchan-cotan","ask","well")
+			if job == "steppe" or ConditionEvaluator.new(db).evaluate({"has_retainer":{"role":"guide"}},s):
+				actions.guide = favour(s,"rt-charchan-pein","escort","guide")
+			return {"salt":actions}
+		"dufar":
+			if has(s,"chain"):
+				return {}
+			if not has(s,"posts"):
+				return {"holes":{"trace":[note("posts")]}}
+			if not low(s.jdn):
+				return {"flood":{"wait":[day()]}}
+			return {"ebb":{"chain":favour(s,"rt-aden-dufar","ask","chain")}}
+		"cacanfu":
+			if has(s,"weft"):
+				return {}
+			if not has(s,"sample"):
+				return {"cloth":{"soak":[note("sample")]}}
+			return {"wick":{"weft":[note("weft")]}}
+		"kilwa":
+			if s.once_fired.has("ev-kilwa-shoal") or has(s,"reed") or has(s,"chart"):
+				return {}
+			actions.ask_pilot = [note("reed")]
+			if job in ["cartographer","scribe"] or s.flags.has("trade.skill.cartographer"):
+				actions.chart = [note("chart")]
+			return {"sand":actions}
+	return {}
+
+
+static func wrapped(s: WorldState) -> bool:
+	return s.flags.has("trail.wrapped") and s.goods.get("tea",0) > 0
+
+
+static func wrap_effect(enable: bool) -> Dictionary:
+	return {"op":"flag" if enable else "unflag","value":"trail.wrapped","reason":"tea-wrap"}
+
+
+static func packing(db: ContentDb, s: WorldState) -> Dictionary:
+	if wrapped(s):
+		return {"packed":{"unpack":[wrap_effect(false)]}}
+	var learned := has(s,"weft") or has(s,"lesson") or s.flags.has("field.port.crate")
+	if not learned and s.city == "kinsay":
+		return {"teacher":{"lesson":[day(),note("lesson")]}}
+	if learned and s.goods.get("tea",0)>0:
+		if Market.new(db).cargo_free(s)<1:
+			return {"full":{}}
+		return {"wrap":{"pack":[wrap_effect(true)]}}
+	return {}
+
+
 static func pages(db: ContentDb, s: WorldState) -> Dictionary:
 	if not CityLife.blocked_reason(s).is_empty() or s.city not in Local.PLACES:
 		return {}
 	var out := wages(s)
 	out.merge(landing(s))
+	out.merge(discoveries(db,s))
+	out.merge(packing(db,s))
+	for page in out:
+		for action in out[page].keys():
+			if out[page][action].is_empty():
+				out[page].erase(action)
 	return out
 
 

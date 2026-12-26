@@ -126,7 +126,7 @@ func total_risk(route: Dictionary, mode: String) -> int:
 
 
 func cargo_used(state: WorldState) -> int:
-	var total := 0
+	var total := int(Wayside.wrapped(state))
 	for gid in state.goods:
 		var good := db.get_record(String(gid))
 		total += int(state.goods.get(gid, 0)) * maxi(1, int(good.get("bulk", 1)))
@@ -168,6 +168,12 @@ func cargo_capacity(state: WorldState, transport: Dictionary, route: Dictionary)
 func encounter_ids(route: Dictionary, state: WorldState, mode: String,
 		rng: Rng, departure_jdn: int) -> Array[String]:
 	var risk := Company.risk(state, route, total_risk(route, mode))
+	# One authored fork takes the encounter slot on this outward crossing.
+	const SHOAL := "ev-kilwa-shoal"
+	var shoal := db.get_record(SHOAL) if state.city == "kilwa" else {}
+	if not shoal.is_empty() and not state.once_fired.get(SHOAL,false) and conditions.evaluate(
+			shoal.when,state,{"route":route.get("id",""),"mode":mode}):
+		return [SHOAL]
 	var count := 0
 	var count_rng := rng.fork("travel:%s:%d:count" % [route.get("id", "?"), departure_jdn])
 	if risk > 0 and count_rng.next() < float(risk) / 5.0:
@@ -200,7 +206,7 @@ func encounter_ids(route: Dictionary, state: WorldState, mode: String,
 				pool.append(event)
 	else:
 		for event in db.get_table("events"):
-			if event.get("kind", "") != "road":
+			if event.get("kind", "") != "road" or event.get("id") == SHOAL:
 				continue
 			if event.get("once", false) and state.once_fired.get(event.get("id", ""), false):
 				continue
@@ -247,6 +253,8 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		"phase": "encounters" if not encounters.is_empty() else "arrival",
 	}
 
+	if Wayside.wrapped(state):
+		journey["tea_wrap"] = true
 	var effects: Array = [
 		{"op": "journey", "value": journey, "reason": "journey-checkpoint"},
 		{"op": "coins", "value": -cost, "reason": "fare-%s" % mode},
@@ -257,6 +265,8 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		{"op": "leg", "id": route.get("id", ""), "value": int(route.get("distanceKm", 0)),
 			"days": days, "reason": "walked-the-road"},
 	]
+	if Wayside.wrapped(state):
+		effects.append(Wayside.wrap_effect(false))
 	effects.append_array(Company.consume(state, route))
 	# The town you arrive in is the town you can leave. Revealing only the road
 	# you walked made every new place a dead end — you could go back the way you

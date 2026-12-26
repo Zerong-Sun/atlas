@@ -302,6 +302,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 				return false
 			if n == 0:
 				state.goods.erase(id)
+				if id == "tea":
+					state.flags.erase("trail.wrapped")
 				# An empty hold has no cost basis. Leaving a stale one behind
 				# would price the next lot of this good at the old figure.
 				state.purchases.erase(id)
