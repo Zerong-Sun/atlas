@@ -51,7 +51,7 @@ Empty hazelnut shells rustle inside. The porter grins. “A sample for the ship 
 
 ## port.messina.labor
 
-Tend the scales for 1 silver
+Weigh each ship’s cargo separately · 1 silver
 
 ## port.messina.labor.result
 

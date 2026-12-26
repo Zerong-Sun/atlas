@@ -125,7 +125,9 @@ Cacanfu: The Clerk's Second Page
 
 ## ev.ev_cacanfu_a_followup.body
 
-The ferry clerk turns back a page of his ledger and lays it before you. He says the river remembers every toll between this city and Cambaluc, and that the stuffs woven here are carried down to Chinangli and Linju, and up to the great city where the Kaan's court pays in paper. He asks whether you mean to trade in thread or in water.
+A white streak runs down the next page of the ferry ledger. What looks like chalk crumbles into grains of salt.
+
+“A sack from Changlu leaked. The silk merchant wants damages. Says it got into his cloth.” The clerk sets an intact packet aside and moves the counting board. “Were the salt and silk even aboard the same boat?”
 
 ## ev.ev_cacanfu_a_followup.choice_1
 
@@ -137,16 +139,16 @@ He sells you salt at a price the canal boats accept. The salt of Changlu is pack
 
 ## ev.ev_cacanfu_a_followup.choice_2
 
-Ask him to name the days to Cambaluc and Chandu
+Follow the toll slips toward Cambaluc and Chandu
 
 ## ev.ev_cacanfu_a_followup.choice_2_result
 
-Cambaluc and Chandu are named with the days between. The two great cities are no longer only names.
+The clerk takes out two older slips and points out Cambaluc and Chandu. You mark both places. He sweeps the salt into his palm and goes back to the ledger.
 
 ## ev.ev_cacanfu_a_followup.choice_3
 
-Sit a while over the ledger and hear the river's tolls
+Spend a day checking both toll records
 
 ## ev.ev_cacanfu_a_followup.choice_3_result
 
-You sit a while over the ledger. The tolls and the river's moods are noted, and in Cacanfu your name now carries a little more weight.
+By lamplight you find two toll slips for the same day. The boat names differ by a single character. The merchant drops his claim. The clerk brings the lamp closer so you can thicken that stroke.

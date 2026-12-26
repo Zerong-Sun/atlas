@@ -24,9 +24,14 @@ static func valid_field(id: String) -> bool:
 		return preload("res://core/city/story_visit.gd").valid(id)
 	if id.begins_with("local."):
 		return preload("res://core/city/neighbours.gd").valid(id)
+	if id in preload("res://core/narrative/field_sheets.gd").LOCAL.values():
+		return true
+	if id.begins_with("compare."):
+		return id.get_slice_count(".") == 3 and (id.get_slice(".", 1) in FirstFour.STARTERS or id.get_slice(".", 1) in preload("res://core/narrative/field_sheets.gd").PAIRS) \
+				and id.get_slice(".", 2) in ["a", "b"]
 	if id.begins_with("work."):
 		return id.get_slice_count(".") == 3 and id.get_slice(".", 1) in FirstFour.STARTERS \
-				and id.get_slice(".", 2) in ["proof", "used_a", "used_b"]
+				and id.get_slice(".", 2) in ["proof", "used_a", "used_b", "local"]
 	if id.get_slice(".", 0) not in ["east", "port", "handoff", "journey"] or not id.contains("."):
 		return false
 	for part in id.split("."):
@@ -92,6 +97,8 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 ## visited. Never infer an option from the event title or from available funds.
 static func _legacy_choice(state: WorldState, event: Dictionary) -> int:
 	var id: String = event.id
+	if id == FirstFour.DOCK and state.flags.get(FirstFour.UNLOAD,false):
+		return 2 if FirstFour.line_of(state.character) == "east5" else 1
 	# Both actions reach the same city. Only the personal flag identifies
 	# the extra work when an older save has lost its dated notebook row.
 	if id.begins_with("ev-voyage-") and id.get_slice("-", 3) in ["2a", "2b", "3a", "3b"]:

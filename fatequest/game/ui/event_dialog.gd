@@ -25,6 +25,7 @@ var _scroll: ScrollContainer
 var _choices: VBoxContainer
 var _page: VBoxContainer
 var _portrait: TextureRect
+var comparison := preload("res://game/ui/evidence_plate.gd").new()
 var _folio: PanelContainer
 var _illustration: TextureRect
 const Cast = preload("res://game/fx/cast.gd")
@@ -47,6 +48,8 @@ var _states: Array = []
 var _result_key := ""
 var location_key := ""
 var _chosen := -1
+var _emblem: Control
+var _town_item := TextureRect.new()
 var _previous_response := ""
 var _chain_context := ""
 
@@ -77,7 +80,14 @@ func _ready() -> void:
 	_context = Label.new()
 	_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	titles.add_child(_context)
-	head.add_child(Panels.Art.emblem(84, true))
+	_emblem = Panels.Art.emblem(84, true)
+	head.add_child(_emblem)
+	_town_item.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_town_item.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	_town_item.custom_minimum_size = Vector2(68,56)
+	_town_item.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_town_item.hide()
+	head.add_child(_town_item)
 	var rule := ColorRect.new()
 	rule.custom_minimum_size.y = 1
 	rule.color = Palette.GOLD
@@ -108,6 +118,8 @@ func _ready() -> void:
 	_field_context.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_page.add_child(_field_context)
 	_page.add_child(_body)
+	_page.add_child(comparison)
+	comparison.minimum_size_changed.connect(_fit_scroll.call_deferred)
 	_work_box = VBoxContainer.new()
 	_page.add_child(_work_box)
 	_work_box.minimum_size_changed.connect(_fit_scroll.call_deferred)
@@ -172,7 +184,10 @@ func _clear_choices() -> void:
 
 
 func show_event(ev: Dictionary, choice_states: Array, portrait: Texture2D = null,
-		chain_context: String = "", previous_response: String = "") -> void:
+		chain_context: String = "", previous_response: String = "", town_action: Dictionary = {}) -> void:
+	_town_item.texture = null
+	if not town_action.is_empty():
+		_town_item.texture = MapArt.goods_icon(town_action.purchase.id) if town_action.has("purchase") else MapArt.tex("ic-misc-map")
 	_previous_response = previous_response
 	_submitted = false
 	_event = ev
@@ -215,6 +230,9 @@ func _render_page() -> void:
 	_numbers.clear()
 	_choices.add_theme_constant_override("separation", 7)
 	var is_result := not _result_key.is_empty()
+	comparison.visible = not is_result and comparison.event_id == _event.get("id") and not comparison.key.is_empty()
+	if comparison.visible:
+		comparison.restyle()
 	_title.text = I18n.t(_event.get("title", "ui.choice_result_title"))
 	_origin.text = I18n.t(location_key) if not location_key.is_empty() else ""
 	_origin.visible = not _origin.text.is_empty()
@@ -222,6 +240,8 @@ func _render_page() -> void:
 	if is_result and _chosen >= 0 and _chosen < _event.get("choices", []).size():
 		_cue.text = "›  " + I18n.t(_event.choices[_chosen].label)
 	_cue.visible = not _cue.text.is_empty()
+	_town_item.visible = not is_result and _town_item.texture != null
+	_emblem.visible = not _town_item.visible
 	_context.text = _chain_context
 	_context.visible = not _chain_context.is_empty() and not is_result
 	var body_key := _result_key if is_result else String(_event.get("body", ""))
@@ -485,7 +505,22 @@ func _fit_illustration(vp: Vector2, left_edge: float) -> void:
 	if not _folio:
 		return
 	var side := floorf(minf(minf(left_edge - 54, vp.y - 96), 448))
-	var large := _portrait.texture is AtlasTexture and side >= 168 \
+	if comparison.visible:
+		# The investigation takes the place of the large portrait. On small
+		# screens it flows with the story instead of covering its actions.
+		var inline := side < 250 or vp.y < 570 or (side < 318 and UiScale.body() > 18)
+		var host := _page if inline else _folio.get_parent()
+		var width := minf(300, vp.x - 130) if inline else minf(side, vp.y - 235)
+		comparison.board.custom_minimum_size = Vector2.ONE * (width - 20)
+		if comparison.get_parent() != host:
+			comparison.reparent(host, false)
+			if inline:
+				_page.move_child(comparison, _body.get_index()+1)
+		if not inline:
+			comparison.size = Vector2(width, comparison.get_combined_minimum_size().y)
+			# Anchor the image during a drag even as the caption wraps.
+			comparison.position = Vector2((left_edge-width)*.5, maxf(12, floorf((vp.y-width-128)*.5)))
+	var large := not comparison.visible and _portrait.texture is AtlasTexture and side >= 168 \
 		and str(_event.get("id", "")).begins_with("ev-voyage-")
 	_portrait.visible = _portrait.texture != null and not large
 	_folio.visible = large
@@ -598,7 +633,9 @@ func refresh_work() -> void:
 	if work_page.done:
 		var copy := I18n.t("ui.notebook.saved") % I18n.t(note + ".title")
 		if not work_page.first:
-			copy = I18n.t(note + ".body") + "\n" + copy + " · " + I18n.t("work.standing")
+			copy = I18n.t(note + ".body") + "\n" + copy
+			if not work_page.get("local", false):
+				copy += " · " + I18n.t("work.standing")
 			copy += "\n" + I18n.t("visit.after") % I18n.t("visit."+work_page.line+".title")
 		var line := Panels.label(copy, UiScale.body(), Palette.accent())
 		line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART

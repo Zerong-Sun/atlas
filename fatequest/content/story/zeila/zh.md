@@ -2,7 +2,7 @@
 unit: zeila
 lang: zh
 source: en
-source_rev: 46bd69318dd9
+source_rev: 2613ab9ce04f
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.zeila.ask.result: 37a1556a8143
   port.zeila.finish: 3d309d23acb1
   port.zeila.finish.result: 33f7840d6a0a
-  port.zeila.labor: f260ca61b998
+  port.zeila.labor: 8c525c13769c
   port.zeila.labor.result: 2dedda753799
   port.zeila.later: b11dd58931b5
   port.zeila.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.zeila.labor
 
-替铺子看秤，收 1 银
+替驼夫称护鞍的皮料，收 1 银
 
 ## port.zeila.labor.result
 

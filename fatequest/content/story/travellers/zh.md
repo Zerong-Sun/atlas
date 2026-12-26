@@ -2,7 +2,7 @@
 unit: travellers
 lang: zh
 source: en
-source_rev: b20313100377
+source_rev: 718853a6b144
 status: translated
 
 stamps:
@@ -323,8 +323,8 @@ stamps:
   first.east5.4b.todo: ab6de77a33b3
   first.east5.5ac.todo: 902c17d85182
   first.east5.5ad.todo: 471374a303ba
-  first.east5.5bc.todo: 74ee36e88f63
-  first.east5.5bd.todo: c414f0e15ba2
+  first.east5.5bc.todo: af6d7a0e4218
+  first.east5.5bd.todo: 8a8a9443378c
   first.east5.end0: d16b7f28a959
   first.east5.end2: e1b5e2f836ed
   first.east5.intro: 7716758a5f6c
@@ -1763,11 +1763,11 @@ stamps:
 
 ## first.east5.5bc.todo
 
-分发补页，向提前开船的船家说清原委。
+分发补页，带最后一张去见镇江船家。
 
 ## first.east5.5bd.todo
 
-去闹市张贴告白，向船家说明催船的缘由。
+去闹市张贴告白，找船家对账。
 
 ## first.east5.end0
 

@@ -2,7 +2,7 @@
 unit: tangier
 lang: zh
 source: en
-source_rev: b203c42152a6
+source_rev: 614e702840f1
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.tangier.ask.result: 7d38a594000f
   port.tangier.finish: 189cf25bc128
   port.tangier.finish.result: c414b3898e21
-  port.tangier.labor: f260ca61b998
+  port.tangier.labor: da87d2d5a178
   port.tangier.labor.result: 8672d3d3a455
   port.tangier.later: eafd7e6bc249
   port.tangier.order: 1f3b48a43285
@@ -75,7 +75,7 @@ stamps:
 
 ## port.tangier.labor
 
-替铺子看秤，收 1 银
+替代笔人称灯油，收 1 银
 
 ## port.tangier.labor.result
 

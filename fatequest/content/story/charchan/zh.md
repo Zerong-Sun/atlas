@@ -2,7 +2,7 @@
 unit: charchan
 lang: zh
 source: en
-source_rev: 303e01bcb275
+source_rev: 8fb76a247ec6
 status: translated
 translator: 人工校译
 notes: >
@@ -39,9 +39,9 @@ stamps:
   ev.charchan.a.choice.3: 42056f1f570e
   ev.ev_charchan_a.choice_3_result: 26ef691dbeb4
   ev.ev_charchan_a_followup.title: 1ced137772ab
-  ev.ev_charchan_a_followup.body: 7847308125f5
-  ev.ev_charchan_a_followup.choice_1: fdb84bb3344d
-  ev.ev_charchan_a_followup.choice_1_result: 3404dbc74507
+  ev.ev_charchan_a_followup.body: f916a985df77
+  ev.ev_charchan_a_followup.choice_1: cc2778e9b159
+  ev.ev_charchan_a_followup.choice_1_result: feed79f72c1d
   ev.ev_charchan_a_followup.choice_2: 9c1539cf23d7
   ev.ev_charchan_a_followup.choice_2_result: 88eb83ae1b00
   ev.ev_charchan_a_followup.choice_3: f836fff2a4e8
@@ -166,15 +166,17 @@ stamps:
 
 ## ev.ev_charchan_a_followup.body
 
-一位曾两度避过大军的玉工放下筛子开口。他说碧玉随商队入契丹，在那里价极昂；而此地的秘密不在石，在风——识得流沙的人可在军前消失，待到天明，踪迹已无。他问你此行要带走的是石头，还是见识。
+玉工把筛子扣在沙上，叫你走到井边，再回头看。井边还有一串脚印，筛子旁的已经看不清了。
+
+“两回躲兵，我都领着家人往这头走。”他用鞋尖点了点那片平沙。“风替我们扫了尾。赶路就得反过来，别光盯着前人的脚印。”筛沿还压着一块碧玉。
 
 ## ev.ev_charchan_a_followup.choice_1
 
-按玉工的公道份额再买下一块碧玉
+买下筛沿那块碧玉
 
 ## ev.ev_charchan_a_followup.choice_1_result
 
-他按公道份额卖给你第二块碧玉。此石到契丹可售，回头客之价正是玉工自己的尺度。
+你付过钱，玉工从筛边捡起碧玉，把石缝里的沙吹干净。“收好。前回有个客人埋在帐边，隔天找了半座沙丘。”
 
 ## ev.ev_charchan_a_followup.choice_2
 

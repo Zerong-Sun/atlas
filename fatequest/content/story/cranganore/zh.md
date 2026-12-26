@@ -2,7 +2,7 @@
 unit: cranganore
 lang: zh
 source: en
-source_rev: 16f944bc211f
+source_rev: f50bbd7f6379
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.cranganore.ask.result: ba0693f535b4
   port.cranganore.finish: 9da500a044cc
   port.cranganore.finish.result: ffcadda7d3bf
-  port.cranganore.labor: f260ca61b998
+  port.cranganore.labor: d96e62e71f82
   port.cranganore.labor.result: 876134377b0d
   port.cranganore.later: 9292adc67149
   port.cranganore.order: 8c384ea3203c
@@ -75,7 +75,7 @@ stamps:
 
 ## port.cranganore.labor
 
-替铺子看秤，收 1 银
+替渡工称佐饭的姜，收 1 银
 
 ## port.cranganore.labor.result
 

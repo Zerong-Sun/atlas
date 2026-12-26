@@ -30,6 +30,22 @@ static func played(state: WorldState, id: String) -> bool:
 	return Logbook.started(state, opening) if id == opening else Logbook.completed(state, opening)
 
 
+## Only plain directions can be read inline. Extra conditions, costs or
+## decisions must use the normal event dialog, even on a street-view id.
+static func inline_street(page: Dictionary, city: String) -> bool:
+	if page.get("id", "") != "ev-thread-" + city + "-view" or page.get("once", false):
+		return false
+	var choices: Array = page.get("choices", [])
+	if choices.size() != 1:
+		return false
+	var choice: Dictionary = choices[0]
+	for key in choice:
+		if key not in ["label", "resultText", "effects"]:
+			return false
+	var effects: Array = choice.get("effects", [])
+	return effects.size() == 1 and effects[0].get("op") == "reveal_map" and effects[0].get("value") == city
+
+
 ## Static city sites and the current traveller's offer share one lookup.
 func site(id: String, state: WorldState) -> Dictionary:
 	if id.begins_with(Letters.PREFIX):
@@ -124,8 +140,11 @@ func choose(ev: Dictionary, index: int, state: WorldState, rng: Rng, ctx: Dictio
 		return EffectExecutor.EffectResult.new()
 	if String(ev.get("id", "")).begins_with(Trades.PREFIX) and ev != Trades.offer(state):
 		return EffectExecutor.EffectResult.new()
-	if ev.has("personal") and ev != FirstFour.page(db.get_record(ev.id), FirstFour.line_of(state.character), state.flags):
-		return EffectExecutor.EffectResult.new()
+	var id: String = ev.get("id", "")
+	var revised: bool = id in FirstFour.SETTLEMENTS and state.flags.get(FirstFour.UNLOAD, false)
+	if ev.has("personal") or ev.has("ferry") or revised:
+		if ev != FirstFour.page(db.get_record(id), FirstFour.line_of(state.character), state.flags):
+			return EffectExecutor.EffectResult.new()
 	var choices: Array = ev.get("choices", [])
 	if index < 0 or index >= choices.size():
 		push_error("choice index %d out of range for %s" % [index, ev.get("id", "?")])

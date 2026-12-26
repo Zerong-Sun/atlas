@@ -51,7 +51,7 @@ The boat lands safely. Under the trees the argument has moved on to how tall a t
 
 ## port.goa.labor
 
-Tend the scales for 1 silver
+Weigh wet and dry ginger apart · 1 silver
 
 ## port.goa.labor.result
 

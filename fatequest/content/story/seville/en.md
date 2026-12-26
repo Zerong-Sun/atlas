@@ -51,7 +51,7 @@ Ask how she’ll return the favour
 
 ## port.seville.labor
 
-Tend the scales for 1 silver
+Weigh leather for the leaking lid · 1 silver
 
 ## port.seville.labor.result
 

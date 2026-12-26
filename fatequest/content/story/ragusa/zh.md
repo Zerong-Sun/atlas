@@ -2,7 +2,7 @@
 unit: ragusa
 lang: zh
 source: en
-source_rev: 51a27d57a3a0
+source_rev: 5b777d1d6841
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.ragusa.ask.result: 94a6bb81cb6e
   port.ragusa.finish: 20c581f0e760
   port.ragusa.finish.result: c98f0956f3ac
-  port.ragusa.labor: f260ca61b998
+  port.ragusa.labor: 6fbdc81a1392
   port.ragusa.labor.result: 45a760355ba5
   port.ragusa.later: 250b9f1cc882
   port.ragusa.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.ragusa.labor
 
-替铺子看秤，收 1 银
+替赶驴人称系铃的皮条，收 1 银
 
 ## port.ragusa.labor.result
 

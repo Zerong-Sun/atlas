@@ -51,7 +51,7 @@ He makes the warehouse in time. The ducks line up outside as if waiting for wage
 
 ## port.chittagong.labor
 
-Tend the scales for 1 silver
+Weigh grain covers for the store · 1 silver
 
 ## port.chittagong.labor.result
 

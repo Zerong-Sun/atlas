@@ -150,8 +150,10 @@ static func other_names(db: ContentDb) -> Array:
 ## performs the public handoff and preserves every route and branch flag.
 static func page(event: Dictionary, line: String, flags: Dictionary) -> Dictionary:
 	var id: String = event.get("id", "")
-	if line not in PEOPLE or not id.begins_with("ev-voyage-" + line + "-") or event.has("personal"):
+	if event.has("personal") or event.has("ferry"):
 		return event
+	if line not in PEOPLE or not id.begins_with("ev-voyage-" + line + "-"):
+		return _ferry(event,flags)
 	var ev := event.duplicate(true)
 	var step := id.get_slice("-", 3)
 	var prefix := "first." + line + "."
@@ -180,4 +182,33 @@ static func page(event: Dictionary, line: String, flags: Dictionary) -> Dictiona
 			ev.choices[0]["next"] = (second if worked_second else third) + ".end"
 		else:
 			ev.choices[0]["next"] = prefix + ("end2" if worked_second else "end0")
-	return ev
+	return _ferry(ev, flags)
+
+
+## Append after any professional action, preserving both old notebook indices.
+## Old saves lack the new flag and keep their original reckoning.
+const UNLOAD := "first.east5.unload"
+const DOCK := "ev-voyage-east5-2b"
+const SETTLEMENTS := ["ev-voyage-east5-4b", "ev-voyage-east5-5bc", "ev-voyage-east5-5bd"]
+
+
+static func _ferry(event: Dictionary, flags: Dictionary) -> Dictionary:
+	var id: String = event.get("id","")
+	var honest: bool = flags.get(UNLOAD,false)
+	if id != DOCK and not (honest and id in SETTLEMENTS):
+		return event
+	var page_copy := event.duplicate(true)
+	page_copy["ferry"] = true
+	if id == DOCK:
+		var extra: Dictionary = event.choices[0].duplicate(true)
+		extra.label = "ferry.unload"
+		extra.resultText = "ferry.work"
+		extra.effects.append({"op":"flag","value":UNLOAD,"reason":"ferry-work"})
+		page_copy.choices.append(extra)
+	else:
+		var step := id.get_slice("-",3)
+		page_copy.body = "ferry."+step+".body"
+		if step != "4b":
+			page_copy.choices[0].label = "ferry."+step+".act"
+			page_copy.choices[0].resultText = "ferry."+step+".end"
+	return page_copy

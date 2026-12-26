@@ -51,7 +51,7 @@ One holds the shoot, the other banks the earth. Long after you leave they are st
 
 ## port.marrakesh.labor
 
-Tend the scales for 1 silver
+Weigh the gardener’s lamp oil · 1 silver
 
 ## port.marrakesh.labor.result
 

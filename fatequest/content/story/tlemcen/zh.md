@@ -2,7 +2,7 @@
 unit: tlemcen
 lang: zh
 source: en
-source_rev: cb56edd669cf
+source_rev: a398ffdc9c1f
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.tlemcen.ask.result: 3788fba9c83a
   port.tlemcen.finish: b3b22e7e441b
   port.tlemcen.finish.result: 3b5acb9d1a76
-  port.tlemcen.labor: f260ca61b998
+  port.tlemcen.labor: c6a4900f1544
   port.tlemcen.labor.result: a88dc26f7c9b
   port.tlemcen.later: af000bed6861
   port.tlemcen.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.tlemcen.labor
 
-替铺子看秤，收 1 银
+把两只驮袋分开上秤，收 1 银
 
 ## port.tlemcen.labor.result
 

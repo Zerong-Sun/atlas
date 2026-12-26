@@ -33,6 +33,8 @@ jobs:
       - run: node tests/test_story_copy.mjs
       - run: node tests/test_confirmed_feedback.mjs
       - run: python3 tools/lore/continuity.py
+      - run: python3 tools/lore/field_sheets.py --check
+      - run: python3 tools/lore/story_audit.py
       - run: python3 tools/lore/campaign.py --check
       - run: python3 tools/lore/handoff_inquiry.py
       - run: node tests/test_story_generator_ownership.mjs
@@ -151,6 +153,9 @@ jobs:
           FQ_VOYAGE_BATCH=11 node tools/test/run_isolated_godot.mjs tests/smoke_voyage_trio.gd
           python3 tools/validate/playtest_local.py tests/smoke_voyage_score.gd tests/test_trade_stories.gd
           node tools/test/run_isolated_godot.mjs tests/test_threads.gd
+          node tools/test/run_isolated_godot.mjs tests/test_field_sheets.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_story_regression.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_evidence_plate.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_p2.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_scene_motion.gd
       - name: Story result continuation and lesson boundaries

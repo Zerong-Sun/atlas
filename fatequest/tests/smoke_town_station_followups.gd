@@ -120,6 +120,11 @@ func _init() -> void:
 		if site.is_empty() or site_id not in n.db.get_record(city).sites:
 			failures.append("%s: site record missing" % site_id)
 			continue
+		_reset_state(n,city)
+		n.state.cargo_slots = 0
+		var options: Array = n.events.choice_states(site,n.state,n._ctx())
+		if options[0].enabled or not options[1].enabled or n.events.choose(site,0,n.state,n.rng,n._ctx()).resolved or not n.state.pending_events.is_empty():
+			failures.append(site_id + " full hold must leave a free way through")
 		# Both authored deep-dive choices must open the same followup.
 		for choice_idx in [0, 1]:
 			var msg := await _walk_queued(n, city, site, followup_id, choice_idx)
@@ -131,7 +136,7 @@ func _init() -> void:
 			failures.append(instant_msg)
 
 	var ok: bool = failures.is_empty()
-	print("TS_FOLLOWUP: pairs=%d checks=%d %s" % [pairs.size(), pairs.size() * 3, "OK" if ok else "FAIL"])
+	print("TS_FOLLOWUP: pairs=%d checks=%d %s" % [pairs.size(), pairs.size() * 4, "OK" if ok else "FAIL"])
 	for f in failures:
 		printerr("TS_FOLLOWUP: %s" % f)
 	quit(0 if ok else 1)
@@ -178,6 +183,8 @@ func _walk_queued(n: Node, city: String, site: Dictionary, followup_id: String, 
 		and not n.state.active_event.is_empty()
 	if not followup_open:
 		return "%s choice %d -> %s did not open (site=%s)" % [String(site.get("id", "")), choice_idx, followup_id, site_open]
+	if n._dialog._previous_response != site.choices[choice_idx].label or not n._dialog._town_item.visible:
+		return "%s choice %d -> lost previous action or item" % [site.id,choice_idx]
 	if not await _resolve_followup(n, followup_id):
 		return "%s choice %d -> %s did not resolve back to the city" % [String(site.get("id", "")), choice_idx, followup_id]
 	if not n.state.pending_events.is_empty():

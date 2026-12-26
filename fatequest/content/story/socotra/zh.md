@@ -2,7 +2,7 @@
 unit: socotra
 lang: zh
 source: en
-source_rev: 800e5adb275a
+source_rev: b30129156d94
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.socotra.ask.result: cbdf9c9439cb
   port.socotra.finish: 8c98e420df8c
   port.socotra.finish.result: 5f9f2a645c43
-  port.socotra.labor: f260ca61b998
+  port.socotra.labor: 4aba252f0019
   port.socotra.labor.result: f2e3434711a6
   port.socotra.later: 308a1de58f7e
   port.socotra.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.socotra.labor
 
-替铺子看秤，收 1 银
+替晒场称蒙鱼篓的布，收 1 银
 
 ## port.socotra.labor.result
 

@@ -120,10 +120,12 @@ static func _sketch(main, list: VBoxContainer, actions: Array) -> void:
 	var view := Case.selected(state, "view", Case.VIEWS)
 	if view.is_empty() or (state.city == "tanpiju" and view in ["shore", "deck", "flood"]):
 		view = "alo"
-	var drawing := Control.new()
+	var drawing := preload("res://game/ui/river_window.gd").new()
 	drawing.custom_minimum_size.y = 166
 	drawing.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	drawing.draw.connect(_draw.bind(drawing, view, Case.seen(state, "corner"), Case.seen(state, "base")))
+	drawing.view = view
+	drawing.corner = Case.seen(state, "corner")
+	drawing.base = Case.seen(state, "base")
 	list.add_child(drawing)
 	main._note(list, _t("caption." + view))
 	# The same details can be marked without pointer precision or colour.
@@ -135,52 +137,6 @@ static func _sketch(main, list: VBoxContainer, actions: Array) -> void:
 	for name in Case.VIEWS:
 		if name != view and "view." + name in actions:
 			_button(main, list, "view." + name)
-
-
-static func _draw(canvas: Control, view: String, corner: bool, base: bool) -> void:
-	var scale := minf(canvas.size.x / 340.0, canvas.size.y / 166.0)
-	canvas.draw_rect(Rect2(Vector2.ZERO, canvas.size), Palette.panel())
-	canvas.draw_set_transform(canvas.size * 0.5 - Vector2(170, 83) * scale, 0, Vector2.ONE * scale)
-	var ink := Palette.ink()
-	var blue := Palette.accent()
-	var red := Palette.loss()
-	var high := view == "flood"
-	var water := 107.0 if high else 129.0
-	var shift := -22.0 if high else 0.0
-	# Keep the house fixed to the posts, move the foreground rail with the tide.
-	if view in ["alo", "overlay", "shore"]:
-		for x in [103, 146, 192, 235]:
-			canvas.draw_rect(Rect2(x, 92, 7, 54), ink, false, 2)
-			canvas.draw_line(Vector2(x + 2, 101), Vector2(x + 4, 123), ink, 1)
-		canvas.draw_polyline(PackedVector2Array([Vector2(86, 91), Vector2(254, 91), Vector2(254, 97), Vector2(86, 97), Vector2(86, 91)]), ink, 2)
-	for i in 3:
-		for j in 5:
-			var x := 12 + j * 66 + (i % 2) * 9
-			var y := water + i * 9
-			canvas.draw_polyline([Vector2(x, y), Vector2(x + 20, y + 2), Vector2(x + 50, y - 1)], blue, 1.5, true)
-	# Both sketches have the same broken top right corner.
-	canvas.draw_polyline([Vector2(74, 40), Vector2(168, 12), Vector2(265, 37), Vector2(247, 37), Vector2(247, 88), Vector2(94, 88), Vector2(94, 40), Vector2(74, 40)], ink, 2, true)
-	for i in 8:
-		canvas.draw_line(Vector2(108 + i * 17, 40), Vector2(108 + i * 17, 88), Palette.edge(), 1)
-	canvas.draw_rect(Rect2(136, 43, 68, 40), Palette.panel())
-	canvas.draw_polyline([Vector2(136, 83), Vector2(136, 43), Vector2(190, 43), Vector2(188, 52), Vector2(204, 54), Vector2(204, 83), Vector2(136, 83)], ink, 3)
-	canvas.draw_line(Vector2(170, 43), Vector2(170, 83), ink, 2)
-	if view in ["sailor", "deck", "flood", "overlay"]:
-		var hull := PackedVector2Array([Vector2(55, 90), Vector2(285, 90), Vector2(262, 123), Vector2(82, 123), Vector2(55, 90)])
-		for i in hull.size():
-			hull[i].y += shift
-		if view != "overlay":
-			canvas.draw_colored_polygon(hull, Palette.panel())
-		canvas.draw_polyline(hull, blue, 3, true)
-		for y in [99, 109, 118]:
-			canvas.draw_line(Vector2(81, y + shift), Vector2(261, y + shift), blue, 1)
-		for x in [85, 248]:
-			canvas.draw_rect(Rect2(x, 33 + shift, 7, 57), blue, false, 2)
-		canvas.draw_line(Vector2(85, 32 + shift), Vector2(255, 32 + shift), blue, 2)
-	if corner:
-		canvas.draw_arc(Vector2(198, 48), 17, -0.4, TAU, 48, red, 3, true)
-	if base:
-		canvas.draw_arc(Vector2(143, 112 + shift), 23, 0, TAU, 48, red, 3, true)
 
 
 static func _music(main, list: VBoxContainer) -> void:

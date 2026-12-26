@@ -2,7 +2,7 @@
 unit: pisa
 lang: zh
 source: en
-source_rev: 5372162df5e5
+source_rev: 357e5632b799
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.pisa.ask.result: 1a12fa7888d6
   port.pisa.finish: d22b2639369d
   port.pisa.finish.result: 25935a121307
-  port.pisa.labor: f260ca61b998
+  port.pisa.labor: 8cd6b125a390
   port.pisa.labor.result: 8e9a030d5293
   port.pisa.later: 82a5646b2516
   port.pisa.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.pisa.labor
 
-替铺子看秤，收 1 银
+替修带人称皮料，收 1 银
 
 ## port.pisa.labor.result
 

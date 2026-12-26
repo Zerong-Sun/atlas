@@ -2,7 +2,7 @@
 unit: goa
 lang: zh
 source: en
-source_rev: 696d5a6935f7
+source_rev: a341af4d3197
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.goa.ask.result: 9c8bed8a0f67
   port.goa.finish: b84e9fdd511d
   port.goa.finish.result: 4612839b3504
-  port.goa.labor: f260ca61b998
+  port.goa.labor: f2a7313c6c05
   port.goa.labor.result: a89f4f8ec67d
   port.goa.later: 74ffa52692a4
   port.goa.order: 8c384ea3203c
@@ -75,7 +75,7 @@ stamps:
 
 ## port.goa.labor
 
-替铺子看秤，收 1 银
+分开称干姜和泡过水的姜，收 1 银
 
 ## port.goa.labor.result
 

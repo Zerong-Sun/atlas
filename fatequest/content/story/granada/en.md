@@ -51,7 +51,7 @@ Stand still and ask him to guess again
 
 ## port.granada.labor
 
-Tend the scales for 1 silver
+Weigh sugar for sweet apricots · 1 silver
 
 ## port.granada.labor.result
 

@@ -139,7 +139,9 @@ The Whistling Sack
 
 ## ev.thread.caiju_return.body
 
-As the bow dips, the sacks squeeze together and a little pipe whistles again. Mancang parts the sacks. “There’s the flute I stepped on last month!” Rice trickles down the pipe into a crack between the planks.
+Mancang braces against the rail and lifts the sack. Silence. The bow dips and white flecks roll between the boards.
+
+“Rice!” Both hands full, he points his chin at the scrap of cloth by your cuff. “Plug the hole first. Where was that noise coming from?”
 
 ## ev.thread.caiju_return.c0
 
@@ -147,7 +149,9 @@ Plug the hole with cloth
 
 ## ev.thread.caiju_return.c0.end
 
-You hold the tear while a sailor plugs it. Mancang pulls the broken flute out and showers his feet with rice. Joined to his new flute the empty pipe makes a startlingly low note. “That’ll be our signal to stop.”
+As you plug the tear Mancang draws out a bamboo tube. “My old flute! I trod on it last month. No wonder the hold sings whenever we squeeze this sack.”
+
+Fitted to the new flute it gives a startlingly low note. “Our new stop signal. Old Zhou at the south landing in Zhenjiang will know us by it.”
 
 Route  ·  Chinghianfu
 
@@ -185,7 +189,7 @@ Caiju · Street life
 
 ## ev.thread.caiju_view.body
 
-Caiju’s granaries know every northbound boat. Porters welcome fresh hands. Boatmen first ask if you can sleep on rice sacks.
+By the north ferry, drying paper marks Jiu’s calendar stall. On the grain boat with the empty baskets Mancang calls a halt with his flute.
 
 ## ev.thread.caiju_view.c0
 

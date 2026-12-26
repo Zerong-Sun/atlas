@@ -51,7 +51,7 @@ Claim a corner for your wet tunic
 
 ## port.galle.labor
 
-Tend the scales for 1 silver
+Weigh cloth for sail edging · 1 silver
 
 ## port.galle.labor.result
 

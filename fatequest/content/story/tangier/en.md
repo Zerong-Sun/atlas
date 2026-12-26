@@ -51,7 +51,7 @@ The back is crammed with writing. She laughs until the sheet crumples. “A teas
 
 ## port.tangier.labor
 
-Tend the scales for 1 silver
+Weigh oil for the writer’s lamp · 1 silver
 
 ## port.tangier.labor.result
 

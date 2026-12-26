@@ -51,7 +51,7 @@ A girl runs up with an empty rack. “I promised to cook for Mother today.” At
 
 ## port.socotra.labor
 
-Tend the scales for 1 silver
+Weigh covers for fish baskets · 1 silver
 
 ## port.socotra.labor.result
 

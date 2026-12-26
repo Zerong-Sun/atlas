@@ -51,7 +51,7 @@ After a pause he turns the handles over and cuts a direction into each. The cour
 
 ## port.tripoli-libya.labor
 
-Tend the scales for 1 silver
+Weigh leather for skin repairs · 1 silver
 
 ## port.tripoli-libya.labor.result
 

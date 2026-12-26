@@ -2,7 +2,7 @@
 unit: mombasa
 lang: zh
 source: en
-source_rev: d1b4a335aaf1
+source_rev: 2ed6be3c3f4e
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.mombasa.ask.result: e03d86f9f7f6
   port.mombasa.finish: 009286abfe8c
   port.mombasa.finish.result: 8612d7473b4a
-  port.mombasa.labor: f260ca61b998
+  port.mombasa.labor: 0b1be3fa764c
   port.mombasa.labor.result: a26ca81f6882
   port.mombasa.later: da4b37f7138d
   port.mombasa.order: b9a75a65743b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.mombasa.labor
 
-替铺子看秤，收 1 银
+给柠檬摊称糖霜，收 1 银
 
 ## port.mombasa.labor.result
 

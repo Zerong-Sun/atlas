@@ -51,7 +51,7 @@ The porter tucks it into his belt. “Now they'll believe it was me who delivere
 
 ## port.colombo.labor
 
-Tend the scales for 1 silver
+Weigh wrappers in separate lots · 1 silver
 
 ## port.colombo.labor.result
 

@@ -2,7 +2,7 @@
 unit: barcelona
 lang: zh
 source: en
-source_rev: cd731fe48015
+source_rev: 67b88bfcca38
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.barcelona.ask.result: f9c18435a69a
   port.barcelona.finish: 7cc16c710bfe
   port.barcelona.finish.result: 15d8b6dab315
-  port.barcelona.labor: f260ca61b998
+  port.barcelona.labor: 2259b73cfccc
   port.barcelona.labor.result: 45f7c0ac31fc
   port.barcelona.later: 7940ee1dbdbe
   port.barcelona.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.barcelona.labor
 
-替铺子看秤，收 1 银
+替船匠分称护舷的皮料，收 1 银
 
 ## port.barcelona.labor.result
 

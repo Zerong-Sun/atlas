@@ -51,7 +51,7 @@ The ant disembarks carrying the rice. He studies the empty boat. “Walked off w
 
 ## port.satgaon.labor
 
-Tend the scales for 1 silver
+Weigh cloth to patch the awning · 1 silver
 
 ## port.satgaon.labor.result
 

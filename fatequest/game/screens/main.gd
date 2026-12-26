@@ -1220,6 +1220,7 @@ func _build_map() -> void:
 	add_child(_city_view)
 	_city_view.guide_requested.connect(_follow_guide)
 	_city_view.site_chosen.connect(_on_site_chosen)
+	_city_view.street_read.connect(_read_street)
 	_street = preload("res://game/ui/street.gd").new()
 	add_child(_street)
 	_city_view.rest_behind(_street)
@@ -1302,6 +1303,7 @@ func _build_map() -> void:
 		if _audio_ready():
 			_audio.sfx(cue))
 	_dialog.work_requested.connect(_work_requested)
+	_dialog.comparison.examined.connect(_examine_detail)
 	_dialog.choice_taken.connect(_on_dialog_choice)
 	_dialog.reading_changed.connect(func(active: bool):
 		executor.execute(state, [{"op":"flag" if active else "unflag", "value":"reading.join", "reason":"reading-preference"}])
@@ -2450,6 +2452,19 @@ func _field_changed(section: String) -> void:
 	_sync_city_status()
 	_autosave()
 	FieldDesk.show_section(self, section, true)
+
+
+func _read_street(id: String) -> void:
+	if not _city_view.visible or _dialog_layer.visible or not CityLifeCore.blocked_reason(state).is_empty():
+		return
+	var page := db.get_record(id)
+	if not EventMachine.inline_street(page, state.city):
+		return
+	if not state.notebook.any(func(row): return row.kind == "event" and row.id == id):
+		if events.choose(page,0,state,rng,_ctx()).resolved:
+			_autosave()
+	if _audio_ready():
+		_audio.sfx("page")
 
 
 func _on_site_chosen(event_id: String) -> void:
@@ -3890,8 +3905,13 @@ func _resume_reading(page: Variant) -> bool:
 	if index < 0 or index >= choices.size():
 		return false
 	var key := String(choices[index].get("resultText", ""))
-	if key.is_empty() or key != page.get("result", "") or not I18n.has(key):
+	if key.is_empty() or not I18n.has(key):
 		return false
+	if key != page.get("result", ""):
+		var old_key := Letters.legacy_result(event_id, index)
+		if old_key.is_empty() or old_key != page.get("result", ""):
+			return false
+		page = page.merged({"result": key}, true)
 	_reading_checkpoint = page
 	_current_event = ev
 	_result_then_chain = not state.pending_events.is_empty()
@@ -4006,13 +4026,23 @@ func _restyle_all() -> void:
 		_map.queue_redraw()
 
 
+func _examine_detail(id: String, point: int) -> void:
+	if _top_modal() != _dialog_layer or id != _current_event.get("id") or _dialog.is_result_page() or _dialog._submitted:
+		return
+	if SceneWork.examine(db, state, executor, id, point):
+		_dialog.comparison.sync(state.flags)
+		_autosave()
+		if _audio_ready():
+			_audio.sfx("page")
+
+
 func _work_requested(id: String) -> void:
 	if _top_modal() != _dialog_layer or id != _current_event.get("id") or _dialog.is_result_page():
 		return
 	var page := SceneWork.entry(db, state, id)
 	if page.is_empty() or page.done:
 		return
-	if page.first:
+	if page.first or page.get("local",false):
 		_scene_work.open(db, state, executor, page)
 	elif SceneWork.act(db, state, executor, id, "show"):
 		_work_changed()
@@ -4051,7 +4081,13 @@ func _show_event(ev: Dictionary) -> void:
 	var context := _pending_context()
 	if ev.has("sender"):
 		context = I18n.t("letter.from") % [_city_name(ev.sender), RoadAdvice.date(ev.written)]
-	_dialog.show_event(ev, states, art, context, events.prior_response(ev, state))
+	var previous := events.prior_response(ev,state)
+	if ev.id == "ev-thread-caiju-return" and not previous.is_empty():
+		previous = "bank.play" if state.flags.get("thread.choice.caiju.1",false) else "bank.stop"
+	var town_action := FieldDesk.town_source(db,state,ev.id)
+	if not town_action.is_empty():
+		previous = town_action.label
+	_dialog.show_event(ev, states, art, context, previous, town_action)
 	if _dialog.has_method("animate_choices"):
 		_dialog.animate_choices()
 	if _audio_ready():

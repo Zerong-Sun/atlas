@@ -51,7 +51,7 @@ Three heads pop out of the hatch. Two tries and the carrier does it better than 
 
 ## port.muscat.labor
 
-Tend the scales for 1 silver
+Weigh cloth for water carriers’ pads · 1 silver
 
 ## port.muscat.labor.result
 

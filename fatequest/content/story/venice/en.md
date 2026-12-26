@@ -51,7 +51,7 @@ A boat is etched into the rim, right down to his cat with one ear missing. He bl
 
 ## port.venice.labor
 
-Tend the scales for 1 silver
+Weigh three spice deliveries for the cook · 1 silver
 
 ## port.venice.labor.result
 
@@ -89,6 +89,6 @@ A lamp at the water gate
 
 ## port.venice.terms
 
-The ship's cook says the soup needs pepper. One taste sends the shopkeeper out to buy some.
+“What’s missing?” The ship’s cook offers the spoon. The shopkeeper tastes the broth and tips his pepper jar. The last grain rolls between the boards.
 
 One lot of Pepper wanted. Pay on inspection, 18 silver. A day at the scales pays 1 silver instead.

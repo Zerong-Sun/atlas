@@ -2,7 +2,7 @@
 unit: tunis
 lang: zh
 source: en
-source_rev: d98a9a760bcb
+source_rev: b2820de5409d
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.tunis.ask.result: 4f1ea3a9edb6
   port.tunis.finish: 1ef0db83c2d9
   port.tunis.finish.result: 68652d604ec4
-  port.tunis.labor: f260ca61b998
+  port.tunis.labor: 8d8198d419cf
   port.tunis.labor.result: 43f777846385
   port.tunis.later: 21fb58456879
   port.tunis.order: 1eea5cab88b4
@@ -75,7 +75,7 @@ stamps:
 
 ## port.tunis.labor
 
-替铺子看秤，收 1 银
+照客店人数分称椰枣，收 1 银
 
 ## port.tunis.labor.result
 

@@ -51,7 +51,7 @@ The pear floats into the woman's apron. She tosses it onto the bank. Two more li
 
 ## port.valencia.labor
 
-Tend the scales for 1 silver
+Weigh pickling salt · 1 silver
 
 ## port.valencia.labor.result
 

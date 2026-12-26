@@ -51,7 +51,7 @@ Upright he is considerably taller. The shopkeeper adds two lengths of yarn to th
 
 ## port.london.labor
 
-Tend the scales for 1 silver
+Weigh the ship cook’s curing salt · 1 silver
 
 ## port.london.labor.result
 

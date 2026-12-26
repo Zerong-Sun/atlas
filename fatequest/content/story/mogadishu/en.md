@@ -51,7 +51,7 @@ Both families appear. The dealer finally eats a hot meal.
 
 ## port.mogadishu.labor
 
-Tend the scales for 1 silver
+Weigh the cloth in two lots · 1 silver
 
 ## port.mogadishu.labor.result
 

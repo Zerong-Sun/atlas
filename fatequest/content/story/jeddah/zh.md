@@ -2,7 +2,7 @@
 unit: jeddah
 lang: zh
 source: en
-source_rev: 4a433116a073
+source_rev: 6b2603c42b83
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.jeddah.ask.result: 609dc1e48764
   port.jeddah.finish: fb11f1973a39
   port.jeddah.finish.result: fb1d68d59783
-  port.jeddah.labor: f260ca61b998
+  port.jeddah.labor: ef978f0f0030
   port.jeddah.labor.result: ef8d29bbeeab
   port.jeddah.later: 8c94386b0511
   port.jeddah.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.jeddah.labor
 
-替铺子看秤，收 1 银
+帮领队称标水囊的布，收 1 银
 
 ## port.jeddah.labor.result
 

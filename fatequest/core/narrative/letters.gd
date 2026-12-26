@@ -92,7 +92,18 @@ static func page(id: String) -> Dictionary:
 			"give":
 				effects.append({"op":"reputation", "value":2, "reason":"letter-school"})
 		var result: String = "letter." + action + ".result"
-		if action == "accept":
-			result = "letter.accept." + kind + ".result"
+		if kind in REPLIES:
+			result = key + "." + action
 		choices.append({"label":"letter." + action, "resultText":result, "effects":effects})
 	return {"id":id, "title":key + ".title", "body":key + ".body", "kind":"site", "once":true, "choices":choices}
+
+
+## Before replies had individual endings a checkpoint stored only the
+## fee class or donation. Accept that exact pair, never a different choice.
+static func legacy_result(id: String, index: int) -> String:
+	if not id.begins_with(PREFIX) or id.get_slice_count(":") != 3 or index not in [0, 1]:
+		return ""
+	var kind := id.get_slice(":", 1)
+	if kind not in REPLIES:
+		return ""
+	return "letter.give.result" if index == 1 else "letter.accept." + kind + ".result"

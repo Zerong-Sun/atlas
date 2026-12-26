@@ -51,7 +51,7 @@ Laughter comes through the door. “Save your breath. I heard him complaining ab
 
 ## port.rome.labor
 
-Tend the scales for 1 silver
+Weigh paper for the letter writer · 1 silver
 
 ## port.rome.labor.result
 

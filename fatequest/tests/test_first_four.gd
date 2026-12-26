@@ -53,7 +53,7 @@ func play(candidate: Dictionary, mask: int) -> bool:
 		check(step.get("site") == site, tag + " guide " + site)
 		check(step.get("task") == Four.task_key(site) and I18n.has(step.task), tag + " specific task")
 		var page := events.site(site, s)
-		if page.get("choices", []).size() != (2 if stage < 4 else 1):
+		if page.get("choices", []).size() != (3 if site == Four.DOCK else (2 if stage < 4 else 1)):
 			return false
 		var pick := (mask >> stage) & 1
 		var key := "ui.notebook.brief." + site

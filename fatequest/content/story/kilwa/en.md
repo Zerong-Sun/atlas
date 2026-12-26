@@ -51,7 +51,7 @@ It slides beautifully. The carrier puts out a hand for payment. The whole counte
 
 ## port.kilwa.labor
 
-Tend the scales for 1 silver
+Weigh cloth for packing bowls · 1 silver
 
 ## port.kilwa.labor.result
 

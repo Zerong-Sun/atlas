@@ -51,7 +51,7 @@ He nods and puts paper and resin in separate pockets. “No more sticking.”
 
 ## port.berbera.labor
 
-Tend the scales for 1 silver
+Weigh cloth for wrapping letters · 1 silver
 
 ## port.berbera.labor.result
 

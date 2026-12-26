@@ -51,7 +51,7 @@ A tiny pair of slippers, each stuffed with a date. The woman lays them on her pa
 
 ## port.marseille.labor
 
-Tend the scales for 1 silver
+Weigh out a share per fish basket · 1 silver
 
 ## port.marseille.labor.result
 
@@ -87,6 +87,6 @@ Passage for a jar of oil
 
 ## port.marseille.terms
 
-A fishmonger sends his son to wait for salt. The boy grips the scale pan and vows he won't go home empty-handed.
+Empty baskets bleach outside the fish shop. Sails round the breakwater and there is no salt for even the first basket. The fishmonger’s son grips the scale pan. “I can’t go home empty-handed.”
 
 One lot of Salt wanted. Pay on inspection, 10 silver. A day at the scales pays 1 silver instead.

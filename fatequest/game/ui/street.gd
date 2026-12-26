@@ -119,7 +119,7 @@ func _painting() -> void:
 	sketch.hide()
 	var city := state.city
 	var place: Array = Local.PLACES[city]
-	var local := "local." + str(place[0]) + "."
+	var local := "local." + Local.role(city) + "."
 	var stage := Local.status(state,city)
 	var actions := Local.options(state)
 	var home := Local.active(state)

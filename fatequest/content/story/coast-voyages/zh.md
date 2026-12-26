@@ -2,7 +2,7 @@
 unit: coast-voyages
 lang: zh
 source: en
-source_rev: da2698255c55
+source_rev: 6f6891e219e5
 status: translated
 
 stamps:
@@ -22,11 +22,11 @@ stamps:
   port.coast1.2b.title: ff7576a8726e
   port.coast1.3a.0: d926bd58578c
   port.coast1.3a.0.result: efe41faf6553
-  port.coast1.3a.body: b293eb2b91d6
+  port.coast1.3a.body: 53c8e123720b
   port.coast1.3a.title: be41c6406c58
   port.coast1.3b.0: 737ed442750b
-  port.coast1.3b.0.result: c241b555964c
-  port.coast1.3b.body: 964dd700bf1c
+  port.coast1.3b.0.result: 0c6d10792770
+  port.coast1.3b.body: 9bc6cefd188f
   port.coast1.3b.title: ebb71826b40b
   port.coast1.4a.0: 5f7e45c39496
   port.coast1.4a.0.result: 0fc9c5418ef2
@@ -68,7 +68,7 @@ stamps:
   port.coast10.2a.title: 791ddecefe00
   port.coast10.2b.0: c8455a271837
   port.coast10.2b.0.result: 0ff6ecaa3b69
-  port.coast10.2b.body: 145b2e1cd4a4
+  port.coast10.2b.body: c28bc9991b4b
   port.coast10.2b.title: ad13af442886
   port.coast10.3a.0: 7418150e9ef9
   port.coast10.3a.0.result: 9c437682f845
@@ -76,7 +76,7 @@ stamps:
   port.coast10.3a.title: 230e1dd5ae85
   port.coast10.3b.0: 2591f6d65835
   port.coast10.3b.0.result: 8aadc7c9dd96
-  port.coast10.3b.body: 53f766d7d2d3
+  port.coast10.3b.body: f8b598154d13
   port.coast10.3b.title: ea4277ac4692
   port.coast10.4a.0: 104d9f3acd59
   port.coast10.4a.0.result: 29bae233b458
@@ -164,7 +164,7 @@ stamps:
   port.coast12.1.title: 52f0e4383d84
   port.coast12.2a.0: bb3c7b175e4a
   port.coast12.2a.0.result: 38b092458042
-  port.coast12.2a.body: aef636af22ea
+  port.coast12.2a.body: d868272b1c80
   port.coast12.2a.title: fb52975aa320
   port.coast12.2b.0: 2bcd9e8bcbed
   port.coast12.2b.0.result: 597c38175bf3
@@ -172,11 +172,11 @@ stamps:
   port.coast12.2b.title: da8dce43af9b
   port.coast12.3a.0: 79ec9f2a2c83
   port.coast12.3a.0.result: 6ac0dacb3011
-  port.coast12.3a.body: ae13e9a093aa
+  port.coast12.3a.body: caf8273293e2
   port.coast12.3a.title: 42709c9dcbd5
   port.coast12.3b.0: 7609bfbcbb41
   port.coast12.3b.0.result: 4e920931c8f5
-  port.coast12.3b.body: 70094e1ac138
+  port.coast12.3b.body: 20cf62e34afd
   port.coast12.3b.title: 8f8c644dc5ce
   port.coast12.4a.0: f62e1a86253a
   port.coast12.4a.0.result: 32c7d4ace6c8
@@ -268,7 +268,7 @@ stamps:
   port.coast3.2a.title: 608807708425
   port.coast3.2b.0: 745ecbf2766b
   port.coast3.2b.0.result: fe8574a09b43
-  port.coast3.2b.body: 83913ac4f381
+  port.coast3.2b.body: b8cca3117c3c
   port.coast3.2b.title: 7fac51665a62
   port.coast3.3a.0: 0cb1dfaaa821
   port.coast3.3a.0.result: c97f825c3909
@@ -520,13 +520,13 @@ stamps:
   port.coast8.2b.0.result: cb501fed0d89
   port.coast8.2b.body: d4805189f8bf
   port.coast8.2b.title: a7efb98f3a0a
-  port.coast8.3a.0: 626bb8b925d3
-  port.coast8.3a.0.result: 6eb3f05b801c
-  port.coast8.3a.body: b0300ab44a7c
+  port.coast8.3a.0: 4076e0bd1a3b
+  port.coast8.3a.0.result: 4e69dafea3d7
+  port.coast8.3a.body: 84ad68397ab6
   port.coast8.3a.title: 918e74c39a3a
   port.coast8.3b.0: ae9dec59d7b7
-  port.coast8.3b.0.result: 3fb49082882f
-  port.coast8.3b.body: ebd6c3228d18
+  port.coast8.3b.0.result: 056d85cf2ae4
+  port.coast8.3b.body: 8d5822caf57d
   port.coast8.3b.title: fa2ab9093b7c
   port.coast8.4a.0: e0664b6564de
   port.coast8.4a.0.result: d050f394283b
@@ -572,11 +572,11 @@ stamps:
   port.coast9.2b.title: b192f0fee616
   port.coast9.3a.0: 7466da009c5b
   port.coast9.3a.0.result: fff12d5f0975
-  port.coast9.3a.body: 2b6e983952c8
+  port.coast9.3a.body: 519f0c4ddb84
   port.coast9.3a.title: 77d5aed9d0cc
   port.coast9.3b.0: 9fedaebd6607
   port.coast9.3b.0.result: 797e2a67b166
-  port.coast9.3b.body: 1284718c674f
+  port.coast9.3b.body: 8a0df66ca9c1
   port.coast9.3b.title: 921fd2feb73a
   port.coast9.4a.0: e7202c0dbc70
   port.coast9.4a.0.result: 58640051bcba
@@ -696,7 +696,7 @@ stamps:
 
 ## port.coast1.3a.body
 
-热那亚，姑母把炭画夹在台钳旁，削出一颗木扣，塞进你掌心。“闭上眼。哪边贴手？”
+热那亚，露琪娅的姑母伸手来接蓝珠。你把手一摊，只有一张炭画。“米兰绣坊留下原珠了？”她把画夹在台钳旁，照着削出一颗木扣，塞进你掌心。“闭上眼。哪边贴手？”
 
 你拿平的一面贴住腕骨。她嗯了一声，却把试缝用的粗呢收了回去。“我这手摸了半辈子木头，指头上全是茧。上回我说摸着挺光，客人拿件抽了丝的袖子来，要我照价赔。”
 
@@ -712,7 +712,7 @@ stamps:
 
 ## port.coast1.3b.0.result
 
-姑母把拆下来的蓝珠和穿过珠孔的线一并交给你。“别让她光看正面。背后该垫多大的布，也替我问问。”
+厚呢上都留下了一圈勒痕，薄绸更禁不起拉扯。姑母把拆下来的蓝珠和穿过珠孔的线一并交给你。“别让她光看正面。背后该垫多大的布，也替我问问。”
 
 下一站 · 比萨。请姑母的表亲把玻璃扣缝在薄绸上试试。　一颗歪珠子  →  4/5 · 薄绸里的纸条
 
@@ -720,7 +720,7 @@ stamps:
 
 热那亚的姑母把袖口的铜扣换成了你带来的蓝珠。她伸手去拿架上的布，身后的客人跟着她的手踮起脚来。“您胳膊上那颗蓝的，多少钱？”
 
-姑母把手背到身后，冲你翻出袖口。才这一会儿，穿线的地方已经凹了下去。“我的旧袍厚。换了佛罗伦萨时兴的薄绸，扯破了，叫人家找谁去？”
+姑母没报数。她从针线匣里拣出一小片薄绸，叫你把旧袖翻过来。“我的旧袍厚。换了佛罗伦萨时兴的薄绸，扯破了，叫人家找谁去？”
 
 她的表亲在比萨裁绸子，手边最不缺的就是试扣用的碎绸。
 
@@ -918,6 +918,8 @@ stamps:
 
 木尔坦有个少年认出铺记，急忙拦住你。“爷爷怕人忘了谁染的布，叫我一路往回寻。”他决定跟你往东走。
 
+他拿指甲挑起布边那三针。“我替爷爷穿过线。旁人家的记号，最后一针可不往回走。”
+
 ## port.coast10.2b.title
 
 2/5 · 往回找的人
@@ -953,6 +955,8 @@ stamps:
 ## port.coast10.3b.body
 
 拉合尔的渡船上，少年给你看一册画满船、井和树的旧本子。他爷爷认不得字，走过一处就画一处。
+
+少年把本子掉过来，露出跟你布角上一样的铺记。“我找的是他交给谁，得把他走过的路倒着走。”
 
 ## port.coast10.3b.title
 
@@ -1382,6 +1386,8 @@ stamps:
 
 亚丁的铜匠一眼看见瓢底补丁。“这三枚钉是我爹打的。哈桑欠我家的修补钱，拿一条大鱼抵了。”
 
+“拿鱼抵账的人多吗？”你问。“鱼不稀奇。能把鱼背到铺里来，还把尾巴留在门外的，可就他一个。”
+
 ## port.coast12.2a.title
 
 2/5 · 拿鱼抵账
@@ -1418,6 +1424,8 @@ stamps:
 
 索科特拉的鱼商拿瓢舀了一次盐，忽然想起那个缺耳水手。“他在我这儿给儿子订过一年的鱼干，送到马斯喀特。”
 
+“找哈桑，你得先找收鱼的人。”他让伙计拿来旧账，抖落夹在页里的盐粒。
+
 ## port.coast12.3a.title
 
 3/5 · 一年的鱼干
@@ -1435,6 +1443,8 @@ stamps:
 ## port.coast12.3b.body
 
 在索科特拉，一位老妇人听你讲完，翻出一双小皮鞋。“哈桑的儿子落下的。如今那孩子都在马斯喀特当船长了。”
+
+你把手伸进鞋里，连四根手指都挤不下。“船长肯认这么小的鞋吗？”老妇人让你翻过来看。
 
 ## port.coast12.3b.title
 
@@ -1877,6 +1887,8 @@ stamps:
 ## port.coast3.2b.body
 
 塞维利亚的厨子错把盐晶敲掉一角。为赔礼，他找来一个带盖的小盒，还在盖子上画了一条鱼。
+
+伊内丝捏着剩下的盐发愁。“外甥叫我带海，你倒替我切了块下锅。”厨子赶紧把盐罐挪远。
 
 ## port.coast3.2b.title
 
@@ -3154,11 +3166,11 @@ stamps:
 
 ## port.coast8.3a.0
 
-画出会随浪摆动的海草和静止的绿影
+画下浪过前后的绿影，请小艇去查
 
 ## port.coast8.3a.0.result
 
-小艇带回一块长满绿藻的碎珊瑚。你把珊瑚放在上次空着的那格旁边，另起一行写下穆萨这回喊停的时辰。
+海草顺着浪倒了下去，绿影正中却纹丝不动。穆萨照你画的位置放下小艇，带回一块长满绿藻的碎珊瑚。你把珊瑚放在上次空着的那格旁边，另起一行写下穆萨这回喊停的时辰。
 
 下一站 · 基尔瓦岛。把两次遇险的记录交给阿莎，商量最后一程谁领航。　潮水里的脚印  →  4/5 · 带上岸的绿影
 
@@ -3168,7 +3180,7 @@ stamps:
 
 “前回也是这颜色。”船员指着岸边等装货的小艇说，“再等一阵，连小艇也得花钱雇了。”
 
-穆萨把草尾浸在水里。浪往哪边推，草就往哪边倒。前头那片绿影的边也在动，唯独中间一小块不动。他请你把两样画下来，想派小艇去探一探。
+穆萨把上回捞的海草浸回水里，叫你靠着船舷那根绳站好。“上次我就看了个颜色。这回咱们等一阵浪。你帮我看着，前头那片绿跟手里这把草，动得一样么？”
 
 ## port.coast8.3a.title
 
@@ -3180,7 +3192,7 @@ stamps:
 
 ## port.coast8.3b.0.result
 
-船家签了名。阿莎在旁边添了一行小字：“旧图绘在沉船之前。”她把笔交还给穆萨，请他把那个弯补进正图。
+移开碗，旧航线正穿过沉船。船家签了名。阿莎在旁边添了一行小字：“旧图绘在沉船之前。”她把笔交还给穆萨，请他把那个弯补进正图。
 
 下一站 · 基尔瓦岛。拿改过的航图给船主看，商量怎么考穆萨。　潮水里的脚印  →  4/5 · 旧线的末端
 
@@ -3190,7 +3202,7 @@ stamps:
 
 穆萨把指头按在他画的木头上。船家摇头。“连这半截桅杆也断了。我上回出港，水上什么都看不见。”
 
-你沿着阿莎旧图上的直线划过去，指尖碰到了碗底。
+阿莎摊开旧图。船家把碗扣在沉船的位置，挡住了一截红线。“要是那天照图走，你们的船该从哪儿过？”
 
 ## port.coast8.3b.title
 
@@ -3412,7 +3424,7 @@ stamps:
 
 ## port.coast9.3a.body
 
-芒格洛尔卸完姜，莉拉把绳头抵着红手原来按过的地方。绳结底下，两道板缝都湿了。船长一看就叫人抬两块新板来，莉拉拦住了。“水顺着木纹跑，挨着的那块兴许还能用。”
+芒格洛尔卸完姜，莉拉从工具袋里拿出系在拓纸上的细绳。红泥早冲光了，幸好她还认得那块干板。她把绳头抵在原先的小指印上。绳结底下，两道板缝都湿了。船长一看就叫人抬两块新板来，莉拉拦住了。“水顺着木纹跑，挨着的那块兴许还能用。”
 
 她把板面揩干，把拓纸挪到绳结底下，让纸上的小指和无名指各压一道缝。你怕她弄错了，提醒她红手原先在三掌开外。
 
@@ -3434,7 +3446,7 @@ stamps:
 
 ## port.coast9.3b.body
 
-芒格洛尔卸完姜，莉拉把起下的旧钉倒在碗里，足有半碗。船长照碗里的数付清了新钉钱。轮到莉拉，他把空钱袋抖给她看。“工钱等到下月，行么？”
+芒格洛尔卸完姜，莉拉把起下的旧钉倒在碗里，足有半碗。船长照碗里的数把钱付给卖新钉的。莉拉伸出两根手指。“还差一笔。拔旧钉、换新钉，谁替你做的？”轮到莉拉，他把空钱袋抖给她看。“工钱等到下月，行么？”
 
 一阵雨点打上甲板，莉拉赶去抱铺盖。船上没给她留床，她这几夜一听见雨就得起来。舱里有个空铺，上面堆着两捆旧绳。
 

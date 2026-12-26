@@ -51,7 +51,7 @@ Laughter overhead. “I used yesterday’s knot.” The basket lands. The first 
 
 ## port.algiers.labor
 
-Tend the scales for 1 silver
+Weigh wool for shoulder pads · 1 silver
 
 ## port.algiers.labor.result
 

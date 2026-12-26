@@ -51,7 +51,7 @@ He writes his name at the bottom. “Ten years at this desk and someone's finall
 
 ## port.multan.labor
 
-Tend the scales for 1 silver
+Weigh cloth for a caravan robe · 1 silver
 
 ## port.multan.labor.result
 

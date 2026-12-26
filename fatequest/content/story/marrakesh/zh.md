@@ -2,7 +2,7 @@
 unit: marrakesh
 lang: zh
 source: en
-source_rev: 12a756bc75d2
+source_rev: 6aa38d96b8f5
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.marrakesh.ask.result: b6e61c9209a5
   port.marrakesh.finish: a9ff27e08c0d
   port.marrakesh.finish.result: 4c6a8d93103d
-  port.marrakesh.labor: f260ca61b998
+  port.marrakesh.labor: 85f93825eb11
   port.marrakesh.labor.result: f7173f3acb5f
   port.marrakesh.later: c2e48acf1317
   port.marrakesh.order: 1f3b48a43285
@@ -75,7 +75,7 @@ stamps:
 
 ## port.marrakesh.labor
 
-替铺子看秤，收 1 银
+替守水口的园丁称油，收 1 银
 
 ## port.marrakesh.labor.result
 

@@ -51,7 +51,7 @@ She feels it with eyes shut. “Even loading at night.” Two neighbours offer t
 
 ## port.mombasa.labor
 
-Tend the scales for 1 silver
+Weigh sugar for the lemon stall · 1 silver
 
 ## port.mombasa.labor.result
 

@@ -51,7 +51,7 @@ The master's palm is two fingers wider. He breaks a slat against its edge. “Fr
 
 ## port.pisa.labor
 
-Tend the scales for 1 silver
+Weigh leather for the strap maker · 1 silver
 
 ## port.pisa.labor.result
 

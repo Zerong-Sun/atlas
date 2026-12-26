@@ -51,7 +51,7 @@ A greengrocer leans out. “You again! My husband hears that sound and comes in 
 
 ## port.milan.labor
 
-Tend the scales for 1 silver
+Check the cheesemaker’s salt weight · 1 silver
 
 ## port.milan.labor.result
 

@@ -2,7 +2,7 @@
 unit: fez
 lang: zh
 source: en
-source_rev: ea745c3bbe13
+source_rev: 68442d8f5894
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.fez.ask.result: 39da72c4eb25
   port.fez.finish: f2f76b0bbb81
   port.fez.finish.result: a852aaf3275a
-  port.fez.labor: f260ca61b998
+  port.fez.labor: 8cb9d6edd161
   port.fez.labor.result: f5302cfb5dab
   port.fez.later: ed4d1f66a736
   port.fez.order: ccc80a44359e
@@ -75,7 +75,7 @@ stamps:
 
 ## port.fez.labor
 
-替铺子看秤，收 1 银
+帮书商称裁收条的纸，收 1 银
 
 ## port.fez.labor.result
 

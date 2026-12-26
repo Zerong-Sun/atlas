@@ -51,7 +51,7 @@ He adds seven. “Even the donkey will know this one.”
 
 ## port.tlemcen.labor
 
-Tend the scales for 1 silver
+Weigh the matching packs apart · 1 silver
 
 ## port.tlemcen.labor.result
 

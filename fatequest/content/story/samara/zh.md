@@ -2,7 +2,7 @@
 unit: samara
 lang: zh
 source: en
-source_rev: af69aa7e07e9
+source_rev: 9b49f38d4c4e
 status: translated
 translator: 人工校译
 notes: >
@@ -42,10 +42,10 @@ stamps:
   ev.ev_samara_a_followup.body: 5df03cc42f1b
   ev.ev_samara_a_followup.choice_1: 3abe6a07e0d4
   ev.ev_samara_a_followup.choice_1_result: 2bdd665cfd94
-  ev.ev_samara_a_followup.choice_2: 89879fc43cdb
-  ev.ev_samara_a_followup.choice_2_result: c9572563ca9c
-  ev.ev_samara_a_followup.choice_3: 8c8f2a8a2d60
-  ev.ev_samara_a_followup.choice_3_result: e541f64c9a9a
+  ev.ev_samara_a_followup.choice_2: ac63e3f6e10c
+  ev.ev_samara_a_followup.choice_2_result: e4eb54af522a
+  ev.ev_samara_a_followup.choice_3: eda50a0eb287
+  ev.ev_samara_a_followup.choice_3_result: 397522ddd86f
 ---
 
 ## city.samara.name
@@ -176,16 +176,16 @@ stamps:
 
 ## ev.ev_samara_a_followup.choice_2
 
-问潮汐与至下一港口的日数
+翻潮册，请他指出接下来能去的港口
 
 ## ev.ev_samara_a_followup.choice_2_result
 
-他从册中读出下一港的日数：潮、程、天气。奔达与加异勒已标上你的舆图。
+水手用两枚贝壳压住潮册的两页。左边是奔达，右边是加异勒。你把两个港口都标上了图。
 
 ## ev.ev_samara_a_followup.choice_3
 
-与水手们坐到潮转
+留一天，陪水手守到转潮
 
 ## ev.ev_samara_a_followup.choice_3_result
 
-你与水手们坐到潮转。话里皆是船与货，在须文那你的名字也多了几分分量。
+你陪水手守了一天。系船的缆绳慢慢垂下去，又往另一头绷紧。老水手叫你喊醒舱里的年轻人。“往后有人问转潮，你指这根绳给他看。”

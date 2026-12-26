@@ -2,7 +2,7 @@
 unit: valencia
 lang: zh
 source: en
-source_rev: d5dbb2d1ad18
+source_rev: 60f09c465002
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.valencia.ask.result: 75e720765223
   port.valencia.finish: f918c3e96c5f
   port.valencia.finish.result: 66766947cb31
-  port.valencia.labor: f260ca61b998
+  port.valencia.labor: 33b0452e349d
   port.valencia.labor.result: 41494bf63fc7
   port.valencia.later: 69f9b46463de
   port.valencia.order: cdbb954b3456
@@ -75,7 +75,7 @@ stamps:
 
 ## port.valencia.labor
 
-替铺子看秤，收 1 银
+替腌果人称盐，收 1 银
 
 ## port.valencia.labor.result
 

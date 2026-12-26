@@ -2,7 +2,7 @@
 unit: galle
 lang: zh
 source: en
-source_rev: 3966a0fa2968
+source_rev: bbc4bbb3a383
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.galle.ask.result: 19c66bc2fc14
   port.galle.finish: de228f507b4e
   port.galle.finish.result: 0328f8aa82ce
-  port.galle.labor: f260ca61b998
+  port.galle.labor: 3ee3aa81b9b7
   port.galle.labor.result: 22022f362e0e
   port.galle.later: 6d436cabac49
   port.galle.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.galle.labor
 
-替铺子看秤，收 1 银
+替船工称缝帆边的棉布，收 1 银
 
 ## port.galle.labor.result
 

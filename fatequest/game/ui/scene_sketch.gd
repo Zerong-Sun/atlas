@@ -11,7 +11,7 @@ const TOOLS := preload("res://assets/scene-work/tools.png")
 const ROPE := preload("res://assets/scene-work/cord.png")
 const STAIN := preload("res://game/shaders/scene_work.gdshader")
 const SHADOW := preload("res://assets/minigames/atelier/shadow.svg")
-const ROSE := preload("res://assets/minigames/atelier/rosette.svg")
+const ROSE := preload("res://assets/art/seal-wax.webp")
 const BEAD := Rect2(38,180,551,258)
 const KNOT := Rect2(652,126,596,412)
 const STAKE := Rect2(64,631,520,617)
@@ -181,8 +181,8 @@ func _calendar() -> void:
 	for i in 5:
 		var x := point(i).x * 720
 		_word(dates[i],x,138,INK,36)
-		for y in [68,180]:
-			draw_rect(Rect2(x-50,y,100,99),RED if mark == i and y == 180 else Color("8b4e2b99"),false,1.5)
+		if mark == i and not done:
+			draw_texture_rect(ROSE,Rect2(x-16,266,32,32),false)
 		if i == 2:
 			if done:
 				_word(dates[i],x,245-64*(1-_finish),Color(RED,_finish),36)
@@ -231,12 +231,12 @@ func _bead() -> void:
 	draw_set_transform(Vector2.ZERO,0,size/BASE)
 	draw_texture_rect_region(TOOLS,Rect2(_knot()-Vector2(28,19),Vector2(56,38)),KNOT)
 	if mark == 0:
-		var pts := PackedVector2Array()
-		for j in range(2,3+int(_finish*(290 if moved else 145))):
-			pts.append(Vector2(164+j,366 + (0.8*sin(j*.04) if done else 15*sin(j*.021))))
-		draw_polyline(pts,INK,3,true)
+		var reach := _finish*(290 if moved else 145)
+		# A taut strand follows the pen. A caught knot stops it halfway.
+		if reach > 0:
+			draw_texture_rect_region(ROPE,Rect2(164,361,reach,9),Rect2(400,322,reach*3.7,80),INK)
 		if not moved and _finish > .92:
-			draw_circle(pts[-1],9,INK)
+			draw_texture_rect_region(TOOLS,Rect2(284,350,52,35),KNOT)
 
 
 func _tide() -> void:

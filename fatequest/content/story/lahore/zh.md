@@ -2,7 +2,7 @@
 unit: lahore
 lang: zh
 source: en
-source_rev: 51626816fe12
+source_rev: 9dd2824086f2
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.lahore.ask.result: 5cd6d607657d
   port.lahore.finish: cdfc429fcec5
   port.lahore.finish.result: b5212aa6c584
-  port.lahore.labor: f260ca61b998
+  port.lahore.labor: 400a5869ca22
   port.lahore.labor.result: c51a4beabb71
   port.lahore.later: e897ca0d56de
   port.lahore.order: 4794dd906f6a
@@ -75,7 +75,7 @@ stamps:
 
 ## port.lahore.labor
 
-替铺子看秤，收 1 银
+替赶车人称御寒的毛呢，收 1 银
 
 ## port.lahore.labor.result
 

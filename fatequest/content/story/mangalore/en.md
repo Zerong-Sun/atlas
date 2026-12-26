@@ -51,7 +51,7 @@ The buyer adds soil, the grower water. They agree to use the same scales at harv
 
 ## port.mangalore.labor
 
-Tend the scales for 1 silver
+Weigh the soil apart for the grower · 1 silver
 
 ## port.mangalore.labor.result
 

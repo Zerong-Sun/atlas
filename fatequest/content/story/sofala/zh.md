@@ -2,7 +2,7 @@
 unit: sofala
 lang: zh
 source: en
-source_rev: fbac332739f9
+source_rev: 26d72f5af070
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.sofala.ask.result: 64eb66f5bde6
   port.sofala.finish: 5346939b5d0c
   port.sofala.finish.result: bda721b4e792
-  port.sofala.labor: f260ca61b998
+  port.sofala.labor: df3d1b93bb1c
   port.sofala.labor.result: 89996d732196
   port.sofala.later: 10bbf70dbb5e
   port.sofala.order: cdbb954b3456
@@ -75,7 +75,7 @@ stamps:
 
 ## port.sofala.labor
 
-替铺子看秤，收 1 银
+帮等船的鱼贩称盐，收 1 银
 
 ## port.sofala.labor.result
 

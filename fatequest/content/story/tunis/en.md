@@ -51,7 +51,7 @@ He reaches for the bundle and drops every almond. Before they finish picking the
 
 ## port.tunis.labor
 
-Tend the scales for 1 silver
+Weigh dates by guest count · 1 silver
 
 ## port.tunis.labor.result
 

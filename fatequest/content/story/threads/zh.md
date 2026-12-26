@@ -2,7 +2,7 @@
 unit: threads
 lang: zh
 source: en
-source_rev: 2b3affb7390f
+source_rev: caad7d5e1e36
 status: draft
 
 stamps:
@@ -35,9 +35,9 @@ stamps:
   ev.thread.cachanfu_view.c0: 54a3a077f4c9
   ev.thread.cachanfu_view.c0.end: 88019349c52e
   ev.thread.caiju_return.title: f469e9629c18
-  ev.thread.caiju_return.body: 6d5c58b57938
+  ev.thread.caiju_return.body: 787554ea67cb
   ev.thread.caiju_return.c0: 773eb1f76b5d
-  ev.thread.caiju_return.c0.end: 9274b978e1f6
+  ev.thread.caiju_return.c0.end: ec4e9b506c57
   ev.thread.caiju.title: 55b36f5cb159
   ev.thread.caiju.body: 5ec6c3de1673
   ev.thread.caiju.c0: 7bb26b4606f6
@@ -45,7 +45,7 @@ stamps:
   ev.thread.caiju.c1: 511358a92a8f
   ev.thread.caiju.c1.end: 1ae5b322c638
   ev.thread.caiju_view.title: 32bf0868a188
-  ev.thread.caiju_view.body: 46810eb315ff
+  ev.thread.caiju_view.body: 1e1479d4d91e
   ev.thread.caiju_view.c0: 54a3a077f4c9
   ev.thread.caiju_view.c0.end: 88019349c52e
   ev.thread.cambaluc_return.title: 5cdb56fdc261
@@ -2351,7 +2351,9 @@ stamps:
 
 ## ev.thread.caiju_return.body
 
-船头一沉，几袋米往下一挤，一截竹管又响了。满仓拨开袋子。“我上月踩断的笛子！原来扎这儿了。”米粒正沿着管子往船板缝里滚。
+满仓一手扶住船帮，一手把米袋抬高了些。尖声断了。船头又一沉，袋口底下冒出几个白点，一路滚进船板缝里。
+
+“是米！”他腾不出手来，急得用下巴指着你袖口露出的布头。“先把口子堵上。那声音，究竟是从哪儿来的？”
 
 ## ev.thread.caiju_return.c0
 
@@ -2359,7 +2361,9 @@ stamps:
 
 ## ev.thread.caiju_return.c0.end
 
-你按住破口，船工拿布堵紧。满仓拔出断笛，米粒倒了他一脚。他把空管接在新笛尾巴上，试出一个低得吓人的长音。“好，往后停船就用这声。”
+你刚堵住破口，满仓从米里抽出一截竹管。“上个月踩断的那支笛子！难怪每回挤到这袋，舱里就有人跟我唱。”
+
+他把断管接在新笛尾上，试出一个低得吓人的长音。“往后停船就用这声。过江到镇江府，南渡口收缆的老周听了就知道是咱们。”
 
 路标  ·  镇江府
 
@@ -2397,7 +2401,7 @@ stamps:
 
 ## ev.thread.caiju_view.body
 
-瓜州的粮仓认得北上的每条船。仓夫盼着生面孔来搭手，船户却先问你能不能睡在米袋上。
+北边渡口看两处招牌。桥脚晒纸的历摊归童九照管，拴着一排空箩筐的粮船上，满仓拿笛声给船工报停。
 
 ## ev.thread.caiju_view.c0
 

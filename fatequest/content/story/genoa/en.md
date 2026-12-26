@@ -51,7 +51,7 @@ Ask how he hired such a fine assistant
 
 ## port.genoa.labor
 
-Tend the scales for 1 silver
+Reweigh the runner’s spices · 1 silver
 
 ## port.genoa.labor.result
 

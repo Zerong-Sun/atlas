@@ -2,7 +2,7 @@
 unit: granada
 lang: zh
 source: en
-source_rev: 00fdd4bdf58e
+source_rev: 07a2df0e31e2
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.granada.ask.result: c51a60e5f1f0
   port.granada.finish: 6931f4eb78ba
   port.granada.finish.result: a0bdf9887f50
-  port.granada.labor: f260ca61b998
+  port.granada.labor: c128a33aa777
   port.granada.labor.result: c69c33b3a7fd
   port.granada.later: ce60993e3099
   port.granada.order: b9a75a65743b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.granada.labor
 
-替铺子看秤，收 1 银
+帮老妇称做甜杏的糖，收 1 银
 
 ## port.granada.labor.result
 

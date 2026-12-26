@@ -2,7 +2,7 @@
 unit: naples
 lang: zh
 source: en
-source_rev: 99f69f822a75
+source_rev: 44c182015282
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.naples.ask.result: c211e6d54794
   port.naples.finish: a7bdafda5a83
   port.naples.finish.result: 96f1be311c55
-  port.naples.labor: f260ca61b998
+  port.naples.labor: b78d309d7d12
   port.naples.labor.result: 86ffa39096be
   port.naples.later: 378fe82e35b5
   port.naples.order: b9a75a65743b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.naples.labor
 
-替铺子看秤，收 1 银
+替学徒称喜饼的糖霜，收 1 银
 
 ## port.naples.labor.result
 

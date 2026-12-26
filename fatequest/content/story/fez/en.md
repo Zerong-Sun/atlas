@@ -51,7 +51,7 @@ One half remains. The bookseller pats his sleeve and draws out its mate.
 
 ## port.fez.labor
 
-Tend the scales for 1 silver
+Weigh receipt paper · 1 silver
 
 ## port.fez.labor.result
 

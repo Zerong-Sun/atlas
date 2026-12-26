@@ -51,7 +51,7 @@ One frames sunrise, the other sunset. She puts them side by side. “A whole day
 
 ## port.cranganore.labor
 
-Tend the scales for 1 silver
+Weigh ginger for the ferryman · 1 silver
 
 ## port.cranganore.labor.result
 

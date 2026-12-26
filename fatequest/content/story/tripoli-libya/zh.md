@@ -2,7 +2,7 @@
 unit: tripoli-libya
 lang: zh
 source: en
-source_rev: 42bc32fe9cd2
+source_rev: b6abdf3ff14b
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.tripoli-libya.ask.result: d80383fb782e
   port.tripoli-libya.finish: a1a9725da0e1
   port.tripoli-libya.finish.result: 4152adeb51d7
-  port.tripoli-libya.labor: f260ca61b998
+  port.tripoli-libya.labor: 709d657ce41f
   port.tripoli-libya.labor.result: 56c8844b0f16
   port.tripoli-libya.later: 5c30dae0f9b2
   port.tripoli-libya.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.tripoli-libya.labor
 
-替铺子看秤，收 1 银
+帮水囊匠称补漏的皮子，收 1 银
 
 ## port.tripoli-libya.labor.result
 

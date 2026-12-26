@@ -2,7 +2,7 @@
 unit: caiju
 lang: zh
 source: en
-source_rev: 178dd73916cb
+source_rev: 9e58c00793de
 status: translated
 translator: 人工校译
 notes: >
@@ -14,7 +14,7 @@ stamps:
   city.caiju.name: cceee1f1da86
   ev.caiju.entry.choice.look: 1245253ab726
   ev.caiju.entry.choice.pass: f52e8276ed6b
-  ev.caiju.entry.body: 6e23a84438f5
+  ev.caiju.entry.body: ad2ee8139c7c
   ev.caiju.entry.title: 33c2b6252e43
   ev.ev_caiju_entry.choice_1_result: 9ee6589e9872
   ev.ev_caiju_entry.choice_2_result: 1eebdede2372
@@ -31,21 +31,21 @@ stamps:
   ev.caiju.umbrella.choice.stay: ff3d3ca0af36
   ev.caiju.umbrella.result.stay: e8ed12d7b6a6
   ev.caiju.a.title: b30acf5cbe38
-  ev.caiju.a.body: b91e3c11f568
-  ev.caiju.a.choice.1: 8a7c59002c12
-  ev.ev_caiju_a.choice_1_result: 682e08980788
+  ev.caiju.a.body: ddd53871de41
+  ev.caiju.a.choice.1: d53ed84678b6
+  ev.ev_caiju_a.choice_1_result: 055200f10b28
   ev.caiju.a.choice.2: ecf9d0864215
   ev.ev_caiju_a.choice_2_result: 8db4d27d159a
   ev.caiju.a.choice.3: 23aeac8fe849
-  ev.ev_caiju_a.choice_3_result: 5e4667542045
+  ev.ev_caiju_a.choice_3_result: e7cd1bc3b3fe
   ev.ev_caiju_a_followup.title: 59f5bff8575a
-  ev.ev_caiju_a_followup.body: 45bf5ab6d33f
+  ev.ev_caiju_a_followup.body: 347845bab04e
   ev.ev_caiju_a_followup.choice_1: 7059fbfe92c1
   ev.ev_caiju_a_followup.choice_1_result: 16bd91d1eee7
   ev.ev_caiju_a_followup.choice_2: 63ba5ded7ca6
-  ev.ev_caiju_a_followup.choice_2_result: 95d048276556
+  ev.ev_caiju_a_followup.choice_2_result: 7359caa4c215
   ev.ev_caiju_a_followup.choice_3: 8cdf00466794
-  ev.ev_caiju_a_followup.choice_3_result: 037e6eb7a4fa
+  ev.ev_caiju_a_followup.choice_3_result: 95c920e0992e
 ---
 
 ## city.caiju.name
@@ -62,7 +62,11 @@ stamps:
 
 ## ev.caiju.entry.body
 
-瓜州粮仓门口，船户朝你伸出两根手指。“替我搬两袋米，北上就给你留张铺。”仓夫听见，赶忙补了一句。“他说的那张铺，就是你搬上去的两袋米。”码头上好几条船都在抢着装货。
+瓜州粮仓门口，船户朝你伸出两根手指。“搬两袋米，北上给你留张铺。”仓夫笑了。“铺就是那两袋米。”
+
+粮船上一声笛子停了，袋子底下又冒出半声。仓夫冲船头喊：“满仓，先别吹！底下还有谁？”
+
+桥边的历摊上，一个学徒抱着书探出头。“找印铺的往这儿走。我叫童九。”
 
 ## ev.caiju.entry.title
 
@@ -132,15 +136,19 @@ stamps:
 
 ## ev.caiju.a.body
 
-在运河接通河与湖的这座小城，瓜州的仓吏掌管北运汗八里宫廷的米谷。一位为粮船盖印的书吏说，自本城通达大都的水路尽在其册——不闻运渠时令的旅人，付出的日子是他人付出的钱钞。
+瓜州粮仓外，两条船并排候着。一条装米，船帮几乎贴到水面。另一条只载了几篓药材，船工正收跳板。
+
+“怎么后来的先走？”你问。
+
+书吏拿印把敲敲石阶。“看水痕。今早这点水，重船过不了闸。那船上的大黄倒赶得上南边的市。”他把药铺寄卖的最后一包递来，另一手还压着船册。
 
 ## ev.caiju.a.choice.1
 
-按仓道之价买下大黄
+买下药铺托卖的那包大黄
 
 ## ev.ev_caiju_a.choice_1_result
 
-他按运河船认的价钱卖给你大黄。药材已包好待行水路。
+你付了钱，书吏把大黄包好，叮嘱你搁在行李上头。“底下返潮，一包药就白买了。”
 
 ## ev.caiju.a.choice.2
 
@@ -156,7 +164,7 @@ stamps:
 
 ## ev.ev_caiju_a.choice_3_result
 
-你在粮船间过了一日。运渠的时令已记，仿佛风也顺了些。
+傍晚，粮船终于拔篙。你替书吏点到末尾，少了一条。再找，原来两船拴在了一起。书吏把漏记的那笔补上，长长出了口气。
 
 ## ev.ev_caiju_a_followup.title
 
@@ -164,7 +172,9 @@ stamps:
 
 ## ev.ev_caiju_a_followup.body
 
-书吏用印在泥地上画出运河：此段水深，彼段水浅，何处船候闸口，瓜州与大城之间几日。他说此地之谷养着宫廷，识得水路的旅人，行渠如同行路。
+书吏把船册翻过来。背面画着一段河，两道短杠，一枚茶叶似的墨点。
+
+“短杠是闸。那点墨是我上回喝茶洒的，正好落在真州。”他从案下抽出一包封好的茶。“茶商每过一闸就记一笔。你想知道在哪儿等得最久，得翻他这半本。”
 
 ## ev.ev_caiju_a_followup.choice_1
 
@@ -180,7 +190,7 @@ stamps:
 
 ## ev.ev_caiju_a_followup.choice_2_result
 
-真州与泰州连同其间水程已标上舆图。运河不再只是一条线。
+他让你把墨点旁的真州和下一处泰州标出来。“见着茶船就问前头开没开闸。茶商比我还急。”
 
 ## ev.ev_caiju_a_followup.choice_3
 
@@ -188,4 +198,4 @@ stamps:
 
 ## ev.ev_caiju_a_followup.choice_3_result
 
-你等了一日粮船编队。船队的尺度已学，你的名字在瓜州也被多记了一分。
+你在岸上守了一天，每见一条空船就朝书吏举起手。他省得来回跑，收工时把同班的船户都叫来认了认你。

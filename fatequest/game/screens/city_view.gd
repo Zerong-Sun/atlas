@@ -17,6 +17,7 @@ signal settings_requested()
 signal livelihood_requested()
 signal game_requested()
 signal street_requested()
+signal street_read(id: String)
 const Local = preload("res://core/city/neighbours.gd")
 var street_button: Button
 var _keepsake: TextureButton
@@ -479,33 +480,39 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 	content.add_theme_constant_override("separation", 12)
 	btn.add_child(content)
 	var art := _portrait_for(ev, culture)
+	if ev.id in ["ev-thread-caiju","ev-thread-caiju-return","ev-thread-caiju-view"]:
+		var scene := preload("res://game/ui/field_art.gd").detail(67 if ev.id.ends_with("-view") else 64)
+		var crop := AtlasTexture.new()
+		crop.atlas = scene.texture
+		crop.region = scene.region
+		art = crop
+	elif ev.id.ends_with("-view"):
+		art = MapArt.tex("ic-misc-map")
+	elif ev.id == "ev-" + _state.city + "-a" and ev.choices[0].has("purchase"):
+		art = MapArt.goods_icon(ev.choices[0].purchase.id)
 	var mark := TextureRect.new()
 	mark.custom_minimum_size = Vector2(44, 44)
 	mark.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	mark.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	mark.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	content.add_child(mark)
+	mark.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	if Cast.index_for(art) >= 0:
 		mark.texture = art
 		var cutout := Cast.new()
 		_add_decoration(mark, cutout)
 		cutout.bind(mark)
 	else:
-		var folio := Panels.label("%02d" % (slot + 1), UiScale.body() + 3, Panels.Art.pigment(culture))
-		folio.add_theme_font_override("font", Panels.JOURNAL)
-		folio.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		folio.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		folio.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		mark.add_child(folio)
-		folio.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+		mark.texture = art if art else MapArt.event_scene(ev,_city)
+		if not mark.texture:
+			mark.texture = Panels.Art.BIRD
 		if not done:
 			var flag := preload("res://game/fx/pennant.gd").new()
 			_add_decoration(mark, flag)
-			flag.position = Vector2(7, 42)
+			flag.position = Vector2(16,39)
 			flag.hide()
 			var highlight := func():
 				flag.visible = btn.has_focus() or btn.is_hovered()
-				folio.visible = not flag.visible
 			btn.mouse_entered.connect(highlight)
 			btn.mouse_exited.connect(highlight)
 			btn.focus_entered.connect(highlight)
@@ -537,7 +544,17 @@ func _make_figure(ev: Dictionary, culture: String, done: bool, slot: int) -> Con
 	btn.accessibility_name = title.text + " " + status.text
 	btn.tooltip_text = I18n.t(ev.get("title", "")) + "\n" + I18n.t(status_key)
 	btn.disabled = done
-	if done:
+	if not done and EventMachine.inline_street(ev, _state.city):
+		# A short anecdote has no second decision. Keep the card, focus and
+		# current pursuit in place. Reopening it never pays a second reward.
+		btn.toggle_mode = true
+		btn.toggled.connect(func(expanded: bool):
+			status.text = I18n.t(ev.body if expanded else status_key)
+			btn.accessibility_name = title.text + " " + status.text
+			if expanded:
+				street_read.emit(ev.id)
+				_figure_scroll.ensure_control_visible.call_deferred(btn))
+	elif done:
 		btn.focus_mode = Control.FOCUS_NONE
 		btn.mouse_default_cursor_shape = Control.CURSOR_ARROW
 	else:

@@ -2,7 +2,7 @@
 unit: zanzibar
 lang: zh
 source: en
-source_rev: 45759d476e49
+source_rev: 5a3bb5a288ad
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.zanzibar.ask.result: 4b45196ee3cc
   port.zanzibar.finish: cab151d05617
   port.zanzibar.finish.result: bc9f89670934
-  port.zanzibar.labor: f260ca61b998
+  port.zanzibar.labor: 66623a4dd015
   port.zanzibar.labor.result: 0cecf7db6b25
   port.zanzibar.later: cfd316b20028
   port.zanzibar.order: b8552e2c541b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.zanzibar.labor
 
-替铺子看秤，收 1 银
+称一称缝珠袋的细布，收 1 银
 
 ## port.zanzibar.labor.result
 

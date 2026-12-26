@@ -2,7 +2,7 @@
 unit: lisbon
 lang: zh
 source: en
-source_rev: 097550a132c9
+source_rev: 0aa30507d156
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.lisbon.ask.result: 3859e99e1a83
   port.lisbon.finish: 8515892a814c
   port.lisbon.finish.result: f206c0d8ef65
-  port.lisbon.labor: f260ca61b998
+  port.lisbon.labor: 5aea9743b6bb
   port.lisbon.labor.result: 20d79d1812e8
   port.lisbon.later: 47fa5520b33b
   port.lisbon.order: 76445da7ae2e
@@ -75,7 +75,7 @@ stamps:
 
 ## port.lisbon.labor
 
-替铺子看秤，收 1 银
+帮锡匠称修杯的料，收 1 银
 
 ## port.lisbon.labor.result
 

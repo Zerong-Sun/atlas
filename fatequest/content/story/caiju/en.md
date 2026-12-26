@@ -15,7 +15,11 @@ Caiju
 
 ## ev.caiju.entry.body
 
-At the Guazhou granaries a boatman raises two fingers. “Load two sacks of rice and I'll save you a bed going north.” A labourer adds, “Those two sacks are the bed.” Several boats are racing to load.
+At the Guazhou granaries a boatman raises two fingers. “Load two rice sacks for a berth north.” A porter laughs. “Those sacks are the berth.”
+
+A flute falls silent on the barge. Half a note escapes beneath the sacks. “Mancang, stop playing! Who else is down there?”
+
+By the bridge a boy hugs a stack of calendars. “Looking for the printer? Over here. My name is Jiu.”
 
 ## ev.caiju.entry.choice.look
 
@@ -93,15 +97,19 @@ Caiju: The Granary Canal
 
 ## ev.caiju.a.body
 
-At the small city where the great canal is dug between stream and stream, the granary clerks of Caiju keep the corn and rice that go up to the Kaan's court at Cambaluc. A clerk who stamps the grain boats says the whole water-communication from this city to the great city passes through his books — and that a traveller who rides on without hearing the canal's seasons pays in days what another pays in coin.
+At the granary in Caiju two boats wait side by side. The grain boat rides low. A crew with a few baskets of medicine is already hauling in the gangplank.
+
+“Why does the last boat in go first?”
+
+The clerk taps the steps with his seal. “See the water mark? Too shallow for a full hold at the lock this morning. The rhubarb can still make the southern market.” One hand on the register, he offers the last packet from the apothecary.
 
 ## ev.caiju.a.choice.1
 
-Buy rhubarb at the granary road price
+Buy the apothecary’s packet of rhubarb
 
 ## ev.ev_caiju_a.choice_1_result
 
-He sells you rhubarb at a price the canal boats accept. The root is packed and ready for the water road.
+You pay. The clerk wraps the root. “Keep it on top. One damp night in the bottom of the hold will ruin it.”
 
 ## ev.caiju.a.choice.2
 
@@ -117,7 +125,7 @@ Count a day of grain boats with the clerks
 
 ## ev.ev_caiju_a.choice_3_result
 
-You spend a day among the grain boats. The canal's seasons are noted, and a small turn of fortune favours you.
+At dusk the grain boats push off. Your count comes up one short. Two boats are lashed together. The clerk adds a stroke and lets out a long breath.
 
 ## ev.ev_caiju_a_followup.title
 
@@ -125,7 +133,9 @@ Caiju: The Clerk's Measure of the Canal
 
 ## ev.ev_caiju_a_followup.body
 
-The clerk draws the canal on the ground with his seal: this reach deep, that reach shoal, the locks where the boats wait, the days between Caiju and the great city. He says the grain of this part of the country feeds the Kaan's court, and that a traveller who knows the water-communication may ride the canal as another rides a road.
+On the back of the register a river runs between two short strokes and a leaf-shaped blot.
+
+“The strokes are locks. Spilt my tea right on Sinju.” The clerk draws a sealed packet from under the desk. “The tea merchant makes a mark at every lock. Want to see where he waits longest? His half of the book is here.”
 
 ## ev.ev_caiju_a_followup.choice_1
 
@@ -141,7 +151,7 @@ Ask him to name the reaches toward Sinju
 
 ## ev.ev_caiju_a_followup.choice_2_result
 
-Sinju and Tiju are marked on your map with the reaches between. The canal is no longer a single line.
+He has you mark Sinju at the blot, then Tiju. “Ask the tea boats if the lock ahead is open. They’re in more of a hurry than I am.”
 
 ## ev.ev_caiju_a_followup.choice_3
 
@@ -149,4 +159,4 @@ Wait a day and watch the grain fleet make up
 
 ## ev.ev_caiju_a_followup.choice_3_result
 
-You wait a day while the grain fleet makes up. The convoy's measure is learned, and in Caiju your name now carries a little more weight.
+For a day you raise a hand for each empty boat. It saves the clerk a trip down the bank each time. At dusk he introduces you to the crews.

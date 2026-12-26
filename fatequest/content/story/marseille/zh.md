@@ -2,7 +2,7 @@
 unit: marseille
 lang: zh
 source: en
-source_rev: bae9ae8c0832
+source_rev: e477029205ea
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.marseille.ask.result: c3878a8edc2f
   port.marseille.finish: fa1ad9700d16
   port.marseille.finish.result: 5aa16134ef98
-  port.marseille.labor: f260ca61b998
+  port.marseille.labor: 67290e11a344
   port.marseille.labor.result: ca0639e000a3
   port.marseille.later: 906d64b96b97
   port.marseille.order: cdbb954b3456
@@ -26,7 +26,7 @@ stamps:
   port.marseille.sell: fcbb7d16bb8f
   port.marseille.sell.result: 153cacda2cc0
   port.marseille.story: 805037468457
-  port.marseille.terms: 86dff466f82f
+  port.marseille.terms: 186560473fc3
 ---
 
 ## city.marseille.market.desc
@@ -75,7 +75,7 @@ stamps:
 
 ## port.marseille.labor
 
-替铺子看秤，收 1 银
+按鱼筐数替小伙子分称，收 1 银
 
 ## port.marseille.labor.result
 
@@ -111,6 +111,6 @@ stamps:
 
 ## port.marseille.terms
 
-港里的鱼铺催盐催得紧，店主派儿子来等。小伙子抱定秤盘，说再也不肯空手回去。
+鱼铺门前一排空筐晒得发白。鱼船的帆已经绕过堤头，铺里却连腌第一筐的盐都没有。店主的儿子抱住秤盘。“今天说什么也不能空手回去。”
 
 只收一份盐，验过货，当面付 10 银。若没带货，替铺子看一天秤也能领 1 银。

@@ -18,6 +18,10 @@ func _open_visit(line: String) -> void:
 
 
 func _copy(suffix: String) -> String:
+	if suffix.begins_with("b.") and Visit.evidence(state, _line_id) == "unload":
+		var alternate := "ferry.visit."+suffix.trim_prefix("b.")
+		if I18n.has(alternate):
+			return I18n.t(alternate)
 	return I18n.t("visit." + _line_id + "." + suffix)
 
 
@@ -127,17 +131,21 @@ func _review_pin() -> void:
 	pin.icon = preload("res://game/ui/keepsakes.gd").picture(Visit.Local.ORIGINS.find_key(_line_id))
 	pin.custom_minimum_size = Vector2(176,78)
 	pin.expand_icon = true
-	pin.tooltip_text = I18n.t("ui.field.work."+_line_id+".proof.title")
+	pin.tooltip_text = I18n.t("ui.field.work."+_line_id+"."+_source()+".title")
+
+
+func _source() -> String:
+	return "local" if state.flags.get("field.work."+_line_id+".local",false) else "proof"
 
 
 func _review() -> void:
 	_clear()
 	var key := "ui.field.work."+_line_id+"."
-	title.text = I18n.t(key+"proof.title")
-	instruction.text = I18n.t(key+"proof.body")
+	title.text = I18n.t(key+_source()+".title")
+	instruction.text = I18n.t(key+_source()+".body")
 	var arm := Visit.branch(state,_line_id)
 	if Visit.inspected(state,_line_id,"proved"):
-		instruction.text += "\n\n"+I18n.t("ui.field.visit."+_line_id+".evidence_"+arm+".body")
+		instruction.text += "\n\n"+I18n.t("ui.field.visit."+_line_id+"."+Visit.evidence(state,_line_id)+".body")
 	var used := "used_"+arm
 	if state.flags.get("field.work."+_line_id+"."+used,false):
 		speech.text = I18n.t(key+used+".body")

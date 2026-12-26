@@ -2,7 +2,7 @@
 unit: bharuch
 lang: zh
 source: en
-source_rev: a3ac36255c8b
+source_rev: e567db798527
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.bharuch.ask.result: 492159b45cf6
   port.bharuch.finish: ac988fd7e415
   port.bharuch.finish.result: f4eb81077f01
-  port.bharuch.labor: f260ca61b998
+  port.bharuch.labor: 8bb960f9a551
   port.bharuch.labor.result: a4646e8bbcd8
   port.bharuch.later: afda62168690
   port.bharuch.order: b9a75a65743b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.bharuch.labor
 
-替铺子看秤，收 1 银
+替两盘送船点心分称糖，收 1 银
 
 ## port.bharuch.labor.result
 

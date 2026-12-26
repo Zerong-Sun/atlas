@@ -51,7 +51,7 @@ Ask whom this Yusuf is looking for
 
 ## port.jeddah.labor
 
-Tend the scales for 1 silver
+Weigh cloth for marking skins · 1 silver
 
 ## port.jeddah.labor.result
 

@@ -51,7 +51,7 @@ For once the two agree. They should get you stout shoes.
 
 ## port.malindi.labor
 
-Tend the scales for 1 silver
+Help weigh salt before ebb tide · 1 silver
 
 ## port.malindi.labor.result
 

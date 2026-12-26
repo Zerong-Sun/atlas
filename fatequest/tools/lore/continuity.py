@@ -1,5 +1,6 @@
 """Check story links in the shipping dictionaries. Optionally build an offline reader."""
 import argparse
+import base64
 import csv
 import json
 import re
@@ -77,6 +78,7 @@ def static_pages(events, cities):
         item = page(group, row["title"], row["body"], when.get("cities", []))
         pages[key] = item
         item["when"] = when
+        item["once"] = row.get("once", False)
         for index, choice in enumerate(row["choices"]):
             targets = set()
             for fx in effects(choice):
@@ -95,6 +97,7 @@ def static_pages(events, cities):
             require(result or targets or choice.get("divination"), (key, index, "no outcome"))
             item["choices"].append(dict(label=pair(choice["label"]), result=pair(result) if result else None,
                                         next=sorted(targets), needs=choice.get("needs", {}),
+                                        effects=list(effects(choice)), purchase=choice.get("purchase"),
                                         method=choice.get("divination"), visible=choice.get("showWhen", {})))
         require(item["choices"], key)
     require(not consumers.keys() - by_flag.keys(), consumers.keys() - by_flag.keys())
@@ -236,9 +239,8 @@ def dynamic_pages(pages):
                     item["choices"].append(dict(label=pair("letter."+act), result=pair("letter."+act+".result"),
                                                 next=["letter."+kind+"."+stem.split(".")[1]]))
             else:
-                fee = stem.split(".")[1]
                 for act in ("accept", "give"):
-                    result = "letter.accept."+fee+".result" if act == "accept" else "letter.give.result"
+                    result = stem+"."+act
                     item["choices"].append(dict(label=pair("letter."+act), result=pair(result), next=[]))
         elif stem.startswith("trade."):
             item = page("生计", stem+".title", key)
@@ -315,9 +317,72 @@ def dynamic_pages(pages):
                    for group in ("书信", "生计", "终章", "调查笔记")))
 
 
+def inspection_pages(pages):
+    """Optional artwork is independent of occupation and the main choice."""
+    # The runtime appends a choice at different indices for Lin An and
+    # visitors. Never renumber a saved choice or count it as a static action.
+    for step, keys in {
+        "2b": ["unload", "work", "visit.intro", "visit.near", "visit.far", "visit.two", "visit.wrong", "visit.right"],
+        "4b": ["4b.body"],
+        "5bc": ["5bc.body", "5bc.act", "5bc.end"],
+        "5bd": ["5bd.body", "5bd.act", "5bd.end"],
+    }.items():
+        pages["ev-voyage-east5-"+step]["ferry"] = [pair("ferry."+k) for k in keys]
+    for key in BOOKS[0]:
+        if not key.startswith("compare.") or not key.endswith(".question"):
+            continue
+        prefix, line, arm, _ = key.split(".")
+        stem = f"{prefix}.{line}.{arm}"
+        note = "ui.field." + stem
+        local = {"compare.caiju.bag":"ev-thread-caiju-return","compare.road.tide":"ev-road-13",
+                 "compare.balc.map":"ev-balc-mentor","compare.caiju.bank":"ev-caiju-entry"}
+        third = local.get(stem, f"ev-voyage-{line}-3{arm}")
+        fourth = f"ev-voyage-{line}-4{arm}"
+        pages[third]["inspect"] = [pair(stem+"."+field) for field in ("question", "0", "1")]
+        pages[third]["related"] = [note]
+        pages[note]["back"] = [third]
+        if stem in local:
+            continue
+        pages[note]["related"] = [fourth]
+        pages[fourth]["echo"] = pair(stem+".echo")
+
+
+def inventory(path, pages, cities):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8-sig") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["编号", "分类", "地点", "题名", "公众静态选项或本页动作数", "初筛提示（不等于缺陷）",
+                         "可能前因", "可能后续及相关笔记", "触发条件", "正文", "行动与结果", "查证或有条件回应"])
+        for key, item in pages.items():
+            choices = item["choices"]
+            tags = []
+            if len(choices) == 1:
+                tags.append("单项，区分收束和代办")
+            if choices and len(choices) > 1 and choices[0]["next"] and all(
+                    c["next"] == choices[0]["next"] for c in choices):
+                tags.append("同去向，核对不同后果")
+            if any(c.get("purchase") for c in choices):
+                tags.append("按市价购货，检查未买分支")
+            if any(not c["result"] for c in choices):
+                tags.append("检查转场或占问承接")
+            if "inspect" in item or "echo" in item:
+                tags.append("画面调查" if "inspect" in item else "跨城回应")
+            targets = dict.fromkeys([n for c in choices for n in c["next"]] + item.get("related", []))
+            writer.writerow([key, item["group"], "、".join(BOOKS[0][cities[c]["name"]] for c in item["places"]),
+                             item["title"][0], len(choices), " / ".join(tags),
+                             " ".join(dict.fromkeys(item.get("back", []))), " ".join(targets),
+                             json.dumps(item.get("when", {}), ensure_ascii=False), item["body"][0],
+                             "\n".join(c["label"][0] + " → " + (c["result"][0] if c["result"] else
+                                      c.get("method") or " / ".join(c["next"])) for c in choices),
+                             "\n".join(pair[0] for pair in item.get("inspect", []) + item.get("ferry", [])) or item.get("echo", [""])[0]])
+    print(f"inventory={len(pages)}")
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--reader", type=Path)
+    args.add_argument("--plates", type=Path, help="directory rendered by smoke_story_gallery.gd")
+    args.add_argument("--inventory", type=Path, help="export the full Chinese scene inventory")
     args.add_argument("--csv", type=Path)
     args.add_argument("--people", type=Path, help="export all named choice paths to CSV")
     options = args.parse_args()
@@ -326,6 +391,9 @@ def main():
     paths = voyage_paths(events, cities, pages)
     personal = personal_paths(paths, pages)
     dynamic_pages(pages)
+    inspection_pages(pages)
+    if options.inventory:
+        inventory(options.inventory, pages, cities)
     if options.people:
         options.people.parent.mkdir(parents=True, exist_ok=True)
         with options.people.open("w", newline="", encoding="utf-8-sig") as output:
@@ -360,10 +428,23 @@ def main():
                                  BOOKS[0]["ui.handoff."+path["line"]+".5"+path["branch"]], final])
     if options.reader:
         template = Path(__file__).with_name("continuity.html").read_text()
-        extras = {k: pair(k) for k in BOOKS[0] if k.startswith(("first.", "ui.handoff.", "ui.east.",
-                  "ui.port.", "ui.soundings.", "ui.family.", "ui.stay.", "ui.company.", "ui.track.clue."))}
+        # Include the separate street, return, companion and lesson scripts.
+        # Keep raw keys searchable even if a template is filled only at runtime.
+        extras = {k: pair(k) for k in BOOKS[0]}
+        require(not pages.keys() & extras.keys(), "ambiguous reader id")
         data = dict(pages=pages, paths=paths, personal=personal, extras=extras,
                     cities={k:pair(v["name"]) for k,v in cities.items()})
+        data["plates"] = {}
+        if options.plates:
+            for key, item in pages.items():
+                if "inspect" not in item:
+                    continue
+                for suffix in ("", "-after"):
+                    image = options.plates / (key + suffix + ".webp")
+                    if suffix and not image.exists():
+                        continue
+                    data["plates"][key + suffix] = "data:image/webp;base64," + base64.b64encode(image.read_bytes()).decode("ascii")
+            require(len(set(data["plates"].values())) == len(data["plates"]), "identical gallery frames")
         options.reader.parent.mkdir(parents=True, exist_ok=True)
         options.reader.write_text(template.replace("/*BOOK*/null", json.dumps(data, ensure_ascii=False).replace("<", r"\u003c")))
 

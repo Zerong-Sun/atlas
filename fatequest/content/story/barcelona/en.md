@@ -51,7 +51,7 @@ Ask for the three mothers' names
 
 ## port.barcelona.labor
 
-Tend the scales for 1 silver
+Weigh hides for boat fenders · 1 silver
 
 ## port.barcelona.labor.result
 

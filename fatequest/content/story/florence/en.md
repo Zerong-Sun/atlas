@@ -51,7 +51,7 @@ The first line reads “My youngest son joins the firm today.” The clerk solem
 
 ## port.florence.labor
 
-Tend the scales for 1 silver
+Weigh the dye house order · 1 silver
 
 ## port.florence.labor.result
 

@@ -13,6 +13,23 @@ func _init() -> void:
 	var cond := ConditionEvaluator.new(db)
 	var machine := EventMachine.new(db, cond, EffectExecutor.new())
 	var rng := Rng.new("threads")
+	var views := 0
+	for page in db.get_table("events"):
+		if not page.id.begins_with("ev-thread-") or not page.id.ends_with("-view"):
+			continue
+		var city: String = page.when.cities[0]
+		check(EventMachine.inline_street(page, city), page.id)
+		check(not EventMachine.inline_street(page, "elsewhere"), "stale street")
+		var changed: Dictionary = page.duplicate(true)
+		changed.choices[0].purchase = {"id":"salt", "quantity":1}
+		check(not EventMachine.inline_street(changed, city), "paid street")
+		changed.choices[0].erase("purchase")
+		changed.choices[0].effects[0].value = "elsewhere"
+		check(not EventMachine.inline_street(changed, city), "wrong map")
+		changed.choices.append(page.choices[0])
+		check(not EventMachine.inline_street(changed, city), "new decision")
+		views += 1
+	check(views == 103, "inline street coverage")
 	var traveller := WorldState.new()
 	traveller.jdn = 2200000
 	var pending := []

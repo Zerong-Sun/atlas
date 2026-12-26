@@ -2,7 +2,7 @@
 unit: cacanfu
 lang: zh
 source: en
-source_rev: 8486d1b2e6d1
+source_rev: 9944ebd1a758
 status: translated
 translator: 人工校译
 notes: >
@@ -39,13 +39,13 @@ stamps:
   ev.cacanfu.a.choice.3: f26c28635f25
   ev.ev_cacanfu_a.choice_3_result: 539200fe1914
   ev.ev_cacanfu_a_followup.title: 6632c6b996ef
-  ev.ev_cacanfu_a_followup.body: e4cd4f2bb72c
+  ev.ev_cacanfu_a_followup.body: 13095c8e04e7
   ev.ev_cacanfu_a_followup.choice_1: fcc2bee4801d
   ev.ev_cacanfu_a_followup.choice_1_result: b3a4c1dff0c6
-  ev.ev_cacanfu_a_followup.choice_2: 126525a6b961
-  ev.ev_cacanfu_a_followup.choice_2_result: 005e35d9ab14
-  ev.ev_cacanfu_a_followup.choice_3: dd6a11281692
-  ev.ev_cacanfu_a_followup.choice_3_result: 0d91c8dff17b
+  ev.ev_cacanfu_a_followup.choice_2: 7622955945a9
+  ev.ev_cacanfu_a_followup.choice_2_result: 7d8b8453f008
+  ev.ev_cacanfu_a_followup.choice_3: b7b409cb89bf
+  ev.ev_cacanfu_a_followup.choice_3_result: b51e8ebde1ee
 ---
 
 ## city.cacanfu.name
@@ -164,7 +164,9 @@ stamps:
 
 ## ev.ev_cacanfu_a_followup.body
 
-账房把账册翻回一页摊在你面前。他说这条河记得河间到汗八里之间的每一道关卡；此地织的织物，或下长芦与陵州，或上大都，宫廷以交钞偿付。他问你此行要买卖的是丝线，还是水路。
+河间渡口的账房把册子翻过一页，露出一道白印。你以为是粉笔，伸手一摸，竟是一层盐。
+
+“长芦来的盐包压漏了。那边卖绸的要我赔，说他的货也沾了盐。”他把封严的那包放到另一头，挪开算盘。“帮我瞧瞧，运盐和运绸的是不是同一班船？”
 
 ## ev.ev_cacanfu_a_followup.choice_1
 
@@ -176,16 +178,16 @@ stamps:
 
 ## ev.ev_cacanfu_a_followup.choice_2
 
-问他到汗八里与上都要几日
+借关票认一认去大都和上都的路
 
 ## ev.ev_cacanfu_a_followup.choice_2_result
 
-汗八里与上都连同其间的日子被点名。两座大都城不再只是名字。
+账房抽出两张旧票，先指大都，再指上都。你把两地记上图，他把盐粒扫进手心，又去翻那本账。
 
 ## ev.ev_cacanfu_a_followup.choice_3
 
-在账册边坐一会儿，听河上的关卡
+花一天核对盐船和绸船的过关记录
 
 ## ev.ev_cacanfu_a_followup.choice_3_result
 
-你在账册边坐了一会儿。关卡与河性已记，你的名字在河间府也被多记了一分。
+你翻到掌灯，终于找出同一天的两张关票。船名只差一个字。绸商收回索赔的手，账房把灯移近些，请你替他把那个字描粗。

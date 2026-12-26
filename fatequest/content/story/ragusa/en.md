@@ -51,7 +51,7 @@ The captain's daughter is pulling a wooden mule with a bell. You ask about its l
 
 ## port.ragusa.labor
 
-Tend the scales for 1 silver
+Weigh leather for the bell strap · 1 silver
 
 ## port.ragusa.labor.result
 

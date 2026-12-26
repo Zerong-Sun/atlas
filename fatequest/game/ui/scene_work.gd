@@ -198,6 +198,9 @@ func _t(key: String) -> String:
 
 
 func _painting() -> void:
+	if work.get("local", false):
+		_bench()
+		return
 	_clear()
 	art.show()
 	sketch.hide()
@@ -249,7 +252,7 @@ func _bench() -> void:
 	sketch.moved = false
 	sketch.show()
 	title.text = _t("try")
-	instruction.text = _t("task")
+	instruction.text = (_t("local") + "\n" if work.get("local",false) else "") + _t("task")
 	if work.line == "coast1":
 		_button(_t("flip"), "flip", _adjust.bind(true))
 		_button(_t("move"), "move", _adjust.bind(false))

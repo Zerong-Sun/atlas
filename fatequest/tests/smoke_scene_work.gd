@@ -62,7 +62,8 @@ func _play(line: String) -> bool:
 	var skipped: WorldState = main.state.duplicate_state()
 	main.events.choose(main._current_event, 0, skipped, main.rng)
 	skipped.city = main.db.get_record(prefix + "2a").when.cities[0]
-	check(Work.entry(main.db, skipped, prefix + "2a").is_empty(), "skipped work gives no proof")
+	var local := Work.entry(main.db, skipped, prefix + "2a")
+	check(local.get("local",false) and not skipped.flags.has("field."+proof), "local offer without invented proof")
 	click_at(open.get_global_rect().get_center())
 	await frames()
 	check(main._top_modal() == w and w.controls.get_child(2).disabled, line + " inspection first")

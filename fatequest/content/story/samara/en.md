@@ -137,16 +137,16 @@ He sells you camphor at his fixed price, sealed in leaf. The cargo will hold to 
 
 ## ev.ev_samara_a_followup.choice_2
 
-Ask the tide and the days to the next harbour
+Ask him to point out the next ports in his tide book
 
 ## ev.ev_samara_a_followup.choice_2_result
 
-He reads the days to the next harbour from his book: the tide, the passage, the weather. Pentam and Cail are marked on your map.
+The sailor holds two pages flat with shells. Pentam on the left, Cail on the right. You add both ports to your map.
 
 ## ev.ev_samara_a_followup.choice_3
 
-Sit with the shoremen till the tide turns
+Spend a day watching the turn of the tide
 
 ## ev.ev_samara_a_followup.choice_3_result
 
-You sit with the shoremen through the turn of the tide. The talk is of ships and cargoes, and in Samara your name now carries a little more weight.
+You keep watch all day. The mooring line sags and draws tight the other way. The old sailor asks you to wake the crew. “Next time someone asks when the tide turns, show them that rope.”

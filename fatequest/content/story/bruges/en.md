@@ -51,7 +51,7 @@ The child hops down. His hem just brushes the floor. The tailor exhales. “Next
 
 ## port.bruges.labor
 
-Tend the scales for 1 silver
+Weigh leather for the measure case · 1 silver
 
 ## port.bruges.labor.result
 

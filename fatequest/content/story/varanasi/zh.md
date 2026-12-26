@@ -2,7 +2,7 @@
 unit: varanasi
 lang: zh
 source: en
-source_rev: b249584bdcaa
+source_rev: 3bfc00d4de66
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.varanasi.ask.result: a38f2c074cb2
   port.varanasi.finish: f3c8c3822660
   port.varanasi.finish.result: c7d283bb4153
-  port.varanasi.labor: f260ca61b998
+  port.varanasi.labor: 71b11d5208f5
   port.varanasi.labor.result: 529f26fed283
   port.varanasi.later: fdcb7bb4d539
   port.varanasi.order: b9a75a65743b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.varanasi.labor
 
-替铺子看秤，收 1 银
+替甜饭摊按锅分称糖霜，收 1 银
 
 ## port.varanasi.labor.result
 

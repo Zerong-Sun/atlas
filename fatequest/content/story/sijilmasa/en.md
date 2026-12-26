@@ -51,7 +51,7 @@ The knot holds fast. The seller slaps a thigh. “He’s showing me how to save 
 
 ## port.sijilmasa.labor
 
-Tend the scales for 1 silver
+Weigh leather to patch a pack · 1 silver
 
 ## port.sijilmasa.labor.result
 

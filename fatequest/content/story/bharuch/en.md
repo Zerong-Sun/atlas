@@ -51,7 +51,7 @@ Both men offer their little fingers. Both say they're easier to wash.
 
 ## port.bharuch.labor
 
-Tend the scales for 1 silver
+Weigh sugar for two trays · 1 silver
 
 ## port.bharuch.labor.result
 

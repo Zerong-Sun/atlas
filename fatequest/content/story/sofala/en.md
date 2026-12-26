@@ -51,7 +51,7 @@ The boy hangs the coil. The pilot whispers that the hook has been waiting for hi
 
 ## port.sofala.labor
 
-Tend the scales for 1 silver
+Weigh salt for the waiting fish sellers · 1 silver
 
 ## port.sofala.labor.result
 

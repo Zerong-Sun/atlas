@@ -373,6 +373,19 @@ const TRADE_OBJECTS := ["polo", "merchant", "steppe", "cartographer", "healer",
 	"translator", "scribe", "battuta", "pilgrim-scholar"]
 
 
+# The small illustration belongs to the letter's subject, even after it
+# changes hands. A private reply never uses the receiving town's portrait.
+const MAIL_ART := {
+	"bridge":"ic-dream-bridge", "chorus":"ic-travel-ship", "cloth":"cotton-cloth",
+	"cup":"porcelain", "family":"paper", "favor":"ic-ritual-scroll",
+	"hawk":"hunting-falcon", "kitchen":"ic-place-teapot", "knot":"hunting-falcon",
+	"lamp":"glass-lamps", "lesson":"ic-misc-books", "mule":"camel-felt",
+	"notice":"ic-misc-clipboard", "oil":"ic-ritual-amphora", "painter":"ic-travel-ship",
+	"parcel":"ic-ritual-basket", "pay":"ic-ritual-pouch", "pilot":"ic-travel-boot",
+	"queue":"ic-misc-map", "scale":"ic-misc-scales", "stone":"ic-extra-spool-of-thread",
+}
+
+
 static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> Texture2D:
 	_ensure_portrait_map()
 	var id := _art_text(ev.get("id", ""))
@@ -389,6 +402,14 @@ static func event_portrait(ev: Dictionary, culture: String, _slot: int = -1) -> 
 		return _audited_portrait(_art_text(binding["portrait"]), gender if not gender.is_empty() else _art_text(binding.get("gender", "")))
 	if not character_id.is_empty():
 		return retainer_portrait(character_id, culture, _art_text(ev.get("gender", "")))
+	if id.begins_with("ev-mail:"):
+		var item: String = MAIL_ART.get(id.get_slice(":",id.get_slice_count(":")-1),"")
+		if not item.is_empty():
+			return tex(item) if item.begins_with("ic-") else goods_icon(item)
+	if id.begins_with("ev-order-") and not ev.get("choices",[]).is_empty():
+		for fx in ev.choices[0].get("effects",[]):
+			if fx.op == "goods" and fx.value < 0:
+				return goods_icon(fx.id)
 	if id.begins_with("ev-trade:") and id.get_slice_count(":") == 4:
 		var role := id.get_slice(":", 1)
 		if role == ev.get("trade_role") and role in TRADE_OBJECTS:

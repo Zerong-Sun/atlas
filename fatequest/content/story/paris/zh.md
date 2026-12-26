@@ -2,7 +2,7 @@
 unit: paris
 lang: zh
 source: en
-source_rev: e25c370c691e
+source_rev: 25116ffe5987
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.paris.ask.result: 8c19bba1c717
   port.paris.finish: 49d3faa936ea
   port.paris.finish.result: f7571e8082e5
-  port.paris.labor: f260ca61b998
+  port.paris.labor: 36c50a32e25d
   port.paris.labor.result: 6f2ba0ced902
   port.paris.later: 7cdafb0f939a
   port.paris.order: ccc80a44359e
@@ -75,7 +75,7 @@ stamps:
 
 ## port.paris.labor
 
-替铺子看秤，收 1 银
+替抄书人分称纸张，收 1 银
 
 ## port.paris.labor.result
 

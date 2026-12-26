@@ -2,7 +2,7 @@
 unit: chittagong
 lang: zh
 source: en
-source_rev: 3afcb31384aa
+source_rev: 446c0c5a67d8
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.chittagong.ask.result: 1b5290eb0b9b
   port.chittagong.finish: 075f4f89a811
   port.chittagong.finish.result: 530a0787393f
-  port.chittagong.labor: f260ca61b998
+  port.chittagong.labor: c06f0a80410f
   port.chittagong.labor.result: afe32da9722b
   port.chittagong.later: 7ba0499a74bf
   port.chittagong.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.chittagong.labor
 
-替铺子看秤，收 1 银
+替粮栈称遮粮的布，收 1 银
 
 ## port.chittagong.labor.result
 

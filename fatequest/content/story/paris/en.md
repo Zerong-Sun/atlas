@@ -51,7 +51,7 @@ The keeper's daughter crouches underneath, tapping a spoon against the table leg
 
 ## port.paris.labor
 
-Tend the scales for 1 silver
+Weigh paper for the copyist · 1 silver
 
 ## port.paris.labor.result
 

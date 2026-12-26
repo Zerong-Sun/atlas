@@ -181,19 +181,7 @@ func _draw() -> void:
 		return
 	var box := sheet.get_global_rect()
 	box.position -= global_position
-	var id := Art.region(self)
-	var pigment := Art.pigment(id)
-	var opacity := 1.0 - smoothstep(0.86, 1.0, amount)
+	var opacity := 1.0 - smoothstep(.78,1.0,amount)
+	var paper := preload("res://assets/folio/leaf.png")
 	for y in [aperture.offset_top, size.y + aperture.offset_bottom]:
-		var start := Vector2(box.position.x - 6, y)
-		var end := Vector2(box.end.x + 6, y)
-		for stroke in [[3, 15, Color("382313", 0.36)], [0, 13, Color("674628")],
-				[0, 10, Palette.GOLD], [-1, 7, Color("e1c799")], [-3, 2, Color("fff2d4")]]:
-			var offset := Vector2(0, stroke[0])
-			var col: Color = stroke[2]
-			col.a *= opacity
-			draw_line(start + offset, end + offset, col, stroke[1], true)
-		for tip in [start, end]:
-			draw_circle(tip, 10, Color(pigment, opacity), true, -1, true)
-			draw_circle(tip, 8, Color(Palette.GOLD, opacity), false, 1.5, true)
-			draw_circle(tip, 3, Color(Palette.VERMILION, opacity), true, -1, true)
+		draw_texture_rect(paper,Rect2(box.position.x-3,y-7,box.size.x+6,14),false,Color(1,.9,.72,opacity))

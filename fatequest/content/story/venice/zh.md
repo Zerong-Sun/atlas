@@ -2,7 +2,7 @@
 unit: venice
 lang: zh
 source: en
-source_rev: 8ce049584672
+source_rev: cbd4216f4b90
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.venice.ask.result: c48a6619f1a5
   port.venice.finish: 452d79fa263c
   port.venice.finish.result: 395f8ae08cc1
-  port.venice.labor: f260ca61b998
+  port.venice.labor: 92e81781c7ec
   port.venice.labor.result: 638b5e444e16
   port.venice.later: d6fc03348784
   port.venice.order: 0b98c1bd943b
@@ -26,7 +26,7 @@ stamps:
   port.venice.sell: 9f304373e24a
   port.venice.sell.result: 394b6bfb4fc1
   port.venice.story: 9b2190c28762
-  port.venice.terms: cf0feb832d78
+  port.venice.terms: 4774cdd9129f
 ---
 
 ## city.venice.market.desc
@@ -75,7 +75,7 @@ stamps:
 
 ## port.venice.labor
 
-替铺子看秤，收 1 银
+替船厨分称三批香料，收 1 银
 
 ## port.venice.labor.result
 
@@ -113,6 +113,6 @@ stamps:
 
 ## port.venice.terms
 
-船厨说汤里缺胡椒，掌柜舀了一勺尝，自己先跑来补货。
+船厨把勺子递过来。“你尝尝，差了什么？”掌柜尝了一口，揭开胡椒罐给你看。罐底只剩一颗，偏偏还滚进了木缝。
 
 只收一份胡椒，验过货，当面付 18 银。若没带货，替铺子看一天秤也能领 1 银。

@@ -51,7 +51,7 @@ Let the child name a price
 
 ## port.bejaia.labor
 
-Tend the scales for 1 silver
+Weigh beads for the reckoning board · 1 silver
 
 ## port.bejaia.labor.result
 

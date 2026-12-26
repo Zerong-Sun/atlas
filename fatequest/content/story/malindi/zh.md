@@ -2,7 +2,7 @@
 unit: malindi
 lang: zh
 source: en
-source_rev: cf26b1aa14e9
+source_rev: 71742f72d20f
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.malindi.ask.result: 8e31c2a49ec7
   port.malindi.finish: 5568cab6a8d8
   port.malindi.finish.result: 00863d9fdb89
-  port.malindi.labor: f260ca61b998
+  port.malindi.labor: 80248940142a
   port.malindi.labor.result: 94cabde91f22
   port.malindi.later: a9871fd44ce5
   port.malindi.order: cdbb954b3456
@@ -75,7 +75,7 @@ stamps:
 
 ## port.malindi.labor
 
-替铺子看秤，收 1 银
+赶在潮落前帮忙称盐，收 1 银
 
 ## port.malindi.labor.result
 

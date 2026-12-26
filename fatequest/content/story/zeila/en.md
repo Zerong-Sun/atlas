@@ -51,7 +51,7 @@ The stall becomes the Fish Hat. The driver has to model it for every buyer.
 
 ## port.zeila.labor
 
-Tend the scales for 1 silver
+Weigh hides for saddle covers · 1 silver
 
 ## port.zeila.labor.result
 

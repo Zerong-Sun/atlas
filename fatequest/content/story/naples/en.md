@@ -51,7 +51,7 @@ He grins. One front tooth is gone. The baker holds up the dough for comparison a
 
 ## port.naples.labor
 
-Tend the scales for 1 silver
+Weigh sugar for wedding cakes · 1 silver
 
 ## port.naples.labor.result
 

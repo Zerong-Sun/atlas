@@ -2,7 +2,7 @@
 unit: honnavar
 lang: zh
 source: en
-source_rev: 47c91fefc1c3
+source_rev: 64c877935702
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.honnavar.ask.result: 3ebca930ee4c
   port.honnavar.finish: c732d90ca7c3
   port.honnavar.finish.result: 806344504651
-  port.honnavar.labor: f260ca61b998
+  port.honnavar.labor: ec0ba1d2e8da
   port.honnavar.labor.result: bed52a541aaa
   port.honnavar.later: 4ad77b33e5aa
   port.honnavar.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.honnavar.labor
 
-替铺子看秤，收 1 银
+给渡船称分鞋用的棉布，收 1 银
 
 ## port.honnavar.labor.result
 

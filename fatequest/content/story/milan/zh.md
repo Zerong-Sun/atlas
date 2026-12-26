@@ -2,7 +2,7 @@
 unit: milan
 lang: zh
 source: en
-source_rev: 91fc1cdd5d0d
+source_rev: a6869f534f53
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.milan.ask.result: 68947b1a0809
   port.milan.finish: ef1f00ff9d16
   port.milan.finish.result: 730e4b18fc3f
-  port.milan.labor: f260ca61b998
+  port.milan.labor: e96ce3459ae7
   port.milan.labor.result: 21a8496b1033
   port.milan.later: 48e274fff16e
   port.milan.order: cdbb954b3456
@@ -75,7 +75,7 @@ stamps:
 
 ## port.milan.labor
 
-替铺子看秤，收 1 银
+帮奶酪匠核对盐重，收 1 银
 
 ## port.milan.labor.result
 

@@ -2,7 +2,7 @@
 unit: sijilmasa
 lang: zh
 source: en
-source_rev: 114694f33142
+source_rev: 5842ec56a714
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.sijilmasa.ask.result: 32ff0c20c52b
   port.sijilmasa.finish: dc1781bcfaca
   port.sijilmasa.finish.result: a152f432394e
-  port.sijilmasa.labor: f260ca61b998
+  port.sijilmasa.labor: e651a7d1e7a9
   port.sijilmasa.labor.result: 10bda72f96bc
   port.sijilmasa.later: 721e30c8ee57
   port.sijilmasa.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.sijilmasa.labor
 
-替铺子看秤，收 1 银
+称一块补袋底的皮料，收 1 银
 
 ## port.sijilmasa.labor.result
 

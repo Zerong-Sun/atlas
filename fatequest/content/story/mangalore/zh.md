@@ -2,7 +2,7 @@
 unit: mangalore
 lang: zh
 source: en
-source_rev: 61c45ed25a7e
+source_rev: 49bf7bce97dd
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.mangalore.ask.result: ba0478d126fa
   port.mangalore.finish: 8883cc1311a8
   port.mangalore.finish.result: b1b043dda2b2
-  port.mangalore.labor: f260ca61b998
+  port.mangalore.labor: 7d35658ce635
   port.mangalore.labor.result: 21422ff08456
   port.mangalore.later: 6f6bbf76e5b5
   port.mangalore.order: 8c384ea3203c
@@ -75,7 +75,7 @@ stamps:
 
 ## port.mangalore.labor
 
-替铺子看秤，收 1 银
+替姜农把泥土另称，收 1 银
 
 ## port.mangalore.labor.result
 

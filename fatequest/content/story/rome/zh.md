@@ -2,7 +2,7 @@
 unit: rome
 lang: zh
 source: en
-source_rev: 6a13a82c3c79
+source_rev: 85fd8422ea38
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.rome.ask.result: 52aa2f6ebe67
   port.rome.finish: 4dc742f8dcf8
   port.rome.finish.result: 34a02b155b76
-  port.rome.labor: f260ca61b998
+  port.rome.labor: cb35215f673c
   port.rome.labor.result: 3549abb24073
   port.rome.later: 43be92c85058
   port.rome.order: ccc80a44359e
@@ -75,7 +75,7 @@ stamps:
 
 ## port.rome.labor
 
-替铺子看秤，收 1 银
+帮代笔人分称信纸，收 1 银
 
 ## port.rome.labor.result
 

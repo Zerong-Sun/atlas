@@ -17,7 +17,7 @@ static func valid(id: String) -> bool:
 
 
 static func role(city: String) -> String:
-	return PLACES[city][0]
+	return city if city in ["bruges","barcelona"] else PLACES[city][0]
 
 
 static func key(city: String, step: String) -> String:

@@ -2,7 +2,7 @@
 unit: multan
 lang: zh
 source: en
-source_rev: 54d5371a55b8
+source_rev: 9d27b63c9096
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.multan.ask.result: 39d477f8f84e
   port.multan.finish: fb416cdc1e9b
   port.multan.finish.result: 1806d4291cef
-  port.multan.labor: f260ca61b998
+  port.multan.labor: 53070560b17d
   port.multan.labor.result: 0e4cb42cb8f0
   port.multan.later: 796e47bde699
   port.multan.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.multan.labor
 
-替铺子看秤，收 1 银
+替商队称补袍用的布，收 1 银
 
 ## port.multan.labor.result
 

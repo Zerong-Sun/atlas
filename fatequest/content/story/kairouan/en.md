@@ -51,7 +51,7 @@ The notes match. “Tomorrow you set the question,” says the teacher. The stud
 
 ## port.kairouan.labor
 
-Tend the scales for 1 silver
+Weigh the pupils’ dates · 1 silver
 
 ## port.kairouan.labor.result
 

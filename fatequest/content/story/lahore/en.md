@@ -51,7 +51,7 @@ The driver doubles over. “Next time we'll tell them it's deep enough to save a
 
 ## port.lahore.labor
 
-Tend the scales for 1 silver
+Weigh wool for the carter · 1 silver
 
 ## port.lahore.labor.result
 

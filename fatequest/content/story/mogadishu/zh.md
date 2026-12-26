@@ -2,7 +2,7 @@
 unit: mogadishu
 lang: zh
 source: en
-source_rev: bc94ee952fd0
+source_rev: 2c6c6f91946d
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.mogadishu.ask.result: 182d7304c78e
   port.mogadishu.finish: b076aaee8e47
   port.mogadishu.finish.result: 5ed32a98947e
-  port.mogadishu.labor: f260ca61b998
+  port.mogadishu.labor: ea0159fd3586
   port.mogadishu.labor.result: b9d3657049b7
   port.mogadishu.later: 5c80a725f08a
   port.mogadishu.order: b8552e2c541b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.mogadishu.labor
 
-替铺子看秤，收 1 银
+替布商把两家货分秤，收 1 银
 
 ## port.mogadishu.labor.result
 

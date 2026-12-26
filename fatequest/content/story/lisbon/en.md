@@ -51,7 +51,7 @@ He shakes his head. “You can't reach either. Fine. Tomorrow I'll buy a longer 
 
 ## port.lisbon.labor
 
-Tend the scales for 1 silver
+Weigh tin for cup repairs · 1 silver
 
 ## port.lisbon.labor.result
 

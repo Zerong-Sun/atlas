@@ -2,7 +2,7 @@
 unit: bruges
 lang: zh
 source: en
-source_rev: b41a6b449653
+source_rev: c5f99e4619b8
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.bruges.ask.result: ee53254f364a
   port.bruges.finish: 737f92f52d4f
   port.bruges.finish.result: 3ffca5c225f8
-  port.bruges.labor: f260ca61b998
+  port.bruges.labor: 1ee3ce46a81e
   port.bruges.labor.result: 2e0c07024c9e
   port.bruges.later: e3f6021bdc3c
   port.bruges.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.bruges.labor
 
-替铺子看秤，收 1 银
+帮裁缝称做尺套的皮子，收 1 银
 
 ## port.bruges.labor.result
 

@@ -2,7 +2,7 @@
 unit: london
 lang: zh
 source: en
-source_rev: bcd26e64d95b
+source_rev: c7b53ee04a3e
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.london.ask.result: a6acddabff81
   port.london.finish: 85b2f27d5f28
   port.london.finish.result: 6d4dd0b36c3c
-  port.london.labor: f260ca61b998
+  port.london.labor: ad366fccc8bc
   port.london.labor.result: a83049d03729
   port.london.later: b27d82844437
   port.london.order: cdbb954b3456
@@ -75,7 +75,7 @@ stamps:
 
 ## port.london.labor
 
-替铺子看秤，收 1 银
+替船厨称腌鱼的盐，收 1 银
 
 ## port.london.labor.result
 

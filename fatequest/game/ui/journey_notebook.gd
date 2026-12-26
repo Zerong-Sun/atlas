@@ -34,6 +34,8 @@ static func _title(main, kind: String, id: String) -> String:
 static func field_text(id: String, part: String) -> String:
 	if id.begins_with("trail.") and Travel.Wayside.Help.valid(id.trim_prefix("trail.")):
 		return I18n.t("ui.field.trail."+id.get_slice(".",1)+"."+part)
+	if part == "body" and id.begins_with("compare.") and Notebook.valid_field(id):
+		return "\n\n".join([I18n.t(id+".0"), I18n.t(id+".1"), I18n.t("ui.field."+id+".body")])
 	if id.begins_with("local.") and Notebook.valid_field(id):
 		var origin := id.get_slice(".",1)
 		var step := id.get_slice(".",2)
@@ -57,7 +59,7 @@ static func deadline(s: WorldState, home: String) -> String:
 	return I18n.t(key) % [I18n.t("city." + home + ".name"),absi(left)]
 
 
-static func brief(main, kind: String, id: String, choice := -1) -> String:
+static func brief(main, kind: String, id: String, choice := -1, archive_flags: Variant = null) -> String:
 	if kind == "field":
 		return field_text(id,"title")
 	var key := "ui.notebook.brief."
@@ -65,6 +67,13 @@ static func brief(main, kind: String, id: String, choice := -1) -> String:
 		"lead": key += "lead." + id.get_slice("-", 2)
 		"soundings": key += "soundings." + id
 		_: key += id
+	# Even an empty set of inherited flags belongs to the predecessor.
+	# Choice 1 means different things for Lin An and a public traveller.
+	if kind == "event" and id in [FirstFour.DOCK, "ev-voyage-east5-5bc", "ev-voyage-east5-5bd"]:
+		var flags: Dictionary = archive_flags if archive_flags is Dictionary else (
+			main.state.flags if main.get("state") != null else {})
+		if flags.get(FirstFour.UNLOAD, false) or (id == FirstFour.DOCK and choice == 2):
+			return I18n.t("ferry.brief" if id == FirstFour.DOCK else "ferry." + id.get_slice("-", 3) + ".brief")
 	# A lead or an undated record may have no reliable choice.
 	if kind == "event" and id.begins_with("ev-voyage-") and choice in [0, 1]:
 		var decision := key + "." + str(choice)
@@ -170,7 +179,7 @@ static func _summary(main, row: Dictionary) -> String:
 		if not dest.is_empty():
 			title = main._city_name(row.source) + " → " + main._city_name(dest)
 	else:
-		title = brief(main, row.kind, row.id, row.choice)
+		title = brief(main, row.kind, row.id, row.choice, row.get("archive_flags"))
 	if title.is_empty() or (row.kind == "soundings" and row.id not in Notebook.SOUNDINGS):
 		return ""
 	var category := str(row.kind)

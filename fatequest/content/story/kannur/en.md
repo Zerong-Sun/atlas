@@ -51,7 +51,7 @@ The entire queue reaches out with noses pinched. His sister turns away, shoulder
 
 ## port.kannur.labor
 
-Tend the scales for 1 silver
+Weigh cloth for pepper samples · 1 silver
 
 ## port.kannur.labor.result
 

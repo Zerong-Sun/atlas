@@ -51,7 +51,7 @@ They make a loop. Each passenger can tie a small possession there.
 
 ## port.zanzibar.labor
 
-Tend the scales for 1 silver
+Weigh cloth for bead purses · 1 silver
 
 ## port.zanzibar.labor.result
 

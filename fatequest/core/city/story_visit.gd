@@ -2,6 +2,7 @@ extends RefCounted
 
 ## The player may finish the voyage before coming back to the street.
 ## Read the actual second stop, not the voyage log's inferred completion.
+const Four = preload("res://core/character/first_four.gd")
 const Local = preload("res://core/city/neighbours.gd")
 const TOWNS := {"east5":"chinghianfu", "coast1":"milan", "coast9":"honnavar", "coast8":"mombasa"}
 const ENDS := {
@@ -25,6 +26,8 @@ static func valid(id: String) -> bool:
 	var step := id.get_slice(".",2)
 	if line not in ENDS:
 		return false
+	if line == "east5" and step == "unload":
+		return true
 	if step in ["evidence_a","evidence_b"]:
 		return true
 	if line == "coast9" and step in JOBS:
@@ -39,7 +42,7 @@ static func key(line: String, step: String) -> String:
 
 
 static func branch(s: WorldState, line: String) -> String:
-	if line not in TOWNS or not s.flags.get("field.work." + line + ".proof", false):
+	if line not in TOWNS or not (s.flags.get("field.work." + line + ".proof", false) or s.flags.get("field.work."+line+".local", false)):
 		return ""
 	var a: bool = s.once_fired.get("ev-voyage-" + line + "-2a", false)
 	var b: bool = s.once_fired.get("ev-voyage-" + line + "-2b", false)
@@ -254,7 +257,7 @@ static func _effects(market: Market, s: WorldState, line: String, action: String
 			if line == "coast8" and progress(s) < 2:
 				mark = "step"+str(progress(s))
 			if mark == "proved":
-				effects.append(_note(line,"evidence_"+branch(s,line)))
+				effects.append(_note(line,evidence(s,line)))
 			effects.append({"op":"flag","value":"visit."+line+"."+mark,"reason":"street-evidence"})
 		"reply":
 			var days := age(s)
@@ -321,3 +324,9 @@ static func act(market: Market, s: WorldState, executor: EffectExecutor, line: S
 	if not executor.preview(s,effects,context).rejected.is_empty():
 		return false
 	return executor.execute(s,effects,context).rejected.is_empty()
+
+
+static func evidence(s: WorldState,line: String) -> String:
+	if line == "east5" and branch(s,line) == "b" and s.flags.get(Four.UNLOAD, false):
+		return "unload"
+	return "evidence_"+branch(s,line)

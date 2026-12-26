@@ -2,7 +2,7 @@
 unit: messina
 lang: zh
 source: en
-source_rev: 4165859e7d07
+source_rev: 491730e683d3
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.messina.ask.result: 88048ae2a45b
   port.messina.finish: fc326b4d8bc5
   port.messina.finish.result: e8b4b5ef80e0
-  port.messina.labor: f260ca61b998
+  port.messina.labor: a629138a8385
   port.messina.labor.result: 28858123f9f3
   port.messina.later: ade21a414e21
   port.messina.order: 0b98c1bd943b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.messina.labor
 
-替铺子看秤，收 1 银
+把两船的货分开称，收 1 银
 
 ## port.messina.labor.result
 

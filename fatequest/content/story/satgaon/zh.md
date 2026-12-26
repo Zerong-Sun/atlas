@@ -2,7 +2,7 @@
 unit: satgaon
 lang: zh
 source: en
-source_rev: a7f00bf0b6cb
+source_rev: 22aafcdf1dd8
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.satgaon.ask.result: 8b9e28899397
   port.satgaon.finish: 350a805470c3
   port.satgaon.finish.result: 2244f42a521e
-  port.satgaon.labor: f260ca61b998
+  port.satgaon.labor: 2a27d15cfa29
   port.satgaon.labor.result: 4661bbfcc88d
   port.satgaon.later: e00c296275ed
   port.satgaon.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.satgaon.labor
 
-替铺子看秤，收 1 银
+帮船主称补篷的布，收 1 银
 
 ## port.satgaon.labor.result
 

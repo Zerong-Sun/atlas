@@ -2,7 +2,7 @@
 unit: florence
 lang: zh
 source: en
-source_rev: b15eeed71bf6
+source_rev: 7001069d7592
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.florence.ask.result: d7c1c1994118
   port.florence.finish: 17956aede08f
   port.florence.finish.result: a96bc98706e2
-  port.florence.labor: f260ca61b998
+  port.florence.labor: 8a2b6698ab73
   port.florence.labor.result: 2f426b9824db
   port.florence.later: 5d380ad71df3
   port.florence.order: ccc80a44359e
@@ -75,7 +75,7 @@ stamps:
 
 ## port.florence.labor
 
-替铺子看秤，收 1 银
+照染坊的货单过秤，收 1 银
 
 ## port.florence.labor.result
 

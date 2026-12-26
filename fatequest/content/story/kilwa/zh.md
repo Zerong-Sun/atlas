@@ -2,7 +2,7 @@
 unit: kilwa
 lang: zh
 source: en
-source_rev: dcc2031bb9bb
+source_rev: aa68e808a634
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.kilwa.ask.result: 46a85a6c714c
   port.kilwa.finish: 1039ef3ade14
   port.kilwa.finish.result: 143b1cfab355
-  port.kilwa.labor: f260ca61b998
+  port.kilwa.labor: 6bdc73b9579d
   port.kilwa.labor.result: 35c99cf6a103
   port.kilwa.later: 7ff4323ec866
   port.kilwa.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.kilwa.labor
 
-替铺子看秤，收 1 银
+帮瓷商称包碗的布，收 1 银
 
 ## port.kilwa.labor.result
 

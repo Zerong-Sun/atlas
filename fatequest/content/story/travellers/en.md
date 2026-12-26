@@ -1275,11 +1275,11 @@ Display the printer’s guarantee and show buyers how to check the dates.
 
 ## first.east5.5bc.todo
 
-Hand out the inserts and tell the ferryman why you asked him to sail early.
+Distribute slips and take the last one to the Zhenjiang boatman.
 
 ## first.east5.5bd.todo
 
-Post the correction at the market and explain the rush to the ferryman.
+Post the correction in the market and settle accounts with the boatman.
 
 ## first.east5.end0
 

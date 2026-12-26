@@ -2,7 +2,7 @@
 unit: colombo
 lang: zh
 source: en
-source_rev: ea046f9b9b25
+source_rev: aef4c4367bd6
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.colombo.ask.result: 602868046c2b
   port.colombo.finish: 49ea8b19f983
   port.colombo.finish.result: 72b1d9953670
-  port.colombo.labor: f260ca61b998
+  port.colombo.labor: aed22054e991
   port.colombo.labor.result: f446ea59dc7f
   port.colombo.later: 8d56725b7080
   port.colombo.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.colombo.labor
 
-替铺子看秤，收 1 银
+替两家货主分称包布，收 1 银
 
 ## port.colombo.labor.result
 

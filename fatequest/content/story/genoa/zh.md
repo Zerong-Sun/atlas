@@ -2,7 +2,7 @@
 unit: genoa
 lang: zh
 source: en
-source_rev: 75fdf694b9d5
+source_rev: 0b7bc59fbec6
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.genoa.ask.result: f1f43f542d94
   port.genoa.finish: b20d43f60a38
   port.genoa.finish.result: 9d6039b4cd09
-  port.genoa.labor: f260ca61b998
+  port.genoa.labor: 4333cfd8767d
   port.genoa.labor.result: 51bf518b9be7
   port.genoa.later: 48da15d84768
   port.genoa.order: 0b98c1bd943b
@@ -75,7 +75,7 @@ stamps:
 
 ## port.genoa.labor
 
-替铺子看秤，收 1 银
+替跑腿的孩子复秤香料，收 1 银
 
 ## port.genoa.labor.result
 

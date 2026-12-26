@@ -2,7 +2,7 @@
 unit: muscat
 lang: zh
 source: en
-source_rev: ae30e76557ad
+source_rev: be063a75ecf8
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.muscat.ask.result: cb04ceb24a0d
   port.muscat.finish: c7affaac2f6c
   port.muscat.finish.result: a28fb26ef452
-  port.muscat.labor: f260ca61b998
+  port.muscat.labor: 6caeace3f060
   port.muscat.labor.result: b51983eff89c
   port.muscat.later: 8b53cb1df4cf
   port.muscat.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.muscat.labor
 
-替铺子看秤，收 1 银
+替挑水人称肩垫用的布，收 1 银
 
 ## port.muscat.labor.result
 

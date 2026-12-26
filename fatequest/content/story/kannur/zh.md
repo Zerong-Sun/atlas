@@ -2,7 +2,7 @@
 unit: kannur
 lang: zh
 source: en
-source_rev: 57d0732cc006
+source_rev: 444f8b1be61f
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.kannur.ask.result: 1d2234a85e03
   port.kannur.finish: 176d144380ec
   port.kannur.finish.result: 6b05f4009bd9
-  port.kannur.labor: f260ca61b998
+  port.kannur.labor: 37cb46319abd
   port.kannur.labor.result: 3109f0650baf
   port.kannur.later: c349b556466d
   port.kannur.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.kannur.labor
 
-替铺子看秤，收 1 银
+给胡椒小样分称袋布，收 1 银
 
 ## port.kannur.labor.result
 

@@ -93,7 +93,7 @@ Next stop · Pisa. Ask the cousin for thin silk to test the wooden button for sn
 
 ## port.coast1.3a.body
 
-In Genoa the aunt props the charcoal drawing by her vice and carves a button. She slips it into your palm. “Eyes shut. Which side goes against the wrist?”
+In Genoa the aunt reaches for the blue bead. You unfold the charcoal sketch instead. “So the embroiderers in Milan kept the original?” She props the drawing by her vice, carves a wooden button and slips it into your palm. “Eyes shut. Which side goes against the wrist?”
 
 You press the flat side to the bone. She grunts and puts away the heavy wool. “Half a lifetime working wood. Feel those calluses. Last time I said a button felt smooth, back came a snagged sleeve and a bill for the silk.”
 
@@ -109,7 +109,7 @@ Take the glass to Pisa for a trial on a light sleeve
 
 ## port.coast1.3b.0.result
 
-The aunt gives you the blue bead and the thread that ran through it. “Have her look at the back too. Ask how much backing it needs.”
+Even the wool bears a ring where the stitches pulled. The silk will need help. The aunt gives you the blue bead and the thread that ran through it. “Have her look at the back too. Ask how much backing it needs.”
 
 Next stop · Pisa. Have the cousin test the glass button on thin silk.  One crooked bead  →  4/5 · A note in silk
 
@@ -117,7 +117,7 @@ Next stop · Pisa. Have the cousin test the glass button on thin silk.  One croo
 
 In Genoa the aunt replaces a brass button with the blue bead you brought. As she reaches up for cloth a customer rises on tiptoe to follow her hand. “How much for the blue one on your arm?”
 
-She puts her hand behind her back and turns the cuff inside out for you. The stitches are already pulling. “This coat is thick. Who pays if it tears through the fine silk they like in Florence?”
+Instead of naming a price she takes a wisp of silk from her sewing box and asks you to turn the old cuff inside out. “This coat is thick. Who pays if it tears through the fine silk they like in Florence?”
 
 Her cousin cuts silk in Pisa. She’ll have all the scraps anyone could want for a trial.
 
@@ -315,6 +315,8 @@ Next stop · Lahore. Ask the boy how his grandfather finds the way.  The blank i
 
 A boy in Multan knows the mark. “Grandfather sent me back to find the dyer before everyone forgot.” He turns east with you.
 
+He lifts the three stitches. “I threaded Grandfather's needle. Nobody else doubles back on that last stitch.”
+
 ## port.coast10.2b.title
 
 2/5 · Walking back
@@ -350,6 +352,8 @@ Next stop · Delli. Compare the cloth and notebook with the boy.  The blank in t
 ## port.coast10.3b.body
 
 On the Lahore ferry the boy shows you a book of boats, wells and trees. His grandfather cannot read. He draws each place he passes.
+
+He turns the book to show a mark matching the cloth. “To find who took delivery I have to retrace his journey.”
 
 ## port.coast10.3b.title
 
@@ -779,6 +783,8 @@ Next stop · Socotra. Ask the fish traders about the dipper and the sailor.  A d
 
 Aden's coppersmith spots the patch. “Father set those three rivets. Hasan settled the bill with an enormous fish.”
 
+“Do many pay in fish?” “Plenty. Only one ever brought the fish inside and left its tail outside.”
+
 ## port.coast12.2a.title
 
 2/5 · Paid in fish
@@ -815,6 +821,8 @@ Next stop · Muscat. Find Hasan’s son by the boat in the delivery book.  A dip
 
 On Socotra a fish seller dips salt with the scoop and remembers the sailor. “He ordered a year's dried fish for his son in Muscat.”
 
+“To find him, try the man who took delivery.” He shakes salt from the old ledger.
+
 ## port.coast12.3a.title
 
 3/5 · A year of fish
@@ -832,6 +840,8 @@ Next stop · Muscat. Take the little shoes to their owner at the warehouse.  A d
 ## port.coast12.3b.body
 
 A woman on Socotra brings out a pair of tiny shoes. “Hasan's boy left these behind. He's a captain in Muscat now.”
+
+Not even four fingers fit. “Will a captain recognise shoes this small?” She asks you to turn them over.
 
 ## port.coast12.3b.title
 
@@ -1274,6 +1284,8 @@ Next stop · Granada. Take the fish box to market and trade the crumbs of salt. 
 ## port.coast3.2b.body
 
 A cook in Seville chips the crystal by mistake. To make amends he finds a lidded box and paints a fish on top.
+
+“My nephew asked for the sea and you nearly put it in the soup.” The cook moves his salt pot out of reach.
 
 ## port.coast3.2b.title
 
@@ -2551,11 +2563,11 @@ Asha slips the chart under her elbow and produces a clean sheet. The tide has co
 
 ## port.coast8.3a.0
 
-Draw the swaying grass beside the motionless patch
+Sketch the patch before and after a wave and send a boat
 
 ## port.coast8.3a.0.result
 
-The boat brings back coral covered in algae. Beside the old blank space you enter a new line recording the time Musa called a stop.
+The weed bends with the swell. The centre of the patch stays still. Musa sends a boat to the spot you sketched. It brings back coral covered in algae. Beside the old blank space you enter a new line recording the time Musa called a stop.
 
 Next stop · Kilwa Kisiwani. Review both encounters with Asha and decide who should pilot the last leg.  Footprints in the tide  →  4/5 · Green brought ashore
 
@@ -2565,7 +2577,7 @@ Green again off Zanzibar. “Oars in!” Musa calls twice. Only when the last bl
 
 “Same colour as before,” says a sailor. “Keep those cargo boats waiting much longer and we’ll have to pay for one.”
 
-Musa dips the weed over the side. It bends with every wave. The edges of the patch ahead move too, but a spot in the middle stays still. He wants you to draw the difference and a boat to sound the spot.
+Musa dips the saved weed over the side and stations you by a rope. “Last time I went by colour alone. Wait for a wave. Does the green ahead move the way this weed does?”
 
 ## port.coast8.3a.title
 
@@ -2577,7 +2589,7 @@ Have the boatman mark the wreck and date his account
 
 ## port.coast8.3b.0.result
 
-The boatman signs. Asha adds, “Chart drawn before the wreck.” She passes the pen to Musa and asks him to put his bend on the master chart.
+Lift the cup and the old course runs straight through the wreck. The boatman signs. Asha adds, “Chart drawn before the wreck.” She passes the pen to Musa and asks him to put his bend on the master chart.
 
 Next stop · Kilwa Kisiwani. Show the amended chart to the owner and agree on Musa’s final test.  Footprints in the tide  →  4/5 · End of the old course
 
@@ -2587,7 +2599,7 @@ On Zanzibar a boatman fresh from Mombasa knows the trees. “A white house betwe
 
 Musa points to the timber he drew. “Even that stump of mast is gone,” says the man. “Nothing above water when I last sailed.”
 
-You run a finger along the straight course on Asha’s old chart. It stops at the cup.
+Asha unfolds the old chart. The boatman moves his cup onto the wreck, covering a stretch of red ink. “Had you followed this chart, where would your ship have gone?”
 
 ## port.coast8.3b.title
 
@@ -2809,7 +2821,7 @@ Next stop · Kannur. Bring the watermarked paper and check the name on Lila’s 
 
 ## port.coast9.3a.body
 
-With the ginger ashore in Mangalore, Lila sets the cord where the hand used to be. Two seams are wet beneath the knot. The captain calls for two planks. “Water runs along the grain,” Lila tells him. “One may still be sound.”
+With the ginger ashore in Mangalore, Lila unties the cord from the paper print. The clay has washed away, but she knows the dry plank. She sets the cord where the little finger used to be. Two seams are wet beneath the knot. The captain calls for two planks. “Water runs along the grain,” Lila tells him. “One may still be sound.”
 
 She dries the wood and moves the print under the knot, little finger over one seam and ring finger over the other. You remind her the hand was three spans away.
 
@@ -2831,7 +2843,7 @@ Next stop · Kannur. Show the owner the broken nails and secure a berth for the 
 
 ## port.coast9.3b.body
 
-In Mangalore the old nails fill half a bowl. The captain counts them and pays for the replacements. When Lila holds out her hand he shakes an empty purse. “Can your wages wait till next month?”
+In Mangalore the old nails fill half a bowl. The captain pays the nail seller. Lila holds up two fingers. “Two bills, Captain. Who pulled the old nails and drove the new ones?” When Lila holds out her hand he shakes an empty purse. “Can your wages wait till next month?”
 
 Rain sends her running for her bedding. She’s been sleeping on deck, up at every shower. Two coils of rope occupy a spare bunk below.
 

@@ -51,7 +51,7 @@ She folds the coin back into his palm. “I choose to have you back tomorrow.”
 
 ## port.varanasi.labor
 
-Tend the scales for 1 silver
+Weigh sugar by the pot · 1 silver
 
 ## port.varanasi.labor.result
 

@@ -127,15 +127,17 @@ Charchan: The Sifters' Word on the Wind
 
 ## ev.ev_charchan_a_followup.body
 
-A sifter who has hidden from two armies lays his sieve aside and speaks. He says the jasper goes by caravan into Cathay, where it fetches great prices, and that the secret of this land is not the stone but the wind — a man who knows the sand can vanish before a troop's eyes, and the track is gone by morning. He asks whether you mean to carry stone, or knowledge.
+The sifter sets his sieve on the sand and sends you to the well. When you look back, your steps by the well are clear. Those beside the sieve have almost gone.
+
+“Twice I took my family this way to hide from soldiers.” He taps the smooth sand. “The wind swept up behind us. On the road that’s reason enough to distrust a trail.” A piece of jasper rests against the rim.
 
 ## ev.ev_charchan_a_followup.choice_1
 
-Buy a second jasper stone at the sifters' honest share
+Buy the jasper beside the sieve
 
 ## ev.ev_charchan_a_followup.choice_1_result
 
-He sells you a second jasper stone at the sifters' honest share. The stone will sell in Cathay, and the repeat price is the sifter's own measure.
+You pay. The sifter blows the grit out of a crack. “Keep it close. A man buried his by the tent. Spent the morning digging up half a dune.”
 
 ## ev.ev_charchan_a_followup.choice_2
 

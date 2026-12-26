@@ -51,7 +51,7 @@ He hides the charcoal. “Here come the ones who laughed. Don't tell them I need
 
 ## port.honnavar.labor
 
-Tend the scales for 1 silver
+Weigh cloth for marking shoes · 1 silver
 
 ## port.honnavar.labor.result
 

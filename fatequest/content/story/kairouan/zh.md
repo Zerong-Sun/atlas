@@ -2,7 +2,7 @@
 unit: kairouan
 lang: zh
 source: en
-source_rev: 0ae69b0e109b
+source_rev: 4042a4741132
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.kairouan.ask.result: e0afc69e66e3
   port.kairouan.finish: cffc2dd77c33
   port.kairouan.finish.result: 0b1430cbca7d
-  port.kairouan.labor: f260ca61b998
+  port.kairouan.labor: ef9464b81570
   port.kairouan.labor.result: 5bb2d8cd22dd
   port.kairouan.later: d63fe414c30f
   port.kairouan.order: 1eea5cab88b4
@@ -75,7 +75,7 @@ stamps:
 
 ## port.kairouan.labor
 
-替铺子看秤，收 1 银
+替先生称学生带来的枣，收 1 银
 
 ## port.kairouan.labor.result
 

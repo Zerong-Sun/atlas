@@ -2,7 +2,7 @@
 unit: seville
 lang: zh
 source: en
-source_rev: f521b5824ec8
+source_rev: c1cc1b014206
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.seville.ask.result: 7eff14a59c7d
   port.seville.finish: 55866f330f47
   port.seville.finish.result: 039ce0151a32
-  port.seville.labor: f260ca61b998
+  port.seville.labor: 985dc20803aa
   port.seville.labor.result: 44902f2a6501
   port.seville.later: 2f4c838635f8
   port.seville.order: 71123594b252
@@ -75,7 +75,7 @@ stamps:
 
 ## port.seville.labor
 
-替铺子看秤，收 1 银
+称一称垫桶盖的皮料，收 1 银
 
 ## port.seville.labor.result
 

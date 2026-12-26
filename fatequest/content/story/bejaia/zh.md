@@ -2,7 +2,7 @@
 unit: bejaia
 lang: zh
 source: en
-source_rev: 2e09324b4a31
+source_rev: 17a2b40794eb
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.bejaia.ask.result: b6367eb84fb1
   port.bejaia.finish: fee9d607d9dd
   port.bejaia.finish.result: 33b31d7a7a45
-  port.bejaia.labor: f260ca61b998
+  port.bejaia.labor: 7b2fefd34471
   port.bejaia.labor.result: 5d0ccf6caebf
   port.bejaia.later: c44d4b7e9206
   port.bejaia.order: 2de1f4b36a42
@@ -75,7 +75,7 @@ stamps:
 
 ## port.bejaia.labor
 
-替铺子看秤，收 1 银
+替账房分称算板上的珠子，收 1 银
 
 ## port.bejaia.labor.result
 

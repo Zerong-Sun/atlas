@@ -91,6 +91,7 @@ func _run() -> void:
 	state.city = "kinsay"
 	for lang in ["zh", "en"]:
 		I18n.load_lang(lang)
+		var endings := {}
 		for source in sources:
 			for i in sources[source].size():
 				var kind: String = sources[source][i]
@@ -102,6 +103,11 @@ func _run() -> void:
 					check(lang == "en" or I18n.t(page.title).length() <= 10, "short title")
 					for action in page.choices:
 						check(I18n.has(action.label) and I18n.has(action.resultText), action.label)
+						if not prefix.is_empty():
+							var ending := I18n.t(action.resultText)
+							check(not endings.has(ending), action.resultText)
+							endings[ending] = true
+		check(endings.size() == 84, "all replies")
 	for invalid in ["ev-mail:", "ev-mail:copies", "ev-mail:bait", "ev-mail:private:private", "ev-mail:knot:more"]:
 		check(Letters.page(invalid).is_empty(), "bad mail id")
 	var paths := 0

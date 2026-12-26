@@ -2,7 +2,7 @@
 unit: berbera
 lang: zh
 source: en
-source_rev: 40260a6347f0
+source_rev: 2e960f5fe91a
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.berbera.ask.result: fa9b49c34cb4
   port.berbera.finish: af251a3287cb
   port.berbera.finish.result: 2cd8b53af01d
-  port.berbera.labor: f260ca61b998
+  port.berbera.labor: 4e3874354e0e
   port.berbera.labor.result: 4ee77cf53108
   port.berbera.later: cdf6c7f6a237
   port.berbera.order: a09fc96c4d1d
@@ -75,7 +75,7 @@ stamps:
 
 ## port.berbera.labor
 
-替铺子看秤，收 1 银
+替信使称包信的布，收 1 银
 
 ## port.berbera.labor.result
 

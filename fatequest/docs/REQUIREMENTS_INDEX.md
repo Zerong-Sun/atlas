@@ -1,5 +1,9 @@
 # 需求与交付索引
 
+**2026-12-26 · [全剧情修订与验收](STORY_REVISION.md)**　[现场图册与对读本](../build/story-reader.html) · [逐页审阅表](../build/story-audit.csv) · [贴图与动效](qa/FIELD_ART.md) · [六项验证与修复清单](qa/STORY_VERIFICATION.md)
+
+**2026-12-26 · [全剧情审阅与 13 项需求](STORY_REVIEW.md)**　含 36 条远行改稿卡、城镇初筛及[第三城分层调查与验证](qa/THIRD_STOPS.md)。
+
 **2026-12-21 · Godot 4.7.1 · 二维剧情开发版**
 
 下一阶段从[游戏定位](GDD.md#0-游戏定位)和[探索计划](EXPLORATION_PLAN.md)开始。故事接续查[交接与补写表](VOYAGE_HANDOFFS.md)，新材料查[取材卡](research/EXPLORATION_SOURCES.md)。已有内容见[制作清单](STORY_PRODUCTION.md)、[逐线复核](STORY_ROUTES.md)与[地点素材](STORY_CITY_ASSETS.md)。提交和分支见[整理记录](REPOSITORY_2026-12-20.md)。

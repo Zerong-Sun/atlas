@@ -2,7 +2,7 @@
 unit: algiers
 lang: zh
 source: en
-source_rev: e10e13e6f25a
+source_rev: 0734b8124dfc
 status: draft
 
 stamps:
@@ -17,7 +17,7 @@ stamps:
   port.algiers.ask.result: 5f6268e0cc4c
   port.algiers.finish: 69236db2ddbe
   port.algiers.finish.result: ab848e77bfcc
-  port.algiers.labor: f260ca61b998
+  port.algiers.labor: 3c06f2411d72
   port.algiers.labor.result: a09e8f078d6c
   port.algiers.later: a4f6c15f7fbc
   port.algiers.order: 4794dd906f6a
@@ -75,7 +75,7 @@ stamps:
 
 ## port.algiers.labor
 
-替铺子看秤，收 1 银
+替挑夫称护肩的毛呢，收 1 银
 
 ## port.algiers.labor.result
 

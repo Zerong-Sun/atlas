@@ -1,6 +1,8 @@
 extends "res://game/fx/ambient_layer.gd"
 ## Outdoor plates only. Positions for lights and reflections are measured in
 ## the uncropped painting, not the window. Do not spill onto the dialog.
+const Art = preload("res://game/ui/field_art.gd")
+const LEAF = preload("res://assets/art/ic-misc-leaf.webp")
 const SWALLOWS = preload("res://assets/art/motion/swallows.png")
 const LAKES := ["scene-hangzhou-lake", "scene-kinsay"]
 const DRY := ["scene-herat-road", "scene-kerman-dunes", "scene-lop-desertedge",
@@ -27,14 +29,14 @@ func bind(texture: Texture2D, weather := "", band := "") -> void:
 	if next != plate or wet != rain:
 		elapsed = 0.0
 	plate = next
-	rain = wet
 	_aspect = texture.get_width() / float(texture.get_height()) if texture else 1.0
 	var entry := plate.begins_with("city-") and plate.ends_with("-entry")
+	rain = wet  # SceneDensity excludes indoor scenes before binding.
 	dusty = plate in DRY or (entry and band in ["central_asia", "steppe", "west_asia"])
 	leaves = plate in LAKES or plate in ["scene-band-china-bridge", "scene-band-china-canal",
 		"scene-samarcanda-orchard", "load-canal"] or (entry and band == "china")
 	birds = plate in SKY or (entry and not dusty)
-	visible = texture != null and (wet or leaves or dusty or birds or plate == "load-seaship")
+	visible = texture != null and (rain or leaves or dusty or birds or plate == "load-seaship")
 	queue_redraw()
 
 
@@ -63,51 +65,29 @@ func _draw() -> void:
 func _draw_rain(t: float, gust: float) -> void:
 	draw_rect(Rect2(Vector2.ZERO, size), Color(0.06, 0.16, 0.24, 0.21))
 	var slant := 0.22 + 0.08 * gust
-	for i in 336:
+	for i in 84:
 		var depth := (i % 7) / 6.0
-		var turn := t * (0.89 + 0.84 * depth) + i * 0.618034
-		var u := fposmod(turn, 1.0)
-		var hit := Vector2(fposmod(i * 0.75488 + floorf(turn) * 0.713, 1.0),
-			0.65 + 0.42 * fposmod(i * 0.173, 1.0)) * size
-		var ink := Color(0.79, 0.91, 1, 0.18 + 0.36 * depth)
-		if u < 0.88:
-			var p := hit + Vector2(slant, -1) * (1 - u / 0.88) * (hit.y + 36)
-			draw_line(p, p + Vector2(slant, -1) * (10 + 26 * depth), ink, 0.85 + depth, true)
-		elif i % 3 == 0:
-			var v := (u - 0.88) / 0.12
-			ink.a *= 1 - v
-			for side in [-1.0, 1.0]:
-				draw_circle(hit + Vector2(side * 8 * v, -18 * v * (1 - v)), 1.35, ink)
+		var u := fposmod(t*(.56+.42*depth)+i*.618,1.0)
+		var pos := Vector2(fposmod(i*.75488+gust*.026-u*.06,1.2)-.1,u*1.45-.25)*size
+		var extent := Vector2(130,255)*(.6+.7*depth)
+		draw_texture_rect_region(Art.AIR,Rect2(pos-extent*.5,extent),Rect2(118,668,420,546),Color(1,1,1,.46+.34*depth))
 
 
 func _draw_wind(t: float, sand: bool) -> void:
 	if sand:
-		# Fast, low plumes trail the slower gusts in the middle distance.
-		for i in 4:
-			var u := fposmod(t * 0.31 + i * 0.257, 1.0)
-			var tip := Vector2((1.45 * u - 0.15) * size.x, (0.62 + i * 0.096) * size.y)
-			for j in 24:
-				var v := j / 24.0
-				var p := tip - Vector2(v * 285, (9 + 23 * v) * sin(v * 4.3 + t * 4 + i))
-				draw_circle(p, 3 + v * 19, Color(1, 0.84, 0.55, 0.105 * (1 - v)), true, -1, true)
-	var count := 86 if sand else 19
-	for i in count:
-		var phase := 12.7 * i
-		var depth := (i % 5) / 4.0
-		var angle := phase + t * (2.4 + depth)
-		var x := fposmod(0.73451 * i + t * (0.09 + 0.07 * depth) + 0.036 * sin(t * 1.42 + depth), 1.2) - 0.1
-		var y := fposmod(phase * 0.37 + t * (0.064 + 0.039 * depth), 1.2) - 0.1
-		if sand:
-			y = 0.48 + 0.48 * fposmod(i * 0.618, 1.0) + 0.04 * sin(angle * 0.5)
-			var p := Vector2(x, y) * size
-			draw_line(p, p + Vector2(2 + 16 * depth, -cos(angle)), Color(1, 0.81, 0.46, 0.23 + depth * 0.49), 1.1 + depth, true)
-		else:
-			var p := Vector2(x, y + 0.042 * sin(angle)) * size
-			var axis := Vector2.from_angle(0.35 + 1.08 * cos(angle)) * (6 + depth * 8)
-			var side := axis.orthogonal() * (0.12 + 0.21 * absf(sin(1.4 * angle)))
-			var ink := Color("edb650") if i % 3 else Color("a8a449")
-			draw_colored_polygon([p-axis, p+side, p+axis, p-side*0.6], ink)
-			draw_line(p-axis, p+axis*0.56, Color("84512bb0"), 1, true)
+		for i in 6:
+			var u := fposmod(t*(.081+i*.012)+i*.257,1.0)
+			var p := Vector2(1.6*u-.3,.53+i*.079+.025*sin(t*1.7+i))*size
+			var extent := Vector2(.45,.15)*size*(.72+i*.12)
+			draw_texture_rect_region(Art.AIR,Rect2(p-extent*.5,extent),Rect2(1,120,625,345),Color(1,1,1,.27*sin(u*PI)))
+		return
+	for i in 11:
+		var phase := t*(1.4+.08*i)+i*2.1
+		var x := fposmod(.73451*i+t*.068+.024*sin(phase),1.2)-.1
+		var y := fposmod(i*.37+t*.053+.028*cos(phase),1.2)-.1
+		draw_set_transform(Vector2(x,y)*size,1.1*sin(phase),Vector2.ONE*(.48+.05*i))
+		draw_texture_rect(LEAF,Rect2(-10,-10,20,20),false,Color(1,.91,.71,.74))
+	draw_set_transform(Vector2.ZERO,0)
 
 
 func _draw_flock(t: float) -> void:
@@ -128,26 +108,16 @@ func _draw_flock(t: float) -> void:
 func _draw_lake(t: float) -> void:
 	for lamp: Vector2 in [Vector2(335, 116), Vector2(187, 209)]:
 		var strength := 1 + 0.17 * sin(4*t + lamp.x) + 0.08 * sin(7*t)
-		for j in 8:
-			draw_circle(lamp, (10 + 8*j)*strength, Color(1, 0.68, 0.15, 0.062), true, -1, true)
-		var bob := lamp + Vector2(6 * sin(t * 2.2 + lamp.x), 53)
-		draw_line(lamp + Vector2(0, 18), bob, Color("90411d"), 2, true)
-		draw_circle(bob, 4, Color("ffda79"))
+		var extent := Vector2(130,144)*strength
+		draw_texture_rect_region(Art.AIR,Rect2(lamp-extent*.5,extent),Art.GLOW,Color(1,1,1,.56))
 	_glints(t, Rect2(447, 390, 442, 160))
 	_glints(t, Rect2(973, 752, 569, 102))
-	for i in 23:
-		var phase := t * 1.65 + 32.1 * i
-		var p := Vector2(65 + (i * 153 % 625), 135 + (i * 73 % 251)) + Vector2(38 * sin(phase * 0.41), 18 * cos(phase))
-		var light := Color(1, 0.93, 0.46, 0.45 * (1 + sin(phase)))
-		draw_circle(p, 2.7, light)
-		light.a *= 0.15
-		draw_circle(p, 8, light)
 
 
 func _glints(t: float, water: Rect2) -> void:
-	for i in 38:
+	for i in 12:
 		var phase := t * (2.3 + i % 4) + 32.1 * i
 		var p := water.position + Vector2(fposmod(i * 0.618, 1), fposmod(i * 0.237, 1)) * water.size
 		p += Vector2(10 * sin(phase * 0.54), 2 * cos(phase))
 		var a := maxf(0, sin(phase))
-		draw_line(p, p + Vector2(9 + 17 * a, 0), Color(1, 0.86, 0.58, 0.68 * a), 2, true)
+		draw_texture_rect_region(Art.AIR,Rect2(p,Vector2(44+16*a,15)),Art.SHINE,Color(1,1,1,.66*a))

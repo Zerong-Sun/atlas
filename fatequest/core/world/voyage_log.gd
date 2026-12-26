@@ -86,6 +86,8 @@ static func previous_choice(scene: Dictionary, state: WorldState, db: ContentDb)
 	if not state.flags.get(flag, false):
 		return {}
 	var page := FirstFour.page(db.get_record(source), FirstFour.line_of(state.character), state.flags)
+	if source == FirstFour.DOCK and state.flags.get(FirstFour.UNLOAD,false):
+		return page.choices.back()
 	if prev[0] in ["2", "3"] and page.has("personal") and state.flags.get("first." + id.get_slice("-", 2) + "." + prev, false):
 		return page.choices[1]
 	for choice in page.get("choices", []):

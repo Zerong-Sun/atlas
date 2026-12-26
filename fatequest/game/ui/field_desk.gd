@@ -176,9 +176,39 @@ static func joined_result(main, next_id: String) -> String:
 	return ""
 
 
+## The first purchase and the follow-up can concern different goods.
+## Check the actual queued action, never infer it from current cargo.
+static func town_source(db: ContentDb, state: WorldState, id: String) -> Dictionary:
+	if id != "ev-" + state.city + "-a-followup":
+		return {}
+	var prior := id.trim_suffix("-followup")
+	for i in range(state.notebook.size()-1,-1,-1):
+		var row: Dictionary = state.notebook[i]
+		if row.kind != "event" or row.id != prior or row.city != state.city:
+			continue
+		var choices: Array = db.get_record(prior).get("choices", [])
+		var index: int = row.get("choice",-1)
+		if index < 0 or index >= choices.size():
+			return {}
+		var action: Dictionary = choices[index]
+		for effect in action.get("effects",[]):
+			if effect.op == "queue_event" and effect.value == id:
+				return action
+		break
+	return {}
+
+
 static func prepare_reading(main, ev: Dictionary) -> void:
 	var dialog = main._dialog
 	dialog.field_context = context(main.state, ev.id, false)
+	dialog.comparison.open(ev.id, main.state.flags)
+	if ev.has("sender"):
+		var origin: String = "mail."+str(ev.sender)+"."+ev.id.get_slice(":",1)
+		if I18n.has(origin):
+			dialog.field_context = (dialog.field_context+"\n"+I18n.t(origin)).strip_edges()
+	var earlier := preload("res://core/narrative/scene_work.gd").comparison_id(ev.id, "4")
+	if not earlier.is_empty() and main.state.flags.get("field."+earlier, false):
+		dialog.field_context = (dialog.field_context + "\n" + I18n.t(earlier+".echo")).strip_edges()
 	if ev.id == main.state.active_event:
 		var joined := joined_result(main, ev.id)
 		if not joined.is_empty():
