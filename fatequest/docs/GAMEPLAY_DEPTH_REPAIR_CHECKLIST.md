@@ -30,6 +30,12 @@
 - [x] 原人情测试误用陌生人选项核对熟人路线。改为核对实际选择的路和服务。将四组专项及中英文交易流程加入 CI。
 - [x] 原界面测试止于签约。现覆盖 960 × 600 窗口滚动、鼠标确认、取消重选、自动读档、骑马出发、途中读档、到站连点交货和结算后重载。米兰调查前置由测试设置，正常故事线另跑。
 
+### 推送后追加复核
+
+- [x] 全剧情测试未给基尔瓦浅滩准备三项可选条件。现在分别从问船工、雇水手、制图者校图取得条件，继续按游戏规则检查选项可用性、实际效果与见闻簿。1,919 个事件的 3,572 个选项和 552 次后续入队通过。
+- [x] 航线测试把固定选项当作滚动区子控件。现在分别验证滚动后的可见范围、固定选项是否完整落在正文与页脚之间。中英文 120 次选择、12 个结局通过。
+- [x] 61 城连续运行曾超过本机 180 秒进程时限。每次选择恢复初始旅人和时钟，避免累积前序见闻。CI 分四批运行，分别为 16、16、16、13 城，原有 183 项检查全部通过。未指定批次时仍跑全表。
+
 ## 实际运行结果
 
 | 本地复测 | 结果 |
@@ -51,7 +57,11 @@ node tests/test_i18n_lines.mjs
 node tools/validate/validate.mjs --quiet
 node tools/parity/gen_rng_fixture.mjs
 git diff --exit-code -- tools/parity/rng_fixture.json
-for test in test_trial_cuff test_wayside test_crossing test_passage_help smoke_depth \
+for batch in 1 2 3 4
+do
+  FQ_TOWN_BATCH="$batch" node tools/test/run_isolated_godot.mjs tests/smoke_town_station_followups.gd
+done
+for test in test_story_continuity smoke_voyage_trio test_trial_cuff test_wayside test_crossing test_passage_help smoke_depth \
   run_tests smoke_first_four test_story_visit test_story_links test_soundings \
   test_trade_prices test_passage_plan test_known_routes test_notebook \
   smoke_road_advice smoke_street smoke_story_visit smoke_story_links smoke_freight \

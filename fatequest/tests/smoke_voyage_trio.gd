@@ -32,9 +32,20 @@ func inspect_page(dialog, tag: String) -> void:
 	else:
 		check(dialog._portrait.visible, tag + " missing inline image")
 	for button in dialog._choices.get_children():
-		dialog._scroll.ensure_control_visible(button)
-		await settle()
-		check(dialog._scroll.get_global_rect().grow(1).encloses(button.get_global_rect()), tag + " clipped option " + button.text + str(button.get_global_rect()) + str(dialog._scroll.get_global_rect()))
+		# Personal actions can pin the alternatives between the text and footer.
+		# Only the scrolling layout can reveal an option by scrolling.
+		var bounds: Rect2 = dialog._scroll.get_global_rect()
+		if dialog._scroll.is_ancestor_of(button):
+			dialog._scroll.ensure_control_visible(button)
+			await settle()
+			bounds = dialog._scroll.get_global_rect()
+		else:
+			check(dialog._choices.get_parent() == dialog._root, tag + " misplaced choices")
+			bounds = dialog.get_global_rect()
+			bounds.position.y = dialog._scroll.get_global_rect().end.y
+			bounds.end.y = dialog._footer.get_global_rect().position.y
+		check(button.is_visible_in_tree() and bounds.grow(1).encloses(button.get_global_rect()),
+			tag + " clipped option " + button.text + str(button.get_global_rect()) + str(bounds))
 	check(dialog._scroll.size.y >= UiScale.body() * 2, tag + " reading area")
 
 

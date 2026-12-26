@@ -46,6 +46,18 @@ func play(page: Dictionary, index: int) -> void:
 		s.days_elapsed = int(when.return_after.days)
 		s.memory_days[when.return_after.memory] = 0
 		s.journey_legs.append({"from":"babylonia-cairus", "to":s.city, "arrival_jdn":s.jdn})
+	# Acquire the optional shoal choices through the same actions as a traveller.
+	# The generic fixture supplies location and funds, but no pilot, crew or chart.
+	if page.id == "ev-kilwa-shoal":
+		match action.label:
+			"shoal.pole":
+				check(Travel.Wayside.act(db,s,events.executor,"sand","ask_pilot"),tag+" pilot")
+			"shoal.line":
+				var hire := Roster.new(db).hire_effects(db.get_record("npc-ormus-sailor"))
+				check(events.executor.execute(s,hire).rejected.is_empty(),tag+" sailor")
+			"shoal.chart":
+				s.character.archetype_id = "cartographer"
+				check(Travel.Wayside.act(db,s,events.executor,"sand","chart"),tag+" chart")
 	if needs.has("has_good"):
 		s.goods[needs.has_good] = 1
 	if needs.has("language"):

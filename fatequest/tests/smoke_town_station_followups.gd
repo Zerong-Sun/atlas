@@ -11,6 +11,7 @@ extends SceneTree
 ## goods, pending queue) so a once-event can never mask a wiring regression.
 const _WATCHDOG_SEC := 240.0
 var _t := 0.0
+var _start: WorldState
 
 
 func _process(_delta: float) -> bool:
@@ -92,12 +93,26 @@ func _init() -> void:
 	root.add_child(n)
 	await process_frame
 
+	Motion.reduce_motion = true
 	var arch: Dictionary = n.db.get_record("merchant")
 	n._begin(arch)
 	await process_frame
 
+	_start = n.state.duplicate_state()
 	var failures: Array[String] = []
-	for pair in PAIRS:
+	# An unset batch still runs the full suite. Slow hosts can exercise all
+	# 61 sites in four independent runs within the per-process time limit.
+	var batch := OS.get_environment("FQ_TOWN_BATCH")
+	var pairs := PAIRS
+	if not batch.is_empty():
+		if not batch.is_valid_int() or int(batch) not in range(1,5):
+			printerr("Invalid FQ_TOWN_BATCH (expected 1 to 4)")
+			quit(1)
+			return
+		var count := ceili(PAIRS.size() / 4.0)
+		var start := (int(batch)-1) * count
+		pairs = PAIRS.slice(start,start+count)
+	for pair in pairs:
 		var city: String = pair[0]
 		var site_id: String = pair[1]
 		var followup_id: String = pair[2]
@@ -116,7 +131,7 @@ func _init() -> void:
 			failures.append(instant_msg)
 
 	var ok: bool = failures.is_empty()
-	print("TS_FOLLOWUP: pairs=%d checks=%d %s" % [PAIRS.size(), PAIRS.size() * 3, "OK" if ok else "FAIL"])
+	print("TS_FOLLOWUP: pairs=%d checks=%d %s" % [pairs.size(), pairs.size() * 3, "OK" if ok else "FAIL"])
 	for f in failures:
 		printerr("TS_FOLLOWUP: %s" % f)
 	quit(0 if ok else 1)
@@ -124,6 +139,10 @@ func _init() -> void:
 
 ## Full world reset: a once site must resolve again on the next check.
 func _reset_state(n: Node, city: String) -> void:
+	# Avoid carrying earlier towns' notes, days and reputation into the next
+	# choice and reserialising a growing journey on every result page.
+	n.state = _start.duplicate_state()
+	n.clock = WorldClock.new(n.state.jdn)
 	n.state.city = city
 	n.state.coins = 60000
 	n.state.flags = {}
