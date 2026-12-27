@@ -169,42 +169,42 @@ detour,ev-voyage-east3-1/sindafu,matrix,1292-05-31,sindafu,998750,ev-voyage-east
 detour,ev-voyage-east3-2a/cachanfu,matrix,1292-05-29,cachanfu,998300,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-650 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
 detour,ev-voyage-east3-2a/kenjanfu,matrix,1292-05-31,kenjanfu,998250,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-700 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
 detour,ev-voyage-east3-2a/sindafu,matrix,1292-06-15,sindafu,997850,ev-voyage-east3-3a,depart,ev-voyage-east3-1,sinjumatu,saianfu,camel,saianfu:camel-1100 > sinjumatu:camel-850 > open:ev-voyage-east3-3a,PASS
-detour,ev-voyage-east3-3a/linju,matrix,1292-06-15,linju,997400,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-500 > siju:camel-500 > open:ev-voyage-east3-4a,PASS
-detour,ev-voyage-east3-3a/saianfu,matrix,1292-06-30,saianfu,997050,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-850 > siju:camel-500 > open:ev-voyage-east3-4a,PASS
-detour,ev-voyage-east3-3a/coigangiu,matrix,1292-06-19,coigangiu,997300,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,siju,camel,siju:camel-400 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-3a/linju,matrix,1292-06-15,linju,997400,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-500 > siju:riverboat-550 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-3a/saianfu,matrix,1292-06-30,saianfu,997050,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,sinjumatu,camel,sinjumatu:camel-850 > siju:riverboat-550 > open:ev-voyage-east3-4a,PASS
+detour,ev-voyage-east3-3a/coigangiu,matrix,1292-06-19,coigangiu,997300,ev-voyage-east3-4a,depart,ev-voyage-east3-1,siju,siju,riverboat,siju:riverboat-450 > open:ev-voyage-east3-4a,PASS
 detour,ev-voyage-east3-4a/coigangiu,matrix,1292-06-19,coigangiu,996800,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,camel,paukin:camel-350 > open:ev-voyage-east3-5ac,PASS
 detour,ev-voyage-east3-4a/coiganju,matrix,1292-06-20,coiganju,996750,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,paukin,foot,paukin:foot-50 > open:ev-voyage-east3-5ac,PASS
-detour,ev-voyage-east3-4a/sinjumatu,matrix,1292-06-21,sinjumatu,996700,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,siju,camel,siju:camel-500 > paukin:camel-500 > open:ev-voyage-east3-5ac,PASS
+detour,ev-voyage-east3-4a/sinjumatu,matrix,1292-06-21,sinjumatu,996700,ev-voyage-east3-5ac,depart,ev-voyage-east3-1,paukin,siju,riverboat,siju:riverboat-550 > paukin:riverboat-550 > open:ev-voyage-east3-5ac,PASS
 end,ev-voyage-east3-5ac,matrix,1292-06-21,paukin,996700,ev-voyage-east4-1,depart,ev-voyage-east4-1,coigangiu,coigangiu,camel,coigangiu:camel-350 > open:ev-voyage-east4-1,PASS
 detour,ev-voyage-east4-1/paukin,matrix,1292-05-03,paukin,999450,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,foot,coiganju:foot-50 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-1/tiju,matrix,1292-05-07,tiju,999350,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-400 > open:ev-voyage-east4-2a,PASS
-detour,ev-voyage-east4-1/siju,matrix,1292-05-06,siju,999400,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,camel,coiganju:camel-450 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-1/tiju,matrix,1292-05-07,tiju,999350,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,riverboat,coiganju:riverboat-450 > open:ev-voyage-east4-2a,PASS
+detour,ev-voyage-east4-1/siju,matrix,1292-05-06,siju,999400,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coiganju,riverboat,coiganju:riverboat-500 > open:ev-voyage-east4-2a,PASS
 detour,ev-voyage-east4-1/sinjumatu,matrix,1292-05-13,sinjumatu,999200,ev-voyage-east4-2a,depart,ev-voyage-east4-1,coiganju,coigangiu,camel,coigangiu:camel-600 > coiganju:foot-50 > open:ev-voyage-east4-2a,PASS
 detour,ev-voyage-east4-2a/coigangiu,matrix,1292-05-03,coigangiu,998900,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-450 > open:ev-voyage-east4-3a,PASS
 detour,ev-voyage-east4-2a/paukin,matrix,1292-05-03,paukin,998900,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,tiju,camel,tiju:camel-400 > open:ev-voyage-east4-3a,PASS
-detour,ev-voyage-east4-2a/siju,matrix,1292-05-08,siju,998800,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,coigangiu,camel,coigangiu:camel-400 > tiju:camel-450 > open:ev-voyage-east4-3a,PASS
+detour,ev-voyage-east4-2a/siju,matrix,1292-05-08,siju,998800,ev-voyage-east4-3a,depart,ev-voyage-east4-1,tiju,coiganju,riverboat,coiganju:riverboat-500 > tiju:riverboat-450 > open:ev-voyage-east4-3a,PASS
 detour,ev-voyage-east4-3a/caiju,matrix,1292-05-09,caiju,998300,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,sinju,foot,sinju:foot-50 > open:ev-voyage-east4-4a,PASS
 detour,ev-voyage-east4-3a/coigangiu,matrix,1292-05-13,coigangiu,998200,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-450 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
-detour,ev-voyage-east4-3a/coiganju,matrix,1292-05-12,coiganju,998250,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-400 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
+detour,ev-voyage-east4-3a/coiganju,matrix,1292-05-12,coiganju,998250,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,riverboat,tiju:riverboat-450 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
 detour,ev-voyage-east4-3a/paukin,matrix,1292-05-11,paukin,998250,ev-voyage-east4-4a,depart,ev-voyage-east4-1,sinju,tiju,camel,tiju:camel-400 > sinju:camel-350 > open:ev-voyage-east4-4a,PASS
 detour,ev-voyage-east4-4a/caiju,matrix,1292-05-10,caiju,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
 detour,ev-voyage-east4-4a/chinghianfu,matrix,1292-05-10,chinghianfu,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,nanghin,camel,nanghin:camel-600 > open:ev-voyage-east4-5ac,PASS
-detour,ev-voyage-east4-4a/tiju,matrix,1292-05-11,tiju,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,sinju,camel,sinju:camel-350 > nanghin:camel-550 > open:ev-voyage-east4-5ac,PASS
+detour,ev-voyage-east4-4a/tiju,matrix,1292-05-11,tiju,997750,ev-voyage-east4-5ac,depart,ev-voyage-east4-1,nanghin,sinju,camel,sinju:camel-350 > nanghin:riverboat-600 > open:ev-voyage-east4-5ac,PASS
 end,ev-voyage-east4-5ac,matrix,1292-05-20,nanghin,997550,ev-voyage-east5-1,depart,ev-voyage-east5-1,caiju,caiju,camel,caiju:camel-600 > open:ev-voyage-east5-1,PASS
 detour,ev-voyage-east5-1/sinju,matrix,1292-05-02,sinju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,foot,chinghianfu:foot-50 > open:ev-voyage-east5-2a,PASS
 detour,ev-voyage-east5-1/tiju,matrix,1292-05-03,tiju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,caiju,camel,caiju:camel-350 > chinghianfu:ship-950 > open:ev-voyage-east5-2a,PASS
 detour,ev-voyage-east5-1/chinginju,matrix,1292-05-03,chinginju,999450,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,camel,chinghianfu:camel-350 > open:ev-voyage-east5-2a,PASS
 detour,ev-voyage-east5-1/nanghin,matrix,1292-05-13,nanghin,999200,ev-voyage-east5-2a,depart,ev-voyage-east5-1,chinghianfu,chinghianfu,camel,chinghianfu:camel-600 > open:ev-voyage-east5-2a,PASS
-detour,ev-voyage-east5-2a/caiju,matrix,1292-05-03,caiju,998100,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,ship,chinghianfu:ship-950 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/nanghin,matrix,1292-05-14,nanghin,998250,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,camel,chinghianfu:camel-600 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/sinju,matrix,1292-05-03,sinju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,foot,chinghianfu:foot-50 > suju:camel-450 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-2a/chinginju,matrix,1292-05-04,chinginju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,suju,camel,suju:camel-400 > open:ev-voyage-east5-3a,PASS
-detour,ev-voyage-east5-3a/kinsay,matrix,1292-05-13,kinsay,997800,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-500 > open:ev-voyage-east5-4a,PASS
+detour,ev-voyage-east5-2a/caiju,matrix,1292-05-03,caiju,998100,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,ship,chinghianfu:ship-950 > suju:riverboat-500 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/nanghin,matrix,1292-05-14,nanghin,998250,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,camel,chinghianfu:camel-600 > suju:riverboat-500 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/sinju,matrix,1292-05-03,sinju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,chinghianfu,foot,chinghianfu:foot-50 > suju:riverboat-500 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-2a/chinginju,matrix,1292-05-04,chinginju,998500,ev-voyage-east5-3a,depart,ev-voyage-east5-1,suju,suju,riverboat,suju:riverboat-450 > open:ev-voyage-east5-3a,PASS
+detour,ev-voyage-east5-3a/kinsay,matrix,1292-05-13,kinsay,997800,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,riverboat,chinginju:riverboat-550 > open:ev-voyage-east5-4a,PASS
 detour,ev-voyage-east5-3a/chinghianfu,matrix,1292-05-14,chinghianfu,997750,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-350 > open:ev-voyage-east5-4a,PASS
 detour,ev-voyage-east5-3a/tanpiju,matrix,1292-05-15,tanpiju,997700,ev-voyage-east5-4a,depart,ev-voyage-east5-1,chinginju,chinginju,camel,chinginju:camel-500 > open:ev-voyage-east5-4a,PASS
-detour,ev-voyage-east5-4a/caiju,matrix,1292-05-14,caiju,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:camel-500 > open:ev-voyage-east5-5ac,PASS
-detour,ev-voyage-east5-4a/chinghianfu,matrix,1292-05-14,chinghianfu,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:camel-500 > open:ev-voyage-east5-5ac,PASS
-detour,ev-voyage-east5-4a/suju,matrix,1292-05-16,suju,997200,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-400 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/caiju,matrix,1292-05-14,caiju,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:riverboat-550 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/chinghianfu,matrix,1292-05-14,chinghianfu,997250,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,chinginju,camel,chinginju:camel-350 > kinsay:riverboat-550 > open:ev-voyage-east5-5ac,PASS
+detour,ev-voyage-east5-4a/suju,matrix,1292-05-16,suju,997200,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,riverboat,kinsay:riverboat-450 > open:ev-voyage-east5-5ac,PASS
 detour,ev-voyage-east5-4a/tanpiju,matrix,1292-05-20,tanpiju,997100,ev-voyage-east5-5ac,depart,ev-voyage-east5-1,kinsay,kinsay,camel,kinsay:camel-350 > open:ev-voyage-east5-5ac,PASS
 end,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997100,ev-voyage-east6-1,explore,ev-voyage-east6-1,kinsay,ev-voyage-east6-1,,open:ev-voyage-east6-1,PASS
 active,ev-voyage-east5-5ac,matrix,1292-05-19,kinsay,997100,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-350 > open:ev-voyage-east6-2a,PASS
@@ -216,8 +216,8 @@ detour,ev-voyage-east6-1/suju,matrix,1292-05-06,suju,999400,ev-voyage-east6-2a,d
 detour,ev-voyage-east6-1/zayton,matrix,1292-05-26,zayton,998850,ev-voyage-east6-2a,depart,ev-voyage-east6-1,tanpiju,tanpiju,camel,tanpiju:camel-850 > open:ev-voyage-east6-2a,PASS
 detour,ev-voyage-east6-2a/fuju,matrix,1292-05-20,fuju,998550,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-450 > open:ev-voyage-east6-3a,PASS
 detour,ev-voyage-east6-2a/kinsay,matrix,1292-05-05,kinsay,998900,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,zayton,camel,zayton:camel-950 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-2a/chinginju,matrix,1292-05-11,chinginju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,tanpiju,camel,tanpiju:camel-500 > zayton:camel-850 > open:ev-voyage-east6-3a,PASS
-detour,ev-voyage-east6-2a/suju,matrix,1292-05-10,suju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,kinsay,camel,kinsay:camel-400 > zayton:camel-950 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-2a/chinginju,matrix,1292-05-11,chinginju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,kinsay,riverboat,kinsay:riverboat-550 > zayton:camel-950 > open:ev-voyage-east6-3a,PASS
+detour,ev-voyage-east6-2a/suju,matrix,1292-05-10,suju,998750,ev-voyage-east6-3a,depart,ev-voyage-east6-1,zayton,kinsay,riverboat,kinsay:riverboat-450 > zayton:camel-950 > open:ev-voyage-east6-3a,PASS
 detour,ev-voyage-east6-3a/chamba,matrix,1292-10-14,chamba,1006250,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,ship,fuju:ship-1550 > open:ev-voyage-east6-4a,PASS
 detour,ev-voyage-east6-3a/kinsay,matrix,1292-06-20,kinsay,997250,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-800 > open:ev-voyage-east6-4a,PASS
 detour,ev-voyage-east6-3a/tanpiju,matrix,1292-06-18,tanpiju,997350,ev-voyage-east6-4a,depart,ev-voyage-east6-1,fuju,fuju,camel,fuju:camel-700 > open:ev-voyage-east6-4a,PASS
@@ -385,9 +385,9 @@ detour,ev-voyage-west6-3a/basora,matrix,1292-06-15,basora,997350,ev-voyage-west6
 detour,ev-voyage-west6-3a/ninive,matrix,1292-06-11,ninive,997450,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-700 > open:ev-voyage-west6-4a,PASS
 detour,ev-voyage-west6-3a/ormus,matrix,1292-07-21,ormus,996450,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,baldacum,camel,baldacum:camel-1650 > ctesiphon:foot-50 > open:ev-voyage-west6-4a,PASS
 detour,ev-voyage-west6-3a/tauris,matrix,1292-06-20,tauris,997250,ev-voyage-west6-4a,depart,ev-voyage-west6-1,ctesiphon,ctesiphon,camel,ctesiphon:camel-850 > open:ev-voyage-west6-4a,PASS
-detour,ev-voyage-west6-4a/baldacum,matrix,1292-05-30,baldacum,997200,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,basora,camel,basora:camel-750 > open:ev-voyage-west6-5ac,PASS
-detour,ev-voyage-west6-4a/ninive,matrix,1292-06-14,ninive,996850,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,baldacum,camel,baldacum:camel-650 > basora:camel-750 > open:ev-voyage-west6-5ac,PASS
-detour,ev-voyage-west6-4a/tauris,matrix,1292-06-21,tauris,996700,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,ctesiphon,camel,ctesiphon:camel-850 > basora:camel-700 > open:ev-voyage-west6-5ac,PASS
+detour,ev-voyage-west6-4a/baldacum,matrix,1292-05-30,baldacum,997200,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,basora,riverboat,basora:riverboat-800 > open:ev-voyage-west6-5ac,PASS
+detour,ev-voyage-west6-4a/ninive,matrix,1292-06-14,ninive,996850,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,baldacum,camel,baldacum:camel-650 > basora:riverboat-800 > open:ev-voyage-west6-5ac,PASS
+detour,ev-voyage-west6-4a/tauris,matrix,1292-06-21,tauris,996700,ev-voyage-west6-5ac,depart,ev-voyage-west6-1,basora,baldacum,camel,baldacum:camel-850 > basora:riverboat-800 > open:ev-voyage-west6-5ac,PASS
 end,ev-voyage-west6-5ac,matrix,1292-06-15,basora,996850,ev-voyage-inner1-1,depart,ev-voyage-inner1-1,ispahan,ispahan,camel,ispahan:camel-750 > open:ev-voyage-inner1-1,PASS
 detour,ev-voyage-inner1-1/basora,matrix,1292-05-19,basora,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,ispahan,camel,ispahan:camel-750 > yasdi:camel-550 > open:ev-voyage-inner1-2a,PASS
 detour,ev-voyage-inner1-1/cobinan,matrix,1292-05-19,cobinan,999050,ev-voyage-inner1-2a,depart,ev-voyage-inner1-1,yasdi,yasdi,camel,yasdi:camel-500 > open:ev-voyage-inner1-2a,PASS
