@@ -803,7 +803,7 @@ func _draw_routes() -> void:
 			continue
 
 		var kind := String(visual.get("kind", "land"))
-		var color := Color("204459", 0.82) if kind in ["sea", "coastal"] else Color("703822", 0.78)
+		var color := Color("204459", 0.82) if kind in ["sea", "coastal", "river"] else Color("703822", 0.78)
 		var points: PackedVector2Array = visual.points
 		# Preserve the rhythm of the dashes even on short, winding segments.
 		var phase := 0.0
@@ -856,8 +856,8 @@ func _draw_brush_line(brush: Texture2D, a: Vector2, b: Vector2, width: float,
 	var cam := Transform2D(0.0, _scale_xy(), 0.0, o + pan - o * _scale_xy())
 	draw_set_transform_matrix(cam * Transform2D(d.angle(), a))
 	var tint := Color(0.42, 0.30, 0.18, alpha)      # brown ink for land
-	if kind == "sea":
-		tint = Color(0.20, 0.38, 0.52, alpha)       # blue ink for sea lanes
+	if kind in ["sea", "river"]:
+		tint = Color(0.20, 0.38, 0.52, alpha)       # blue ink for waterways
 	elif kind == "coastal":
 		tint = Color(0.28, 0.42, 0.38, alpha)
 	draw_texture_rect(brush, Rect2(Vector2(0, -width * 0.5), Vector2(len, width)),

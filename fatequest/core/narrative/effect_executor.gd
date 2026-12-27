@@ -141,6 +141,8 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 			if e.op == "field_note":
 				var recorded := state.jdn if e.get("receipt",false) else date
 				var row := Notebook.entry("field", e.id, place, recorded, -1, str(e.get("source","")))
+				if e.has("deal"):
+					row["deal"] = e.deal
 				if e.get("receipt",false) and decision.is_empty():
 					decision = row
 				_remember(state, row)
@@ -156,6 +158,10 @@ func _run(state: WorldState, effects: Array, ctx: Dictionary) -> EffectResult:
 			res.log_lines.append("%s:%s" % [e["op"], e["reason"]])
 		else:
 			res.rejected.append(e)
+
+	if not decision.is_empty() and event_id.begins_with("ev-voyage-") and event_id.get_slice("-",3).begins_with("5"):
+		decision["legs"] = state.journey_legs.size()
+		decision["closed"] = state.jdn
 
 	# Save the actual net change, including capped payments. Reading an old
 	# journal after a price revision must never recalculate a past transaction.
@@ -430,6 +436,9 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			if not state.active_journey.is_empty() and not state.journey_legs.is_empty():
 				# Encounters can add days after goto recorded the base travel time.
 				state.journey_legs.back()["arrival_jdn"] = state.jdn
+				var apprentice := str(state.active_journey.get("apprentice",""))
+				if apprentice.begins_with("craft.") and Notebook.valid_field(apprentice):
+					_remember(state,Notebook.entry("field",apprentice,state.city,state.jdn,-1,state.city))
 			state.active_journey.clear()
 		"recovery":
 			var bucket := id if not id.is_empty() else "general"
@@ -453,7 +462,11 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 			# in the book too.
 			var dest := String(val)
 			if not state.city.is_empty() and dest != state.city:
-				state.journey_legs.append({"from": state.city, "to": dest, "jdn": state.jdn})
+				var leg := {"from": state.city, "to": dest, "jdn": state.jdn}
+				if state.active_journey.get("destination") == dest and state.active_journey.get("origin") == state.city:
+					for field in ["mode","route","cost","departure_jdn","credit","shared_seats"]:
+						if state.active_journey.has(field): leg[field] = state.active_journey[field]
+				state.journey_legs.append(leg)
 			if state.start_city.is_empty() and not state.city.is_empty():
 				state.start_city = state.city
 				state.visited.append(state.city)
@@ -532,6 +545,8 @@ func _apply(state: WorldState, e: Dictionary, res: EffectResult, place: String) 
 					return false          # already travelling with you
 			if not state.city.is_empty() and not rid.is_empty():
 				state.flags["recruited." + state.city] = true
+			if rid.begins_with("npc-"):
+				_remember(state,Notebook.entry("field","companion."+rid,state.city,state.jdn))
 			state.retainers.append({
 				"id": rid,
 				"joined_jdn": state.jdn,

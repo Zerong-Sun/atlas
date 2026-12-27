@@ -359,7 +359,7 @@ func shortcut(key: Key) -> bool:
 		else:
 			_scroll.scroll_vertical += page if key == KEY_PAGEDOWN else -page
 		return true
-	if key == KEY_SPACE and is_result_page():
+	if key in [KEY_SPACE, KEY_ENTER, KEY_KP_ENTER] and is_result_page():
 		request_dismiss()
 		return true
 	var slot := int(key) - KEY_1

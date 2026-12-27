@@ -748,6 +748,8 @@ static func transit_scene(ctx: Dictionary = {}) -> Texture2D:
 	var culture := String(ctx.get("culture", ""))
 	var mode := String(ctx.get("mode", ""))
 
+	if kind == "river":
+		return tex("scene-region-con" if band == "china" else "scene-band-west-riverport")
 	if kind == "sea" or mode.contains("ship") or mode.contains("junk") or mode.contains("dhow"):
 		var sea := tex("load-seaship")
 		if sea != null:
@@ -755,13 +757,16 @@ static func transit_scene(ctx: Dictionary = {}) -> Texture2D:
 		return tex("load-port")
 	if band == "steppe" or culture == "steppe":
 		return tex("load-steppe")
-	if band in ["china", "central_asia"] and kind != "sea":
-		var canal := tex("load-canal")
-		if canal != null and band == "china":
-			return canal
-		var desert := tex("load-desert")
-		if desert != null:
-			return desert
+	# The loading plates named "canal" and "desert" depict European
+	# waterfronts. Use regional scenes for these overland journeys.
+	if band == "china":
+		return tex("scene-band-china-yamen")
+	if band == "central_asia":
+		return tex("scene-band-central-caravanserai")
+	if band == "india":
+		return tex("scene-band-india-bazaar")
+	if band == "maritime_asia":
+		return tex("scene-band-maritime-spice")
 	if culture == "islamic" or (band == "west_asia" and culture != "orthodox"):
 		var bazaar := tex("load-bazaar")
 		if bazaar != null:
@@ -771,14 +776,7 @@ static func transit_scene(ctx: Dictionary = {}) -> Texture2D:
 		var church := tex("load-church")
 		if church != null:
 			return church
-	if band in ["india", "maritime_asia"]:
-		var port := tex("load-port")
-		if port != null:
-			return port
-	var station := tex("load-station")
-	if station != null:
-		return station
-	return tex("load-desert")
+	return tex("load-station")
 
 
 static func ui(name: String) -> Texture2D:

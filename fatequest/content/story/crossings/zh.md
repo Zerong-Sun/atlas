@@ -8,7 +8,7 @@ stamps:
   ferry.unload: 375416df5f01
   ferry.work: 2aa3248eaf4f
   ferry.brief: e11fba0bda5d
-  ferry.5bc.body: 91d692c08e0c
+  ferry.5bc.body: 78925a0feee5
   ferry.5bc.act: 814067eebac1
   ferry.5bc.end: 36014afa8bdf
   ferry.5bd.body: 10f11692ed1a
@@ -57,6 +57,14 @@ stamps:
   ferry.4b.body: 076f58f71f89
   ferry.5bc.brief: 03f644fb4f37
   ferry.5bd.brief: 65c0f5e8e247
+  ferry.prepaid: fa9e7ccb0e13
+  ferry.pass_on: ccfca6262d35
+  ferry.4b.notice: 25a50fb770b3
+  ferry.5bc.shared: e6bff8c4cded
+  ferry.5bd.shared: 6595dd79dd88
+  ferry.5bc.sent: 9515539d9aed
+  ferry.5bd.sent: 4df85b7a1747
+  ferry.crossing: be3152d00da3
 ---
 
 ## ferry.unload
@@ -77,7 +85,7 @@ stamps:
 
 ## ferry.5bc.body
 
-杭州最后一家买书人把旧历裱在墙上。镇江船家一开门就认出你，拿出半张工单。“儿子说你们没付船钱。你那一半还在吗？”
+杭州最后一家买书人把旧历裱在墙上。镇江船家一开门就认出你，拿出半张工单。“儿子把你俩的船钱记在卸货账上了。你那一半还在吗？”
 
 ## ferry.5bc.act
 
@@ -274,3 +282,37 @@ stamps:
 ## ferry.5bd.brief
 
 当众对清两张船票
+
+## ferry.prepaid
+
+快船 · 工单已抵船钱
+
+## ferry.pass_on
+
+走这条路，童九就把两个船位让给赶去苏州的脚夫。
+
+## ferry.4b.notice
+
+童九在告白下写上铺号，把半张工单夹进纸里。“到杭州，得找船家合合账。”
+
+行在（杭州） · 去闹市张贴告白，找船家对账。　→ 站得一样高
+
+## ferry.5bc.shared
+
+杭州最后一家买书人把旧历裱在墙上。镇江船家捏着半张工单来找你。“去苏州那两个脚夫，托我给你们带个谢。咱们把筐数对一对？”
+
+## ferry.5bd.shared
+
+童九刚念到“凭旧历换页”，两个脚夫便挤进人群，替他举高告白。小船家晃了晃工单。“你们让的船位，他俩坐了。另一半在谁手里？”
+
+## ferry.5bc.sent
+
+两道撕口合上，筐数也对了。船家把补页往旁边挪了一寸，贴下工单。“这张纸还替两个人赶上了船。”
+
+## ferry.5bd.sent
+
+两张纸一拼，卸货的工钱刚好抵了两名脚夫的船票。童九搬来凳子，站得和你一样高。末尾那行铺号，他念了两遍。
+
+## ferry.crossing
+
+渡船

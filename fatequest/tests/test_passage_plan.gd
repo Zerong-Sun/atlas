@@ -125,6 +125,33 @@ func early_arrivals() -> void:
 
 ## Deliberately reveal each road and supply its permits to isolate quote
 ## parity. Normal discovery, shortfall and locks are separate regressions.
+# A mixed route must sell both passages in either direction. A free seat
+# belongs to a story decision, never to the road's ordinary price.
+func mixed_routes() -> void:
+	var canal_count := 0
+	for road in db.get_table("routes"):
+		if road.has("riverDays"):
+			canal_count += 1
+		elif road.id not in ["rt-constantinopolis-smyrna", "rt-constantinopolis-ephesus"]:
+			continue
+		var boat := "riverboat" if road.has("riverDays") else "ship"
+		var water := "river" if boat == "riverboat" else "sea"
+		for city in [road.from, road.to]:
+			var s := fresh()
+			s.city = city
+			s.coins = 100000
+			s.unlocked_routes.append(road.id)
+			s.jdn = GameDate.from_gregorian(1292, 6, 1).jdn
+			for mode in ["foot", boat]:
+				var quote := travel.availability(road, s, 6, mode)
+				var kind := Travel.movement_kind(road, db.get_record(mode))
+				check(quote.ok and quote.cost > 0, road.id + " " + mode + " ordinary fare")
+				check(kind == ("land" if mode == "foot" else water), road.id + " scenery " + mode)
+				if mode == "riverboat":
+					check(quote.days == road.riverDays, road.id + " canal duration")
+	check(canal_count >= 16, "canal passages")
+
+
 func every_road() -> void:
 	var covered := 0
 	var tickets := 0
@@ -160,6 +187,7 @@ func every_road() -> void:
 func _init() -> void:
 	db.load_all()
 	every_road()
+	mixed_routes()
 	preparation()
 	discoveries()
 	for lang in ["zh", "en"]:

@@ -1064,3 +1064,11 @@ On the third day you finally hear camel bells behind you.
 Drums first. Then what sounds like hundreds of horses racing past the tents.
 
 At dawn the guide pulls up the pole that marked the way. You circle the camp together. Only the shallow hollows left by kneeling camels mark the sand.
+
+## ev.road.01.work
+
+Load freight in exchange for passage
+
+## ev.road.01.work_result
+
+You spend three days loading boats. On the fourth morning the boatwoman pats the empty bench. “That seat is yours. Even the goose needs a ticket today.”

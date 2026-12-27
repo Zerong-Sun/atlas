@@ -136,13 +136,13 @@ stamps:
   ui.div.verdict.hold: 8e685d5409b3
   ui.div.verdict.turn: b823d5f9d1ce
   ui.div.verdict.wait: 26b83994dca8
-  ui.ending.intro: f2adf6e46372
-  ui.ending.journey: 8f46471fce21
+  ui.ending.intro: 78ee35f50677
+  ui.ending.journey: a7a2db905ea2
   ui.ending.ledger: bdae445c717b
   ui.ending.missed: 919cae25b50c
   ui.ending.named: 5d99724d1f89
   ui.ending.path: 8d8ddcf60492
-  ui.ending.title: 66bee7be071b
+  ui.ending.title: 96eb3defffd1
   ui.hud.coins: f4f5ef934dee
   ui.hud.date: f6a8c413a498
   ui.hud.days: e4cdc6c2bc70
@@ -291,6 +291,15 @@ stamps:
   ui.market.buyer: 9cf4e8175f98
   ui.guide.goal_connected: d97549f5875c
   ui.boot.import_p1: 2cd88b4f3542
+  ui.ending: 96eb3defffd1
+  ui.end_now: 4e838c0188b7
+  ui.desk.save_return: a04dbaf272e6
+  ui.desk.save_failed: bec881245771
+  ui.desk.finished: e67066e1aeb8
+  ui.desk.view: 9ac56242ce59
+  ui.city.heard: c6e6348616f2
+  ui.road_advice.people_river: 800e9932068b
+  log.journey_ended: 0781488a94bf
 ---
 
 ## ui.astrodice.house.0
@@ -803,11 +812,11 @@ The Book of Far Roads
 
 ## ui.ending.intro
 
-若在此地合上这本书：
+一路走来，记下了这些事。
 
 ## ui.ending.journey
 
-行过 %d 座城，历 %d 年，日 %d
+行过 %d 座城，共 %d 天
 
 ## ui.ending.ledger
 
@@ -827,7 +836,7 @@ The Book of Far Roads
 
 ## ui.ending.title
 
-搁笔
+回顾旅程
 
 ## ui.hud.coins
 
@@ -1420,3 +1429,39 @@ The Book of Far Roads
 ## ui.boot.import_p1
 
 复制 P1 自动存档，继续旅程
+
+## ui.ending
+
+回顾旅程
+
+## ui.end_now
+
+写下小结
+
+## ui.desk.save_return
+
+保存并回书案
+
+## ui.desk.save_failed
+
+保存失败，仍留在当前旅程。请检查存档后重试。
+
+## ui.desk.finished
+
+查看结局 · %s · %s
+
+## ui.desk.view
+
+查看结局
+
+## ui.city.heard
+
+听过往的客商提起过%s。进城后再细看当地风物。
+
+## ui.road_advice.people_river
+
+船工熟悉沿河的渡口和停船处。
+
+## log.journey_ended
+
+旅程小结 · %s

@@ -51,7 +51,7 @@ Buy provisions only (1 silver)
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-Pay 1 silver and wait eight days for the next caravan
+Pay one silver to reserve a place and wait eight days. Travel costs extra.
 
 ## ev.lop.caravanserai.title
 
@@ -460,3 +460,11 @@ Spend a day learning to find leaks
 ## ev.lop.stopper.result.learn
 
 By morning you can find a leak with your eyes shut. You try your own skin before leaving. It sings too.
+
+## ev.lop.caravanserai.work
+
+Replace the guide’s waterskins and learn the route
+
+## ev.lop.caravanserai.work_result
+
+Four days of unpicking straps and every skin is sound. Arslan traces the road to Sachiu in the sand. “Remember these wells. You’ll still need money to hire the animals.”

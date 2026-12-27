@@ -39,7 +39,7 @@ func _init():
     for c in ["baldacum", "ormus", "balc"]:
         n.executor.execute(n.state, [{"op": "goto", "value": c, "reason": "smoke"}],
             {"rng": n.rng, "event_id": "walk"})
-    n.executor.execute(n.state, [{"op": "days", "value": 500, "reason": "smoke"}],
+    n.executor.execute(n.state, [{"op": "days", "value": 22, "reason": "smoke"}],
         {"rng": n.rng, "event_id": "t"})
 
     n._open_ending()
@@ -53,8 +53,9 @@ func _init():
     var named = String(n._ending.best(n.state).get("name", ""))
     _ok(not preview.contains(I18n.t(named)),
         "the name stays hidden until the traveller chooses to finish")
-    _ok(preview.contains(str(n.state.visited.size())),
-        "and counts the cities actually walked")
+    _ok(preview.contains(I18n.t("ui.ending.journey") % [n.state.visited.size(), n.state.days_elapsed]),
+        "counts cities and elapsed days even on a short journey")
+    _ok(n._ending_ui.desk.visible, "can save and return without closing the book")
     _ok(not preview.contains("{"), "no unfilled variable reaches the screen")
 
     # Walking away must leave the run intact.
@@ -62,6 +63,16 @@ func _init():
     n._ending_ui["layer"].visible = false
     _ok(n.state.stickers.size() == stickers_before,
         "opening the panel and closing it changes nothing")
+
+    var initial_days = n.state.days_elapsed
+    for days in [0, 365, 366]:
+        n.state.days_elapsed = days
+        n._open_ending()
+        await process_frame
+        _ok(body.text.contains(I18n.t("ui.ending.journey") % [n.state.visited.size(), days]),
+            "elapsed days at boundary %d" % days)
+        n._ending_ui.layer.hide()
+    n.state.days_elapsed = initial_days
 
     # Now go through with it.
     n._open_ending()

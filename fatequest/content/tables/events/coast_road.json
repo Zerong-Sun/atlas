@@ -25,6 +25,11 @@
           "rt-granada-valencia",
           "rt-valencia-barcelona",
           "rt-barcelona-marseille"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.0.title",
@@ -86,6 +91,11 @@
           "rt-granada-valencia",
           "rt-valencia-barcelona",
           "rt-barcelona-marseille"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.1.title",
@@ -144,6 +154,11 @@
           "rt-sijilmasa-fez",
           "rt-tunis-tripoli-libya",
           "rt-tangier-marrakesh"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.2.title",
@@ -202,6 +217,11 @@
           "rt-sijilmasa-fez",
           "rt-tunis-tripoli-libya",
           "rt-tangier-marrakesh"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.3.title",
@@ -269,6 +289,11 @@
           "rt-multan-cabul",
           "rt-galle-colombo",
           "rt-mangalore-tana"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.4.title",
@@ -336,6 +361,11 @@
           "rt-multan-cabul",
           "rt-galle-colombo",
           "rt-mangalore-tana"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "title": "port.road.5.title",
@@ -396,6 +426,9 @@
           "rt-marseille-tunis",
           "rt-genoa-barcelona",
           "rt-venice-messina"
+        ],
+        "modes": [
+          "ship"
         ]
       },
       "title": "port.road.6.title",
@@ -456,6 +489,9 @@
           "rt-marseille-tunis",
           "rt-genoa-barcelona",
           "rt-venice-messina"
+        ],
+        "modes": [
+          "ship"
         ]
       },
       "title": "port.road.7.title",
@@ -528,6 +564,9 @@
           "rt-malindi-kannur",
           "rt-zanzibar-maldive",
           "rt-muscat-goa"
+        ],
+        "modes": [
+          "ship"
         ]
       },
       "title": "port.road.8.title",
@@ -600,6 +639,9 @@
           "rt-malindi-kannur",
           "rt-zanzibar-maldive",
           "rt-muscat-goa"
+        ],
+        "modes": [
+          "ship"
         ]
       },
       "title": "port.road.9.title",

@@ -16,6 +16,8 @@ signal party_requested()
 signal settings_requested()
 signal livelihood_requested()
 signal game_requested()
+signal craft_requested()
+var craft_button: Button
 signal street_requested()
 signal street_read(id: String)
 const Local = preload("res://core/city/neighbours.gd")
@@ -190,6 +192,11 @@ func _build() -> void:
 	# Local activities belong with the places a traveller can visit.
 	local.add_child(_game_btn)
 	local.move_child(_game_btn, 1)
+	craft_button = Panels.styled_button("",func(): craft_requested.emit())
+	craft_button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	craft_button.name = "LocalCommission"
+	local.add_child(craft_button)
+	local.move_child(craft_button,1)
 	_market_btn = _nav_button("ui.market", func(): market_requested.emit())
 	_foot_row.add_child(_market_btn)
 	_foot_row.add_child(_nav_button("ui.notebook.title", func(): notebook_requested.emit()))
@@ -226,6 +233,7 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		_game_btn.text = I18n.t(game_key)
 	_city = city
 	_state = state
+	refresh_craft()
 	refresh_street()
 	_cond = cond
 	_ctx = ctx
@@ -303,6 +311,19 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 	_walk_btn.visible = state.city == "kinsay"
 	_fit_index()
 	_layout_cards.call_deferred()
+
+
+func refresh_craft() -> void:
+	var job := Travel.Craft.role(_state)
+	var origin := Travel.Craft.waiting(_state)
+	craft_button.visible = job in Travel.Craft.ROLES and CityLife.blocked_reason(_state).is_empty() \
+		and (not origin.is_empty() or not Travel.Craft.finished(_state))
+	if not craft_button.visible: return
+	if origin.is_empty():
+		craft_button.text = I18n.t("craft.job."+job)
+	else:
+		craft_button.text = I18n.t("craft.meet") % I18n.t(Travel.Craft.helper_key(db,origin))
+	craft_button.accessibility_name = craft_button.text
 
 
 func refresh_street() -> void:

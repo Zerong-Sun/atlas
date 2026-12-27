@@ -23,6 +23,10 @@ func run() -> bool:
 	var back: Dictionary = SaveGame.deserialize(doc)
 	var got: WorldState = back["state"]
 
+	_ok(not doc.header.retired, "an open journey can be resumed")
+	var closed := st.duplicate_state()
+	closed.city_life.ending = {"id":"test"}
+	_ok(SaveGame.serialize(closed, clock).header.retired, "closed journey opens the final page")
 	_ok(got.seed == st.seed, "seed survives")
 	_ok(got.city == st.city, "city survives")
 	_ok(got.character == st.character, "generated character survives")
@@ -112,6 +116,17 @@ func run() -> bool:
 
 	# --- disk ---------------------------------------------------------------
 	var slot := "test-slot"
+	SaveGame.erase(slot)
+	SaveGame._ensure_dir()
+	var legacy := SaveGame.serialize(closed, clock)
+	legacy.header.erase("retired")
+	legacy.header.slot = slot
+	legacy = SaveGame._seal(legacy)
+	var original := JSON.stringify(legacy)
+	_ok(SaveGame._write_text(SaveGame.slot_path(slot), original) and SaveGame._write_header(slot, legacy), "old summary fixture")
+	_ok(SaveGame.inspect_slot(slot).get("header", {}).get("retired", false), "recognises existing closed books")
+	_ok(SaveGame._read_header(slot).get("header", {}).get("retired", false), "refreshed summary")
+	_ok(FileAccess.get_file_as_string(SaveGame.slot_path(slot)) == original, "reading a legacy slot leaves the journey unchanged")
 	SaveGame.erase(slot)
 	_ok(SaveGame.write(slot, st, clock, {"archetype": "polo"}), "writes to disk")
 	_ok(SaveGame.exists(slot), "the file is there")

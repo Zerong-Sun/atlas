@@ -5,6 +5,20 @@ extends RefCounted
 const Stay = preload("res://core/city/city_life.gd")
 const Health = preload("res://core/life/mortality.gd")
 
+# The short crossing uses a ship's cargo and fare rules. On the ticket
+# it is a local ferry, and the view from the deck is a river.
+static func transport_name(route: Dictionary, mode: String) -> String:
+	if route.get("id") == Travel.Wayside.FERRY and mode == "ship":
+		return I18n.t("ferry.crossing")
+	return I18n.t("transport.%s.name" % mode)
+
+
+static func scenery(route: Dictionary, transport: Dictionary) -> String:
+	if route.get("id") == Travel.Wayside.FERRY and transport.get("id") == "ship":
+		return "river"
+	return Travel.movement_kind(route, transport)
+
+
 static func condition(state: WorldState) -> String:
 	return I18n.t("ui.road_advice.condition") % [
 		int(state.life.vitality), I18n.t("life.stage." + String(state.life.stage))]

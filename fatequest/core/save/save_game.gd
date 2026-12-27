@@ -92,6 +92,7 @@ static func serialize(state: WorldState, _clock: WorldClock, extra: Dictionary =
 			"person_name": state.character.get("person_name", ""),
 			"saved_at": saved_at,
 			"version": VERSION,
+			"retired": not state.city_life.get("ending", {}).is_empty(),
 			"thumbnail_id": extra.get("thumbnail_id", state.city),
 			"slot": "",
 		},
@@ -290,6 +291,22 @@ static func _document_status(doc: Dictionary) -> Dictionary:
 	}
 
 
+## Preserve the itinerary even when an older save lacks the optional receipt.
+static func _restore_leg(leg: Dictionary, latest: int) -> Dictionary:
+	var out := {"from": leg.from, "to": leg.to}
+	for field in ["jdn", "arrival_jdn", "departure_jdn", "cost", "credit"]:
+		var value: Variant = leg.get(field)
+		var limit := EffectExecutor.COIN_MAX if field in ["cost", "credit"] else latest
+		if (value is int or value is float) and value >= 0 and value <= limit and int(value) == value:
+			out[field] = int(value)
+	if out.has("jdn") and leg.get("mode") is String and leg.get("route") is String:
+		out.mode = leg.mode
+		out.route = leg.route
+	if leg.get("shared_seats") is bool:
+		out.shared_seats = leg.shared_seats
+	return out
+
+
 static func deserialize(doc: Dictionary, db: ContentDb = null) -> Dictionary:
 	var status := _document_status(doc)
 	if status.get("status", "") != "ok":
@@ -313,7 +330,7 @@ static func deserialize(doc: Dictionary, db: ContentDb = null) -> Dictionary:
 	if src.get("journey_legs", []) is Array:
 		for leg in src.get("journey_legs", []):
 			if leg is Dictionary and leg.get("from") is String and leg.get("to") is String:
-				st.journey_legs.append(leg.duplicate(true))
+				st.journey_legs.append(_restore_leg(leg, st.jdn))
 
 	# Typed arrays will not accept an untyped literal from JSON, so each is
 	# filled element by element rather than assigned wholesale.
@@ -709,7 +726,9 @@ static func inspect_slot(slot: String, deep: bool = false) -> Dictionary:
 		var sidecar := _read_header(slot)
 		if not sidecar.is_empty():
 			var expected_size := int(sidecar.get("save_bytes", -1))
-			if expected_size == _file_size(p):
+			# Older summaries predate the distinction between continuing
+			# a journey and viewing the final page. Read those slots once.
+			if expected_size == _file_size(p) and sidecar.get("header", {}).has("retired"):
 				var h: Dictionary = sidecar.get("header", {}).duplicate(true)
 				h["slot"] = slot
 				return {
@@ -726,6 +745,16 @@ static func inspect_slot(slot: String, deep: bool = false) -> Dictionary:
 	result["backup_available"] = bak_available
 	if result.get("header", {}).is_empty() and not doc.is_empty():
 		result["header"] = doc.get("header", {})
+	if result.get("status") == "ok" and not result.header.has("retired"):
+		var life = doc.get("state", {}).get("city_life", {})
+		var closed: bool = life is Dictionary and life.get("ending") is Dictionary and not life.ending.is_empty()
+		# Only refresh the summary. Never rewrite the original snapshot.
+		var header: Dictionary = result.header.duplicate()
+		header["retired"] = closed
+		result["header"] = header
+		var snapshot := doc.duplicate()
+		snapshot["header"] = header
+		_write_header(slot, snapshot)
 	return result
 
 

@@ -2,6 +2,7 @@ extends SceneTree
 
 const Logbook = preload("res://core/world/voyage_log.gd")
 const Guide = preload("res://core/world/journey_guide.gd")
+const Book = preload("res://core/world/travelogue.gd")
 var failures := 0
 
 func check(ok: bool, message: String) -> void:
@@ -75,6 +76,12 @@ func _init() -> void:
 							var expected := _coast_ending(String(scene.id).get_slice("-", 2))
 							check(ending.best(s).id == expected, scene.id + " regional ending")
 							coast_outcomes += 1
+						var book := Book.assemble(s,db)
+						check(book.finished == [scene.title] and book.open.is_empty() and book.choices.size()==5,
+							scene.id + " closed volume")
+						check(book.people.size()==1 and I18n.has("craft.person."+scene.id.get_slice("-",2)),
+							scene.id + " named encounter")
+						check(book.legs.size()==4 and book.stops.back()==s.city, scene.id + " itinerary")
 						var paid := s.coins
 						check(scene not in machine.candidates("site", s), scene.id + " once after reload")
 						check(not machine.choose(scene, 0, s, rng).resolved and s.coins == paid, scene.id + " duplicate payout")

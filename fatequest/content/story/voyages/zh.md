@@ -107,15 +107,15 @@ stamps:
   ev.voyage.east2_5bd.title: 5d9d6de5c2ae
   ev.voyage.east2_5bd.body: b02bace3d038
   ev.voyage.east3_1.act0: e00c21705705
-  ev.voyage.east3_1.after0: 2ca77d4a4e3f
+  ev.voyage.east3_1.after0: 0a24acf74263
   ev.voyage.east3_1.act1: 0e6fee29ca26
-  ev.voyage.east3_1.after1: e3423fad81ff
+  ev.voyage.east3_1.after1: c00596a7cf3c
   ev.voyage.east3_1.title: 5cf872a38e14
-  ev.voyage.east3_1.body: 160c1222ea3e
+  ev.voyage.east3_1.body: ca11d42b2e5c
   ev.voyage.east3_2a.act0: d4d5f9e57b01
-  ev.voyage.east3_2a.after0: 2f97135a1e11
+  ev.voyage.east3_2a.after0: b4d986e0d113
   ev.voyage.east3_2a.title: 2481170c7207
-  ev.voyage.east3_2a.body: d6336327e1e3
+  ev.voyage.east3_2a.body: d0e305161f67
   ev.voyage.east3_3a.act0: 52da51480a15
   ev.voyage.east3_3a.after0: d15aa9230280
   ev.voyage.east3_3a.title: 400b8bd0a74b
@@ -135,13 +135,13 @@ stamps:
   ev.voyage.east3_5ad.title: 58181f7d6e2b
   ev.voyage.east3_5ad.body: 217bbb2339aa
   ev.voyage.east3_2b.act0: f260b03022d5
-  ev.voyage.east3_2b.after0: 2640d129b3ff
+  ev.voyage.east3_2b.after0: 1626a0a82c55
   ev.voyage.east3_2b.title: d03c559b0f4d
   ev.voyage.east3_2b.body: 823bbdeeb8e0
   ev.voyage.east3_3b.act0: fd2349e49dca
   ev.voyage.east3_3b.after0: 95ce22f393cf
   ev.voyage.east3_3b.title: 8399a6ecd8e0
-  ev.voyage.east3_3b.body: 64c76b9a457d
+  ev.voyage.east3_3b.body: 553d04e54bbf
   ev.voyage.east3_4b.act0: 6b32a51dfd0c
   ev.voyage.east3_4b.after0: 4cbab6c9209d
   ev.voyage.east3_4b.act1: e3af1ed602ed
@@ -245,7 +245,7 @@ stamps:
   ev.voyage.east5_4b.act0: 6e431eb6de45
   ev.voyage.east5_4b.after0: cef18f6c507a
   ev.voyage.east5_4b.act1: c0920a4cbf33
-  ev.voyage.east5_4b.after1: ab1162846684
+  ev.voyage.east5_4b.after1: 38be836d87d7
   ev.voyage.east5_4b.title: d65771ccb3ab
   ev.voyage.east5_4b.body: 8e78d05a5fda
   ev.voyage.east5_5bc.act0: 03baf99966ae
@@ -767,7 +767,7 @@ stamps:
   ev.voyage.west5_2a.title: 7724b620b3f0
   ev.voyage.west5_2a.body: 7656d178d470
   ev.voyage.west5_3a.act0: 719012f62409
-  ev.voyage.west5_3a.after0: 8e1d3c854003
+  ev.voyage.west5_3a.after0: 0d9014b41276
   ev.voyage.west5_3a.title: 26ab58fde98d
   ev.voyage.west5_3a.body: 4f831c6c1a8c
   ev.voyage.west5_4a.act0: c9dfee5c77a2
@@ -1746,7 +1746,7 @@ stamps:
 
 ## ev.voyage.east3_1.after0
 
-船一离岸她就换上短衣。你得一路穿着这身红。
+船一离岸她就换上短衣。过了渡口，亲眷们收了喜旗，改走陆路。阿荇趴在你耳边说：“到了襄阳换船，咱俩还坐老位子。”你得一路穿着这身红。
 
 襄阳府 · 去船尾跟阿荇对好手势，别让媒婆识破。　→ 隔帘点菜
 
@@ -1756,7 +1756,7 @@ stamps:
 
 ## ev.voyage.east3_1.after1
 
-舅舅气得把舵塞给她。“搁浅了你自己推。”
+舅舅气得把舵塞给她。“搁浅了你自己推。”过了河，他一边收拾行李上路，一边嘀咕：“等到了襄阳，我倒要看看你在汉水上怎么掌舵。”
 
 襄阳府 · 去汉水帮阿荇靠岸，让舅舅看看她的本事。　→ 逆流的考题
 
@@ -1768,7 +1768,7 @@ stamps:
 
 河中府渡口，喜船上伸出一只手，把一双湿鞋塞给你。鞋面绣了两条红鲤鱼，一条缺了眼珠。天没亮你来系船时，掌舵试船的姑娘就穿着它。
 
-“是我，阿荇。”新娘从盖头底下探出脸来。“这条船我早就约好要开去宝应参赛。舅舅把婚期也定在了那天，说我得坐好等人来接，连鞋都要收走。”
+“是我，阿荇。”新娘从盖头底下探出脸来。“我早就跟宝应那边约好了，赛船那天我掌舵。舅舅把婚期也定在了那天，说我得坐好等人来接，连鞋都要收走。”
 
 岸上送亲的人开始点名了。她往长凳里头挪了挪。“你见过我掌舵，帮我跟舅舅说说。怕他不答应，就劳你替我坐一会儿？”
 
@@ -1778,7 +1778,7 @@ stamps:
 
 ## ev.voyage.east3_2a.after0
 
-上来一条鱼，八双筷子。她其实想说缺八个桨手。
+上来一条鱼，八双筷子。她其实想说缺八个桨手。临下船，阿荇把八双筷子扎成一捆塞进你手里。“带到济宁。到了闸口，咱们再找人。”
 
 济宁 · 等闸时问问纤娘，能不能凑齐八个桨手。　→ 绸盖头底下招人
 
@@ -1788,7 +1788,7 @@ stamps:
 
 ## ev.voyage.east3_2a.body
 
-船在襄阳歇脚，岸上有人捎话来。你隔着红盖头听见有人说“原先答应来划船的那一班都来不了”，还没听清缘由，人就让媒婆打发走了。
+你们在襄阳刚换上喜船，岸上有人捎话来。你隔着红盖头听见有人说“原先答应来划船的那一班都来不了”，还没听清缘由，人就让媒婆打发走了。
 
 “新娘子，想吃什么？我叫灶上留着。”媒婆捧着碗，坐到你跟前。
 
@@ -1894,7 +1894,7 @@ stamps:
 
 ## ev.voyage.east3_2b.after0
 
-船头压稳，细柳扫过每个人的脸。舅舅抿紧了嘴。
+船头压稳，细柳扫过每个人的脸。舅舅抿紧了嘴。上岸后，他一路提着卷好的喜旗，打算到济宁再挂上船头。
 
 济宁 · 去闸口看船序，帮阿荇跟等闸的船家商量。　→ 谁先过闸
 
@@ -1928,7 +1928,7 @@ stamps:
 
 ## ev.voyage.east3_3b.body
 
-舅舅一路没再教阿荇掌舵。到了济宁闸下，他悄悄竖起喜旗，前头的船家见了，纷纷让出半条水路。
+打从襄阳上岸，舅舅就没再提过掌舵的事。到了济宁闸下，他悄悄竖起喜旗，前头的船家见了，纷纷让出半条水路。
 
 粮船上的船娘抱着桨没动。“我们昨夜就到了。你们先过，等下一回开闸，我这一船粮还得在水上睡一夜。”
 
@@ -2438,7 +2438,7 @@ stamps:
 
 ## ev.voyage.east5_4b.after1
 
-童九在告白下写上铺号。你答应在杭州当众念给过客听，也一并说清在镇江是怎么赶上早船的。
+童九在告白下写上铺号。你答应在杭州当众念给过客听，也一并说清在镇江是怎么催船家提前开船的。
 
 行在（杭州） · 去闹市张贴告白，找船家对账。　→ 站得一样高
 
@@ -4980,7 +4980,7 @@ stamps:
 
 ## ev.voyage.west5_3a.after0
 
-最后一只带着两条沾满花粉的黄腿回来了。瓦西里把花粉掸进掌心。“瞧，本地也有她们的饭。”你们改搭了下一班渡船。
+最后一只带着两条沾满花粉的黄腿回来了。瓦西里把花粉掸进掌心。“瞧，本地也有她们的饭。”你们搭下一班渡船过了河，把蜂箱抬上通往莫斯科维的大路。
 
 莫斯科维（莫斯科） · 问客店能不能安置蜂群过冬。　→ 第一场霜
 

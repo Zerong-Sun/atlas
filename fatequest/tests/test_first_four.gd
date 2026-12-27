@@ -4,6 +4,7 @@ const JournalView = preload("res://game/ui/journey_notebook.gd")
 const Journal = preload("res://core/world/notebook.gd")
 const Four = preload("res://core/character/first_four.gd")
 const Logbook = preload("res://core/world/voyage_log.gd")
+const Book = preload("res://core/world/travelogue.gd")
 var db := ContentDb.new()
 var executor := EffectExecutor.new()
 var conditions := ConditionEvaluator.new(db)
@@ -117,6 +118,11 @@ func play(candidate: Dictionary, mask: int) -> bool:
 				ending = prefix + chapter + ("b" if mask & 1 else "a") + ".end"
 			check(page.choices[0].next == ending, tag + " personal ending")
 			check(restored.choices[0].next == ending, tag + " postscript after reload")
+			var chapters := Book.chapters(s)
+			check(chapters.size() == 1, tag + " one volume")
+			var volume := Book.assemble(s,db,chapters.back())
+			check(volume.choices.size() == 5 and volume.choices.back().followup == ending,
+				tag + " personal ending in the book")
 			var unrelated := s.flags.duplicate()
 			var opposite := "a" if mask & 1 else "b"
 			unrelated[prefix + "2" + opposite] = true

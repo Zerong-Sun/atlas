@@ -177,6 +177,8 @@ for (const t of byTable.transports ?? []) {
   for (const r of byTable.routes ?? []) for (const mode of r.modes ?? []) {
     const kinds = transports.get(mode)?.kinds ?? [];
     const compatible = kinds.includes(r.kind) ||
+      (r.kind === "land" && mode === "riverboat" && kinds.includes("river") &&
+        Number.isInteger(r.riverDays) && r.riverDays > 0) ||
       (r.kind === "coastal" && (kinds.includes("land") || kinds.includes("sea")));
     if (!compatible)
       err("G2", recordFile.get(r.id),

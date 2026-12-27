@@ -80,7 +80,7 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	_confirm.disabled = false
 	var dest := travel.other_end(route, origin)
 	var city := db.get_record(dest)
-	var transport := I18n.t("transport.%s.name" % mode)
+	var transport := Road.transport_name(route, mode)
 	_title.text = I18n.t("ui.travel.title") % I18n.t(city.get("name", dest))
 	var quote := travel.availability(route, state, WorldClock.new(state.jdn).month(), mode)
 	_facts.text = I18n.t("ui.travel.facts") % [
@@ -92,10 +92,15 @@ func open(route: Dictionary, mode: String, origin: String, state: WorldState,
 	_scroll.scroll_vertical = 0
 	# A ticket is not a window into the next scene.
 	_intro.text = I18n.t("ui.travel.returning" if dest in state.visited else "ui.travel.first") % I18n.t(city.name)
-	var by_sea := Travel.movement_kind(route, db.get_record(mode)) == "sea"
+	var movement := Road.scenery(route, db.get_record(mode))
 	var details := I18n.t("ui.road_advice.estimate") % [
 		Road.date(state.jdn + int(quote.days)), Road.danger(quote.risk)]
-	details += "\n" + I18n.t("ui.road_advice.people_sea" if by_sea else "ui.road_advice.people_land")
+	details += "\n" + I18n.t("ui.road_advice.people_" + movement)
+	var covered := travel.ticket_used(route,mode,state)
+	if covered > 0:
+		details += "\n" + I18n.t("craft.discount") % Panels.money(covered)
+	if Travel.FirstFour.seats_reserved(state):
+		details += "\n" + I18n.t("ferry.prepaid" if Travel.prepaid(route, mode, state) else "ferry.pass_on")
 	if route.id == "rt-kilwa-sofala" and origin == "kilwa" and not state.once_fired.has("ev-kilwa-shoal"):
 		details += "\n"+I18n.t("trail.sand.body")
 	if Travel.Wayside.remaining(state) >= 0:

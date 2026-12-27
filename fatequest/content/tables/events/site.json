@@ -7363,6 +7363,32 @@
               "min": 100
             }
           }
+        },
+        {
+          "label": "ev.lop.caravanserai.work",
+          "resultText": "ev.lop.caravanserai.work_result",
+          "showWhen": {
+            "coins": {
+              "max": 99
+            }
+          },
+          "effects": [
+            {
+              "op": "days",
+              "value": 4,
+              "reason": "replaced-water-skins"
+            },
+            {
+              "op": "unlock_route",
+              "value": "rt-lop-sachiu",
+              "reason": "guide-marked-wells"
+            },
+            {
+              "op": "reveal_map",
+              "value": "rt-lop-sachiu",
+              "reason": "learned-desert-road"
+            }
+          ]
         }
       ],
       "lore": {

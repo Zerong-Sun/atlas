@@ -119,7 +119,7 @@ func _run() -> void:
 		s.coins = 900
 		main.clock = WorldClock.new(s.jdn)
 		main._show_roads()
-		var expected := I18n.t("ui.route_button_fmt") % [I18n.t("city.chinghianfu.name"),I18n.t("transport.ship.name"),1,"9"]
+		var expected := I18n.t("ui.route_button_fmt") % [I18n.t("city.chinghianfu.name"),I18n.t("ferry.crossing"),1,"9"]
 		var found := false
 		for b in main._panel.get_children():
 			if b.get_meta("route_id","")==boat.id:
@@ -129,6 +129,9 @@ func _run() -> void:
 		s.flags["field.trail.beans"] = true
 		s.memory_days["field.trail.beans"] = 0
 		card.open(boat,"ship",s.city,s,MainScreen.TREATMENT_COST)
+		check(Advice.scenery(boat, main.db.get_record("ship")) == "river", "local ferry uses the river scene")
+		check(MapArt.transit_scene({"kind":"river","band":"china","mode":"ship"}) == MapArt.tex("scene-region-con"), "river crossing before generic ship")
+		check(MapArt.transit_scene({"kind":"land","band":"china"}) == MapArt.tex("scene-band-china-yamen"), "single landscape on land")
 		check(card._intro.text.contains(I18n.t("trail.miss_by") % 1),"appointment expires during voyage")
 		check(I18n.missing_keys().is_empty(), str(I18n.missing_keys()))
 	main._panel.free()

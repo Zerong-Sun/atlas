@@ -7,6 +7,8 @@ var _source: PackedVector2Array
 var _sheets: Array[Rect2]
 var _vehicle: Texture2D
 var _progress := .5
+var _origin: String
+var _dest: String
 
 
 func _init() -> void:
@@ -22,6 +24,8 @@ func plot(chart: Node2D, origin: String, dest: String, mode: String, t := .5) ->
 	visible = chart != null and chart._passages.has(key)
 	if not visible:
 		return
+	_origin = origin
+	_dest = dest
 	_source = chart._passages[key]
 	_sheets = chart._atlas.sheets.duplicate()
 	_vehicle = Atlas.vehicle(mode, chart.projection.to_geo(_source[0]).x)
@@ -40,6 +44,12 @@ func _draw() -> void:
 	for point in _source:
 		bounds = bounds.expand(point)
 	var factor := minf((size.x-76)/maxf(bounds.size.x,2), (size.y-48)/maxf(bounds.size.y,1))
+	# At a short crossing both pins collapse into one texel. Keep a wider
+	# chart for context and show a labelled, schematic passage over it.
+	var native_scale := Atlas.CHART[0].get_width() / _sheets[0].size.x
+	var local := factor > native_scale * 2.0
+	if local:
+		factor = native_scale
 	var offset := size*.5 - bounds.get_center()*factor
 	draw_rect(Rect2(Vector2.ZERO,size),Color("a1b7b2"))
 	for i in _sheets.size():
@@ -48,10 +58,24 @@ func _draw() -> void:
 			draw_texture_rect(Atlas.CHART[i],r,false)
 	var curve := Curve2D.new()
 	var points := PackedVector2Array()
-	for p in _source:
-		var pt := p*factor+offset
+	if local:
+		draw_rect(Rect2(Vector2.ZERO, size), Color(0.98, 0.94, 0.82, 0.69))
+		var font := get_theme_default_font()
+		var width := size.x * .46
+		var fs := mini(18, UiScale.ui())
+		for i in 2:
+			var x := size.x * (.25 if i == 0 else .75)
+			var label := I18n.t("city.%s.name" % (_origin if i == 0 else _dest))
+			var pt := Vector2(x, size.y * .53)
+			points.append(pt)
+			var fit := mini(fs, floori(fs * width / maxf(1, font.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x)))
+			draw_string(font, pt + Vector2(-width * .5, 12 + fit), label,
+				HORIZONTAL_ALIGNMENT_CENTER, width, fit, Palette.ink())
+	else:
+		for p in _source:
+			points.append(p*factor+offset)
+	for pt in points:
 		curve.add_point(pt)
-		points.append(pt)
 	draw_polyline(points,Color("f9edca"),6,true)
 	draw_polyline(points,Color("82432e"),2.8,true)
 	for pt in [points[0],points[-1]]:

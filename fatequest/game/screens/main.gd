@@ -88,6 +88,7 @@ var _hud: Hud
 var _log: RichTextLabel
 var _panel: VBoxContainer
 var _city_life_layer: Control
+var _craft := preload("res://game/ui/craft_desk.gd").new()
 var _city_life_view: PanelContainer
 var _city_view: Control
 var _use_3d := OS.get_environment("FQ_3D") == "1"
@@ -190,6 +191,8 @@ var _annex_view: PanelContainer
 var _run_rng_seed := ""
 var _reading_checkpoint: Dictionary = {}
 var _pending_award := ""
+var _pending_chapter := false
+var _pending_roster := false
 var _pending_pages_in_sequence := 0
 var _result_then_chain := false  ## a result page is up; dismissing it fires the queued chain
 
@@ -382,7 +385,8 @@ func _build_desk() -> void:
 		var head: Dictionary = existing_slots[0]
 		var person := str(head.get("person_name", ""))
 		var label := I18n.t(person) if not person.is_empty() and I18n.has(person) else SaveManager.slot_name(slot)
-		var cont := Panels.primary_button(I18n.t("ui.save.resume") % [
+		var resume_key := "ui.desk.finished" if head.get("retired", false) else "ui.save.resume"
+		var cont := Panels.primary_button(I18n.t(resume_key) % [
 			label, _city_name(String(head.get("city", "")))], Callable())
 		cont.name = "ContinueJourney"
 		cont.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -415,6 +419,8 @@ func _build_desk() -> void:
 	opening_leaf.add_child(choose)
 	choose.visible = _more_available
 	if _more_available:
+		# Make room for the two unlocked actions inside the book's border.
+		opening_leaf.add_theme_constant_override("separation", Metrics.xs())
 		var others := MenuButton.new()
 		others.name = "OtherTravellers"
 		others.text = I18n.t("first.more")
@@ -871,6 +877,9 @@ func _close_desk() -> void:
 func _begin(archetype: Dictionary) -> void:
 	if state != null:
 		return
+	_pending_award = ""
+	_pending_chapter = false
+	_pending_roster = false
 	var start_date: Dictionary = archetype.get("start_date", {
 		"year": START_JDN_Y, "month": 4, "day": 11})
 	clock = WorldClock.new(GameDate.from_gregorian(int(start_date.get("year", START_JDN_Y)),
@@ -1134,6 +1143,9 @@ func _build_map() -> void:
 	_map.setup(projection, db.cities(), db.get_table("routes"), _load_ranges(),
 		_load_world_vectors())
 	_map.city_clicked.connect(_on_city_clicked)
+	# Pointer events go through MapInputSurface. Route keys through this
+	# screen too, so a hidden chart cannot act on a dialog's input.
+	_map.set_process_unhandled_input(false)
 
 	# A dedicated GUI hit surface ensures map gestures are delivered before the
 	# full-screen Control hierarchy can consume them. It is added below the HUD,
@@ -1384,6 +1396,9 @@ func _build_map() -> void:
 	_build_divination_lesson()
 	_build_divination_annex()
 	_build_city_life()
+	_craft.build(self)
+	_city_view.craft_requested.connect(_craft.open_job)
+	_city_life_view.book_requested.connect(_craft.open_book)
 	_wire_dismissal()
 	_restyle_all()
 
@@ -1486,6 +1501,7 @@ func _modal_entries() -> Dictionary:
 		layers.append(_market_layer)
 		closers.append(_leave_market)
 	for pair in [
+		[_craft.layer, _craft.close],
 		[_city_life_layer, _close_city_life],
 		[_lesson_layer, _cancel_lesson],
 		[_save_layer, func() -> void: _save_layer.visible = false],
@@ -1580,7 +1596,12 @@ func _process(_delta: float) -> void:
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
-	if not (event is InputEventKey) or not event.pressed or event.echo or event.keycode != KEY_ESCAPE:
+	if not (event is InputEventKey) or not event.pressed or event.echo:
+		return
+	if event.keycode != KEY_ESCAPE:
+		if is_instance_valid(_map) and _map.is_visible_in_tree() and _top_modal() == null \
+				and not _city_view.visible and not _transit_layer.visible:
+			_map.handle_map_input(event)
 		return
 	var entries := _modal_entries()
 	var index := Panels.topmost_index(entries.layers)
@@ -1812,7 +1833,7 @@ func _show_transit(route: Dictionary, mode: String, dest: String, days: int,
 	var kinds: Array = t_rec.get("kinds", ["land"])
 	var mode_kind := String(kinds[0]) if not kinds.is_empty() else "land"
 	var art := MapArt.transit_scene({
-		"kind": String(route.get("kind", mode_kind)),
+		"kind": RoadAdvice.scenery(route, t_rec) if route.has("kind") else mode_kind,
 		"mode_kind": mode_kind,
 		"mode": mode,
 		"band": String(here.get("band", "")),
@@ -1821,7 +1842,7 @@ func _show_transit(route: Dictionary, mode: String, dest: String, days: int,
 	_transit_tex.texture = art
 	_travel_air.bind(art, SceneDensity.weather(route), str(here.get("band", "")))
 	_transit_label.text = I18n.t("ui.transit_label_fmt") % [
-		_city_name(dest), days, I18n.t("transport.%s.name" % mode)]
+		_city_name(dest), days, RoadAdvice.transport_name(route, mode)]
 	_transit_chart.plot(_map, String(state.active_journey.get("origin", "")), dest, mode, 0)
 	_transit_day.visible = true
 	_transit_progress.visible = true
@@ -2498,6 +2519,10 @@ func _on_dialog_choice(index: int) -> void:
 func _on_event_dismissed() -> void:
 	_dialog_layer.visible = false
 	var was_reading := not _reading_checkpoint.is_empty()
+	# The same checkpoint is dismissed after a reload. Reopen the chapter
+	# without repeating unlock rewards or depending on translated UI text.
+	if preload("res://core/world/travelogue.gd").is_finale(_reading_checkpoint.get("event","")):
+		_pending_chapter = true
 	_reading_checkpoint = {}
 	# A result page that was shown ahead of a queued consequence: the chain
 	# fires now, on the player's own "continue". If nothing is left to chain,
@@ -2543,6 +2568,7 @@ func _build_bag() -> void:
 			_open_bag()
 		else:
 			_open_notebook())
+	header.add_child(Panels.translated_button("craft.book",_craft.open_book))
 	header.add_child(_bag.switch_view)
 	var search := LineEdit.new()
 	_bag["search"] = search
@@ -2609,15 +2635,19 @@ func _build_ending() -> void:
 	scroll.add_child(body)
 	_ending_ui["body"] = body
 
-	var row := HBoxContainer.new()
-	row.add_theme_constant_override("separation", 8)
+	var row := HFlowContainer.new()
+	row.add_theme_constant_override("h_separation", 8)
 	box.add_child(row)
+	row.add_child(Panels.translated_button("craft.book",_craft.open_book))
 	var confirm := Panels.translated_button("ui.end_now", _confirm_ending)
 	row.add_child(confirm)
 	_ending_ui["confirm"] = confirm
 	var keep := Panels.translated_button("ui.keep_going", func(): FolioMotion.dismiss(_ending_ui["layer"]))
 	row.add_child(keep)
 	_ending_ui["keep"] = keep
+	var desk := Panels.translated_button("ui.desk.save_return", _save_and_return)
+	row.add_child(desk)
+	_ending_ui["desk"] = desk
 	var heirloom := OptionButton.new()
 	heirloom.visible = false
 	heirloom.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -2658,13 +2688,13 @@ func _open_ending() -> void:
 	_ending_ui["title"].text = I18n.t("ui.ending.title")
 	_ending_ui["confirm"].visible = true
 	_ending_ui["keep"].visible = true
+	_ending_ui.desk.show()
 	_ending_ui["successor"].visible = false
 	_ending_ui["heirloom"].visible = false
 
-	var years := maxi(1, int(state.days_elapsed / 365.0))
 	var ind := I18n.gap()
 	var lines := "[color=#6a5a48]%s[/color]\n\n" % I18n.t("ui.ending.intro")
-	lines += ind + I18n.t("ui.ending.journey") % [state.visited.size(), years, state.days_elapsed] + "\n"
+	lines += ind + I18n.t("ui.ending.journey") % [state.visited.size(), state.days_elapsed] + "\n"
 	lines += ind + I18n.t("ui.ending.path") % [
 		_city_name(state.start_city) if not state.start_city.is_empty() else I18n.t("ui.not_started"),
 		_city_name(state.city)] + "\n"
@@ -2744,6 +2774,7 @@ func _open_death() -> void:
 	_ending_ui["title"].text = I18n.t("ui.death.title")
 	_ending_ui["confirm"].visible = false
 	_ending_ui["keep"].visible = false
+	_ending_ui.desk.hide()
 	_ending_ui["successor"].visible = true
 	var heirloom: OptionButton = _ending_ui["heirloom"]
 	heirloom.clear()
@@ -3469,6 +3500,21 @@ func _apply_preferences(key: String) -> void:
 		current.grab_focus()
 
 
+func _save_and_return() -> void:
+	if state == null or state.life.get("deceased", false):
+		return
+	if not _save("auto"):
+		# Never leave the live game behind on a failed write.
+		var warning := AcceptDialog.new()
+		warning.dialog_text = I18n.t("ui.desk.save_failed")
+		warning.confirmed.connect(warning.queue_free)
+		warning.canceled.connect(warning.queue_free)
+		add_child(warning)
+		warning.popup_centered()
+		return
+	get_tree().reload_current_scene()
+
+
 func _fill_settings(box: VBoxContainer) -> void:
 	box.add_theme_constant_override("separation", Metrics.sm())
 	box.add_child(Panels.translated_label("ui.settings" if state == null else "ui.folio.menu", UiScale.title(), Palette.ink()))
@@ -3476,7 +3522,8 @@ func _fill_settings(box: VBoxContainer) -> void:
 		var tools := HFlowContainer.new()
 		box.add_child(tools)
 		for entry in [["ui.manage_saves", _open_save_manager], ["ui.books_desk", _open_book],
-				["ui.codex", _open_codex], ["annex.open", _open_divination_annex], ["ui.ending", _open_ending]]:
+				["ui.codex", _open_codex], ["annex.open", _open_divination_annex], ["ui.ending", _open_ending],
+				["ui.desk.save_return", _save_and_return]]:
 			var callback: Callable = entry[1]
 			tools.add_child(Panels.index_row(Panels.translated_button(entry[0], func():
 				_settings.layer.hide()
@@ -3585,10 +3632,16 @@ func _open_city() -> void:
 	_city_view.preferred = step.get("site", "")
 	_city_view.show_city(c, state, conditions, _ctx())
 	_sync_city_status(step)
-	if not _pending_award.is_empty():
-		_say(_pending_award)
-		NotebookView.announce(self, _pending_award)
+	if _pending_chapter or _pending_roster or not _pending_award.is_empty():
+		var notice := _pending_award
+		if _pending_chapter or _pending_roster:
+			if not notice.is_empty(): notice += "\n"
+			notice += I18n.t("first.unlocked" if _pending_roster else "craft.bound")
+		_say(notice)
+		NotebookView.announce(self, notice, _pending_chapter, _pending_roster)
 		_pending_award = ""
+		_pending_chapter = false
+		_pending_roster = false
 	if not _city_view.preferred.is_empty():
 		_city_view.focus_event.call_deferred(_city_view.preferred)
 	elif not _dialog_layer.visible:
@@ -3751,7 +3804,7 @@ func _register_first_clear() -> void:
 		return
 	_more_available = FirstFour.register_clear(state)
 	if _more_available:
-		_pending_award = I18n.t("first.unlocked")
+		_pending_roster = true
 	else:
 		_say(I18n.t("first.retry"))
 
@@ -3783,6 +3836,8 @@ func _restore_document(doc: Dictionary) -> bool:
 	_walk_restore = view_data if view_data is Dictionary and state.city == "kinsay" else {}
 	EffectExecutor.restore_purse(state)
 	_pending_award = ""
+	_pending_chapter = false
+	_pending_roster = false
 	_register_first_clear()
 	var previous_award := _city_view.get_node_or_null("WishAward")
 	if previous_award:
@@ -3849,6 +3904,7 @@ func _restore_document(doc: Dictionary) -> bool:
 	_codex_layer.visible = false
 	if _book_layer != null:
 		_book_layer.visible = false
+	_craft.close()
 	_bag["layer"].visible = false
 	_pending_pages_in_sequence = maxi(0, int(back.extra.get("chain_page", 0)))
 	if _city_life_layer != null:
@@ -4106,7 +4162,7 @@ func _journey_scene(route: Dictionary = {}) -> Dictionary:
 		# Even if a route disappeared from the tables, the save knows its mode.
 		var kinds: Array = transport.get("kinds", [])
 		route = leg.merged({"kind": kinds[0] if not kinds.is_empty() else "land"})
-	return route.merged({"kind": Travel.movement_kind(route, transport)}, true)
+	return route.merged({"kind": RoadAdvice.scenery(route, transport)}, true)
 
 
 func _apply_story_scene(ev: Dictionary, city: Dictionary, sync_audio := true) -> void:
@@ -4118,15 +4174,18 @@ func _apply_story_scene(ev: Dictionary, city: Dictionary, sync_audio := true) ->
 		if place.kind == "sea":
 			plate = "scene-voyage-sea"
 		elif place.kind == "river":
-			plate = "scene-band-china-canal" if city.get("band", "") == "china" else "scene-band-west-riverport"
+			plate = "scene-hangzhou-lake" if city.get("band", "") == "china" else "scene-band-west-riverport"
 		elif city.get("band", "") == "europe":
 			plate = "scene-region-chr"
 		elif city.get("band", "") == "india":
 			plate = "scene-band-india-bazaar"
+		elif city.get("band", "") == "maritime_asia":
+			plate = "scene-band-maritime-spice"
 		elif city.get("band", "") == "steppe":
 			plate = "scene-band-steppe-yamroad"
 		elif city.get("band", "") == "china":
-			plate = "scene-band-china-bridge"
+			# The "bridge" sheet contains three stacked paintings.
+			plate = "scene-band-china-yamen" # single bridge landscape
 		elif city.get("band", "") == "central_asia":
 			plate = "scene-band-central-yam"
 		shot = MapArt.tex(plate)
@@ -4709,7 +4768,9 @@ func _show_roads(origin: RoadPanelOrigin = RoadPanelOrigin.MAP) -> void:
 			var days: int = av.days
 			var cost := Panels.money(av.cost)
 			var btn := Panels.styled_button(I18n.t("ui.route_button_fmt") % [
-				_city_name(dest), I18n.t("transport.%s.name" % mode), days, cost], Callable())
+				_city_name(dest), RoadAdvice.transport_name(r, mode), days, cost], Callable())
+			if Travel.prepaid(r, mode, state):
+				btn.text += " · " + I18n.t("ferry.prepaid")
 			if av.ok:
 				btn.text += "\n" + I18n.t("ui.road_advice.estimate") % [RoadAdvice.date(state.jdn + days), RoadAdvice.danger(av.risk)]
 				if freight.get("target") == dest:

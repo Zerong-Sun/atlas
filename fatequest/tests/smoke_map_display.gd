@@ -207,7 +207,12 @@ func _phase_travel_roundtrip() -> bool:
 	n.state.revealed[String(route["id"])] = 1
 
 	var before_city := String(n.state.city)
-	n._perform_depart(route, "foot")
+	# Foot adds one risk even on a safe road. An encounter intentionally
+	# holds the transit plate until the player resolves the scene.
+	if n.travel.total_risk(route, "camel") != 0:
+		printerr("  FAIL: map roundtrip requires a zero-risk passage")
+		return false
+	n._perform_depart(route, "camel")
 	await process_frame
 
 	if String(n.state.city) != "baldacum":

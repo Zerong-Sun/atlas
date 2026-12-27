@@ -115,6 +115,10 @@ func _run() -> void:
 	old_leave.pressed.emit()
 	old_leave.pressed.emit()
 	check(dismissals == 1, "a stale pause cannot dismiss a replacement page")
+	for code in [KEY_SPACE, KEY_KP_ENTER]:
+		dialog.show_result("ev.alexandria.welcome.gate.body", ev)
+		var before := dismissals
+		check(dialog.shortcut(code) and dismissals == before + 1, "one dismissal per result shortcut")
 	viewport.queue_free()
 	await frames()
 
@@ -123,6 +127,9 @@ func _run() -> void:
 	await frames()
 	var page_title: String = main._dialog._title.text
 	var picked: String = main._dialog._choices.get_child(0).text
+	root.push_input(key(KEY_ENTER), true)
+	await frames()
+	check(not main._city_detail_layer.visible and not main._dialog.is_result_page(), "enter stays in the choice dialog")
 	main._book_layer.visible = true
 	main._input(key(KEY_1))
 	check(not main._dialog.is_result_page(), "higher modal blocks story shortcuts")
@@ -133,9 +140,10 @@ func _run() -> void:
 	check(main._dialog._cue.visible and main._dialog._cue.text.contains(picked), "answer names the chosen action")
 	check(main._port_shot.visible and main._port_shot.texture != null, "scene stays behind answer")
 	check(inside(main._dialog, root.get_visible_rect().size), "answer fits the small viewport")
-	main._input(key(KEY_SPACE))
+	root.push_input(key(KEY_ENTER), true)
 	await frames()
-	check(not main._dialog_layer.visible or not main._dialog.is_result_page(), "space leaves the answer")
+	check(not main._dialog_layer.visible or not main._dialog.is_result_page(), "enter leaves the answer")
+	check(not main._city_detail_layer.visible, "enter on answer never selects a city")
 	check(not main._dialog._auto_paragraphs("他喊道：“等等！”人群停下了。", 6).contains("！\n\n”"), "closing quote stays with speech")
 	check(main._dialog._choice_cost_hint({"effects": [{"op": "coins", "value": -800, "chance": 0.5}]}) == "", "chance costs are not promises")
 

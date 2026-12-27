@@ -32,6 +32,13 @@ static func _title(main, kind: String, id: String) -> String:
 
 
 static func field_text(id: String, part: String) -> String:
+	if id.begins_with("companion.npc-"):
+		var name_key := "npc."+id.get_slice(".",1)+".name"
+		if I18n.has(name_key):
+			return I18n.t("craft.join."+part) % I18n.t(name_key)
+		return ""
+	if id.begins_with("craft.") and Travel.Craft.valid(id):
+		return I18n.t("craft.log."+id.get_slice(".",2)+"."+part)
 	if id.begins_with("trail.") and Travel.Wayside.Help.valid(id.trim_prefix("trail.")):
 		return I18n.t("ui.field.trail."+id.get_slice(".",1)+"."+part)
 	if part == "body" and id.begins_with("compare.") and Notebook.valid_field(id):
@@ -137,8 +144,12 @@ static func award(main) -> String:
 	return I18n.t("ui.wish.earned") % [I18n.t("ui.wish.award_" + goal.type), main._city_name(goal.target)]
 
 
-static func announce(main, text: String) -> void:
-	# Let entry scenes finish first. No extra modal, input grab or animation.
+static func announce(main, text: String, bound := false, unlocked := false) -> void:
+	# A second achievement can arrive while the first banner is still visible.
+	var previous := main._city_view.get_node_or_null("WishAward") as Control
+	if previous:
+		main._city_view.remove_child(previous)
+		previous.queue_free()
 	var banner := PanelContainer.new()
 	banner.name = "WishAward"
 	banner.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -147,7 +158,16 @@ static func announce(main, text: String) -> void:
 	label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	banner.add_child(label)
+	var column := VBoxContainer.new()
+	banner.add_child(column)
+	column.add_child(label)
+	if unlocked or bound:
+		var last := preload("res://core/world/travelogue.gd").chapters(main.state)
+		if not last.is_empty():
+			column.add_child(Panels.translated_button("craft.read",main._craft.open_book.bind(last.back())))
+	if unlocked:
+		var desk := Panels.translated_button("ui.desk.save_return", main._save_and_return)
+		column.add_child(desk)
 	main._city_view.add_child(banner)
 	# Place the notice over the illustration, clear of the purse and city actions.
 	banner.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
@@ -155,7 +175,7 @@ static func announce(main, text: String) -> void:
 	banner.offset_left = banner.offset_right - minf(560, main._city_view.size.x * 0.49)
 	banner.offset_top = main._city_view._columns.offset_top + main._city_view._head.get_combined_minimum_size().y + 12
 	banner.offset_bottom = banner.offset_top
-	main.get_tree().create_timer(4.0).timeout.connect(banner.queue_free)
+	main.get_tree().create_timer(12.0 if unlocked or bound else 4.0).timeout.connect(banner.queue_free)
 
 
 static func _summary(main, row: Dictionary) -> String:

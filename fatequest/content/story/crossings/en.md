@@ -22,7 +22,7 @@ Work for passage
 
 ## ferry.5bc.body
 
-The last buyer in Hangzhou has pasted his calendar to the wall. The Zhenjiang boatman opens the door holding half a tally. “My son says you never paid him. Still got the other half?”
+The last buyer in Hangzhou has pasted his calendar to the wall. The Zhenjiang boatman opens the door holding half a tally. “My son entered both fares against the unloading. Still got the other half?”
 
 ## ferry.5bc.act
 
@@ -219,3 +219,37 @@ A work slip beside the patch
 ## ferry.5bd.brief
 
 Two fares settled in public
+
+## ferry.prepaid
+
+Launch · fare paid by tally
+
+## ferry.pass_on
+
+If you take this route, Jiu will give both seats to porters bound for Suzhou.
+
+## ferry.4b.notice
+
+Jiu signs the notice and slips the half tally between the sheets. “We’ll settle with the boatman in Hangzhou.”
+
+Kinsay · Post the notice and settle the tally.  → On equal footing
+
+## ferry.5bc.shared
+
+The last buyer in Hangzhou has pasted the calendar on the wall. The Zhenjiang boatman holds up half a tally. “The two porters you sent to Suzhou asked me to thank you. Shall we check the baskets?”
+
+## ferry.5bd.shared
+
+As Jiu starts reading, two porters lift the notice. The young boatman waves his half of the tally. “These two took the seats you gave up. Who kept the other half?”
+
+## ferry.5bc.sent
+
+The edges and counts match. The boatman moves the patch an inch and pastes the tally beside it. “This scrap got two porters aboard.”
+
+## ferry.5bd.sent
+
+The tally settles both porters’ fares. Jiu stands on a stool as tall as you and reads the shop name twice.
+
+## ferry.crossing
+
+Ferry

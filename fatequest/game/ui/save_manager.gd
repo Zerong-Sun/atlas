@@ -142,7 +142,7 @@ func _slot_row(slot: String, info: Dictionary) -> Control:
 		if save_btn.disabled:
 			save_btn.tooltip_text = I18n.t("ui.slot_blocked")
 		row.add_child(save_btn)
-	var load_btn := Panels.primary_button(I18n.t("ui.load"), func(): load_requested.emit(slot))
+	var load_btn := Panels.primary_button(I18n.t("ui.desk.view" if h.get("retired", false) else "ui.load"), func(): load_requested.emit(slot))
 	load_btn.set_meta("load", slot)
 	load_btn.disabled = not exists
 	row.add_child(load_btn)

@@ -251,6 +251,8 @@ stamps:
   ev.road.desert_voices.choice.divine: e2de921d829c
   ev.ev_road_desert_voices.choice_1_result: fd578fac340e
   ev.ev_road_desert_voices.choice_2_result: 35ace8d9bc5b
+  ev.road.01.work: 637cefb84d7a
+  ev.road.01.work_result: ba9f162d4a17
 ---
 
 ## ev.road.00.title
@@ -1310,3 +1312,11 @@ stamps:
 先是鼓声。跟着，像有几百匹马从帐前跑过。
 
 天亮后，向导拔起昨夜指路的木杆。你俩绕着营地走了一圈，沙上只有骆驼跪过的浅坑。
+
+## ev.road.01.work
+
+替船娘搬货抵渡钱
+
+## ev.road.01.work_result
+
+你在渡口扛了三天货。第四天，船娘拍拍空出来的长凳。“这趟归你坐。鹅也得买票。”

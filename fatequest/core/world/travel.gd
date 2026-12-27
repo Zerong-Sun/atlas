@@ -1,6 +1,8 @@
 class_name Travel
 extends RefCounted
 
+const Craft = preload("res://core/city/craft.gd")
+const FirstFour = preload("res://core/character/first_four.gd")
 const Wayside = preload("res://core/city/wayside.gd")
 const Company = preload("res://core/retainer/companions.gd")
 const Silver = preload("res://core/econ/silver.gd")
@@ -69,7 +71,7 @@ func availability(route: Dictionary, state: WorldState, month: int, mode: String
 		reasons.append("travel.unknown_mode")
 	else:
 		var kinds: Array = t.get("kinds", [])
-		var route_kind := String(route.get("kind", "land"))
+		var route_kind := movement_kind(route, t)
 		var compatible := route_kind in kinds \
 			or (route_kind == "coastal" and ("sea" in kinds or "land" in kinds))
 		if not compatible:
@@ -110,6 +112,8 @@ func availability(route: Dictionary, state: WorldState, month: int, mode: String
 
 func total_days(route: Dictionary, mode: String) -> int:
 	var t := db.get_record(mode)
+	if mode == "riverboat" and route.has("riverDays"):
+		return maxi(1, int(route.riverDays))
 	var mul := float(t.get("dayMul", 1.0))
 	return maxi(1, int(round(float(route.get("days", 1)) * mul)))
 
@@ -120,9 +124,22 @@ func total_cost(route: Dictionary, mode: String) -> int:
 	return Silver.price(int(route.get("cost", 0)) + int(t.get("cost", 0)))
 
 
+static func prepaid(route: Dictionary, mode: String, state: WorldState) -> bool:
+	return route.get("id") == FirstFour.CROSSING and mode == "riverboat" and FirstFour.seats_reserved(state)
+
+
 ## The market may be quoting a purchase that is not aboard yet.
 func fare(route: Dictionary, mode: String, state: WorldState, loading := false, date := -1) -> int:
-	return total_cost(route, mode) - Wayside.ferry_discount(state,route,mode,loading,date)
+	if prepaid(route, mode, state):
+		return 0
+	var full := total_cost(route, mode) - Wayside.ferry_discount(state,route,mode,loading,date)
+	return maxi(0,full-Craft.CREDIT) if Craft.credit(state) else full
+
+
+func ticket_used(route: Dictionary, mode: String, state: WorldState) -> int:
+	if prepaid(route,mode,state) or not Craft.credit(state):
+		return 0
+	return mini(Craft.CREDIT, total_cost(route,mode)-Wayside.ferry_discount(state,route,mode,false,-1))
 
 
 func total_risk(route: Dictionary, mode: String) -> int:
@@ -143,6 +160,8 @@ func cargo_used(state: WorldState) -> int:
 static func movement_kind(route: Dictionary, transport: Dictionary) -> String:
 	var kind := String(route.get("kind", "land"))
 	var kinds: Array = transport.get("kinds", [])
+	if route.has("riverDays") and transport.get("id") == "riverboat":
+		return "river"
 	if kind == "coastal":
 		if "sea" in kinds:
 			return "sea"
@@ -258,6 +277,12 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		"phase": "encounters" if not encounters.is_empty() else "arrival",
 	}
 
+	if state.flags.has("craft.follow."+state.city):
+		journey["apprentice"] = Craft.key(Craft.role(state),"meet",state.city)
+	if ticket_used(route,mode,state)>0:
+		journey["credit"] = ticket_used(route,mode,state)
+	if FirstFour.seats_reserved(state) and not prepaid(route,mode,state):
+		journey["shared_seats"] = true
 	if Wayside.wrapped(state):
 		journey["tea_wrap"] = true
 	var effects: Array = [
@@ -270,6 +295,10 @@ func depart(route: Dictionary, mode: String, state: WorldState, rng: Rng) -> Dic
 		{"op": "leg", "id": route.get("id", ""), "value": int(route.get("distanceKm", 0)),
 			"days": days, "reason": "walked-the-road"},
 	]
+	effects.append_array(Craft.departure(state,dest,journey.get("credit",0)))
+	if FirstFour.seats_reserved(state):
+		var outcome := FirstFour.BOARDED if prepaid(route, mode, state) else FirstFour.PASSED_ON
+		effects.append({"op":"flag", "value":outcome, "reason":"dock-passage"})
 	if Wayside.wrapped(state):
 		effects.append(Wayside.wrap_effect(false))
 	effects.append_array(Company.consume(state, route))
@@ -417,7 +446,7 @@ func earning_days(route: Dictionary, state: WorldState, price: int, team := fals
 	if route.get("id") != Wayside.FERRY or state.city != "caiju" or state.goods.is_empty() \
 			or not Wayside.has(state,"ruts"):
 		return Stay.days_to_earn(state, price - state.coins, team)
-	var base := total_cost(route,"ship")
+	var base := total_cost(route,"ship") - (Craft.CREDIT if Craft.credit(state) else 0)
 	var days := Stay.days_to_earn(state, base - Wayside.PORTER_FEE - state.coins, team)
 	var ticket := fare(route,"ship",state,false,state.jdn+days)
 	return maxi(days,Stay.days_to_earn(state,ticket-state.coins,team))

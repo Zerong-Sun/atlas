@@ -543,7 +543,7 @@ Answer under her veil
 
 ## ev.voyage.east3_1.after0
 
-She changes as soon as you cast off. You’re stuck in red.
+She changes as soon as you cast off. On the far bank the family folds the wedding pennant for the road. “Same seats on the boat at Xiangyang,” Xing whispers. You’re stuck in red.
 
 Saianfu · Work out signals with the bride before the matchmaker spots you.  → Ordering blind
 
@@ -553,7 +553,7 @@ Tell the escort she wants the helm
 
 ## ev.voyage.east3_1.after1
 
-Her uncle thrusts her the helm. “Run aground and you push.”
+Her uncle thrusts her the helm. “Run aground and you push.” On the far bank he packs for the road, muttering, “Wait till we get to Xiangyang. Let’s see how you handle the Han.”
 
 Saianfu · Help her berth on the Han so her uncle can see her steer.  → Upstream test
 
@@ -565,7 +565,7 @@ Voyage · Bride at the ferry
 
 At the ferry landing in Hezhong a hand reaches out of the bridal boat and thrusts a pair of wet shoes at you. Two red carp embroidered on the toes, one missing an eye. The girl at the helm when you tied up before dawn wore those very shoes.
 
-“It’s me, Xing.” The bride peeks out from under her veil. “I promised I’d steer this boat in the race at Baoying. Uncle picked the same day for my wedding. Says I’m to sit here and wait to be fetched. He’s even coming for my shoes.”
+“It’s me, Xing.” The bride peeks out from under her veil. “I promised the crew in Baoying I’d steer for them on race day. Uncle picked the same day for my wedding. Says I’m to sit here and wait to be fetched. He’s even coming for my shoes.”
 
 They’ve started calling names ashore. She slides along the bench. “You’ve seen me at the helm. Put in a word for me? Or if you think he’ll say no, could you take my seat for a bit?”
 
@@ -575,7 +575,7 @@ Copy her gestures
 
 ## ev.voyage.east3_2a.after0
 
-One fish. Eight pairs of chopsticks. She meant eight rowers.
+One fish. Eight pairs of chopsticks. She meant eight rowers. As you go ashore Xing ties the chopsticks in a bundle. “Take these to Jining. We’ll ask at the lock.”
 
 Sinjumatu · See if eight tow women at the lock will take an oar.  → Recruiting under silk
 
@@ -585,7 +585,7 @@ Ordering blind
 
 ## ev.voyage.east3_2a.body
 
-At Xiangyang someone brings word from shore. Through the red veil you catch “the crew we promised you can’t come” before the matchmaker sends the messenger away.
+You’ve barely boarded the next bridal boat at Xiangyang when someone brings word from shore. Through the red veil you catch “the crew we promised you can’t come” before the matchmaker sends the messenger away.
 
 “What does the bride fancy to eat? I’ll have the cook put some by.” She settles down with a bowl in front of you.
 
@@ -691,7 +691,7 @@ Bring the family forward as she asks
 
 ## ev.voyage.east3_2b.after0
 
-The bow settles. Leaves brush every face. Uncle seals his lips.
+The bow settles. Leaves brush every face. Uncle seals his lips. He carries the rolled pennant ashore himself, ready to fly it again on the boat at Jining.
 
 Sinjumatu · Check the queue at the lock and speak to the waiting crews.  → First through
 
@@ -725,7 +725,7 @@ First through
 
 ## ev.voyage.east3_3b.body
 
-Her uncle keeps his opinions on steering to himself the rest of the way. At Jining lock he quietly hoists the wedding pennant. Boats ahead ease aside to let the bride through.
+Since you came ashore in Xiangyang, Uncle hasn’t said a word about steering. At Jining lock he quietly hoists the wedding pennant. Boats ahead ease aside to let the bride through.
 
 The skipper of a grain boat holds fast to her oar. “We got here last night. Let you through first and my grain spends another night afloat waiting for that gate to open.”
 
@@ -1235,7 +1235,7 @@ Print a public notice explaining the error and exchange
 
 ## ev.voyage.east5_4b.after1
 
-Jiu adds the shop’s name. You promise to read the notice aloud in Hangzhou and explain how you caught the early boat in Zhenjiang.
+Jiu adds the shop’s name. You promise to read the notice aloud in Hangzhou and explain why you pressed the Zhenjiang boatman to leave early.
 
 Kinsay · Post the correction in the market and settle accounts with the boatman.  → On equal footing
 
@@ -3777,7 +3777,7 @@ Miss the boat to wait for the last bee
 
 ## ev.voyage.west5_3a.after0
 
-The last bee comes home in yellow trousers. Vasili brushes pollen into his palm. “See? There’s food for them here too.” You take the next ferry.
+The last bee comes home in yellow trousers. Vasili brushes pollen into his palm. “See? There’s food for them here too.” You cross on the next ferry and carry the hives up to the Moscow road.
 
 Moscovia · Ask about winter quarters for the bees at the inn.  → First frost
 

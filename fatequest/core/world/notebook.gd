@@ -15,6 +15,10 @@ const SOUNDINGS := {
 
 
 static func valid_field(id: String) -> bool:
+	if id.begins_with("companion.npc-"):
+		return id.get_slice_count(".")==2
+	if id.begins_with("craft."):
+		return preload("res://core/city/craft.gd").valid(id)
 	if id.begins_with("trail."):
 		var fact := id.trim_prefix("trail.")
 		return fact in preload("res://core/city/wayside.gd").NOTES or preload("res://core/city/passage_help.gd").valid(fact)
@@ -75,6 +79,18 @@ static func restore(rows: Variant, latest_jdn := LAST_CIVIL_DAY) -> Array:
 			if not source is String or date < 0 or date > latest_jdn or int(date) != date or int(choice) != choice:
 				continue
 			var note := entry(row.kind, row.id, row.city, int(date), maxi(-1, int(choice)), source)
+			if row.kind == "event" and row.id.begins_with("ev-voyage-"):
+				for field in ["legs","closed"]:
+					var count = row.get(field)
+					var earliest := int(date) if field == "closed" else 0
+					var latest := latest_jdn if field == "closed" else LAST_CIVIL_DAY
+					if (count is int or count is float) and earliest <= count and count <= latest and int(count) == count:
+						note[field] = int(count)
+			if row.kind == "field" and row.id.begins_with("craft.") and row.has("deal"):
+				var price: Variant = row.deal
+				if (price is int or price is float) and price > 0 and price <= EffectExecutor.COIN_MAX \
+						and int(price) == price and int(price) % 50 == 0:
+					note["deal"] = int(price)
 			if row.kind in ["event","field"] and row.has("coin_delta"):
 				var delta: Variant = row.coin_delta
 				if (delta is int or delta is float) and absf(float(delta)) <= EffectExecutor.COIN_MAX \

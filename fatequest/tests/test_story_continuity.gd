@@ -107,6 +107,19 @@ func _init() -> void:
 	DivinationBootstrap.register_all()
 	var pages := db.get_table("events")
 	for page in pages:
+		if page.id.begins_with("ev-coast-road-") or page.id in [
+			"ev-road-fork-tarot", "ev-road-bazi-counsel", "ev-road-geomancy-counsel",
+			"ev-road-astrodice-counsel", "ev-road-jiaobei-counsel"]:
+			var afloat: bool = page.id in ["ev-road-astrodice-counsel", "ev-road-jiaobei-counsel"] \
+				or (page.id.begins_with("ev-coast-road-") and int(page.id.get_slice("-", 3)) >= 6)
+			var modes: Array = page.when.get("modes", [])
+			check(not modes.is_empty(), page.id + " needs a travel mode")
+			for mode in modes:
+				check((mode in ["ship", "riverboat"]) == afloat, page.id + " incompatible with " + mode)
+		if page.kind == "road" or page.id == "ev-lop-caravanserai":
+			var broke := WorldState.new()
+			broke.coins = 0
+			check(events.choice_states(page, broke).any(func(x): return x.enabled), page.id + " stranded without coins")
 		for index in page.choices.size():
 			play(page, index)
 	check(pages.size() >= 1796 and choices >= 3201 and queued >= 430, "coverage")

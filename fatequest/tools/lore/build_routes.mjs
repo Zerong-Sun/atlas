@@ -257,6 +257,41 @@ for (const c of cities) {
   }
 }
 
+// A straight line over land misses coasting passages and canal boats.
+// Keep the old links and land fares so saved route IDs remain valid.
+const riverDays = {
+  "suju-chinghianfu": 3,
+  "chinginju-chinghianfu": 2,
+  "chinginju-suju": 2,
+  "kinsay-chinginju": 4,
+  "kinsay-suju": 3,
+  "kinsay-tanpiju": 2,
+  "coigangiu-coiganju": 1,
+  "coiganju-paukin": 1,
+  "coiganju-tiju": 3,
+  "tiju-sinju": 2,
+  "nanghin-sinju": 6,
+  "sinjumatu-siju": 4,
+  "siju-paukin": 4,
+  "siju-coigangiu": 3,
+  "siju-coiganju": 3,
+  "baldacum-basora": 10
+};
+const coasting = new Set(["constantinopolis-smyrna", "constantinopolis-ephesus"]);
+for (const r of routes.values()) {
+  const key = r.from + "-" + r.to;
+  const other = r.to + "-" + r.from;
+  const days = riverDays[key] ?? riverDays[other];
+  if (days && r.kind === "land") {
+    r.modes.push("riverboat");
+    r.riverDays = days;
+  }
+  if ((coasting.has(key) || coasting.has(other)) && r.kind === "land") {
+    r.kind = "coastal";
+    r.modes.push("ship");
+  }
+}
+
 // ----------------------------------------------------------------- emit
 const list = [...routes.values()].sort((a, b) => a.id.localeCompare(b.id));
 

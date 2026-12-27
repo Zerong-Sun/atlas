@@ -188,8 +188,19 @@ static func page(event: Dictionary, line: String, flags: Dictionary) -> Dictiona
 ## Append after any professional action, preserving both old notebook indices.
 ## Old saves lack the new flag and keep their original reckoning.
 const UNLOAD := "first.east5.unload"
+const CROSSING := "rt-suju-chinghianfu"
+const BOARDED := "first.east5.boarded"
+const PASSED_ON := "first.east5.passed_on"
 const DOCK := "ev-voyage-east5-2b"
 const SETTLEMENTS := ["ev-voyage-east5-4b", "ev-voyage-east5-5bc", "ev-voyage-east5-5bd"]
+
+
+# The tally survives saves and the final reckoning. The two seats are
+# only available on the next departure, never on a return journey.
+static func seats_reserved(state: WorldState) -> bool:
+	return state.city == "chinghianfu" and state.flags.get(UNLOAD, false) \
+		and not state.flags.get(BOARDED, false) and not state.flags.get(PASSED_ON, false) \
+		and not state.once_fired.get("ev-voyage-east5-3b", false)
 
 
 static func _ferry(event: Dictionary, flags: Dictionary) -> Dictionary:
@@ -208,7 +219,13 @@ static func _ferry(event: Dictionary, flags: Dictionary) -> Dictionary:
 	else:
 		var step := id.get_slice("-",3)
 		page_copy.body = "ferry."+step+".body"
-		if step != "4b":
+		if step == "4b":
+			page_copy.choices[1].resultText = "ferry.4b.notice"
+		elif flags.get(PASSED_ON, false):
+			page_copy.body = "ferry."+step+".shared"
+			page_copy.choices[0].label = "ferry."+step+".act"
+			page_copy.choices[0].resultText = "ferry."+step+".sent"
+		else:
 			page_copy.choices[0].label = "ferry."+step+".act"
 			page_copy.choices[0].resultText = "ferry."+step+".end"
 	return page_copy

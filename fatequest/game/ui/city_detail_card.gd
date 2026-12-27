@@ -146,7 +146,7 @@ func show_city(city: Dictionary, state: WorldState) -> void:
 		var other_city := db.get_record(other)
 		var mode_names: Array[String] = []
 		for mode in route.get("modes", []):
-			mode_names.append(I18n.t("transport.%s.name" % String(mode)))
+			mode_names.append(Advice.transport_name(route, mode))
 		var other_name := I18n.t(other_city.get("name", other))
 		var line := I18n.t("ui.city.route_line") % [
 			other_name, "／".join(PackedStringArray(mode_names))]
@@ -236,7 +236,7 @@ func _compare_roads(dest: String, state: WorldState) -> void:
 		var wait := 0
 		for leg in offer.legs:
 			wait += leg.wait
-			modes.append(I18n.t("transport.%s.name" % leg.mode))
+			modes.append(I18n.t("ferry.prepaid") if Travel.prepaid(leg.route, leg.mode, state) else Advice.transport_name(leg.route, leg.mode))
 			if leg.quote.destination != dest:
 				stops.append(I18n.t(db.get_record(leg.quote.destination).name))
 		var way := I18n.t("ui.map.direct") if stops.is_empty() else I18n.t("ui.map.change") % " → ".join(stops)
@@ -260,8 +260,12 @@ func _local_notes(city: Dictionary, level: int) -> String:
 	var key := "ui.map." + cid
 	if not I18n.has(key):
 		key = "city.%s.market.desc" % cid
-	var note := I18n.t(key) if I18n.has(key) else I18n.t("ui.city.intro_unknown")
-	var lines := PackedStringArray(["[b]%s[/b]" % I18n.t("ui.map.custom"), note])
+	var lines := PackedStringArray()
+	if I18n.has(key):
+		lines.append("[b]%s[/b]" % I18n.t("ui.map.custom"))
+		lines.append(I18n.t(key))
+	elif level == 2:
+		lines.append(I18n.t("ui.city.heard") % I18n.t(city.name))
 	if level >= 3:
 		var faiths := PackedStringArray()
 		for id in city.get("faiths",[]):

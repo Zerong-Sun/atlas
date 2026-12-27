@@ -85,7 +85,7 @@ static func preparation(main, panel: VBoxContainer, route: Dictionary, origin: i
 		for mode in route.modes:
 			var quote: Dictionary = main.travel.availability(route, main.state, main.clock.month(), mode)
 			if quote.ok:
-				main._note(details, I18n.t("transport.%s.name" % mode) + " · " + Advice.danger(quote.risk))
+				main._note(details, Advice.transport_name(route, mode) + " · " + Advice.danger(quote.risk))
 	for action in Rules.PRICES:
 		if Rules.ready(main.state, route, action):
 			continue

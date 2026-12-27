@@ -77,10 +77,12 @@ static func _less(a: Dictionary, b: Dictionary) -> bool:
 ## but never authorise a ticket. Skip paths that return to the origin.
 static func _least_fare(travel: Travel, road: Dictionary, mode: String) -> int:
 	# A bound must remain optimistic even if a later low tide saves a porter fee.
+	if road.id == Travel.FirstFour.CROSSING and mode == "riverboat":
+		return 0 # The actual quote checks direction and the unspent tally.
 	return travel.total_cost(road,mode) - (Travel.Wayside.PORTER_FEE if road.id == Travel.Wayside.FERRY and mode == "ship" else 0)
 
 
-static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: String) -> Dictionary:
+static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: String, state: WorldState = null) -> Dictionary:
 	var reverse := {}
 	var prices := {}
 	for city in edges:
@@ -106,7 +108,8 @@ static func _bounds(travel: Travel, edges: Dictionary, origin: String, dest: Str
 		queued.erase(stop)
 		for edge in reverse.get(stop, []):
 			var city: String = edge.city
-			var fare: int = result[stop].cost + edge.price.cost
+			var credit := Travel.Craft.CREDIT if state != null and state.flags.has("craft.ticket."+city) else 0
+			var fare: int = result[stop].cost + maxi(0, edge.price.cost-credit)
 			var days: int = result[stop].days + edge.price.days
 			var hops: int = result[stop].hops + 1
 			if result.has(city):
@@ -147,7 +150,7 @@ static func offers(travel: Travel, state: WorldState, dest: String, edges: Dicti
 	var affordable := false
 	for road in edges.get(state.city, []):
 		for mode in road.modes:
-			if _least_fare(travel,road,mode) <= state.coins:
+			if Travel.Craft.credit(state) or _least_fare(travel,road,mode) <= state.coins:
 				affordable = true
 				break
 		if affordable:
@@ -166,7 +169,7 @@ static func offers(travel: Travel, state: WorldState, dest: String, edges: Dicti
 				{dest:{"cost":0,"days":0,"hops":0}}, false, 1)
 			if not single.is_empty():
 				return single
-	var bounds := _bounds(travel, edges, state.city, dest)
+	var bounds := _bounds(travel, edges, state.city, dest, state)
 	if not bounds.has(state.city) or bounds[state.city].cost > state.coins:
 		return []
 	# Search the shortest directed corridor first. Restart on the whole
@@ -222,7 +225,7 @@ static func _search(travel: Travel, state: WorldState, dest: String, edges: Dict
 			for mode in road.modes:
 				if detour \
 						and current.days + travel.total_days(road, mode) + rest.days >= fastest \
-						and current.cost + _least_fare(travel,road,mode) + rest.cost >= cheapest:
+						and not Travel.Craft.credit(preview) and current.cost + _least_fare(travel,road,mode) + rest.cost >= cheapest:
 					continue
 				var q := travel.availability(road, preview, month, mode)
 				var wait := 0
@@ -339,7 +342,7 @@ static func toward(travel: Travel, state: WorldState, dest: String) -> Dictionar
 			# A direct passage can combine earning the fare and waiting.
 			wait_here = Travel.next_open_month(road, month) > 0 and travel.preparation_days(road, state) > 0
 		if not wait_here and edges[state.city].any(func(r): return Travel.next_open_month(r, month) > 0):
-			var bounds := _bounds(travel, edges, state.city, dest)
+			var bounds := _bounds(travel, edges, state.city, dest, state)
 			var shorter := _search(travel, state, dest, edges, bounds, false, plans[0].hops - 1, [], true)
 			if not shorter.is_empty():
 				road = shorter[0].legs[0].route

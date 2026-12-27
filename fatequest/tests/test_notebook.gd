@@ -41,10 +41,15 @@ func events() -> bool:
 		s.city = scene.when.cities[0]
 		var index := 1 if i in [0,3] else 0
 		check(machine.choose(scene, index, s, rng).resolved, scene.id)
-		check(s.notebook[i] == Notebook.entry("event", scene.id, s.city, s.jdn, index), "branch " + scene.id)
+		var expected := Notebook.entry("event", scene.id, s.city, s.jdn, index)
+		if i == 4:
+			expected["closed"] = s.jdn
+			expected["legs"] = 0 # This fixture changes cities without a travel leg.
+		check(s.notebook[i] == expected, "branch " + scene.id)
 		var count := s.notebook.size()
 		check(not machine.choose(scene, index, s, rng).resolved and count == s.notebook.size(), "once " + scene.id)
 		s = reload_state(s)
+		check(s.notebook[i] == expected, "saved decision and chapter boundary " + scene.id)
 		if i < 4:
 			scene = Book.pending(s, db, "ev-voyage-east6-1")
 	var notes := Notebook.entries(s, db)

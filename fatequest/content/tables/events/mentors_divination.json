@@ -297,6 +297,11 @@
       "when": {
         "not_flags": [
           "fl-fork-tarot-done"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "once": false,
@@ -872,6 +877,10 @@
         ],
         "not_flags": [
           "fl-road-jiaobei-done"
+        ],
+        "modes": [
+          "ship",
+          "riverboat"
         ]
       },
       "once": false,
@@ -941,6 +950,9 @@
         ],
         "not_flags": [
           "fl-road-astrodice-done"
+        ],
+        "modes": [
+          "ship"
         ]
       },
       "once": false,
@@ -1078,6 +1090,11 @@
         ],
         "not_flags": [
           "fl-road-geomancy-done"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "once": false,
@@ -1341,6 +1358,11 @@
         ],
         "not_flags": [
           "fl-road-bazi-done"
+        ],
+        "modes": [
+          "foot",
+          "caravan",
+          "camel"
         ]
       },
       "once": false,

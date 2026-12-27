@@ -42,7 +42,10 @@ func _run() -> void:
 	for lang in ["en","zh"]:
 		I18n.load_lang(lang)
 		for city in main.db.cities():
+			var heard: String = card._local_notes(city,2)
+			check(not heard.is_empty() and not heard.contains(I18n.t("ui.city.intro_unknown")),lang+" heard "+city.id)
 			var notes: String = card._local_notes(city,3)
+			check(not notes.is_empty(),lang+" visited "+city.id)
 			check(not notes.contains(I18n.t("ui.city.intro_unknown")),lang+" notes "+city.id)
 			check(card._local_notes(city,1) == I18n.t("ui.map.rumour"),"unknown customs "+city.id)
 		check(I18n.missing_keys().is_empty(),"translated customs in "+lang)

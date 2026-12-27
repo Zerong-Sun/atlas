@@ -210,6 +210,10 @@ func _play(line: String) -> bool:
 	if not Four.finished(main.state) or not Four.unlocked() or not I18n.missing_keys().is_empty():
 		printerr("finish ", Four.finished(main.state), " missing ", I18n.missing_keys())
 		return false
+	var banner := main._city_view.get_node_or_null("WishAward") as Control
+	if not banner or not banner.find_children("*","Button",true,false).any(func(b): return b.text == I18n.t("craft.read")):
+		printerr("Missing chapter shortcut after reload ", line)
+		return false
 	main._open_bag()
 	var ending := I18n.t(ending_key)
 	if not main._bag.list.get_children().any(func(node): return node is Label and node.text.contains(ending)):

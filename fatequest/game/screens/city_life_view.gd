@@ -4,6 +4,7 @@ const Life = preload("res://core/city/city_life.gd")
 signal closed()
 signal action_requested(op: String, value: Variant)
 signal new_journey_requested()
+signal book_requested()
 
 var _state: WorldState
 var _city: Dictionary
@@ -206,6 +207,7 @@ func _final_page() -> void:
 	_title.text = I18n.t("ui.stay.end." + String(ending.kind))
 	_content.add_child(_label(I18n.t("ui.stay.epilogue." + String(ending.kind)) % I18n.t(String(_city.get("name", "")))))
 	_content.add_child(_label(I18n.t("ui.stay.summary") % [_state.days_elapsed, _state.visited.size(), Panels.money(_state.coins), Panels.money(Life.debt_due(_state))]))
+	_actions.add_child(Panels.translated_button("craft.book",func(): book_requested.emit()))
 	_actions.add_child(Panels.primary_button(I18n.t("ui.stay.new_journey"), func(): new_journey_requested.emit()))
 
 func _action(text: String, op: String, value: Variant, enabled: bool) -> void:

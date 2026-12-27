@@ -256,6 +256,22 @@
               "min": 50
             }
           }
+        },
+        {
+          "label": "ev.road.01.work",
+          "resultText": "ev.road.01.work_result",
+          "showWhen": {
+            "coins": {
+              "max": 49
+            }
+          },
+          "effects": [
+            {
+              "op": "days",
+              "value": 4,
+              "reason": "worked-at-ferry"
+            }
+          ]
         }
       ],
       "lore": {

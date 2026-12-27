@@ -154,6 +154,8 @@ jobs:
           python3 tools/validate/playtest_local.py tests/smoke_voyage_score.gd tests/test_trade_stories.gd
           node tools/test/run_isolated_godot.mjs tests/test_threads.gd
           node tools/test/run_isolated_godot.mjs tests/test_field_sheets.gd
+          node tools/test/run_isolated_godot.mjs tests/test_craft.gd
+          node tools/test/run_isolated_godot.mjs tests/smoke_craft.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_story_regression.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_evidence_plate.gd
           node tools/test/run_isolated_godot.mjs tests/smoke_p2.gd

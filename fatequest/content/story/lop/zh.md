@@ -18,7 +18,7 @@ stamps:
   ev.lop.caravanserai.body: 0633aa880324
   ev.lop.caravanserai.choice.hire_guide: 9f7e02222028
   ev.lop.caravanserai.choice.provision: 6d9843682ec5
-  ev.lop.caravanserai.choice.wait_caravan: 918cfb7e1e22
+  ev.lop.caravanserai.choice.wait_caravan: 6d91d344de61
   ev.lop.caravanserai.title: 100e9bfa104d
   ev.lop.entry.body: ae1ea0c8b9ad
   ev.lop.shrine.body: f567c6b5c145
@@ -107,6 +107,8 @@ stamps:
   ev.lop.stopper.result.deliver: 76796de82179
   ev.lop.stopper.choice.learn: f16b004df3d4
   ev.lop.stopper.result.learn: 4c84acd7b182
+  ev.lop.caravanserai.work: a8b963a21c7a
+  ev.lop.caravanserai.work_result: 866de17e490f
 ---
 
 ## city.lop.name
@@ -165,7 +167,7 @@ stamps:
 
 ## ev.lop.caravanserai.choice.wait_caravan
 
-付 1 银跟下一支商队，等八天
+付 1 银预留位置，等八天，路费另计
 
 ## ev.lop.caravanserai.title
 
@@ -562,3 +564,11 @@ stamps:
 ## ev.lop.stopper.result.learn
 
 到第二天，你闭着眼也能分辨漏气的声音。临走一试，自己的水囊也会唱。
+
+## ev.lop.caravanserai.work
+
+替向导换水囊学认路
+
+## ev.lop.caravanserai.work_result
+
+你拆了四天吊带，换好最后一只水囊。阿尔斯兰用指头在沙上画出去沙州的路。“这几处有井，记住。雇牲口的脚钱还得另算。”

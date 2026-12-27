@@ -520,11 +520,11 @@ Wait
 
 ## ui.ending.intro
 
-If the book is closed here:
+A few notes from the road.
 
 ## ui.ending.journey
 
-%d cities visited, %d years, day %d
+%d cities visited in %d days
 
 ## ui.ending.ledger
 
@@ -544,7 +544,7 @@ From %s to %s
 
 ## ui.ending.title
 
-Laying Down the Pen
+Journey so far
 
 ## ui.hud.coins
 
@@ -1137,3 +1137,39 @@ You made a contact in %s.
 ## ui.boot.import_p1
 
 Copy my P1 autosave and continue
+
+## ui.ending
+
+Journey so far
+
+## ui.end_now
+
+Write a reflection
+
+## ui.desk.save_return
+
+Save and return to desk
+
+## ui.desk.save_failed
+
+Could not save. Your journey is still open. Check your saves and try again.
+
+## ui.desk.finished
+
+View ending · %s · %s
+
+## ui.desk.view
+
+View ending
+
+## ui.city.heard
+
+Travellers have told you about %s. Visit to learn about local life.
+
+## ui.road_advice.people_river
+
+Ask a boatman about landings and moorings along the river.
+
+## log.journey_ended
+
+Journey so far · %s

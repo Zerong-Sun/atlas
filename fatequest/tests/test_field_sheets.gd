@@ -53,7 +53,7 @@ func examine(s: WorldState,id: String) -> void:
 	check(Journal.restore(s.notebook).any(func(r): return r.id==key),id+" restores")
 
 
-func ferry(named: bool,turn: int) -> void:
+func ferry(named: bool,turn: int,by_water: bool) -> void:
 	var s := start()
 	if named:
 		var c := Four.candidate(db,rng,"east5")
@@ -75,12 +75,37 @@ func ferry(named: bool,turn: int) -> void:
 	for action in ["near","far","one"]:
 		check(Visit.act(market,s,executor,"east5",action),"dock "+action)
 	check(s.flags.has("field.visit.east5.unload"),"local receipt")
+	s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
+	var net := Travel.new(db,executor)
+	var road := db.get_record(Four.CROSSING)
+	check(net.fare(road,"riverboat",legacy)>0,"working earns the passage")
+	var bare := s.duplicate_state()
+	bare.coins = 0
+	bare.revealed[road.id] = 1
+	var guide := preload("res://core/world/known_routes.gd").toward(net,bare,"suju")
+	check(guide.kind=="depart" and guide.mode=="riverboat" and guide.gap==0,"free passage when broke")
+	var before := s.coins
+	var mode := "riverboat" if by_water else "camel"
+	var quote := net.availability(road,s,6,mode)
+	check(quote.ok and (quote.cost==0 and quote.days==3 if by_water else quote.cost>0),"dock quote")
+	var trip := net.depart(road,mode,s,rng)
+	check(trip.ok and s.city=="suju" and before-s.coins==quote.cost,"dock sale")
+	s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
+	check(s.flags.get(Four.BOARDED if by_water else Four.PASSED_ON,false),"seat decision persists")
+	var repeat := s.duplicate_state()
+	repeat.city = "chinghianfu"
+	check(net.fare(road,"riverboat",repeat)>0,"no second free passage")
+	executor.execute(s,[{"op":"end_journey","reason":"test"}])
+	s.pending_events.clear()
 	play(s,stem+"3b")
 	s = SaveGame.deserialize(SaveGame.serialize(s, WorldClock.new(s.jdn))).state as WorldState
 	check(events.site(stem+"4b",s).body=="ferry.4b.body","later")
 	play(s,stem+"4b",turn)
 	var id := stem+("5bc" if turn==0 else "5bd")
-	check(events.site(id,s).body.begins_with("ferry."),id)
+	var page := events.site(id,s)
+	check(page.body.begins_with("ferry.") and I18n.has(page.body),id)
+	var result: String = page.choices[0].resultText
+	check(result.ends_with(".end" if by_water else ".sent") and I18n.has(result),id+" remembers passage")
 	s.city = db.get_record(id).when.cities[0]
 	check(not events.choose(db.get_record(id),0,s,rng).resolved, "stale non-unload version")
 	check(not EventMachine.played(s,id), "stale version leaves ending available")
@@ -134,6 +159,7 @@ func _init() -> void:
 			examine(s,id)
 		for named in [false,true]:
 			for turn in 2:
-				ferry(named,turn)
+				for by_water in [true,false]:
+					ferry(named,turn,by_water)
 	print("FIELD SHEETS checks=",checks," failures=",fails)
 	quit(int(fails>0))
