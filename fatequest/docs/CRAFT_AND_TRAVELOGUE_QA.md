@@ -28,6 +28,7 @@
 - [x] 任务规则、游记整理、界面和打印分离，通过已有的效果执行器修改世界。按钮绑定页面代次，失效的页面不能再次提交。
 - [x] 修复宽页面把路线横向拉长的问题。游戏和 HTML 共用同一投影，按中间纬度修正经度并统一缩放。
 - [x] 统一重新生成中英文资源。校验 16,067 条文案，无过期或缺失条目。内容校验、文案视角、生成器归属、反馈、行长和 Git 空白检查通过。
+- [x] **重新编译会覆盖剧情修复。** 首次远端检查发现 9 个双语条目的游戏文案与原稿不一致。同步 `docs/campaign/east.psv` 和 `west.psv` 后，264 场、1,200 个双语条目与索引一致。本地重跑 CI 内容校验的全部 15 步，文案和随机数样本再生成后无差异。
 
 ## 5. 测试覆盖
 
@@ -48,6 +49,7 @@
 ```sh
 set -e
 node tools/lore/story.mjs check
+python3 tools/lore/campaign.py --check
 node tools/validate/validate.mjs
 for test in test_craft test_first_four test_voyages test_story_continuity test_passage_plan test_notebook smoke_craft smoke_first_four; do
   node tools/test/run_isolated_godot.mjs "tests/$test.gd"
