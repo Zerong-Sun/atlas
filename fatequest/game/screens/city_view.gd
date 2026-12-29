@@ -308,7 +308,8 @@ func show_city(city: Dictionary, state: WorldState, cond: ConditionEvaluator, ct
 		_hint.text = "演出免费" if I18n.lang() == "zh" else "Free performances"
 		_build_chart()
 	_market_btn.visible = city.has("market")
-	_walk_btn.visible = state.city == "kinsay"
+	_walk_btn.visible = state.city in ["kinsay", "melibar"]
+	_walk_btn.text = ("漫步古里港" if I18n.lang() == "zh" else "Walk Calicut") if state.city == "melibar" else I18n.t("walk.enter")
 	_fit_index()
 	_layout_cards.call_deferred()
 

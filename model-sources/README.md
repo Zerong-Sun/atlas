@@ -10,3 +10,7 @@
 
 - [`kinsay/`](kinsay/) 保存两份杭州 Blender 工程、`District.meshdata` 和 `Canal.png`。[杭州说明](../fatequest/docs/KINSAY_WALK.md)介绍角色、街区、相机和重建步骤。
 - [`zayton/`](zayton/) 保存刺桐试制版。正式工程在 [`fatequest/tools/art/zayton/source/`](../fatequest/tools/art/zayton/source/)，素材出处与制作步骤见[刺桐说明](../fatequest/tools/art/zayton/README.md)。
+
+## 古里港
+
+[melibar](melibar/) 保存可编辑的 Blender 母版、扫描素材、导出中间数据和 15 张高清静帧。[游戏接入及验证](../fatequest/docs/MELIBAR.md)。

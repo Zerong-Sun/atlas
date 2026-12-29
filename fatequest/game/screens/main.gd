@@ -92,6 +92,7 @@ var _craft := preload("res://game/ui/craft_desk.gd").new()
 var _city_life_view: PanelContainer
 var _city_view: Control
 var _use_3d := OS.get_environment("FQ_3D") == "1"
+var _melibar: Control
 var _walk: Control
 var _walk_restore: Dictionary = {}
 var _dialog: PanelContainer
@@ -2136,6 +2137,11 @@ func _on_dock_handle_input(event: InputEvent, key: String) -> void:
 
 
 func _input(event: InputEvent) -> void:
+	if is_instance_valid(_melibar) and _melibar.is_visible_in_tree():
+		if event is InputEventKey:
+			_melibar.key(event)
+			get_viewport().set_input_as_handled()
+		return
 	var modal := _top_modal()
 	if modal != null:
 		var fx := modal.get_node_or_null("FolioMotion") as FolioMotion
@@ -3615,6 +3621,8 @@ func _open_market() -> void:
 
 
 func _open_city() -> void:
+	if is_instance_valid(_melibar):
+		_leave_melibar()
 	if CityLifeCore.retired(state):
 		_open_city_life()
 		return
@@ -3654,7 +3662,39 @@ func _open_city() -> void:
 		_walk = null
 
 
+func _leave_melibar(action := "") -> void:
+	if not is_instance_valid(_melibar):
+		return
+	_melibar.hide()
+	_melibar.queue_free()
+	_melibar = null
+	_city_view.set_walking(false)
+	if state.city != "melibar":
+		return
+	_city_view.focus_walk_button()
+	if action == "market":
+		_open_market()
+	elif not action.is_empty():
+		for card in _city_view._figures.get_children():
+			if card is Button and card.get_meta("event_id", "") == action and not card.disabled:
+				if card.toggle_mode:
+					card.button_pressed = true
+					_city_view.focus_event(action)
+				else:
+					card.pressed.emit()
+				return
+
+
 func _open_walk() -> void:
+	if state.city == "melibar" and state.active_journey.is_empty():
+		if is_instance_valid(_melibar):
+			return
+		_melibar = load("res://game/melibar/walk.gd").new()
+		_melibar.setup(_city_view._figures, _city_view.preferred)
+		_melibar.leave.connect(_leave_melibar)
+		_city_view.set_walking(true)
+		_city_view.add_child(_melibar)
+		return
 	if state.city != "kinsay" or not state.active_journey.is_empty():
 		return
 	if not is_instance_valid(_walk):

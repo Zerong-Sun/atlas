@@ -176,3 +176,7 @@ fatequest/
 而非引用——由门禁 G24 强制。
 
 研习馆保留同批风格的生成插画，覆盖全部 48 个器具与符号、9 位导师、6 张背景及桌布与花框。见[替换与验收清单](docs/LESSON_ART_REPLACEMENT_CHECKLIST.md)和[场景与人物实现记录](docs/LESSON_PRESENTATION_2026-10-25.md)。
+
+### 古里港步行
+
+到达古里后从城内页选择「漫步古里港」。[剧情点、操作与独立试玩说明](docs/MELIBAR.md)。
